@@ -115,56 +115,63 @@ GoldenrodCity_Gym_EventScript_Statue2::
 	end
 
 GoldenrodCity_Gym_Text_GymStatue:
-	.string "GOLDENROD POKéMON GYM$"
+	.string "금빛시티 포켓몬체육관$"
 
 GoldenrodCity_Gym_Text_GymStatueCertified:
-	.string "GOLDENROD TOWN POKéMON GYM\p"
-	.string "WHITNEY'S CERTIFIED TRAINERS:\n"
+	.string "금빛시티 포켓몬체육관\p"
+	.string "체육관 관장 꼭두\n"
+	.string "인정 트레이너!\l"
 	.string "{PLAYER}$"
 
 GoldenrodCity_Gym_Text_WhitneyBefore:
-    .string "Hi! I'm WHITNEY!\p"
-    .string "Everyone was into POKéMON, so I got\n"
-    .string "into it too!\p"
-    .string "POKéMON are super-cute!\p"
-    .string "You want to battle? I'm warning\n"
-    .string "you- I'm good!$"
+	.string "꼭두: 네-에!\n"
+	.string "난 꼭두라고 해!!\p"
+	.string "모두 포켓몬을 키우고 있잖아?\n"
+	.string "나도 시작해보니까\l"
+	.string "정말 너무 귀여웠어!\p"
+	.string "응? 나한테 도전할 거야?\n"
+	.string "미리 말해두지만 나\l"
+	.string "엄청 강하다고-!$"
 
 GoldenrodCity_Gym_Text_WhitneyShouldntBeSoSerious:
-    .string "Sob…\p"
-    .string "…Waaaaaaah! You're mean!\p"
-    .string "You shouldn't be so serious! You…\n"
-    .string "you child, you!$"
+	.string "꼭두: 으으...\p"
+	.string "...으아-앙!!\n"
+	.string "너무해 너무해!!\p"
+	.string "뭘 그렇게 정색하고 그래!!\n"
+	.string "완전 어린애잖아...$"
 
 GoldenrodCity_Gym_Text_WhitneyYouMeanie:
-    .string "Waaaaah!\p"
-    .string "Waaaaah!\p"
-    .string "…Snivel, hic… …You meanie!$"
+	.string "꼭두: 아-앙!!\p"
+	.string "아-앙!!\p"
+	.string "...훌쩍 흑\n"
+	.string "...너무해-!!$"
 
 GoldenrodCity_Gym_Text_WhitneyWhatDoYouWant:
-    .string "…Sniff…\p"
-    .string "What? What do you want? A BADGE?\p"
-    .string "Oh, right. I forgot. Here's\n"
-    .string "PLAINBADGE.$"
+	.string "꼭두: ...훌쩍\p"
+	.string "뭐야? 아직 뭐 할 게 남았어?\n"
+	.string "아아 배지?\p"
+	.string "미안 까먹었어.\n"
+	.string "자 레귤러배지\l"
+	.string "이게 갖고 싶은 거지!$"
 
 GoldenrodCity_Gym_Text_PlayerReceivedPlainBadge:
-    .string "{PLAYER} received PLAINBADGE.$"
+	.string "{PLAYER}{K_EUNNEUN} 꼭두에게\n"
+	.string "레귤러배지를 받았다!$"
 
 GoldenrodCity_Gym_Text_WhitneyPlainBadge:
-    .string "PLAINBADGE lets your POKéMON use\n"
-    .string "STRENGTH outside of battle.\p"
-    .string "It also boosts your POKéMON's\n"
-	.string "DEFENSE.\p"
-    .string "Oh, you can have this too!$"
+	.string "꼭두: 레귤러배지가 있으면\n"
+	.string "싸우지 않을 때도\l"
+	.string "기술 괴력을 사용할 수 있어.\p"
+	.string "그리고 이것도 줄게!$"
 
 GoldenrodCity_Gym_Text_WhitneyAttract:
-    .string "It's ATTRACT! It makes full use of a\n"
-    .string "POKéMON's charm.\p"
-    .string "Isn't it just perfect for a cutie\n"
-    .string "like me?$"
+	.string "꼭두: 내용물은 헤롱헤롱이라고 해.\p"
+	.string "포켓몬의 매력을\n"
+	.string "최대한 사용하는 기술이야.\p"
+	.string "귀여운 나한테 딱이지?$"
 
 GoldenrodCity_Gym_Text_WhitneyGoodCry:
-    .string "Ah, that was a good cry!$"
+	.string "아- 실컷 울었더니 후련해!$"
 
 GoldenrodCity_Gym_Text_WhitneyRematch:
     .string "Hi! It's you!\p"
@@ -179,69 +186,82 @@ GoldenrodCity_Gym_Text_WhitneyRematchDefeat:
     .string "…Snivel, hic… …You meanie!$"
 
 GoldenrodCity_Gym_Text_LassCarrieSeen:
-    .string "Don't let my POKéMON's cute looks\n"
-    .string "fool you.\p"
-    .string "They can whip you!$"
+	.string "내 포켓몬이 귀엽다고\n"
+	.string "얕보면 안 돼!\p"
+	.string "너 정도는 이길 수 있거든!$"
 
 GoldenrodCity_Gym_Text_LassCarrieBeaten:
-    .string "Darn… I thought you were weak…$"
+	.string "이런...\n"
+	.string "내가 방심한 것 같아.$"
 
 GoldenrodCity_Gym_Text_LassCarrieAfter:
-    .string "Do my POKéMON think I'm cute?$"
+	.string "내 포켓몬도\n"
+	.string "나를 귀엽다고 생각할까?$"
 
 GoldenrodCity_Gym_Text_LassBridgetSeen:
-    .string "I like cute POKéMON better than\n"
-    .string "strong POKéMON.\p"
-    .string "But I have strong and cute POKéMON!$"
+	.string "강한 포켓몬보다\n"
+	.string "귀여운 포켓몬이 좋아-!\p"
+	.string "하지만 내가 지닌 것은\n"
+	.string "강하면서 귀여운 포켓몬이야!$"
 
 GoldenrodCity_Gym_Text_LassBridgetBeaten:
-    .string "Oh, no, no, no!$"
+	.string "아-앙 안돼 안돼-!$"
 
 GoldenrodCity_Gym_Text_LassBridgetAfter:
-    .string "I'm trying to beat WHITNEY, but…\n"
-    .string "It's depressing.\p"
-    .string "I'm okay! If I lose, I'll just try\n"
-    .string "harder next time!$"
+	.string "꼭두한테 이기기 위해서\n"
+	.string "열심히 하는데 아직도 멀었나.\l"
+	.string "왠지 맥빠진다.\p"
+	.string "막-이래.\n"
+	.string "져도 다음에 열심히 하면 되는 거야!$"
 
 GoldenrodCity_Gym_Text_BridgetWhitneyCries:
-    .string "Oh, no. You made WHITNEY cry.\p"
-    .string "It's OK. She'll stop soon. She\n"
-    .string "always cries when she loses.$"
+	.string "아-아 꼭두를\n"
+	.string "울렸구나.\p"
+	.string "괜찮아!\n"
+	.string "조금 지나면 울음 그칠 테니까\l"
+	.string "지면 매번 운단다.$"
 
 GoldenrodCity_Gym_Text_BeautyVictoriaSeen:
-    .string "Oh, you are a cute little trainer!\p"
-    .string "I like you, but I won't hold back!$"
+	.string "어머 귀여운 트레이너네!\n"
+	.string "내 맘에 들어!\l"
+	.string "하지만 봐주진 않을 거야!$"
 
 GoldenrodCity_Gym_Text_BeautyVictoriaBeaten:
-    .string "Let's see… Oops, it's over?$"
+	.string "에- 그러니까...\n"
+	.string "어머 끝난 거야?$"
 
 GoldenrodCity_Gym_Text_BeautyVictoriaAfter:
-    .string "Wow, you must be good to beat me!\n"
-    .string "Keep it up!$"
+	.string "나를 이기다니\n"
+	.string "대단해 대단-해!\l"
+	.string "계속 그렇게 열심히 해$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaSeen:
-    .string "Give it your best shot, or I'll take\n"
-    .string "you down!$"
+	.string "제대로 하지 않으면\n"
+	.string "호되게 한 방 먹여줄 거야!$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaBeaten:
-    .string "No! Oh, MEOWTH, I'm so sorry!$"
+	.string "아아앙-!\n"
+	.string "미안해 나옹아.$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaAfter:
-    .string "I taught MEOWTH moves for taking on\n"
-    .string "any type…$"
+	.string "어떤 타입의 포켓몬도\n"
+	.string "공격할 수 있게\l"
+	.string "기술을 가르쳐 주었는데...$"
 
 GoldenrodCity_Gym_Text_GymGuide:
-    .string "Yo! CHAMP in making!\p"
-    .string "This GYM is home to WHITNEY, the\n"
-    .string "master of NORMAL-type POKéMON.\p"
-    .string "Be cautious of her cute team.\p"
-    .string "Some of the POKéMON in this gym\n"
-    .string "have the newly discovered FAIRY\l"
-    .string "type as well.\p"
-    .string "Check ROUTE 34 if you need a\n"
-    .string "FIGHTING-type or POISON-type.$"
+	.string "어-이!\n"
+	.string "미래의 챔피언!\p"
+	.string "이 체육관은 노말타입 포켓몬의\n"
+	.string "달인인 꼭두의 체육관이지!\p"
+	.string "귀여운 포켓몬들이라고\n"
+	.string "방심하면 안 된다!\p"
+	.string "이 체육관에는 새롭게 발견된\n"
+	.string "페어리타입을 함께 지닌\l"
+	.string "포켓몬도 있거든.\p"
+	.string "격투타입이나 독타입이 필요하면\n"
+	.string "34번도로에 가 보아라!$"
 
 GoldenrodCity_Gym_Text_GymGuideWin:
-    .string "You won? Great! I was busy admiring\n"
-    .string "the ladies here.$"
+	.string "이겼니? 그거 참 잘 됐구나!\n"
+	.string "나는 여자아이한테 빠져있었어.$"
 

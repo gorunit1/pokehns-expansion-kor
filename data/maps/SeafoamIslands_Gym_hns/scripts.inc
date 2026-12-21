@@ -56,52 +56,55 @@ SeafoamIslands_Gym_EventScript_GymStatuePostVictory::
 	end
 
 SeafoamIslands_Gym_Text_GymStatue::
-    .string "CINNABAR POKéMON GYM\n"
-    .string "LEADER: BLAINE\p"
-	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+	.string "홍련 포켓몬체육관\n"
+	.string "관장 강연\p"
+	.string "인정 트레이너\n"
+	.string "그린 레드$"
 
 SeafoamIslands_Gym_Text_GymStatuePlayerWon::
-    .string "CINNABAR POKéMON GYM\n"
-    .string "LEADER: BLAINE\p"
-    .string "WINNING TRAINERS:\n"
-	.string "BLUE, RED, {PLAYER}$"
+	.string "홍련 포켓몬체육관\n"
+	.string "관장 강연\p"
+	.string "인정 트레이너\n"
+	.string "그린 레드 {PLAYER}$"
 
 SeafoamIslands_Gym_Text_Blaine_GiveTM:
-	.string "Take this too!$"
+	.string "그리고 이것도 가져가라!$"
 
 SeafoamIslands_Gym_Text_Blaine_ExplainTM:
-	.string "This TM contains\n"
-	.string "the awesome OVERHEAT!\p"
-	.string "The overwhelming heat scorches your\n"
-	.string "opponents, but then drops your power.\p"
-	.string "I hope your next opponent has an\n"
-	.string "extra BURN HEAL! Waaah!$"
+	.string "이 기술머신에는 강력한 기술\n"
+	.string "오버히트가 들어 있지!\p"
+	.string "엄청난 열로 상대를 태우지만\n"
+	.string "그 뒤에는 자신의 위력이 떨어지지.\p"
+	.string "다음 상대는 화상치료제를\n"
+	.string "넉넉히 준비해야겠구나! 와하하!$"
 
 SeafoamIslands_Gym_Text_BlaineIntro:
-	.string "BLAINE: Waaah!\p"
-	.string "My GYM in CINNABAR burned down.\p"
-	.string "My fire-breathing POKéMON and I are\n"
-	.string "homeless because of the volcano.\p"
-	.string "Waaah!\p"
-	.string "But I'm back in business as a GYM\n"
-	.string "LEADER here in this cave.\p"
-	.string "If you can beat me, I'll give you\n"
-	.string "a BADGE.\p"
-	.string "Ha! You'd better have BURN HEAL!$"
+	.string "강연: 우오오-옷!\p"
+	.string "홍련에 있던 내 체육관이\n"
+	.string "화산에 타 버렸어!\p"
+	.string "하지만... 나는 지치지 않아!\n"
+	.string "자 이 동굴을 보라고.\p"
+	.string "이렇게 고쳐서\n"
+	.string "체육관 관장으로서의\l"
+	.string "임무를 다하고 있다!\p"
+	.string "나를 쓰러뜨리면\n"
+	.string "체육관 배지를 건네주마!\p"
+	.string "자 간다! 우오오-옷!$"
 
 SeafoamIslands_Gym_Text_BlaineWinLoss:
-	.string "BLAINE: Awesome. I've burned out…\p"
-	.string "You've earned VOLCANOBADGE!$"
+	.string "강연: 훌...훌륭해!\n"
+	.string "내가 졌다...!\l"
+	.string "진홍색배지를 받아라!$"
 
 SeafoamIslands_Gym_Text_ReceivedVolcanoBadge:
-	.string "{PLAYER} received VOLCANOBADGE.$"
+	.string "{PLAYER}{K_EUNNEUN} 강연에게서\n"
+	.string "진홍색배지를 받았다!$"
 
 SeafoamIslands_Gym_Text_BlaineAfterBattle:
-	.string "BLAINE: I did lose this time, but\n"
-	.string "I'm going to win the next time.\p"
-	.string "When I rebuild my CINNABAR GYM,\n"
-	.string "we'll have to have a rematch.$"
+	.string "강연: 이번에는 내가 졌지만\n"
+	.string "홍련체육관을 다시 만들어서\l"
+	.string "다음번이야말로 이긴다!\p"
+	.string "언젠가 다시 싸우자!$"
 
 SeafoamIslands_Gym_Text_BlaineFightDone:
 	.string "BLAINE: My fire POKéMON will be\n"
@@ -123,15 +126,15 @@ SeafoamIslands_Gym_Text_BlaineRematchDefeat:
 	.string "defenses.$"
 
 SeafoamIslands_Gym_Text_GymGuideWin:
-	.string "Yo!\p"
-	.string "… Huh? It's over already?\p"
-	.string "Sorry, sorry!\p"
-	.string "CINNABAR GYM was gone, so I didn't\n"
-	.string "know where to find you.\p"
-	.string "But, hey, you're plenty strong even\n"
-	.string "without my advice. I knew you'd win!$"
+	.string "어이!\p"
+	.string "…어라? 벌써 끝났어?\n"
+	.string "미안 미안!\p"
+	.string "홍련체육관이 없어져서\n"
+	.string "널 어디서 찾아야 할지 몰랐어.\p"
+	.string "뭐 내 조언이 없어도 충분히 강하구나.\n"
+	.string "네가 이길 줄 알았다고!$"
 
 SeafoamIslands_Gym_Text_GymGuideWin2:
-	.string "A POKéMON GYM can be anywhere as\n"
-	.string "long as the GYM LEADER is there.\p"
-	.string "There's no need for a building.$"
+	.string "체육관 관장이 있다면\n"
+	.string "그곳이 포켓몬체육관.\l"
+	.string "건물 같은 것은 관계없단다.$"

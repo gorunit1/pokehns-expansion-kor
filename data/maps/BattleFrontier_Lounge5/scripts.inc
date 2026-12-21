@@ -52,58 +52,58 @@ BattleFrontier_Lounge5_Text_NatureGirlNoneShown::
 	.string "Cheapie!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighAttackLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to battle!\n"
-	.string "It will battle even if it has a lot\l"
-	.string "of ouchies!$"
+	.string "흠흠...\p"
+	.string "이 애 싸우는 게 좋대!\n"
+	.string "엄청 아파도\l"
+	.string "싸울 거래!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighDefenseLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to battle!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will worry about itself!$"
+	.string "흠흠...\p"
+	.string "이 애 싸우는 게 좋대!\n"
+	.string "하지만 꽤 다치면\l"
+	.string "자기를 지킬 거래!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighSupportLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to battle!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will turn sneaky!$"
+	.string "흠흠...\p"
+	.string "이 애 싸우는 게 좋대!\n"
+	.string "하지만 꽤 다치면\l"
+	.string "치사하게 할 거래!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighAttackLow::
-	.string "Hmhm…\p"
-	.string "This one says it looks after itself!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will hit back!$"
+	.string "흠흠...\p"
+	.string "이 애 자기를 지킬 거래!\n"
+	.string "하지만 꽤 다치면\l"
+	.string "되갚아 줄 거래!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighDefenseLow::
-	.string "Hmhm…\p"
-	.string "This one says it looks after itself!\n"
-	.string "It says it worries about itself whether\l"
-	.string "or not it has a lot of ouchies!$"
+	.string "흠흠...\p"
+	.string "이 애 자기를 지킬 거래!\n"
+	.string "엄청 아파도\l"
+	.string "자기를 지킬 거래!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighSupportLow::
-	.string "Hmhm…\p"
-	.string "This one says it looks after itself!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will turn sneaky!$"
+	.string "흠흠...\p"
+	.string "이 애 자기를 지킬 거래!\n"
+	.string "하지만 꽤 다치면\l"
+	.string "치사하게 할 거래!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighAttackLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to be sneaky!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will hit back!$"
+	.string "흠흠...\p"
+	.string "이 애 치사한 게 좋대!\n"
+	.string "하지만 꽤 다치면\l"
+	.string "되갚아 줄 거래!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighDefenseLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to be sneaky!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will worry about itself!$"
+	.string "흠흠...\p"
+	.string "이 애 치사한 게 좋대!\n"
+	.string "하지만 꽤 다치면\l"
+	.string "자기를 지킬 거래!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighSupportLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to be sneaky!\n"
-	.string "It says it likes to be sneaky even\l"
-	.string "if it has a lot of ouchies!$"
+	.string "흠흠...\p"
+	.string "이 애 치사한 게 좋대!\n"
+	.string "엄청 아파도\l"
+	.string "치사하게 할 거래!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlEgg::
 	.string "That's silly! An EGG is asleep!\n"

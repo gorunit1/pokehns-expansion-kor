@@ -18,17 +18,18 @@ AzaleaTown_Mart_EventScriptBugCatcher::
 	end
 
 AzaleaMart_Text_CooltrainerM:
-	.string "Are you able to buy a GREAT BALL?\n"
-	.string "All I can buy are POKé BALLS.\p"
-	.string "I heard that more items become\n"
-	.string "available to buy when you earn\l"
-	.string "GYM BADGES!\p"
-	.string "I wish KURT would make me some\n"
-	.string "of his custom BALLS.$"
+	.string "너는 수퍼볼을 살 수 있니?\n"
+	.string "난 몬스터볼밖에 못 사거든.\p"
+	.string "체육관 배지를 모으면\n"
+	.string "살 수 있는 도구의 종류가\l"
+	.string "늘어난다고 들었어!\p"
+	.string "강집 할아버지가 특제 볼을\n"
+	.string "만들어주면 좋을 텐데.$"
 
 AzaleaMart_Text_BugCatcher:
-	.string "A GREAT BALL is better for catch-\n"
-	.string "ing POKéMON than a POKé BALL.\p"
-	.string "But KURT's might be better some-\n"
-	.string "times.$"
+	.string "수퍼볼을 사용하면\n"
+	.string "몬스터볼 보다도\l"
+	.string "포켓몬을 잡기 쉬워져\p"
+	.string "하지만 경우에 따라서는\n"
+	.string "강집 할아버지의 볼이 제일이지.$"
 

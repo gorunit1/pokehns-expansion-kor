@@ -60,29 +60,30 @@ Alola_Akala_BattleRaichu_3:
 
 
 Alola_AkalaForest_TrainerBattleBugCatcher1_Text_0:
-	.string "Look at all the cool bugs here on the \nISLES!$"
+	.string "이 제도의 멋진 벌레포켓몬들을\n"
+	.string "좀 보라고!$"
 
 Alola_AkalaForest_TrainerBattleBugCatcher1_Text_1:
-	.string "Ouch, that stung!$"
+	.string "아프잖아, 잉...$"
 
 Alola_AkalaForest_TrainerBattleBugCatcher1_Text_2:
-	.string "The ISLES are far away from other land,\n"
-	.string "so Bug-type POKéMON here must have\l"
-	.string "adapted to the environment.$"
+	.string "이 제도는 다른 땅과 멀리 떨어져 있어.\p"
+	.string "그래서 벌레포켓몬들이\n"
+	.string "이곳 환경에 적응한 거겠지.$"
 
 Alola_AkalaForest_TrainerBattleBugCatcher2_Text_0:
-	.string "Look at what I caught!$"
+	.string "내가 뭘 잡았는지 봐!$"
 
 Alola_AkalaForest_TrainerBattleBugCatcher2_Text_1:
-	.string "Awh, that bites!$"
+	.string "아야 따끔하네!$"
 
 Alola_AkalaForest_TrainerBattleBugCatcher2_Text_2:
-	.string "The climate is a bit different on the\n"
-	.string "ALOLA ISLES…\p"
-	.string "I'm sure that's why there are some\n"
-	.string "unique Bug-type POKéMON here.$"
+	.string "알로라제도는 기후가\n"
+	.string "조금 다르잖아...\p"
+	.string "그래서 이곳에는 특이한\n"
+	.string "벌레포켓몬들이 있는 걸 거야.$"
 
 
 Alola_Akala_BattleRaichu_Text_0:
-	.string "Gaaah!$"
+	.string "라이츄: 라이츄!$"
 

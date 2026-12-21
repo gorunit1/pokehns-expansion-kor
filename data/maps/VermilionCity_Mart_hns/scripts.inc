@@ -10,10 +10,9 @@ VermilionCity_Mart_EventScript_Woman::
 	end
 
 VermilionMart_Text_SuperNerd:
-	.string "TEAM ROCKET is no longer in\n"
-	.string "KANTO.\p"
-	.string "That alone makes me happy.$"
+	.string "관동에는 로켓단이 없어\n"
+	.string "단지 그것만으로도 기뻐진단다!$"
 
 VermilionMart_Text_Beauty:
-	.string "I'm thinking about going shopping\n"
-	.string "in SAFFRON.$"
+	.string "노랑시티의 상점까지\n"
+	.string "쇼핑하러 가려고 생각하고 있어.$"

@@ -27,33 +27,33 @@ NewSinjoh_Cafe_Pokemart_Resturant:
 	end
 
 NewSinjoh_Cafe_Text_ResturantGreeting:
-	.string "H-hello! Welcome to our Cafe!\n"
-	.string "How can I help you today?$"
+	.string "아 안녕하세요!\n"
+	.string "저희 카페에 어서 오세요!\p"
+	.string "무엇을 도와드릴까요?$"
 
 NewSinjoh_Cafe_Text_ResturantEnd:
-	.string "Please come again!$"
+	.string "그럼 또 방문해 주십시오.$"
 
 NewSinjoh_Cafe_EventScript_BaldingMan::
 	msgbox NewSinjoh_Cafe_Text_BaldingMan, MSGBOX_NPC
 	end
 
 NewSinjoh_Cafe_Text_BaldingMan:
-	.string "A local family has run this\n"
-	.string "cafe for as long as anyone\l"
-	.string "can remember.\p"
-	.string "Their youngest girl over there\n"
-	.string "isn't used to serving so many\l"
-	.string "strangers.$"
+	.string "이 카페는 아주 오래전부터\n"
+	.string "마을의 한 가족이 운영해 왔지.\p"
+	.string "저기 있는 막내딸은\n"
+	.string "낯선 손님을 이렇게 많이\l"
+	.string "상대하는 데 익숙하지 않아.$"
 
 NewSinjoh_Cafe_EventScript_ScientistF::
 	msgbox NewSinjoh_Cafe_Text_ScientistF, MSGBOX_NPC
 	end
 
 NewSinjoh_Cafe_Text_ScientistF:
-	.string "This drink is so goo--ood!\n"
+	.string "이 음료 정~말 맛있다!\n"
 	.string ".......\p"
 	.string ".......\p"
-	.string "Hahaha\p"
+	.string "하하하\p"
 	.string ".......$"
 
 NewSinjoh_Cafe_EventScript_ScientistM::
@@ -65,22 +65,22 @@ NewSinjoh_Cafe_EventScript_ScientistM::
 	end
 
 NewSinjoh_Cafe_Text_ScientistM:
-	.string "Please forgive my colleague...\p"
-	.string "The drinks here are stronger than\n"
-	.string "what we're used to in HOENN.\p"
-	.string "I tried to warn her, but she said\n"
-	.string "she needed to unwind.\p"
-	.string "This research expedition has been\n"
-	.string "hard on us all.$"
+	.string "제 동료가 실례를 했습니다...\p"
+	.string "이곳 음료는 호연에서\n"
+	.string "마시던 것보다 독하네요.\p"
+	.string "미리 말해줬는데도\n"
+	.string "긴장을 좀 풀어야겠다고 해서요.\p"
+	.string "이번 연구 탐사가\n"
+	.string "모두에게 힘든 일이었거든요.$"
 
 NewSinjoh_Cafe_EventScript_Gentleman::
 	msgbox NewSinjoh_Cafe_Text_Gentleman, MSGBOX_NPC
 	end
 
 NewSinjoh_Cafe_Text_Gentleman:
-	.string "What are you staring at, kid?\p"
-	.string "Nothin' wrong with a man and his\n"
-	.string "POKéMON eating at the same table.$"
+	.string "뭘 그렇게 쳐다보니 꼬마야?\p"
+	.string "사람과 포켓몬이 한 식탁에서\n"
+	.string "밥을 먹는 게 이상한 건 아니잖아.$"
 
 NewSinjoh_EventScript_Scyther::
 	lock
@@ -93,4 +93,4 @@ NewSinjoh_EventScript_Scyther::
 	end
 
 NewSinjoh_Text_Scyther:
-	.string "Scyyy!$"
+	.string "스라아!$"

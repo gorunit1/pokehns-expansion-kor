@@ -304,28 +304,27 @@ FallarborTown_BattleTentLobby_hns_EventScript_ExitRules::
 	end
 
 FallarborTown_BattleTentLobby_hns_Text_MakeThinkImJustKid:
-	.string "Fufufufufu.\p"
-	.string "I'm going to make everyone think\n"
-	.string "I'm just a kid and let them play down.\p"
-	.string "Then, I'll shock them and grab\n"
-	.string "the title!$"
+	.string "후후후후후.\p"
+	.string "모두가 날 어린애라고 생각하고\n"
+	.string "방심하게 만드는 거야.\p"
+	.string "그다음 깜짝 놀라게 해서\n"
+	.string "우승을 차지해야지!$"
 
 FallarborTown_BattleTentLobby_hns_Text_FallarborTentMyFavorite:
-	.string "You know how BATTLE TENTS offer\n"
-	.string "different events?\p"
-	.string "My favorite is definitely the red\n"
-	.string "colored TENT.\p"
-	.string "I think it's fantastic how TRAINERS\n"
-	.string "try to win with all their faith in\l"
-	.string "their POKéMON.$"
+	.string "배틀텐트마다 서로 다른 경기를\n"
+	.string "한다는 건 알고 있지?\p"
+	.string "나는 역시 빨간색 텐트가\n"
+	.string "제일 좋아.\p"
+	.string "포켓몬을 끝까지 믿고 승리를 향해\n"
+	.string "노력하는 트레이너들이 멋지거든.$"
 
 FallarborTown_BattleTentLobby_hns_Text_CameToCampOut:
-	.string "I heard something about some tent,\n"
-	.string "so I came to camp out.\p"
-	.string "I didn't know that tents these days\n"
-	.string "are so luxurious!\p"
-	.string "Since I'm here, I may as well try\n"
-	.string "my hand at battling!$"
+	.string "텐트가 있다는 이야기를 듣고\n"
+	.string "야영을 하러 왔어.\p"
+	.string "요즘 텐트가 이렇게\n"
+	.string "호화로운 줄은 몰랐네!\p"
+	.string "이왕 온 김에\n"
+	.string "배틀에도 도전해 볼까!$"
 
 FallarborTown_BattleTentLobby_hns_Text_ScottLookingForSomeone:
 	.string "SCOTT: Hi, {PLAYER}{KUN}!\n"

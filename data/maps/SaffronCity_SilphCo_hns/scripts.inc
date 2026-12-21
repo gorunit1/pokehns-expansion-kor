@@ -30,7 +30,7 @@ SaffronCity_SilphCo_EventScript_Refused::
 	end
 
 SaffronCity_SilphCo_Text_Refused:
-	.string "Oh...$"
+	.string "아...$"
 
 SaffronCity_SilphCo_EventScript_TreeckoChosen::
 	closemessage
@@ -92,29 +92,35 @@ SaffronCity_SilphCo_Movement_StevenLeave:
 
 
 SaffronCity_SilphCo_Text_Steven1:
-	.string "Hello...\n"
-	.string "You're breaking up...\l"
-	.string "I think it depends on my dad.\l"
-	.string "I see...\n"
-	.string "I'll be on my way. See you soon.$"
+	.string "여보세요...\n"
+	.string "앗 아니 잠깐\l"
+	.string "전화가 잘 안 들려서...\p"
+	.string "나머지는 아버지의\n"
+	.string "마음에 달렸다고 생각해.\p"
+	.string "응 알았어\n"
+	.string "이제 돌아갈게 안녕$"
 SaffronCity_SilphCo_Text_Steven2:
-	.string "STEVEN: You are... I remember your\n"
-	.string "eyes.\p"
-	.string "When I see a trainer whose eyes\n"
-	.string "twinkle, I always remember.\p"
-	.string "You have a POKéDEX! So you are\n"
-	.string "also in search of POKéMON!\l"
-	.string "Let me see...\p"
-	.string "I think I can help you with that.\p"
-	.string "Let's say that you have stones in\n"
-	.string "front of you. Which color would\l"
-	.string " you pick?$"
+	.string "성호: 너는...\n"
+	.string "그 눈빛을 기억하고 있어.\p"
+	.string "눈을 반짝이는 트레이너는\n"
+	.string "한번 보면 잊지 않거든.\p"
+	.string "앗 그건 포켓몬 도감!\n"
+	.string "그렇구나 너도 포켓몬을\l"
+	.string "찾고 있구나.\p"
+	.string "그렇구나...\n"
+	.string "그럼 나도 조금 도와줄게.\p"
+	.string "너는 눈앞에\n"
+	.string "예쁜 돌이 있다면\l"
+	.string "무슨 색을 고를래?$"
 SaffronCity_SilphCo_Text_Steven3:
-	.string "You chose correctly! I'll give you\n"
-	.string "{STR_VAR_1}!$"
+	.string "성호: 후후 좋은 선택이야!\n"
+	.string "그럼 너한테\l"
+	.string "{STR_VAR_1}{K_EULREUL} 줄게.$"
 SaffronCity_SilphCo_Text_Steven4:
-	.string "Take good care of it. Your caring\n"
-	.string "for it will make me very happy.$"
+	.string "성호: 소중하게 키워줘\n"
+	.string "네가 잘\l"
+	.string "키워준다면\l"
+	.string "난 매우 기쁠 거야$"
 
 SaffronCity_SilphCo_EventScript_Receptionist::
 	msgbox SilphCo_Text_Receptionist, MSGBOX_NPC
@@ -137,24 +143,26 @@ SaffronCity_SilphCo_EventScript_Sign2::
 	end
 
 SilphCo_Text_Sign1:
-	.string "SILPH CO.\n"
-	.string "1F RECEPTION.$"
+	.string "실프주식회사\n"
+	.string "1층 접수처$"
 
 SilphCo_Text_Sign2:
-	.string "SILPH CO.\n"
-	.string "ELEVATOR OUT OF SERVICE$"
+	.string "실프주식회사\n"
+	.string "엘리베이터 운행 중지$"
 
 SilphCo_Text_Receptionist:
-	.string "Welcome. This is SILPH CO.'s HEAD\n"
-	.string "OFFICE BUILDING.$"
+	.string "어서 오세요!\n"
+	.string "실프주식회사\l"
+	.string "본사 빌딩입니다!$"
 
 SilphCo_Text_Officer:
-	.string "Only employees are permitted to\n"
-	.string "go upstairs.\p"
-	.string "But since you came such a long\n"
-	.string "way,\p"
-	.string "have this neat little souvenir.$"
+	.string "2층 이상의 층은\n"
+	.string "사원만 들어갈 수 있단다.\p"
+	.string "하지만 멀리서부터\n"
+	.string "일부러 와준 너에게는\l"
+	.string "이것을 주마!$"
 
 SilphCo_Text_Officer_GotUpGrade:
-	.string "It's SILPH CO.'s latest product.\p"
-	.string "It's not for sale anywhere yet.$"
+	.string "실프주식회사의\n"
+	.string "신제품이란다!\l"
+	.string "아직 아무 데서도 안 팔아!$"

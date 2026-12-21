@@ -30,10 +30,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 4,
         .weight = 90,
         .description = COMPOUND_STRING(
-            "The quills on its head are usually soft.\n"
-            "When it flexes them, the points become\n"
-            "so hard and sharp that they can pierce\n"
-            "rock without any effort."),
+            "머리의 가시는 평소에는 부드럽지만 힘을 주면 뾰족하고\n"
+            "날카로워지며 바위를 뚫어 버릴 정도로 단단해진다."
+            ""
+            ""),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -101,10 +101,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 7,
         .weight = 290,
         .description = COMPOUND_STRING(
-            "They strengthen the sturdy shell covering\n"
-            "their bodies by running into one another.\n"
-            "They are very kind and won't start fights,\n"
-            "but will counterattack with sharp quills."),
+            "동료끼리 몸을 서로 부딪쳐 하반신을 단련한다.\n"
+            "자신이 먼저 싸움을 걸지 않는 온순한 성격이다."
+            ""
+            ""),
         .pokemonScale = 365,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -171,10 +171,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 16,
         .weight = 900,
         .description = COMPOUND_STRING(
-            "It shields its allies from danger with\n"
-            "its own body. When it takes a defensive\n"
-            "posture with its fists guarding its face,\n"
-            "it can withstand a bomb blast."),
+            "얼굴 앞에 주먹을 맞대어 방어 포즈를\n"
+            "취하면 폭탄의 직격도 견뎌낸다."
+            ""
+            ""),
         .pokemonScale = 259,
         .pokemonOffset = 1,
         .trainerScale = 296,
@@ -245,9 +245,9 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 16,
         .weight = 900,
         .description = COMPOUND_STRING(
-            "It has fortified armor and a\n"
-            "will to defend at all costs.\n"
-            "Both are absurdly strong."),
+            "반드시 지키겠다는 의지와 강화된\n"
+            "장갑 모두 어마어마하게 견고하다."
+            ""),
         .frontPic = gMonFrontPic_ChesnaughtMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -301,10 +301,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 4,
         .weight = 94,
         .description = COMPOUND_STRING(
-            "As it walks, it munches on a twig to fill\n"
-            "itself with energy in place of a snack.\n"
-            "It intimidates opponents by puffing hot\n"
-            "air out of its roomy ears."),
+            "작은 나뭇가지를 들고 다니며 간식 대신 아작아작\n"
+            "먹는다. 귀에서 열기를 뿜어내어 상대를 위협한다."
+            ""
+            ""),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -374,10 +374,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 10,
         .weight = 145,
         .description = COMPOUND_STRING(
-            "Braixen has a twig stuck in its tail.\n"
-            "When the twig is plucked from its tail,\n"
-            "friction sets the twig alight. The flame\n"
-            "is used to send signals to its allies."),
+            "나뭇가지를 꼬리에서 뽑을 때 마찰로 불이 붙는다.\n"
+            "나뭇가지의 불꽃을 흔들어 동료에게 신호를 보낸다."
+            ""
+            ""),
         .pokemonScale = 305,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -442,10 +442,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 15,
         .weight = 390,
         .description = COMPOUND_STRING(
-            "It gazes into the flame at the tip of its\n"
-            "branch to achieve a focused state, which\n"
-            "allows it to see into the future. It uses\n"
-            "psychic power to incinerate its foes."),
+            "지팡이 끝의 타오르는 불꽃을 바라보며 정신을\n"
+            "통일하면 미래에 일어날 일을 내다볼 수 있다."
+            ""
+            ""),
         .pokemonScale = 268,
         .pokemonOffset = 2,
         .trainerScale = 271,
@@ -520,10 +520,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 15,
         .weight = 390,
         .description = COMPOUND_STRING(
-            "It wields flaming branches to\n"
-            "dazzle its opponents before\n"
-            "incinerating them with a\n"
-            "huge fireball."),
+            "불이 붙은 가지를 조종해 상대를 현혹시킨\n"
+            "다음 커다란 불덩이를 날려 불태워 버린다."
+            ""
+            ""),
         .frontPic = gMonFrontPic_DelphoxMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -578,10 +578,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 3,
         .weight = 70,
         .description = COMPOUND_STRING(
-            "It protects its skin by covering its body\n"
-            "in bubbles it secretes from its chest and\n"
-            "back. Beneath its happy-go-lucky air, it\n"
-            "keeps a watchful eye on its surroundings."),
+            "섬세한 거품으로 몸을 감싸 피부를 보호한다.\n"
+            "태평한 척하면서 빈틈없이 주위를 살핀다."
+            ""
+            ""),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -651,10 +651,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 6,
         .weight = 109,
         .description = COMPOUND_STRING(
-            "It can throw bubble-covered pebbles with\n"
-            "precise control, hitting empty cans up to\n"
-            "a hundred feet away. Frogadier's swiftness\n"
-            "is unparalleled."),
+            "거품으로 싸인 돌멩이를 던지는 기술을 쓴다. 30m\n"
+            "앞에 있는 빈 캔을 맞힐 정도로 컨트롤이 좋다."
+            ""
+            ""),
         .pokemonScale = 422,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -920,10 +920,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 15,
         .weight = 400,
         .description = COMPOUND_STRING(
-            "This Pokémon spins a giant\n"
-            "shuriken at high speed to make it\n"
-            "float, then clings to it upside\n"
-            "down to catch opponents unawares."),
+            "고속 회전에 의해 떠 있는 거대 수리검에\n"
+            "거꾸로 달라붙어서 상대의 허를 찌른다."
+            ""
+            ""),
         .frontPic = gMonFrontPic_GreninjaMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -978,10 +978,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 4,
         .weight = 50,
         .description = COMPOUND_STRING(
-            "It has ears like shovels. Digging holes\n"
-            "strengthens its ears so much that they\n"
-            "can sever thick roots effortlessly.\n"
-            "Bunnelby dig the whole night through."),
+            "삽과 같은 귀를 가졌다. 구멍을 파는 데 단련된\n"
+            "귀는 두꺼운 뿌리를 자를 정도의 위력이다."
+            ""
+            ""),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -1046,10 +1046,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 10,
         .weight = 424,
         .description = COMPOUND_STRING(
-            "With its powerful ears it reduces dense\n"
-            "bedrock to rubble. It can be a big help\n"
-            "at construction sites. When it's finished\n"
-            "digging, it lounges about lazily."),
+            "굴착기에 버금가는 파워의 귀로 단단한 암반도\n"
+            "산산조각 낸다. 구멍을 다 파면 빈둥빈둥 지낸다."
+            ""
+            ""),
         .pokemonScale = 305,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -1114,10 +1114,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 3,
         .weight = 17,
         .description = COMPOUND_STRING(
-            "This amiable Pokémon is easy to train.\n"
-            "But when battle is joined, it shows its\n"
-            "ferocious side. It's merciless to\n"
-            "intruders that enter its territory."),
+            "사람을 잘 따라서 다루기 쉬운 포켓몬이지만\n"
+            "한번 싸움이 붙으면 매우 거칠어진다."
+            ""
+            ""),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -1187,10 +1187,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 7,
         .weight = 160,
         .description = COMPOUND_STRING(
-            "From its beak, it expels embers that set\n"
-            "the tall grass on fire. Then it pounces on\n"
-            "any bewildered Pokémon that pop out of\n"
-            "the grass."),
+            "부리에서 불꽃을 뿜어 풀숲을 태우고\n"
+            "놀라서 뛰쳐나온 사냥감을 잡는다."
+            ""
+            ""),
         .pokemonScale = 365,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -1261,10 +1261,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 12,
         .weight = 245,
         .description = COMPOUND_STRING(
-            "In the fever of an exciting battle, it\n"
-            "showers embers from the gaps between its\n"
-            "feathers and takes to the air. It finishes\n"
-            "its prey off with a colossal kick."),
+            "격렬한 싸움으로 흥분하게 되면 온몸의\n"
+            "깃털 사이에서 불꽃을 뿜어내며 비행한다."
+            ""
+            ""),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -1537,10 +1537,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(IcySnow, BODY_COLOR_WHITE, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from frigid lands.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아\n"
+            "모양이 달라진다. 혹한의 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_RANDOM_FORM,
     },
 
@@ -1548,10 +1548,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Polar, BODY_COLOR_BLUE, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from snowy lands.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 눈이 많이 내리는 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1559,10 +1559,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Tundra, BODY_COLOR_BLUE, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from lands of severe cold.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 매섭도록 추운 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1570,10 +1570,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Continental, BODY_COLOR_YELLOW, 2),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from lands of vast space.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아\n"
+            "모양이 달라진다. 드넓은 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1581,10 +1581,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Garden, BODY_COLOR_GREEN, 1),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from verdant lands.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 녹음이 짙은 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1592,10 +1592,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Elegant, BODY_COLOR_PURPLE, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in. This\n"
-            "form is from lands with distinct seasons.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 계절이 다양한 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1603,10 +1603,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Meadow, BODY_COLOR_PINK, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in. This\n"
-            "form is from lands where flowers bloom.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아\n"
+            "모양이 달라진다. 꽃 피는 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1614,10 +1614,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Modern, BODY_COLOR_RED, 2),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from sun-drenched lands.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 햇살이 강한 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1625,10 +1625,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Marine, BODY_COLOR_BLUE, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in. This\n"
-            "form is from lands with ocean breezes.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 바닷바람이 부는 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1636,10 +1636,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Archipelago, BODY_COLOR_BROWN, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from places with many islands.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 여러 섬들로 이루어진 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1647,10 +1647,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(HighPlains, BODY_COLOR_BROWN, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from lands with little rain.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 비가 적게 내리는 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1658,10 +1658,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Sandstorm, BODY_COLOR_BROWN, 1),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from parched lands.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 바싹 마른 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1669,10 +1669,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(River, BODY_COLOR_BROWN, 2),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in. This\n"
-            "form is from lands where large rivers flow.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 큰 강이 흐르는 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1680,10 +1680,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Monsoon, BODY_COLOR_GRAY, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in. This\n"
-            "form is from lands with intense rainfall.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 세찬 비가 내리는 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1691,10 +1691,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Savanna, BODY_COLOR_GREEN, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in. This\n"
-            "form is from lands with a tropical climate.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 열대 기후의 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1702,10 +1702,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Sun, BODY_COLOR_RED, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from lands bathed in light.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 빛이 넘치는 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1713,10 +1713,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Ocean, BODY_COLOR_RED, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in. This\n"
-            "form is from lands of perpetual summer.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 언제나 여름인 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1724,10 +1724,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Jungle, BODY_COLOR_GREEN, 0),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in. This\n"
-            "form is from lands of tropical rainforests.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아 모양이\n"
+            "달라진다. 열대 우림의 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1735,10 +1735,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(Fancy, BODY_COLOR_PINK, 1),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from a mysterious land.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아\n"
+            "모양이 달라진다. 신비한 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -1746,10 +1746,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         VIVILLON_MISC_INFO(PokeBall, BODY_COLOR_RED, 2),
         .description = COMPOUND_STRING(
-            "Its pattern depends on the climate and\n"
-            "topography of the land it was born in.\n"
-            "This form is from a special land.\n"
-            "It scatters toxic color scales in battle."),
+            "태어난 땅의 기후나 풍토에 영향을 받아\n"
+            "모양이 달라진다. 특별한 땅에서의 모습이다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 #endif //P_FAMILY_SCATTERBUG
@@ -1781,10 +1781,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 6,
         .weight = 135,
         .description = COMPOUND_STRING(
-            "They set off on their own from their pride\n"
-            "and live by themselves to become stronger.\n"
-            "These hot-blooded Pokémon are quick\n"
-            "to start a fight."),
+            "강해지기 위해 무리를 벗어나 홀로 생활하게\n"
+            "된다. 혈기 왕성하여 쉽게 싸우려 든다."
+            ""
+            ""),
         .pokemonScale = 422,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -1850,10 +1850,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 15,
         .weight = 815,
         .description = COMPOUND_STRING(
-            "The male with the largest mane of fire\n"
-            "is the leader of the pride. The females\n"
-            "protect the pride's cubs. They viciously\n"
-            "threaten any challenger."),
+            "무리 중에서 가장 커다란 불꽃 갈기를\n"
+            "지닌 수컷이 리더로서 동료들을 이끈다."
+            ""
+            ""),
         .pokemonScale = 268,
         .pokemonOffset = 2,
         .trainerScale = 271,
@@ -1938,10 +1938,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 15,
         .weight = 933,
         .description = COMPOUND_STRING(
-            "This Pokémon spews flames hotter\n"
-            "than 18,000 degrees Fahrenheit.\n"
-            "It swings around its grand, blazing\n"
-            "mane as it protects its allies."),
+            "1만 도가 넘는 불꽃을 뿜어낸다. 크게 타오르는\n"
+            "갈기를 마구 흩뜨려서 동료를 보호한다."
+            ""
+            ""),
         .frontPic = gMonFrontPic_PyroarMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -2033,10 +2033,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLABEBE_MISC_INFO(Red, RED, 1),
         .description = COMPOUND_STRING(
-            "This Flabébé rides a red flower.\n"
-            "Immediately after birth, this Pokémon\n"
-            "begins flying around in search of a\n"
-            "flower it likes."),
+            "빨간 꽃을 탄 플라베베. 태어나면 곧바로\n"
+            "마음에 드는 꽃을 찾으러 날아다닌다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_RANDOM_FORM,
     },
 
@@ -2044,10 +2044,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLABEBE_MISC_INFO(Yellow, YELLOW, 1),
         .description = COMPOUND_STRING(
-            "It unleashes a variety of moves by\n"
-            "drawing forth the power hidden\n"
-            "within flowers. This Pokémon is\n"
-            "particularly fond of yellow flowers."),
+            "꽃의 힘을 끌어내서 다양한 기술을\n"
+            "사용한다. 특히 노란 꽃을 좋아한다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2055,10 +2055,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLABEBE_MISC_INFO(Orange, ORANGE, 0),
         .description = COMPOUND_STRING(
-            "It receives strength from flowers\n"
-            "and gives them some of its energy in\n"
-            "return. This Pokémon likes orange\n"
-            "flowers best of all."),
+            "꽃에서 힘을 얻는 대신 꽃에 에너지를\n"
+            "나눠 준다. 오렌지색 꽃을 좋아한다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2066,10 +2066,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLABEBE_MISC_INFO(Blue, BLUE, 0),
         .description = COMPOUND_STRING(
-            "This Pokémon likes blue flowers\n"
-            "best of all. It floats upward using the\n"
-            "power emanating from its flower\n"
-            "and bobs along lightly through the air."),
+            "파란 꽃을 좋아한다. 꽃에서 발산하는\n"
+            "파워로 떠올라 둥실둥실 떠다닌다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2077,10 +2077,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLABEBE_MISC_INFO(White, WHITE, 1),
         .description = COMPOUND_STRING(
-            "When evening falls, it searches out\n"
-            "a place blooming with flowers of\n"
-            "the same white color as itself, and\n"
-            "then it goes to sleep."),
+            "해 질 녘이 되면 자신의 것과 같은 하얀\n"
+            "꽃이 핀 땅을 찾은 다음 그곳에서 잔다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2150,10 +2150,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLOETTE_NORMAL_INFO(Red, RED, 1),
         .description = COMPOUND_STRING(
-            "This Pokémon uses red wavelengths\n"
-            "of light to pour its own energy\n"
-            "into flowers and draw forth their\n"
-            "latent potential."),
+            "자신의 에너지를 빨간 파장에 실어 꽃에\n"
+            "보내는 것으로 잠재 능력을 끌어올린다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_SPECIAL_FORM,
     },
 
@@ -2161,10 +2161,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLOETTE_NORMAL_INFO(Yellow, YELLOW, 1),
         .description = COMPOUND_STRING(
-            "This Pokémon can draw forth the\n"
-            "power hidden within yellow flowers.\n"
-            "This power then becomes the moves\n"
-            "Floette uses to protect itself."),
+            "노란 꽃의 힘을 끌어내는 능력을 가졌다.\n"
+            "그 힘은 플라엣테를 지키는 기술이 된다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2172,10 +2172,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLOETTE_NORMAL_INFO(Orange, ORANGE, 0),
         .description = COMPOUND_STRING(
-            "This Pokémon can draw forth the\n"
-            "most power when in sync with orange\n"
-            "flowers, compared to flowers of other\n"
-            "colors."),
+            "다른 색보다 오렌지색 꽃과 파장을 맞추었을\n"
+            "때 가장 많은 힘을 끌어낼 수 있다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2183,10 +2183,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLOETTE_NORMAL_INFO(Blue, BLUE, 0),
         .description = COMPOUND_STRING(
-            "Whenever this Pokémon finds\n"
-            "flowering plants that are withering, it\n"
-            "will bring them back to its territory\n"
-            "and care for them."),
+            "시들어 가는 화초를 발견하면 자신의\n"
+            "영역으로 가져와 돌보며 기운이 나게 한다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2194,10 +2194,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLOETTE_NORMAL_INFO(White, WHITE, 1),
         .description = COMPOUND_STRING(
-            "If it finds someone messing up a\n"
-            "flower bed, it will attack them\n"
-            "without mercy. This Floette takes\n"
-            "particularly good care of white flowers."),
+            "화단을 어지럽히는 자를 발견하면 자비 없이\n"
+            "공격한다. 하얀 꽃을 특히 소중히 여긴다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2214,10 +2214,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .cryId = CRY_FLOETTE_ETERNAL,
         .description = COMPOUND_STRING(
-            "The flower it's holding can no\n"
-            "longer be found blooming anywhere. It's\n"
-            "also thought to contain terrifying\n"
-            "power."),
+            "태곳적에 멸종한 식물을 들고 있는\n"
+            "희귀한 플라엣테. 강한 힘을 숨기고 있다."
+            ""
+            ""),
         .frontPic = gMonFrontPic_FloetteEternal,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 3,
@@ -2292,10 +2292,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLORGES_MISC_INFO(Red, 0),
         .description = COMPOUND_STRING(
-            "This Pokémon creates an impressive\n"
-            "flower garden in its territory. It\n"
-            "draws forth the power of the red\n"
-            "flowers around its neck."),
+            "자신의 영역에 멋진 화원을 만든다. 목을\n"
+            "감싸고 있는 빨간 꽃의 파워를 끌어낸다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_RANDOM_FORM,
     },
 
@@ -2303,10 +2303,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLORGES_MISC_INFO(Yellow, 1),
         .description = COMPOUND_STRING(
-            "This Pokémon battles by drawing\n"
-            "forth the power of yellow flowers. It\n"
-            "ruthlessly punishes anyone who\n"
-            "tramples on flowering plants."),
+            "노란 꽃의 파워를 끌어내서 싸운다. 화초를\n"
+            "어지럽히는 자는 자비 없이 공격한다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2314,10 +2314,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLORGES_MISC_INFO(Orange, 0),
         .description = COMPOUND_STRING(
-            "In times long past, castle\n"
-            "governors would lovingly raise Florges to\n"
-            "care for their castles' exquisite\n"
-            "gardens."),
+            "옛날 성주들은 성의 화려한 정원을\n"
+            "유지하기 위해 플라제스를 소중히 키웠다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2325,9 +2325,9 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLORGES_MISC_INFO(Blue, 0),
         .description = COMPOUND_STRING(
-            "Blue pigments were tremendously\n"
-            "expensive in the past, so paintings\n"
-            "of blue Florges are highly valuable."),
+            "옛날에는 파란색 안료가 매우 비쌌기 때문에\n"
+            "파란 개체를 그린 그림은 가치가 높다."
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2335,10 +2335,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
     {
         FLORGES_MISC_INFO(White, 0),
         .description = COMPOUND_STRING(
-            "A flower garden made by a white-\n"
-            "flowered Florges will be beautifully\n"
-            "decorated with flowering plants of\n"
-            "many different colors."),
+            "하얀 꽃의 플라제스가 만든 화원은\n"
+            "형형색색의 화초로 장식되어 있어 아름답다."
+            ""
+            ""),
         .randomizerMode = MON_RANDOMIZER_INVALID,
     },
 
@@ -2373,10 +2373,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         // height
         // weight
         .description = COMPOUND_STRING(
-            "The Eternal Flower has absorbed\n"
-            "all the energy from Mega\n"
-            "Evolution. The flower now attacks\n"
-            "enemies on its own."),
+            "메가진화의 에너지는 모두 영원의 꽃이\n"
+            "흡수했다. 꽃이 스스로 적을 공격한다."
+            ""
+            ""),
         .frontPic = gMonFrontPic_FloetteMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -2430,10 +2430,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 9,
         .weight = 310,
         .description = COMPOUND_STRING(
-            "If it has sunshine and water, it doesn't\n"
-            "need to eat, because it can generate\n"
-            "energy from the leaves on its back.\n"
-            "It has a placid disposition."),
+            "물과 태양이 있으면 등에 있는 잎으로 에너지를\n"
+            "만들 수 있어서 먹이를 먹지 않아도 괜찮다."
+            ""
+            ""),
         .pokemonScale = 338,
         .pokemonOffset = 8,
         .trainerScale = 256,
@@ -2498,10 +2498,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 17,
         .weight = 910,
         .description = COMPOUND_STRING(
-            "It can tell how its trainer is feeling by\n"
-            "subtle shifts in the grip on its horns. This\n"
-            "empathetic sense lets them run as if one\n"
-            "being. They inhabit mountainous regions."),
+            "뿔을 잡을 때 느껴지는 작은 차이로 트레이너의 마음을\n"
+            "읽어낼 수 있기에 하나가 되어 달릴 수 있는 것이다."
+            ""
+            ""),
         .pokemonScale = 259,
         .pokemonOffset = 0,
         .trainerScale = 290,
@@ -2568,10 +2568,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 6,
         .weight = 80,
         .description = COMPOUND_STRING(
-            "There's no point to the leaf in its mouth,\n"
-            "aside from an effort to look cool. It's\n"
-            "mischievous, so it's not well suited to\n"
-            "inexperienced Trainers."),
+            "물고 있는 나뭇잎은 특별한 의미 없이 그냥 멋이다.\n"
+            "개구쟁이라 초급 트레이너에게는 적합하지 않다."
+            ""
+            ""),
         .pokemonScale = 422,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -2641,10 +2641,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 21,
         .weight = 1360,
         .description = COMPOUND_STRING(
-            "It boasts superb physical strength.\n"
-            "Those who wish to become Pangoro's\n"
-            "Trainer have no choice but to converse\n"
-            "with their fists."),
+            "완력이 자랑거리이며 호쾌하다. 부란다의 트레이너가\n"
+            "되고 싶으면 주먹으로 이야기하는 수밖에 없다."
+            ""
+            ""),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 365,
@@ -2789,10 +2789,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 3,
         .weight = 35,
         .description = COMPOUND_STRING(
-            "It has enough psychic energy to blast\n"
-            "everything within 300 feet of itself.\n"
-            "The organ that emits its intense psychic\n"
-            "power is sheltered by its ears."),
+            "100m 이내에 있는 것을 날려버릴 정도의\n"
+            "사이코 파워를 잘 컨트롤하지 못한다."
+            ""
+            ""),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2863,10 +2863,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 6,
         .weight = 85,
         .description = COMPOUND_STRING(
-            "The defensive instinct of the\n"
-            "males is strong. It's when they're\n"
-            "protecting themselves or their partners\n"
-            "that they unleash their full power."),
+            "수컷은 방어 본능이 강해서 자신과\n"
+            "파트너를 지킬 때 최대의 파워를 쓴다."
+            ""
+            ""),
         .pokemonScale = 422,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -2928,10 +2928,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 6,
         .weight = 85,
         .description = COMPOUND_STRING(
-            "Females are a bit more selfish and\n"
-            "aggressive than males. If they\n"
-            "don't get what they want, they will\n"
-            "torment you with their psychic abilities."),
+            "수컷보다 살짝 더 제멋대로이고 공격적이다.\n"
+            "기분이 상하면 사이코 파워로 괴롭힌다."
+            ""
+            ""),
         .pokemonScale = 422,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -2998,10 +2998,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 8,
         .weight = 101,
         .description = COMPOUND_STRING(
-            "Mega Meowstic can use its psychic power\n"
-            "to compress or expand anything. It\n"
-            "overwhelms foes by contorting space\n"
-            "itself."),
+            "사이코 파워로 무엇이든 팽창시키거나 압축시켜\n"
+            "버린다. 공간마저 비틀어서 적을 압도한다."
+            ""
+            ""),
         .frontPic = gMonFrontPic_MeowsticMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -3056,10 +3056,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 8,
         .weight = 101,
         .description = COMPOUND_STRING(
-            "Mega Meowstic can use its psychic power\n"
-            "to compress or expand anything. It\n"
-            "overwhelms foes by contorting space\n"
-            "itself."),
+            "사이코 파워로 무엇이든 팽창시키거나 압축시켜\n"
+            "버린다. 공간마저 비틀어서 적을 압도한다."
+            ""
+            ""),
         .frontPic = gMonFrontPic_MeowsticMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -3113,10 +3113,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 8,
         .weight = 20,
         .description = COMPOUND_STRING(
-            "If anyone dares to grab its hilt, it\n"
-            "wraps a blue cloth around that person's\n"
-            "arm and drains that person's life\n"
-            "energy completely."),
+            "검의 자루를 잡은 사람의 팔에 파란 천을\n"
+            "감아서 쓰러질 때까지 목숨을 빨아들인다."
+            ""
+            ""),
         .pokemonScale = 366,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -3183,10 +3183,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 8,
         .weight = 45,
         .description = COMPOUND_STRING(
-            "When Honedge evolves, it divides into\n"
-            "two swords. The complex attack patterns\n"
-            "of its two swords are unstoppable, even\n"
-            "against those skilled at swordplay."),
+            "2자루의 검에 의한 복잡한 연속 공격을\n"
+            "막는 것은 검의 달인일지라도 불가능하다."
+            ""
+            ""),
         .pokemonScale = 366,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -3257,10 +3257,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 17,
         .weight = 530,
         .description = COMPOUND_STRING(
-            "In this defensive stance,\n"
-            "Aegislash uses its steel body and a force\n"
-            "field of spectral power to reduce the\n"
-            "damage of any attack."),
+            "강철로 된 몸과 영험한 힘을 가진 배리어로\n"
+            "모든 공격을 약하게 만드는 방어적인 태세."
+            ""
+            ""),
         .pokemonScale = 259,
         .pokemonOffset = 0,
         .trainerScale = 290,
@@ -3335,10 +3335,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 17,
         .weight = 530,
         .description = COMPOUND_STRING(
-            "Once upon a time, a king with an\n"
-            "Aegislash reigned over the land. His\n"
-            "Pokémon eventually drained him of\n"
-            "life, and his kingdom fell with him."),
+            "옛날에 킬가르도를 거느린 왕이 나라를 지배했지만\n"
+            "머지않아 생기를 뺏겨 나라도 멸망했다."
+            ""
+            ""),
         .pokemonScale = 259,
         .pokemonOffset = 0,
         .trainerScale = 290,
@@ -3401,10 +3401,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 2,
         .weight = 5,
         .description = COMPOUND_STRING(
-            "In the past, rather than using perfume,\n"
-            "royal ladies carried a Spritzee that would\n"
-            "waft a fragrance they liked. Its fragrance\n"
-            "changes depending on what it has eaten."),
+            "옛 귀부인들은 향수 대신에 좋아하는\n"
+            "향을 내는 슈쁘를 데리고 다녔다고 한다."
+            ""
+            ""),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -3476,10 +3476,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 8,
         .weight = 155,
         .description = COMPOUND_STRING(
-            "Its scent is so overpowering that,\n"
-            "unless a Trainer happens to really enjoy\n"
-            "the smell, he or she will have a hard time\n"
-            "walking alongside it."),
+            "향기가 지나치게 강하기 때문에 어지간히 좋아하는\n"
+            "트레이너가 아니면 데리고 다니기 힘들다."
+            ""
+            ""),
         .pokemonScale = 366,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -3544,10 +3544,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 4,
         .weight = 35,
         .description = COMPOUND_STRING(
-            "Because it eats nothing but sweets, its\n"
-            "fur is as sticky sweet as cotton candy.\n"
-            "To entangle its opponents in battle, it\n"
-            "extrudes sticky white threads."),
+            "달콤한 것만 먹기 때문에 몸의 털이\n"
+            "솜사탕처럼 달고 끈적끈적하다."
+            ""
+            ""),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -3619,10 +3619,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 8,
         .weight = 50,
         .description = COMPOUND_STRING(
-            "Slurpuff can distinguish even the\n"
-            "faintest of scents. It puts its sensitive\n"
-            "sense of smell to use by helping pastry\n"
-            "chefs in their work."),
+            "아주 약간의 냄새도 구별할 수 있는\n"
+            "민감한 후각을 살려 파티시에를 돕고 있다."
+            ""
+            ""),
         .pokemonScale = 366,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -3690,10 +3690,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 4,
         .weight = 35,
         .description = COMPOUND_STRING(
-            "It flashes the light-emitting spots on its\n"
-            "body, which drains its opponent's will\n"
-            "to fight. It takes the opportunity to\n"
-            "scuttle away and hide."),
+            "빛을 깜박여서 덮쳐온 적의 전의를\n"
+            "잃게 한다. 그 틈에 모습을 감춘다."
+            ""
+            ""),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -3761,10 +3761,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 15,
         .weight = 470,
         .description = COMPOUND_STRING(
-            "It lures prey close with hypnotic motions,\n"
-            "then wraps its tentacles around it before\n"
-            "finishing it off with digestive fluids. It\n"
-            "forces others to do whatever it wants."),
+            "최면술로 끌어들여서 머리의 촉수로\n"
+            "휘감아 소화액을 끼얹어 꼼짝 못하게 한다."
+            ""
+            ""),
         .pokemonScale = 268,
         .pokemonOffset = 2,
         .trainerScale = 271,
@@ -3836,10 +3836,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 29,
         .weight = 698,
         .description = COMPOUND_STRING(
-            "It uses its colorful lights to\n"
-            "overwrite the personality and\n"
-            "memories of others-and to\n"
-            "control them."),
+            "선명한 빛으로 상대의 인격과 기억을\n"
+            "덮어씌워서 자신의 뜻대로 조종한다."
+            ""
+            ""),
         .frontPic = gMonFrontPic_MalamarMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -3892,10 +3892,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 5,
         .weight = 310,
         .description = COMPOUND_STRING(
-            "They stretch and then contract, yanking\n"
-            "their rocks along with them in bold hops.\n"
-            "They eat seaweed that washes up on\n"
-            "the shoreline."),
+            "몸을 늘린 반동으로 바위를 들어 올리며\n"
+            "걷는다. 물가로 흘러들어온 해조를 먹는다."
+            ""
+            ""),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3965,10 +3965,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 13,
         .weight = 960,
         .description = COMPOUND_STRING(
-            "Barbaracle's legs and hands have minds\n"
-            "of their own, and they will move\n"
-            "independently. But they usually follow\n"
-            "the head's orders."),
+            "손과 발에도 뇌가 있어 멋대로 움직일 수 있지만\n"
+            "보통은 머리인 거북손데스의 명령에 따른다."
+            ""
+            ""),
         .pokemonScale = 272,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -4039,9 +4039,9 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 22,
         .weight = 1000,
         .description = COMPOUND_STRING(
-            "It uses its many arms to toy\n"
-            "with its opponents. This\n"
-            "keeps the head extremely busy."),
+            "수많은 팔을 사용해서 상대를 농락한다.\n"
+            "이때, 머리인 거북손데스는 매우 바쁘다."
+            ""),
         .frontPic = gMonFrontPic_BarbaracleMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -4094,10 +4094,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 5,
         .weight = 73,
         .description = COMPOUND_STRING(
-            "Camouflaged as rotten kelp, it hides\n"
-            "from foes while storing up power for its\n"
-            "evolution. They spray liquid poison on\n"
-            "prey that approach unawares."),
+            "썩은 해조와 똑같이 생겼다. 적의\n"
+            "눈을 속이며 진화할 힘을 비축한다."
+            ""
+            ""),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -4168,10 +4168,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 18,
         .weight = 815,
         .description = COMPOUND_STRING(
-            "Their poison is strong enough to eat\n"
-            "through the hull of a tanker. Tales are\n"
-            "told of ships that wander into seas where\n"
-            "Dragalge live, never to return."),
+            "드래캄이 사는 해역에 길을 잘못 든 배는 두\n"
+            "번 다시 살아서 돌아가지 못한다고 전해진다."
+            ""
+            ""),
         .pokemonScale = 267,
         .pokemonOffset = 2,
         .trainerScale = 286,
@@ -4243,10 +4243,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 21,
         .weight = 1003,
         .description = COMPOUND_STRING(
-            "It spits a liquid that causes the\n"
-            "regenerative power of cells to run\n"
-            "wild. The liquid is deadly poison\n"
-            "to everything other than itself."),
+            "세포가 가진 재생력을 폭주시키는 액체를\n"
+            "뿜는다. 자신 이외에게는 맹독으로 작용한다."
+            ""
+            ""),
         .frontPic = gMonFrontPic_DragalgeMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -4300,10 +4300,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 5,
         .weight = 83,
         .description = COMPOUND_STRING(
-            "Through controlled expulsions of internal\n"
-            "gas, it can expel water like a pistol shot.\n"
-            "At close distances, it can even shatter\n"
-            "large rocks."),
+            "체내 가스의 폭발로 물을 총처럼 발사한다.\n"
+            "가까운 거리에서라면 바위를 부순다."
+            ""
+            ""),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -4372,10 +4372,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 13,
         .weight = 353,
         .description = COMPOUND_STRING(
-            "By expelling water from the nozzle in the\n"
-            "back of its enormous claw, it can move\n"
-            "at a speed of 60 knots. They launch\n"
-            "cannonballs made of water."),
+            "집게 뒤의 노즐에서 물을 뿜어내서 얻은\n"
+            "추진력을 이용해 60노트의 스피드로 나아간다."
+            ""
+            ""),
         .pokemonScale = 272,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -4446,10 +4446,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 5,
         .weight = 60,
         .description = COMPOUND_STRING(
-            "They make their home in deserts.\n"
-            "They can generate their own energy from\n"
-            "basking in the sun, so eating food is not\n"
-            "a requirement."),
+            "사막에서 생활한다. 태양의 빛을 쬐고\n"
+            "발전하면 먹이를 먹지 않아도 괜찮다."
+            ""
+            ""),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -4516,10 +4516,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 10,
         .weight = 210,
         .description = COMPOUND_STRING(
-            "A single Heliolisk can generate sufficient\n"
-            "electricity to power a skyscraper. It can\n"
-            "stimulate its muscles with electricity,\n"
-            "boosting the strength in its legs."),
+            "목의 깃을 펼쳐 발전한다. 일레도리자드 1마리로\n"
+            "고층 빌딩에 필요한 전기를 만들어 낼 수 있다."
+            ""
+            ""),
         .pokemonScale = 305,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -4585,10 +4585,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 8,
         .weight = 260,
         .description = COMPOUND_STRING(
-            "Its immense jaws have enough destructive\n"
-            "force that it can chew up a car. If\n"
-            "something happens that it doesn't like,\n"
-            "it throws a tantrum and runs wild."),
+            "화석에서 부활한 포켓몬이다. 마음에 들지\n"
+            "않는 일이 있으면 짜증을 내며 난동을 부린다."
+            ""
+            ""),
         .pokemonScale = 366,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -4655,10 +4655,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 25,
         .weight = 2700,
         .description = COMPOUND_STRING(
-            "Thanks to its gargantuan jaws, which could\n"
-            "shred thick metal plates as if they were\n"
-            "paper, it was invincible in the ancient\n"
-            "world it once inhabited."),
+            "두꺼운 철판을 종잇장처럼 물어뜯는 커다란\n"
+            "턱 덕분에 고대 세계에서는 무적이었다."
+            ""
+            ""),
         .pokemonScale = 257,
         .pokemonOffset = 10,
         .trainerScale = 423,
@@ -4723,10 +4723,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 13,
         .weight = 252,
         .description = COMPOUND_STRING(
-            "This ancient Pokémon was restored from\n"
-            "part of its body that had been frozen in\n"
-            "ice for over 100 million years. It lived in a\n"
-            "cold land where there were no predators."),
+            "1억 년 전부터 빙하로 뒤덮여 있던 몸의\n"
+            "일부에서 부활한 고대의 포켓몬이다."
+            ""
+            ""),
         .pokemonScale = 272,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -4799,10 +4799,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 27,
         .weight = 2250,
         .description = COMPOUND_STRING(
-            "Using the diamond-shaped crystals on its\n"
-            "body it can instantly create a wall of ice\n"
-            "to block an opponent's attack, or encase\n"
-            "them in ice."),
+            "마름모꼴의 결정으로 얼음벽을\n"
+            "순간적으로 만들어 적의 공격을 막는다."
+            ""
+            ""),
         .pokemonScale = 275,
         .pokemonOffset = 7,
         .trainerScale = 256,
@@ -4872,10 +4872,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 8,
         .weight = 215,
         .description = COMPOUND_STRING(
-            "With its wings, it controls its position in\n"
-            "the air. Its proficient fighting skills\n"
-            "enable it to keep up with big bruisers\n"
-            "like Machamp and Hariyama."),
+            "체격은 작지만 괴력몬이나 하리뭉 등의 커다란\n"
+            "포켓몬과 막상막하로 싸우는 테크니션이다."
+            ""
+            ""),
         .pokemonScale = 366,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -4949,9 +4949,9 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 10,
         .weight = 250,
         .description = COMPOUND_STRING(
-            "Mega Evolution has pumped up all\n"
-            "its muscles. Hawlucha flexes to\n"
-            "show off its strength."),
+            "메가진화로 인해 크게 늘어난 전신의\n"
+            "근육을 활용해서 자신의 강함을 어필한다."
+            ""),
         .frontPic = gMonFrontPic_HawluchaMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 2,
@@ -5004,10 +5004,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 2,
         .weight = 22,
         .description = COMPOUND_STRING(
-            "Its whiskers serve as antennas.\n"
-            "By sending and receiving electrical\n"
-            "waves, it can communicate with others\n"
-            "over vast distances."),
+            "수염이 안테나의 역할을 한다. 전파를 송수신해서\n"
+            "멀리 떨어진 동료와 서로 연락을 취한다."
+            ""
+            ""),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -5075,10 +5075,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 3,
         .weight = 57,
         .description = COMPOUND_STRING(
-            "Born from the high temperatures and\n"
-            "pressures deep underground, it defends\n"
-            "itself by firing beams from the jewel part\n"
-            "of its body."),
+            "고온 고압의 지하 깊은 곳에서 태어난다.\n"
+            "보석 부분에서 빔을 발사하여 몸을 지킨다."
+            ""
+            ""),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -5152,10 +5152,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 3,
         .weight = 28,
         .description = COMPOUND_STRING(
-            "Its source of protection is its slimy,\n"
-            "germ-laden mucous membrane. Anyone\n"
-            "who touches it will need some thorough\n"
-            "hand-washing."),
+            "미끌미끌한 점막으로 몸을 지킨다. 점막은\n"
+            "세균투성이이므로 만지면 반드시 손을 씻자."
+            ""
+            ""),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -5226,10 +5226,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 8,
         .weight = 175,
         .description = COMPOUND_STRING(
-            "This Pokémon's mucous can dissolve\n"
-            "anything. Toothless, it sprays mucous\n"
-            "on its prey. Once they're nicely dissolved,\n"
-            "it slurps them up."),
+            "이빨이 없어서 무엇이든 녹이는 점액을\n"
+            "먹이에 뿌려서 녹인 다음에 마신다."
+            ""
+            ""),
         .pokemonScale = 366,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -5296,10 +5296,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 20,
         .weight = 1505,
         .description = COMPOUND_STRING(
-            "It gets picked on because it's meek.\n"
-            "But then, whoever teased it gets to feel\n"
-            "the full force of its horns and a good\n"
-            "swatting from its thick tail."),
+            "얌전하다고 놀리면 뿔에 힘껏 찔리고 굵은 꼬리로 내동댕이쳐진다."
+            ""
+            ""
+            ""),
         .pokemonScale = 261,
         .pokemonOffset = 1,
         .trainerScale = 334,
@@ -5377,10 +5377,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 7,
         .weight = 685,
         .description = COMPOUND_STRING(
-            "A creature given to melancholy.\n"
-            "Its metallic shell developed as a\n"
-            "result of the mucus on its skin reacting\n"
-            "with the iron in Hisui's water."),
+            "음침한 성격을 가졌다. 히스이 땅에 흐르는 물에 함유된 철이\n"
+            "피부의 점액에 작용하여 금속 껍질로 변한 것으로 추측된다."
+            ""
+            ""),
         .pokemonScale = 366,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -5458,10 +5458,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 17,
         .weight = 3341,
         .description = COMPOUND_STRING(
-            "It loathes solitude and is extremely\n"
-            "clingy--it will fume and run riot if\n"
-            "those dearest to it ever leave its\n"
-            "side."),
+            "금속 껍질의 강도를 자유롭게 조절할 수 있다.\n"
+            "고독한 것을 싫어하고 집요하여, 좋아하는 이가\n"
+            "자신에게서 떨어지려 하면 분노하여 날뛴다."
+            ""),
         .pokemonScale = 261,
         .pokemonOffset = 1,
         .trainerScale = 334,
@@ -5532,10 +5532,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 2,
         .weight = 30,
         .description = COMPOUND_STRING(
-            "These key collectors threaten any\n"
-            "attackers by fiercely jingling their keys\n"
-            "at them. It will sneak into people's homes\n"
-            "to steal their keys."),
+            "열쇠를 모으는 습성이 있다. 적에게 습격당하면\n"
+            "열쇠로 짤랑짤랑 소리를 내어 위협한다."
+            ""
+            ""),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -5609,10 +5609,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 4,
         .weight = 70,
         .description = COMPOUND_STRING(
-            "According to legend, medicine to cure\n"
-            "any illness can be made by plucking the\n"
-            "green leaves on its head, brewing them,\n"
-            "and boiling down the liquid."),
+            "녹색 잎사귀를 따다가 달여 마시면\n"
+            "만병에 듣는다고 하는 전설이 있다."
+            ""
+            ""),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -5680,10 +5680,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 15,
         .weight = 710,
         .description = COMPOUND_STRING(
-            "Through its roots, it exerts control over\n"
-            "other trees. A deadly curse falls upon\n"
-            "anyone cutting down trees in forests\n"
-            "where Trevenant dwell."),
+            "뿌리를 통해 다른 나무들을 조종한다. 대로트가\n"
+            "사는 숲에서 나무를 베면 저주에 걸려 죽게 된다."
+            ""
+            ""),
         .pokemonScale = 268,
         .pokemonOffset = 2,
         .trainerScale = 271,
@@ -5752,10 +5752,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 4,
         .weight = 50,
         .description = COMPOUND_STRING(
-            "The light that streams out from\n"
-            "the holes in the pumpkin can\n"
-            "hypnotize and control the people and\n"
-            "Pokémon that see it."),
+            "호박의 구멍에서 나오는 빛을 본 사람과\n"
+            "포켓몬을 최면상태로 만들어 조종한다."
+            ""
+            ""),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -5820,9 +5820,9 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 3,
         .weight = 35,
         .description = COMPOUND_STRING(
-            "When taking spirits to the\n"
-            "afterlife, small Pumpkaboo prefer the\n"
-            "spirits of children to those of adults."),
+            "작은 사이즈의 호바귀는 아이의 영혼을\n"
+            "저세상으로 데려가는 것을 좋아한다."
+            ""),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -5887,9 +5887,9 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 5,
         .weight = 75,
         .description = COMPOUND_STRING(
-            "When taking spirits to the\n"
-            "afterlife, large Pumpkaboo prefer the\n"
-            "spirits of adults to those of children."),
+            "큰 사이즈의 호바귀는 어른의 영혼을\n"
+            "저세상으로 데려가는 것을 좋아한다."
+            ""),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -5956,9 +5956,9 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 8,
         .weight = 150,
         .description = COMPOUND_STRING(
-            "Supersized Pumpkaboo are very\n"
-            "partial to the spirits of people who\n"
-            "were of similarly superior proportions."),
+            "특대 사이즈의 호바귀는 유난히 덩치가\n"
+            "큰 사람의 영혼을 매우 좋아한다."
+            ""),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -6023,10 +6023,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 9,
         .weight = 125,
         .description = COMPOUND_STRING(
-            "Eerie cries emanate from its body\n"
-            "in the dead of night. The sounds are\n"
-            "said to be the wails of spirits who\n"
-            "are suffering in the afterlife."),
+            "한밤중에 몸속에서 들리는 기분 나쁜 울음소리는\n"
+            "저세상에서 고통받는 죽은 자의 울음소리라는 듯하다."
+            ""
+            ""),
         .pokemonScale = 338,
         .pokemonOffset = 8,
         .trainerScale = 256,
@@ -6088,10 +6088,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 7,
         .weight = 95,
         .description = COMPOUND_STRING(
-            "A small-sized Pumpkaboo evolves\n"
-            "into a small-sized Gourgeist. Its\n"
-            "bodily proportions also get passed on\n"
-            "to its descendants."),
+            "작은 몸의 호바귀가 진화한 모습이다. 몸 크기는 유전된다."
+            ""
+            ""
+            ""),
         .pokemonScale = 338,
         .pokemonOffset = 8,
         .trainerScale = 256,
@@ -6153,10 +6153,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 11,
         .weight = 140,
         .description = COMPOUND_STRING(
-            "A large-sized Pumpkaboo evolves\n"
-            "into a large-sized Gourgeist. Its\n"
-            "bodily proportions also get passed on\n"
-            "to its descendants."),
+            "큰 몸의 호바귀가 진화한 모습이다. 몸 크기는 유전된다."
+            ""
+            ""
+            ""),
         .pokemonScale = 338,
         .pokemonOffset = 8,
         .trainerScale = 256,
@@ -6220,10 +6220,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 17,
         .weight = 390,
         .description = COMPOUND_STRING(
-            "A supersized Pumpkaboo evolves\n"
-            "into a supersized Gourgeist. Its\n"
-            "bodily proportions also get passed on to\n"
-            "its descendants."),
+            "특별히 큰 몸의 호바귀가 진화한 모습이다. 몸 크기는 유전된다."
+            ""
+            ""
+            ""),
         .pokemonScale = 338,
         .pokemonOffset = 8,
         .trainerScale = 256,
@@ -6293,10 +6293,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 10,
         .weight = 995,
         .description = COMPOUND_STRING(
-            "It blocks opponents' attacks with the ice\n"
-            "that shields its body. It uses cold air to\n"
-            "repair any cracks with new ice. They live\n"
-            "in herds on snowy mountains."),
+            "몸을 둘러싼 얼음이 적의 공격을 막는다.\n"
+            "깨져도 냉기로 재빨리 얼음을 얼린다."
+            ""
+            ""),
         .pokemonScale = 305,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -6368,10 +6368,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 20,
         .weight = 5050,
         .description = COMPOUND_STRING(
-            "The way several Bergmite huddle on its\n"
-            "back make it look like an aircraft carrier\n"
-            "made of ice. Its cumbersome frame crushes\n"
-            "anything that stands in its way."),
+            "등에 수 마리의 꽁어름을 태우고 지내는\n"
+            "모습은 마치 얼음으로 된 항공모함 같다."
+            ""
+            ""),
         .pokemonScale = 261,
         .pokemonOffset = 1,
         .trainerScale = 334,
@@ -6446,9 +6446,9 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 14,
         .weight = 2624,
         .description = COMPOUND_STRING(
-            "The armor of ice covering its lower\n"
-            "jaw puts steel to shame and can\n"
-            "shatter rocks with ease."),
+            "아래턱을 감싸고 있는 얼음으로 된 장갑은\n"
+            "강철보다 단단하여 암석을 손쉽게 부서뜨린다.\n"
+            "깊이 쌓인 눈을 가로지르며 험한 산길을 맹진한다."),
         .pokemonScale = 261,
         .pokemonOffset = 1,
         .trainerScale = 334,
@@ -6525,10 +6525,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 5,
         .weight = 80,
         .description = COMPOUND_STRING(
-            "They live in pitch-black caves. Even a\n"
-            "robust wrestler will become dizzy and\n"
-            "unable to stand when exposed to its\n"
-            "200,000-hertz ultrasonic waves."),
+            "20만 Hz의 초음파를 맞으면 막강한\n"
+            "레슬러도 현기증이 나 서 있을 수 없다."
+            ""
+            ""),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6601,10 +6601,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 15,
         .weight = 850,
         .description = COMPOUND_STRING(
-            "They fly around on moonless nights and\n"
-            "attack careless prey. The ultrasonic\n"
-            "waves it emits from its ears can reduce\n"
-            "a large boulder to pebbles."),
+            "귀에서 발생하는 초음파로 거대한\n"
+            "바위도 분쇄한다. 어둠을 틈타 공격한다."
+            ""
+            ""),
         .pokemonScale = 268,
         .pokemonOffset = 2,
         .trainerScale = 271,
@@ -6799,10 +6799,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 58,
         .weight = 2030,
         .description = COMPOUND_STRING(
-            "When its life comes to an end, its wings\n"
-            "and tail spread wide and glow red, and\n"
-            "it absorbs the life energy of every living\n"
-            "thing and turns into a cocoon."),
+            "수명이 다할 때 모든 생명의 목숨을\n"
+            "빨아들이고 고치의 모습으로 돌아간다고 한다."
+            ""
+            ""),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 360,
@@ -7134,10 +7134,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 45,
         .weight = 6100,
         .description = COMPOUND_STRING(
-            "This is Zygarde's perfected form.\n"
-            "From the orifice on its chest, it\n"
-            "radiates high-powered energy that\n"
-            "eliminates everything."),
+            "완벽한 지가르데의 모습이다. 가슴의 입으로\n"
+            "모든 것을 지워 없애는 높은 에너지를 방사한다."
+            ""
+            ""),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 721,
@@ -7213,10 +7213,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 77,
         .weight = 6100,
         .description = COMPOUND_STRING(
-            "In response to people's emotions\n"
-            "during an unprecedented crisis,\n"
-            "Zygarde Mega Evolves and calms the\n"
-            "situation with its unmatched power."),
+            "전대미문의 위기가 닥쳤을 때 사람의 마음을 통해\n"
+            "메가진화한다. 유일무이한 힘으로 사태를 수습한다."
+            ""
+            ""),
         .frontPic = gMonFrontPic_ZygardeMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -7273,10 +7273,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 7,
         .weight = 88,
         .description = COMPOUND_STRING(
-            "A sudden transformation of Carbink,\n"
-            "its pink, glimmering body is said to be\n"
-            "the loveliest sight in the whole world.\n"
-            "It creates diamonds between its hands."),
+            "멜리시의 돌연변이다. 분홍빛으로 빛나는\n"
+            "몸은 세계에서 가장 아름답다고 일컬어진다."
+            ""
+            ""),
         .pokemonScale = 365,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -7351,10 +7351,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 11,
         .weight = 278,
         .description = COMPOUND_STRING(
-            "The impurities upon its body's surface\n"
-            "have fallen away, sparkling so brilliantly\n"
-            "that cannot be observed directly.\n"
-            "It is known as 'the Royal Pink Princess'."),
+            "눈부시게 빛나는 이마의 다이아는 무려\n"
+            "2000캐럿이다. 별명은 로열 핑크 프린세스."
+            ""
+            ""),
         .pokemonScale = 365,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -7426,10 +7426,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 5,
         .weight = 90,
         .description = COMPOUND_STRING(
-            "In its true form, it possess a huge amount\n"
-            "of power. When its powers are sealed away,\n"
-            "it is transformed into a much smaller form.\n"
-            "It teleports things to a secret place."),
+            "6개의 링과 6개의 거대한 팔로 수많은 것들을 빼앗는다고\n"
+            "전해진다. 힘이 봉인되어 작은 모습으로 변했다."
+            ""
+            ""),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -7505,10 +7505,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 65,
         .weight = 490,
         .description = COMPOUND_STRING(
-            "It is the true form of Hoopa, which has had\n"
-            "its power sealed away. The rings it carries\n"
-            "have the power to bend dimensions and are\n"
-            "able to seize anything in the world."),
+            "봉인된 힘을 되찾은 본래의 모습. 가슴의\n"
+            "구멍은 다른 차원과 연결되어 있다고 전해진다."
+            ""
+            ""),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -7580,10 +7580,10 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .height = 17,
         .weight = 1950,
         .description = COMPOUND_STRING(
-            "It lets out billows of steam from the arms\n"
-            "on its back and disappears into the dense\n"
-            "fog. It's said to live in mountains where\n"
-            "humans do not tread."),
+            "수증기를 뿜어내어 자신의 모습을 짙은 안개 속에\n"
+            "숨긴다. 사람이 오지 않는 산에 산다고 한다."
+            ""
+            ""),
         .pokemonScale = 259,
         .pokemonOffset = 0,
         .trainerScale = 290,

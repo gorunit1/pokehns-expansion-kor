@@ -21,13 +21,13 @@ GoldenrodUnderground_EventScript_Teacher::
 	end
 
 GoldenrodUnderground1_Text_SuperNerd:
-	.string "I was challenged to a battle\n"
-	.string "downstairs.\p"
-	.string "It's rough down there. You'd\n"
-	.string "better be careful.$"
+	.string "흐음...\n"
+	.string "지하에서 포켓몬 승부를 도전받아서\l"
+	.string "엄청나게 고생했어.\l"
+	.string "너도 조심하는 게 좋을 거야$"
 
 
 GoldenrodUnderground1_Text_Teacher:
-	.string "There are some shops downstairs…\n"
-	.string "But there are also trainers.\p"
-	.string "I'm scared to go down there.$"
+	.string "지하에는 가게가 있지만...\p"
+	.string "트레이너가 많이 있으니까\n"
+	.string "왠지 무서워서 다가갈 수 없어$"

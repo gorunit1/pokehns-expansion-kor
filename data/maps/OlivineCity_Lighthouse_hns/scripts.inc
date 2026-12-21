@@ -38,15 +38,16 @@ OlivineLighthouse_EventScript_1FPokefanF::
 	end
 
 OlivineLighthouse_Text_1FSailor:
-	.string "People train at this LIGHTHOUSE.\p"
-	.string "It's not easy to climb with all\n"
-	.string "the trainers waiting inside.$"
+	.string "이 등대는\n"
+	.string "수행 장소이기도 해\p"
+	.string "트레이너가 가득 있어서\n"
+	.string "간단히 올라갈 수 없어.$"
 
 OlivineLighthouse_Text_1FPokefanF:
-	.string "In the past, POKéMON used to light\n"
-	.string "the sea around OLIVINE at night.\p"
-	.string "The LIGHTHOUSE was built in honor\n"
-	.string "of those noble POKéMON.$"
+	.string "담청에는 오래전부터 포켓몬이\n"
+	.string "밤바다를 비추고 있었어.\p"
+	.string "그것을 기려서 만든 것이\n"
+	.string "이 등대래$"
 
 @2nd floor==============================================================================================================================
 
@@ -76,46 +77,46 @@ OlivineLighthouse_EventScript_GentlemanAlfred::
     end
 
 OlivineLighthouse_Text_SailorHueySeen:
-	.string "Men of the sea are always\n"
-	.string "spoiling for a good fight!$"
+	.string "바다 사나이는\n"
+	.string "언제든 싸움을 하고 싶다!$"
 
 OlivineLighthouse_Text_SailorHueyBeaten:
-	.string "Urf!\n"
-	.string "I lose!$"
+	.string "오우!\n"
+	.string "내가 졌다!$"
 
 OlivineLighthouse_Text_SailorHueyAfter:
-	.string "What power! How would you like\n"
-	.string "to sail the seas with me?$"
+	.string "그 강함 마음에 들었다!\n"
+	.string "같이 외국에 갈까?$"
 
 OlivineLighthouse_Text_HueyRegister:
-	.string "What power! How would you like\n"
-	.string "to sail the seas with me?$"
+	.string "그 강함 마음에 들었다!\n"
+	.string "같이 외국에 갈까?$"
 
 OlivineLighthouse_Text_HueyRematchIntro:
-	.string "Men of the sea are always\n"
-	.string "spoiling for a good fight!$"
+	.string "바다 사나이는\n"
+	.string "언제든 싸움을 하고 싶다!$"
 
 OlivineLighthouse_Text_HueyRematchDefeat:
-	.string "Urf!\n"
-	.string "I lose!$"
+	.string "오우!\n"
+	.string "내가 졌다!$"
 
 OlivineLighthouse_Text_HueyPostRematch:
-	.string "What power! How would you like\n"
-	.string "to sail the seas with me?$"
+	.string "그 강함 마음에 들었다!\n"
+	.string "같이 외국에 갈까?$"
 
 OlivineLighthouse_Text_GentlemanAlfredSeen:
-	.string "Hm? This is no place\n"
-	.string "for playing.$"
+	.string "어라 너는...?\n"
+	.string "여기는 놀이터가 아니란다.$"
 
 OlivineLighthouse_Text_GentlemanAlfredBeaten:
-	.string "Ah! I can see that you're\n"
-	.string "serious.$"
+	.string "오오 진심이로군.$"
 
 OlivineLighthouse_Text_GentlemanAlfredAfter:
-	.string "Up top is a POKéMON that keeps\n"
-	.string "the LIGHTHOUSE lit.\p"
-	.string "But I hear that it's sick now,\n"
-	.string "and can't be cured normally.$"
+	.string "등대 꼭대기에는\n"
+	.string "불을 밝혀주는 포켓몬이 있지.\p"
+	.string "하지만 지금은 병이 들어\n"
+	.string "보통 방법으로는\l"
+	.string "치료할 수 없다고 하더군.$"
 
 @3rd floor==============================================================================================================================
 
@@ -136,41 +137,48 @@ OlivineLighthouse_EventScript_GentlemanPreston::
 
 
 OlivineLighthouse_Text_BirdKeeperTheoSeen:
-	.string "Why are you here? Are you just\n"
-	.string "going to gawk? I suggest you leave!$"
+	.string "여기는 왜 왔지?\n"
+	.string "구경만 할 생각이라면\l"
+	.string "나가는 게 좋겠어!$"
 
 OlivineLighthouse_Text_BirdKeeperTheoBeaten:
-	.string "You really are concerned about\n"
-	.string "the sick POKéMON…$"
+	.string "아픈 포켓몬을\n"
+	.string "정말 걱정하고 있었구나...$"
 
 OlivineLighthouse_Text_BirdKeeperTheoAfter:
-	.string "How the heck do you go up?\p"
-	.string "I want to visit the sick POKéMON,\n"
-	.string "but I can't get up there…$"
+	.string "어떻게 위로 올라가지?\n"
+	.string "문병하러 올라가고 싶은데\l"
+	.string "갈 수 없어서 곤란해하고 있어.$"
 
 OlivineLighthouse_Text_SailorTerrellSeen:
-	.string "Sailors are both kind and strong.\n"
-	.string "How about you?$"
+	.string "바다 사나이는 강함과 부드러움\n"
+	.string "그 두 가지를 겸비하고 있지.\l"
+	.string "너는 어떠니?$"
 
 OlivineLighthouse_Text_SailorTerrellBeaten:
-	.string "You are both kind and strong…$"
+	.string "너의 싸우는 방식에서\n"
+	.string "강함과 부드러움이 느껴진다.$"
 
 OlivineLighthouse_Text_SailorTerrellAfter:
-	.string "Every time I return to OLIVINE,\n"
-	.string "I visit the GYM.\p"
-	.string "The GYM LEADER’s POKéMON type\n"
-	.string "changed without me noticing.$"
+	.string "담청시티에 갈 때마다\n"
+	.string "포켓몬체육관에 들렀었는데...\p"
+	.string "체육관 관장이 사용하는 포켓몬\n"
+	.string "타입이 어느샌가 바뀌어 있었다.$"
 
 OlivineLighthouse_Text_GentlemanPrestonSeen:
-	.string "I travel the world to train my\n"
-	.string "POKéMON. I wish to battle you.$"
+	.string "나는 세계를 여행하며\n"
+	.string "포켓몬을 단련하고 있지.\l"
+	.string "잠시 승부해 줘야겠어.$"
 
 OlivineLighthouse_Text_GentlemanPrestonBeaten:
-	.string "…sigh… I must train some more…$"
+	.string "하아...\n"
+	.string "아직 수행이 부족하군.$"
 
 OlivineLighthouse_Text_GentlemanPrestonAfter:
-	.string "JASMINE used to use ROCK-type\n"
-	.string "POKéMON like ONIX.$"
+	.string "규리님은 원래\n"
+	.string "롱스톤 같은 바위타입\l"
+	.string "포켓몬을 사용하는\l"
+	.string "포켓몬 트레이너였다.$"
 
 @4th floor==============================================================================================================================
 
@@ -186,30 +194,31 @@ OlivineLighthouse_EventScript_LassConnie::
 
 
 OlivineLighthouse_Text_SailorKentSeen:
-	.string "JASMINE must be worried sick about\n"
-	.string "the POKéMON here.\p"
-	.string "She won't even smile these days.$"
+	.string "규리...\n"
+	.string "포켓몬이 걱정되나 봐\l"
+	.string "약간도 웃지 않아$"
 
 OlivineLighthouse_Text_SailorKentBeaten:
-	.string "I can't manage a smile either…$"
+	.string "나도 웃음이 안 나온다...$"
 
 OlivineLighthouse_Text_SailorKentAfter:
-	.string "Speaking of sick, I've heard there's\n"
-	.string "a good PHARMACY in CIANWOOD.$"
+	.string "그러고 보니 진청시티에\n"
+	.string "실력이 좋은 약국이 있다고 들었다!$"
 
 OlivineLighthouse_Text_LassConnieSeen:
-	.string "JASMINE is this city's GYM LEADER.\p"
-	.string "I mean to bring her back with me.\p"
-	.string "Nobody had better get in my way!$"
+	.string "규리는\n"
+	.string "이 마을의 체육관 관장이면서...\p"
+	.string "난 데리고 돌아갈 생각이야\n"
+	.string "누구한테도 방해받지 않겠어!$"
 
 OlivineLighthouse_Text_LassConnieBeaten:
-	.string "Aaack! My POKéMON!$"
+	.string "아아 나의 포켓몬!$"
 
 OlivineLighthouse_Text_LassConnieAfter:
-	.string "Right. Anybody would be worried if\n"
-	.string "his or her own POKéMON were hurt.\p"
-	.string "I'll pray for the POKéMON here, so\n"
-	.string "JASMINE can come back to the GYM.$"
+	.string "맞아. 자기 포켓몬이 아프면\n"
+	.string "누구라도 걱정하지.\p"
+	.string "규리가 체육관에 돌아갈 수 있도록\n"
+	.string "이곳의 포켓몬을 위해 기도할게.$"
 
 @5th floor==============================================================================================================================
 
@@ -224,31 +233,31 @@ OlivineLighthouse_EventScript_BirdKeeperDenis::
     end
 
 OlivineLighthouse_Text_SailorErnestSeen:
-	.string "I wanted to battle JASMINE, but she's\n"
-	.string "not up to it now.\p"
-	.string "So, how about you?$"
+	.string "규리님과 승부하고 싶었지만\n"
+	.string "그럴 상황이 아닌 것 같다.\l"
+	.string "대신 상대해 주지 않겠어?$"
 
 OlivineLighthouse_Text_SailorErnestBeaten:
-	.string "Whoa, whoa. You're overwhelming!$"
+	.string "오오 오오!\n"
+	.string "어쩜 이리도 강한가!$"
 
 OlivineLighthouse_Text_SailorErnestAfter:
-	.string "A GYM LEADER isn't just about being\n"
-	.string "strong.\p"
-	.string "A LEADER also needs to be\n"
-	.string "compassionate.$"
+	.string "체육관 관장은 강함이 전부가 아니다\n"
+	.string "부드러움도 필요하단 거지.$"
 
 OlivineLighthouse_Text_BirdKeeperDenisSeen:
-	.string "We're pretty high up here. My bird\n"
-	.string "POKéMON are in prime form.$"
+	.string "하늘이 가까워서\n"
+	.string "내 새포켓몬 최상의 상태야!$"
 
 OlivineLighthouse_Text_BirdKeeperDenisBeaten:
-	.string "Oops… They crashed…$"
+	.string "아이고 이런\n"
+	.string "갑자기 곤두박질 상태...$"
 
 OlivineLighthouse_Text_BirdKeeperDenisAfter:
-	.string "My POKéMON learned how to use FLY in\n"
-	.string "CIANWOOD.\p"
-	.string "Well, since I'm a loser, I'll FLY\n"
-	.string "across the sea…$"
+	.string "내 포켓몬은 진청시티에서\n"
+	.string "공중날기를 배웠지.\p"
+	.string "그건 그렇고... 졌으니\n"
+	.string "바다 건너 어디론가로 가버릴까...$"
 
 @6th floor==============================================================================================================================
 
@@ -294,30 +303,40 @@ OlivineLighthouse_EventScript_AmpharosSick::
 	end
 
 OlivineLighthouse_Text_JasmineCianwoodPharmacy:
-	.string "JASMINE: …This POKéMON always kept\n"
-	.string "the sea lit at night.\p"
-	.string "…But it suddenly got sick… It's\n"
-	.string "gasping for air…\p"
-	.string "…I understand that there is a\n"
-	.string "wonderful PHARMACY in CIANWOOD…\p"
-	.string "But that's across the sea…\n"
-	.string "And I can't leave AMPHY unattended…$"
+	.string "규리: 이 녀석은 언제나\n"
+	.string "바다를 비춰주고 있었어요.\p"
+	.string "...그런데\n"
+	.string "갑자기 힘이 빠져서\l"
+	.string "간신히 숨을 쉬고...\p"
+	.string "...바다의 저편 진청에는\n"
+	.string "대단한 약국이\l"
+	.string "있다고 하는데...\p"
+	.string "내가 빛나리의 곁을\n"
+	.string "떠날 수는 없고...\p"
+	.string "...저어 부탁이에요.\n"
+	.string "나 대신에 약을\l"
+	.string "받아다 주지 않을래요?\p"
+	.string "여기 입구는\n"
+	.string "열어 놓을 테니까...$"
 
 OlivineLighthouse_Text_JasmineGetMedicine:
-	.string "…May I ask you to get some medicine\n"
-	.string "for me? Please?$"
+	.string "...저 저어 부탁이에요.\n"
+	.string "나 대신에 약을\l"
+	.string "받아다 줄 거죠?$"
 
 OlivineLighthouse_Text_JasmineGetMedicine2:
-	.string "There is a wonderful PHARMACY\n"
-	.string "in CIANWOOD…\p"
-	.string "But that's across the sea…\n"
-	.string "And I can't leave AMPHY unattended…\p"
-	.string "…May I ask you to get some medicine\n"
-	.string "for me? Please?$"
+	.string "...바다의 저편 진청에는\n"
+	.string "대단한 약국이\l"
+	.string "있다고 하는데...\p"
+	.string "내가 빛나리의 곁을\n"
+	.string "떠날 수는 없고...\p"
+	.string "...저어 부탁이에요.\n"
+	.string "나 대신에 약을\l"
+	.string "받아다 주지 않을래요?$"
 
 OlivineLighthouse_Text_JasmineCureAmphy:
-	.string "JASMINE: …Will that medicine cure\n"
-	.string "AMPHY?$"
+	.string "규리: 그 약으로\n"
+	.string "빛나리를 치료할 수 있어요?$"
 
 
 OlivineLighthouse_EventScript_JasmineDeliverPotion::
@@ -384,40 +403,42 @@ OlivineLighthouse_EventScript_JasmineRefuse::
 	end
 
 OlivineLighthouse_Text_PlayerHandedSecretpotion:
-	.string "{PLAYER} handed the SECRET POTION to\n"
-	.string "JASMINE.$"
+	.string "{PLAYER}{K_EUNNEUN} 규리에게\n"
+	.string "비전신약을 건넸다.$"
 
 OlivineLighthouse_Text_JasmineDontBeOffended:
-	.string "JASMINE: …Um, please don't be\n"
-	.string "offended…\p"
-	.string "…AMPHY will not take anything from\n"
-	.string "anyone but me…$"
+	.string "규리: ...저 저어\n"
+	.string "기분 나빠하지 마세요\p"
+	.string "빛나리는\n"
+	.string "나 이외의 사람으로부터\l"
+	.string "물건을 받지 않으니까요...$"
 
 OlivineLighthouse_Text_JasmineAmphyHowFeeling:
-	.string "JASMINE: …\p"
-	.string "AMPHY, how are you feeling?$"
+	.string "규리: ...... ...... ......\p"
+	.string "빛나리야 상태는 어때?$"
 
 OlivineLighthouse_Text_JasmineThankYou:
-	.string "JASMINE: …Oh, I'm so relieved…\p"
-	.string "This is just so wonderful…\p"
-	.string "Thank you so very, very much.\p"
-	.string "…I will return to the GYM…\p"
-	.string "I'll also warn you, STEEL types\n"
-	.string "are powerful.$"
+	.string "규리: ...아아 다행이다.\n"
+	.string "정말 다행이에요.\p"
+	.string "감사합니다.\n"
+	.string "당신 덕분이에요.\p"
+	.string "...그럼 나는\n"
+	.string "체육관에 돌아갈게요.\p"
+	.string "미리 말씀드리지만\n"
+	.string "강철타입은 강하답니다.$"
 
 OlivineLighthouse_Text_JasmineISee:
-	.string "JASMINE: …I see…\n"
-	.string "…AMPHY, hang on!$"
+	.string "규리: ...그런가요...\n"
+	.string "...빛나리 조금만 참아!$"
 
 OlivineLighthouse_Text_AmphyPalPaloo:
-	.string "AMPHY: …\n"
-	.string "…Pa… paloo…$"
+	.string "빛나리: ...... ...... ......\n"
+	.string "...파 ...파룻$"
 
 OlivineLighthouse_Text_AmphyBreathingLabored:
-	.string "Its breathing is terribly\n"
-	.string "labored…$"
+	.string "숨 쉬는 것도 힘들어 보인다...$"
 
 OlivineLighthouse_Text_AmphyPaluPalulu:
-	.string "AMPHY: Palu! Palulu!$"
+	.string "빛나리: 파룻! 파루룻!$"
 
 

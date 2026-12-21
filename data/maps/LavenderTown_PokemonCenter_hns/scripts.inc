@@ -24,27 +24,25 @@ LavenderTown_PokemonCenter_EventScript_YoungsterReturnedMachinePart::
 	end
 
 LavenderTown_PokemonCenter1F_Text_Gentleman:
-	.string "To the north of LAVENDER is ROCK\n"
-	.string "TUNNEL. Go through it to get to\l"
-	.string "the POWER PLANT.$"
+	.string "보라타운의 북쪽에 있는\n"
+	.string "돌산터널을 지나면\l"
+	.string "발전소가 있단다.$"
 
 LavenderTown_PokemonCenter1F_Text_Teacher:
-	.string "There's a radio program that plays\n"
-	.string "POKé FLUTE music.\p"
-	.string "Oh? Ah, your radio needs a RADIO\n"
-	.string "UPGRADE to tune into it.\p"
-	.string "Maybe the RADIO STATION here\n"
-	.string "in town can provide you one?$"
+	.string "포켓몬피리의 음색을\n"
+	.string "방송하는 채널이 있단다.\p"
+	.string "응? 아 그걸 들으려면\n"
+	.string "라디오를 업그레이드해야 해.\p"
+	.string "이 마을의 라디오방송국에서\n"
+	.string "해주지 않을까?$"
 
 LavenderTown_PokemonCenter1F_Text_Youngster:
-	.string "If the POWER PLANT isn't running,\n"
-	.string "the MAGNET TRAIN won't run either…\p"
-	.string "It also means the RADIO STATION\n"
-	.string "can't broadcast…$"
+	.string "발전소가 움직이지 않으면\n"
+	.string "리니어 기차가 움직일 수 없게 되고\p"
+	.string "라디오 방송도\n"
+	.string "할 수 없게 된대$"
 
 LavenderTown_PokemonCenter1F_Text_Youngster_ReturnedMachinePart:
-	.string "The DIRECTOR of the RADIO STATION\n"
-	.string "sure was happy.\p"
-	.string "He said they're back on the air\n"
-	.string "because the POWER PLANT is running\l"
-	.string "smoothly again.$"
+	.string "발전소가 고쳐져서\n"
+	.string "라디오 방송을 할 수 있다고\l"
+	.string "국장님이 기뻐하셨어$"

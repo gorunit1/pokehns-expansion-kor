@@ -207,61 +207,64 @@ Gate_NationalPark_Movement_Player_EnterParkBotB:
 	step_end
 
 Route35NationalParkGate_Text_OfficerAskToParticipate:
-	.string "Hello Trainer! The Bug-Catching\n"
-	.string "Contest is on today.\p"
-	.string "The rules are simple.\p"
-	.string "Using one of your POKéMON, catch a\n"
-	.string "bug POKéMON to be judged.\p"
-	.string "Would you like to give it a try?$"
+	.string "안녕하세요 트레이너님!\n"
+	.string "오늘은 곤충채집 대회가 열립니다!\p"
+	.string "룰은 간단합니다!\p"
+	.string "지니고 있는 포켓몬 한 마리로\n"
+	.string "강해 보이는 벌레포켓몬을\l"
+	.string "잡을 수 있을까를 경쟁하는 겁니다.\p"
+	.string "참가하겠습니까?$"
 
 Route35NationalParkGate_Text_OfficerGiveSportBalls:
-	.string "Any EXP your POKéMON gains during\n"
-	.string "the contest will be reverted when\l"
-	.string "you leave.\p"
-	.string "Here are the SPORT BALLS for the\n"
-	.string "Contest.$"
+	.string "대회 중에 얻은 경험치는\n"
+	.string "밖으로 나가면 원래대로 돌아갑니다.\p"
+	.string "대회에서 사용할\n"
+	.string "전용 볼을 받으세요!$"
 
 Route35NationalParkGate_Text_ReceivedSportBalls:
 	.string "{PLAYER} received SPORT BALLS.$"
 
 Route35NationalParkGate_Text_OfficerExplainRules:
-	.string "The person who gets the strongest\n"
-	.string "bug POKéMON is the winner.\p"
-	.string "If you run out of SPORT BALLS,\n"
-	.string "you're done.\p"
-	.string "You can catch up to 5 POKéMON. The\n"
-	.string "last one caught will be the only\l"
-	.string "one kept and placed in the contest.\p"
-	.string "Go out and catch the strongest bug\n"
-	.string "POKéMON you can find!$"
+	.string "가장 강해 보이는 벌레포켓몬을\n"
+	.string "잡은 사람이 우승입니다!\p"
+	.string "제한 시간은 8분!\n"
+	.string "콤페볼은 30개를 드립니다.\p"
+	.string "지닌 포켓몬이 가득 차면\n"
+	.string "대회가 종료됩니다.\p"
+	.string "종료 후 잡은 포켓몬 중에서\n"
+	.string "심사에 내보낼 1마리를\l"
+	.string "선택해 주세요!\p"
+	.string "열심히 해서 강해 보이는\n"
+	.string "벌레포켓몬을 잡아주세요!$"
 
 Route35NationalParkGate_Text_OfficerAskToUseFirstMon:
-	.string "If you have more than one POKéMON,\n"
-	.string "you'll have to use the\l"
-	.string "first POKéMON in your party.\p"
-	.string "Is that OK with you?$"
+	.string "포켓몬을 2마리 이상 지니고 있으면\n"
+	.string "맨 앞의 포켓몬으로\l"
+	.string "참가하게 됩니다.\p"
+	.string "괜찮겠습니까?$"
 
 Route35NationalParkGate_Text_OfficerHoldYourMon:
-	.string "Fine, we'll hold your other POKéMON\n"
-	.string "while you compete.$"
+	.string "그럼 남은 포켓몬은\n"
+	.string "여기서 맡아놓겠습니다!$"
 
 Route35NationalParkGate_Text_MonLeftWithHelper:
-	.string "{PLAYER}'s POKéMON were left with the\n"
-	.string "CONTEST HELPER.$"
+	.string "{PLAYER}{K_EUNNEUN} 관계자에게\n"
+	.string "포켓몬을 맡겼다!$"
 
 Route35NationalParkGate_Text_ChooseMonAndComeBack:
 	.string "Please choose the POKéMON to be used\n"
 	.string "in the Contest, then come see me.$"
 
 Route35NationalParkGate_Text_TakePartInFuture:
-	.string "OK. We hope you'll take part in the\n"
-	.string "future.$"
+	.string "그렇군요\n"
+	.string "다음에는 참가해 주세요!$"
 
 Route35NationalParkGate_Text_FirstMonCantBattle:
-	.string "Uh-oh… The first POKéMON in your\n"
-	.string "party can't battle.\p"
-	.string "Please switch it with the POKéMON\n"
-	.string "you want to use, then come see me.$"
+	.string "엥?\n"
+	.string "참가할 포켓몬이\l"
+	.string "싸울 수 없어 보이는군요.\p"
+	.string "포켓몬을 바꾸고 나서\n"
+	.string "와주세요.$"
 
 Route35NationalParkGate_Text_MakeRoom:
 	.string "Uh-oh… Both your party and your\n"
@@ -278,8 +281,10 @@ Route35NationalParkGate_Text_EggAsFirstMon:
 	.string "you want to use, then come see me.$"
 
 Route35NationalParkGate_Text_ContestIsOver:
-	.string "Today's Contest is over. We hope you\n"
-	.string "will participate in the future.$"
+	.string "오늘의 곤충채집 대회는\n"
+	.string "끝났습니다.\p"
+	.string "그럼 다음에도\n"
+	.string "참가해 주세요!$"
 
 Route35NationalParkGate_EventScript_Policeman::
 	lock
@@ -322,23 +327,24 @@ Route35NationalParkGate_EventScript_Beauty::
 	end
 
 Route35NationalParkGate_Text_Rocker:
-	.string "I love bird POKéMON! I found a\n"
-	.string "DARK-type bird in the park\l"
-	.string "last night!$"
+	.string "난 새포켓몬이 정말 좋아!\p"
+	.string "어젯밤 공원에서\n"
+	.string "악타입 새포켓몬을 발견했어!$"
 
 Route35NationalParkGate_Text_BC2:
-	.string "I caught a whopping SCYTHER!$"
+	.string "엄청나게 큰 스라크를 잡았어!$"
 
 Route35NationalParkGate_Text_Beauty:
-	.string "He always wins these contests!$"
+	.string "그 사람은 늘 이 대회에서 우승해!$"
 
 Route35NationalParkGate_Text_WeHoldContests:
-	.string "We hold Contests regularly in the\n"
-	.string "PARK. You should give it a shot.$"
+	.string "공원에서는 가끔\n"
+	.string "대회가 열린단다.\l"
+	.string "괜찮다면 너도 참가하지 않을래?$"
 
 Route35NationalParkGate_Text_YoungsterWonders:
-	.string "When is the next Bug-Catching Contest\n"
-	.string "going to be?$"
+	.string "곤충채집 대회\n"
+	.string "다음은 언제일까?$"
 
 Route35NationalParkGate_Text_ContestExplanation:
 	.string "The Bug-Catching Contest is held on\n"

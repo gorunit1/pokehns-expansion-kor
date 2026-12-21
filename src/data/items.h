@@ -57,9 +57,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("몬스터볼"),
         .price = 100,
         .description = COMPOUND_STRING(
-            "A tool used for\n"
-            "catching wild\n"
-            "Pokémon."),
+            "야생 포켓몬에게 던져서\n"
+            "잡기 위한 볼.\n"
+            "캡슐식으로 되어 있다."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -74,9 +74,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("슈퍼볼"),
         .price = 400,
         .description = COMPOUND_STRING(
-            "A good Ball with a\n"
-            "higher catch rate\n"
-            "than a Poké Ball."),
+            "몬스터볼보다도 더욱\n"
+            "포켓몬을 잡기 쉬워진\n"
+            "약간 성능이 좋은 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -92,9 +92,9 @@ const struct ItemInfo gItemsInfo[] =
         //.price = (I_PRICE >= GEN_7) ? 800 : 1200,
         .price = 800,
         .description = COMPOUND_STRING(
-            "A better Ball with\n"
-            "a higher catch rate\n"
-            "than a Great Ball."),
+            "슈퍼볼보다도 더욱\n"
+            "포켓몬을 잡기 쉬워진\n"
+            "매우 성능이 좋은 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -109,9 +109,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("마스터볼"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "The best Ball that\n"
-            "catches a Pokémon\n"
-            "without fail."),
+            "야생 포켓몬을 반드시\n"
+            "잡을 수 있는\n"
+            "최고 성능의 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -126,9 +126,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("프리미어볼"),
         .price = (I_PRICE >= GEN_7) ? 20 : 200,
         .description = COMPOUND_STRING(
-            "A rare Ball made\n"
-            "in commemoration\n"
-            "of some event."),
+            "무언가의 기념품으로\n"
+            "특별히 만들어진\n"
+            "조금 희귀한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -143,9 +143,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("힐볼"),
         .price = 300,
         .description = COMPOUND_STRING(
-            "A remedial Ball\n"
-            "that restores\n"
-            "caught Pokémon."),
+            "잡은 포켓몬의 HP와\n"
+            "상태 이상을 회복시키는\n"
+            "조금 다정한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -160,9 +160,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("네트볼"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "well on Water- and\n"
-            "Bug-type Pokémon."),
+            "물타입과 벌레타입의\n"
+            "포켓몬을 잡기 쉬운\n"
+            "조금 특이한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -177,9 +177,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("네스트볼"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better on weaker\n"
-            "Pokémon."),
+            "잡으려는 야생 포켓몬이\n"
+            "약할수록 잡기 쉬운\n"
+            "조금 특이한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -194,11 +194,13 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("다이브볼"),
         .price = 1000,
         .description = COMPOUND_STRING(
+        #if B_DIVE_BALL_MODIFIER >= GEN_4
+            "물의 세계에서 사는\n"
+            "포켓몬을 잡기 쉬운\n"
+            "조금 특이한 볼."),
+        #else
             "A Ball that works\n"
             "better on Pokémon\n"
-        #if B_DIVE_BALL_MODIFIER >= GEN_4
-            "in the water."),
-        #else
             "on the ocean floor."),
         #endif
         .pocket = POCKET_POKE_BALLS,
@@ -215,9 +217,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("다크볼"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better at night\n"
-            "or in dark places."),
+            "밤이나 동굴 등 어두운\n"
+            "곳에서 포켓몬을 잡기\n"
+            "쉬운 조금 특이한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -232,9 +234,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("타이머볼"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A Ball that gains\n"
-            "power in battles\n"
-            "taking many turns."),
+            "턴 수가 길어지면\n"
+            "길어질수록 포켓몬을 잡기\n"
+            "쉬운 조금 특이한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -249,9 +251,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("퀵볼"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better at the\n"
-            "start of a battle."),
+            "배틀이 시작되자마자\n"
+            "사용하면 잡기 쉬워지는\n"
+            "조금 특이한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -266,9 +268,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("리피트볼"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A Ball that works\n"
-            "better on Pokémon\n"
-            "caught before."),
+            "잡은 적이 있는\n"
+            "포켓몬을 잡기 쉬운\n"
+            "조금 특이한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -283,9 +285,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("럭셔리볼"),
         .price = (I_PRICE >= GEN_8) ? 3000 : 1000,
         .description = COMPOUND_STRING(
-            "A cozy Ball that\n"
-            "makes Pokémon\n"
-            "quickly friendly."),
+            "잡은 야생 포켓몬이\n"
+            "매우 친밀해지기 쉬운\n"
+            "편안한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -301,9 +303,9 @@ const struct ItemInfo gItemsInfo[] =
         //.price = (I_PRICE >= GEN_7) ? 0 : 300,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "Good for NORMAL,\n"
-            "FLYING, ICE, and\n"
-            "low level POKéMON."),
+            "노말, 비행, 얼음타입이나\n"
+            "레벨이 낮은 포켓몬을\n"
+            "잡기 쉬운 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -319,9 +321,8 @@ const struct ItemInfo gItemsInfo[] =
         //.price = (I_PRICE >= GEN_7) ? 0 : 300,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "Good for WATER,\n"
-            "DRAGON, and fished\n"
-            "up POKéMON."),
+            "물, 드래곤타입이나 낚아\n"
+            "올린 포켓몬을 잡기 쉬운 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -337,9 +338,9 @@ const struct ItemInfo gItemsInfo[] =
         //.price = (I_PRICE >= GEN_7) ? 0 : 300,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "Good for DARK,\n"
-            "GHOST, POISON, and\n"
-            "MOON STONE users."),
+            "악, 고스트, 독타입이나\n"
+            "달의돌로 진화하는\n"
+            "포켓몬을 잡기 쉬운 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -355,9 +356,9 @@ const struct ItemInfo gItemsInfo[] =
         //.price = (I_PRICE >= GEN_7) ? 0 : 300,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "Good for BUG,\n"
-            "GRASS, and making\n"
-            "POKéMON friendly."),
+            "벌레, 풀타입 포켓몬을\n"
+            "잡기 쉽고 잡은 포켓몬이\n"
+            "바로 친밀해지는 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -373,9 +374,9 @@ const struct ItemInfo gItemsInfo[] =
         //.price = (I_PRICE >= GEN_7) ? 0 : 300,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "Good for PSYCHIC,\n"
-            "FAIRY, and the\n"
-            "opposite gender."),
+            "에스퍼, 페어리타입이나\n"
+            "같은 종류에 성별이 다른\n"
+            "포켓몬을 잡기 쉬운 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -391,9 +392,9 @@ const struct ItemInfo gItemsInfo[] =
         //.price = (I_PRICE >= GEN_7) ? 0 : 300,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "Good for fast, FIRE,\n"
-            "ELECTRIC, and\n"
-            "FIGHTING POKéMON."),
+            "스피드가 빠르거나\n"
+            "불꽃, 전기, 격투타입인\n"
+            "포켓몬을 잡기 쉬운 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -409,9 +410,9 @@ const struct ItemInfo gItemsInfo[] =
         //.price = (I_PRICE >= GEN_7) ? 0 : 300,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "Good for ROCK,\n"
-            "GROUND, STEEL, and\n"
-            "Heavy POKéMON."),
+            "바위, 땅, 강철타입이나\n"
+            "무거운 포켓몬을\n"
+            "잡기 쉬운 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -427,9 +428,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .description = COMPOUND_STRING(
         #if B_DREAM_BALL_MODIFIER >= GEN_8
-            "A Ball that works\n"
-            "better on Pokémon\n"
-            "that are alseep."),
+            "잠듦 상태의\n"
+            "포켓몬을 잡기 쉬운\n"
+            "조금 특이한 볼."),
         #else
             "A special Ball that\n"
             "appears in the\n"
@@ -449,9 +450,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("사파리볼"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A special Ball that\n"
-            "is used only in the\n"
-            "Safari Zone."),
+            "관동지방의 사파리존과\n"
+            "신오지방의 대습초원에서\n"
+            "사용되었던 특별한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -466,9 +467,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("컴퍼티션볼"),
         .price = (I_PRICE <= GEN_3 || I_PRICE >= GEN_9) ? 0 : 300,
         .description = COMPOUND_STRING(
-            "A special Ball that\n"
-            "is used in the Bug-\n"
-            "Catching Contest."),
+            "성도지방의\n"
+            "곤충채집 대회에서\n"
+            "사용되었던 특별한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -499,9 +500,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("울트라볼"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A special Poké Ball\n"
-            "designed to catch\n"
-            "Ultra Beasts."),
+            "포켓몬을 잡기 어려운\n"
+            "조금 특이한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -516,9 +516,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("프레셔스볼"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A rare Ball crafted\n"
-            "to commemorate a\n"
-            "special occasion."),
+            "무언가의 기념품으로\n"
+            "특별히 만들어진\n"
+            "상당히 진귀한 볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -536,9 +536,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 200 : 300,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "Restores the HP of\n"
-            "a Pokémon by\n"
-            "20 points."),
+            "스프레이식의 상처약.\n"
+            "포켓몬 1마리의 HP를\n"
+            "20만큼 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -556,12 +556,12 @@ const struct ItemInfo gItemsInfo[] =
         .price = 700,
         .holdEffectParam = 60,
         .description = COMPOUND_STRING(
-            "Restores the HP of\n"
-            "a Pokémon by\n"
+            "스프레이식의 상처약.\n"
+            "포켓몬 1마리의 HP를\n"
         #if I_HEALTH_RECOVERY >= GEN_7
-            "60 points."),
+            "60만큼 회복한다."),
         #else
-            "50 points."),
+            "50만큼 회복한다."),
         #endif
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
@@ -580,12 +580,12 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_2 && I_PRICE <= GEN_6) ? 1200 : 1500,
         .holdEffectParam = 120,
         .description = COMPOUND_STRING(
-            "Restores the HP of\n"
-            "a Pokémon by\n"
+            "스프레이식의 상처약.\n"
+            "포켓몬 1마리의 HP를\n"
         #if I_HEALTH_RECOVERY >= GEN_7
-            "120 points."),
+            "120만큼 회복한다."),
         #else
-            "200 points."),
+            "200만큼 회복한다."),
         #endif
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
@@ -604,8 +604,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 2500,
         .holdEffectParam = 255,
         .description = COMPOUND_STRING(
-            "Fully restores the\n"
-            "HP of a Pokémon."),
+            "스프레이식의 상처약.\n"
+            "포켓몬 1마리의 HP를\n"
+            "모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -623,9 +624,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .holdEffectParam = 255,
         .description = COMPOUND_STRING(
-            "Fully restores the\n"
-            "HP and status of a\n"
-            "Pokémon."),
+            "포켓몬 1마리의 HP와\n"
+            "상태 이상을 모두\n"
+            "회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -642,9 +643,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기력의조각"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 1500,
         .description = COMPOUND_STRING(
-            "Revives a fainted\n"
-            "Pokémon with half\n"
-            "its HP."),
+            "기절해 버린 포켓몬\n"
+            "1마리를 건강하게 하고\n"
+            "HP를 절반까지 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -661,9 +662,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기력의덩어리"),
         .price = 4000,
         .description = COMPOUND_STRING(
-            "Revives a fainted\n"
-            "Pokémon with all\n"
-            "its HP."),
+            "기절해 버린 포켓몬\n"
+            "1마리를 건강하게 하고\n"
+            "HP를 모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -681,12 +682,12 @@ const struct ItemInfo gItemsInfo[] =
         .price = 200,
         .holdEffectParam = 30,
         .description = COMPOUND_STRING(
-            "A mineral water\n"
-            "that restores HP\n"
+            "미네랄이 가득한 물.\n"
+            "포켓몬 1마리의 HP를\n"
         #if I_HEALTH_RECOVERY >= GEN_7
-            "by 30 points."),
+            "30만큼 회복한다."),
         #else
-            "by 50 points."),
+            "50만큼 회복한다."),
         #endif
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
@@ -705,12 +706,12 @@ const struct ItemInfo gItemsInfo[] =
         .price = 300,
         .holdEffectParam = 50,
         .description = COMPOUND_STRING(
-            "A fizzy soda drink\n"
-            "that restores HP\n"
+            "싸하고 톡 쏘는 사이다.\n"
+            "포켓몬 1마리의 HP를\n"
         #if I_HEALTH_RECOVERY >= GEN_7
-            "by 50 points."),
+            "50만큼 회복한다."),
         #else
-            "by 60 points."),
+            "60만큼 회복한다."),
         #endif
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
@@ -729,12 +730,12 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 400 : 350,
         .holdEffectParam = 70,
         .description = COMPOUND_STRING(
-            "A very sweet drink\n"
-            "that restores HP\n"
+            "매우 달콤한 주스.\n"
+            "포켓몬 1마리의 HP를\n"
         #if I_HEALTH_RECOVERY >= GEN_7
-            "by 70 points."),
+            "70만큼 회복한다."),
         #else
-            "by 80 points."),
+            "80만큼 회복한다."),
         #endif
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
@@ -753,9 +754,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 600 : 500,
         .holdEffectParam = 100,
         .description = COMPOUND_STRING(
-            "A nutritious milk\n"
-            "that restores HP\n"
-            "by 100 points."),
+            "영양 만점의 우유.\n"
+            "포켓몬 1마리의 HP를\n"
+            "100만큼 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -772,12 +773,12 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("힘의가루"),
         .price = 500,
         .description = COMPOUND_STRING(
-            "A bitter powder\n"
-            "that restores HP\n"
+            "매우 쓴 가루약.\n"
+            "포켓몬 1마리의 HP를\n"
         #if I_HEALTH_RECOVERY >= GEN_7
-            "by 60 points."),
+            "60만큼 회복한다."),
         #else
-            "by 50 points."),
+            "50만큼 회복한다."),
         #endif
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
@@ -795,12 +796,12 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("힘의뿌리"),
         .price = (I_PRICE >= GEN_7) ? 1200 : 800,
         .description = COMPOUND_STRING(
-            "A bitter root\n"
-            "that restores HP\n"
+            "매우 쓴 뿌리.\n"
+            "포켓몬 1마리의 HP를\n"
         #if I_HEALTH_RECOVERY >= GEN_7
-            "by 120 points."),
+            "120만큼 회복한다."),
         #else
-            "by 200 points."),
+            "200만큼 회복한다."),
         #endif
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
@@ -818,9 +819,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("만능가루"),
         .price = (I_PRICE >= GEN_7) ? 300 : 450,
         .description = COMPOUND_STRING(
-            "A bitter powder\n"
-            "that heals all\n"
-            "status problems."),
+            "매우 쓴 가루약.\n"
+            "포켓몬 1마리의\n"
+            "상태 이상을 모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -837,9 +838,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("부활초"),
         .price = 2800,
         .description = COMPOUND_STRING(
-            "A very bitter herb\n"
-            "that revives a\n"
-            "fainted Pokémon."),
+            "매우 쓴 약초.\n"
+            "기절한 포켓몬 1마리의\n"
+            "HP를 모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -856,8 +857,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("해독제"),
         .price = (I_PRICE >= GEN_7) ? 200 : 100,
         .description = COMPOUND_STRING(
-            "Heals a poisoned\n"
-            "Pokémon."),
+            "스프레이식의 약.\n"
+            "포켓몬 1마리의\n"
+            "독 상태를 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -874,8 +876,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("마비치료제"),
         .price = (I_PRICE == GEN_7) ? 300 : 200,
         .description = COMPOUND_STRING(
-            "Heals a paralyzed\n"
-            "Pokémon."),
+            "스프레이식의 약.\n"
+            "포켓몬 1마리의\n"
+            "마비 상태를 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -898,8 +901,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 250,
     #endif
         .description = COMPOUND_STRING(
-            "Heals Pokémon\n"
-            "of a burn."),
+            "스프레이식의 약.\n"
+            "포켓몬 1마리의\n"
+            "화상 상태를 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -926,8 +930,9 @@ const struct ItemInfo gItemsInfo[] =
             "Heals Pokémon\n"
             "of frostbite."),
         #else
-            "Defrosts a frozen\n"
-            "Pokémon."),
+            "스프레이식의 약.\n"
+            "포켓몬 1마리의\n"
+            "얼음 상태를 회복한다."),
         #endif
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
@@ -951,8 +956,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 250,
     #endif
         .description = COMPOUND_STRING(
-            "Awakens a sleeping\n"
-            "Pokémon."),
+            "스프레이식의 약.\n"
+            "포켓몬 1마리의\n"
+            "잠듦 상태를 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -969,9 +975,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("만병통치제"),
         .price = (I_PRICE >= GEN_7) ? 400 : 600,
         .description = COMPOUND_STRING(
-            "Heals all the\n"
-            "status problems of\n"
-            "one Pokémon."),
+            "스프레이식의 약.\n"
+            "포켓몬 1마리의\n"
+            "상태 이상을 모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -989,9 +995,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_2) ? 1200 : 1,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "Restores the PP\n"
-            "of a selected move\n"
-            "by 10."),
+            "포켓몬이 기억하고 있는\n"
+            "기술 중 1개의 PP를\n"
+            "10만큼 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_PP_RECOVERY,
         .type = ITEM_USE_PARTY_MENU_MOVES,
@@ -1009,9 +1015,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_2) ? 2000 : 1,
         .holdEffectParam = 255,
         .description = COMPOUND_STRING(
-            "Fully restores the\n"
-            "PP of a selected\n"
-            "move."),
+            "포켓몬이 기억하고 있는\n"
+            "기술 중 1개의 PP를\n"
+            "모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_PP_RECOVERY,
         .type = ITEM_USE_PARTY_MENU_MOVES,
@@ -1029,8 +1035,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_2) ? 3000 : 1,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "Restores the PP\n"
-            "of all moves by 10."),
+            "포켓몬이 기억하고 있는\n"
+            "4개 기술의 PP를\n"
+            "10씩 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_PP_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1048,9 +1055,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_2) ? 4500 : 1,
         .holdEffectParam = 255,
         .description = COMPOUND_STRING(
-            "Fully restores the\n"
-            "PP of a Pokémon's\n"
-            "moves."),
+            "포켓몬이 기억하고 있는\n"
+            "4개 기술의 PP를\n"
+            "모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_PP_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1069,9 +1076,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESTORE_HP,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A 100% pure juice\n"
-            "that restores HP\n"
-            "by 20 points."),
+            "나무열매 100% 주스.\n"
+            "포켓몬 1마리의 HP를\n"
+            "20만큼 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1089,9 +1096,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("성스러운분말"),
         .price = (I_PRICE >= GEN_7) ? 50000 : 200,
         .description = COMPOUND_STRING(
-            "Fully revives and\n"
-            "restores all\n"
-            "fainted Pokémon."),
+            "기절해 버린\n"
+            "포켓몬 전원의 HP를\n"
+            "모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1108,9 +1115,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 3000 : 100,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A sweet chocolate\n"
-            "that restores HP\n"
-            "by 20 points."),
+            "지나칠 정도로 달콤한\n"
+            "초콜릿. 포켓몬 1마리의\n"
+            "HP를 20만큼 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1128,9 +1135,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("다이꿀"),
         .price = 8000,
         .description = COMPOUND_STRING(
-            "Revives a fainted\n"
-            "Pokémon with all\n"
-            "its HP."),
+            "다이맥스한 비퀸이 만든\n"
+            "꿀. 기절한 포켓몬 1마리의\n"
+            "HP를 모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1150,9 +1157,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("회색강정"),
         .price = 250,
         .description = COMPOUND_STRING(
-            "A local specialty\n"
-            "that heals all\n"
-            "status problems."),
+            "회색시티의 명물인 강정.\n"
+            "포켓몬 1마리의 상태 이상을\n"
+            "모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1169,9 +1176,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("분노의호두과자"),
         .price = (I_PRICE >= GEN_7) ? 350 : 300,
         .description = COMPOUND_STRING(
-            "A local specialty\n"
-            "that heals all\n"
-            "status problems."),
+            "황토마을의 명물인\n"
+            "호두과자. 포켓몬 1마리의\n"
+            "상태 이상을 모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1188,9 +1195,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("용암전병"),
         .price = (I_PRICE >= GEN_7) ? 350 : 200,
         .description = COMPOUND_STRING(
-            "A local specialty\n"
-            "that heals all\n"
-            "status problems."),
+            "용암마을의 명물인 전병.\n"
+            "포켓몬 1마리의\n"
+            "상태 이상을 모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1208,9 +1215,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("숲의양갱"),
         .price = (I_PRICE >= GEN_7) ? 350 : 200,
         .description = COMPOUND_STRING(
-            "A local specialty\n"
-            "that heals all\n"
-            "status problems."),
+            "영원시티의 숨은 명물.\n"
+            "포켓몬 1마리의\n"
+            "상태 이상을 모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1227,9 +1234,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("구름아이스"),
         .price = (I_PRICE >= GEN_7) ? 350 : 100,
         .description = COMPOUND_STRING(
-            "A local specialty\n"
-            "that heals all\n"
-            "status problems."),
+            "구름시티의 명물 아이스.\n"
+            "포켓몬 1마리의 상태 이상을\n"
+            "모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1246,9 +1253,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("미르갈레트"),
         .price = (I_PRICE >= GEN_7) ? 350 : 200,
         .description = COMPOUND_STRING(
-            "A local specialty\n"
-            "that heals all\n"
-            "status problems."),
+            "미르시티에서 인기 있는\n"
+            "과자. 포켓몬 1마리의 상태\n"
+            "이상을 모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1265,9 +1272,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("사라사블레"),
         .price = (I_PRICE >= GEN_7) ? 350 : 200,
         .description = COMPOUND_STRING(
-            "A local specialty\n"
-            "that heals all\n"
-            "status problems."),
+            "사라시티의 명물 사블레.\n"
+            "포켓몬 1마리의 상태 이상을\n"
+            "모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1284,9 +1291,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("큰 말라사다"),
         .price = 350,
         .description = COMPOUND_STRING(
-            "A local specialty\n"
-            "that heals all\n"
-            "status problems."),
+            "알로라의 명물인 튀긴 빵.\n"
+            "포켓몬 1마리의\n"
+            "상태 이상을 모두 회복한다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1305,8 +1312,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("맥스업"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-            "Raises the base HP\n"
-            "of one Pokémon."),
+            "포켓몬의 영양 드링크.\n"
+            "포켓몬 1마리의 HP\n"
+            "기초 포인트를 올린다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1322,9 +1330,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("타우린"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-            "Raises the base\n"
-            "Attack stat of one\n"
-            "Pokémon."),
+            "포켓몬의 영양 드링크.\n"
+            "포켓몬 1마리의 공격\n"
+            "기초 포인트를 올린다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1340,9 +1348,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("사포닌"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-            "Raises the base\n"
-            "Defense stat of\n"
-            "one Pokémon."),
+            "포켓몬의 영양 드링크.\n"
+            "포켓몬 1마리의 방어\n"
+            "기초 포인트를 올린다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1358,9 +1366,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("리보플라빈"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-            "Raises the base\n"
-            "Sp. Atk stat of one\n"
-            "Pokémon."),
+            "포켓몬의 영양 드링크.\n"
+            "포켓몬 1마리의 특수공격\n"
+            "기초 포인트를 올린다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1376,9 +1384,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("키토산"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-            "Raises the base\n"
-            "Sp. Def stat of one\n"
-            "Pokémon."),
+            "포켓몬의 영양 드링크.\n"
+            "포켓몬 1마리의 특수방어\n"
+            "기초 포인트를 올린다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1395,9 +1403,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("알칼로이드"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-            "Raises the base\n"
-            "Speed stat of one\n"
-            "Pokémon."),
+            "포켓몬의 영양 드링크.\n"
+            "포켓몬 1마리의 스피드\n"
+            "기초 포인트를 올린다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1419,9 +1427,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 1,
     #endif
         .description = COMPOUND_STRING(
-            "Raises the maximum\n"
-            "PP of a selected\n"
-            "move."),
+            "포켓몬이 기억하고 있는\n"
+            "기술 중 1개의 PP 최대치를\n"
+            "조금 올린다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1438,9 +1446,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("포인트맥스"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-            "Raises the PP of a\n"
-            "move to its maximum\n"
-            "points."),
+            "기억하고 있는 기술 중\n"
+            "1개의 PP 최대치를\n"
+            "최고까지 올린다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1458,8 +1466,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("체력깃털"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-            "Raises the base HP\n"
-            "of one Pokémon."),
+            "포켓몬에게 사용하는 도구.\n"
+            "포켓몬 1마리의 HP\n"
+            "기초 포인트를 조금 올린다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1475,9 +1484,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("근력깃털"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-            "Raises the base\n"
-            "Attack stat of one\n"
-            "Pokémon."),
+            "포켓몬에게 사용하는 도구.\n"
+            "포켓몬 1마리의 공격\n"
+            "기초 포인트를 조금 올린다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1493,9 +1502,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("저항력깃털"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-            "Raises the base\n"
-            "Defense stat of\n"
-            "one Pokémon."),
+            "포켓몬에게 사용하는 도구.\n"
+            "포켓몬 1마리의 방어\n"
+            "기초 포인트를 조금 올린다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1511,9 +1520,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("지력깃털"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-            "Raises the base\n"
-            "Sp. Atk stat of one\n"
-            "Pokémon."),
+            "포켓몬에게 사용하는 도구.\n"
+            "포켓몬 1마리의 특수공격\n"
+            "기초 포인트를 조금 올린다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1529,9 +1538,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("정신력깃털"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-            "Raises the base\n"
-            "Sp. Def stat of one\n"
-            "Pokémon."),
+            "포켓몬에게 사용하는 도구.\n"
+            "포켓몬 1마리의 특수방어\n"
+            "기초 포인트를 조금 올린다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1547,9 +1556,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("순발력깃털"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-            "Raises the base\n"
-            "Speed stat of one\n"
-            "Pokémon."),
+            "포켓몬에게 사용하는 도구.\n"
+            "포켓몬 1마리의 스피드\n"
+            "기초 포인트를 조금 올린다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1574,9 +1583,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "A capsule that\n"
-            "allows a Pokémon to\n"
-            "switch Abilities."),
+            "2종류의 특성을 가진\n"
+            "포켓몬에게 쓰면 다른\n"
+            "특성으로 바꿀 수 있는 캡슐."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_PARTY_MENU,
@@ -1592,9 +1601,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_9) ? 250000 : 20,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Changes a regular\n"
-            "Ability to a\n"
-            "rarer Ability."),
+            "일반적인 특성을 가진\n"
+            "포켓몬에게 사용하면 희귀한\n"
+            "특성으로 바꿀 수 있는 패치."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_PARTY_MENU,
@@ -1610,9 +1619,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("외로움민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Attack and\n"
-            "lowers Defense."),
+            "향기를 맡으면 공격이\n"
+            "잘 오르고 방어는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1628,9 +1637,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("고집민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Attack and\n"
-            "lowers Sp. Atk."),
+            "향기를 맡으면 공격이\n"
+            "잘 오르고 특수공격은 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1646,9 +1655,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("개구쟁이민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Attack and\n"
-            "lowers Sp. Def."),
+            "향기를 맡으면 공격이\n"
+            "잘 오르고 특수방어는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1664,9 +1673,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("용감민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Attack and\n"
-            "lowers Speed."),
+            "향기를 맡으면 공격이\n"
+            "잘 오르고 스피드는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1682,9 +1691,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("대담민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Defense and\n"
-            "lowers Attack."),
+            "향기를 맡으면 방어가\n"
+            "잘 오르고 공격은 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1700,9 +1709,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("장난꾸러기민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Defense and\n"
-            "lowers Sp. Atk."),
+            "향기를 맡으면 방어가\n"
+            "잘 오르고 특수공격은 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1718,9 +1727,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("촐랑민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Defense and\n"
-            "lowers Sp. Def."),
+            "향기를 맡으면 방어가\n"
+            "잘 오르고 특수방어는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1736,9 +1745,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("무사태평민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Defense and\n"
-            "lowers Speed."),
+            "향기를 맡으면 방어가\n"
+            "잘 오르고 스피드는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1754,9 +1763,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("조심민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Sp. Atk and\n"
-            "lowers Attack."),
+            "향기를 맡으면 특수공격이\n"
+            "잘 오르고 공격은 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1772,9 +1781,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("의젓민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Sp. Atk and\n"
-            "lowers Defense."),
+            "향기를 맡으면 특수공격이\n"
+            "잘 오르고 방어는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1790,9 +1799,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("덜렁민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Sp. Atk and\n"
-            "lowers Sp. Def."),
+            "향기를 맡으면 특수공격이\n"
+            "잘 오르고 특수방어는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1808,9 +1817,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("냉정민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Sp. Atk and\n"
-            "lowers Speed."),
+            "향기를 맡으면 특수공격이\n"
+            "잘 오르고 스피드는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1826,9 +1835,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("차분민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Sp. Def and\n"
-            "lowers Attack."),
+            "향기를 맡으면 특수방어가\n"
+            "잘 오르고 공격은 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1844,9 +1853,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("얌전민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Sp. Def and\n"
-            "lowers Defense."),
+            "향기를 맡으면 특수방어가\n"
+            "잘 오르고 방어는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1862,9 +1871,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("신중민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Sp. Def and\n"
-            "lowers Sp. Atk."),
+            "향기를 맡으면 특수방어가\n"
+            "잘 오르고 특수공격은 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1880,9 +1889,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("건방민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Sp. Def and\n"
-            "lowers Speed."),
+            "향기를 맡으면 특수방어가\n"
+            "잘 오르고 스피드는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1898,9 +1907,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("겁쟁이민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Speed and\n"
-            "lowers Attack."),
+            "향기를 맡으면 스피드가\n"
+            "잘 오르고 공격은 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1916,9 +1925,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("성급민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Speed and\n"
-            "lowers Defense."),
+            "향기를 맡으면 스피드가\n"
+            "잘 오르고 방어는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1934,9 +1943,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("명랑민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Speed and\n"
-            "lowers Sp. Atk."),
+            "향기를 맡으면 스피드가\n"
+            "잘 오르고 특수공격은 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1952,9 +1961,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("천진난만민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "raises Speed and\n"
-            "lowers Sp. Def."),
+            "향기를 맡으면 스피드가\n"
+            "잘 오르고 특수방어는 잘\n"
+            "오르지 않게 되는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1970,9 +1979,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("성실민트"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-            "When smelled, it\n"
-            "makes a Pokémon's\n"
-            "stats grow equally."),
+            "향기를 맡으면 공격·방어·\n"
+            "특수공격·특수방어·스피드가\n"
+            "골고루 오르는 민트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1991,9 +2000,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("이상한사탕"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 4800,
         .description = COMPOUND_STRING(
-            "Raises the level\n"
-            "of a Pokémon by\n"
-            "one."),
+            "에너지가 가득한 사탕.\n"
+            "먹이면 포켓몬 1마리의\n"
+            "레벨이 1만큼 올라간다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -2011,9 +2020,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 20,
         .holdEffectParam = EXP_100,
         .description = COMPOUND_STRING(
-            "Grants a very small\n"
-            "amount of Exp. to\n"
-            "a single Pokémon."),
+            "에너지가 가득한 사탕.\n"
+            "먹이면 포켓몬 1마리의\n"
+            "경험치가 아주 조금 오른다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -2031,9 +2040,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 240,
         .holdEffectParam = EXP_800,
         .description = COMPOUND_STRING(
-            "Grants a small\n"
-            "amount of Exp. to\n"
-            "a single Pokémon."),
+            "에너지가 가득한 사탕.\n"
+            "먹이면 포켓몬 1마리의\n"
+            "경험치가 조금 올라간다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -2051,9 +2060,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 1000,
         .holdEffectParam = EXP_3000,
         .description = COMPOUND_STRING(
-            "Grants a moderate\n"
-            "amount of Exp. to\n"
-            "a single Pokémon."),
+            "에너지가 가득한 사탕.\n"
+            "먹이면 포켓몬 1마리의\n"
+            "경험치가 올라간다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -2071,9 +2080,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .holdEffectParam = EXP_10000,
         .description = COMPOUND_STRING(
-            "Grants a large\n"
-            "amount of Exp. to\n"
-            "a single Pokémon."),
+            "에너지가 가득한 사탕.\n"
+            "먹이면 포켓몬 1마리의\n"
+            "경험치가 많이 올라간다."),
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -2129,9 +2138,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("파랑비드로"),
         .price = (I_PRICE >= GEN_7) ? 20 : 100,
         .description = COMPOUND_STRING(
-            "A glass flute that\n"
-            "awakens sleeping\n"
-            "Pokémon."),
+            "파란 유리로 만들어진 피리.\n"
+            "잠듦 상태를\n"
+            "회복한다."),
         .notConsumed = TRUE,
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_FLUTE,
@@ -2149,9 +2158,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("노랑비드로"),
         .price = (I_PRICE >= GEN_7) ? 20 : 300,
         .description = COMPOUND_STRING(
-            "A glass flute that\n"
-            "snaps Pokémon\n"
-            "out of confusion."),
+            "노란 유리로 만들어진 피리.\n"
+            "혼란 상태를\n"
+            "회복한다."),
         .notConsumed = TRUE,
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_FLUTE,
@@ -2169,9 +2178,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("빨강비드로"),
         .price = (I_PRICE >= GEN_7) ? 20 : 200,
         .description = COMPOUND_STRING(
-            "A glass flute that\n"
-            "snaps Pokémon\n"
-            "out of attraction."),
+            "빨간 유리로 만들어진 피리.\n"
+            "헤롱헤롱 상태를\n"
+            "회복한다."),
         .notConsumed = TRUE,
         .pocket = POCKET_MEDICINE,
         .sortType = ITEM_TYPE_FLUTE,
@@ -2192,9 +2201,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 20 : 400,
         .holdEffectParam = 50,
         .description = COMPOUND_STRING(
-            "A glass flute that\n"
-            "keeps away wild\n"
-            "Pokémon."),
+            "유리로 만든 검은 피리.\n"
+            "불면 야생 포켓몬이\n"
+            "나타날 확률이 낮아진다."),
         .notConsumed = TRUE,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FLUTE,
@@ -2211,8 +2220,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 20 : 500,
         .holdEffectParam = 150,
         .description = COMPOUND_STRING(
-            "A glass flute that\n"
-            "lures wild Pokémon."),
+            "유리로 만든 하얀 피리.\n"
+            "불면 야생 포켓몬이\n"
+            "나타날 확률이 높아진다."),
         .notConsumed = TRUE,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FLUTE,
@@ -2231,9 +2241,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 400 : 350,
         .holdEffectParam = 100,
         .description = COMPOUND_STRING(
-            "Repels weak wild\n"
-            "Pokémon for 100\n"
-            "steps."),
+            "사용하면 잠시 동안\n"
+            "약한 야생 포켓몬이\n"
+            "전혀 나오지 않게 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
@@ -2249,9 +2259,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 700 : 500,
         .holdEffectParam = 200,
         .description = COMPOUND_STRING(
-            "Repels weak wild\n"
-            "Pokémon for 200\n"
-            "steps."),
+            "200보 걸어가는 동안\n"
+            "약한 야생 포켓몬이\n"
+            "전혀 나오지 않게 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
@@ -2267,9 +2277,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 900 : 700,
         .holdEffectParam = 250,
         .description = COMPOUND_STRING(
-            "Repels weak wild\n"
-            "Pokémon for 250\n"
-            "steps."),
+            "250보 걸어가는 동안\n"
+            "약한 야생 포켓몬이\n"
+            "전혀 나오지 않게 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
@@ -2285,9 +2295,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 400,
         .holdEffectParam = 100,
         .description = COMPOUND_STRING(
-            "Makes Pokémon more\n"
-            "likely to appear\n"
-            "for 100 steps."),
+            "사용하면 잠시 동안\n"
+            "희귀한 포켓몬이\n"
+            "나오기 쉬워지는 향수."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
@@ -2323,9 +2333,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 900,
         .holdEffectParam = 250,
         .description = COMPOUND_STRING(
-            "Makes Pokémon more\n"
-            "likely to appear\n"
-            "for 250 steps."),
+            "250보 걸어가는\n"
+            "동안 희귀한 포켓몬이\n"
+            "나오기 쉬워지는 향수."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
@@ -2340,9 +2350,9 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("동굴탈출로프"),
         .description = COMPOUND_STRING(
-            "Use to escape\n"
-            "instantly from a\n"
-            "cave or a dungeon."),
+            "길고 튼튼한 끈.\n"
+            "동굴이나 던전에서\n"
+            "빠져나올 수 있다."),
     #if I_KEY_ESCAPE_ROPE >= GEN_8
         .price = 0,
         .importance = 1,
@@ -2369,9 +2379,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
         #if B_X_ITEMS_BUFF >= GEN_7
-            "Sharply raises the\n"
-            "Attack stat\n"
-            "during one battle."),
+            "배틀 중 공격을 크게\n"
+            "올린다. 볼에 넣으면\n"
+            "원래대로 돌아간다."),
         #else
             "Raises the stat\n"
             "Attack during one\n"
@@ -2395,9 +2405,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
         #if B_X_ITEMS_BUFF >= GEN_7
-            "Sharply raises the\n"
-            "Defense stat\n"
-            "during one battle."),
+            "배틀 중 방어를 크게\n"
+            "올린다. 볼에 넣으면\n"
+            "원래대로 돌아간다."),
         #else
             "Raises the stat\n"
             "Defense during one\n"
@@ -2421,9 +2431,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
         #if B_X_ITEMS_BUFF >= GEN_7
-            "Sharply raises the\n"
-            "Sp. Atk stat\n"
-            "during one battle."),
+            "배틀 중 특수공격을 크게\n"
+            "올린다. 볼에 넣으면\n"
+            "원래대로 돌아간다."),
         #else
             "Raises the stat\n"
             "Sp. Atk during one\n"
@@ -2447,9 +2457,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
         #if B_X_ITEMS_BUFF >= GEN_7
-            "Sharply raises the\n"
-            "Sp. Def stat\n"
-            "during one battle."),
+            "배틀 중인 포켓몬의\n"
+            "특수방어를 크게 올린다.\n"
+            "볼에 넣으면 원래대로 된다."),
         #else
             "Raises the stat\n"
             "Sp. Def during one\n"
@@ -2473,9 +2483,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
         #if B_X_ITEMS_BUFF >= GEN_7
-            "Sharply raises the\n"
-            "Speed stat\n"
-            "during one battle."),
+            "배틀 중 스피드를 크게\n"
+            "올린다. 볼에 넣으면\n"
+            "원래대로 돌아간다."),
         #else
             "Raises the stat\n"
             "Speed during one\n"
@@ -2500,9 +2510,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
         #if B_X_ITEMS_BUFF >= GEN_7
-            "Sharply raises\n"
-            "accuracy during\n"
-            "one battle."),
+            "배틀 중 명중률을 크게\n"
+            "올린다. 볼에 넣으면\n"
+            "원래대로 돌아간다."),
         #else
             "Raises accuracy\n"
             "of moves\n"
@@ -2524,9 +2534,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("크리티컬커터"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 650,
         .description = COMPOUND_STRING(
-            "Raises the\n"
-            "critical-hit ratio\n"
-            "during one battle."),
+            "급소에 맞기 쉬워진다.\n"
+            "한 번만 쓰며 볼에 넣으면\n"
+            "원래대로 돌아간다."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2544,9 +2554,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("이펙트가드"),
         .price = (I_PRICE >= GEN_7) ? 1500 : 700,
         .description = COMPOUND_STRING(
-            "Prevents stat\n"
-            "lowering when\n"
-            "used in battle."),
+            "배틀 중 5턴 동안\n"
+            "같은 편의 능력을\n"
+            "떨어뜨리지 않게 하는 도구."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -2569,9 +2579,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 1000,
     #endif
         .description = COMPOUND_STRING(
-            "Use to flee from\n"
-            "any battle with\n"
-            "a wild Pokémon."),
+            "포켓몬의 관심을 끄는 도구.\n"
+            "야생 포켓몬과의 배틀에서\n"
+            "반드시 도망칠 수 있다."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_BATTLE_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -2587,9 +2597,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("에나비꼬리"),
         .price = (I_PRICE >= GEN_7) ? 100 : 1000,
         .description = COMPOUND_STRING(
-            "Use to flee from\n"
-            "any battle with\n"
-            "a wild Pokémon."),
+            "포켓몬의 관심을 끄는 도구.\n"
+            "야생 포켓몬과의 배틀에서\n"
+            "반드시 도망칠 수 있다."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_BATTLE_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -2605,9 +2615,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("포켓풀"),
         .price = (I_PRICE >= GEN_7) ? 100 : 1000,
         .description = COMPOUND_STRING(
-            "Use to flee from\n"
-            "any battle with\n"
-            "a wild Pokémon."),
+            "포켓몬의 관심을 끄는\n"
+            "도구. 야생 포켓몬과의\n"
+            "배틀에서 반드시 도망친다."),
         .pocket = POCKET_BATTLE_ITEMS,
         .sortType = ITEM_TYPE_BATTLE_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -2678,9 +2688,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("금구슬"),
         .price = 10000 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-            "A nugget of pure\n"
-            "gold. Can be sold at\n"
-            "a high price."),
+            "금색으로 반짝반짝 빛나는\n"
+            "순금으로 만들어진 구슬.\n"
+            "상점에서 비싸게 팔린다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2701,9 +2711,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
     #endif
         .description = COMPOUND_STRING(
-            "A big nugget of\n"
-            "gold. Can be sold at\n"
-            "a high price."),
+            "금색으로 반짝반짝 빛나는\n"
+            "순금으로 만들어진 큰 구슬.\n"
+            "상점에서 비싸게 팔린다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2718,9 +2728,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("작은버섯"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-            "A plain mushroom\n"
-            "that would sell\n"
-            "at a cheap price."),
+            "작고 진귀한 버섯.\n"
+            "일부 마니아 사이에서는\n"
+            "매우 인기가 높다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2735,9 +2745,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("큰버섯"),
         .price = 5000 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-            "A rare mushroom\n"
-            "that would sell at a\n"
-            "high price."),
+            "크고 진귀한 버섯.\n"
+            "일부 마니아 사이에서는\n"
+            "매우 인기가 높다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2758,9 +2768,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
     #endif
         .description = COMPOUND_STRING(
-            "Gives off a nice\n"
-            "fragrance. It would\n"
-            "sell at a high price."),
+            "주변 일대에 좋은 향기가\n"
+            "퍼지는 희귀한 버섯.\n"
+            "상점에서 비싸게 팔린다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2775,9 +2785,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("진주"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR: 1400,
         .description = COMPOUND_STRING(
-            "A pretty pearl\n"
-            "that would sell at a\n"
-            "cheap price."),
+            "예쁜 은색으로 빛나는\n"
+            "자그마한 진주.\n"
+            "상점에서 싸게 팔린다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2792,9 +2802,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("큰진주"),
         .price = (I_PRICE >= GEN_7) ? 8000 * TREASURE_FACTOR: 7500,
         .description = COMPOUND_STRING(
-            "A lovely large pearl\n"
-            "that would sell at a\n"
-            "high price."),
+            "예쁜 은색으로 빛나는\n"
+            "상당히 큰 낱알의 진주.\n"
+            "상점에서 비싸게 팔린다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2817,9 +2827,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
     #endif
         .description = COMPOUND_STRING(
-            "Very large pearls\n"
-            "that would sell at a\n"
-            "high price."),
+            "예쁜 은색으로 빛나는\n"
+            "매우 큰 낱알의 진주.\n"
+            "상점에서 비싸게 팔린다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2834,9 +2844,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("별의모래"),
         .price = (I_PRICE >= GEN_7) ? 3000 * TREASURE_FACTOR: 2000,
         .description = COMPOUND_STRING(
-            "Beautiful red sand.\n"
-            "Can be sold at a\n"
-            "high price."),
+            "감촉이 보슬보슬한\n"
+            "빨갛고 예쁜 모래.\n"
+            "상점에서 싸게 팔린다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2851,9 +2861,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("별의조각"),
         .price = (I_PRICE >= GEN_7) ? 12000 * TREASURE_FACTOR: 9800,
         .description = COMPOUND_STRING(
-            "A red gem shard.\n"
-            "It would sell for a\n"
-            "very high price."),
+            "반짝반짝 빨갛게 빛나는\n"
+            "예쁜 보석 조각.\n"
+            "상점에서 비싸게 팔린다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2876,9 +2886,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
     #endif
         .description = COMPOUND_STRING(
-            "A fallen shard of\n"
-            "a comet. It would\n"
-            "sell at a high price."),
+            "혜성이 가까워졌을 때\n"
+            "지표면에 떨어진 조각.\n"
+            "상점에서 비싸게 팔린다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2893,9 +2903,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("여울소금"),
         .price = 20,
         .description = COMPOUND_STRING(
-            "Salt obtained from\n"
-            "deep inside the\n"
-            "Shoal Cave."),
+            "여울의 동굴에서\n"
+            "발견한 소금."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2910,9 +2919,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("여울조개껍질"),
         .price = 20,
         .description = COMPOUND_STRING(
-            "A seashell found\n"
-            "deep inside the\n"
-            "Shoal Cave."),
+            "여울의 동굴에서\n"
+            "발견한 조개껍질."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2927,9 +2935,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("빨강조각"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 200,
         .description = COMPOUND_STRING(
-            "A shard from an\n"
-            "ancient item. Can\n"
-            "be sold cheaply."),
+            "빨간 작은 조각.\n"
+            "옛날에 만들어진 어떤\n"
+            "도구의 일부인 듯하다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -2944,9 +2952,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("파랑조각"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 200,
         .description = COMPOUND_STRING(
-            "A shard from an\n"
-            "ancient item. Can\n"
-            "be sold cheaply."),
+            "파란 작은 조각.\n"
+            "옛날에 만들어진 어떤\n"
+            "도구의 일부인 듯하다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -2961,9 +2969,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("노랑조각"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 200,
         .description = COMPOUND_STRING(
-            "A shard from an\n"
-            "ancient item. Can\n"
-            "be sold cheaply."),
+            "노란 작은 조각.\n"
+            "옛날에 만들어진 어떤\n"
+            "도구의 일부인 듯하다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -2978,9 +2986,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("초록조각"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 200,
         .description = COMPOUND_STRING(
-            "A shard from an\n"
-            "ancient item. Can\n"
-            "be sold cheaply."),
+            "초록색 작은 조각.\n"
+            "옛날에 만들어진 어떤\n"
+            "도구의 일부인 듯하다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -2995,9 +3003,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("하트비늘"),
         .price = 100,
         .description = COMPOUND_STRING(
-            "A lovely scale.\n"
-            "It is coveted by\n"
-            "collectors."),
+            "예쁜 하트 모양의 무척\n"
+            "진귀한 비늘. 받으면\n"
+            "좋아하는 사람도 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -3019,9 +3027,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 100,
     #endif
         .description = COMPOUND_STRING(
-            "A sweet honey that\n"
-            "attracts wild\n"
-            "Pokémon when used."),
+            "풀밭이나 동굴에서 쓰면\n"
+            "달콤한 냄새에 이끌려\n"
+            "야생 포켓몬이 나타난다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_FIELD,
@@ -3036,9 +3044,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("귀중한뼈"),
         .price = (I_PRICE >= GEN_7) ? 5000 * TREASURE_FACTOR: 10000,
         .description = COMPOUND_STRING(
-            "A bone for study\n"
-            "that would sell at a\n"
-            "high price."),
+            "포켓몬 고고학에 있어\n"
+            "매우 귀중한 뼈.\n"
+            "상점에서 비싸게 팔린다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -3053,9 +3061,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("쐐기돌"),
         .price = 2100,
         .description = COMPOUND_STRING(
-            "A vital item. Voices\n"
-            "can be heard from\n"
-            "it occasionally."),
+            "돌탑을 지탱하는\n"
+            "중요한 돌. 가끔 돌에서\n"
+            "목소리가 들린다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -3070,9 +3078,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("고운깃털"),
         .price = (I_PRICE >= GEN_7) ? 1000 * TREASURE_FACTOR: 200,
         .description = COMPOUND_STRING(
-            "A regular feather\n"
-            "that has no effect\n"
-            "on Pokémon."),
+            "아름답기만 할 뿐\n"
+            "아무 효과도 없는\n"
+            "지극히 평범한 깃털."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -3206,9 +3214,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("이상한장식품"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 10,
         .description = COMPOUND_STRING(
-            "An ornament that\n"
-            "depicts a Pokémon\n"
-            "from ALOLA."),
+            "알로라지방에서 예로부터\n"
+            "수호신으로 여겨지는 신비한\n"
+            "포켓몬을 본떠 만든 장식품."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -3224,9 +3232,9 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("조개화석"),
         .description = COMPOUND_STRING(
-            "A piece of an\n"
-            "ancient marine\n"
-            "Pokémon's seashell."),
+            "오랜 옛날 바다에 살았던\n"
+            "고대 포켓몬의 화석.\n"
+            "조개껍질의 일부인 듯하다."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .pocket = POCKET_ITEMS,
@@ -3247,9 +3255,9 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("껍질화석"),
         .description = COMPOUND_STRING(
-            "A piece of an\n"
-            "ancient marine\n"
-            "Pokémon's shell."),
+            "오랜 옛날 바다에 살았던\n"
+            "고대 포켓몬의 화석.\n"
+            "등껍질의 일부인 듯하다."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .pocket = POCKET_ITEMS,
@@ -3270,9 +3278,9 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("비밀의호박"),
         .description = COMPOUND_STRING(
-            "A stone containing\n"
-            "the genes of an\n"
-            "ancient Pokémon."),
+            "고대 포켓몬의 유전자가\n"
+            "갇혀 있는 호박. 붉은 기가\n"
+            "돌면서 약간 투명하다."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = 1000,
         .pocket = POCKET_ITEMS,
@@ -3293,9 +3301,9 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("뿌리화석"),
         .description = COMPOUND_STRING(
-            "A fossil of an\n"
-            "ancient, seafloor-\n"
-            "dwelling Pokémon."),
+            "오랜 옛날 바다에 살았던\n"
+            "고대 포켓몬의 화석.\n"
+            "뿌리의 일부인 듯하다."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .pocket = POCKET_ITEMS,
@@ -3316,9 +3324,9 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("발톱화석"),
         .description = COMPOUND_STRING(
-            "A fossil of an\n"
-            "ancient, seafloor-\n"
-            "dwelling Pokémon."),
+            "오랜 옛날 바다에 살았던\n"
+            "고대 포켓몬의 화석.\n"
+            "발톱의 일부인 듯하다."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .pocket = POCKET_ITEMS,
@@ -4113,9 +4121,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("복고메일"),
         .price = 50,
         .description = COMPOUND_STRING(
-            "Mail featuring the\n"
-            "drawings of three\n"
-            "Pokémon."),
+            "3마리의 포켓몬이\n"
+            "프린트된 편지지.\n"
+            "포켓몬에게 맡길 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -4132,9 +4140,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("불꽃의돌"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Makes certain\n"
-            "species of Pokémon\n"
-            "evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 돌.\n"
+            "주황색을 띠고 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4150,9 +4158,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("물의돌"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Makes certain\n"
-            "species of Pokémon\n"
-            "evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 돌.\n"
+            "투명한 푸른색을 띠고 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4168,9 +4176,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("천둥의돌"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Makes certain\n"
-            "species of Pokémon\n"
-            "evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 돌.\n"
+            "천둥번개 무늬가 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4186,9 +4194,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("리프의돌"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Makes certain\n"
-            "species of Pokémon\n"
-            "evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 돌.\n"
+            "잎사귀 무늬가 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4204,9 +4212,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("얼음의돌"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Makes certain\n"
-            "species of Pokémon\n"
-            "evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 돌.\n"
+            "눈송이 무늬가 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4222,9 +4230,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("태양의돌"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Makes certain\n"
-            "species of Pokémon\n"
-            "evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 돌.\n"
+            "태양처럼 빨갛다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4248,9 +4256,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 10000,
     #endif
         .description = COMPOUND_STRING(
-            "Makes certain\n"
-            "species of Pokémon\n"
-            "evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 돌.\n"
+            "밤하늘처럼 까맣다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4266,9 +4274,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("빛의돌"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Makes certain\n"
-            "species of Pokémon\n"
-            "evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 돌.\n"
+            "빛처럼 눈부시다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4284,9 +4292,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("어둠의돌"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Makes certain\n"
-            "species of Pokémon\n"
-            "evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 돌.\n"
+            "칠흑처럼 어둡다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4302,9 +4310,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("각성의돌"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Makes certain\n"
-            "species of Pokémon\n"
-            "evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 돌.\n"
+            "눈동자처럼 아름답다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4320,9 +4328,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("달콤한사과"),
         .price = 2200,
         .description = COMPOUND_STRING(
-            "A peculiar apple\n"
-            "that makes certain\n"
-            "Pokémon evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 사과.\n"
+            "엄청나게 달다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4338,9 +4346,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("새콤한사과"),
         .price = 2200,
         .description = COMPOUND_STRING(
-            "A peculiar apple\n"
-            "that makes certain\n"
-            "Pokémon evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 사과.\n"
+            "엄청나게 새콤하다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4356,9 +4364,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("깨진포트"),
         .price = 1600,
         .description = COMPOUND_STRING(
-            "A peculiar teapot\n"
-            "that makes certain\n"
-            "Pokémon evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 포트.\n"
+            "깨졌지만 차는 맛있어진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4374,9 +4382,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("이빠진포트"),
         .price = 38000,
         .description = COMPOUND_STRING(
-            "A peculiar teapot\n"
-            "that makes certain\n"
-            "Pokémon evolve."),
+            "특정 포켓몬을 진화시키는\n"
+            "이상한 포트. 이가\n"
+            "빠졌지만 차는 맛있어진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4392,9 +4400,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("가라두구팔찌"),
         .price = 20000,
         .description = COMPOUND_STRING(
-            "A cuff that\n"
-            "makes Galarian\n"
-            "Slowpoke happy."),
+            "가라르지방의 야돈이\n"
+            "차면 기뻐하는 팔찌.\n"
+            "가라두구가지를 엮었다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4410,9 +4418,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("가라두구머리장식"),
         .price = 20000,
         .description = COMPOUND_STRING(
-            "A wreath that\n"
-            "makes Galarian\n"
-            "Slowpoke happy."),
+            "가라르지방의 야돈이\n"
+            "쓰면 기뻐하는 머리 장식.\n"
+            "가라두구가지를 엮었다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4429,9 +4437,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 20000,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A strange scale\n"
-            "held by Dragon-\n"
-            "type Pokémon."),
+            "단단하고 튼튼한 비늘.\n"
+            "드래곤타입의 포켓몬이\n"
+            "지니고 있는 경우가 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4447,8 +4455,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("업그레이드"),
         .price = 20000,
         .description = COMPOUND_STRING(
-            "A peculiar box made\n"
-            "by Silph Co."),
+            "안에 여러 가지 정보가\n"
+            "가득한 투명한 기계다.\n"
+            "실프주식회사 제품."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4464,9 +4473,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("프로텍터"),
         .price = 20000,
         .description = COMPOUND_STRING(
-            "A protective item.\n"
-            "It is loved by\n"
-            "a certain Pokémon."),
+            "매우 단단하고 무거운\n"
+            "프로텍터. 어떤 포켓몬이\n"
+            "좋아하는 물건이다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4482,9 +4491,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("에레키부스터"),
         .price = 20000,
         .description = COMPOUND_STRING(
-            "A box of electric\n"
-            "energy loved by\n"
-            "a certain Pokémon."),
+            "전기 에너지가 가득한\n"
+            "상자. 어떤 포켓몬이\n"
+            "좋아하는 물건이다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4500,9 +4509,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("마그마부스터"),
         .price = 20000,
         .description = COMPOUND_STRING(
-            "A box of magma\n"
-            "energy loved by\n"
-            "a certain Pokémon."),
+            "마그마 에너지가 가득한\n"
+            "상자. 어떤 포켓몬이\n"
+            "좋아하는 물건이다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4518,9 +4527,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("괴상한패치"),
         .price = 20000,
         .description = COMPOUND_STRING(
-            "A transparent\n"
-            "device overflowing\n"
-            "with dubious data."),
+            "안에 괴상한 정보가\n"
+            "가득한 투명한 기계다.\n"
+            "제작자 불명."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4536,9 +4545,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("영계의천"),
         .price = 20000,
         .description = COMPOUND_STRING(
-            "A cloth imbued with\n"
-            "energy loved by\n"
-            "a certain Pokémon."),
+            "무섭고 강한 영력이 담겨\n"
+            "있는 천. 어떤 포켓몬이\n"
+            "좋아하는 물건이다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4560,9 +4569,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 20000,
     #endif
         .description = COMPOUND_STRING(
-            "A mysterious scale\n"
-            "that makes certain\n"
-            "Pokémon evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 비늘.\n"
+            "무지갯빛으로 빛나고 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4578,9 +4587,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("휘핑팝"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
         .description = COMPOUND_STRING(
-            "A soft and sweet\n"
-            "treat loved by\n"
-            "a certain Pokémon."),
+            "풍성하게 거품을 낸\n"
+            "살짝 달콤한 크림.\n"
+            "어떤 포켓몬이 좋아한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4596,9 +4605,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("향기주머니"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
         .description = COMPOUND_STRING(
-            "A sachet with\n"
-            "perfumes loved by\n"
-            "a certain Pokémon."),
+            "어떤 포켓몬이 좋아하는\n"
+            "향료가 들어 있는 주머니.\n"
+            "향기가 은은하게 난다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4614,9 +4623,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("동글동글돌"),
         .price = 20000,
         .description = COMPOUND_STRING(
-            "Makes certain\n"
-            "species of Pokémon\n"
-            "evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 돌.\n"
+            "구슬처럼 둥글다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4632,9 +4641,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("딸기사탕공예"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-            "Strawberry-shaped\n"
-            "sweet. When held by\n"
-            "Milcery, it's happy."),
+            "딸기 모양의 사탕공예.\n"
+            "마빌크에게 지니게 하면\n"
+            "빙빙 돌며 기뻐한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4649,9 +4658,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("하트사탕공예"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-            "A heart-shaped\n"
-            "sweet. When held by\n"
-            "Milcery, it's happy."),
+            "하트 모양의 사탕공예.\n"
+            "마빌크에게 지니게 하면\n"
+            "빙빙 돌며 기뻐한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4666,9 +4675,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("베리사탕공예"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-            "A berry-shaped\n"
-            "sweet. When held by\n"
-            "Milcery, it's happy."),
+            "베리 모양의 사탕공예.\n"
+            "마빌크에게 지니게 하면\n"
+            "빙빙 돌며 기뻐한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4683,9 +4692,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("네잎사탕공예"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-            "A clover-shaped\n"
-            "sweet. When held by\n"
-            "Milcery, it's happy."),
+            "네잎클로버 모양 사탕공예.\n"
+            "마빌크에게 지니게 하면\n"
+            "빙빙 돌며 기뻐한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4700,9 +4709,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("꽃사탕공예"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-            "A flower-shaped\n"
-            "sweet. When held by\n"
-            "Milcery, it's happy."),
+            "꽃 모양의 사탕공예.\n"
+            "마빌크에게 지니게 하면\n"
+            "빙빙 돌며 기뻐한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4717,9 +4726,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("스타사탕공예"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-            "A star-shaped\n"
-            "sweet. When held by\n"
-            "Milcery, it's happy."),
+            "별 모양의 사탕공예.\n"
+            "마빌크에게 지니게 하면\n"
+            "빙빙 돌며 기뻐한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4734,9 +4743,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("리본사탕공예"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-            "A ribbon-shaped\n"
-            "sweet. When held by\n"
-            "Milcery, it's happy."),
+            "리본 모양의 사탕공예.\n"
+            "마빌크에게 지니게 하면\n"
+            "빙빙 돌며 기뻐한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4752,9 +4761,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 3000 : 200,
         .holdEffect = HOLD_EFFECT_PREVENT_EVOLVE,
         .description = COMPOUND_STRING(
-            "A wondrous hold\n"
-            "item that prevents\n"
-            "evolution."),
+            "포켓몬에게 지니게 하면\n"
+            "지닌 동안에는 진화하지\n"
+            "않게 되는 이상한 돌."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4772,9 +4781,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 300,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Flower nectar that\n"
-            "changes the form\n"
-            "of certain Pokémon."),
+            "다홍색 꽃의 꿀. 특정\n"
+            "포켓몬의 모습을 바꾼다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NECTAR,
         .type = ITEM_USE_PARTY_MENU,
@@ -4790,9 +4798,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 300,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Flower nectar that\n"
-            "changes the form\n"
-            "of certain Pokémon."),
+            "진노랑색 꽃의 꿀. 특정\n"
+            "포켓몬의 모습을 바꾼다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NECTAR,
         .type = ITEM_USE_PARTY_MENU,
@@ -4808,9 +4815,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 300,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Flower nectar that\n"
-            "changes the form\n"
-            "of certain Pokémon."),
+            "연분홍색 꽃의 꿀. 특정\n"
+            "포켓몬의 모습을 바꾼다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NECTAR,
         .type = ITEM_USE_PARTY_MENU,
@@ -4826,9 +4832,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 300,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Flower nectar that\n"
-            "changes the form\n"
-            "of certain Pokémon."),
+            "보라색 꽃의 꿀. 특정\n"
+            "포켓몬의 모습을 바꾼다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NECTAR,
         .type = ITEM_USE_PARTY_MENU,
@@ -4847,9 +4852,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Fire-type moves."),
+            "불꽃타입의 석판.\n"
+            "지니게 하면 불꽃타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4867,9 +4872,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Water-type moves."),
+            "물타입의 석판.\n"
+            "지니게 하면 물타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4887,9 +4892,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts Electric-\n"
-            "type moves."),
+            "전기타입의 석판.\n"
+            "지니게 하면 전기타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4907,9 +4912,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Grass-type moves."),
+            "풀타입의 석판.\n"
+            "지니게 하면 풀타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4927,9 +4932,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Ice-type moves."),
+            "얼음타입의 석판.\n"
+            "지니게 하면 얼음타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4947,9 +4952,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts Fighting-\n"
-            "type moves."),
+            "격투타입의 석판.\n"
+            "지니게 하면 격투타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4967,9 +4972,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Poison-type moves."),
+            "독타입의 석판.\n"
+            "지니게 하면 독타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4987,9 +4992,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Ground-type moves."),
+            "땅타입의 석판.\n"
+            "지니게 하면 땅타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -5007,9 +5012,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Flying-type moves."),
+            "비행타입의 석판.\n"
+            "지니게 하면 비행타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -5027,9 +5032,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts Psychic-\n"
-            "type moves."),
+            "에스퍼타입의 석판.\n"
+            "지니게 하면 에스퍼타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -5047,9 +5052,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Bug-type moves."),
+            "벌레타입의 석판.\n"
+            "지니게 하면 벌레타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -5067,9 +5072,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Rock-type moves."),
+            "바위타입의 석판.\n"
+            "지니게 하면 바위타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -5087,9 +5092,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Ghost-type moves."),
+            "고스트타입의 석판.\n"
+            "지니게 하면 고스트타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -5107,9 +5112,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Dragon-type moves."),
+            "드래곤타입의 석판.\n"
+            "지니게 하면 드래곤타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -5127,9 +5132,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Dark-type moves."),
+            "악타입의 석판.\n"
+            "지니게 하면 악타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -5147,9 +5152,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Steel-type moves."),
+            "강철타입의 석판.\n"
+            "지니게 하면 강철타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -5167,9 +5172,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Fairy-type moves."),
+            "페어리타입의 석판.\n"
+            "지니게 하면 페어리타입\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -5188,9 +5193,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 0 : 1000,
         .holdEffect = HOLD_EFFECT_DRIVE,
         .description = COMPOUND_STRING(
-            "Changes Techno\n"
-            "Blast to a\n"
-            "Water-type move."),
+            "게노세크트가 지니면\n"
+            "테크노버스터가\n"
+            "물타입이 되는 카세트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .type = ITEM_USE_BAG_MENU,
@@ -5207,9 +5212,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 0 : 1000,
         .holdEffect = HOLD_EFFECT_DRIVE,
         .description = COMPOUND_STRING(
-            "Changes Techno\n"
-            "Blast to an\n"
-            "Electric move."),
+            "게노세크트가 지니면\n"
+            "테크노버스터가\n"
+            "전기타입이 되는 카세트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .type = ITEM_USE_BAG_MENU,
@@ -5226,9 +5231,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 0 : 1000,
         .holdEffect = HOLD_EFFECT_DRIVE,
         .description = COMPOUND_STRING(
-            "Changes Techno\n"
-            "Blast to a\n"
-            "Fire-type move."),
+            "게노세크트가 지니면\n"
+            "테크노버스터가\n"
+            "불꽃타입이 되는 카세트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .type = ITEM_USE_BAG_MENU,
@@ -5245,9 +5250,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 0 : 1000,
         .holdEffect = HOLD_EFFECT_DRIVE,
         .description = COMPOUND_STRING(
-            "Changes Techno\n"
-            "Blast to an\n"
-            "Ice-type move."),
+            "게노세크트가 지니면\n"
+            "테크노버스터가\n"
+            "얼음타입이 되는 카세트."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .type = ITEM_USE_BAG_MENU,
@@ -5268,9 +5273,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Fire-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "불꽃타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5289,9 +5294,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Water-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "물타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5310,9 +5315,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Electric-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "전기타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5331,9 +5336,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Grass-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "풀타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5352,9 +5357,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Ice-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "얼음타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5373,9 +5378,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Fighting-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "격투타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5394,9 +5399,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Poison-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "독타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5415,9 +5420,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Ground-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "땅타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5436,9 +5441,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Flying-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "비행타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5457,9 +5462,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Psychic-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "에스퍼타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5478,9 +5483,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Bug-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "벌레타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5499,9 +5504,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Rock-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "바위타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5520,9 +5525,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Ghost-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "고스트타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5541,9 +5546,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Dragon-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "드래곤타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5562,9 +5567,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Dark-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "악타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5583,9 +5588,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Steel-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "강철타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5604,9 +5609,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Contains Fairy-\n"
-            "type data. Changes\n"
-            "Silvally's type."),
+            "페어리타입의 데이터가 들어\n"
+            "있는 메모리. 특정 포켓몬이\n"
+            "지니면 타입이 바뀐다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5622,9 +5627,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("녹슨검"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A hero used this\n"
-            "sword to halt a\n"
-            "terrible disaster."),
+            "옛 영웅이 재앙을 막는\n"
+            "데 썼다고 하는 검.\n"
+            "지금은 녹슬어 닳아 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -5638,9 +5643,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("녹슨방패"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A hero used this\n"
-            "shield to halt a\n"
-            "terrible disaster."),
+            "옛 영웅이 재앙을 막는\n"
+            "데 썼다고 하는 방패.\n"
+            "지금은 녹슬어 닳아 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -5657,9 +5662,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_PRIMAL_ORB,
         .description = COMPOUND_STRING(
-            "A red, glowing orb\n"
-            "said to contain an\n"
-            "ancient power."),
+            "호연지방의 전설과 깊은\n"
+            "연관이 있다고 전해지는\n"
+            "빨갛게 빛나는 구슬."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -5674,9 +5679,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_PRIMAL_ORB,
         .description = COMPOUND_STRING(
-            "A blue, glowing orb\n"
-            "said to contain an\n"
-            "ancient power."),
+            "호연지방의 전설과 깊은\n"
+            "연관이 있다고 전해지는\n"
+            "파랗게 빛나는 구슬."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -5693,9 +5698,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Venusaur to Mega\n"
-            "Evolve in battle."),
+            "이상해꽃이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5711,9 +5715,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Charizard to Mega\n"
-            "Evolve in battle."),
+            "리자몽이 지니면\n"
+            "배틀 중 메가리자몽X로\n"
+            "메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5729,9 +5733,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Charizard to Mega\n"
-            "Evolve in battle."),
+            "리자몽이 지니면\n"
+            "배틀 중 메가리자몽Y로\n"
+            "메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5747,9 +5751,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Blastoise to Mega\n"
-            "Evolve in battle."),
+            "거북왕이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5765,9 +5768,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Beedrill to Mega\n"
-            "Evolve in battle."),
+            "독침붕이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5783,9 +5785,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Pidgeot to Mega\n"
-            "Evolve in battle."),
+            "피죤투가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5801,9 +5802,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Alakazam to Mega\n"
-            "Evolve in battle."),
+            "후딘이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5819,9 +5819,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Slowbro to Mega\n"
-            "Evolve in battle."),
+            "야도란이 메가진화할 수\n"
+            "있게 되는 도구. 가라르의\n"
+            "모습에게는 효과가 없다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5837,9 +5837,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Gengar to Mega\n"
-            "Evolve in battle."),
+            "팬텀이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5855,9 +5854,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Kangaskhan to Mega\n"
-            "Evolve in battle."),
+            "캥카가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5873,9 +5871,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Pinsir to Mega\n"
-            "Evolve in battle."),
+            "쁘사이저가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5891,9 +5888,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Gyarados to Mega\n"
-            "Evolve in battle."),
+            "갸라도스가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5909,9 +5905,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Aerodactyl to Mega\n"
-            "Evolve in battle."),
+            "프테라가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5927,9 +5922,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Mewtwo to Mega\n"
-            "Evolve in battle."),
+            "뮤츠가 지니면\n"
+            "배틀 중 메가뮤츠X로\n"
+            "메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5945,9 +5940,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Mewtwo to Mega\n"
-            "Evolve in battle."),
+            "뮤츠가 지니면\n"
+            "배틀 중 메가뮤츠Y로\n"
+            "메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5963,9 +5958,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Ampharos to Mega\n"
-            "Evolve in battle."),
+            "전룡이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5981,9 +5975,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Steelix to Mega\n"
-            "Evolve in battle."),
+            "강철톤이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5999,9 +5992,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Scizor to Mega\n"
-            "Evolve in battle."),
+            "핫삼이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6017,9 +6009,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Heracross to Mega\n"
-            "Evolve in battle."),
+            "헤라크로스가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6035,9 +6026,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Houndoom to Mega\n"
-            "Evolve in battle."),
+            "헬가가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6053,9 +6043,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Tyranitar to Mega\n"
-            "Evolve in battle."),
+            "마기라스가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6071,9 +6060,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Sceptile to Mega\n"
-            "Evolve in battle."),
+            "나무킹이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6089,9 +6077,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Blaziken to Mega\n"
-            "Evolve in battle."),
+            "번치코가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6107,9 +6094,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Swampert to Mega\n"
-            "Evolve in battle."),
+            "대짱이가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6125,9 +6111,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Gardevoir to Mega\n"
-            "Evolve in battle."),
+            "가디안이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6143,9 +6128,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Sableye to Mega\n"
-            "Evolve in battle."),
+            "깜까미가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6161,9 +6145,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Mawile to Mega\n"
-            "Evolve in battle."),
+            "입치트가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6179,9 +6162,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Aggron to Mega\n"
-            "Evolve in battle."),
+            "보스로라가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6197,9 +6179,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Medicham to Mega\n"
-            "Evolve in battle."),
+            "요가램이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6215,9 +6196,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Manectric to Mega\n"
-            "Evolve in battle."),
+            "썬더볼트가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6233,9 +6213,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Sharpedo to Mega\n"
-            "Evolve in battle."),
+            "샤크니아가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6251,9 +6230,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Camerupt to Mega\n"
-            "Evolve in battle."),
+            "폭타가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6269,9 +6247,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Altaria to Mega\n"
-            "Evolve in battle."),
+            "파비코리가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6287,9 +6264,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Banette to Mega\n"
-            "Evolve in battle."),
+            "다크펫이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6305,9 +6281,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Absol to Mega\n"
-            "Evolve in battle."),
+            "앱솔이 메가진화할 수 있게\n"
+            "되는 도구. (메가앱솔)"),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6323,9 +6298,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Glalie to Mega\n"
-            "Evolve in battle."),
+            "얼음귀신이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6341,9 +6315,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Salamence to Mega\n"
-            "Evolve in battle."),
+            "보만다가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6359,9 +6332,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Metagross to Mega\n"
-            "Evolve in battle."),
+            "메타그로스가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6377,9 +6349,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Latias to Mega\n"
-            "Evolve in battle."),
+            "라티아스가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6395,9 +6366,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Latios to Mega\n"
-            "Evolve in battle."),
+            "라티오스가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6413,9 +6383,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Lopunny to Mega\n"
-            "Evolve in battle."),
+            "이어롭이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6431,9 +6400,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Garchomp to Mega\n"
-            "Evolve in battle."),
+            "한카리아스가 지니면\n"
+            "배틀 중 메가한카리아스로\n"
+            "메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6449,9 +6418,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Lucario to Mega\n"
-            "Evolve in battle."),
+            "루카리오가 지니면\n"
+            "배틀 중 메가루카리오로\n"
+            "메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6467,9 +6436,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Abomasnow to Mega\n"
-            "Evolve in battle."),
+            "눈설왕이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6485,9 +6453,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Gallade to Mega\n"
-            "Evolve in battle."),
+            "엘레이드가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6503,9 +6470,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Audino to Mega\n"
-            "Evolve in battle."),
+            "다부니가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6521,9 +6487,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Diancie to Mega\n"
-            "Evolve in battle."),
+            "디안시가 지니면\n"
+            "배틀 중 메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6539,9 +6504,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Clefable to Mega\n"
-            "Evolve in battle."),
+            "픽시가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6557,9 +6521,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Victreebel to Mega\n"
-            "Evolve in battle."),
+            "우츠보트가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6575,9 +6538,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Starmie to Mega\n"
-            "Evolve in battle."),
+            "아쿠스타가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6593,9 +6555,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Dragonite to Mega\n"
-            "Evolve in battle."),
+            "망나뇽이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6611,9 +6572,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Meganium to Mega\n"
-            "Evolve in battle."),
+            "메가니움이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6629,9 +6589,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Feraligatr to Mega\n"
-            "Evolve in battle."),
+            "장크로다일이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6647,9 +6606,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Skarmory to Mega\n"
-            "Evolve in battle."),
+            "무장조가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6665,9 +6623,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Froslass to Mega\n"
-            "Evolve in battle."),
+            "눈여아가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6683,9 +6640,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Emboar to Mega\n"
-            "Evolve in battle."),
+            "염무왕이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6701,9 +6657,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Excadrill to Mega\n"
-            "Evolve in battle."),
+            "몰드류가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6719,9 +6674,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Scolipede to Mega\n"
-            "Evolve in battle."),
+            "펜드라가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6737,9 +6691,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Scrafty to Mega\n"
-            "Evolve in battle."),
+            "곤율거니가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6755,9 +6708,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Eelektross to Mega\n"
-            "Evolve in battle."),
+            "저리더프가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6773,9 +6725,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Chandelure to Mega\n"
-            "Evolve in battle."),
+            "샹델라가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6791,9 +6742,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Chesnaught to Mega\n"
-            "Evolve in battle."),
+            "브리가론이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6809,9 +6759,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Delphox to Mega\n"
-            "Evolve in battle."),
+            "마폭시가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6827,9 +6776,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Greninja to Mega\n"
-            "Evolve in battle."),
+            "개굴닌자가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6845,9 +6793,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Pyroar to Mega\n"
-            "Evolve in battle."),
+            "화염레오가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6863,9 +6810,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Floette to Mega\n"
-            "Evolve in battle."),
+            "플라엣테(영원의 꽃)가\n"
+            "메가진화할 수 있게\n"
+            "되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6881,9 +6828,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Malamar to Mega\n"
-            "Evolve in battle."),
+            "칼라마네로가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6899,9 +6845,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Barbaracle to Mega\n"
-            "Evolve in battle."),
+            "거북손데스가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6917,9 +6862,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Dragalge to Mega\n"
-            "Evolve in battle."),
+            "드래캄이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6935,9 +6879,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Hawlucha to Mega\n"
-            "Evolve in battle."),
+            "루차불이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6953,9 +6896,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Zygarde to Mega\n"
-            "Evolve in battle."),
+            "지가르데가 지니면\n"
+            "배틀 중 퍼펙트폼에서\n"
+            "메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6971,9 +6914,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Drampa to Mega\n"
-            "Evolve in battle."),
+            "할비롱이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6989,9 +6931,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Falinks to Mega\n"
-            "Evolve in battle."),
+            "대여르가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7007,9 +6948,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Heatran to Mega\n"
-            "Evolve in battle."),
+            "히드런이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7025,9 +6965,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Darkrai to Mega\n"
-            "Evolve in battle."),
+            "다크라이가 지니면\n"
+            "배틀 중 메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7043,9 +6982,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Zeraora to Mega\n"
-            "Evolve in battle."),
+            "제라오라가 지니면\n"
+            "배틀 중 메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7061,9 +6999,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Raichu to Mega\n"
-            "Evolve in battle."),
+            "라이츄가 지니고 배틀하면\n"
+            "메가라이츄X가 될 수 있다.\n"
+            "알로라의 모습은 효과 없다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7079,9 +7017,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Raichu to Mega\n"
-            "Evolve in battle."),
+            "라이츄가 지니고 배틀하면\n"
+            "메가라이츄Y가 될 수 있다.\n"
+            "알로라의 모습은 효과 없다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7097,9 +7035,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Chimecho to Mega\n"
-            "Evolve in battle."),
+            "치렁이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7115,9 +7052,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Absol to Mega\n"
-            "Evolve in battle."),
+            "앱솔이 메가진화할 수 있게\n"
+            "되는 도구. (메가앱솔Z)"),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7133,9 +7069,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Staraptor to Mega\n"
-            "Evolve in battle."),
+            "찌르호크가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7151,9 +7086,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Garchomp to Mega\n"
-            "Evolve in battle."),
+            "한카리아스가 지니면\n"
+            "배틀 중 메가한카리아스Z로\n"
+            "메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7169,9 +7104,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Lucario to Mega\n"
-            "Evolve in battle."),
+            "루카리오가 지니면\n"
+            "배틀 중 메가루카리오Z로\n"
+            "메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7187,9 +7122,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Golurk to Mega\n"
-            "Evolve in battle."),
+            "골루그가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7205,9 +7139,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Meowstic to Mega\n"
-            "Evolve in battle."),
+            "냐오닉스가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7223,9 +7156,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Crabominable to\n"
-            "Mega in battle."),
+            "모단단게가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7241,9 +7173,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Golisopod to Mega\n"
-            "Evolve in battle."),
+            "갑주무사가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7255,13 +7186,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAGEARNITE] =
     {
-        .name = ITEM_NAME("마기아나나이트"),
+        .name = ITEM_NAME("마기아나이트"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Magearna to Mega\n"
-            "Evolve in battle."),
+            "마기아나가 지니면\n"
+            "배틀 중 메가진화할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7277,9 +7207,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Scovillain to Mega\n"
-            "Evolve in battle."),
+            "스코빌런이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7295,9 +7224,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Baxcalibur to Mega\n"
-            "Evolve in battle."),
+            "드닐레이브가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7313,9 +7241,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Tatsugiri to Mega\n"
-            "Evolve in battle."),
+            "싸리용이 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7331,9 +7258,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-            "This stone enables\n"
-            "Glimmora to Mega\n"
-            "Evolve in battle."),
+            "킬라플로르가 메가진화할\n"
+            "수 있게 되는 도구."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7349,9 +7275,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("GB플레이어"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A device that plays\n"
-            "music from the old\n"
-            "Pokémon games."),
+            "그리운 곡을 들을 수 있는\n"
+            "음악 플레이어. 스위치\n"
+            "하나로 전환할 수 있다."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_GBPlayer,
@@ -7376,9 +7302,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Normal-\n"
-            "type move once."),
+            "노말타입의 주얼.\n"
+            "지니게 하면 한 번만 노말\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7395,9 +7321,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Fire-\n"
-            "type move once."),
+            "불꽃타입의 주얼.\n"
+            "지니게 하면 한 번만 불꽃\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7414,9 +7340,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Water-\n"
-            "type move once."),
+            "물타입의 주얼.\n"
+            "지니게 하면 한 번만 물\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7433,9 +7359,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of an Electric-\n"
-            "type move once."),
+            "전기타입의 주얼.\n"
+            "지니게 하면 한 번만 전기\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7452,9 +7378,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Grass-\n"
-            "type move once."),
+            "풀타입의 주얼.\n"
+            "지니게 하면 한 번만 풀\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7471,9 +7397,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of an Ice-\n"
-            "type move once."),
+            "얼음타입의 주얼.\n"
+            "지니게 하면 한 번만 얼음\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7490,9 +7416,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Fighting-\n"
-            "type move once."),
+            "격투타입의 주얼.\n"
+            "지니게 하면 한 번만 격투\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7509,9 +7435,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Poison-\n"
-            "type move once."),
+            "독타입의 주얼.\n"
+            "지니게 하면 한 번만 독\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7528,9 +7454,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Ground-\n"
-            "type move once."),
+            "땅타입의 주얼.\n"
+            "지니게 하면 한 번만 땅\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7547,9 +7473,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Flying-\n"
-            "type move once."),
+            "비행타입의 주얼.\n"
+            "지니게 하면 한 번만 비행\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7566,9 +7492,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Psychic-\n"
-            "type move once."),
+            "에스퍼타입의 주얼.\n"
+            "지니게 하면 한 번만 에스퍼\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7585,9 +7511,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Bug-\n"
-            "type move once."),
+            "벌레타입의 주얼.\n"
+            "지니게 하면 한 번만 벌레\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7604,9 +7530,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Rock-\n"
-            "type move once."),
+            "바위타입의 주얼.\n"
+            "지니게 하면 한 번만 바위\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7623,9 +7549,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Ghost-\n"
-            "type move once."),
+            "고스트타입의 주얼.\n"
+            "지니게 하면 한 번만 고스트\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7642,9 +7568,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Dragon-\n"
-            "type move once."),
+            "드래곤타입의 주얼.\n"
+            "지니게 하면 한 번만 드래곤\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7661,9 +7587,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Dark-\n"
-            "type move once."),
+            "악타입의 주얼.\n"
+            "지니게 하면 한 번만 악\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7680,9 +7606,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Steel-\n"
-            "type move once."),
+            "강철타입의 주얼.\n"
+            "지니게 하면 한 번만 강철\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7699,9 +7625,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a Fairy-\n"
-            "type move once."),
+            "페어리타입의 주얼.\n"
+            "지니게 하면 한 번만 페어리\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8351,10 +8277,11 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 1000 : 100,
         .holdEffect = HOLD_EFFECT_LIGHT_BALL,
         .description = COMPOUND_STRING(
-            "A held item that\n"
+            "피카츄에게 지니게 하면\n"
+            ""
         #if B_LIGHT_BALL_ATTACK_BOOST
-            "boosts the Atk and\n"
-            "Sp. Atk of Pikachu."),
+            "공격과 특수공격이\n"
+            "올라가는 이상한 구슬."),
         #else
             "boosts the Sp. Atk\n"
             "of Pikachu."),
@@ -8375,9 +8302,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_LEEK,
         .description = COMPOUND_STRING(
         #if P_GALARIAN_FORMS
-            "Raises Farfetch'd\n"
-            "or Sirfetch'd's\n"
-            "critical-hit ratio."),
+            "파오리나 창파나이트에게\n"
+            "지니게 하면 기술이\n"
+            "급소에 맞기 쉬워진다."),
         #else
             "A held item that\n"
             "raises Farfetch'd's\n"
@@ -8398,9 +8325,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 1000 : 500,
         .holdEffect = HOLD_EFFECT_THICK_CLUB,
         .description = COMPOUND_STRING(
-            "A held item that \n"
-            "boosts Cubone or\n"
-            "Marowak's Attack."),
+            "무언가의 단단한 뼈. 탕구리\n"
+            "혹은 텅구리에게 지니게\n"
+            "하면 공격이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8417,9 +8344,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 1000 : 10,
         .holdEffect = HOLD_EFFECT_LUCKY_PUNCH,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises Chansey's\n"
-            "critical-hit rate."),
+            "럭키에게 지니게 하면\n"
+            "급소를 맞추기 쉽게된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8435,9 +8361,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 1000 : 10,
         .holdEffect = HOLD_EFFECT_METAL_POWDER,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts Ditto's\n"
-            "Defense."),
+            "메타몽에게 지니게 하면\n"
+            "방어가 올라가는 이상한\n"
+            "가루. 매우 잘고 단단하다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8453,9 +8379,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 1000 : 10,
         .holdEffect = HOLD_EFFECT_QUICK_POWDER,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts Ditto's\n"
-            "Speed."),
+            "메타몽에게 지니게 하면\n"
+            "스피드가 올라가는 이상한\n"
+            "가루. 매우 잘고 단단하다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8471,9 +8397,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 2000 : 200,
         .holdEffect = HOLD_EFFECT_DEEP_SEA_SCALE,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts the Sp. Def\n"
-            "of Clamperl."),
+            "진주몽에게 지니게 하면\n"
+            "특수방어가 올라가는 비늘.\n"
+            "연한 분홍색으로 빛난다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -8491,9 +8417,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 2000 : 200,
         .holdEffect = HOLD_EFFECT_DEEP_SEA_TOOTH,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts the Sp. Atk\n"
-            "of Clamperl."),
+            "진주몽에게 지니게 하면\n"
+            "특수공격이 올라가는 이빨.\n"
+            "날카롭고 은색으로 빛난다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -8512,9 +8438,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = B_SOUL_DEW_BOOST >= GEN_7 ? 20 : 50,
         .description = COMPOUND_STRING(
         #if B_SOUL_DEW_BOOST >= GEN_7
-            "Boosts Latios or\n"
-            "Latias' Psychic- &\n"
-            "Dragon-type moves."),
+            "라티오스나 라티아스에게\n"
+            "지니게 하면 에스퍼와\n"
+            "드래곤 기술이 강해진다."),
         #else
             "Held item: boosts\n"
             "Sp. Atk & Sp. Def of\n"
@@ -8536,9 +8462,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_ADAMANT_ORB,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "Boosts Dialga's\n"
-            "Dragon- and Steel-\n"
-            "type moves."),
+            "디아루가에게 지니게 하면\n"
+            "드래곤과 강철 기술의\n"
+            "위력이 올라가는 구슬."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8555,9 +8481,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_LUSTROUS_ORB,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "Boosts Palkia's\n"
-            "Dragon- and Water-\n"
-            "type moves."),
+            "펄기아에게 지니게 하면\n"
+            "드래곤과 물 기술의\n"
+            "위력이 올라가는 구슬."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8574,9 +8500,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_GRISEOUS_ORB,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "Boosts Giratina's\n"
-            "Dragon- and Ghost-\n"
-            "type moves."),
+            "기라티나에게 지니게 하면\n"
+            "드래곤과 고스트 기술의\n"
+            "위력이 올라가는 구슬."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8596,9 +8522,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffectParam = I_TYPE_BOOST_POWER >= GEN_4 ? 20 : 5,
     #if I_TYPE_BOOST_POWER >= GEN_4
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Water-type moves."),
+            "이상한 향기의 향로.\n"
+            "지니게 하면 물타입\n"
+            "기술의 위력이 올라간다."),
     #else
         .description = COMPOUND_STRING(
             "A held item that\n"
@@ -8623,9 +8549,9 @@ const struct ItemInfo gItemsInfo[] =
     #if I_LAX_INCENSE_BOOST >= GEN_4
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "cuts the\n"
-            "foe's accuracy."),
+            "지니게 하면 이상한 향기로\n"
+            "상대의 기술이\n"
+            "명중하기 어려워진다."),
     #else
         .holdEffectParam = 5,
         .description = COMPOUND_STRING(
@@ -8649,9 +8575,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts Psychic-\n"
-            "type moves."),
+            "이상한 향기의 향로.\n"
+            "지니게 하면 에스퍼타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8669,9 +8595,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Rock-type moves."),
+            "이상한 향기의 향로.\n"
+            "지니게 하면 바위타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8689,9 +8615,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_LAGGING_TAIL,
         .holdEffectParam = 5,
         .description = COMPOUND_STRING(
-            "An item that makes\n"
-            "the holder move\n"
-            "slower than usual."),
+            "이상한 향기의 향로.\n"
+            "지니게 한 포켓몬은 여느\n"
+            "때보다 행동이 느려진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8708,9 +8634,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Water-type moves."),
+            "이상한 향기의 향로.\n"
+            "지니게 하면 물타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8728,9 +8654,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Grass-type moves."),
+            "이상한 향기의 향로.\n"
+            "지니게 하면 풀타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8747,9 +8673,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 11000 : 9600,
         .holdEffect = HOLD_EFFECT_DOUBLE_PRIZE,
         .description = COMPOUND_STRING(
-            "Doubles money in\n"
-            "battle if the\n"
-            "holder takes part."),
+            "지닌 포켓몬이 가지고\n"
+            "있으면 배틀에서 받는\n"
+            "돈이 2배가 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8765,9 +8691,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 6000 : 9600,
         .holdEffect = HOLD_EFFECT_REPEL,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "helps repel wild\n"
-            "Pokémon."),
+            "맨 앞의 포켓몬에게\n"
+            "지니게 하면 야생 포켓몬이\n"
+            "나타날 확률이 낮아진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8785,9 +8711,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("빨강밴드"),
         .price = 100,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises Cool in\n"
-            "Contests."),
+            "지니게 하여 콘테스트에\n"
+            "참가하면 그 포켓몬은 여느\n"
+            "때보다 근사하게 보인다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_CONTEST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8803,9 +8729,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("파랑밴드"),
         .price = 100,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises Beauty in\n"
-            "Contests."),
+            "지니게 하여 콘테스트에\n"
+            "참가하면 그 포켓몬은 여느\n"
+            "때보다 아름답게 보인다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_CONTEST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8821,9 +8747,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("분홍밴드"),
         .price = 100,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises Cute in\n"
-            "Contests."),
+            "지니게 하여 콘테스트에\n"
+            "참가하면 그 포켓몬은 여느\n"
+            "때보다 귀엽게 보인다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_CONTEST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8839,9 +8765,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("초록밴드"),
         .price = 100,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises Smart in\n"
-            "Contests."),
+            "지니게 하여 콘테스트에\n"
+            "참가하면 그 포켓몬은 여느\n"
+            "때보다 슬기롭게 보인다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_CONTEST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8857,9 +8783,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("노랑밴드"),
         .price = 100,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises Tough in\n"
-            "Contests."),
+            "지니게 하여 콘테스트에\n"
+            "참가하면 그 포켓몬은 여느\n"
+            "때보다 강인하게 보인다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_CONTEST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8877,9 +8803,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .holdEffect = HOLD_EFFECT_MACHO_BRACE,
         .description = COMPOUND_STRING(
-            "Promotes growth,\n"
-            "but reduces\n"
-            "Speed in battle."),
+            "지니게 하면 배틀 중\n"
+            "스피드는 떨어지지만 강하게\n"
+            "키우기 쉬운 무거운 깁스."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8896,9 +8822,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-            "Promotes HP\n"
-            "gain, but cuts\n"
-            "Speed in battle."),
+            "지니게 하면 스피드가\n"
+            "낮아지지만 HP 기초\n"
+            "포인트가 잘 오른다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8916,9 +8842,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-            "Promotes Attack\n"
-            "gain, but cuts\n"
-            "Speed in battle."),
+            "지니게 하면 스피드가\n"
+            "낮아지지만 공격 기초\n"
+            "포인트가 잘 오른다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8936,9 +8862,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-            "Promotes Defense\n"
-            "gain, but cuts\n"
-            "Speed in battle."),
+            "지니게 하면 스피드가\n"
+            "낮아지지만 방어 기초\n"
+            "포인트가 잘 오른다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8957,9 +8883,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-            "Promotes Sp. Atk\n"
-            "gain, but cuts\n"
-            "Speed in battle."),
+            "지니게 하면 스피드가\n"
+            "낮아지지만 특수공격\n"
+            "기초 포인트가 잘 오른다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8977,9 +8903,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-            "Promotes Sp. Def\n"
-            "gain, but cuts\n"
-            "Speed in battle."),
+            "지니게 하면 스피드가\n"
+            "낮아지지만 특수방어\n"
+            "기초 포인트가 잘 오른다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8997,9 +8923,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-            "Promotes Speed\n"
-            "gain, but cuts\n"
-            "Speed in battle."),
+            "지니게 하면 스피드가\n"
+            "낮아지지만 스피드 기초\n"
+            "포인트가 잘 오른다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9027,9 +8953,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Normal-type moves."),
+            "감촉이 좋은 스카프.\n"
+            "지니게 하면 노말타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9053,9 +8979,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Fire-type moves."),
+            "물건을 태우는 연료.\n"
+            "지니게 하면 불꽃타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9073,9 +8999,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Water-type moves."),
+            "물방울 모양의 보석.\n"
+            "지니게 하면 물타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9093,9 +9019,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts Electric-\n"
-            "type moves."),
+            "강력한 자석.\n"
+            "지니게 하면 전기타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9113,9 +9039,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Grass-type moves."),
+            "생명이 깃든 씨앗.\n"
+            "지니게 하면 풀타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9133,9 +9059,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Ice-type moves."),
+            "열을 가까이하지 않게 하는\n"
+            "얼음. 지니게 하면 얼음타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9153,9 +9079,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts Fighting-\n"
-            "type moves."),
+            "마음을 긴장시키는 띠.\n"
+            "지니게 하면 격투타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9173,9 +9099,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Poison-type moves."),
+            "독이 있는 작은 침.\n"
+            "지니게 하면 독타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9194,9 +9120,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Ground-type moves."),
+            "만지면 보슬보슬한 모래.\n"
+            "지니게 하면 땅타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9214,9 +9140,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Flying-type moves."),
+            "길고 뾰족한 부리.\n"
+            "지니게 하면 비행타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9234,9 +9160,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts Psychic-\n"
-            "type moves."),
+            "염동력을 담은 숟가락.\n"
+            "지니게 하면 에스퍼타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9254,9 +9180,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Bug-type moves."),
+            "은색으로 반짝이는 가루.\n"
+            "지니게 하면 벌레타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9274,9 +9200,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Rock-type moves."),
+            "절대 깨지지 않는 돌.\n"
+            "지니게 하면 바위타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9294,9 +9220,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Ghost-type moves."),
+            "괴상하고 으스스한 부적.\n"
+            "지니게 하면 고스트타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9314,9 +9240,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Dragon-type moves."),
+            "단단하고 날카로운 이빨.\n"
+            "지니게 하면 드래곤타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9335,9 +9261,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Dark-type moves."),
+            "괴상하게 보이는 안경.\n"
+            "지니게 하면 악타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9362,9 +9288,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises the power of\n"
-            "Steel-type moves."),
+            "특수한 금속 장막.\n"
+            "지니게 하면 강철타입\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -9390,9 +9316,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_CHOICE_BAND,
         .description = COMPOUND_STRING(
-            "Boosts Attack,\n"
-            "but permits\n"
-            "only one move."),
+            "지니게 하면 공격이\n"
+            "올라가지만 같은 기술밖에\n"
+            "쓸 수 없는 머리띠."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9415,9 +9341,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_CHOICE_SPECS,
         .description = COMPOUND_STRING(
-            "Boosts Sp. Atk,\n"
-            "but permits\n"
-            "only one move."),
+            "지니게 하면 특수공격이\n"
+            "올라가지만 같은 기술밖에\n"
+            "쓸 수 없는 안경."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9440,9 +9366,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_CHOICE_SCARF,
         .description = COMPOUND_STRING(
-            "Boosts Speed,\n"
-            "but permits\n"
-            "only one move."),
+            "지니게 하면 스피드가\n"
+            "올라가지만 같은 기술밖에\n"
+            "쓸 수 없는 스카프."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9466,9 +9392,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_FLAME_ORB,
         .description = COMPOUND_STRING(
-            "A bizarre orb that\n"
-            "burns the\n"
-            "holder in battle."),
+            "만지면 열을 내는 이상한\n"
+            "구슬. 지니게 하면 배틀\n"
+            "중에 화상 상태가 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9490,9 +9416,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_TOXIC_ORB,
         .description = COMPOUND_STRING(
-            "A bizarre orb that\n"
-            "badly poisons the\n"
-            "holder in battle."),
+            "만지면 독을 발산하는\n"
+            "이상한 구슬. 지니게 하면\n"
+            "배틀 중에 맹독 상태가 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9516,9 +9442,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_DAMP_ROCK,
         .description = COMPOUND_STRING(
-            "Extends rain\n"
-            "when the\n"
-            "holder summons it."),
+            "지니게 한 포켓몬이 날씨를\n"
+            "비로 만들면 여느 때보다\n"
+            "비의 지속 시간이 길어진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9540,9 +9466,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_HEAT_ROCK,
         .description = COMPOUND_STRING(
-            "Extends harsh\n"
-            "sunlight when the\n"
-            "holder summons it."),
+            "지니게 한 포켓몬이\n"
+            "날씨를 쾌청으로 만들면\n"
+            "지속 시간이 길어진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9564,9 +9490,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_SMOOTH_ROCK,
         .description = COMPOUND_STRING(
-            "Extends a\n"
-            "sandstorm when the\n"
-            "holder summons it."),
+            "지니게 한 포켓몬이 날씨를\n"
+            "모래바람으로 만들면\n"
+            "지속 시간이 길어진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9599,9 +9525,9 @@ const struct ItemInfo gItemsInfo[] =
             "holder summons it."),
     #else
         .description = COMPOUND_STRING(
-            "Extends hail or\n"
-            "snow when the\n"
-            "holder summons it."),
+            "지니게 한 포켓몬이\n"
+            "싸라기눈이나 눈을 내리면\n"
+            "지속 시간이 길어진다."),
     #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
@@ -9621,9 +9547,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_ELECTRIC_TERRAIN,
         .description = COMPOUND_STRING(
-            "Raises Defense on\n"
-            "Electric Terrain,\n"
-            "but only once."),
+            "포켓몬에게 지니게 하면\n"
+            "일렉트릭필드일 때 사용하여\n"
+            "방어가 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9640,9 +9566,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_PSYCHIC_TERRAIN,
         .description = COMPOUND_STRING(
-            "Raises Sp. Def on\n"
-            "Psychic Terrain,\n"
-            "but only once."),
+            "포켓몬에게 지니게 하면\n"
+            "사이코필드일 때 사용하여\n"
+            "특수방어가 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9659,9 +9585,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_MISTY_TERRAIN,
         .description = COMPOUND_STRING(
-            "Raises Sp. Def on\n"
-            "Misty Terrain,\n"
-            "but only once."),
+            "포켓몬에게 지니게 하면\n"
+            "미스트필드일 때 사용하여\n"
+            "특수방어가 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9678,9 +9604,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_GRASSY_TERRAIN,
         .description = COMPOUND_STRING(
-            "Raises Defense on\n"
-            "Grassy Terrain,\n"
-            "but only once."),
+            "포켓몬에게 지니게 하면\n"
+            "그래스필드일 때 사용하여\n"
+            "방어가 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9705,9 +9631,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_ABSORB_BULB,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Ups Sp. Atk if the\n"
-            "holder is hurt by\n"
-            "a Water-type move."),
+            "물 기술에 데미지를\n"
+            "받으면 특수공격이\n"
+            "올라간다. 쓰면 없어진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9731,9 +9657,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_CELL_BATTERY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Ups Attack if the\n"
-            "holder is hurt by\n"
-            "an Electric move."),
+            "전기 기술에 데미지를\n"
+            "받으면 공격이 올라간다.\n"
+            "쓰면 없어진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9757,9 +9683,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_LUMINOUS_MOSS,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Ups Sp. Def if the\n"
-            "holder is hurt by\n"
-            "a Water-type move."),
+            "물 기술에 데미지를\n"
+            "받으면 특수방어가\n"
+            "올라간다. 쓰면 없어진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9782,9 +9708,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_SNOWBALL,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Ups Attack if the\n"
-            "holder is hurt by\n"
-            "an Ice-type move."),
+            "얼음 기술에 데미지를\n"
+            "받으면 공격이 올라간다.\n"
+            "쓰면 없어진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9809,9 +9735,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_EVASION_UP,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "casts a glare to\n"
-            "reduce accuracy."),
+            "자신에게 상대가\n"
+            "사용하는 기술의\n"
+            "명중률이 0.9배가 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9833,9 +9759,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_WHITE_HERB,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "restores any\n"
-            "lowered stat once."),
+            "지니게 한 포켓몬의 능력이\n"
+            "떨어졌을 때 한 번만 원래\n"
+            "상태로 돌아온다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9851,9 +9777,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_EXP_SHARE,
     #if I_EXP_SHARE_ITEM >= GEN_6
         .description = COMPOUND_STRING(
-            "This device allows\n"
-            "all party members\n"
-            "to share in Exp."),
+            "스위치를 켜면\n"
+            "지닌 포켓몬 모두가\n"
+            "경험치를 받을 수 있는 장치."),
         .price = 0,
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
@@ -9886,9 +9812,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_QUICK_CLAW,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "occasionally allows\n"
-            "the first strike."),
+            "가볍고 날카로운 손톱.\n"
+            "지니게 하면 상대보다 먼저\n"
+            "행동할 수도 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9910,9 +9836,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_FRIENDSHIP_UP,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "calms spirits and\n"
-            "fosters friendship."),
+            "기분 좋은 소리의 방울.\n"
+            "지니게 하면 마음이 편해져\n"
+            "친밀해지기 쉬워진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9935,9 +9861,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MENTAL_HERB,
         .description = COMPOUND_STRING(
         #if B_MENTAL_HERB >= GEN_5
-            "Snaps Pokémon out\n"
-            "of move-binding\n"
-            "effects once."),
+            "지니게 하면 헤롱헤롱이나\n"
+            "기술을 제한하는\n"
+            "효과를 한 번 회복한다."),
         #else
             "A held item that\n"
             "snaps Pokémon out\n"
@@ -9965,9 +9891,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_FLINCH,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "may cause flinching\n"
-            "when the foe is hit."),
+            "지니게 하면\n"
+            "공격해서 데미지를 줄 때\n"
+            "상대를 풀죽이기도 한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -9990,9 +9916,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_DOUBLE_PRIZE,
         .description = COMPOUND_STRING(
-            "Doubles money in\n"
-            "battle if the\n"
-            "holder takes part."),
+            "지니게 한 포켓몬이\n"
+            "배틀에 나가지 않아도\n"
+            "받는 돈이 2배가 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10008,9 +9934,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 5000 : 200,
         .holdEffect = HOLD_EFFECT_REPEL,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "helps repel wild\n"
-            "Pokémon."),
+            "맨 앞의 포켓몬에게\n"
+            "지니게 하면 야생 포켓몬이\n"
+            "나타날 확률이 낮아진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10032,9 +9958,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_CAN_ALWAYS_RUN,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "assures fleeing\n"
-            "from wild Pokémon."),
+            "지니게 한 포켓몬은\n"
+            "야생 포켓몬과의 배틀에서\n"
+            "반드시 도망칠 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10057,9 +9983,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_FOCUS_BAND,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "occasionally\n"
-            "prevents fainting."),
+            "지니게 하면 기절할 듯한\n"
+            "기술로 공격받아도 HP를\n"
+            "1 남겨서 견디기도 한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10075,9 +10001,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_7) ? 10000 : 200,
         .holdEffect = HOLD_EFFECT_LUCKY_EGG,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts Exp. Points\n"
-            "earned in battle."),
+            "행복이 가득한 알. 지니게\n"
+            "한 포켓몬은 받을 수 있는\n"
+            "경험치가 조금 늘어난다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10100,9 +10026,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_SCOPE_LENS,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "improves the\n"
-            "critical-hit rate."),
+            "약점이 보이는 렌즈.\n"
+            "지니게 한 포켓몬의 기술이\n"
+            "급소에 맞기 쉬워진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10126,9 +10052,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_LEFTOVERS,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "gradually restores\n"
-            "HP in battle."),
+            "지니게 하면 포켓몬의 HP가\n"
+            "배틀을 하는 동안 조금씩\n"
+            "회복된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10151,9 +10077,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_SHELL_BELL,
         .holdEffectParam = 8,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "restores HP upon\n"
-            "striking the foe."),
+            "기술로 데미지를 주었을 때\n"
+            "그 데미지의 1/8만큼\n"
+            "자신의 HP를 회복한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10177,9 +10103,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_WIDE_LENS,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A magnifying lens\n"
-            "that boosts the\n"
-            "accuracy of moves."),
+            "물건이 크게 보이는\n"
+            "렌즈. 지니게 하면 기술의\n"
+            "명중률이 조금 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10202,9 +10128,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MUSCLE_BAND,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A headband that\n"
-            "slightly boosts\n"
-            "physical moves."),
+            "힘이 끓어오르는 머리띠.\n"
+            "지니게 하면 물리 기술의\n"
+            "위력이 조금 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10228,9 +10154,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_WISE_GLASSES,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "Thick glasses that\n"
-            "slightly boost\n"
-            "special moves."),
+            "두꺼운 렌즈를 붙인 안경.\n"
+            "지니게 하면 특수 기술의\n"
+            "위력이 조금 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10253,9 +10179,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_EXPERT_BELT,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "A well-worn belt\n"
-            "that boosts super\n"
-            "effective moves."),
+            "지니게 하면 효과가\n"
+            "뛰어난 기술의 위력이\n"
+            "조금 올라가는 띠."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10277,9 +10203,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_LIGHT_CLAY,
         .description = COMPOUND_STRING(
-            "Barrier moves\n"
-            "like Light Screen\n"
-            "last longer."),
+            "지니게 한 포켓몬의\n"
+            "빛의장막과 리플렉터가\n"
+            "오래 지속된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10301,9 +10227,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_LIFE_ORB,
         .description = COMPOUND_STRING(
-            "Boosts moves, but\n"
-            "cuts HP when the\n"
-            "holder lands hits."),
+            "지니게 하면 공격할 때마다\n"
+            "HP가 조금씩 줄지만\n"
+            "기술의 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10325,9 +10251,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_POWER_HERB,
         .description = COMPOUND_STRING(
-            "Allows immediate\n"
-            "use of a move that\n"
-            "requires charging."),
+            "지니게 한 포켓몬은 한 번만\n"
+            "1턴째에 힘을 모으는 기술을\n"
+            "바로 사용할 수가 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10350,9 +10276,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_FOCUS_SASH,
         .description = COMPOUND_STRING(
-            "If the holder has\n"
-            "full HP, it endures\n"
-            "one KO with 1 HP."),
+            "HP가 꽉 차 있을 때\n"
+            "기절할 공격을 받아도\n"
+            "한 번은 HP 1로 견딘다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10376,9 +10302,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_ZOOM_LENS,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "Boosts accuracy if\n"
-            "the holder moves\n"
-            "after the foe."),
+            "상대보다 행동 순서가\n"
+            "늦으면 기술의 명중률이\n"
+            "1.2배가 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10401,9 +10327,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_METRONOME,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of a move that is\n"
-            "used repeatedly."),
+            "지니게 하면 같은\n"
+            "기술을 연속해서 쓸\n"
+            "때마다 위력이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10425,9 +10351,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_IRON_BALL,
         .description = COMPOUND_STRING(
-            "Cuts Speed and\n"
-            "makes Ground moves\n"
-            "hit the holder."),
+            "스피드가 떨어진다.\n"
+            "비행타입과 부유포켓몬도\n"
+            "땅 기술에 맞는다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10449,9 +10375,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_LAGGING_TAIL,
         .description = COMPOUND_STRING(
-            "An item that makes\n"
-            "the holder move\n"
-            "slower than usual."),
+            "매우 무거운 무언가의 꼬리.\n"
+            "지니게 하면 여느 때보다\n"
+            "행동이 느려진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10473,9 +10399,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_DESTINY_KNOT,
         .description = COMPOUND_STRING(
-            "If the holder falls\n"
-            "in love, the foe\n"
-            "does too."),
+            "가늘고 긴 새빨간 실.\n"
+            "지니면 헤롱헤롱해졌을 때\n"
+            "상대도 헤롱헤롱해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10497,9 +10423,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_BLACK_SLUDGE,
         .description = COMPOUND_STRING(
-            "Gradually restores\n"
-            "Poison-types' HP.\n"
-            "Damages all others."),
+            "지니게 하면 독타입은\n"
+            "HP를 회복하고 다른\n"
+            "타입은 HP가 줄어든다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10521,9 +10447,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_GRIP_CLAW,
         .description = COMPOUND_STRING(
-            "Multi-turn moves\n"
-            "like Bind and Wrap\n"
-            "last longer."),
+            "조이기나 김밥말이\n"
+            "등 데미지가 계속되는\n"
+            "기술의 턴 수가 늘어난다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10545,9 +10471,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_STICKY_BARB,
         .description = COMPOUND_STRING(
-            "Damages the holder\n"
-            "each turn. Latches\n"
-            "on from contact."),
+            "지니게 하면 매 턴 데미지를\n"
+            "입는다. 자신에게 접촉해 온\n"
+            "상대에게 들러붙기도 한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10569,9 +10495,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_SHED_SHELL,
         .description = COMPOUND_STRING(
-            "Enables the holder\n"
-            "to switch out\n"
-            "without fail."),
+            "지니게 하면 교대\n"
+            "포켓몬과 반드시 교체할\n"
+            "수 있는 단단한 허물."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10594,9 +10520,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_BIG_ROOT,
         .holdEffectParam = 30,
         .description = COMPOUND_STRING(
-            "Boosts the amount\n"
-            "of HP restored from\n"
-            "HP-stealing moves."),
+            "지니게 하면 HP를\n"
+            "흡수하는 기술로 더 많은\n"
+            "HP를 회복할 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10618,9 +10544,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_SCOPE_LENS,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "improves the\n"
-            "critical-hit rate."),
+            "날카롭고 뾰족한 손톱.\n"
+            "지니게 하면 기술이\n"
+            "급소에 맞기 쉬워진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -10644,9 +10570,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_FLINCH,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "may cause flinching\n"
-            "when the foe is hit."),
+            "날카롭고 뾰족한 이빨.\n"
+            "지니게 하면 데미지를 줬을\n"
+            "때 풀죽게 하기도 한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -10670,9 +10596,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_EVIOLITE,
         .holdEffectParam = 50,
         .description = COMPOUND_STRING(
-            "Ups the defensive\n"
-            "stats of Pokémon\n"
-            "that can evolve."),
+            "진화할 수 있는 포켓몬에게\n"
+            "지니게 하면 방어와\n"
+            "특수방어가 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10694,9 +10620,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_FLOAT_STONE,
         .description = COMPOUND_STRING(
-            "A light stone that\n"
-            "reduces the weight\n"
-            "of the holder."),
+            "매우 가벼운 돌.\n"
+            "지니게 하면 포켓몬의\n"
+            "체중이 가벼워진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10719,9 +10645,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_ROCKY_HELMET,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Damages foes that\n"
-            "make contact with\n"
-            "the holder."),
+            "포켓몬에게 지니게 하면\n"
+            "자신과 접촉한 상대에게\n"
+            "데미지를 준다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10744,9 +10670,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_AIR_BALLOON,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Makes the holder\n"
-            "float, but bursts\n"
-            "if hit by Attack."),
+            "포켓몬에게 지니게 하면\n"
+            "포켓몬이 허공에 뜬다.\n"
+            "공격을 받으면 터져 버린다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10769,9 +10695,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RED_CARD,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Foes that hit the\n"
-            "holder are removed\n"
-            "from the battle."),
+            "이상한 힘이 있는 카드.\n"
+            "지니게 하면 데미지를 준\n"
+            "상대를 퇴장시킬 수 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10794,9 +10720,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RING_TARGET,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "Moves that have no\n"
-            "effect due to type\n"
-            "will hit the holder."),
+            "포켓몬 타입의 상성 때문에\n"
+            "무효였던 기술이\n"
+            "맞게 되어 버린다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10818,9 +10744,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_BINDING_BAND,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of the holder's\n"
-            "binding moves."),
+            "조이기 기술을 보조하는\n"
+            "밴드. 지니게 하면 조이기\n"
+            "기술의 위력이 강해진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10843,9 +10769,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_EJECT_BUTTON,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "If the holder is\n"
-            "hit, it will be\n"
-            "switched out."),
+            "지니게 하고 공격받으면\n"
+            "배틀에서 탈출해서 지닌\n"
+            "포켓몬과 교체한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10863,9 +10789,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_WEAKNESS_POLICY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-            "If hit super\n"
-            "effectively, ups\n"
-            "offenses sharply."),
+            "약점을 공격당했을 때\n"
+            "공격과 특수공격이\n"
+            "각각 크게 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10882,9 +10808,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_ASSAULT_VEST,
         .holdEffectParam = 50,
         .description = COMPOUND_STRING(
-            "Boosts Sp. Def, but\n"
-            "prevents the use\n"
-            "of status moves."),
+            "지니게 하면 특수방어가\n"
+            "올라가지만 변화 기술을\n"
+            "쓸 수 없게 되는 조끼."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10907,9 +10833,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_SAFETY_GOGGLES,
         .description = COMPOUND_STRING(
-            "Protects from\n"
-            "weather damage,\n"
-            "powder and spores."),
+            "모래바람에 데미지를 받지\n"
+            "않고, 가루나 포자의 영향도\n"
+            "받지 않게 해 주는 고글."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10931,9 +10857,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_ADRENALINE_ORB,
         .description = COMPOUND_STRING(
-            "This orb raises\n"
-            "Speed if the holder\n"
-            "is intimidated."),
+            "포켓몬에게 지니게 하면\n"
+            "위협을 받았을 때\n"
+            "스피드가 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10949,9 +10875,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_9) ? 15000 : 4000,
         .holdEffect = HOLD_EFFECT_TERRAIN_EXTENDER,
         .description = COMPOUND_STRING(
-            "Extends terrain\n"
-            "duration when the\n"
-            "holder summons it."),
+            "지니게 한 포켓몬이\n"
+            "기술이나 특성으로 만든\n"
+            "필드가 오래 지속된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10968,9 +10894,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_9) ? 15000 : 4000,
         .holdEffect = HOLD_EFFECT_PROTECTIVE_PADS,
         .description = COMPOUND_STRING(
-            "Protects from\n"
-            "effects triggered\n"
-            "by making contact."),
+            "공격하는 상대와\n"
+            "접촉해서 받게 되는\n"
+            "효과를 받지 않게 한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10986,9 +10912,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_THROAT_SPRAY,
         .description = COMPOUND_STRING(
-            "Raises Sp. Atk if\n"
-            "the holder uses a\n"
-            "sound-based move."),
+            "소리 기술을 사용하면\n"
+            "특수공격이 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -11004,9 +10929,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_9) ? 30000 : 4000,
         .holdEffect = HOLD_EFFECT_EJECT_PACK,
         .description = COMPOUND_STRING(
-            "If the holder's\n"
-            "stats are lowered,\n"
-            "it'll be switched."),
+            "지니게 한 포켓몬의\n"
+            "능력이 떨어지면\n"
+            "지닌 포켓몬과 교체한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -11023,9 +10948,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_HEAVY_DUTY_BOOTS,
         .description = COMPOUND_STRING(
-            "Protects from the\n"
-            "effects of traps\n"
-            "set on the field."),
+            "발밑에 설치된 함정 등의\n"
+            "영향을 받지 않게 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -11042,9 +10966,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_9) ? 30000 : 4000,
         .holdEffect = HOLD_EFFECT_BLUNDER_POLICY,
         .description = COMPOUND_STRING(
-            "Sharply ups speed\n"
-            "if a move misses\n"
-            "due to accuracy."),
+            "명중률에 의해\n"
+            "기술이 빗나갔을 때\n"
+            "스피드가 크게 올라간다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -11060,9 +10984,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_ROOM_SERVICE,
         .description = COMPOUND_STRING(
-            "Lowers the holder's\n"
-            "Speed when Trick\n"
-            "Room takes effect."),
+            "포켓몬에게 지니게 하면\n"
+            "트릭룸일 때 사용하여\n"
+            "스피드가 떨어진다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -11078,9 +11002,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_PRICE >= GEN_9) ? 15000 : 4000,
         .holdEffect = HOLD_EFFECT_UTILITY_UMBRELLA,
         .description = COMPOUND_STRING(
-            "Protects from the\n"
-            "effects of rain\n"
-            "and harsh sunlight."),
+            "지니게 한 포켓몬은\n"
+            "비와 햇살이 강할 때의\n"
+            "영향을 받지 않게 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -11099,9 +11023,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_PAR,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "heals paralysis\n"
-            "in battle."),
+            "포켓몬에게 지니게 하면\n"
+            "마비를 회복한다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -11119,9 +11042,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_SLP,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "awakens Pokémon\n"
-            "in battle."),
+            "포켓몬에게 지니게 하면\n"
+            "잠듦을 회복한다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -11139,9 +11061,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_PSN,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "heals poisoning\n"
-            "in battle."),
+            "포켓몬에게 지니게 하면\n"
+            "독을 회복한다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -11159,9 +11080,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_BRN,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "heals a burn in\n"
-            "battle."),
+            "포켓몬에게 지니게 하면\n"
+            "화상을 회복한다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -11179,13 +11099,15 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_FRZ,
         .description = COMPOUND_STRING(
-            "A held item that\n"
         #if B_USE_FROSTBITE
+            "A held item that\n"
             "heals frostbite\n"
+            "in battle."
         #else
-            "defrosts Pokémon\n"
+            "포켓몬에게 지니게 하면\n"
+            "얼음을 회복한다."
         #endif
-            "in battle."),
+            ),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -11204,9 +11126,8 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESTORE_PP,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "restores 10 PP in\n"
-            "battle."),
+            "포켓몬에게 지니게 하면\n"
+            "PP를 10만큼 회복한다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU_MOVES,
         .fieldUseFunc = ItemUseOutOfBattle_PPRecovery,
@@ -11225,9 +11146,8 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESTORE_HP,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "restores 10 HP in\n"
-            "battle."),
+            "포켓몬에게 지니게 하면\n"
+            "HP를 10만큼 회복한다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -11245,9 +11165,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_CONFUSION,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "heals confusion\n"
-            "in battle."),
+            "포켓몬에게 지니게 하면\n"
+            "혼란을 회복한다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11265,9 +11184,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_STATUS,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "heals any status\n"
-            "problem in battle."),
+            "포켓몬에게 지니게 하면\n"
+            "모든 상태 이상을\n"
+            "회복한다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -11287,9 +11206,8 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESTORE_PCT_HP,
         .holdEffectParam = 25,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "restores a little\n"
-            "HP in battle."),
+            "포켓몬에게 지니게 하면\n"
+            "HP를 조금 회복한다."),
     #else
         .holdEffect = HOLD_EFFECT_RESTORE_HP,
         .holdEffectParam = 30,
@@ -11317,9 +11235,9 @@ const struct ItemInfo gItemsInfo[] =
         .secondaryId = FLAVOR_SPICY,
         .holdEffectParam = CONFUSE_BERRY_HEAL_FRACTION,
         .description = COMPOUND_STRING(
-            "Restores HP, but\n"
-            "confuses if the\n"
-            "flavor is hated."),
+            "지니게 하면 HP를\n"
+            "회복하지만 싫어하는\n"
+            "맛이라면 혼란에 빠진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11337,9 +11255,9 @@ const struct ItemInfo gItemsInfo[] =
         .secondaryId = FLAVOR_DRY,
         .holdEffectParam = CONFUSE_BERRY_HEAL_FRACTION,
         .description = COMPOUND_STRING(
-            "Restores HP, but\n"
-            "confuses if the\n"
-            "flavor is hated."),
+            "지니게 하면 HP를\n"
+            "회복하지만 싫어하는\n"
+            "맛이라면 혼란에 빠진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11357,9 +11275,9 @@ const struct ItemInfo gItemsInfo[] =
         .secondaryId = FLAVOR_SWEET,
         .holdEffectParam = CONFUSE_BERRY_HEAL_FRACTION,
         .description = COMPOUND_STRING(
-            "Restores HP, but\n"
-            "confuses if the\n"
-            "flavor is hated."),
+            "지니게 하면 HP를\n"
+            "회복하지만 싫어하는\n"
+            "맛이라면 혼란에 빠진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11377,9 +11295,9 @@ const struct ItemInfo gItemsInfo[] =
         .secondaryId = FLAVOR_BITTER,
         .holdEffectParam = CONFUSE_BERRY_HEAL_FRACTION,
         .description = COMPOUND_STRING(
-            "Restores HP, but\n"
-            "confuses if the\n"
-            "flavor is hated."),
+            "지니게 하면 HP를\n"
+            "회복하지만 싫어하는\n"
+            "맛이라면 혼란에 빠진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11397,9 +11315,9 @@ const struct ItemInfo gItemsInfo[] =
         .secondaryId = FLAVOR_SOUR,
         .holdEffectParam = CONFUSE_BERRY_HEAL_FRACTION,
         .description = COMPOUND_STRING(
-            "Restores HP, but\n"
-            "confuses if the\n"
-            "flavor is hated."),
+            "지니게 하면 HP를\n"
+            "회복하지만 싫어하는\n"
+            "맛이라면 혼란에 빠진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11414,9 +11332,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("라즈열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Razz."),
+            "포켓몬스낵을 만드는\n"
+            "재료. 푹신푹신한 땅에\n"
+            "심으면 라즈열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11431,9 +11349,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("블리열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Bluk."),
+            "포켓몬스낵을 만드는\n"
+            "재료. 푹신푹신한 땅에\n"
+            "심으면 블리열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11448,9 +11366,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("나나열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Nanab."),
+            "포켓몬스낵을 만드는\n"
+            "재료. 푹신푹신한 땅에\n"
+            "심으면 나나열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11465,9 +11383,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("서배열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Wepear."),
+            "포켓몬스낵을 만드는\n"
+            "재료. 푹신푹신한 땅에\n"
+            "심으면 서배열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11482,9 +11400,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("파인열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Pinap."),
+            "포켓몬스낵을 만드는\n"
+            "재료. 푹신푹신한 땅에\n"
+            "심으면 파인열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11499,9 +11417,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("유석열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "Makes a Pokémon\n"
-            "friendly but lowers\n"
-            "base HP."),
+            "포켓몬에게 주면\n"
+            "친밀해지지만 HP 기초\n"
+            "포인트는 내려간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11517,9 +11435,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("시마열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "Makes a Pokémon\n"
-            "friendly but lowers\n"
-            "base Attack."),
+            "포켓몬에게 주면\n"
+            "친밀해지지만 공격 기초\n"
+            "포인트는 내려간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11535,9 +11453,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("파비열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "Makes a Pokémon\n"
-            "friendly but lowers\n"
-            "base Defense."),
+            "포켓몬에게 주면\n"
+            "친밀해지지만 방어 기초\n"
+            "포인트는 내려간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11553,9 +11471,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("로매열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "Makes a Pokémon\n"
-            "friendly but lowers\n"
-            "base Sp. Atk."),
+            "포켓몬에게 주면\n"
+            "친밀해지지만 특수공격\n"
+            "기초 포인트는 내려간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11571,9 +11489,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("또뽀열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "Makes a Pokémon\n"
-            "friendly but lowers\n"
-            "base Sp. Def."),
+            "포켓몬에게 주면\n"
+            "친밀해지지만 특수방어\n"
+            "기초 포인트는 내려간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11589,9 +11507,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("토망열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "Makes a Pokémon\n"
-            "friendly but lowers\n"
-            "base Speed."),
+            "포켓몬에게 주면\n"
+            "친밀해지지만 스피드\n"
+            "기초 포인트는 내려간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11607,9 +11525,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("수숙열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Cornn."),
+            "포켓몬스낵을 만드는\n"
+            "재료. 푹신푹신한 땅에\n"
+            "심으면 수숙열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11624,9 +11542,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("고스티열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Magost."),
+            "포켓몬스낵을 만드는 재료.\n"
+            "푹신푹신한 땅에 심으면\n"
+            "고스티열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11641,9 +11559,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("라부탐열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Rabuta."),
+            "포켓몬스낵을 만드는 재료.\n"
+            "푹신푹신한 땅에 심으면\n"
+            "라부탐열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11658,9 +11576,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("노멜열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Nomel."),
+            "포켓몬스낵을 만드는\n"
+            "재료. 푹신푹신한 땅에\n"
+            "심으면 노멜열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11675,9 +11593,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("메호키열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Spelon."),
+            "포켓몬스낵을 만드는 재료.\n"
+            "푹신푹신한 땅에 심으면\n"
+            "메호키열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11692,9 +11610,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("자야열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Pamtre."),
+            "포켓몬스낵을 만드는\n"
+            "재료. 푹신푹신한 땅에\n"
+            "심으면 자야열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11709,9 +11627,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("슈박열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Watmel."),
+            "포켓몬스낵을 만드는\n"
+            "재료. 푹신푹신한 땅에\n"
+            "심으면 슈박열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11726,9 +11644,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("두리열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Durin."),
+            "포켓몬스낵을 만드는\n"
+            "재료. 푹신푹신한 땅에\n"
+            "심으면 두리열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11743,9 +11661,9 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("루베열매"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-            "{POKEBLOCK} ingredient.\n"
-            "Plant in loamy soil\n"
-            "to grow Belue."),
+            "포켓몬스낵을 만드는\n"
+            "재료. 푹신푹신한 땅에\n"
+            "심으면 루베열매가 자란다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11762,9 +11680,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_NORMAL,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "weakens one\n"
-            "Normal-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "노말 기술로 공격받았을 때\n"
+            "위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11781,9 +11699,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_FIRE,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Fire-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 불꽃 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11800,9 +11718,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_WATER,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Water-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 물 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11819,9 +11737,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_ELECTRIC,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Electric move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 전기 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11838,9 +11756,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_GRASS,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Grass-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 풀 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11857,9 +11775,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_ICE,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Ice-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 얼음 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11876,9 +11794,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_FIGHTING,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Fighting move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 격투 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11895,9 +11813,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_POISON,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Poison-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 독 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11914,9 +11832,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_GROUND,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Ground-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 땅 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11933,9 +11851,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_FLYING,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Flying-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 비행 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11952,9 +11870,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_PSYCHIC,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Psychic-type move."),
+            "지니게 하면 효과가 뛰어난\n"
+            "에스퍼 기술로 공격받았을\n"
+            "때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11971,9 +11889,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_BUG,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Bug-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 벌레 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11990,9 +11908,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_ROCK,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Rock-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 바위 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12009,9 +11927,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_GHOST,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Ghost-type move."),
+            "지니게 하면 효과가 뛰어난\n"
+            "고스트 기술로 공격받았을\n"
+            "때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12028,9 +11946,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_DRAGON,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Dragon-type move."),
+            "지니게 하면 효과가 뛰어난\n"
+            "드래곤 기술로 공격받았을\n"
+            "때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12047,9 +11965,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_DARK,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Dark-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 악 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12066,9 +11984,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_STEEL,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Steel-type move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 강철 기술을\n"
+            "당했을 때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12085,9 +12003,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_FAIRY,
         .description = COMPOUND_STRING(
-            "Weakens one\n"
-            "supereffective\n"
-            "Fairy-type move."),
+            "지니게 하면 효과가 뛰어난\n"
+            "페어리 기술로 공격받았을\n"
+            "때 위력이 약해진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12104,9 +12022,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_ATTACK_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises Attack in\n"
-            "a pinch."),
+            "포켓몬에게 지니게 하면\n"
+            "위급할 때 자신의\n"
+            "공격이 올라간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12123,9 +12041,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_DEFENSE_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises Defense in\n"
-            "a pinch."),
+            "포켓몬에게 지니게 하면\n"
+            "위급할 때 자신의\n"
+            "방어가 올라간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12142,9 +12060,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_SPEED_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises Speed in\n"
-            "a pinch."),
+            "포켓몬에게 지니게 하면\n"
+            "위급할 때 자신의\n"
+            "스피드가 올라간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12161,9 +12079,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_SP_ATTACK_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises Sp. Atk in\n"
-            "a pinch."),
+            "포켓몬에게 지니게 하면\n"
+            "위급할 때 자신의\n"
+            "특수공격이 올라간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12180,9 +12098,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_SP_DEFENSE_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "raises Sp. Def in\n"
-            "a pinch."),
+            "포켓몬에게 지니게 하면\n"
+            "위급할 때 자신의\n"
+            "특수방어가 올라간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12199,9 +12117,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_CRITICAL_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "ups the critical-\n"
-            "hit rate in a pinch."),
+            "포켓몬에게 지니게 하면\n"
+            "위급할 때 공격이\n"
+            "급소를 맞히기 쉬워진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12218,9 +12136,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RANDOM_STAT_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "sharply raises a\n"
-            "stat in a pinch."),
+            "포켓몬에게 지니게 하면\n"
+            "위급할 때 능력 중의 하나가\n"
+            "크게 올라간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12236,9 +12154,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_ENIGMA_BERRY,
         .description = COMPOUND_STRING(
-            "Restores HP when\n"
-            "hit by a super\n"
-            "effective move."),
+            "포켓몬에게 지니게 하면\n"
+            "효과가 뛰어난 공격을\n"
+            "받았을 때 HP를 회복한다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12255,9 +12173,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MICLE_BERRY,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "boosts accuracy in\n"
-            "a pinch."),
+            "포켓몬에게 지니게 하면\n"
+            "위급할 때 한 번만\n"
+            "기술의 명중률이 올라간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12274,9 +12192,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_CUSTAP_BERRY,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-            "The holder gets\n"
-            "to move first just\n"
-            "once in a pinch."),
+            "포켓몬에게 지니게 하면\n"
+            "위급할 때 한 번만\n"
+            "행동이 빨라진다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12292,9 +12210,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_JABOCA_BERRY,
         .description = COMPOUND_STRING(
-            "If hit by a physical\n"
-            "move, the foe will\n"
-            "also take damage."),
+            "포켓몬에게 지니게 하면\n"
+            "물리 기술로 공격받았을 때\n"
+            "상대에게도 데미지를 준다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12310,9 +12228,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_ROWAP_BERRY,
         .description = COMPOUND_STRING(
-            "If hit by a special\n"
-            "move, the foe will\n"
-            "also take damage."),
+            "포켓몬에게 지니게 하면\n"
+            "특수 기술로 공격받았을 때\n"
+            "상대에게도 데미지를 준다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12328,9 +12246,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_KEE_BERRY,
         .description = COMPOUND_STRING(
-            "If hit by a physical\n"
-            "move, it raises the\n"
-            "holder's Defense."),
+            "포켓몬에게 지니게 하면\n"
+            "물리 기술로 공격받았을 때\n"
+            "자신의 방어가 올라간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12346,9 +12264,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_MARANGA_BERRY,
         .description = COMPOUND_STRING(
-            "If hit by a special\n"
-            "move, it raises the\n"
-            "holder's Sp. Def."),
+            "지니게 하면 특수 기술로\n"
+            "공격받았을 때 자신의\n"
+            "특수방어가 올라간다."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -13942,9 +13860,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-            "Increases the\n"
-            "chance of finding\n"
-            "Pokémon Eggs."),
+            "지니고 있으면 피크닉에서\n"
+            "알을 발견하기 쉬워지는\n"
+            "이상하고 매우 둥근 부적."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -13958,9 +13876,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-            "Increases the\n"
-            "chance of finding\n"
-            "Shiny Pokémon."),
+            "지니고 있으면 색이\n"
+            "다른 포켓몬을 만나기\n"
+            "쉬워지는 부적."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -14205,9 +14123,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("자전거"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A folding bicycle.\n"
-            "Press R while still\n"
-            "to change speeds."),
+            "접이식 자전거. 멈춘\n"
+            "상태에서 R 버튼을 누르면\n"
+            "속도를 바꿀 수 있다."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -14256,9 +14174,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("낡은낚싯대"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Use by any body of\n"
-            "water to fish for\n"
-            "wild Pokémon."),
+            "낡고 조잡한 낚싯대. 물이\n"
+            "있는 장소에서 사용하면\n"
+            "포켓몬을 낚을 수 있다."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -14273,9 +14191,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("좋은낚싯대"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A decent fishing\n"
-            "rod for catching\n"
-            "wild Pokémon."),
+            "새로 나온 좋은 낚싯대. 물이\n"
+            "있는 장소에서 사용하면\n"
+            "포켓몬을 낚을 수 있다."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -14290,9 +14208,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("대단한낚싯대"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "The best fishing\n"
-            "rod for catching\n"
-            "wild Pokémon."),
+            "최신식의 대단한 낚싯대.\n"
+            "물이 있는 장소에서 사용하면\n"
+            "포켓몬을 낚을 수 있다."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -14307,9 +14225,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("다우징머신"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A device that\n"
-            "signals an invisible\n"
-            "item by sound."),
+            "보이지 않는 도구가 있으면\n"
+            "소리로 알려 주는 기계."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -14408,8 +14325,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("동전케이스"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A case that holds\n"
-            "up to 9,999 Coins."),
+            "게임코너에서 손에 넣은\n"
+            "동전을 9999개까지\n"
+            "넣을 수 있는 케이스."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14471,9 +14389,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("포켓몬스낵케이스"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A case for holding\n"
-            "{POKEBLOCK}s made with\n"
-            "a Berry Blender."),
+            "나무열매블렌더로\n"
+            "만든 포켓몬스낵을\n"
+            "저장하는 용기."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PBLOCK_CASE,
@@ -14554,9 +14472,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("승선티켓"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "The ticket required\n"
-            "for sailing on a\n"
-            "ferry."),
+            "쾌속선 아쿠아호에 탈\n"
+            "때 필요한 승선티켓.\n"
+            "배 그림이 그려져 있다."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14570,9 +14488,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("무한티켓"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "The ticket for a\n"
-            "ferry to a distant\n"
-            "southern island."),
+            "남쪽의 외딴섬으로 가는\n"
+            "배의 승선티켓."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14603,9 +14520,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("오로라티켓"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A ticket required\n"
-            "to board the ship\n"
-            "to Birth Island."),
+            "탄생의 섬으로\n"
+            "가기 위해 필요한\n"
+            "승선티켓."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14619,9 +14536,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("고대해도"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A faded sea chart\n"
-            "that shows the way\n"
-            "to a certain island."),
+            "어느 섬으로의 해도가\n"
+            "표시되어 있는\n"
+            "낡은 바다의 지도."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14702,9 +14619,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
 #if IS_HNS
         .description = COMPOUND_STRING(
-            "The key for the\n"
-            "GOLDENROD\n"
-            "UNDERGROUND."),
+            "금빛지하통로에 있는\n"
+            "문을 여는 열쇠."),
 #else
         .description = COMPOUND_STRING(
             "The key for New\n"
@@ -14825,8 +14741,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
 #if IS_HNS
         .description = COMPOUND_STRING(
-            "A meteorite found\n"
-            "at Birth Island."),
+            "탄생의 섬에서 발견된 운석."),
 #else
         .description = COMPOUND_STRING(
             "A rock that allows\n"
@@ -14863,9 +14778,8 @@ const struct ItemInfo gItemsInfo[] =
         .pluralName = ITEM_PLURAL_NAME("콘테스트패스"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "The pass required\n"
-            "for entering\n"
-            "Pokémon Contests."),
+            "포켓몬콘테스트에\n"
+            "참가할 수 있는 패스."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14945,9 +14859,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
 #if IS_HNS
         .description = COMPOUND_STRING(
-            "A card-type door\n"
-            "key used in RADIO\n"
-            "TOWER."),
+            "라디오타워의 셔터를\n"
+            "여는 카드식 열쇠."),
 #else
         .description = COMPOUND_STRING(
             "A card-type door\n"
@@ -15086,9 +14999,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 20000,
         .holdEffect = HOLD_EFFECT_ABILITY_SHIELD,
         .description = COMPOUND_STRING(
-            "Guards the holder\n"
-            "from having its\n"
-            "Ability changed."),
+            "귀엽고 개성적인 방패.\n"
+            "지니게 하면 상대에 의해\n"
+            "특성이 바뀌지 않는다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15104,9 +15017,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 30000,
         .holdEffect = HOLD_EFFECT_CLEAR_AMULET,
         .description = COMPOUND_STRING(
-            "Protects the\n"
-            "holder from\n"
-            "stat-lowering."),
+            "지니게 하면 상대의\n"
+            "기술이나 특성으로 능력이\n"
+            "떨어지는 것을 막는다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15122,9 +15035,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 15000,
         .holdEffect = HOLD_EFFECT_PUNCHING_GLOVE,
         .description = COMPOUND_STRING(
-            "Boosts punching\n"
-            "moves and prevents\n"
-            "contact with foes."),
+            "지니게 하면 펀치 기술의\n"
+            "위력이 올라가고 상대에게\n"
+            "접촉하지 않게 된다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15140,9 +15053,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 20000,
         .holdEffect = HOLD_EFFECT_COVERT_CLOAK,
         .description = COMPOUND_STRING(
-            "Conceals the\n"
-            "holder from\n"
-            "additional effects."),
+            "지니게 하면 상대 기술의\n"
+            "추가 효과를 받지 않게\n"
+            "해 주는 후드 달린 망토."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15159,9 +15072,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 20000,
         .holdEffect = HOLD_EFFECT_LOADED_DICE,
         .description = COMPOUND_STRING(
-            "The holder's\n"
-            "multistrike moves\n"
-            "hit more times."),
+            "지니게 하면 연속\n"
+            "기술의 공격 횟수가\n"
+            "많아지는 속임수 주사위."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15176,9 +15089,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("축복받은갑옷"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A set of armor\n"
-            "that makes certain\n"
-            "Pokémon evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 갑옷.\n"
+            "축복의 감정이 담겨 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15196,9 +15109,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .holdEffect = HOLD_EFFECT_BOOSTER_ENERGY,
         .description = COMPOUND_STRING(
-            "Ups the strength\n"
-            "of Pokémon with\n"
-            "certain Abilities."),
+            "특정 특성을 가진 포켓몬의\n"
+            "능력을 상승시키는\n"
+            "에너지가 든 캡슐."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15213,9 +15126,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("큰죽순"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A large bamboo\n"
-            "shoot. It's popular\n"
-            "with gourmands."),
+            "크고 진귀한 죽순.\n"
+            "일부 미식가 사이에서는\n"
+            "매우 인기가 높다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -15230,9 +15143,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("모으령의코인"),
         .price = 400,
         .description = COMPOUND_STRING(
-            "A dropped material\n"
-            "Gimmighoul hoard\n"
-            "and treasure."),
+            "포켓몬이 우연히 떨어뜨린\n"
+            "유실물. 모으령이\n"
+            "소중하게 모으고 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15246,9 +15159,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("대장의징표"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A shard of a blade.\n"
-            "Bisharp that head\n"
-            "a group hold it."),
+            "오래된 날붙이 조각.\n"
+            "자망칼 무리를 통솔하는\n"
+            "절각참만이 가지고 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15262,9 +15175,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("저주받은갑옷"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A set of armor\n"
-            "that makes certain\n"
-            "Pokémon evolve."),
+            "어느 특정 포켓몬을\n"
+            "진화시키는 이상한 갑옷.\n"
+            "저주의 감정이 담겨 있다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15281,9 +15194,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 30000,
         .holdEffect = HOLD_EFFECT_MIRROR_HERB,
         .description = COMPOUND_STRING(
-            "Mirrors a foe's\n"
-            "stat increases,\n"
-            "but only once."),
+            "지니게 하면 상대의 능력이\n"
+            "올라갔을 때 한 번만\n"
+            "똑같이 능력을 올린다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15352,9 +15265,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("작은죽순"),
         .price = 750,
         .description = COMPOUND_STRING(
-            "A small bamboo\n"
-            "shoot. It's popular\n"
-            "with gourmands."),
+            "작고 진귀한 죽순.\n"
+            "일부 미식가 사이에서는\n"
+            "매우 인기가 높다."),
         .pocket = POCKET_TREASURES,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -15714,9 +15627,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("검은휘석"),
         .price = 20000,
         .description = COMPOUND_STRING(
-            "A black stone.\n"
-            "It is loved by\n"
-            "a certain Pokémon."),
+            "깨면 예리한 날이 서는\n"
+            "유리 같은 검은 돌. 어떤\n"
+            "포켓몬이 좋아한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15750,9 +15663,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("피트블록"),
         .price = 20000,
         .description = COMPOUND_STRING(
-            "A block of material.\n"
-            "It is loved by\n"
-            "a certain Pokémon."),
+            "진흙 같은 석탄 덩어리.\n"
+            "말리면 연료로 쓸 수 있다.\n"
+            "어떤 포켓몬이 좋아한다."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -16338,9 +16251,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("GS볼"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A strange Poké Ball\n"
-            "with a gold and\n"
-            "silver design."),
+            "금색과 은색 무늬가\n"
+            "있는 이상한 몬스터볼."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_PokeBall,
@@ -16371,9 +16283,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 6000,
         .holdEffect = HOLD_EFFECT_EXP_SHARE,
         .description = COMPOUND_STRING(
-            "A held item that\n"
-            "gets Exp. Points\n"
-            "from battles."),
+            "지니고 있는 것만으로도\n"
+            "경험치를 나누어\n"
+            "받을 수 있다."),
         .pocket = POCKET_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -16419,9 +16331,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("이상한사탕상자"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A box of Rare Candy\n"
-            "that never runs\n"
-            "out."),
+            "이상한사탕을 아무리 꺼내도\n"
+            "줄어들지 않는 상자."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -16435,9 +16346,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("크리스탈방울"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A bell that makes a\n"
-            "clear, pure sound.\n"
-            "It calms Pokémon."),
+            "마음이 편안해지는 음색이\n"
+            "들리는 아주 고풍스런 방울."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -16451,9 +16361,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("분실물"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "An item lost by a\n"
-            "girl in Saffron\n"
-            "City."),
+            "흉내내기 아가씨가\n"
+            "잃어버린 삐삐인형."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -16467,9 +16376,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기계부품"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A part needed to\n"
-            "repair the Power\n"
-            "Plant generator."),
+            "발전소에서 도둑맞은\n"
+            "발전기의 중요한 부품."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -16483,9 +16391,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("이상한알"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "An Egg obtained\n"
-            "from Mr. Pokémon.\n"
-            "Give it to Elm."),
+            "포켓몬 할아버지로부터\n"
+            "받은 이상한 모양의 알.\n"
+            "어떤 알인지 모른다."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -16499,9 +16407,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("리니어패스"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A pass for the\n"
-            "Magnet Train between\n"
-            "Goldenrod and Saffron."),
+            "리니어 기차에 탈 때\n"
+            "필요한 티켓. 언제든지\n"
+            "무제한으로 이용 가능."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -16515,9 +16423,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("무지갯빛날개"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A mystical feather\n"
-            "of rainbow colors.\n"
-            "It is sacred."),
+            "무지갯빛으로\n"
+            "빛나는 이상한 날개."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -16531,9 +16438,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("빨간비늘"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A scale from the\n"
-            "red Gyarados at\n"
-            "the Lake of Rage."),
+            "분노의 호수에 나타난\n"
+            "빨간 갸라도스의 비늘.\n"
+            "불꽃처럼 빨갛게 빛난다."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -16544,12 +16451,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SECRET_POTION] =
     {
-        .name = ITEM_NAME("비밀의물약"),
+        .name = ITEM_NAME("비전신약"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A secret medicine\n"
-            "made in Cianwood\n"
-            "City pharmacy."),
+            "진청시티의 약국에서 받은\n"
+            "어떤 포켓몬이라도 금방\n"
+            "건강해지는 대단한 약."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -16563,9 +16470,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("은빛날개"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A mystical silver\n"
-            "feather. It is said\n"
-            "to summon Lugia."),
+            "은빛으로 빛나는 신비한 날개."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -16579,9 +16484,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("해명의방울"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Bell that produces\n"
-            "an echoing sound\n"
-            "that calls Lugia."),
+            "마음이 편안해지는 음색이\n"
+            "들리는 아주 고풍스런 방울."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -16608,12 +16512,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SQUIRT_BOTTLE] =
     {
-        .name = ITEM_NAME("물뿌리개"),
+        .name = ITEM_NAME("꼬부기물뿌리개"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A bottle for\n"
-            "watering plants\n"
-            "and Sudowoodo."),
+            "식물이나 꼬지모에게 물을\n"
+            "주는 데 쓰는 물뿌리개."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -16736,9 +16639,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("천계의피리"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A flute that puts\n"
-            "out a mystifying\n"
-            "sound."),
+            "이 세상 것이 아닌 듯한\n"
+            "음색의 피리. 언제 누가\n"
+            "만들었는지 모른다."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,

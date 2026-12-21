@@ -160,16 +160,16 @@ CeruleanCity_Gym_EventScript_GymGuyAfter::
 	end
 
 CeruleanCity_Gym_Text_GymStatue::
-    .string "CERULEAN POKéMON GYM\n"
-    .string "LEADER: MISTY\p"
-	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+	.string "블루시티 포켓몬체육관\p"
+	.string "체육관 관장 이슬\n"
+	.string "인정 트레이너!\l"
+	.string "그린 레드$"
 
 CeruleanCity_Gym_Text_GymStatuePlayerWon::
-    .string "CERULEAN POKéMON GYM\n"
-    .string "LEADER: MISTY\p"
-    .string "WINNING TRAINERS:\n"
-	.string "BLUE, RED, {PLAYER}$"
+	.string "블루시티 포켓몬체육관\n"
+	.string "체육관 관장 이슬\p"
+	.string "인정 트레이너!\n"
+	.string "그린, 레드, {PLAYER}$"
 
 CeruleanGym_Text_Note:
 	.string "Sorry, I'll be out for a while.\n"
@@ -214,22 +214,27 @@ CeruleanCity_Gym_EventScript_Misty_Defeated::
 	end
 
 CeruleanGym_Text_GruntIntro:
-	.string "Oops! I so sorry! You not hurt,\n"
-	.string "okay?\p"
-	.string "I very busy. No time for talking\n"
-	.string "with you. Not good for me if\l"
-	.string "seen by somebody.$"
+	.string "오-! 쏘리!\n"
+	.string "유 상처 낫씽입니까-?\l"
+	.string "나는 베리 비지해요!\l"
+	.string "유랑 천천히 토킹\l"
+	.string "할 수 없어-요!\l"
+	.string "누군가에게 발견되면\l"
+	.string "난 곤란하니까-요!$"
 
 CeruleanGym_Text_GruntBigMistake:
-	.string "Oh no! You seen me already!\n"
-	.string "I make big mistake!$"
+	.string "...오- 노-!\n"
+	.string "이미 유에게 들켜버렸네요!\l"
+	.string "빅 마이 미스테이크!$"
 
 CeruleanGym_Text_GruntBye:
-	.string "Hey, you! Forget you see me,\n"
-	.string "okay?\p"
-	.string "You see, hear, know nothing,\p"
-	.string "okay? Bye, kid! Nothing!\p"
-	.string "Bye-bye a go-go!$"
+	.string "헤이 유!\n"
+	.string "이 일은 포겟해야 해!\l"
+	.string "유는 아무것도 못 봤-다.\l"
+	.string "아무것도 듣지 않았-다.\l"
+	.string "아무것도 모른-다!\p"
+	.string "바이바이!\n"
+	.string "롱 굿바이!!$"
 
 CeruleanGym_Text_Note1:
 	.string "Sorry, I'll be out for a while.\n"
@@ -238,29 +243,30 @@ CeruleanGym_Text_Note1:
 	.string "too. GYM TRAINERS$"
 
 CeruleanGym_Text_MistyIntro:
-	.string "MISTY: I was expecting you, you\n"
-	.string "pest!\p"
-	.string "You may have a lot of JOHTO GYM\n"
-	.string "BADGES, but you'd better not\l"
-	.string "take me too lightly.\p"
-	.string "My WATER-type POKéMON are\n"
-	.string "tough!$"
+	.string "이슬: 훼방꾼이 왔구나!\p"
+	.string "성도의 체육관 배지를\n"
+	.string "많이 가지고 있는 것 같은데\l"
+	.string "무시하면 곤란하지!\p"
+	.string "내 물타입의 포켓몬은\n"
+	.string "강해!$"
 
 CeruleanGym_Text_MistyWinLoss:
-	.string "MISTY: You really are good…\p"
-	.string "I'll admit that you are skilled…\p"
-	.string "Here you go. It's CASCADEBADGE.$"
+	.string "이슬: 꽤 하는군...\p"
+	.string "네 실력을\n"
+	.string "솔직하게 인정할게...\p"
+	.string "자 이거\n"
+	.string "블루배지야!$"
 
 CeruleanGym_Text_ReceivedBadge:
-	.string "{PLAYER} received CASCADEBADGE.$"
+	.string "{PLAYER}{K_EUNNEUN} 이슬에게\n"
+	.string "블루배지를 받았다!$"
 
 CeruleanGym_Text_MistyFightDone:
-	.string "MISTY: Are there many strong\n"
-	.string "trainers in JOHTO? Like you, I\l"
-	.string "mean.\p"
-	.string "I'm going to travel one day, so\n"
-	.string "I can battle some skilled\l"
-	.string "trainers.$"
+	.string "이슬: 강한 트레이너가\n"
+	.string "성도에는 많이 있니?\l"
+	.string "너처럼.\p"
+	.string "나도 언젠가 여행을 떠나서\n"
+	.string "강한 트레이너랑 싸울 거야!$"
 
 CeruleanGym_Text_MistyRematch:
 	.string "MISTY: Wow, you're the KANTO\n"
@@ -274,56 +280,58 @@ CeruleanGym_Text_MistyRematchDefeat:
 	.string "MISTY: You really are good…$"
 
 CeruleanGym_Text_SwimmerfDianaSeen:
-	.string "Sorry about being away. Let's get\n"
-	.string "on with it!$"
+	.string "미안해- 자리를 비우고 있어서!\n"
+	.string "그럼 바로 승부할까!$"
 
 CeruleanGym_Text_SwimmerfDianaBeaten:
-	.string "I give up! You're the winner!$"
+	.string "어쩜 좋아!\n"
+	.string "내가 졌어!$"
 
 CeruleanGym_Text_SwimmerfDianaAfter:
-	.string "I'll be swimming quietly.$"
+	.string "얌전히 헤엄치고 있겠습니다.$"
 
 CeruleanGym_Text_SwimmerfBrianaSeen:
-	.string "Don't let my elegant swimming\n"
-	.string "unnerve you.$"
+	.string "나의 화려한\n"
+	.string "헤엄치기를 보고 놀라지 마세요!$"
 
 CeruleanGym_Text_SwimmerfBrianaBeaten:
-	.string "Ooh, you calmly disposed of me…$"
+	.string "전혀 놀라지 않는군...\n"
+	.string "엄청 냉정하네...!$"
 
 CeruleanGym_Text_SwimmerfBrianaAfter:
-	.string "Don't be too smug about beating\n"
-	.string "me.\p"
-	.string "MISTY will destroy you if you get\n"
-	.string "complacent.$"
+	.string "나를 쓰러뜨렸다고 해서\n"
+	.string "안심하지 마라.\l"
+	.string "이슬이는 정말 강하니까!$"
 
 CeruleanGym_Text_SwimmermParkerSeen:
-	.string "Glub…\p"
-	.string "I'm first! Come and get me!$"
+	.string "어푸!\p"
+	.string "먼저 내가 상대해 주지!\n"
+	.string "덤벼라!$"
 
 CeruleanGym_Text_SwimmermParkerBeaten:
-	.string "This can't be…$"
+	.string "이럴 리 없는데.$"
 
 CeruleanGym_Text_SwimmermParkerAfter:
-	.string "MISTY has gotten much better in\n"
-	.string "the past few years.\p"
-	.string "Don't let your guard down, or\n"
-	.string "you'll be crushed!$"
+	.string "이슬이는 요 근래 수년 동안\n"
+	.string "점점 강해졌단다!\l"
+	.string "방심하지 말거라.\l"
+	.string "혼쭐이 날 테니까!$"
 
 CeruleanGym_Text_GuideIntro:
-	.string "Yo! CHAMP in making!\p"
-	.string "Since MISTY was away, I went out\p"
-	.string "for some fun too. He-he-he.$"
+	.string "여-어!\n"
+	.string "미래의 레전드!\p"
+	.string "이슬이 없어서\n"
+	.string "나도 놀러 갔었어!\l"
+	.string "와하하하핫!$"
 
 CeruleanGym_Text_GuideWin:
-	.string "Hoo, you showed me how tough you\n"
-	.string "are.\p"
-	.string "As always, that was one heck of a\n"
-	.string "great battle!$"
+	.string "역시 강하구나!\n"
+	.string "좋은 시합이었어!$"
 
 CeruleanGym_Text_Misty_GiveTM:
-	.string "Here, take this too.$"
+	.string "그리고 이거 받아 둬!$"
 
 CeruleanGym_Text_Misty_ExplainTM:
-	.string "It's the WATER PULSE TM.\p"
-	.string "It causes damage and sometimes\n"
-	.string "causes confusion as well!$"
+	.string "이슬: 내용물은 물의파동.\p"
+	.string "상대에게 데미지를 주고\n"
+	.string "가끔 혼란시킬 때가 있는 기술이야!$"

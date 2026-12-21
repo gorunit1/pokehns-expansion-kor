@@ -35,41 +35,43 @@ Route4_EventScript_Sign::
 	end
 
 Route4_Text_BirdKeeperHank_Seen:
-	.string "I'm raising my POKéMON. Want to battle\n"
-	.string "with me?$"
+	.string "지금 포켓몬을 키우고 있어\n"
+	.string "승부 상대가 되어줘!$"
 
 Route4_Text_BirdKeeperHank_Beaten:
-	.string "Ack! I lost that one…$"
+	.string "나의 패배야.$"
 
 Route4_Text_BirdKeeperHank_AfterBattle:
-	.string "If you have a specific POKéMON that you\n"
-	.string "want to raise, put it out first, then\l"
-	.string "switch it right away.\p"
-	.string "That's how to do it.$"
+	.string "키우고 싶은 포켓몬이 있을 때는\n"
+	.string "처음에 내보낸 다음 바로 넣어버리기\p"
+	.string "이게 요령이야.$"
 
 Route4_Text_PicnickerHope_Seen:
-	.string "I have a feeling that I can win.\p"
-	.string "Let's see if I'm right!$"
+	.string "어쩐지 이길 것 같은 느낌!\n"
+	.string "나와 대전하자!$"
 
 Route4_Text_PicnickerHope_Beaten:
-	.string "Aww, you are too strong.$"
+	.string "강하구나 역시...!$"
 
 Route4_Text_PicnickerHope_AfterBattle:
-	.string "I heard CLEFAIRY appear at MT.MOON.\p"
-	.string "But where could they be?$"
+	.string "달맞이산에 삐삐가\n"
+	.string "모습을 나타낸다고 들었는데\l"
+	.string "어디에 있을까?$"
 
 Route4_Text_PicnickerSharon_Seen:
-	.string "Um…\n"
-	.string "I…$"
+	.string "저기...\n"
+	.string "나...$"
 
 Route4_Text_PicnickerSharon_Beaten:
 	.string "…$"
 
 Route4_Text_PicnickerSharon_AfterBattle:
-	.string "……I'll go train some more…$"
+	.string "...... ...... ......\p"
+	.string "...조금 더\n"
+	.string "수행하겠습니다...$"
 
 Route4_Text_MtMoonSquareSign:
-	.string "MT.MOON NEW ENTRANCE\n"
-	.string "DUE TO CAVE-IN\p"
-	.string "WATCH YOUR STEP$"
+	.string "낙반으로 인한\n"
+	.string "달맞이산 새 입구\p"
+	.string "발밑 주의$"
 

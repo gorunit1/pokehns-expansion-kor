@@ -280,115 +280,113 @@ TrainerHill_Entrance_hns_Pokemart_Basic:
 	end
 
 TrainerHill_Entrance_hns_Text_HereToGetMoney:
-	.string "I'm here to make some cash!\n"
-	.string "Why? Because every time you reach\l"
-	.string "the top, you get a money reward!\p"
-	.string "I wonder when they'll finally open.\n"
-	.string "I can't wait!$"
+	.string "난 돈을 벌러 왔어!\p"
+	.string "왜냐고? 정상까지 올라갈 때마다\n"
+	.string "상금을 받을 수 있거든!\p"
+	.string "언제 문을 열려나.\n"
+	.string "기다릴 수가 없어!$"
 
 TrainerHill_Entrance_hns_Text_Money:
-	.string "Every time you reach the top,\n"
-	.string "you earn some money.\p"
-	.string "I heard you can win up to 1.000.000¥\n"
-	.string "if you finish within ten minutes!\p"
-	.string "But if it takes longer, the reward\n"
-	.string "will be reduced…$"
+	.string "정상까지 올라갈 때마다\n"
+	.string "상금을 받을 수 있어.\p"
+	.string "10분이 되기 전에 도착하면\n"
+	.string "최대 1,000,000원까지 받는대!\p"
+	.string "하지만 오래 걸릴수록\n"
+	.string "상금은 줄어든다더라...$"
 
 TrainerHill_Entrance_hns_Text_StillGettingReady:
-	.string "This is the TRAINER HILL where\n"
-	.string "you may enjoy tag battles with many\l"
-	.string "TRAINERS.\p"
-	.string "Unfortunately, we're still getting\n"
-	.string "things ready. Please come back later!$"
+	.string "이곳 트레이너힐에서는\n"
+	.string "여러 트레이너와\l"
+	.string "태그 배틀을 즐길 수 있습니다.\p"
+	.string "아쉽지만 아직 준비 중입니다.\n"
+	.string "나중에 다시 찾아주세요!$"
 
 TrainerHill_Entrance_hns_Text_WelcomeToTrainerHill:
-	.string "Welcome!\p"
-	.string "This is the TRAINER HILL where\n"
-	.string "you may enjoy tag battles with many\l"
-	.string "TRAINERS!$"
+	.string "어서 오세요!\p"
+	.string "이곳 트레이너힐에서는\n"
+	.string "여러 트레이너와\l"
+	.string "태그 배틀을 즐길 수 있습니다!$"
 
 TrainerHill_Entrance_hns_Text_SaveGameBeforeEnter:
-	.string "Is this your first visit here?\p"
-	.string "Before you enter, please save\n"
-	.string "your game.$"
+	.string "처음 오셨나요?\p"
+	.string "도전하시기 전에\n"
+	.string "리포트를 작성해 주세요.$"
 
 TrainerHill_Entrance_hns_Text_TrainersUpToFloorX:
-	.string "Let's see…\n"
-	.string "The TRAINERS here now are…\p"
-	.string "Up to floor no. {STR_VAR_1}.$"
+	.string "어디 보자...\n"
+	.string "지금 있는 트레이너들은...\p"
+	.string "{STR_VAR_1}층까지 있군요.$"
 
 TrainerHill_Entrance_hns_Text_TrainersInEveryRoom:
-	.string "Let's see…\n"
-	.string "The TRAINERS here now are…\p"
-	.string "There appear to be TRAINERS gathered\n"
-	.string "in every room.$"
+	.string "어디 보자...\n"
+	.string "지금 모여 있는 트레이너는...\p"
+	.string "모든 방에 트레이너가\n"
+	.string "모여 있는 것 같네요.$"
 
 TrainerHill_Entrance_hns_Text_LikeToChallengeTrainers:
-	.string "Would you like to challenge the\n"
-	.string "waiting TRAINERS?$"
+	.string "기다리고 있는 트레이너들에게\n"
+	.string "도전하시겠습니까?$"
 
 TrainerHill_Entrance_hns_Text_TimeProgessGetSetGo:
-	.string "I will time your progress.\n"
-	.string "Best of luck!\p"
-	.string "On your marks…\p"
-	.string "Get set…\p"
-	.string "Go!$"
+	.string "기록을 측정하겠습니다.\n"
+	.string "힘내세요!\p"
+	.string "제자리에...\p"
+	.string "준비...\p"
+	.string "출발!$"
 
 TrainerHill_Entrance_hns_Text_PleaseVisitUsAgain:
-	.string "Please do visit us again!$"
+	.string "그럼 또 방문해 주십시오.$"
 
 TrainerHill_Entrance_hns_Text_TooBadTremendousEffort:
-	.string "That was too bad.\p"
-	.string "I think you put in a tremendous\n"
-	.string "effort in your battling.\p"
-	.string "Please come back and try again!$"
+	.string "안타깝네요.\p"
+	.string "정말 열심히\n"
+	.string "승부에 임해주셨습니다.\p"
+	.string "꼭 다시 도전해 주세요!$"
 
 TrainerHill_Entrance_hns_Text_HopeYouGiveItYourBest:
-	.string "I hope you give it your best.$"
+	.string "최선을 다해 주세요!$"
 
 TrainerHill_Entrance_hns_Text_MovedReceptionHereForSwitch:
-	.string "When the TRAINERS switch places,\n"
-	.string "the movement can be hectic.\p"
-	.string "To avoid the stampede, we moved\n"
-	.string "the reception counter here.\p"
-	.string "I'm sorry for the inconvenience.$"
+	.string "트레이너들이 교대할 때는\n"
+	.string "이동이 아주 복잡해집니다.\p"
+	.string "혼잡을 피하려고\n"
+	.string "접수대를 이곳으로 옮겼습니다.\p"
+	.string "불편을 끼쳐 죄송합니다.$"
 
 TrainerHill_Entrance_hns_Text_ThankYouForPlaying:
-	.string "Thank you for playing!$"
+	.string "수고하셨습니다!$"
 
 TrainerHill_Entrance_hns_Text_ExplainTrainerHill:
-	.string "Here at the TRAINER HILL, we conduct\n"
-	.string "an event called the Time Attack.\p"
-	.string "It is a race that measures how long\n"
-	.string "you take to reach our owner on\l"
-	.string "the rooftop from this counter.\p"
-	.string "The fastest times are posted on\n"
-	.string "the Time Board--try competing with\l"
-	.string "your friends.\p"
-	.string "In TRAINER battles along the way,\n"
-	.string "neither Exp. Points nor money will\l"
-	.string "be awarded.$"
+	.string "트레이너힐에서는\n"
+	.string "타임어택을 실시하고 있습니다.\p"
+	.string "이 접수대에서 옥상에 있는\n"
+	.string "주인에게 도착할 때까지의\l"
+	.string "시간을 겨루는 경기입니다.\p"
+	.string "가장 빠른 기록은\n"
+	.string "타임보드에 게시됩니다.\p"
+	.string "친구들과 기록을 겨뤄보세요.\p"
+	.string "도중의 트레이너와 싸워도\n"
+	.string "경험치와 상금은 받을 수 없습니다.$"
 
 TrainerHill_Entrance_hns_Text_WhatSortOfTrainersAreAhead:
-	.string "Who knows what sort of TRAINERS\n"
-	.string "and POKéMON combos are ahead?\p"
-	.string "All I know is that I'll knock aside\n"
-	.string "anyone that stands in my way!$"
+	.string "어떤 트레이너와 포켓몬의\n"
+	.string "콤비가 기다리고 있을까?\p"
+	.string "어떤 상대라도\n"
+	.string "모두 쓰러뜨려 주겠어!$"
 
 TrainerHill_Entrance_hns_Text_CantWaitToTestTheWaters:
-	.string "I heard tough TRAINERS come to this\n"
-	.string "TRAINER HILL from all over.\p"
-	.string "I can't wait to test the waters!\p"
-	.string "I'll knock aside anyone that stands\n"
-	.string "in my way!$"
+	.string "이 트레이너힐에는 각지에서\n"
+	.string "강한 트레이너들이 모여든대.\p"
+	.string "어서 실력을 시험해 보고 싶어!\p"
+	.string "앞을 막는 상대는\n"
+	.string "모두 쓰러뜨려 주겠어!$"
 
 TrainerHill_Entrance_hns_Text_FriendsTryingToReachTimeBoardTop:
-	.string "Do you see the Time Board over there?\p"
-	.string "My friends and I are trying to see who\n"
-	.string "can reach the top in the least time.$"
+	.string "저쪽 타임보드가 보이니?\p"
+	.string "친구들과 누가 가장 빨리\n"
+	.string "정상에 도착하는지 겨루고 있어.$"
 
 TrainerHill_Entrance_hns_Text_DoYouKnowWhenTheyOpen:
-	.string "Do you know when they're opening\n"
-	.string "this place up?\p"
-	.string "I'm waiting here to be the first\n"
-	.string "challenger ever!$"
+	.string "여기 언제 문을 여는지 아니?\p"
+	.string "최초의 도전자가 되려고\n"
+	.string "기다리고 있어!$"

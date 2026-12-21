@@ -23,7 +23,5 @@ Gate_RuinsOfAlph_Route32_Text_PokefanM:
 	.string "I see a scientist in the making.$"
 
 Gate_RuinsOfAlph_Route32_Text_Youngster:
-	.string "There are drawings on stone\n"
-	.string "panels.\p"
-	.string "I tried moving them.\n"
-	.string "I wonder what they are.$"
+	.string "석판에 그림이 그려져 있다!\n"
+	.string "움직여 보았지만 그건 무엇일까?$"

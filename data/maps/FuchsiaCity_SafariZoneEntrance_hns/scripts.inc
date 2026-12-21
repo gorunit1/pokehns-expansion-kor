@@ -69,7 +69,7 @@ FuchsiaCity_SafariZoneEntrance_EventScript_StevenGiveCase::
 	return
 
 FuchsiaCity_SafariZoneEntrance_Text_StevenGiveCase:
-	.string "Oh and you might need this.$"
+	.string "아 이것도 필요하겠구나.$"
 
 FuchsiaCity_SafariZoneEntrance_Steven::
 	lock
@@ -89,13 +89,14 @@ FuchsiaCity_SafariZoneEntrance_StevenChamp::
 	end
 
 FuchsiaCity_SafariZoneEntrance_Text_StevenChamp:
-	.string "Oh, hey {PLAYER}.\n"
-	.string "Or should I say KANTO champion?\p"
-	.string "You know, for some time, I was the\n"
-	.string "champion of the HOENN region.\p"
-	.string "So welcome to the club, {PLAYER}.\p"
-	.string "In fact, here.\n"
-	.string "Consider this a welcome gift.$"
+	.string "성호: 아 안녕 {PLAYER}.\n"
+	.string "관동 챔피언이라고 불러야 하나?\p"
+	.string "나도 한때는\n"
+	.string "호연지방의 챔피언이었어.\p"
+	.string "같은 챔피언이 된 걸 환영해\n"
+	.string "{PLAYER}.\p"
+	.string "이걸 받아.\n"
+	.string "환영 선물이라고 생각해 줘.$"
 
 FuchsiaCity_SafariZoneEntrance_EventScript_EntranceCounterTrigger::
 	lockall
@@ -217,21 +218,20 @@ FuchsiaCity_SafariZoneEntrance_Movement_ReturnToTable:
 	step_end
 
 FuchsiaCity_SafariZoneEntrance_Text_StevenWelcome:
-	.string "Hello again, {PLAYER}!\p"
-	.string "Welcome to the DEVON SAFARI ZONE!\p"
-	.string "This specially designed safari\n"
-	.string "has 4 different habitats that\l"
-	.string "attract and house different invasive\l"
-	.string "species from the HOENN region.\p"
-	.string "We encourage trainers to capture\n"
-	.string "as many as they can to safely\l"
-	.string "remove them from the environment.\p"
-	.string "You'll find very rare POKéMON\n"
-	.string "here. Especially if you increase\l"
-	.string "your SAFARI LEVEL.\p"
-	.string "Just speak to the attendant here\n"
-	.string "any time to increase your SAFARI\l"
-	.string "LEVEL.$"
+	.string "성호: 또 만났구나 {PLAYER}!\p"
+	.string "데봉 사파리존에 잘 왔어!\p"
+	.string "호연지방에서 들어온 외래종을\n"
+	.string "모아 보호하도록 특별히 만든\l"
+	.string "사파리란다.\p"
+	.string "서식 환경이 다른 구역이\n"
+	.string "4개 있지.\p"
+	.string "환경을 해치지 않고 데려갈 수 있게\n"
+	.string "가능한 한 많이 잡아주길 바라.\p"
+	.string "여기서는 아주 희귀한\n"
+	.string "포켓몬도 만날 수 있어.\p"
+	.string "특히 사파리 레벨을 올리면 말이야.\p"
+	.string "사파리 레벨을 올리고 싶다면\n"
+	.string "여기 있는 직원에게 말하면 돼.$"
 
 FuchsiaCity_SafariZoneEntrance_UpgradeGuy::
 	goto_if_eq VAR_KANTO_SAFARI_ZONE_PROGRESS, 1, FuchsiaCity_SafariZoneEntrance_UpgradeGuy1
@@ -296,32 +296,34 @@ FuchsiaCity_SafariZoneEntrance_UpgradeGuyNotEnoughMoney::
 	end
 
 FuchsiaCity_SafariZoneEntrance_Text_Steven:
-	.string "Oh, hey, {PLAYER}.\p"
-	.string "I hope you're enjoying the SAFARI.\p"
-	.string "Have you seen any rare stones\n"
-	.string "lately?$"
+	.string "성호: 아 안녕 {PLAYER}.\p"
+	.string "사파리를 즐기고 있니?\p"
+	.string "요즘 희귀한 돌은\n"
+	.string "발견하지 못했니?$"
 
 FuchsiaCity_SafariZoneEntrance_Text_Level1:
-	.string "Hello {PLAYER}, would you\n"
-	.string "like to increase your SAFARI LEVEL\l"
-	.string "to 2? It will cost you ¥200,000.$"
+	.string "안녕하세요 {PLAYER}!\p"
+	.string "사파리 레벨을 2로\n"
+	.string "올리시겠습니까?\p"
+	.string "비용은 200,000원입니다.$"
 
 FuchsiaCity_SafariZoneEntrance_Text_Level2:
-	.string "Hello {PLAYER}, would you\n"
-	.string "like to increase your SAFARI LEVEL\l"
-	.string "to 3? It will cost you ¥300,000.$"
+	.string "안녕하세요 {PLAYER}!\p"
+	.string "사파리 레벨을 3로\n"
+	.string "올리시겠습니까?\p"
+	.string "비용은 300,000원입니다.$"
 
 FuchsiaCity_SafariZoneEntrance_Text_Level3:
-	.string "Hello {PLAYER}, would you\n"
-	.string "like to increase your SAFARI LEVEL\l"
-	.string "to 4? It will cost you ¥400,000.$"
+	.string "안녕하세요 {PLAYER}!\p"
+	.string "사파리 레벨을 4로\n"
+	.string "올리시겠습니까?\p"
+	.string "비용은 400,000원입니다.$"
 
 FuchsiaCity_SafariZoneEntrance_Text_UpgradeGuyDeclined:
-	.string "Oh, that's too bad, then...$"
+	.string "아-아 유감이야.$"
 
 FuchsiaCity_SafariZoneEntrance_Text_UpgradeGuyAccepted:
-	.string "Enjoy the premium SAFARI ZONE\n"
-	.string "experience!$"
+	.string "한층 특별해진 사파리존을 즐겨주세요!$"
 
 FuchsiaCity_SafariZoneEntrance_EventScript_Steven_Trade::
 	goto_if_set FLAG_FUCHSIA_SAFARI_NPC_TRADE_COMPLETED, FuchsiaCity_SafariZoneEntrance_EventScript_StevenTradeCompleted
@@ -347,35 +349,35 @@ FuchsiaCity_SafariZoneEntrance_EventScript_StevenTradeCompleted::
 	end
 
 FuchsiaCity_SafariZoneEntrance_Text_StevenWantToTrade:
-	.string "Say, {PLAYER}…\n"
-	.string "I've been raising this BELDUM\l"
-	.string "for a while now.\p"
-	.string "But I think it would do better\n"
-	.string "with a trainer like you.\p"
-	.string "Would you trade me a {STR_VAR_1}\n"
-	.string "for my {STR_VAR_2}?$"
+	.string "성호: 있잖아 {PLAYER}...\p"
+	.string "지금까지 이 메탕을 키워왔는데\n"
+	.string "너 같은 트레이너에게\l"
+	.string "더 잘 맞을 것 같아.\p"
+	.string "괜찮다면 내 {STR_VAR_2}{K_WAGWA}\n"
+	.string "네 {STR_VAR_1}{K_EULREUL}\l"
+	.string "교환하지 않을래?$"
 
 FuchsiaCity_SafariZoneEntrance_Text_StevenTakeCare:
-	.string "Excellent!\n"
-	.string "Please take good care of IRON.$"
+	.string "성호: 좋아!\n"
+	.string "강철이를 잘 부탁해!$"
 
 FuchsiaCity_SafariZoneEntrance_Text_StevenDeclineTrade:
-	.string "That's all right.\n"
-	.string "The offer stands if you change\l"
-	.string "your mind.$"
+	.string "성호: 괜찮아.\p"
+	.string "마음이 바뀌면\n"
+	.string "언제든 교환하자.$"
 
 FuchsiaCity_SafariZoneEntrance_Text_StevenNotRequestedMon:
-	.string "Hmm, that's not a {STR_VAR_1}.\n"
-	.string "That's not quite what I had\l"
-	.string "in mind.$"
+	.string "성호: 음 {STR_VAR_1}{K_IGA} 아니구나.\n"
+	.string "내가 생각했던 포켓몬과는 달라.$"
 
 FuchsiaCity_SafariZoneEntrance_Text_StevenTradeCompleted:
-	.string "How is IRON doing?\n"
-	.string "BELDUM are fascinating POKéMON.\p"
-	.string "They communicate with each other\n"
-	.string "using magnetic pulses.$"
+	.string "성호: 강철이는 잘 지내니?\n"
+	.string "메탕은 참 신기한 포켓몬이야.\p"
+	.string "자기 파동으로 서로\n"
+	.string "의사소통을 하거든.$"
 
 FuchsiaCity_SafariZoneEntrance_Text_MaxLevel:
-	.string "Hello {PLAYER}, thank you for\n"
-	.string "continuing to be a premium member\l"
-	.string "at the FUCHSIA SAFARI ZONE.$"
+	.string "안녕하세요 {PLAYER}!\p"
+	.string "언제나 연분홍시티 사파리존의\n"
+	.string "우수 회원으로 이용해 주셔서\l"
+	.string "감사합니다.$"

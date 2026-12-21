@@ -200,8 +200,8 @@ static const u16 sTextPal[] = INCGFX_U16("graphics/interface/option_menu_text_cu
 // =============================================================================
 
 static const u8 *const sChoices_OnOff[] = {
-    COMPOUND_STRING("ON"),
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("켜기"),
+    COMPOUND_STRING("끄기"),
 };
 
 static const u8 *const sChoices_BattleScene[] = {

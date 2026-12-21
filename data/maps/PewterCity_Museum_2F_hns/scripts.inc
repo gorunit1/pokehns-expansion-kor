@@ -23,25 +23,28 @@ PewterCity_Museum_2F_EventScript_Meteor::
 	end
 
 PewterCity_Museum_2F_Text_Nerd:
-	.string "They say that meteorites struck\n"
-	.string "BIRTH ISLAND.\p"
-	.string "We would love to display them here\n"
-	.string "in our museum, but...\p"
-	.string "These meteorites are said to emit\n"
-	.string "strange energy and cannot be\l"
-	.string "carried away...$"
+	.string "탄생의섬에\n"
+	.string "운석이 떨어졌다는 것 같아.\p"
+	.string "그런 희귀한 것은\n"
+	.string "꼭 우리 박물관에\l"
+	.string "장식해보고 싶은데...\p"
+	.string "뭔가 이상한 에너지가\n"
+	.string "발산되고 있는 것 같아서\l"
+	.string "나를 수 없는 듯해...$"
 
 PewterCity_Museum_2F_Text_AskedDaddyToCatchPikachu::
-    .string "I want a PIKACHU!\n"
-    .string "It's so cute!\p"
-    .string "I asked my daddy to catch me one!$"
+	.string "피카츄 갖고 싶어!\n"
+	.string "너무 귀엽잖아!\p"
+	.string "아빠한테 한 마리\n"
+	.string "잡아 달라고 했어!$"
 
 PewterCity_Museum_2F_Text_PikachuSoonIPromise::
-    .string "Yeah, a PIKACHU soon, I promise!$"
+	.string "그래 조만간 피카츄를 잡아 줄게!\n"
+	.string "약속하마.$"
 
 PewterCity_Museum_2F_Text_SpaceShuttle::
     .string "Space Shuttle$"
 
 PewterCity_Museum_2F_Text_MeteoriteThatFellOnMtMoon::
-    .string "A meteorite that fell on MT. MOON.\n"
-    .string "It is thought to be a MOON STONE.$"
+	.string "달맞이산에 떨어진 운석\n"
+	.string "달의돌로 추정된다$"

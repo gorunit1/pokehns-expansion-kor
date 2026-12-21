@@ -42,49 +42,51 @@ GoldenrodCity_BikeShop_EventScript_Bike::
 	end
 
 GoldenrodCity_BikeShop_Text_Clerk2:
-	.string "Riding the BIKE is as simple as\n"
-	.string "pressing a button if you\l"
-	.string "REGISTER it from the BAG.\p"
-	.string "If you need to go faster,\n"
-	.string "you first need to come to a stop!\p"
-	.string "That might seem like strange\n"
-	.string "advice, but you can only change\l"
-	.string "gears on the BIKE while stopped.\p"
-	.string "Press your R button when stopped\n"
-	.string "and the next time you pedal,\l"
-	.string "you will reach greater speeds!$"
+	.string "가방에서 자전거를 등록하면\n"
+	.string "버튼 하나로 탈 수 있어요.\p"
+	.string "더 빨리 달리고 싶을 때는\n"
+	.string "먼저 멈춰주세요!\p"
+	.string "이상한 말처럼 들리겠지만\n"
+	.string "자전거의 기어는\l"
+	.string "멈춘 상태에서 바꿀 수 있거든요.\p"
+	.string "멈춘 상태에서 R 버튼을 누르면\n"
+	.string "다시 페달을 밟았을 때\l"
+	.string "더 빠르게 달릴 수 있어요!$"
 
 GoldenrodCity_BikeShop_Text_ClerkIntro:
-    .string "…sigh… I moved here, but I can't\n"
-    .string "sell my BICYCLES. Why is that?\p"
-    .string "Could you ride a BICYCLE and\n"
-    .string "advertise for me?$"
+	.string "하아...\n"
+	.string "이곳에 가게를 열었지만\l"
+	.string "자전거가 전혀 팔리지 않아.\p"
+	.string "어때?\n"
+	.string "너 자전거 타고\l"
+	.string "선전해 주지 않을래?$"
 
 GoldenrodCity_BikeShop_Text_ClerkAgreed:
-    .string "Really? Great!\p"
-    .string "Give me your name and phone number,\n"
-    .string "and I'll loan you a BICYCLE.$"
+	.string "정말? 좋았어!\p"
+	.string "이름과 전화번호를 알려주면\n"
+	.string "자전거를 빌려줄게.$"
 
 GoldenrodCity_BikeShop_Text_BorrowedBicycle:
     .string "{PLAYER} borrowed a BICYCLE.$"
 
 GoldenrodCity_BikeShop_Text_Mainshop:
-	.string "Business has been hard to come\n"
-	.string "by since we moved from KANTO.\l"
-	.string "We appreciate your help!\p"
-	.string "Can you make sure to show off\n"
-	.string "our patented gear-changing tech?\p"
-	.string "It's as simple as pressing R when\n"
-	.string "you are stopped on your BIKE.\p"
-	.string "Beware! You will then go faster!$"
+	.string "관동에서 이사 온 뒤로\n"
+	.string "장사가 잘 안됐는데\l"
+	.string "도와줘서 고맙구나!\p"
+	.string "우리가 특허를 낸 기어 변속 기술도\n"
+	.string "널리 알려주지 않겠니?\p"
+	.string "자전거를 탄 채로 멈춰서\n"
+	.string "R 버튼을 누르기만 하면 된단다.\p"
+	.string "그 뒤에는 더 빨리 달리니\n"
+	.string "조심하렴!$"
 
 GoldenrodCity_BikeShop_Text_Refused:
-    .string "…sigh… Oh, for the kindness of\n"
-    .string "people…$"
+	.string "하아...\n"
+	.string "좀 상냥한 사람이 왔으면 좋겠어.$"
 
 GoldenrodCity_BikeShop_Text_JustReleasedCompact:
     .string "Just released!\p"
     .string "First-rate compact BICYCLES!$"
 
 GoldenrodCity_BikeShop_Text_Bicycle:
-    .string "It's a shiny new BICYCLE!$"
+	.string "반짝이는 새 자전거다!$"

@@ -68,12 +68,11 @@ ViridianForest_EventScript_Bugsy::
 	end
 
 ViridianForest_Text_Bugsy:
-	.string "BUGSY: I came to KANTO to look for\n"
-	.string "BUG-TYPE POKéMON, so I can become\l"
-	.string "a stronger BUG-TYPE POKéMON\l"
-	.string "TRAINER!\p"
-    .string "If you're ready for another match,\n"
-    .string "I'll be at the DOJO in SAFFRON!$"
+	.string "호일: 더 강한 벌레포켓몬\n"
+	.string "트레이너가 되려고\l"
+	.string "관동에 벌레포켓몬을 찾으러 왔어!\p"
+	.string "다시 승부할 준비가 되면\n"
+	.string "노랑시티의 도장으로 와!$"
 
 ViridianForest_TriggerScript_Pichu1::
 	lock

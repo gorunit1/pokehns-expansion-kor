@@ -19,9 +19,9 @@ SSAquaRooms_EventScript_Bed_PokecenterChallenge::
 
 
 SSAquaRooms_Text_TakeRestOnBed_PokecenterChallenge:
-	.string "Sorry, you are playing with\n"
-	.string "the POKéCENTER challenge!$"
+	.string "죄송합니다. 포켓몬센터 챌린지로\n"
+	.string "플레이 중이라 쉴 수 없습니다!$"
 
 SSAquaRooms_Text_TakeRestOnBed:
-	.string "There's a bed…\n"
-	.string "Let's take a rest.$"
+	.string "침대가 있다...\n"
+	.string "좀 쉬었다 가자.$"

@@ -20,10 +20,9 @@ DragonsDen_EventScript_ClairRematch::
     end
 
 DragonsDen_Text_Clair:
-    .string "{PLAYER}… So you're here.\p"
-	.string "If you think you can keep up,\n"
-	.string "with me, come to the FIGHTING\l"
-	.string "DOJO in SAFFRON.$"
+	.string "{PLAYER}{K_AYA}... 왔구나.\p"
+	.string "나를 따라올 자신이 있다면\n"
+	.string "노랑시티의 격투 도장으로 와!$"
 
 DragonsDen_Cavern_Trigger_ClairLeft::
 	lock
@@ -142,34 +141,33 @@ DragonsDen_Cavern_Movement_ClairLeaveRight:
 	step_end
 
 DragonsDen_Cavern_Text_Clair_GiveTM:
-    .string "CLAIR: WAIT!\p"
-	.string "I'm sorry about this.\n"
-    .string "Here, take this as my apology.$"
+	.string "이향: 이번에는 미안했어\n"
+	.string "사과의 뜻으로 이걸 줄게...$"
 
 DragonsDen_Cavern_Text_Clair_ExplainTM:
-    .string "DRAGON PULSE is a kind of er...\n"
-	.string "never mind!\p"
-	.string "It's a huge energy of some kind.\p"
-	.string "If you don't want it, you don't have\n"
-	.string "to take it.$"
+	.string "파동이라는 게 뭐냐면 말야...\n"
+	.string "앗! 그게 뭐든 무슨 상관이야!\l"
+	.string "어쨌든 굉장한 에너지야!\p"
+	.string "필요 없다면 무리해서\n"
+	.string "가져가지 않아도 돼!$"
 
 DragonsDen_Cavern_Text_ClairWhatsTheMatter:
-    .string "What's the matter? Aren't\n"
-    .string "you going on to the POKéMON\l"
-    .string "LEAGUE?\p"
-    .string "After you become CHAMPION, you\n"
-    .string "can rematch any GYM LEADER you\l"
-    .string "want.\p"
-    .string "Go to the POKéMON LEAGUE.\p"
-    .string "Do you know how to get there?\p"
-    .string "From here, go to NEW BARK TOWN.\p"
-    .string "Then SURF east to POKéMON LEAGUE.\p"
-    .string "The route there is very tough.\p"
-    .string "Don't you dare lose at the POKéMON\n"
-    .string "LEAGUE!\p"
-    .string "If you do, I'll feel even worse\n"
-    .string "about having lost to you!\p"
-    .string "Give it everything you've got.$"
+	.string "왜 그러니?\n"
+	.string "포켓몬리그로 가는 거 아니었어?\p"
+	.string "챔피언이 되고 나면\n"
+	.string "원하는 체육관 관장과\l"
+	.string "다시 승부할 수 있어.\p"
+	.string "포켓몬리그에 가 봐.\p"
+	.string "어떻게 가는지 알아?\p"
+	.string "여기서 연두마을로 돌아가서\n"
+	.string "동쪽으로 파도타기를 하면\l"
+	.string "포켓몬리그로 갈 수 있어.\p"
+	.string "그 길은 아주 험하다고.\p"
+	.string "포켓몬리그에서 지면\n"
+	.string "용서하지 않을 거야!\p"
+	.string "그렇지 않으면 패배한 내가\n"
+	.string "더 한심해지잖아!\p"
+	.string "온 힘을 다해!$"
 
 DragonsDen_Cavern_EventScript_Darin::
 	trainerbattle_single TRAINER_DARIN_HNS, DragonsDen_Cavern_Text_CooltrainermDarinSeen, DragonsDen_Cavern_Text_CooltrainermDarinBeaten
@@ -230,46 +228,49 @@ DragonsDen_Cavern_Text_SilverTraining2:
     .string "Learn to stay out of my way…$"
 
 DragonsDen_Cavern_Text_CooltrainermDarinSeen:
-    .string "You! How dare you enter\n"
-    .string "uninvited!$"
+	.string "너! 뭐 하는 놈이냐!\n"
+	.string "맘대로 들어오지 마라!$"
 
 DragonsDen_Cavern_Text_CooltrainermDarinBeaten:
-    .string "S-strong!$"
+	.string "가 강하다!$"
 
 DragonsDen_Cavern_Text_CooltrainermDarinAfter:
-    .string "The SHRINE ahead is home to the\n"
-    .string "MASTER of our dragon-user clan.\p"
-    .string "You're not allowed to just go in!$"
+	.string "이 앞에 있는 사당에는\n"
+	.string "우리 드래곤 조련사 일족의\l"
+	.string "장로님이 계시지...\p"
+	.string "맘대로 들어가서\n"
+	.string "실례되는 일은 하지 말아줘!$"
 
 DragonsDen_Cavern_Text_CooltrainerfCaraSeen:
-    .string "You shouldn't be in here!$"
+	.string "이런 곳까지\n"
+	.string "들어오면 안된다고!$"
 
 DragonsDen_Cavern_Text_CooltrainerfCaraBeaten:
-    .string "Oh yikes, I lost!$"
+	.string "이아앙- 졌어-$"
 
 DragonsDen_Cavern_Text_CooltrainerfCaraAfter:
-    .string "Soon I'm going to get permission\n"
-    .string "from our MASTER to use dragons.\p"
-    .string "When I do, I'm going to become an\n"
-    .string "admirable dragon trainer and gain\l"
-    .string "our MASTER's approval.$"
+	.string "곧 장로님한테서\n"
+	.string "드래곤 사용 허락이 떨어질 거야\p"
+	.string "허락이 떨어지면 그 다음은\n"
+	.string "장로님에게 인정 받을 만한\l"
+	.string "훌륭한 드래곤 조련사를 목표로 하겠어.$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia1Seen:
-    .string "It's a stranger we don't know.$"
+	.string "모르는 사람이에요-$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia1Beaten:
-    .string "Ouchies.$"
+	.string "아파요-$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia1After:
-    .string "It was like having to battle\n"
-    .string "LANCE.$"
+	.string "왠지 목호 오빠와\n"
+	.string "싸운 것 같아요-$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia2Seen:
-    .string "Who are you?$"
+	.string "당신 누구세요-$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia2Beaten:
-    .string "Meanie.$"
+	.string "너무해요-$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia2After:
-    .string "We'll tell on you.\p"
-    .string "MASTER will be angry with you.$"
+	.string "할아버지한테 일러서\n"
+	.string "왕창 벌 받게 해줄 테야-$"

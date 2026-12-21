@@ -484,146 +484,147 @@ BattleFrontier_BattleArenaBattleRoom_Movement_GretaWalkBackToCenter_hns:
 	step_end
 
 BattleFrontier_BattleArenaBattleRoom_Text_PlayerStepForward_hns:
-	.string "REFEREE: TRAINER {PLAYER}!\n"
-	.string "Step forward, please!$"
+	.string "심판: 트레이너 {PLAYER}!\n"
+	.string "앞으로---!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_OpponentStepForward_hns:
-	.string "REFEREE: TRAINER {STR_VAR_1}!\n"
-	.string "Step forward, please!$"
+	.string "심판: 트레이너 {STR_VAR_1}!\n"
+	.string "앞으로---!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SetKOTourneyBegin_hns:
-	.string "REFEREE: Set KO Tourney!\n"
-	.string "Begin!$"
+	.string "심판: 연승팀배틀!\n"
+	.string "시작---!!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsPlayer_hns:
-	.string "REFEREE: The winner is {PLAYER}!$"
+	.string "심판: 승자는---!\n"
+	.string "{PLAYER}!!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsOpponent_hns:
-	.string "REFEREE: The winner is {STR_VAR_1}!$"
+	.string "심판: 승자는---!\n"
+	.string "{STR_VAR_1}!!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_MonsWillBeRestored_hns:
-	.string "Your POKéMON will be restored to\n"
-	.string "full health.$"
+	.string "포켓몬의 HP 등을\n"
+	.string "회복시켜 드리겠습니다.$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor2ndOpponent_hns:
-	.string "Next up, your second opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "다음은 2차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor3rdOpponent_hns:
-	.string "Next up, your third opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "다음은 3차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor4thOpponent_hns:
-	.string "Next up, your fourth opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "다음은 4차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor5thOpponent_hns:
-	.string "Next up, your fifth opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "다음은 5차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor6thOpponent_hns:
-	.string "Next up, your sixth opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "다음은 6차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor7thOpponent_hns:
-	.string "Next up, your seventh opponent!\n"
-	.string "Are you ready to move on?$"
+	.string "다음은 7차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SaveAndShutDown_hns:
-	.string "Would you like to save the game and\n"
-	.string "shut down now?$"
+	.string "리포트를 작성하고\n"
+	.string "게임을 중단하시겠습니까?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_RetireFromChallenge_hns:
-	.string "Would you like to retire from your\n"
-	.string "Set KO Tourney challenge?$"
+	.string "배틀아레나 도전을\n"
+	.string "중지하겠습니까?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SavingPleaseWait_hns:
-	.string "I am saving your game data.\n"
-	.string "Please wait.$"
+	.string "리포트를 작성하고 있습니다.\n"
+	.string "잠시 기다려 주십시오.$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_RecordLastBattle_hns:
-	.string "Would you like to record your last\n"
-	.string "battle on your FRONTIER PASS?$"
+	.string "지금의 배틀을\n"
+	.string "프런티어패스에 기록하겠습니까?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_NowFaceTycoon_hns:
-	.string "My dear challenger!\p"
-	.string "Your skill level is truly astounding!\p"
-	.string "We now would like you to face our\n"
-	.string "leader, the ARENA TYCOON!$"
+	.string "손님!\p"
+	.string "당신의 실력은\n"
+	.string "실로 굉장하군요!\p"
+	.string "그러니 이쯤에서 한번\n"
+	.string "우리들의 대장 아레나캡틴과\l"
+	.string "한 수 부탁드립니다!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_PreparedForTycoon_hns:
-	.string "A battle with the ARENA TYCOON!\n"
-	.string "Are you prepared?$"
+	.string "아레나캡틴과의 승부!\n"
+	.string "각오는 되셨습니까?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_MakeWayForGreta_hns:
-	.string "REFEREE: The ARENA TYCOON!\n"
-	.string "Make way for GRETA!$"
+	.string "심판: 아레나캡틴! 나리님!\n"
+	.string "입장하십니다---!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureChallenger_hns:
-	.string "GRETA: Hey!\n"
-	.string "Howdy!\p"
-	.string "…Wait, are you the challenger?$"
+	.string "나리: 안-녕! 잘 부탁해-!!\p"
+	.string "... 아니 당신이 도전자야?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IsThatRight_hns:
-	.string "Is that right? Hmm…\n"
-	.string "Hmhm…$"
+	.string "흐-음... 헤-에... 헤에에에...$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_YouLookWeakTakeThingsEasy_hns:
-	.string "I don't know how to say it, but…\n"
-	.string "To put it bluntly, you look pretty weak.\l"
-	.string "Are you sure you're up for me?\p"
-	.string "Hmm…\p"
-	.string "Well, all right!\n"
-	.string "We'll take things easy to start with!$"
+	.string "뭐랄까- 솔직히 말해서\n"
+	.string "은근 약할 것 같은 느낌인데-\l"
+	.string "나하고 배틀해도\l"
+	.string "괜찮으려나-?\p"
+	.string "으으-음...\p"
+	.string "뭐 좋아!\n"
+	.string "우선 가볍게 솜씨 좀 봐야겠어!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IgniteMyPassionForBattle_hns:
-	.string "Okay! Let's see you ignite my passion\n"
-	.string "for battle!$"
+	.string "자!\n"
+	.string "내 투지에 불을 붙여줘!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureToughAfterAll_hns:
-	.string "GRETA: Ow, wait a second!\n"
-	.string "You are tough after all!\p"
-	.string "I like you!\n"
-	.string "Let's see your FRONTIER PASS.$"
+	.string "나리: 어머 잠깐만-!\n"
+	.string "당신 엄청나게 강하잖아-!\l"
+	.string "마음에 들었어! 프런티어패스 줘봐!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReceivedGutsSymbol_hns:
-	.string "The Guts Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+	.string "프런티어패스에\n"
+	.string "거츠심볼이 새겨졌다!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GoingToBeFunNextTime_hns:
-	.string "Hmm…\p"
-	.string "It's going to be fun the next time!\n"
-	.string "I'm looking forward to it!$"
+	.string "으으-음!\p"
+	.string "다음에 만날 때가\n"
+	.string "기대되기 시작했어-!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaLookingForwardToSeeingAgain_hns:
-	.string "GRETA: Hey! Howdy!\n"
-	.string "You finally won your way up to me!\p"
-	.string "I was getting worried waiting for you!\n"
-	.string "I was really looking forward to seeing\l"
-	.string "you again!$"
+	.string "나리: 안-녕! 오랜만이네-!\n"
+	.string "드디어 여기까지 이겨왔구나!\p"
+	.string "늦어서 걱정했단 말야-!\n"
+	.string "당신과 만나는 걸 엄-청나게!\l"
+	.string "기대하고 있었거든-!!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SoAreYouReady_hns:
-	.string "… … …\n"
-	.string "So, are you ready?$"
+	.string "... ... ...\n"
+	.string "준비는 다 됐습니까?$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WontAllowHalfheartedEffort_hns:
-	.string "I won't allow a halfhearted effort!\n"
-	.string "Be ready for a thrashing!$"
+	.string "어중간한 배틀은 용서 안 할 거야!!\n"
+	.string "각오하고 있으라고!!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_LetsGetThisStarted_hns:
-	.string "Come on, REFEREE!\n"
-	.string "Let's get this started!$"
+	.string "이봐 심판!\n"
+	.string "얼른 시작하도록 해!!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaBlownAway_hns:
-	.string "GRETA: Gaaah! Blown away!\n"
-	.string "Let's see your FRONTIER PASS!$"
+	.string "나리: 아---! 정말---!!\n"
+	.string "얼른 프런티어패스 줘봐!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GutsSymbolTookGoldenShine_hns:
-	.string "The Guts Symbol took on\n"
-	.string "a golden shine!$"
+	.string "거츠심볼이\n"
+	.string "금색으로 빛났다!$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IfWeBattleAgainWontLose_hns:
-	.string "Arrrgh!\n"
-	.string "This is so infuriating!\p"
-	.string "If we ever battle again, I won't lose!\n"
-	.string "Don't you forget it! Bye-bye!$"
+	.string "으아-아!! 분하다---아!!\p"
+	.string "다음에 배틀하게 된다면\n"
+	.string "절-대로 지지 않을 거얏! 바이바이!$"

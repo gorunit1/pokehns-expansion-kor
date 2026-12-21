@@ -46,31 +46,32 @@ MtMortar_1F_North_EventScript_Markus::
 	end
 
 MountMortar2_Text_PokemaniacMillerSeen:
-	.string "I'm not losing this time!$"
+	.string "좋아! 이번에야말로 지지 않겠어!$"
 
 MountMortar2_Text_PokemaniacMillerBeaten:
-	.string "I lost to some kid...?$"
+	.string "이런 어린애한테까지 질 줄이야...$"
 
 MountMortar2_Text_PokemaniacMillerAfter:
-	.string "A while back, this karate dude\n"
-	.string "wanted to battle.\p"
-	.string "He was ridiculously good.\n"
-	.string "He just thrashed us silly.\p"
-	.string "He went in deeper saying it\n"
-	.string "was for his training.\p"
-	.string "I wonder how he is?$"
+	.string "얼마 전에 어떤 태권왕이\n"
+	.string "시합하자고 하더군.\p"
+	.string "말도 안 되게 강했어.\n"
+	.string "우리를 완전히 박살 냈지.\p"
+	.string "수련하겠다면서\n"
+	.string "더 깊숙이 들어가던데.\p"
+	.string "잘 지내고 있을까?$"
 
 MountMortar2_Text_SupernerdMarkusSeen:
-	.string "Hey! HUGH!$"
+	.string "어-이! 효문-!$"
 
 MountMortar2_Text_SupernerdMarkusBeaten:
-	.string "I mistook you for someone\n"
-	.string "else…$"
+	.string "이런!\n"
+	.string "전혀 다른 사람이었어.$"
 
 MountMortar2_Text_SupernerdMarkusAfter:
-	.string "I came to explore MT.MORTAR,\n"
-	.string "but I got separated from my\l"
-	.string "partner…\p"
-	.string "Did you run into a trainer\n"
-	.string "who uses a SEADRA that knows\l"
-	.string "WATERFALL?$"
+	.string "절구산을\n"
+	.string "조사하러 왔다가\l"
+	.string "동료와 떨어지고 말았어...\p"
+	.string "시드라를 다루는\n"
+	.string "트레이너를 보지 못했니?\p"
+	.string "그 시드라의 폭포오르기는\n"
+	.string "멋지게 폭포를 오른다니까-$"

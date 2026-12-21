@@ -28,15 +28,14 @@ VioletCity_Mart_EventScript_Rocker::
 	end
 	
 VioletCity_Mart_Text_Granny:
-	.string "When you first catch a POKéMON,\n"
-	.string "it may be weak.\p"
-	.string "But it will eventually grow to\n"
-	.string "be strong.\p"
-	.string "It's important to treat POKéMON\n"
-	.string "with love.$"
+	.string "갓 잡은 포켓몬이나\n"
+	.string "약한 포켓몬이라도 키우면\l"
+	.string "언젠가는 강해진다네.\p"
+	.string "중요한 것은 포켓몬에 대한\n"
+	.string "애정이라고 생각하네.$"
 
 VioletCity_Mart_Text_CooltrainerM:
-	.string "POKéMON can hold items like\n"
-	.string "POTION and ANTIDOTE.\p"
-	.string "But they don't appear to know\n"
-	.string "how to use man-made items.$"
+	.string "포켓몬도 도구를 지닐 수 있지만\n"
+	.string "상처약이나 해독제 같은\l"
+	.string "사람이 만든 도구는\l"
+	.string "사용 방법을 모르는 것 같구나.$"

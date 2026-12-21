@@ -39,36 +39,34 @@ LavenderTown_EventScript_SoulHouseSign::
 	end
 
 LavenderTown_Text_PokefanM:
-	.string "That's quite some building, eh?\p"
-	.string "It's KANTO's RADIO TOWER.$"
+	.string "큰 건물이지?\n"
+	.string "관동의 라디오타워야!$"
 
 LavenderTown_Text_Teacher:
-	.string "KANTO has many good radio shows.$"
+	.string "관동에서도 재밌는\n"
+	.string "라디오방송을 하고 있어.$"
 
 LavenderTown_Text_Gramps:
-	.string "People come from all over to pay\n"
-	.string "their respects to the departed\l"
-	.string "souls of POKéMON.$"
+	.string "여러 마을의 사람들이\n"
+	.string "포켓몬을 추모하러 왔다네$"
 
 LavenderTown_Text_Youngster:
-	.string "You need a POKé FLUTE to wake\n"
-	.string "sleeping POKéMON.\p"
-	.string "Every trainer has to know that!$"
+	.string "잠든 포켓몬을 깨우는 데는\n"
+	.string "포켓몬피리가 제일!\l"
+	.string "트레이너의 상식이지!$"
 
 LavenderTown_Text_Sign:
-	.string "LAVENDER TOWN\p"
-	.string "The Noble Purple Town$"
+	.string "여기는 보라타운\n"
+	.string "고귀함이 스며 있는 마을$"
 
 LavenderTown_Text_KantoRadioStationSign:
-	.string "KANTO RADIO STATION\p"
-	.string "Your Favorite Programs On-Air\n"
-	.string "Around the Clock!$"
+	.string "여기는 관동 라디오타워\n"
+	.string "방송 중!$"
 
 LavenderTown_Text_VolunteerPokemonHouseSign:
-	.string "LAVENDER VOLUNTEER POKéMON\n"
-	.string "HOUSE$"
+	.string "여기는 사랑의 봉사활동\n"
+	.string "포켓몬하우스$"
 
 LavenderTown_Text_SoulHouseSign:
-	.string "SOUL HOUSE\p"
-	.string "May the Souls of POKéMON Rest\n"
-	.string "Easy$"
+	.string "여기는 영혼의 집\n"
+	.string "포켓몬은 여기에 잠든다$"

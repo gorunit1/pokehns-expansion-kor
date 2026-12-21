@@ -37,33 +37,34 @@ NewSinjoh_HotSprings_EventScript_MualaniAfter::
 	end
 
 NewSinjoh_HotSprings_Text_MualaniBefore:
-	.string "Am I a local or a visitor?\n"
-    .string "What a rude question!\p"
-    .string "If you must know, I'm a local.\p"
-    .string "My family was among the first to\n"
-    .string "enjoy these springs.\p"
-    .string "See, I even have this SPLASH PLATE\n"
-    .string "to prove it.$"
+	.string "마을 사람이냐고요? 관광객이냐고요?\n"
+	.string "무례한 질문이군요!\p"
+	.string "꼭 알고 싶다면 말씀드리죠.\n"
+	.string "저는 마을 사람이에요.\p"
+	.string "우리 가족은 이 온천을\n"
+	.string "가장 먼저 즐겼던\l"
+	.string "이들 중 한 집안이에요.\p"
+	.string "증거로 물방울플레이트도\n"
+	.string "가지고 있다고요.$"
 
 NewSinjoh_HotSprings_Text_MualaniBeforeBattle:
-	.string "Wait...\p"
-	.string "You need the SPLASH PLATE\n"
-	.string "to tame the legendary POKéMON?\p"
-	.string "If the KIMONO GIRLS think you\n"
-	.string "are worthy, then so do I.\p"
-	.string "But you'll still need to earn\n"
-	.string "it.$"
+	.string "잠깐...\p"
+	.string "전설의 포켓몬을 진정시키는 데\n"
+	.string "물방울플레이트가 필요하다고요?\p"
+	.string "전통무용수들이 당신을 인정했다면\n"
+	.string "저도 인정하겠어요.\p"
+	.string "하지만 이걸 얻으려면\n"
+	.string "실력은 보여줘야 해요.$"
 
 NewSinjoh_HotSprings_Text_MualaniDefeat:
-	.string "Well earned.$"
+	.string "받을 자격이 충분하군요.$"
 
 NewSinjoh_HotSprings_Text_MualaniAfter:
-	.string "It is hard for me to let that\n"
-	.string "plate go.\p"
-	.string "But when the situation changes,\n"
-	.string "it is important for us to change\l"
-	.string "too.\p"
-	.string "The plate is yours.$"
+	.string "그 플레이트를 떠나보내기는\n"
+	.string "쉽지 않아요.\p"
+	.string "하지만 상황이 바뀌면\n"
+	.string "우리도 바뀌어야겠지요.\p"
+	.string "플레이트는 당신 거예요.$"
 
 
 NewSinjoh_HotSprings_EventScript_Sign1::
@@ -71,33 +72,33 @@ NewSinjoh_HotSprings_EventScript_Sign1::
     end
 
 NewSinjoh_HotSprings_Text_Sign1:
-    .string "NEW SINJOH\n"
-    .string "HOT SPRINGS$"
+	.string "신도마을\n"
+	.string "온천$"
 
 NewSinjoh_HotSprings_EventScript_Sign2::
     msgbox NewSinjoh_HotSprings_Text_Sign2, MSGBOX_SIGN
     end
 
 NewSinjoh_HotSprings_Text_Sign2:
-    .string "DANGER\n"
-    .string "WILD HIBERNATION DEN$"
+	.string "위험\n"
+	.string "야생 포켓몬의 겨울잠 굴$"
 
 NewSinjoh_HotSprings_EventScript_SkierF::
     msgbox NewSinjoh_HotSprings_Text_SkierF, MSGBOX_NPC
     end
 
 NewSinjoh_HotSprings_Text_SkierF:
-	.string "I hate the cold!\p"
-    .string "I'm just here for the hot springs!$"
+	.string "추운 건 정말 싫어!\p"
+	.string "난 온천 때문에 온 거야!$"
 
 NewSinjoh_HotSprings_EventScript_SkierM::
     msgbox NewSinjoh_HotSprings_Text_SkierM, MSGBOX_NPC
     end
 
 NewSinjoh_HotSprings_Text_SkierM:
-	.string "I came here to snowboard\n"
-    .string "but all my girlfriend wants to do\l"
-    .string "is sit in the springs all day!$"
+	.string "나는 스노보드를 타러 왔는데\n"
+	.string "여자친구는 하루 종일\l"
+	.string "온천에만 있고 싶어 해!$"
 
 
 NewSinjoh_HotSprings_EventScript_OldLady::
@@ -105,18 +106,19 @@ NewSinjoh_HotSprings_EventScript_OldLady::
     end
 
 NewSinjoh_HotSprings_Text_OldLady:
-	.string "Ignore my husband.\p"
-    .string "Let your worries melt away.$"
+	.string "우리 영감은 신경 쓰지 말거라.\p"
+	.string "걱정일랑 다 녹여버리렴.$"
 
 NewSinjoh_HotSprings_EventScript_CreepyMan::
 	msgbox NewSinjoh_HotSprings_Text_CreepyMan, MSGBOX_NPC
 	end
 
 NewSinjoh_HotSprings_Text_CreepyMan:
-	.string "Ouughh...\p"
-	.string "This water feels magical on my back.\p"
-	.string "If you have back pain too,\n"
-	.string "you should stay here with me...$"
+	.string "어으으...\p"
+	.string "등에 닿는 물이\n"
+	.string "마법처럼 느껴지는구나.\p"
+	.string "너도 허리가 아프다면\n"
+	.string "나랑 같이 여기 있으렴...$"
 
 NewSinjoh_HotSprings_EventScript_PLATutor::
 	lock
@@ -239,72 +241,74 @@ NewSinjoh_HotSprings_EventScript_PLATutorDecline::
 	end
 
 NewSinjoh_HotSprings_Text_PLATutorIntro:
-	.string "The ancient power flows\n"
-	.string "through these springs.\p"
-	.string "I can teach your POKeMON moves\n"
-	.string "from a forgotten age.\p"
-	.string "Interested?$"
+	.string "이 온천에는\n"
+	.string "고대의 힘이 흐르고 있지.\p"
+	.string "네 포켓몬에게 잊혀진 시대의\n"
+	.string "기술을 가르쳐 줄 수 있단다.\p"
+	.string "관심 있니?$"
 
 NewSinjoh_HotSprings_Text_PLATutorChoose:
-	.string "Which move would you like?$"
+	.string "자신이 써보고 싶은\n"
+	.string "기술은?$"
 
 NewSinjoh_HotSprings_Text_PLATutorConfirm:
-	.string "You'd like to learn {STR_VAR_1}?$"
+	.string "{STR_VAR_1}{K_EULREUL}\n"
+	.string "배우고 싶다는 거지?$"
 
 NewSinjoh_HotSprings_Text_PLATutorWhichMon:
-	.string "Which POKeMON should learn it?$"
+	.string "어떤 포켓몬에게 배우게 할 거야?$"
 
 NewSinjoh_HotSprings_Text_PLATutorDone:
-	.string "Done! Your POKeMON has mastered\n"
-	.string "the ancient technique.$"
+	.string "됐단다! 네 포켓몬이\n"
+	.string "고대의 기술을 익혔어.$"
 
 NewSinjoh_HotSprings_Text_PLATutorComeBack:
-	.string "Come back anytime.$"
+	.string "언제든 다시 찾아오렴.$"
 
 NewSinjoh_HotSprings_Text_PLAMove_VictoryDance:
-	.string "VICTORY DANCE$"
+	.string "승리의춤$"
 
 NewSinjoh_HotSprings_Text_PLAMove_MountainGale:
-	.string "MOUNTAIN GALE$"
+	.string "빙산바람$"
 
 NewSinjoh_HotSprings_Text_PLAMove_BitterMalice:
-	.string "BITTER MALICE$"
+	.string "천추지한$"
 
 NewSinjoh_HotSprings_Text_PLAMove_SpringtideStorm:
-	.string "SPRINGTIDE STORM$"
+	.string "봄의폭풍$"
 
 NewSinjoh_HotSprings_Text_PLAMove_LunarBlessing:
-	.string "LUNAR BLESSING$"
+	.string "초승달의기도$"
 
 NewSinjoh_HotSprings_Text_PLAMove_BleakwindStorm:
-	.string "BLEAKWIND STORM$"
+	.string "찬바람폭풍$"
 
 NewSinjoh_HotSprings_Text_PLAMove_WildboltStorm:
-	.string "WILDBOLT STORM$"
+	.string "번개폭풍$"
 
 NewSinjoh_HotSprings_Text_PLAMove_SandsearStorm:
-	.string "SANDSEAR STORM$"
+	.string "열사의폭풍$"
 
 NewSinjoh_HotSprings_Text_PLAMove_Shelter:
-	.string "SHELTER$"
+	.string "농성$"
 
 NewSinjoh_HotSprings_Text_PLAMove_EsperWing:
-	.string "ESPER WING$"
+	.string "오라윙$"
 
 NewSinjoh_HotSprings_Text_PLAMove_TakeHeart:
-	.string "TAKE HEART$"
+	.string "브레이브차지$"
 
 NewSinjoh_HotSprings_Text_PLAMove_MysticalPower:
-	.string "MYSTICAL POWER$"
+	.string "신비의힘$"
 
 NewSinjoh_HotSprings_Text_PLAMove_WaveCrash:
-	.string "WAVE CRASH$"
+	.string "웨이브태클$"
 
 NewSinjoh_HotSprings_Text_PLAMove_PowerShift:
-	.string "POWER SHIFT$"
+	.string "파워시프트$"
 
 NewSinjoh_HotSprings_Text_PLAMove_Cancel:
-	.string "CANCEL$"
+	.string "취소$"
 
 
 NewSinjoh_HotSprings_EventScript_ActivateArcanine::

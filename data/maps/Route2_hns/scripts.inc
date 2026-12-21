@@ -24,56 +24,59 @@ Route2_EventScript_Nugget::
     end
 
 Route2_Text_RobRegister:
-	.string "Let me get your number!$"
+	.string "전화번호를 알려줘!$"
 
 Route2_Text_RobRematchIntro:
-	.string "I've caught even more bugs!\n"
-	.string "Check them out!$"
+	.string "벌레포켓몬을 더 많이 잡았어!\n"
+	.string "한번 봐!$"
 
 Route2_Text_RobRematchDefeat:
-	.string "I need better bugs!$"
+	.string "더 좋은 벌레포켓몬이 필요해!$"
 
 Route2_Text_RobPostRematch:
-	.string "I caught every bug in VIRIDIAN.\n"
-	.string "Is there a better FOREST somewhere?$"
+	.string "상록숲의 벌레포켓몬은\n"
+	.string "전부 잡았어.\p"
+	.string "어딘가 더 좋은 숲은 없을까?$"
 
 Route2_Text_BugCatcherRob_Seen:
-	.string "My bug POKéMON are tough. Prepare to\n"
-	.string "lose!$"
+	.string "나의 벌레포켓몬은 강하지!\n"
+	.string "각오해라!$"
 
 Route2_Text_BugCatcherRob_Beaten:
-	.string "I was whipped…$"
+	.string "당했다-!$"
 
 Route2_Text_BugCatcherRob_AfterBattle:
-	.string "I'm going to look for stronger bug\n"
-	.string "POKéMON.$"
+	.string "좀 더 강한 벌레포켓몬\n"
+	.string "찾아야지!$"
 
 Route2_Text_BugCatcherEd_Seen:
-	.string "If you walk in tall grass wearing\n"
-	.string "shorts, do you get nicks and cuts?$"
+	.string "반바지 입고 풀숲에 들어가면\n"
+	.string "풀에 다리를 베이지 않아?$"
 
 Route2_Text_BugCatcherEd_Beaten:
-	.string "Ouch, ouch, ouch!$"
+	.string "으으으으으으...!$"
 
 Route2_Text_BugCatcherEd_AfterBattle:
-	.string "They'll really sting when you take a\n"
-	.string "bath.$"
+	.string "목욕을 하면\n"
+	.string "스며들어서 굉장히 아파!$"
 
 Route2_Text_BugCatcherDoug_Seen:
-	.string "Why don't girls like bug POKéMON?$"
+	.string "어째서 여자는\n"
+	.string "벌레포켓몬을 싫어하는 거지?$"
 
 Route2_Text_BugCatcherDoug_Beaten:
-	.string "No good!$"
+	.string "안 되겠어!$"
 
 Route2_Text_BugCatcherDoug_AfterBattle:
-	.string "Bug POKéMON squish like plush toys\n"
-	.string "when you squeeze their bellies.\p"
-	.string "I love how they feel!$"
+	.string "벌레포켓몬의 배를\n"
+	.string "잡았을 때\l"
+	.string "말랑말랑한 감촉!\l"
+	.string "그게 좋은 건데!$"
 
 Route2_Text_Sign:
-	.string "ROUTE 2\p"
-	.string "VIRIDIAN CITY - PEWTER CITY$"
+	.string "여기는 2번도로\p"
+	.string "상록시티 - 회색시티$"
 
 Route2_Text_DiglettsCaveSign:
-	.string "DIGLETT'S CAVE$"
+	.string "이 구멍은 디그다의 굴$"
 

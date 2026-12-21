@@ -287,20 +287,23 @@ WhirlIslands_LugiaChamber_EventScript_KuniAfter::
 	end
 
 WhirlIslands_LugiaChamber_Text_Kimono_AfterNotCaught:
-	.string "You have not only made LUGIA\n"
-	.string "appear, but you have also defeated\l"
-	.string "it...\p"
-	.string "There is nothing more for us to\n"
-	.string "say. Take care of yourself in your\l"
-	.string "journey...$"	
+	.string "루기아를 이 장소에\n"
+	.string "불러들였을 뿐 아니라\l"
+	.string "쓰러뜨리기까지 하다니...\p"
+	.string "더 이상 우리들이\n"
+	.string "할 말은 없어요.\p"
+	.string "앞으로의 여행에도\n"
+	.string "좋은 일만 가득하길 빌어요...$"
 
 WhirlIslands_LugiaChamber_Text_Kimono_AfterCaught:
-	.string "You have not only made LUGIA\n"
-	.string "appear, but you have also caught\l"
-	.string "it...\p"
-	.string "There is nothing more for us to\n"
-	.string "say. Take care of yourself in your\l"
-	.string "journey...$"
+	.string "루기아를 이 장소에\n"
+	.string "불러들였을 뿐 아니라\l"
+	.string "자신의 것으로 만들었다...\p"
+	.string "정말 대단하네요.\n"
+	.string "더 이상 우리들이\l"
+	.string "할 말은 없어요.\p"
+	.string "앞으로의 여행에도\n"
+	.string "좋은 일만 가득하길 빌어요...$"
 
 WhirlIslands_LugiaChamber_Movement_CameraPanUp:
 	walk_up
@@ -558,39 +561,42 @@ WhirlIslands_LugiaChamber_Movement_Kimono_Dance_Shift_Right2:
 	step_end
 
 WhirlIslands_LugiaChamber_Text_Zuki_Before::
-	.string "ZUKI: Go, face LUGIA. $"
+	.string "옥희: 자 루기아와 마주하세요.$"
 WhirlIslands_LugiaChamber_Text_Naoko_Before::
-	.string "NAOKO: Go, face LUGIA. $"
+	.string "수정: 자 루기아와 마주하세요.$"
 WhirlIslands_LugiaChamber_Text_Miki_Before::
-	.string "MIKI: Go, face LUGIA. $"
+	.string "난주: 자 루기아와 마주하세요.$"
 WhirlIslands_LugiaChamber_Text_Sayo_Before::
-	.string "SAYO: Go, face LUGIA. $"
+	.string "예솔: 자 루기아와 마주하세요.$"
 WhirlIslands_LugiaChamber_Text_Kuni_Before::
-	.string "KUNI: Go, face LUGIA. $"
+	.string "태희: 자 루기아와 마주하세요.$"
 
 WhirlIslands_LugiaChamber_Text_Kimono_Opening::
-	.string "KIMONO GIRL: That's right.\n"
-	.string "This is where we welcome LUGIA.\p"
-	.string "When the dance we practiced many\n"
-	.string "days becomes one with the sound of the\l"
-	.string "Tidal Bell we entrusted to you, then\l"
-	.string "LUGIA shall come out from deep within\l"
-	.string "the waterfall basin once again. $"
+	.string "옥희: 그래요 여기가\n"
+	.string "루기아를 맞이하는 곳\p"
+	.string "우리들이 매일\n"
+	.string "수련을 쌓아온 춤과\l"
+	.string "당신에게 맡긴\l"
+	.string "해명의방울이 울릴 때\p"
+	.string "폭포 안쪽에 잠들어 있는 루기아가\n"
+	.string "다시 모습을 나타내는 거예요!$"
 
 WhirlIslands_LugiaChamber_Text_Kimono_Closing1::
-	.string "That is indeed LUGIA...\n"
-	.string "The guardian of these islands from\l"
-	.string "ancient times... \p"
-	.string "So many have tried again and again,\n"
-	.string "only to fail...\p"
-	.string "{PLAYER}, your heart in complete\n"
-	.string "harmony with the Tidal Bell has finally\l"
-	.string "allowed it to appear...\n"
-	.string "{PLAYER}, don't you see?\p"
-	.string "LUGIA... It must have been waiting for\n"
-	.string "someone like you all this time.\p"
-	.string "Wouldn't you agree? $"
+	.string "저것이 바로 루기아...\n"
+	.string "이 땅에 오래전부터 전해지는\l"
+	.string "바다를 지키는 신...\p"
+	.string "지금까지 여러 사람이\n"
+	.string "도전했지만\l"
+	.string "이루지 못했던 일이...\p"
+	.string "{PLAYER}의 마음과\n"
+	.string "해명의방울이 울려\l"
+	.string "드디어 나왔다...\p"
+	.string "{PLAYER}님도 알고 계시겠지요?\p"
+	.string "루기아는... 줄곧\n"
+	.string "당신 같은 사람을\l"
+	.string "기다리고 있었을 거예요.\p"
+	.string "그렇지 않나요?$"
 
 WhirlIslands_LugiaChamber_Text_Kimono_After::
-	.string "KIMONO GIRL: You've proven yourself\n"
-	.string "today, {PLAYER}.$"
+	.string "전통무용수: {PLAYER} 씨\n"
+	.string "오늘 당신의 실력을 증명하셨네요.$"

@@ -155,45 +155,46 @@ NewBarkTown_PlayersHouse_1F_EventScript_ExitSavings::
 	return
 
 NewBarkTown_PlayersHouse_1F_Text_MomAnythingElse:
-	.string "Is there anything else I can\n"
-	.string "help you with, sweetie?$"
+	.string "그 밖에 엄마가\n"
+	.string "도와줄 일은 없니?$"
 
 NewBarkTown_PlayersHouse_1F_Text_CurrentSavings:
-	.string "I'm holding {STR_VAR_2}\n"
-	.string "for you right now.$"
+	.string "지금 엄마가 맡아둔 용돈은\n"
+	.string "{STR_VAR_2}이란다.$"
 
 NewBarkTown_PlayersHouse_1F_Text_EnableSaving:
-	.string "Do you want me to save some of the\n"
-	.string "money you earn?$"
+	.string "네가 버는 돈을\n"
+	.string "엄마가 조금씩 저금해줄까?$"
 
 NewBarkTown_PlayersHouse_1F_Text_SavingEnabled:
-	.string "Okay! I'll save 25% of\n"
-	.string "the money you earn from battles.$"
+	.string "알았어! 포켓몬 승부로 번 돈의\n"
+	.string "25%를 엄마가 저금해줄게.$"
 
 NewBarkTown_PlayersHouse_1F_Text_DisableSaving:
-	.string "Would you like me to stop\n"
-	.string "saving for you?$"
+	.string "엄마가 용돈을\n"
+	.string "저금하는 걸 그만둘까?$"
 
 NewBarkTown_PlayersHouse_1F_Text_SavingDisabled:
-	.string "Okay, I'll stop saving for now.$"
+	.string "알았어. 당분간은\n"
+	.string "저금하지 않을게.$"
 
 NewBarkTown_PlayersHouse_1F_Text_Goodbye:
-	.string "Take care, sweetie!$"
+	.string "조심해서 다녀오너라!$"
 
 NewBarkTown_PlayersHouse_1F_Text_DepositSuccess:
-	.string "MOM: Sounds good! I'll put that in\n"
-	.string "savings for you.$"
+	.string "엄마: 알았어!\n"
+	.string "소중히 맡아둘게.$"
 
 NewBarkTown_PlayersHouse_1F_Text_WithdrawSuccess:
-	.string "MOM: Here you go!$"
+	.string "엄마: 자 여기 있어!$"
 
 NewBarkTown_PlayersHouse_1F_Text_NoMoneyToDeposit:
-	.string "MOM: You don't have any money to\n"
-	.string "deposit right now, sweetie.$"
+	.string "엄마: 어머? 지금은\n"
+	.string "맡길 용돈이 없구나.$"
 
 NewBarkTown_PlayersHouse_1F_Text_NoMoneyToWithdraw:
-	.string "MOM: I haven't saved any money\n"
-	.string "for you yet, honey.$"
+	.string "엄마: 아직 엄마가\n"
+	.string "맡아둔 용돈이 없는걸.$"
 
 NewBarkTown_PlayersHouse_1F_EventScript_MomsIntroTrigger1::
 	lock
@@ -301,39 +302,46 @@ NewBarkTown_PlayersHouse_1F_MovementFaceLeft:
 	step_end
 
 NewBarkTown_PlayersHouse_1F_Text_ElmsLookingForYou:
-	.string "Oh, {PLAYER}…! Our neighbor,\n"
-	.string "PROF.ELM, was looking for you.\p"
-	.string "He said he wanted you to do\n"
-	.string "something for him.\p"
-	.string "Oh! I almost forgot! Your POKéGEAR\n"
-	.string "is back from the repair shop.\p"
-	.string "Here you go!$"
+	.string "어머 {PLAYER}{K_AYA}!\n"
+	.string "이웃의 공박사님이\l"
+	.string "너를 찾고 계셨어.\p"
+	.string "너한테\n"
+	.string "부탁할 것이 있대.\p"
+	.string "맞다!\n"
+	.string "깜빡할 뻔했구나.\p"
+	.string "수리를 맡겼던\n"
+	.string "포켓기어가 왔어.\p"
+	.string "자!$"
 
 NewBarkTown_PlayersHouse_1F_Text_ObtainedPokeGear:
-	.string "{PLAYER} obtained the POKéGEAR.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "포켓기어를 받았다!$"
 
 NewBarkTown_PlayersHouse_1F_Text_ExplainPokeGear:
-	.string "MOM: Phone numbers are stored\n"
-	.string "in memory.\p"
-	.string "Just choose a name you want to call.\n"
-	.string "I've already registered my number.\p"
-	.string "Gee, isn't that convenient?$"
+	.string "엄마: 전화를 걸 상대의 이름이\n"
+	.string "포켓기어에 등록된단다.\p"
+	.string "걸고 싶은 사람의 이름을\n"
+	.string "선택하면 끝!\p"
+	.string "엄마의 번호는\n"
+	.string "벌써 등록해 뒀어.\p"
+	.string "정말 편리하지?$"
 
 NewBarkTown_PlayersHouse_1F_Text_WearTheseRunningShoes:
-	.string "Oh, and don't forget your\n"
-	.string "RUNNING SHOES!$"
+	.string "참 러닝슈즈도\n"
+	.string "잊지 말고 신으렴!$"
 
 NewBarkTown_PlayersHouse_1F_Text_SwitchShoesWithRunningShoes:
-	.string "{PLAYER} switched shoes with the\n"
-	.string "RUNNING SHOES.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "러닝슈즈로 갈아 신었다!$"
 
 NewBarkTown_PlayersHouse_1F_Text_ExplainRunningShoes:
-	.string "MOM: {PLAYER}, press the B Button\n"
-	.string "while wearing these to run fast!$"
+	.string "엄마: {PLAYER}{K_AYA}!\p"
+	.string "러닝슈즈를 신고 B 버튼을\n"
+	.string "누르고 있으면 빨리 달릴 수 있어!$"
 
 NewBarkTown_PlayersHouse_1F_Text_MomHurryUpElmIsWaiting:
-	.string "MOM: PROF.ELM is waiting for you.\p"
-	.string "Hurry up, baby!$"
+	.string "엄마: 자 공박사님이 기다리고 계셔.\n"
+	.string "빨리 가야지!$"
 
 NewBarkTown_PlayersHouse_1F_Text_MomsFriend:
 	.string "안녕, {PLAYER}!\n"
@@ -345,13 +353,13 @@ NewBarkTown_PlayersHouse_1F_Text_MomsFriend:
 	.string "정말 포켓몬을 좋아하나 봐!$"
 
 NewBarkTown_PlayersHouse_1F_Text_MomLeaving:
-	.string "MOM: Wow, that's a cute POKéMON.\n"
-	.string "Where did you get it?\p"
-	.string "…\p"
-	.string "So, you're leaving on an adventure...\n"
-	.string "That does sound challenging...\p"
-	.string "Just be careful.\p"
-	.string "POKéMON are your friends.\n"
-	.string "You need to work as a team.\p"
-	.string "Now, go on!\n"
-	.string "I'm behind you all the way!$"
+	.string "엄마: 어머 귀여운 포켓몬이네!\n"
+	.string "어디서 받았니?\p"
+	.string "...... ...... ......\p"
+	.string "...그래 모험을 떠나는구나.\n"
+	.string "힘든 여행이 될 것 같네...\p"
+	.string "...조심해서 다녀와야 한다.\p"
+	.string "포켓몬은 소중한 친구.\n"
+	.string "힘을 합쳐 열심히 해야 해.\p"
+	.string "자 다녀오너라!\n"
+	.string "엄마가 응원하고 있어!$"

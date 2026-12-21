@@ -9,12 +9,13 @@ VermilionPortIndoor_EventScript_Nerd::
 	end
 
 VermilionPortPassage_Text_Teacher:
-	.string "The FAST SHIP sails every day!$"
+	.string "쾌속선은 매일 운항한단다!$"
 
 VermilionPort_Text_SuperNerd:
-	.string "You came from JOHTO?\p"
-	.string "I hear many rare POKéMON live\n"
-	.string "over there.$"
+	.string "너는 성도에서 왔니?\p"
+	.string "좋겠다- 좋겠어-\n"
+	.string "거기는 희귀한 포켓몬이\l"
+	.string "많이 있다고 하니까$"
 
 VermilionPort_EventScript_Sailor::
 	lock
@@ -167,46 +168,49 @@ VermilionPort_Movement_BoatLeave:
 	step_end
 
 VermilionPort_Text_SailorCantSail:
-	.string "There's been a break-in at the\n"
-	.string "POWER PLANT, so we cannot set sail\l"
-	.string "until the THIEF is found.$"
+	.string "발전소에 도둑이 들었어.\n"
+	.string "도둑을 찾기 전까지는\l"
+	.string "배를 띄울 수 없어.$"
 
 VermilionPort_Text_NoPass:
-    .string "{PLAYER} tried to show the\n"
-    .string "{STR_VAR_1}…\p"
-    .string "…But no {STR_VAR_1}!\p"
-    .string "Sorry!\n"
-    .string "You may board only if you have an\l"
-    .string "{STR_VAR_1}.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "{STR_VAR_1}{K_EULREUL} 꺼내 보이려 했지만…\p"
+	.string "…{STR_VAR_1}{K_IGA} 없다!\p"
+	.string "죄송합니다!\n"
+	.string "{STR_VAR_1}{K_IGA} 있어야\l"
+	.string "승선할 수 있습니다.$"
 
 VermilionPort_Text_SailorGetOnBoard:
-    .string "We're departing soon.\n"
-    .string "Please get on board.$"
+	.string "이제 곧 출발합니다!\n"
+	.string "승선해 주십시오.$"
 
 VermilionPort_Text_CantBoard:
     .string "Sorry. You can't board now.$"
 
 VermilionPort_Text_WhereSail:
-    .string "Where would you like to sail?$"
+	.string "어디로 가시겠습니까?$"
 
 VermilionPort_Text_AskBoard:
-    .string "Welcome to FAST SHIP S.S.AQUA.\p"
-    .string "Will you be boarding today?$"
+	.string "어서 오세요!\n"
+	.string "쾌속선 아쿠아호에!\l"
+	.string "승선하겠습니까?$"
 
 VermilionPort_Text_AskTicket:
     .string "May I see your S.S.TICKET?$"
 
 VermilionPort_Text_ComeAgain:
-    .string "We hope to see you again!$"
+	.string "그럼 다음에 또 이용해 주세요\n"
+	.string "기다리고 있겠습니다!$"
 
 VermilionPort_Text_FlashTicket:
-    .string "{PLAYER} flashed the S.S.TICKET.\p"
-    .string "That's it. Thank you!$"
+	.string "{PLAYER}{K_EUNNEUN} 관계자에게\n"
+	.string "승선티켓을 보여줬다!\p"
+	.string "확인됐습니다. 감사합니다!$"
 
 VermilionPort_Text_NoTicket:
-    .string "{PLAYER} tried to show the\n"
-    .string "S.S.TICKET…\p"
-    .string "…But no TICKET!\p"
-    .string "Sorry!\n"
-    .string "You may board only\l"
-    .string "if you have an S.S.TICKET.$"
+	.string "{PLAYER}{K_EUNNEUN} 선원에게\n"
+	.string "승선티켓을 보여주려고 했다...\l"
+	.string "티켓이... 없어...!\p"
+	.string "...대단히 죄송합니다!\p"
+	.string "들어가는 것은\n"
+	.string "승선티켓이 있는 분만 가능합니다.$"

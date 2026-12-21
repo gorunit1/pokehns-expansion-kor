@@ -17,18 +17,19 @@ Route30_House_EventScript_BaldMan2::
 	end
 
 Route30_BerryHouse_Text_MonEatBerries:
-	.string "When you follow that path up north,\n"
-	.string "you will see MR. POKéMON’s house.\p"
-	.string "But before you go, allow me to\n"
-	.string "tell you about BERRIES!\p"
-	.string "POKéMON get healthier by eating\n"
-	.string "BERRIES.\p"
-	.string "They can even eat BERRIES\n"
-	.string "they're holding in battle.\p"
-	.string "BERRIES can also be turned into\n"
-	.string "BALLS by KURT in AZALEA TOWN.\p"
-	.string "Here. I'll share one with you!$"
+	.string "그쪽 길을 따라\n"
+	.string "북쪽으로 걸어가다 보면\l"
+	.string "포켓몬 할아버지의 집이 있지.\p"
+	.string "하지만 그 전에 아저씨의\n"
+	.string "나무열매 이야기도 듣고 가렴!\p"
+	.string "포켓몬은 나무열매를 먹으면\n"
+	.string "기운을 차린단다.\p"
+	.string "지니고 있던 나무열매를\n"
+	.string "승부 도중에 먹기도 하지.\p"
+	.string "고동마을의 강집이라는 분은\n"
+	.string "나무열매로 볼도 만들어 주신단다.\p"
+	.string "자 너에게도 하나 줄게!$"
 
 Route30_BerryHouse_Text_CheckTrees:
-	.string "Check trees for BERRIES.\n"
-	.string "They grow back after a few hours.$"
+	.string "나무에 나무열매가 열렸는지 보렴.\n"
+	.string "몇 시간 지나면 다시 열린단다.$"

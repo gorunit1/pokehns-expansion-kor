@@ -10,11 +10,10 @@ VermilionCity_House2_EventScript_Youngster::
 	end
 
 VermilionCity_House2_Text_PokefanF:
-	.string "Do you know about the MAGNET\n"
-	.string "TRAIN?\p"
-	.string "It's a railway that goes to\n"
-	.string "GOLDENROD in JOHTO.$"
+	.string "너 리니어 기차에 대해 알고 있니?\p"
+	.string "성도의 금빛시티로\n"
+	.string "가는 철도란다.$"
 
 VermilionCity_House2_Text_Youngster:
-	.string "I want to go to SAFFRON to see\n"
-	.string "the MAGNET TRAIN.$"
+	.string "노랑시티에 가서\n"
+	.string "리니어트레인을 보고 싶어!$"

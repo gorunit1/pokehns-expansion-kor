@@ -31,19 +31,24 @@ SafariZoneGate_PokemonCenter_Text_Boy::
 	end
 
 SafariZoneGate_PokemonCenter_Text_NPC1:
-	.string "Those who come to a POKéMON CENTER\n"
-	.string "often take good care of their POKéMON.\p"
-	.string "Wouldn't you agree?$"
+	.string "자주 포켓센에\n"
+	.string "들르는 사람은\l"
+	.string "포켓몬을 소중히 대하는 사람\p"
+	.string "너도 그렇게 생각하지 않니?$"
 
 SafariZoneGate_PokemonCenter_Text_NPC2:
-	.string "After a long walk in the mountains to\n"
-	.string "find a POKéMON CENTER, when you're\l"
-	.string "just about to fall flat...\p"
-	.string "Then it feels like you are in paradise!$"
+	.string "긴 산길을 걸어와\n"
+	.string "쓰러질 것 같을 때\l"
+	.string "포켓센의 지붕을 찾으면\l"
+	.string "마치 천국 같지!$"
 
 SafariZoneGate_PokemonCenter_Text_SafariSong:
-	.string "Safari, safari, it is so much fun.\n"
-	.string "Safari, safari, so interesting, huh!\p"
-	.string "So many POKéMON are waiting for us!\p"
-	.string "...That's a song I made up.\n"
-	.string "I sing it when I am in the SAFARI ZONE.$"
+	.string "사파리 사파리\n"
+	.string "즐-거-워-!\p"
+	.string "사파리 사파리\n"
+	.string "재미있-어-!\p"
+	.string "많은- 포켓몬이-\n"
+	.string "우리를 기다리고 있어-!\p"
+	.string "...이건 내가 만든 노래\p"
+	.string "사파리존을 걸을 때\n"
+	.string "노래하면서 걷고 있어-$"

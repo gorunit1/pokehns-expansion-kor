@@ -97,84 +97,93 @@ Route17_EventScript_RematchCharlesTryGiveItem::
 	end
 
 Route17_Text_BikerRileySeen:
-	.string "Hey, you! You're from JOHTO, huh?$"
+	.string "너!\n"
+	.string "성도에서 왔구나!$"
 
 Route17_Text_BikerRileyBeaten:
-	.string "Whoa, you kick!$"
+	.string "강하다...!$"
 
 Route17_Text_BikerRileyAfterBattle:
-	.string "Don't get cocky, you JOHTO punk!$"
+	.string "성도의 녀석에게\n"
+	.string "조롱 당하다니 참을 수 없다-!$"
 
 Route17_Text_BikerJoelSeen:
-	.string "Wow. That's a cool BICYCLE!$"
+	.string "어이 어이!\n"
+	.string "멋진 자전거인데!$"
 
 Route17_Text_BikerJoelBeaten:
-	.string "But you don't just look cool…$"
+	.string "멋만 부린 건 아니었군...!$"
 
 Route17_Text_BikerJoelAfterBattle:
-	.string "I look cool, but I'm weak, so I'm\n"
-	.string "not really cool.\p"
-	.string "I have to train harder…$"
+	.string "폼잡고도 약하다면\n"
+	.string "꼴사나운 일이지...\l"
+	.string "나도 분발하마!$"
 
 Route17_Text_BikerGlennSeen:
-	.string "Hey! Want to have a speed battle?$"
+	.string "나와 스피드 승부\n"
+	.string "해볼 테냐?$"
 
 Route17_Text_BikerGlennBeaten:
-	.string "Yikes! You've got awesome torque!$"
+	.string "굉장한 다리 힘이다...$"
 
 Route17_Text_BikerGlennAfterBattle:
-	.string "Hands-free riding is considered\n"
-	.string "cool on CYCLING ROAD.$"
+	.string "사이클링 로드는\n"
+	.string "손 놓고 타는 게 기분 좋아.$"
 
 Route17_Text_BikerCharlesSeen:
-	.string "We're fearless highway stars!$"
+	.string "우린\n"
+	.string "겁도 없는 폭주족이지!$"
 
 Route17_Text_BikerCharlesBeaten:
-	.string "Arrrgh! Crash and burn!$"
+	.string "부릉부릉!$"
 
 Route17_Text_BikerCharlesAfterBattle:
-	.string "Reckless driving causes accidents!\n"
-	.string "Take it easy!$"
+	.string "무모한 운전은 사고의 원인\n"
+	.string "모두 조심하도록 하자...!$"
 
 Route17_Text_RileyRegister:
-	.string "Not bad for a JOHTO kid!$"
+	.string "성도 꼬마 치고는 꽤 하는군!$"
 
 Route17_Text_RileyRematchIntro:
-	.string "JOHTO punks can only win once!$"
+	.string "성도 애송이는\n"
+	.string "한 번밖에 못 이길 거다!$"
 
 Route17_Text_RileyRematchDefeat:
-	.string "I got kicked...$"
+	.string "쫓겨났다...$"
 
 Route17_Text_RileyPostRematch:
-	.string "Maybe I should train in JOHTO\n"
-	.string "after all.$"
+	.string "나도 성도에 가서\n"
+	.string "단련해야 할지도 모르겠군.$"
 
 Route17_Text_JoelRegister:
-	.string "You're pretty cool after all!\n"
-	.string "Let's trade numbers!$"
+	.string "알고 보니 꽤 멋진 녀석이군!\n"
+	.string "전화번호나 교환하자!$"
 
 Route17_Text_JoelRematchIntro:
-	.string "Let's see who's cooler now!$"
+	.string "이번에는 누가 더 멋진지\n"
+	.string "겨뤄 보자!$"
 
 Route17_Text_JoelRematchDefeat:
-	.string "Still not cool enough…$"
+	.string "아직도 멋이 부족한가...$"
 
 Route17_Text_JoelPostRematch:
-	.string "I'll keep training to be as cool\n"
-	.string "as you, kid!$"
+	.string "너만큼 멋진 녀석이 되도록\n"
+	.string "계속 단련하겠어 꼬마야!$"
 
 Route17_Text_CharlesRegister:
-	.string "You're a heartbreaker like me, kid!\n"
-	.string "Give me your number!$"
+	.string "꼬마 너도 나처럼\n"
+	.string "여자를 울리는 녀석이구나!\p"
+	.string "전화번호를 알려줘!$"
 
 Route17_Text_CharlesRematchIntro:
-	.string "I'm not just a highway star,\n"
-	.string "I'm a heartbreaker!$"
+	.string "난 도로의 스타일 뿐만 아니라\n"
+	.string "여자를 울리는 남자라고!$"
 
 Route17_Text_CharlesRematchDefeat:
-	.string "Crashed and burned again!$"
+	.string "또 처참하게 깨졌군!$"
 
 Route17_Text_CharlesPostRematch:
-	.string "I met a trainer like you in UNOVA.\n"
-	.string "Don't crash out!$"
+	.string "하나지방에서 너 같은\n"
+	.string "트레이너를 만난 적이 있지.\p"
+	.string "너는 쓰러지지 말라고!$"
 

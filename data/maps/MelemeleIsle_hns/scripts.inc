@@ -666,105 +666,107 @@ Alola_MeleMele_TapuKoko_Flyover_Movement_0:
 	step_end
 
 Alola_Melemele_GetOffBoat_Text_0:
-	.string "Welcome back to the ISLES!\p"
-	.string "Come back if you'd like to take a trip\n"
-	.string "to mainland KANTO!$"
+	.string "알로라제도에 잘 돌아왔어!\p"
+	.string "관동 본토로 가고 싶으면\n"
+	.string "언제든 다시 찾아와!$"
 
 Alola_Melemele_TravelToKanto_Text_0:
-	.string "Ahoy!\p"
-	.string "Would you like to travel to mainland\n"
-	.string "KANTO?$"
+	.string "어이!\p"
+	.string "관동 본토로 가고 싶니?$"
 
 Alola_Melemele_TravelToKanto_Text_1:
-	.string "Ahoy! Let's get you on board!$"
+	.string "좋아!\n"
+	.string "배에 태워주마!$"
 
 Alola_Melemele_TravelToKanto_Text_2:
-	.string "Ahoy!\n"
-	.string "Come back when you'd like to set sail.$"
+	.string "어이!\n"
+	.string "출항하고 싶어지면 다시 오렴.$"
 
 Alola_Melemele_Mailbox_Text_0:
-	.string "SAMSON OAK's VILLA$"
+	.string "송호 오의 별장$"
 
 Alola_Melemele_Melemele_Sign_Text_0:
-	.string "Welcome to MELEMELE ISLE!$"
+	.string "멜레멜레섬에 어서 오세요!$"
 
 Alola_Melemele_Pokecenter_Sign_Text_0:
-	.string "Welcome to the MELEMELE ISLE\n"
-	.string "POKéMON CENTER!\p"
-	.string "This is the only POKéMON CENTER on the\n"
-	.string "ALOLA ISLES but you can rest on\l"
-	.string "benches around the ISLES.$"
+	.string "멜레멜레섬 포켓몬센터에\n"
+	.string "오신 것을 환영합니다!\p"
+	.string "알로라제도의 유일한\n"
+	.string "포켓몬센터입니다\p"
+	.string "섬 곳곳의 벤치에서도\n"
+	.string "쉴 수 있습니다$"
 
 Alola_Melemele_MelemeleMart_Sign_Text_0:
-	.string "MELEMELE ISLE MART$"
+	.string "멜레멜레섬 프렌들리숍$"
 
 Alola_Melemele_BattleSandygast_Text_0:
 	.string "Coorr!$"
 
 Alola_Melemele_SamsonOak_Trigger_Beginning_Text_0:
-	.string "ALOLA!$"
+	.string "알로라!$"
 
 Alola_Melemele_SamsonOak_Trigger_Beginning_Text_1:
-	.string "Welcome to the ALOLA ISLES!$"
+	.string "알로라제도에 잘 왔구나!$"
 
 Alola_Melemele_SamsonOak_Trigger_Beginning_Text_2:
-	.string "My name is SAMSON OAK!\n"
-	.string "I'm a POKéMON PROFESSOR.\p"
-	.string "What's your name?$"
+	.string "난 송호 오.\n"
+	.string "포켓몬 연구가지.\p"
+	.string "넌 이름이 뭐니?$"
 
 Alola_Melemele_SamsonOak_Trigger_Beginning_Text_3:
-	.string "Ah, {PLAYER}.\n"
-	.string "A fine name!\p"
-	.string "You may know my cousin, PROFESSOR OAK,\n"
-	.string "from the KANTO region.\p"
-	.string "Let me show you to town!$"
+	.string "아 {PLAYER}.\n"
+	.string "좋은 이름이구나!\p"
+	.string "관동지방에 있는 내 사촌\n"
+	.string "오박사를 알고 있을지도 모르겠구나.\p"
+	.string "마을을 안내해 주마!$"
 
 Alola_Melemele_SamsonOak_Trigger_Beginning_Text_4:
-	.string "This is the main town on these islands.\p"
-	.string "It's eerily similar to HAU'OLI CITY in\n"
-	.string "ALOLA… {PAUSE 30}And when I think about it…\p"
-	.string "This whole island reminds me of MELEMELE\n"
-	.string "ISLAND…$"
+	.string "여기가 이 제도의 중심 마을이란다.\p"
+	.string "알로라지방의 하우올리시티와\n"
+	.string "신기할 정도로 닮았지...\p"
+	.string "{PAUSE 30}생각해 보면...\p"
+	.string "섬 전체가 멜레멜레섬을\n"
+	.string "떠올리게 하는구나...$"
 
 Alola_Melemele_SamsonOak_Trigger_Beginning_Text_5:
-	.string "Well, anyways!\p"
-	.string "I research variations of POKéMON that \n"
-	.string "can be found in different regions!\p"
-	.string "On my way back from the ALOLA region,\n"
-	.string "I stumbled across these isles…\p"
-	.string "Surprisingly, many of the POKéMON I saw\n"
-	.string "in ALOLA were here as well, so I've\l"
-	.string "called this place… {PAUSE 30}the ALOLA ISLES!$"
+	.string "아무튼!\p"
+	.string "난 지방에 따라 모습이 달라지는\n"
+	.string "포켓몬을 연구하고 있단다!\p"
+	.string "알로라지방에서 돌아오던 중에\n"
+	.string "우연히 이 제도를 발견했지...\p"
+	.string "놀랍게도 알로라에서 본 포켓몬이\n"
+	.string "이곳에도 많이 있더구나.\p"
+	.string "그래서 이름을 붙였지...\n"
+	.string "{PAUSE 30}알로라제도라고!$"
 
 Alola_Melemele_SamsonOak_Trigger_Beginning_Text_6:
-	.string "Now I haven't completely explored the\n"
-	.string "ISLES yet… {PAUSE 30}I just landed here myself.\p"
-	.string "I'd like to know if all of the variants\n"
-	.string "native to ALOLA are here.\p"
-	.string "If you happen to come across any,\n"
-	.string "please come by my villa on the east side\l"
-	.string "of the ISLE and show them to me!\p"
-	.string "Oh. And feel free to explore the ISLE\n"
-	.string "while on your way!\p"
-	.string "See you there!$"
+	.string "나도 이제 막 도착해서\n"
+	.string "아직 제도를 다 둘러보지는 못했어...\p"
+	.string "{PAUSE 30}알로라의 리전폼이\n"
+	.string "모두 이곳에도 있는지 궁금하구나.\p"
+	.string "혹시 발견하면 섬 동쪽에 있는\n"
+	.string "내 별장으로 와서 보여주렴!\p"
+	.string "아 참. 오는 길에\n"
+	.string "섬도 마음껏 둘러보거라!\p"
+	.string "그럼 거기서 보자!$"
 
 Alola_Melemele_NeedToTalkToSamsonOak_Text_0:
-	.string "SAMSON is waiting for you at his villa…\n"
-	.string "{PAUSE 30}best not make him wait too long!$"
+	.string "송호 오가 별장에서 기다리고 있다...\p"
+	.string "{PAUSE 30}너무 오래 기다리게 하지는 말자!$"
 
 Alola_Melemele_TotemBattle_Text_0:
-	.string "Leee!$"
+	.string "리이이!$"
 
 Alola_Melemele_TotemBattle_Text_1:
-	.string "Totem LEAFEON was defeated!\n"
-	.string "It scampered off somewhere…$"
+	.string "주인 리피아를 쓰러뜨렸다!\n"
+	.string "어디론가 달아나 버렸다...$"
 
 Alola_Melemele_TotemBattle_Text_2:
-	.string "Thhhh!$"
+	.string "래애애!$"
 
 Alola_Melemele_TotemBattle_Text_3:
-	.string "Totem RATICATE was defeated!\n"
-	.string "It scampered off somewhere…$"
+	.string "주인 레트라를 쓰러뜨렸다!\n"
+	.string "어디론가 달아나 버렸다...$"
 
 MelemeleIsle_hns_Movement_FacePlayerUpAfterTotemWarp:
 	face_up
@@ -772,54 +774,55 @@ MelemeleIsle_hns_Movement_FacePlayerUpAfterTotemWarp:
 
 
 Alola_Melemele_Totem_sign_Text_0:
-	.string "The totem is emanating a strong\n"
-	.string "energy…\p"
-	.string "Touch the totem to teleport to another\n"
-	.string "Isle?$"
+	.string "기둥에서 강한 힘이\n"
+	.string "뿜어져 나오고 있다...\p"
+	.string "기둥을 만져서\n"
+	.string "다른 섬으로 이동하겠습니까?$"
 
 Alola_Melemele_Totem_sign_Text_1:
-	.string "MELEMELE ISLE$"
+	.string "멜레멜레섬$"
 
 Alola_Melemele_Totem_sign_Text_2:
-	.string "AKALA ISLE$"
+	.string "아칼라섬$"
 
 Alola_Melemele_Totem_sign_Text_3:
-	.string "ULA'ULA ISLE$"
+	.string "울라울라섬$"
 
 Alola_Melemele_Totem_sign_Text_4:
-	.string "PONI ISLE$"
+	.string "포니섬$"
 
 Alola_Melemele_Totem_sign_Text_5:
-	.string "Cancel$"
+	.string "취소$"
 
 Alola_Melemele_Totem_sign_Text_6:
-	.string "A strange totem stands here,\n"
-	.string "power is emanating from it…$"
+	.string "신비한 기둥이 서 있다.\n"
+	.string "힘이 뿜어져 나오고 있다...$"
 
 Alola_Melemele_BattleVsTapuKoko_Text_0:
-	.string "Ko-Ko-Kooo!$"
+	.string "꼬꼬꼬꼬!$"
 
 Alola_Melemele_TrainerBattleSwimmer_Text_0:
-	.string "The waters are warm here by the ISLES!$"
+	.string "이 제도는 바닷물이 따뜻하네!$"
 
 Alola_Melemele_TrainerBattleSwimmer_Text_1:
-	.string "Maybe I should dry off on land for\na bit…$"
+	.string "육지에 올라가서\n"
+	.string "잠시 몸을 말려야겠어...$"
 
 Alola_Melemele_TrainerBattleSwimmer_Text_2:
-	.string "There are plenty of neat POKéMON in\n"
-	.string "the water, try all your fishing rods!$"
+	.string "물속에는 멋진 포켓몬이 많아.\n"
+	.string "여러 낚싯대를 써봐!$"
 
 Alola_Melemele_Bugcatcher_Text_0:
-	.string "The bug POKéMON on the ALOLA ISLES\n"
-	.string "are much bigger than those in KANTO!$"
+	.string "알로라제도의 벌레포켓몬은\n"
+	.string "관동의 벌레포켓몬보다 훨씬 커!$"
 
 Alola_Melemele_camper_Text_0:
-	.string "I traveled all the way from KANTO to see\n"
-	.string "a variant of my favorite cat POKéMON,\l"
-	.string "MEOWTH!$"
+	.string "내가 좋아하는 고양이포켓몬\n"
+	.string "나옹의 리전폼을 보려고\l"
+	.string "관동에서 여기까지 왔어!$"
 
 Alola_Melemele_Picnicker_Text_0:
-	.string "These ISLES are chock full of unique\n"
-	.string "POKéMON!\p"
-	.string "I need to stock up on POKé BALLS so I\n"
-	.string "can catch them all!$"
+	.string "이 제도에는 특이한 포켓몬이\n"
+	.string "가득하네!\p"
+	.string "전부 잡으려면 몬스터볼을\n"
+	.string "많이 준비해야겠어!$"

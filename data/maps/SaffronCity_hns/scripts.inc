@@ -95,92 +95,91 @@ SaffronCity_EventScript_Elli::
 	end
 
 SaffronCity_Text_Elli:
-	.string "I love VULPIX! :D$"
+	.string "식스테일 정말 좋아! :D$"
 
 SaffronCity_Text_Lass1:
-	.string "A little girl who is an expert at\n"
-	.string "mimicking people lives here.\p"
-	.string "She even mimics the people she's\n"
-	.string "conversing with. It's confusing.$"
+	.string "이곳은 흉내내기가 뛰어난\n"
+	.string "여자아이의 집이란다.\p"
+	.string "사람들의 흉내를 내서 말하니까\n"
+	.string "말을 하면 곤란해지지.$"
 
 SaffronCity_Text_Lass1_ReturnedPart:
-	.string "The COPYCAT girl looked unhappy.\p"
-	.string "She said she lost her favorite\n"
-	.string "POKé DOLL--CLEFAIRY.$"
+	.string "흉내내기가 특기인 여자아이\n"
+	.string "소중히 여기던\l"
+	.string "삐삐인형을 잃어버리고\l"
+	.string "막막해 하고 있었어$"
 
 SaffronCity_Text_PokefanM:
-	.string "You came out from JOHTO?\p"
-	.string "You can zip back home if the\n"
-	.string "MAGNET TRAIN's running.$"
+	.string "성도에서 왔니?\p"
+	.string "리니어 기차가 운행하면\n"
+	.string "순식간에\l"
+	.string "성도로 돌아갈 수 있지.$"
 
 SaffronCity_Text_PokefanM_ReturnedPart:
-	.string "You came out from JOHTO?\p"
-	.string "You can zip back home by hopping\n"
-	.string "on the MAGNET TRAIN.$"
+	.string "성도에서 왔니?\p"
+	.string "리니어 기차에 타면\p"
+	.string "순식간에\p"
+	.string "성도로 돌아갈 수 있지.$"
 
 SaffronCity_Text_CooltrainerM:
-	.string "I went to the GYM, raring for\n"
-	.string "battles against trainers…\p"
-	.string "It turns out, I stumbled into the\n"
-	.string "unused GYM next door.\p"
-	.string "Boy, I was pretty embarrassed.$"
+	.string "자 체육관 트레이너와 싸우자!\n"
+	.string "라며 체육관에 들어갔더니...\p"
+	.string "지금은 운영되지 않는\n"
+	.string "옆의 체육관에 들어가 버렸어\l"
+	.string "좀 창피했었어...$"
 
 SaffronCity_Text_CooltrainerF:
-	.string "This is SILPH CO., famous for\n"
-	.string "POKéMON merchandise.\p"
-	.string "In the past, TEAM ROCKET wanted\n"
-	.string "the company because of that.$"
+	.string "여기는 포켓몬 상품으로\n"
+	.string "유명한 실프주식회사!\p"
+	.string "그래서 옛날에\n"
+	.string "로켓단의 표적이 되었어$"
 
 SaffronCity_Text_Fisher:
-	.string "Chew… Chew…\p"
-	.string "I hear there's big trouble brewing\n"
-	.string "at the POWER PLANT.\p"
-	.string "Chew… Chew…$"
+	.string "우걱우걱...\p"
+	.string "발전소 큰일 난 것 같군.\n"
+	.string "쩝 쩝...$"
 
 SaffronCity_Text_Fisher_ReturnedPart:
-	.string "Chew… Chew…\p"
-	.string "I hear there was big trouble at the\n"
-	.string "POWER PLANT.\p"
-	.string "Chew… Chew… Haaah, I'm full!$"
+	.string "쩝 쩝...\p"
+	.string "발전소에 큰일이 났었다\n"
+	.string "는 것 같아 우걱우걱...\l"
+	.string "배가 빵빵해졌다...!$"
 
 SaffronCity_Text_Youngster1:
-	.string "Going into an alley for the first\n"
-	.string "time makes me sorta anxious.$"
+	.string "처음 들어가는 뒷골목이라\n"
+	.string "약간 두근거리네!$"
 
 SaffronCity_Text_Youngster2:
-	.string "There's a place called the CONTEST\n"
-	.string "HALL in VIRIDIAN where trainers\l"
-	.string "gather from all over the place.$"
+	.string "트레이너가 많이 모이는\n"
+	.string "콘테스트회장이라는 건물이\l"
+	.string "상록시티에 있대!$"
 
 SaffronCity_Text_Lass2:
-	.string "Our city was featured on a radio\n"
-	.string "program.\p"
-	.string "It's nice to hear praise for your\n"
-	.string "city, but it's a bit embarrassing\l"
-	.string "too.$"
+	.string "라디오 방송에서 이 마을이\n"
+	.string "소개되었단다.\p"
+	.string "살고 있는 마을을 칭찬받는 거\n"
+	.string "약간 낯간지러워!$"
 
 SaffronCity_Text_Sign:
-	.string "SAFFRON CITY\p"
-	.string "Shining, Golden Land of Commerce$"
+	.string "이곳은 노랑시티\n"
+	.string "노랑은 금빛으로 빛나는 색깔$"
 
 SaffronCity_Text_GymSign:
-	.string "SAFFRON CITY\n"
-	.string "POKéMON GYM\l"
-	.string "LEADER: SABRINA\p"
-	.string "The Master of Psychic POKéMON!$"
+	.string "노랑시티 포켓몬체육관\n"
+	.string "관장 초련\l"
+	.string "에스퍼 레이디$"
 
 SaffronCity_Text_FightingDojoSign:
-	.string "Everyone Welcome!\n"
-	.string "FIGHTING DOJO$"
+	.string "누구든지 오세요\n"
+	.string "격투도장!$"
 
 SaffronCity_Text_SilphCoSign:
-	.string "SILPH CO.\n"
-	.string "OFFICE BUILDING$"
+	.string "여기는 실프주식회사\n"
+	.string "본사 빌딩$"
 
 SaffronCity_Text_MrPsychicHouseSign:
-	.string "MR.PSYCHIC'S\n"
-	.string "HOUSE$"
+	.string "에스퍼 아저씨의 집$"
 
 SaffronCity_Text_MagnetTrainStationSign:
-	.string "SAFFRON CITY\n"
-	.string "MAGNET TRAIN STATION$"
+	.string "관동-성도 리니어 철도\n"
+	.string "여기는 노랑시티 스테이션$"

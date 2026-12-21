@@ -1949,7 +1949,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_OLIVIA_HNS ===
-Name: OLIVIA
+Name: 올리비아
 Class: Beauty Hns
 Pic: Beauty
 Gender: Male
@@ -2756,7 +2756,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ETO_HNS ===
-Name: ETO
+Name: 에토
 Class: Team Rocket Hns
 Pic: Rocket Grunt M Hns
 Gender: Male
@@ -2777,7 +2777,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ETO_2_HNS ===
-Name: ETO
+Name: 에토
 Class: Team Rocket Hns
 Pic: Rocket Grunt M Hns
 Gender: Male
@@ -2802,7 +2802,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ETO_3_HNS ===
-Name: ETO
+Name: 에토
 Class: Team Rocket Hns
 Pic: Rocket Grunt M Hns
 Gender: Male
@@ -2997,7 +2997,7 @@ Level: 3
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROB_HNS ===
-Name: ROB
+Name: 명수
 Class: Bug Catcher Hns
 Pic: Bug Catcher
 Gender: Male
@@ -3014,7 +3014,7 @@ Level: 62
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ED_HNS ===
-Name: ED
+Name: 태민
 Class: Bug Catcher Hns
 Pic: Bug Catcher
 Gender: Male
@@ -3133,7 +3133,7 @@ Level: 62
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DOUG_HNS ===
-Name: DOUG
+Name: 정아
 Class: Bug Catcher Hns
 Pic: Bug Catcher
 Gender: Male
@@ -3146,7 +3146,7 @@ Level: 62
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WAYNE_HNS ===
-Name: WAYNE
+Name: 헌일
 Class: Bug Catcher Hns
 Pic: Bug Catcher
 Gender: Male
@@ -3430,7 +3430,7 @@ Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SCOTT_HNS ===
-Name: SCOTT
+Name: 고성
 Class: Fisherman Hns
 Pic: Fisherman
 Gender: Male
@@ -3751,7 +3751,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMERON_HNS ===
-Name: CAMERON
+Name: 승진
 Class: Swimmer M Hns
 Pic: Swimmer M Hgss Hns
 Gender: Male
@@ -4015,7 +4015,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DAWN_HNS ===
-Name: DAWN
+Name: 인화
 Class: Swimmer F Hns
 Pic: Swimmer F
 Gender: Male
@@ -4325,7 +4325,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_STAN_HNS ===
-Name: STAN
+Name: 스탠
 Class: Super Nerd Hns
 Pic: Super Nerd Hns
 Gender: Male
@@ -5010,7 +5010,7 @@ Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHARLES_HNS ===
-Name: CHARLES
+Name: 철
 Class: Biker Hns
 Pic: Biker Hns
 Gender: Male
@@ -6257,7 +6257,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_QUENTIN_HNS ===
-Name: QUENTIN
+Name: 쿠엔틴
 Class: Camper Hns
 Pic: Camper
 Gender: Male
@@ -6852,7 +6852,7 @@ Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_REX_HNS ===
-Name: REX
+Name: 수비
 Class: Pokefan Hns
 Pic: Pokefan M
 Gender: Male
@@ -6865,7 +6865,7 @@ Level: 55
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ALLAN_HNS ===
-Name: ALLAN
+Name: 앨런
 Class: Pokefan Hns
 Behavior Class: Camper HnS
 Pic: Pokefan M
@@ -6986,7 +6986,7 @@ Level: 12
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ANN_AND_ANNE_HNS ===
-Name: ANN&ANNE
+Name: 마나와카나
 Class: Twins Hns
 Pic: Twins Hgss Hns
 Gender: Male
@@ -7119,7 +7119,7 @@ Level: 61
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JAMIE_HNS ===
-Name: JAIME
+Name: 제이미
 Class: Pokefan Hns
 Behavior Class: Parasol Lady Hns
 Pic: Pokefan F
@@ -13204,7 +13204,7 @@ Cubone
 Level: 62
 
 === TRAINER_ROB_2_HNS ===
-Name: ROB
+Name: 명수
 Class: Bug Catcher Hns
 Pic: Bug Catcher
 Gender: Male
@@ -13222,7 +13222,7 @@ Beautifly
 Level: 63
 
 === TRAINER_ROB_3_HNS ===
-Name: ROB
+Name: 명수
 Class: Bug Catcher Hns
 Pic: Bug Catcher
 Gender: Male
@@ -13414,7 +13414,7 @@ Roserade
 Level: 62
 
 === TRAINER_CHARLES_2_HNS ===
-Name: CHARLES
+Name: 철
 Class: Biker Hns
 Pic: Biker Hns
 Gender: Male
@@ -13435,7 +13435,7 @@ Mightyena
 Level: 58
 
 === TRAINER_CHARLES_3_HNS ===
-Name: CHARLES
+Name: 철
 Class: Biker Hns
 Pic: Biker Hns
 Gender: Male
@@ -13563,7 +13563,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Shiny: Yes
 
 === TRAINER_MELEMELE_SWIMMER_1_HNS ===
-Name: MIA
+Name: 미아
 Class: Swimmer F Hns
 Pic: Swimmer F
 Gender: Female
@@ -13605,7 +13605,7 @@ IVs: 0 Atk
 
 
 === TRAINER_MELEMELE_SWIMMER_2_HNS ===
-Name: JIMMY
+Name: 지미
 Class: Swimmer M Hns
 Pic: Swimmer M Hgss Hns
 Gender: Male
@@ -13640,7 +13640,7 @@ Level: 68
 
 
 === TRAINER_AKALA_SWIMMER_1_HNS ===
-Name: KELSIE
+Name: 켈시
 Class: Swimmer F Hns
 Pic: Swimmer F
 Gender: Female
@@ -13678,7 +13678,7 @@ Jolly Nature
 
 
 === TRAINER_AKALA_SWIMMER_2_HNS ===
-Name: PORTIA
+Name: 포셔
 Class: Swimmer F Hns
 Pic: Swimmer F
 Gender: Female
@@ -13714,7 +13714,7 @@ Careful Nature
 - Rock Blast  
 
 === TRAINER_AKALA_SWIMMER_3_HNS ===
-Name: GEOFF
+Name: 제프
 Class: Swimmer M Hns
 Pic: Swimmer M Hgss Hns
 Gender: Male
@@ -13750,7 +13750,7 @@ IVs: 0 Atk
 
 
 === TRAINER_PONI_SWIMMER_1_HNS ===
-Name: JADE
+Name: 제이드
 Class: Swimmer F Hns
 Pic: Swimmer F
 Gender: Female
@@ -13791,7 +13791,7 @@ Adamant Nature
 
 
 === TRAINER_PONI_SWIMMER_2_HNS ===
-Name: RODDY
+Name: 로디
 Class: Tuber M
 Pic: Tuber M
 Gender: Male
@@ -13831,7 +13831,7 @@ EVs: 8 HP / 248 Atk / 252 SpD
 
 
 === TRAINER_AKALA_HIKER_HNS ===
-Name: IAN
+Name: 이언
 Class: Hiker Hns
 Pic: Hiker
 Gender: Male
@@ -13868,7 +13868,7 @@ Level: 65
 
 
 === TRAINER_AKALA_PICNICKER_HNS ===
-Name: TATIANA
+Name: 타티아나
 Class: Picnicker Hns
 Pic: Picnicker
 Gender: Female
@@ -13904,7 +13904,7 @@ Level: 63
 
 
 === TRAINER_AKALA_CAMPER_HNS ===
-Name: OLIVER
+Name: 올리버
 Class: Camper Hns
 Pic: Camper
 Gender: Male
@@ -13940,7 +13940,7 @@ IVs: 0 Atk
 
 
 === TRAINER_AKALA_FOREST_BUGCATCHER_1_HNS ===
-Name: STANLEY
+Name: 스탠리
 Class: Bug Catcher Hns
 Pic: Bug Catcher
 Gender: Male
@@ -13967,7 +13967,7 @@ Level: 63
 
 
 === TRAINER_AKALA_FOREST_BUGCATCHER_2_HNS ===
-Name: SCOTTY
+Name: 스코티
 Class: Bug Catcher Hns
 Pic: Bug Catcher
 Gender: Male
@@ -13995,7 +13995,7 @@ Level: 61
 
 
 === TRAINER_AKALA_CAVE_PICNICKER_HNS ===
-Name: MELISSA
+Name: 멜리사
 Class: Picnicker Hns
 Pic: Picnicker
 Gender: Female
@@ -14030,7 +14030,7 @@ Level: 62
 
 
 === TRAINER_AKALA_CAVE_CAMPER_HNS ===
-Name: RONNY
+Name: 로니
 Class: Camper Hns
 Pic: Camper
 Gender: Male
@@ -14065,7 +14065,7 @@ Level: 61
 
 
 === TRAINER_AKALA_CAVE_HIKER_HNS ===
-Name: FRANK
+Name: 프랭크
 Class: Hiker Hns
 Pic: Hiker
 Gender: Male
@@ -14098,7 +14098,7 @@ Level: 64
 
 
 === TRAINER_ULAULA_PICNICKER_HNS ===
-Name: MELISSA
+Name: 멜리사
 Class: Picnicker Hns
 Pic: Picnicker
 Gender: Female
@@ -14135,7 +14135,7 @@ Level: 61
 
 
 === TRAINER_ULAULA_YOUNGSTER_HNS ===
-Name: JOEY
+Name: 조이
 Class: Youngster Hns
 Pic: Youngster Hns
 Gender: Male
@@ -14170,7 +14170,7 @@ Level: 63
 
 
 === TRAINER_ULAULA_HIKER_HNS ===
-Name: FRANK
+Name: 프랭크
 Class: Hiker Hns
 Pic: Hiker
 Gender: Male
@@ -14207,7 +14207,7 @@ IVs: 0 Spe
 
 
 === TRAINER_ULAULA_COOLTRAINER_HNS ===
-Name: LOIS
+Name: 로이스
 Class: Cooltrainer Hns
 Pic: Cooltrainer F
 Gender: Female
@@ -14243,7 +14243,7 @@ Level: 63
 
 
 === TRAINER_MILKMAN_HNS ===
-Name: MILKMAN
+Name: 우유장수
 Class: Officer Hns
 Pic: Officer Hns
 Gender: Male
@@ -14313,7 +14313,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Power-Up Punch
 
 === TRAINER_MIHARU_HNS ===
-Name: MIHARU
+Name: 미하루
 Class: Kimono Girl Hns
 Pic: Kimono Girl Hns
 Gender: Female
@@ -14333,7 +14333,7 @@ Adamant Nature
 - Yawn  
 
 === TRAINER_YOUKO_HNS ===
-Name: YOUKO
+Name: 요코
 Class: Kimono Girl Hns
 Pic: Kimono Girl Hns
 Gender: Female
@@ -14354,7 +14354,7 @@ IVs: 0 Atk
 - Shadow Ball 
 
 === TRAINER_SHIZUKO_HNS ===
-Name: SHIZUKO
+Name: 시즈코
 Class: Kimono Girl Hns
 Pic: Kimono Girl Hns
 Gender: Female
@@ -14448,7 +14448,7 @@ Brave Nature
 - Cosmic Power 
 
 === TRAINER_FINLEY_HNS ===
-Name: FINLEY
+Name: 승도
 Class: Sage Hns
 Pic: Sage Hns
 Music: Hg Sage
@@ -14497,7 +14497,7 @@ Level: 70
 - Seed Bomb  
 
 === TRAINER_MUALANI_HNS ===
-Name: MUALANI
+Name: 무알라니
 Class: Swimmer F Hns
 Pic: Swimmer F
 Gender: female
@@ -14570,7 +14570,7 @@ IVs: 0 Atk
 - Feather Dance  
 
 === TRAINER_WESSEL_HNS ===
-Name: WESSEL
+Name: 웨셀
 Class: Super Nerd Hns
 Pic: Super Nerd Hns
 Gender: Male
@@ -14629,7 +14629,7 @@ Adamant Nature
 - Trailblaze  
 
 === TRAINER_SKYLAR_HNS ===
-Name: SKYLAR
+Name: 스카일러
 Class: Skier Hns
 Pic: Skier F Hns
 Gender: Female

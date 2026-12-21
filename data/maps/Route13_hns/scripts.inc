@@ -123,91 +123,96 @@ Route13_EventScript_DirectionsSign::
 	end
 
 Route13_Text_PokefanmAlexSeen:
-	.string "Bow down before my regal POKéMON!$"
+	.string "이 몸의 위엄이 가득한\n"
+	.string "포켓몬들에게 고개 숙여 엎드리거라!$"
 
 Route13_Text_PokefanmAlexBeaten:
-	.string "How… How dare you mock royalty!$"
+	.string "워 원통하도다...$"
 
 Route13_Text_PokefanmAlexAfterBattle:
-	.string "Doesn't everyone wish to someday\n"
-	.string "be a king?$"
+	.string "남자로 태어난 이상\n"
+	.string "왕이 되어보고 싶지 않겠어?$"
 
 Route13_Text_AlexRegister:
-	.string "You're not royalty but you're good.\n"
-	.string "Let me get your number.$"
+	.string "왕족은 아니지만 실력이 좋군.\n"
+	.string "전화번호를 알려줘.$"
 
 Route13_Text_AlexRematchIntro:
-	.string "I've added knights to my court!\n"
-	.string "Let's battle!$"
+	.string "내 진영에 기사들을 늘렸지!\n"
+	.string "승부다!$"
 
 Route13_Text_AlexRematchDefeat:
-	.string "Dethroned again…$"
+	.string "또 왕좌에서 쫓겨났군...$"
 
 Route13_Text_AlexPostRematch:
-	.string "Maybe I'm just a pawn after all.$"
+	.string "결국 나도 졸병에\n"
+	.string "불과한 건지도 모르겠군.$"
 
 Route13_Text_PokefanmJoshuaSeen:
-	.string "Nihihi! Would you like to battle\n"
-	.string "my PIKACHU gang?$"
+	.string "니히히! 나의 피카츄 군단과\n"
+	.string "승부하지 않겠니?$"
 
 Route13_Text_PokefanmJoshuaBeaten:
-	.string "PI-PIKACHU!$"
+	.string "피 피카츄!$"
 
 Route13_Text_PokefanmJoshuaAfterBattle:
-	.string "You look like you have many\n"
-	.string "POKéMON, but PIKACHU\l"
-	.string "is still the best.$"
+	.string "너는 많은 포켓몬을\n"
+	.string "가지고 있는 것 같지만\l"
+	.string "역시 피카츄가 최고야!$"
 
 Route13_Text_BirdKeeperPerrySeen:
-	.string "Agility is the key attribute of\n"
-	.string "bird POKéMON.$"
+	.string "날쌘 움직임이\n"
+	.string "새포켓몬의 특징이지!$"
 
 Route13_Text_BirdKeeperPerryBeaten:
-	.string "You beat me with your speed…$"
+	.string "스피드에서 지고 있다고!?\n"
+	.string "이 몸이!?$"
 
 Route13_Text_BirdKeeperPerryAfterBattle:
-	.string "Your POKéMON are remarkably well-\n"
-	.string "trained.$"
+	.string "훌륭히 단련되어 있구나.\n"
+	.string "너의 포켓몬들!$"
 
 Route13_Text_BirdKeeperBretSeen:
-	.string "Check out my POKéMON. Just look\n"
-	.string "at their coloring and their\l"
-	.string "plumage.$"
+	.string "보아라 나의 포켓몬!\n"
+	.string "멋진 색깔에 윤기가 흐르지!$"
 
 Route13_Text_BirdKeeperBretBeaten:
-	.string "Shoot! Not good enough!$"
+	.string "제길!\n"
+	.string "이길 수가 없군!$"
 
 Route13_Text_BirdKeeperBretAfterBattle:
-	.string "If you groom them, POKéMON get\n"
-	.string "happy.$"
+	.string "손질해서 예쁘게 해주면\n"
+	.string "포켓몬도 기뻐해!$"
 
 Route13_Text_HikerKennySeen:
-	.string "I should go to ROCK TUNNEL to get\n"
-	.string "myself an ONIX.$"
+	.string "돌산터널에 가볼까\n"
+	.string "롱스톤을 잡으러 말이야!$"
 
 Route13_Text_HikerKennyBeaten:
-	.string "I lost…$"
+	.string "졌어!$"
 
 Route13_Text_HikerKennyAfterBattle:
-	.string "Geological features don't appear\n"
-	.string "to change.\p"
-	.string "But they actually change, little\n"
-	.string "by little.$"
+	.string "자연의 모습은\n"
+	.string "언제나 똑같아 보이지만\p"
+	.string "사실은 조금씩\n"
+	.string "모양이 바뀌고 있는 거야$"
 
 Route13_Text_KennyRegister:
-	.string "Maybe POKéMON change over time too.\n"
-	.string "Let's battle again sometime!$"
+	.string "포켓몬도 시간이 지나면\n"
+	.string "변하는 걸지도 모르겠군.\p"
+	.string "언젠가 다시 승부하자!$"
 
 Route13_Text_KennyRematchIntro:
-	.string "I've learned from geology!\n"
-	.string "Let's go!$"
+	.string "지질학에서 한 수 배웠지!\n"
+	.string "자 간다!$"
 
 Route13_Text_KennyRematchDefeat:
-	.string "Still not enough…$"
+	.string "아직도 부족하군...$"
 
 Route13_Text_KennyPostRematch:
-	.string "The power of POKéMON is like\n"
-	.string "erosion. We will persevere!$"
+	.string "포켓몬의 힘은\n"
+	.string "침식과도 같은 법이지.\p"
+	.string "끈질기게 버텨 보겠어!$"
 
 Route13_Text_TrainerTips:
 	.string "TRAINER TIPS\p"
@@ -215,12 +220,12 @@ Route13_Text_TrainerTips:
 	.string "side of the post.$"
 
 Route13_Text_Sign:
-	.string "ROUTE 13\p"
-	.string "NORTH TO SILENCE BRIDGE$"
+	.string "여기는 13번도로\n"
+	.string "북쪽 고요한 다리$"
 
 Route13_Text_DirectionsSign:
-	.string "NORTH TO LAVENDER TOWN\p"
-	.string "WEST TO FUCHSIA CITY$"
+	.string "북쪽 보라타운\n"
+	.string "서쪽 연분홍시티$"
 
 Route13_GetOffBoat::
 	lock
@@ -423,33 +428,35 @@ Route13_Movement_BoatArrive:
 	step_end
 
 Route13_GetOffBoat_Text_0:
-	.string "Welcome back to mainland Kanto!\p"
-	.string "Come back if you'd like to take a trip\n"
-	.string "to the ALOLA ISLES!$"
+	.string "관동 본토에 잘 돌아왔구나!\p"
+	.string "알로라 제도에 가고 싶어지면\n"
+	.string "다시 찾아오렴!$"
 
 Route13_TravelToAlola_Text_0:
-	.string "Ahoy there!\p"
-	.string "That's one strange souvenir.\n"
-	.string "You must be from the ISLES!$"
+	.string "어이 거기!\p"
+	.string "신기한 기념품을 가지고 있구나.\n"
+	.string "제도에서 온 사람이로군!$"
 Route13_TravelToAlola_Text_0_5:
-	.string "Would you like to take the next ship?\n"
-	.string "It departs shortly!$"
+	.string "곧 다음 배가 출항한다!\n"
+	.string "타고 가겠니?$"
 
 Route13_TravelToAlola_Text_1:
-	.string "Ahoy! Let's get you on board!$"
+	.string "좋아!\n"
+	.string "배에 태워주마!$"
 
 Route13_TravelToAlola_Text_2:
-	.string "Ahoy!\n"
-	.string "Come back when you'd like to set sail.$"
+	.string "어이!\n"
+	.string "출항하고 싶어지면 다시 오렴.$"
 
 Route13_TravelToAlola_Text_3:
-	.string "Ah, it's you again!\n"
-	.string "Do you want to go to the ALOLA ISLES?$"
+	.string "아 또 너로구나!\n"
+	.string "알로라 제도에 가고 싶니?$"
 
 Route13_TravelToAlola_Text_4:
-	.string "Ahoy!\n"
-	.string "This port is for residents only.\p"
-	.string "All of the residents of these ISLES\n"
-	.string "carry some… {PAUSE 30}strange souvenirs.\p"
-	.string "It makes them so easy to identify,\n"
-	.string "I don't even need to check tickets!$"
+	.string "어이!\n"
+	.string "이 항구는 주민 전용이란다.\p"
+	.string "제도 주민들은 모두\n"
+	.string "뭐랄까... {PAUSE 30}신기한 기념품을\l"
+	.string "가지고 다니지.\p"
+	.string "그래서 알아보기 쉬우니까\n"
+	.string "티켓을 확인할 필요도 없단다!$"

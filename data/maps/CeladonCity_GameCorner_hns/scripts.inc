@@ -86,13 +86,15 @@ CeladonGameCorner_EventScript_Woman::
 	end
 
 CeladonGameCorner_Text_PokefanM:
-	.string "The slot machines are all state\n"
-	.string "of the art.$"
+	.string "이곳의 슬롯머신은 전부\n"
+	.string "최신형이란다!\l"
+	.string "진짜 재미있어서 참을 수 없단다!$"
 
 CeladonGameCorner_Text_Teacher:
-	.string "It's this machine I want.\p"
-	.string "It cleaned me out yesterday, so it\n"
-	.string "should pay out today.$"
+	.string "이거야 이 기계.\p"
+	.string "어제 전혀 동전을\n"
+	.string "내지 않았기 때문에\l"
+	.string "오늘은 꼭 될 거야!$"
 
 CeladonGameCorner_Text_FishingGuru:
 	.string "I think this slot machine will pay\n"
@@ -100,33 +102,35 @@ CeladonGameCorner_Text_FishingGuru:
 	.string "The odds vary among machines.$"
 
 CeladonGameCorner_Text_Fisher1:
-	.string "Gahahaha!\p"
-	.string "The coins just keep coming in!\p"
-	.string "Hm? What, kid? You want to play?\p"
-	.string "I'll share my luck with you!$"
+	.string "으하하하!\p"
+	.string "코인이 끊임없이 쏟아지는구나!\p"
+	.string "응? 왜 그러니 꼬마야?\n"
+	.string "너도 하고 싶으냐?\p"
+	.string "내 행운을 나누어 주마!$"
 
 CeladonGameCorner_Text_Fisher2:
-	.string "Gahahaha!\p"
-	.string "It makes me feel good to do nice\n"
-	.string "things for other people!$"
+	.string "캬하핫!\p"
+	.string "다른 사람에게 친절을 베풀면\n"
+	.string "기분이 좋단다-!$"
 
 CeladonGameCorner_Text_GymGuide:
-	.string "Hey! CHAMP in making!\p"
-	.string "Are you playing the slots too?\p"
-	.string "I'm trying to get enough coins for\n"
-	.string "a prize POKéMON.\p"
-	.string "But I don't have enough coins yet…$"
+	.string "오오!\n"
+	.string "미래의 챔피언!\l"
+	.string "슬롯머신을 할 거니?\p"
+	.string "나도 경품의 포켓몬을\n"
+	.string "노리고 있지만...\l"
+	.string "어찌 잘 동전이 모이질 않아서.$"
 
 CeladonGameCorner_Text_PokefanF:
-	.string "Roulette…\p"
-	.string "I prefer it over the slots because\n"
-	.string "it's easier to figure the odds.\p"
-	.string "But the payout is much lower.$"
+	.string "룰렛이라…\p"
+	.string "슬롯보다 확률을 따지기 쉬워서\n"
+	.string "나는 룰렛이 더 좋아.\p"
+	.string "하지만 배당은 훨씬 적지.$"
 
 CeladonGameCorner_Text_Gramps:
-	.string "Hmmm… The odds are surely\n"
-	.string "better putting it all on blue,\l"
-	.string "but… what to do?$"
+	.string "음… 파란색에 전부 걸면\n"
+	.string "확률은 더 좋겠지만…\l"
+	.string "어떻게 할까?$"
 
 CeladonGameCorner_Text_Woman:
-	.string "I can't stop winning!$"
+	.string "계속 이기기만 하네!$"

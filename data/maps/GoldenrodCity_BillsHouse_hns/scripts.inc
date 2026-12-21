@@ -60,53 +60,59 @@ GoldenrodCity_BillsHouse_EventScript_Bill_Refused::
 	end
 
 BillHouse_Text_TakeThisEevee:
-    .string "BILL: Hi, {PLAYER}! Do us a favor and\n"
-    .string "take this EEVEE.\p"
-    .string "It was left in our care while\n"
-    .string "I was away working on my system.\p"
-    .string "Someone has to take care of it,\n"
-    .string "but I don't like being outside.\p"
-    .string "Can I count on you to play with it,\n"
-    .string "{PLAYER}?$"
+	.string "이수재: 오오 {PLAYER}{K_AYA}!\n"
+	.string "맞아 부탁이 있어.\l"
+	.string "이브이를 맡아주렴.\p"
+	.string "내가 시스템 작업을 하느라\n"
+	.string "자리를 비운 사이에\l"
+	.string "우리에게 맡겨진 포켓몬이란다.\p"
+	.string "누군가 돌봐줘야 하지만\n"
+	.string "난 밖에 나가는 걸 싫어해서 말이지.\p"
+	.string "{PLAYER}{K_AYA}\n"
+	.string "나 대신 같이 놀아주겠니?$"
 
 BillHouse_Text_CountingOnYou:
-    .string "BILL: I knew you'd come through!\p"
-    .string "Way to go! You're the real deal!\p"
-    .string "OK, I'm counting on you.\p"
-    .string "Take good care of it!$"
+	.string "이수재: 대단한데\n"
+	.string "어이 장군감!\l"
+	.string "너무 멋져서 얄미워-\p"
+	.string "자 그럼 부탁할게.\n"
+	.string "많이 이뻐해 줘!$"
 
 BillHouse_Text_ReceivedEevee:
     .string "{PLAYER} received EEVEE!$"
 
 BillHouse_Text_EeveeMayEvolve:
-    .string "BILL: PROF.ELM claims EEVEE may\n"
-    .string "evolve in new and unknown ways.$"
+	.string "이수재: 공박사님 말로는\n"
+	.string "이브이에게 아직 알려지지 않은\l"
+	.string "새로운 진화 방법이 있을지도 모른대.$"
 
 BillHouse_Text_PartyFull:
     .string "Whoa, wait. You can't carry any\n"
     .string "more POKéMON.$"
 
 BillHouse_Text_NoEevee:
-    .string "Oh… Now what to do?$"
+	.string "그러냐...$"
 
 BillHouse_Text_PopWontWork:
-    .string "BILL: My pop, he won't work. All he\n"
-    .string "does is goof off all day long.\p"
-    .string "He's getting to be a real headache…$"
+	.string "이수재: 우리 아버지는 일을 안 해.\n"
+	.string "하루 종일 놀기만 하시거든.\p"
+	.string "정말 골치 아파...$"
 
 BillHouse_Text_MomBeforeEcruteak:
-    .string "Oh, you collect POKéMON? My son\n"
-    .string "BILL is an expert.\p"
-    .string "He just got called to the POKéMON\n"
-    .string "CENTER in ECRUTEAK CITY.\p"
-    .string "My husband went off to the GAME\n"
-    .string "CORNER without being called…$"
+	.string "어머 너 포켓몬을 모으고 있니?\n"
+	.string "내 아들도\l"
+	.string "포켓몬에 대해 박식하단다.\p"
+	.string "이수재라고 하는데\n"
+	.string "지금 인주시티의 포켓몬센터에서\l"
+	.string "호출이 있어서 갔어.\p"
+	.string "우리 남편은 부르지도 않았는데\n"
+	.string "게임코너에 가버렸지만 말이야...$"
 
 BillHouse_Text_MomAfterEcruteak:
-    .string "My husband was once known as a\n"
-    .string "POKéMANIAC.\p"
-    .string "BILL must have taken after his\n"
-    .string "father.$"
+	.string "우리 남편은 한때\n"
+	.string "포켓몬마니아로 유명했단다.\p"
+	.string "이수재도 아버지를\n"
+	.string "닮은 모양이야.$"
 
 BillHouse_Text_SisterUsefulNumber:
     .string "Are you a TRAINER?\p"
@@ -126,5 +132,6 @@ BillHouse_Text_SisterPhoneFull:
     .string "You can't record any more numbers.$"
 
 BillHouse_Text_SisterStorageSystem:
-    .string "My big brother BILL made the PC\n"
-    .string "POKéMON storage system.$"
+	.string "PC에 포켓몬을 맡기는\n"
+	.string "시스템을 만든 것이\l"
+	.string "우리 오빠야!$"

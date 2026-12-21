@@ -13,10 +13,11 @@ Route26_House1_EventScript_HealWoman::
 
 
 Route26_Text_HealHouseRest:
-    .string "Your POKéMON look a little tired.\p"
-    .string "You should rest them a while.$"
+	.string "네 포켓몬\n"
+	.string "지쳐 있는 것 같구나...\p"
+	.string "빨리 쉬게 하거라.$"
 
 Route26_Text_HealHouseKeepAtIt:
-    .string "There!\p"
-    .string "Your POKéMON are looking good!\p"
-    .string "Keep at it!$"
+	.string "음!\n"
+	.string "포켓몬이 건강을 되찾았구나!\l"
+	.string "그럼 열심히 해!$"

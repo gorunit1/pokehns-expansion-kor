@@ -55,41 +55,42 @@ PalletTown_House2_EventScript_DaisyGrooming::
 	end
 
 PalletTown_House2_Text_Hello:
-	.string "DAISY: Hi! My kid brother is the\n"
-	.string "GYM LEADER in VIRIDIAN CITY.\p"
-	.string "But he goes out of town so\n"
-	.string "often, it causes problems for\l"
-	.string "the trainers.$"
+	.string "남나리: 내 남동생은\n"
+	.string "상록시티의 체육관 관장이야.\p"
+	.string "종종 체육관을 비워서\n"
+	.string "모두를 곤란하게 만드는 것 같아$"
 
 PalletTown_House2_Text_OfferGrooming:
-	.string "DAISY: Hi! Good timing. I'm about\n"
-	.string "to have some tea.\p"
-	.string "Would you like to join me?\p"
-	.string "Oh, your POKéMON are a bit dirty.\p"
-	.string "Would you like me to groom one?$"
+	.string "남나리: 어서 와!\n"
+	.string "마침 잘됐다!\l"
+	.string "이제 막 차를 마시려 하고 있었어.\p"
+	.string "어라? 네 포켓몬\n"
+	.string "약간 더러워진 듯하구나!\p"
+	.string "어때? 내가\n"
+	.string "털다듬기를 해줄까?$"
 
 PalletTown_House2_Text_WhichMon:
-	.string "DAISY: Which one should I groom?$"
+	.string "남나리: 어느 포켓몬으로 할래?$"
 
 PalletTown_House2_Text_Alright:
-	.string "DAISY: OK, I'll get it looking\n"
-	.string "nice in no time.$"
+	.string "남나리: 그럼\n"
+	.string "깨끗하게 해줄게!$"
 
 PalletTown_House2_Text_AllDone:
-	.string "DAISY: There you go! All done.\p"
-	.string "See? Doesn't {STR_VAR_1} look\n"
-	.string "nice?\p"
-	.string "It's such a cute POKéMON.$"
+	.string "남나리: 여기!\n"
+	.string "엄청 깨끗해졌단다!\p"
+	.string "우후후\n"
+	.string "귀여운 포켓몬이네!$"
 
 PalletTown_House2_Text_AlreadyGroomed:
-	.string "DAISY: I always have tea around\n"
-	.string "this time. Come join me.$"
+	.string "남나리: 이 시간에는\n"
+	.string "매일 차를 마시고 있단다\l"
+	.string "그럼 또 와!$"
 
 PalletTown_House2_Text_Refused:
-	.string "DAISY: You don't want to have one\n"
-	.string "groomed?\p"
-	.string "OK, we'll just have tea.$"
+	.string "남나리: 털다듬기 안 할 거니?\n"
+	.string "그럼 차나 마시자.$"
 
 PalletTown_House2_Text_CantGroomEgg:
-	.string "DAISY: Oh, sorry. I honestly can't\n"
-	.string "groom an EGG.$"
+	.string "남나리: 우후후!\n"
+	.string "알은 털다듬기를 할 수 없어.$"

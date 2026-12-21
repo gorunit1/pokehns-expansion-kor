@@ -30,20 +30,23 @@ CeladonDeptStore5_EventScript_Receptionist_Already::
 	end
 
 CeladonDeptStore_Text_5FReceptionistOhYourMon:
-    .string "Hello. Oh, your POKéMON…$"
+	.string "어서오세요!\p"
+	.string "어머 네 포켓몬...$"
 
 CeladonDeptStore_Text_5FReceptionistWait:
-    .string "Wait, I already gave you that TM!$"
+	.string "잠깐 그 기술머신은\n"
+	.string "이미 줬잖아!$"
 
 CeladonDeptStore_Text_5FReceptionistPutInSomeMoreEffort:
-	.string "Hmm…\n"
-	.string "It's not bad, but it's also not good.\p"
-	.string "You, as the TRAINER, need to put in\n"
-	.string "some more effort.$"
+	.string "흐음...\n"
+	.string "나쁘지는 않지만 좋지도 않군요...\p"
+	.string "어버이 트레이너인 당신의\n"
+	.string "노력이 필요하겠습니다!$"
 
 CeladonDeptStore_Text_5FReceptionistItLooksEvilHowAboutThisTM:
-    .string "It looks evil. How about this TM\n"
-    .string "for it?$"
+	.string "어쩐지 눈빛이 나쁘구나.\n"
+	.string "그런 포켓몬에게는\l"
+	.string "이 기술머신 어떨까?$"
 
 CeladonDept5_EventScript_Gent::
 	msgbox CeladonDeptStore5F_Text_Gentleman, MSGBOX_NPC
@@ -72,26 +75,28 @@ CeladonDeptStore5_EventScript_Falkner::
 	end
 
 CeladonDeptStore5_Text_Falkner:
-	.string "{PLAYER}. I didn't expect to see\n"
-	.string "you here.\p"
-	.string "I'm picking up gear for my\n"
-	.string "bird POKéMON.\p"
-	.string "If you want to face me again, I'll\n"
-	.string "be at the DOJO in SAFFRON CITY.$"
+	.string "비상: {PLAYER}.\n"
+	.string "여기서 만날 줄은 몰랐어.\p"
+	.string "새포켓몬에게 줄\n"
+	.string "도구를 고르고 있어.\p"
+	.string "다시 승부하고 싶으면\n"
+	.string "노랑시티 격투도장으로 와.$"
 
 CeladonDeptStore5F_Text_Gentleman:
-	.string "I want to buy some items that\n"
-	.string "raise POKéMON stats, but I don't\l"
-	.string "have enough money…$"
+	.string "포켓몬의 능력을 높이는\n"
+	.string "도구를 사고 싶은데...\l"
+	.string "으음... 돈이 부족해!$"
 
 CeladonDeptStore5F_Text_Sailor:
-	.string "I want PP UP, so I can raise the\n"
-	.string "PP of moves. But you can't buy it…$"
+	.string "기술 포인트의 최대치를 높이는\n"
+	.string "포인트업을 가지고 싶은데\l"
+	.string "가게에서는 팔지 않아.\l"
+	.string "도구 어쩌구 하면서!$"
 
 CeladonDeptStore5F_Text_Teacher:
-	.string "Using items on them makes POKéMON\n"
-	.string "happy.\p"
-	.string "They hate certain items, though…$"
+	.string "도구를 쓰면\n"
+	.string "포켓몬이 기뻐해!\l"
+	.string "싫어하는 도구도 있지만...$"
 
 CeladonDeptStore5F_Text_Directory:
-	.string "5F: DRUG STORE$"
+	.string "5층: 약품 스토어$"

@@ -101,34 +101,35 @@ BattleFrontier_RankingHall_EventScript_Boy_hns::
 	end
 
 BattleFrontier_RankingHall_Text_ExplainRankingHall_hns:
-	.string "This is the RANKING HALL.\p"
-	.string "This is where we recognize the immortal\n"
-	.string "TRAINERS who left great records in\l"
-	.string "BATTLE FRONTIER events.$"
+	.string "여기는 랭킹홀\p"
+	.string "배틀프런티어에 도전한\n"
+	.string "트레이너들의 위대한 기록을\l"
+	.string "기리는 장소입니다.$"
 
 BattleFrontier_RankingHall_Text_DomePikeFactoryRecords_hns:
-	.string "BATTLE DOME, BATTLE PIKE,\n"
-	.string "and BATTLE FACTORY Records$"
+	.string "배틀돔 배틀튜브\n"
+	.string "배틀팩토리의 기록은 이쪽$"
 
 BattleFrontier_RankingHall_Text_PalaceArenaPyramidRecords_hns:
-	.string "BATTLE PALACE, BATTLE ARENA,\n"
-	.string "and BATTLE PYRAMID Records$"
+	.string "배틀팰리스 배틀아레나\n"
+	.string "배틀피라미드의 기록은 이쪽$"
 
 BattleFrontier_RankingHall_Text_IsYourNameOnThisList_hns:
-	.string "Hi, is your name on this list?$"
+	.string "저기 네 이름\n"
+	.string "여기에 적혀 있어?$"
 
 BattleFrontier_RankingHall_Text_WowThatsSuper_hns:
-	.string "Wow, that's super!\n"
-	.string "I'll have to try harder, too!$"
+	.string "헤- 굉장하다!\n"
+	.string "나도 열심히 해야지!$"
 
 BattleFrontier_RankingHall_Text_WorkHarderIfYouSawFriendsName_hns:
-	.string "Oh, is that right?\p"
-	.string "If you saw your friend's name up here,\n"
-	.string "I bet it would make you work harder!$"
+	.string "그렇구나...\p"
+	.string "하지만 친구의 이름을 여기서 보면\n"
+	.string "더 열심히 하고 싶어지지!$"
 
 BattleFrontier_RankingHall_Text_MyNamesNotUpThere_hns:
-	.string "Hmm…\n"
-	.string "My name's not up there…\p"
-	.string "Well, it's only natural since I haven't\n"
-	.string "taken any challenges yet.$"
+	.string "음 내 이름\n"
+	.string "적혀 있지 않네...\p"
+	.string "아직 어디에도 도전하지 않았으니까\n"
+	.string "당연한 건가...$"
 

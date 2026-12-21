@@ -10,10 +10,13 @@ FuchsiaCity_House1_EventScript_Youngster::
 	end
 
 FuchsiaCity_House1_Text_BillsOlderSister:
-	.string "My grandpa is at my brother BILL's\n"
-	.string "on CERULEAN CAPE.$"
+	.string "우리 할아버지\n"
+	.string "블루시티의 호수공원에 있는\l"
+	.string "이수재의 집에\l"
+	.string "놀러 갔어.$"
 
 FuchsiaCity_House1_Text_Youngster:
-	.string "I saw these weird, slow POKéMON on\n"
-	.string "CYCLING ROAD.$"
+	.string "사이클링 로드에서\n"
+	.string "느릿느릿 움직이는\l"
+	.string "이상한 포켓몬을 봤어!$"
 

@@ -924,231 +924,227 @@ BattleFrontier_BattleDomeBattleRoom_Movement_RefereeExit_hns:
 	step_end
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerHasEnteredDome_hns:
-	.string "{PLAYER} has entered the BATTLE DOME!$"
+	.string "{PLAYER}님의\n"
+	.string "입장입니다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTrainer_hns:
-	.string "{STR_VAR_1}\n"
-	.string "match!\p"
-	.string "{PLAYER} versus {STR_VAR_2}!\p"
-	.string "Let the battle begin!$"
+	.string "{STR_VAR_1}전!\p"
+	.string "{PLAYER}님 VS\n"
+	.string "{STR_VAR_2}님\p"
+	.string "지금부터 시작하겠습니다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsWinner_hns:
-	.string "{PLAYER} is the winner!\n"
-	.string "Congratulations!$"
+	.string "{PLAYER}님의 승리입니다!\n"
+	.string "축하드립니다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TrainerIsWinner_hns:
-	.string "{STR_VAR_2} is the winner!\n"
-	.string "Congratulations!$"
+	.string "{STR_VAR_2}님의 승리입니다!\n"
+	.string "축하드립니다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ_hns:
-	.string "{PLAYER} is the Level 50\n"
-	.string "Battle Tournament Champion!\p"
-	.string "Congratulations!$"
+	.string "배틀토너먼트 레벨 50\n"
+	.string "우승자는 {PLAYER}님입니다!\l"
+	.string "축하드립니다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp_hns:
-	.string "{PLAYER} is the Open Level\n"
-	.string "Battle Tournament Champion!\p"
-	.string "Congratulations!$"
+	.string "배틀토너먼트 오픈 레벨\n"
+	.string "우승자는 {PLAYER}님입니다!\l"
+	.string "축하드립니다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereeDecisionPleaseWait_hns:
-	.string "What an unbelievable finish!\n"
-	.string "We have a double knockout!\p"
-	.string "In this event, the Battle Tournament\n"
-	.string "rules call for a REFEREE'S decision.\p"
-	.string "Please wait while the judging\n"
-	.string "is under way.$"
+	.string "엄청난 일이 일어났습니다!\p"
+	.string "더블 녹아웃의 경우\n"
+	.string "배틀토너먼트의 규칙에 의해\l"
+	.string "판정됩니다.\p"
+	.string "잠시 기다려 주십시오...!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTrainer_hns:
-	.string "The REFEREES have reached\n"
-	.string "a decision!\p"
-	.string "The winner is…\n"
-	.string "Oh, my goodness!\l"
-	.string "The winner is {STR_VAR_1}!\l"
-	.string "Congratulations!$"
+	.string "심판으로부터\n"
+	.string "판정 결과가 나왔습니다!\p"
+	.string "승자는\n"
+	.string "바로! 바로! 바로!\l"
+	.string "{STR_VAR_1}님입니다!\l"
+	.string "축하드립니다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerPlayer_hns:
-	.string "The REFEREES have reached\n"
-	.string "a decision!\p"
-	.string "The winner is…\n"
-	.string "Oh, my goodness!\l"
-	.string "The winner is {PLAYER}!\l"
-	.string "Congratulations!$"
+	.string "심판으로부터\n"
+	.string "판정 결과가 나왔습니다!\p"
+	.string "승자는\n"
+	.string "바로! 바로! 바로!\l"
+	.string "{PLAYER}님입니다!\l"
+	.string "축하드립니다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_BrightNewHope_hns:
-	.string "The bright new hope!\p"
+	.string "기대받는 대형 신인!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RisingStar_hns:
-	.string "The rising star!\p"
+	.string "더 높은 곳을 향해서!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillTheyRaceToChampionship_hns:
-	.string "Will this TRAINER race to\n"
-	.string "the championship?\p"
+	.string "한번에 우승까지\n"
+	.string "올라갈 수 있을 것인가!?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanAchieveChampionFirstTry_hns:
-	.string "Can the feat of a championship\n"
-	.string "on the first try be achieved?\p"
+	.string "첫 출전 첫 우승의\n"
+	.string "위업을 달성할 수 있을 것인가!?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanLossBeAvenged_hns:
-	.string "Can the loss of the last match\n"
-	.string "be avenged?\p"
+	.string "지난번의 리벤지를 할 수 있을까!?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_OnFireForChampionship_hns:
-	.string "The TRAINER is on fire for\n"
-	.string "the first championship try!\p"
+	.string "처음으로 우승을 향해서\n"
+	.string "불타고 있습니다!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WinHereAdvancesToFinal_hns:
-	.string "A win here means this TRAINER\n"
-	.string "advances to the final!\p"
+	.string "이 시합에서 이기면\n"
+	.string "드디어 결승전입니다!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillLongHeldDreamComeTrue_hns:
-	.string "Will the long-held dream of\n"
-	.string "a championship finally come true?\p"
+	.string "꿈꾸던 우승은 이루어질 것인가!?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TheInvincibleChampion_hns:
-	.string "The invincible champion!\p"
+	.string "무적의 챔피언!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanAnyoneHopeToBeatTrainer_hns:
-	.string "Can anyone hope to beat this\n"
-	.string "TRAINER?\p"
+	.string "이 사람을 이길 수 있는 트레이너는\n"
+	.string "정말로 있는 걸까요!?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_DoBattlesExistSolelyForTrainer_hns:
-	.string "Do battles exist solely for\n"
-	.string "this TRAINER?\p"
+	.string "이 사람을 위해\n"
+	.string "이 대회가 있는 걸까요!?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CurrentChampAimingToRetainTitle_hns:
-	.string "The current champion aiming to\n"
-	.string "retain the title!\p"
+	.string "과연 연패가 될 것인가!?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_FormerChampHasReturned_hns:
-	.string "The former champion has returned!\p"
+	.string "돌아왔습니다!\n"
+	.string "전 챔피언!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_FormerToughnessReturned_hns:
-	.string "The former toughness has returned!\p"
+	.string "그 강함이 돌아왔습니다!\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillDoExpectedAdvanceToFinals_hns:
-	.string "Will this TRAINER do as expected\n"
-	.string "and advance to the finals?\p"
+	.string "결승으로 향하는 건\n"
+	.string "역시 이 사람인 걸까요!?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WillFormerChampRegainGlory_hns:
-	.string "Will the former champ regain\n"
-	.string "lost glory?\p"
+	.string "멋지게 부활해서 우승을\n"
+	.string "거머쥘 것인가!?\p"
 	.string "$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_FeelGlowOfTrueMaster_hns:
-	.string "Feel the glow of a true master!$"
+	.string "왕자의 품격이 느껴진다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_MakeWayForDomeAceTucker_hns:
-	.string "And now… The TRAINER standing in\n"
-	.string "{PLAYER}'s record-setting path…\p"
-	.string "Yes! The one and only!\n"
-	.string "The BATTLE DOME COMMISSIONER!\l"
-	.string "Our very own DOME ACE!\l"
-	.string "Make way for TUCKER!$"
+	.string "그리고... {PLAYER}님의\n"
+	.string "기록을 막아설 트레이너는...\p"
+	.string "그렇습니다... 그 이름은!!\n"
+	.string "배틀돔의 위원장이기도 한!!\l"
+	.string "우리들의 돔슈퍼스타!!\l"
+	.string "하인즈입니다아------!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_SpectatorTuckerChant_hns:
-	.string "Spectators: TUCKER! TUCKER!\n"
-	.string "TUCKER! TUCKER! TUCKER!$"
+	.string "관객: 하인즈!! 하인즈!!\n"
+	.string "하인즈!! 하인즈!! 하인즈!!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TuckerSilverIntro_hns:
-	.string "TUCKER: Ahahah!\p"
-	.string "Do you hear it? This crowd!\n"
-	.string "They're all itching to see our match!\p"
-	.string "Ahahah!\p"
-	.string "I bet you're twitching all over from\n"
-	.string "the tension of getting to battle me!\p"
-	.string "But don't you worry about a thing!\p"
-	.string "I'm the no. 1 star of the BATTLE DOME!\n"
-	.string "I, TUCKER the DOME ACE, will bathe you\l"
-	.string "in my brilliant glow!$"
+	.string "하인즈: 아하하!!\p"
+	.string "들려? 이 커다란 함성이!\n"
+	.string "우리들의 시합을 눈앞에 두고\l"
+	.string "모두 들떠 있는 거야!!\p"
+	.string "아하하!!\p"
+	.string "너는 나와 배틀할 생각에\n"
+	.string "흥분하고 긴장해서\l"
+	.string "부들부들 떨고 있구나!!\p"
+	.string "하지만 괜찮아!!\p"
+	.string "배틀돔의 일등성!!\n"
+	.string "돔슈퍼스타 하인즈의 반짝임으로\l"
+	.string "너를 비춰줄 테니까!!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_LetsSeeYourStrategy_hns:
-	.string "Your strategy!\n"
-	.string "Let's see it!$"
+	.string "네 전략! 내게 보여줘!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_IncredibleVictorIsPlayer_hns:
-	.string "Unbelievable! It's incredible!\n"
-	.string "The victor is {PLAYER}!$"
+	.string "이럴 수가------! 이럴 수가------앗!\n"
+	.string "배틀에서 이긴 사람은\l"
+	.string "{PLAYER}입니다아---!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WinnerIsTucker_hns:
-	.string "The winner is TUCKER!\n"
-	.string "The DOME ACE has prevailed!\p"
-	.string "Congratulations, TUCKER!$"
+	.string "돔슈퍼스타!!\n"
+	.string "하인즈의 승리입니다!\p"
+	.string "축하드립니다----! 하인즈!!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_SeeYourFrontierPass_hns:
-	.string "TUCKER: Rules are rules!\n"
-	.string "Let me see your FRONTIER PASS.$"
+	.string "하인즈: 규칙은 규칙이니까!\n"
+	.string "네 프런티어패스를 빌려줘!!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_ReceivedTacticsSymbol_hns:
-	.string "The Tactics Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+	.string "프런티어패스에\n"
+	.string "택틱스심볼이 새겨졌다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_WontUnderestimateYouNextTime_hns:
-	.string "… … … … … …\p"
-	.string "I sorely underestimated you. I won't\n"
-	.string "make the same mistake next time…$"
+	.string "...... ...... ......\p"
+	.string "나는 널 잘못 보고 있었구나.\n"
+	.string "다음엔 이렇지 않을 거야...$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_CanWinStreakBeStretched_hns:
-	.string "Can the win streak be stretched?\n"
-	.string "The confidence is there!$"
+	.string "어디까지 이겨 나갈 생각인가?\n"
+	.string "관록은 충분!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_LegendHasReturnedDomeAceTucker_hns:
-	.string "Ladies and gentlemen!\n"
-	.string "Boys, girls, and POKéMON!\p"
-	.string "Finally!\n"
-	.string "Finally, the legend has returned!\p"
-	.string "Yes, the name of that legend!\n"
-	.string "Our very own DOME ACE!\l"
-	.string "It's none other than TUCKER!$"
+	.string "... 그리고 여러부----운!!\p"
+	.string "드디어! 드디어 그 트레이너가\n"
+	.string "돌아왔습니다---!\p"
+	.string "그렇습니다... 그 트레이너의 이름은---\n"
+	.string "우리들의 돔슈퍼스타---!!\l"
+	.string "하인즈입니다아------!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TuckerGoldIntro_hns:
-	.string "TUCKER: Ah…\n"
-	.string "The pummeling roar of the crowd…\l"
-	.string "Their furnace-like heat of excitement…\l"
-	.string "This is a wonderful place…\p"
-	.string "To the crowd, I am the DOME ACE…\n"
-	.string "I represent their hopes and dreams…\l"
-	.string "I must never fade from their sight…\p"
-	.string "I must burn!\n"
-	.string "Brighter and more brilliant!\l"
-	.string "I must light all that gather here!$"
+	.string "하인즈: 우레와도 같은 함성...\n"
+	.string "숨이 막히는 것 같은 열기...\l"
+	.string "역시 이곳은 굉장하군...\p"
+	.string "... 나는 돔슈퍼스타...\n"
+	.string "모두의 기대와 존경을 받는 별...\l"
+	.string "흘러 사라질 일은 없어...\p"
+	.string "더욱더 빛나고! 더욱더 반짝여서!\n"
+	.string "이곳에 찾아오는 모든 사람들을\l"
+	.string "비추지 않으면 안 돼!!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_UnleashAllPowerIPossess_hns:
-	.string "I will unleash all the power that\n"
-	.string "I possess! Right here and now!$"
+	.string "자! 내 모든 걸!\n"
+	.string "여기에 내보이겠어!!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_NeverLostWhenPowerUnleashed_hns:
-	.string "TUCKER: You're genuinely fantastic!\p"
-	.string "Never before! I haven't ever lost in the\n"
-	.string "times I've had to unleash my power.\p"
-	.string "Yes, quite fantastic!\n"
-	.string "Your FRONTIER PASS, please?$"
+	.string "하인즈: 정-말로 멋지군! 너는!!\p"
+	.string "모든 걸 쏟아부은 내가\n"
+	.string "이길 수 없다니 처음이야!!\p"
+	.string "자아! 네 프런티어패스를 줘!!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_TacticsSymbolTookGoldenShine_hns:
-	.string "The Tactics Symbol took on\n"
-	.string "a golden shine!$"
+	.string "택틱스심볼이\n"
+	.string "금색으로 빛났다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_LookForwardToNextEncounter_hns:
-	.string "You're strong, but above all,\n"
-	.string "you have a unique charm!\p"
-	.string "In you, I see a definite potential for\n"
-	.string "a superstar like me.\p"
-	.string "I will very much look forward to\n"
-	.string "our next encounter!$"
+	.string "강하고! 무엇보다도 귀여운 너!!\p"
+	.string "너에게서 나 같은\n"
+	.string "슈퍼스타가 될 수 있는\l"
+	.string "가능성을 느낄 수 있어!\l"
+	.string "다시 만날 때를 기대할게!!$"
 
 @ Unused
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ_hns2_hns:
@@ -1163,16 +1159,16 @@ BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp_hns2_hns:
 	.string "Congratulations!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTucker_hns:
-	.string "The final match!\p"
-	.string "{PLAYER} versus the DOME ACE, TUCKER!\p"
-	.string "Let the battle begin!$"
+	.string "결승전!\p"
+	.string "{PLAYER}님 VS\n"
+	.string "돔슈퍼스타 하인즈\p"
+	.string "지금부터 시작하겠습니다!$"
 
 BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTucker_hns:
-	.string "The REFEREES have reached\n"
-	.string "a decision!\p"
-	.string "The winner is…\n"
-	.string "Oh, my goodness!\l"
-	.string "The winner is our very own DOME ACE!\l"
-	.string "It's TUCKER!\p"
-	.string "Congratulations! And thank you!\n"
-	.string "Let's hear it for the DOME ACE, TUCKER!$"
+	.string "심판으로부터\n"
+	.string "판정 결과가 나왔습니다!\p"
+	.string "승자는\n"
+	.string "바로! 바로! 바로!\l"
+	.string "우리들의 슈퍼스타! 하인즈입니다!\p"
+	.string "축하합니다! 그리고 고맙습니다!!\n"
+	.string "우리들의 돔슈퍼스타 하인즈!!$"

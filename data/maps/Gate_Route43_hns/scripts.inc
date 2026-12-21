@@ -70,39 +70,40 @@ Gate_Route43_Rocket_EventScript_Rockets::
 	end
 
 Gate_Route43_Rocket_Text_TollFee:
-    .string "Hold it there, kiddo!\p"
-    .string "The toll is ¥500 to go\n"
-    .string "through.$"
+	.string "잠깐!\p"
+	.string "이곳의 통행료는\n"
+	.string "500원입니다.$"
 
 Gate_Route43_Rocket_Text_ThankYou:
-    .string "Thank you very much!$"
+	.string "헤헤헤 감사합니다!$"
 
 Gate_Route43_Rocket_Text_AllYouGot:
-    .string "Then pay what you have, please.$"
+	.string "그럼 있는 것만이라도 받겠어요.$"
 
 Gate_Route43_Rocket_Text_KickOut:
-	.string "Wow!\p"
-	.string "You're totally broke!\p"
-	.string "I almost feel sorry for you.\p"
-	.string "Okay, you can pass...\p"
-	.string "Just don't tell the other guard,\n"
-	.string "okay?$"
+	.string "우와!\n"
+	.string "정말 한 푼도 없구나!\p"
+	.string "불쌍하다는 생각마저 드는걸.\p"
+	.string "좋아 지나가도 돼…\p"
+	.string "대신 다른 경비에게는\n"
+	.string "말하지 마. 알겠지?$"
 
 Gate_Route43_Rocket_Text_MakingABundle:
-    .string "He-he-he. We're making a bundle.\p"
-    .string "Everyone wants to see what's going\n"
-    .string "on up at LAKE OF RAGE.$"
+	.string "헤헤헤 분노의 호수에\n"
+	.string "이상한 일이 일어나고부터는\l"
+	.string "지나는 녀석들이 늘어서 돈 좀 벌지!$"
 
 Route43Gate_Text_OfficerFoundTM:
-    .string "I got chased from my post by these\n"
-    .string "thugs in black.\p"
-    .string "They left this behind.\p"
-    .string "It makes me uncomfortable. Could\n"
-    .string "you take it away?$"
+	.string "갑자기 검은색투성이의 녀석들에게\n"
+	.string "쫓겨나서 큰일이었단다.\p"
+	.string "이런 것이 남겨져 있었는데\n"
+	.string "어쩐지 기분이 나쁘니까\l"
+	.string "네가 괜찮다면 가지고 가거라.$"
 
 Gate_Route43_Text_ReceivedTM30:
     .string "{PLAYER} received TM36.$"
 
 Gate_Route43_Text_OfficerAvoidGrass:
-    .string "Use this gate to avoid walking in\n"
-    .string "the grass.$"
+	.string "이 게이트는\n"
+	.string "풀숲을 피해서 지나가고 싶은\l"
+	.string "사람들을 위한 게이트란다.$"

@@ -437,86 +437,90 @@ BattleFrontier_BattleDomeLobby_EventScript_ExitRules_hns::
 	end
 
 BattleFrontier_BattleDomeLobby_Text_WelcomeSingleBattle_hns:
-	.string "Where the strategies of TRAINERS\n"
-	.string "are put to the test!\p"
-	.string "Welcome to the BATTLE DOME!\p"
-	.string "I am your guide to the SINGLE BATTLE\n"
-	.string "Tournament.$"
+	.string "트레이너의 전략을 시험하는 장소!\n"
+	.string "배틀돔에 어서 오십시오!\p"
+	.string "여기서는\n"
+	.string "싱글 배틀토너먼트의\l"
+	.string "안내를 하고 있습니다.$"
 
 BattleFrontier_BattleDomeLobby_Text_TakeSinglesChallenge_hns:
-	.string "Would you like to challenge\n"
-	.string "the SINGLE BATTLE Tournament?$"
+	.string "싱글 배틀토너먼트에\n"
+	.string "도전하겠습니까?$"
 
 BattleFrontier_BattleDomeLobby_Text_HopeToSeeYouAgain_hns:
-	.string "We hope to see you again.$"
+	.string "그럼 다음에 또 이용해 주세요\n"
+	.string "기다리고 있겠습니다!$"
 
 BattleFrontier_BattleDomeLobby_Text_ExplainSinglesChallenge_hns:
-	.string "The SINGLE BATTLE Tournament\n"
-	.string "is exactly as the name suggests--\l"
-	.string "a tournament of SINGLE BATTLES.\p"
-	.string "All participating TRAINERS must\n"
-	.string "enter three POKéMON each.\p"
-	.string "In each battle, one of the three\n"
-	.string "POKéMON must be held in reserve.\p"
-	.string "The other two POKéMON can battle\n"
-	.string "one at a time.\p"
-	.string "Choose the two battling POKéMON after\n"
-	.string "examining the opponent's trio.\p"
-	.string "You win the tournament by defeating\n"
-	.string "four TRAINERS.\p"
-	.string "Battle Points are awarded to\n"
-	.string "the tournament winner.\p"
-	.string "If you want to interrupt your\n"
-	.string "tournament, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "싱글 배틀토너먼트는\n"
+	.string "싱글배틀로 이루어지는\l"
+	.string "토너먼트 대회입니다.\p"
+	.string "참가하는 분께서는 출전시킬\n"
+	.string "포켓몬을 3마리 선택해 주십시오.\p"
+	.string "시합에서는 3마리의 지닌 포켓몬에서\n"
+	.string "1마리를 대기시키고\l"
+	.string "2마리로 대전을 진행합니다.\p"
+	.string "내보낼 포켓몬은 대전 상대의\n"
+	.string "포켓몬을 잘 보고 선택해 주세요.\p"
+	.string "토너먼트를 4회 연속으로 이기면\n"
+	.string "훌륭히 우승하게 됩니다.\p"
+	.string "배틀포인트를 받을 수 있으므로\n"
+	.string "열심히 해주세요!\p"
+	.string "또한 도중에 도전을\n"
+	.string "중단하고 싶을 경우에는\l"
+	.string "제대로 리포트를 작성하지 않으면\l"
+	.string "계속해서 도전을 할 수 없으므로\l"
+	.string "주의해 주세요!$"
 
 BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge_hns:
-	.string "Before I show you to the BATTLE DOME,\n"
-	.string "I must save the data. Is that okay?$"
+	.string "배틀돔로 안내하기 전에\n"
+	.string "리포트를 작성해도 괜찮겠습니까?$"
 
 BattleFrontier_BattleDomeLobby_Text_WhichLevelMode_hns:
-	.string "The tournament offers two levels\n"
-	.string "of challenge, Level 50 and Open Level.\l"
-	.string "Which is your choice?$"
+	.string "토너먼트에는\n"
+	.string "레벨 50과 오픈 레벨이 있습니다만\l"
+	.string "어느 쪽으로 도전하겠습니까?$"
 
 BattleFrontier_BattleDomeLobby_Text_SelectThreeMons_hns:
-	.string "Now select the three POKéMON that\n"
-	.string "you wish to enter, please.$"
+	.string "그럼 참가할 포켓몬을\n"
+	.string "3마리 선택해 주십시오.$"
 
 BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLvOpen_hns:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible POKéMON.\p"
-	.string "Also, the POKéMON must be holding\n"
-	.string "different kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "손님!\p"
+	.string "참가할 수 있는 포켓몬이\n"
+	.string "3마리는 필요합니다!\p"
+	.string "또한 지니게 할 도구도\n"
+	.string "모두 다른 도구로 해주십시오!\p"
+	.string "그리고 알{STR_VAR_1}$"
 
 BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsEnd_hns:
-	.string "Please come see me when you are ready.$"
+	.string "준비되면\n"
+	.string "다시 방문해 주십시오.$"
 
 BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLv50_hns:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible POKéMON.\p"
-	.string "You must have three different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "손님!\p"
+	.string "참가할 수 있는 포켓몬이\n"
+	.string "3마리는 필요합니다!\p"
+	.string "참가하려면 레벨100 이하의\n"
+	.string "종류가 다른 포켓몬을\l"
+	.string "3마리 준비해 주십시오.\p"
+	.string "또한 지니게 할 도구도\n"
+	.string "모두 다른 도구로 해주십시오!\p"
+	.string "그리고 알{STR_VAR_1}$"
 
 BattleFrontier_BattleDomeLobby_Text_ShowYouToBattleDome_hns:
-	.string "I will now show you to\n"
-	.string "the BATTLE DOME.$"
+	.string "그럼 배틀돔으로\n"
+	.string "안내하겠습니다!$"
 
 BattleFrontier_BattleDomeLobby_Text_DidntSaveBeforeQuitting_hns:
-	.string "Excuse me!\p"
-	.string "You didn't save before you quit your\n"
-	.string "challenge last time.\p"
-	.string "Because of that, your challenge so far\n"
-	.string "has been disqualified. Sorry!$"
+	.string "손님-!!\p"
+	.string "지난번에 종료하기 전에\n"
+	.string "리포트를 제대로 작성하지 않으셨네요!\p"
+	.string "도전은 무효가 됩니다!$"
 
 BattleFrontier_BattleDomeLobby_Text_CongratsForWinningTourney_hns:
-	.string "Congratulations for winning\n"
-	.string "your Battle Tournament!$"
+	.string "배틀토너먼트 우승\n"
+	.string "축하합니다!$"
 
 @ Unused
 BattleFrontier_BattleDomeLobby_Text_HereIsYourPrize_hns:
@@ -535,66 +539,67 @@ BattleFrontier_BattleDomeLobby_Text_BagFullMakeRoom_hns:
 	.string "see me.$"
 
 BattleFrontier_BattleDomeLobby_Text_ThankYouForPlaying_hns:
-	.string "Thank you for playing!$"
+	.string "수고하셨습니다!$"
 
 BattleFrontier_BattleDomeLobby_Text_RecordWillBeSaved_hns:
-	.string "Your record will be saved.\n"
-	.string "Please wait.$"
+	.string "안내하기 전에\n"
+	.string "리포트를 작성합니다!$"
 
 BattleFrontier_BattleDomeLobby_Text_WeveBeenWaitingForYou_hns:
-	.string "We've been waiting for you!$"
+	.string "기다리고 있었습니다!$"
 
 BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge_hns2_hns:
-	.string "Before I show you to the BATTLE DOME,\n"
-	.string "I must save the data. Is that okay?$"
+	.string "배틀돔로 안내하기 전에\n"
+	.string "리포트를 작성해도 괜찮겠습니까?$"
 
 BattleFrontier_BattleDomeLobby_Text_WelcomeDoubleBattle_hns:
-	.string "Where the strategies of TRAINERS\n"
-	.string "are put to the test!\p"
-	.string "Welcome to the BATTLE DOME!\p"
-	.string "I am your guide to the DOUBLE BATTLE\n"
-	.string "Tournament.$"
+	.string "트레이너의 전략을 시험하는 장소!\n"
+	.string "배틀돔에 어서 오십시오!\p"
+	.string "이쪽에서는\n"
+	.string "더블 배틀토너먼트의\l"
+	.string "안내를 하고 있습니다.$"
 
 BattleFrontier_BattleDomeLobby_Text_TakeDoublesChallenge_hns:
-	.string "Would you like to challenge\n"
-	.string "the DOUBLE BATTLE Tournament?$"
+	.string "더블 배틀토너먼트에\n"
+	.string "도전하겠습니까?$"
 
 BattleFrontier_BattleDomeLobby_Text_ExplainDoublesChallenge_hns:
-	.string "The DOUBLE BATTLE Tournament\n"
-	.string "is exactly as the name suggests--\l"
-	.string "a tournament of DOUBLE BATTLES.\p"
-	.string "All participating TRAINERS must\n"
-	.string "enter three POKéMON each.\p"
-	.string "In each battle, one of the three\n"
-	.string "POKéMON must be held in reserve.\p"
-	.string "The remaining two POKéMON must take\n"
-	.string "part in a DOUBLE BATTLE.\p"
-	.string "Choose the two battling POKéMON after\n"
-	.string "examining the opponent's trio.\p"
-	.string "You win the tournament by defeating\n"
-	.string "four TRAINERS.\p"
-	.string "Battle Points are awarded to\n"
-	.string "the tournament winner.\p"
-	.string "If you want to interrupt your\n"
-	.string "tournament, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "더블 배틀토너먼트는\n"
+	.string "더블배틀로 이루어지는\l"
+	.string "토너먼트 대회입니다.\p"
+	.string "참가하는 분께서는 출전시킬\n"
+	.string "포켓몬을 3마리 선택해 주십시오.\p"
+	.string "시합에서는 3마리의 지닌 포켓몬에서\n"
+	.string "1마리를 대기시키고\l"
+	.string "2마리로 더블배틀\l"
+	.string "대전을 진행합니다.\p"
+	.string "내보낼 포켓몬은 대전 상대의\n"
+	.string "포켓몬을 잘 보고 선택해 주세요.\p"
+	.string "토너먼트를 4회 연속으로 이기면\n"
+	.string "훌륭히 우승하게 됩니다.\p"
+	.string "배틀포인트를 받을 수 있으므로\n"
+	.string "열심히 해주세요!\p"
+	.string "또한 도중에 도전을\n"
+	.string "중단하고 싶을 경우에는\l"
+	.string "제대로 리포트를 작성하지 않으면\l"
+	.string "계속해서 도전을 할 수 없으므로\l"
+	.string "주의해 주세요!$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLv50_hns:
-	.string "They're the results of the last\n"
-	.string "Level 50 SINGLE BATTLE Tournament.$"
+	.string "지난번에 치뤄진 레벨 50\n"
+	.string "싱글 배틀토너먼트의 결과다!$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLv50_hns:
-	.string "They're the results of the last\n"
-	.string "Level 50 DOUBLE BATTLE Tournament.$"
+	.string "지난번에 치뤄진 레벨 50\n"
+	.string "더블 배틀토너먼트의 결과다!$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLvOpen_hns:
-	.string "They're the results of the last\n"
-	.string "Open Level SINGLE BATTLE Tournament.$"
+	.string "지난번에 치뤄진 오픈 레벨\n"
+	.string "싱글 배틀토너먼트의 결과다!$"
 
 BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLvOpen_hns:
-	.string "They're the results of the last\n"
-	.string "Open Level DOUBLE BATTLE Tournament.$"
+	.string "지난번에 치뤄진 오픈 레벨\n"
+	.string "더블 배틀토너먼트의 결과다!$"
 
 BattleFrontier_BattleDomeLobby_Text_LastWinnerWasTough_hns:
 	.string "Did you see it?\n"
@@ -605,8 +610,8 @@ BattleFrontier_BattleDomeLobby_Text_LastWinnerWasTough_hns:
 	.string "on the monitor beside the PC.$"
 
 BattleFrontier_OutsideWest_Text_LongDreamedAboutBattleFrontier_hns:
-	.string "The BATTLE FRONTIER…\n"
-	.string "I've long dreamed about a place like it.$"
+	.string "배틀프런티어...\n"
+	.string "내가 꿈꾸던 곳이야...$"
 
 @ Functionally unused
 BattleFrontier_OutsideWest_Text_BattleDomeSign2_hns:
@@ -619,68 +624,70 @@ BattleFrontier_OutsideWest_Text_QuestionMarkUnderConstruction_hns:
 	.string "Under Construction!$"
 
 BattleFrontier_BattleDomeLobby_Text_WinnersGainReputation_hns:
-	.string "When a TRAINER chains tournament\n"
-	.string "wins at the BATTLE DOME, he or she\l"
-	.string "gains a reputation as a star.\p"
-	.string "Tough TRAINERS are drawn by that\n"
-	.string "reputation to the BATTLE DOME.\p"
-	.string "A true superstar is a TRAINER who\n"
-	.string "can keep winning tournaments.$"
+	.string "배틀돔에서 연패를 계속하게 되면\n"
+	.string "그 소문을 듣고\l"
+	.string "강한 트레이너가 모여들게 돼.\p"
+	.string "연패를 계속해 나가야\n"
+	.string "진정한 슈퍼스타라고 할 수 있지!$"
 
 BattleFrontier_BattleDomeLobby_Text_TrashedInFirstRound_hns:
-	.string "I ran into one of the tournament\n"
-	.string "favorites in the very first round.\p"
-	.string "Of course I got trashed…$"
+	.string "1차전에서 갑자기\n"
+	.string "우승 후보하고 만나버려서\l"
+	.string "완전 엉망으로 졌어...$"
 
 BattleFrontier_BattleDomeLobby_Text_NeedToCheckOpponentCarefully_hns:
-	.string "I would've won if I'd kept this POKéMON\n"
-	.string "held in reserve.\p"
-	.string "You need to check your opponent's\n"
-	.string "POKéMON carefully before choosing\l"
-	.string "your battling POKéMON.$"
+	.string "이 포켓몬을 대기시켜 놓으면\n"
+	.string "이길 수 있으려나-\p"
+	.string "시합에 내보낼 포켓몬을 고를 때\n"
+	.string "상대의 포켓몬을 잘 보는 건\l"
+	.string "정말로 중요해!$"
 
 BattleFrontier_BattleDomeLobby_Text_CongratsDefeatedTucker_hns:
-	.string "Congratulations!\p"
-	.string "You defeated the DOME ACE and won\n"
-	.string "the Battle Tournament!$"
+	.string "축하합니다!\p"
+	.string "멋지게 돔슈퍼스타를 이겨서\n"
+	.string "배틀토너먼트의\l"
+	.string "우승자가 되셨습니다!$"
 
 BattleFrontier_BattleDomeLobby_Text_AwardTheseBattlePoints_hns:
-	.string "In recognition of your strategy--\n"
-	.string "a thing of beauty it was, too--\l"
-	.string "we award you these Battle Point(s)!$"
+	.string "정말 아름다웠던 그 전략을\n"
+	.string "인정하여\l"
+	.string "배틀포인트를 드리겠습니다!$"
 
 BattleFrontier_BattleDomeLobby_Text_RecordLastMatch_hns:
-	.string "Would you like to record your\n"
-	.string "last BATTLE DOME match on your\l"
-	.string "FRONTIER PASS?$"
+	.string "배틀돔에서\n"
+	.string "마지막으로 한 배틀을\l"
+	.string "프런티어패스에 기록하겠습니까?$"
 
 BattleFrontier_BattleDomeLobby_Text_RulesAreListed_hns:
-	.string "The Battle Tournament rules\n"
-	.string "are listed.$"
+	.string "배틀토너먼트의\n"
+	.string "규칙이 적혀 있다.$"
 
 BattleFrontier_BattleDomeLobby_Text_ReadWhichHeading_hns:
-	.string "Which heading do you want to read?$"
+	.string "어느 항목을\n"
+	.string "읽으시겠습니까?$"
 
 BattleFrontier_BattleDomeLobby_Text_ExplainMatchupRules_hns:
-	.string "The tournament matchups are drawn up\n"
-	.string "based on the toughness of POKéMON\l"
-	.string "held by TRAINERS.\p"
-	.string "The matchups avoid having tough\n"
-	.string "TRAINERS face each other right away.$"
+	.string "토너먼트의 조합은\n"
+	.string "트레이너가 데리고 있는\l"
+	.string "포켓몬의 힘을 보고 만들어집니다.\p"
+	.string "처음부터 강한 트레이너끼리는\n"
+	.string "만나지 않도록 되어있습니다.$"
 
 BattleFrontier_BattleDomeLobby_Text_ExplainTourneyTree_hns:
-	.string "The tournament chart, or as we call it,\n"
-	.string "the “Tree,” is available for viewing\l"
-	.string "in the Waiting Room from any guide.\p"
-	.string "The Tournament Tree will provide\n"
-	.string "several kinds of data.\p"
-	.string "The data on view includes the previous\n"
-	.string "tournament's results, the POKéMON held\l"
-	.string "by TRAINERS, and the battle styles of\l"
-	.string "TRAINERS.$"
+	.string "토너먼트표는\n"
+	.string "시합 전에 대기실에서\l"
+	.string "담당자가 보여줄 겁니다.\p"
+	.string "토너먼트표에는\n"
+	.string "“지난번의 시합 결과”\p"
+	.string "“트레이너가 지니고 있는\n"
+	.string "  포켓몬의 정보”\p"
+	.string "“트레이너의 배틀 방식”\p"
+	.string "...등의 정보가 적혀 있으므로\n"
+	.string "제대로 보도록 합시다.$"
 
 BattleFrontier_BattleDomeLobby_Text_ExplainDoubleKORules_hns:
-	.string "If battling POKéMON faint at the same\n"
-	.string "time--a double KO--in a tournament\l"
-	.string "match, the REFEREES will review\l"
-	.string "the match and declare the winner.$"
+	.string "토너먼트의 시합에서\n"
+	.string "같은 턴에 동시에 쓰러진\l"
+	.string "더블녹아웃이 되었을 때는\l"
+	.string "시합을 보고 있던 심판단에 의한\l"
+	.string "판정으로 승자가 결정됩니다.$"

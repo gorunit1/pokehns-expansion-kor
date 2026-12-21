@@ -18,11 +18,11 @@ GoldenrodCity_House3_EventScript_Twin::
 	end
 
 GoldenrodHappinessRater_Text_PokefanM:
-    .string "I keep losing in battles, and my\n"
-    .string "POKéMON end up fainting…\p"
-    .string "Maybe that's why my POKéMON don't\n"
-    .string "like me much…$"
+	.string "매번 포켓몬 승부에서 져서\n"
+	.string "기절시키기만 하고...\p"
+	.string "그게 이유일까\n"
+	.string "포켓몬이 잘 따라주질 않아$"
 
 GoldenrodHappinessRater_Text_Twin:
-    .string "When I use an item on my POKéMON,\n"
-    .string "it acts really glad!$"
+	.string "포켓몬에게 도구를 사용하면\n"
+	.string "굉장히 기뻐한단다!$"

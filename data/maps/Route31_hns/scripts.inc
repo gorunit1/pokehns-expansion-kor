@@ -116,62 +116,61 @@ Route31_EventScript_ItemAntidote::
 	end
 
 Route31_Text_CooltrainerM:
-	.string "DARK CAVE…\p"
-	.string "If POKéMON could light it up,\n"
-	.string "I'd explore it.$"
+	.string "어둠의 동굴...\n"
+	.string "포켓몬이 주변을\l"
+	.string "밝게 해주는 기술을 사용할 수 있다면\l"
+	.string "안을 조사할 수 있을 텐데.$"
 
 Route31_Text_BugCatcherWade1_Seen:
-	.string "I caught a bunch of POKéMON.\n"
-	.string "Let me battle with you!$"
+	.string "잔뜩 포켓몬을 잡았어\n"
+	.string "잠깐 승부해줘!$"
 
 Route31_Text_BugCatcherWade1_Beaten:
-	.string "Awwwww…$"
+	.string "뭐야-$"
 
 Route31_Text_BugCatcherWade1_After:
-	.string "You can catch POKéMON even if\n"
-	.string "you have six with you.\p"
-	.string "If you catch one, it'll go to\n"
-	.string "your BOX automatically.$"
+	.string "6마리 지니고 있을 때\n"
+	.string "포켓몬을 잡으면\l"
+	.string "PC 통신을 이용해서 자동으로\l"
+	.string "박스에 보내진다!$"
 
 Route31_Text_SleepyMan:
-	.string "… Hnuurg… Huh?\p"
-	.string "I walked too far today looking\n"
-	.string "for POKéMON.\p"
-	.string "My feet hurt and I'm sleepy…\p"
-	.string "If I were a wild POKéMON, I'd\n"
-	.string "be easy to catch…\p"
-	.string "…Zzzz…$"
+	.string "으-음 음냐음냐...\p"
+	.string "포켓몬을 찾아서 너무 돌아다녔다.\n"
+	.string "다리는 아프지 잠도 오지...\p"
+	.string "내가 야생 포켓몬이라면\n"
+	.string "잡기 쉬운 상태군...\l"
+	.string "쿠우... 새근새근...$"
 
 Route31_Text_SleepyManGotMail:
-	.string "…Zzzz… Huh?\p"
-	.string "What's that? You have MAIL\n"
-	.string "for me?$"
+	.string "...쿠우... 응?\p"
+	.string "뭐라고?\n"
+	.string "나한테 온 메일이 있다고?$"
 
 Route31_Text_SleepyManFail:
-	.string "…Zzzz…$"
+	.string "...쿠우...$"
 
 Route31_Text_HandOverMailMon:
-	.string "{PLAYER} handed over the\n"
-	.string "POKéMON holding the MAIL.$"
+	.string "{PLAYER}{K_EUNNEUN} 메일을 지닌\n"
+	.string "포켓몬을 건네주었다!$"
 
 Route31_Text_ReadingMail:
-	.string "Let's see…\p"
-	.string "Thanks for bringing this to\n"
-	.string "me.\p"
-	.string "My friend's a good guy, and\n"
-	.string "you're swell too!\p"
-	.string "I'd like to do something good\n"
-	.string "in return too!\p"
-	.string "I know! I want you to have\n"
-	.string "this!$"
+	.string "어디 보자...\p"
+	.string "이걸 가져다줘서 고맙군.\p"
+	.string "내 친구도 좋은 녀석이지만\n"
+	.string "너도 정말 친절하구나!\p"
+	.string "답례를 해야겠군.\p"
+	.string "그래!\n"
+	.string "이것을 받아라!$"
 
 Route31_Text_DescribeRest:
-	.string "...Zzz...\p"
-	.string "...Umm... Rest!\p"
-	.string "The phrase 'recover fast' became\n"
-	.string "shortened to 'Rest,' you see?\p"
-	.string "This is a move to sleep and recover\n"
-	.string "some HP.$"
+	.string "기술머신44의 내용물은\n"
+	.string "쿠우...\l"
+	.string "...... ...... ......\p"
+	.string "...헛! “잠자기”다!\p"
+	.string "Good Sleep 즉 편안히\n"
+	.string "잠들어서 체력을\l"
+	.string "회복하는 기술이야!$"
 
 Route31_Text_WrongMail:
 	.string "This MAIL isn't for me.$"
@@ -191,54 +190,50 @@ Route31_Text_CantTakeLastMon:
 	.string "battle?$"
 
 Route31_Text_Youngster:
-	.string "I found a good POKéMON in DARK\n"
-	.string "CAVE.\p"
-	.string "I'm going to raise it to take\n"
-	.string "on FALKNER.\p"
-	.string "He's the leader of VIOLET\n"
-	.string "CITY's GYM.$"
+	.string "어둠의 동굴에서\n"
+	.string "좋은 포켓몬 잡았다!\p"
+	.string "이 녀석을 단련시켜서\n"
+	.string "도라지시티의 체육관 관장\l"
+	.string "비상과 승부를 하겠어!$"
 
 Route31_Text_Sign:
-	.string "ROUTE 31\p"
-	.string "VIOLET CITY - CHERRYGROVE CITY$"
+	.string "여기는 31번도로\p"
+	.string "도라지시티 - 무궁시티$"
 
 Route31_Text_WadeRegister:
-	.string "You're awesome! I like you!\p"
-	.string "I look for POKéMON here every\n"
-	.string "day.\p"
-	.string "When I'm in the grass, I find\n"
-	.string "all kinds of BERRIES.\p"
-	.string "If you'd like, I'll share\n"
-	.string "some.$"
+	.string "근데 강하구나 너!\n"
+	.string "음 마음에 들었다!\p"
+	.string "나는 여기서 매일\n"
+	.string "포켓몬을 찾고 있는데\p"
+	.string "가끔 풀숲 안에서\n"
+	.string "나무열매를 줍는다...\p"
+	.string "괜찮다면 너에게도\n"
+	.string "나눠줄게.$"
 
 Route31_Text_WadeRematchIntro:
-	.string "I was waiting for you.\n"
-	.string "Let's battle!$"
+	.string "기다렸어!\n"
+	.string "그럼 승부를 겨루자!$"
 
 Route31_Text_WadeRematchDefeat:
-	.string "Awwwww…$"
+	.string "뭐야-$"
 
 Route31_Text_WadePostRematch:
-	.string "You'll hear from me as soon\n"
-	.string "as I find anything that you\l"
-	.string "might like.$"
+	.string "뭔가 발견하면 전화할게.\n"
+	.string "무엇이 발견될지는 기대해!$"
 
 Route31_Text_WadeHasItem:
-	.string "Hey! I've been looking for\n"
-	.string "you!\p"
-	.string "I found something while I\n"
-	.string "was in the grass.\p"
-	.string "Here, you can have it!$"
+	.string "야! 너를 찾고 있었어!\p"
+	.string "풀숲에서\n"
+	.string "뭔가 발견했거든.\p"
+	.string "자 너한테 줄게!$"
 
 Route31_Text_WadeGaveItem:
-	.string "I'll let you know if I find\n"
-	.string "anything else!$"
+	.string "또 뭔가 발견하면\n"
+	.string "알려줄게!$"
 
 Route31_Text_WadeNoRoom:
-	.string "Hmm, looks like your BAG\n"
-	.string "is full.\p"
-	.string "Come back when you have\n"
-	.string "room!$"
+	.string "음 가방이 가득하구나.\p"
+	.string "짐을 정리하고 다시 와!$"
 
 Route31_Text_DarkCaveSign:
-	.string "DARK CAVE$"
+	.string "여기는 어둠의 동굴$"

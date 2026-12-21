@@ -58,28 +58,29 @@ PewterCity_EventScript_Cooltrainer::
 	end
 
 PewterCity_Text_CooltrainerF:
-	.string "Have you visited PEWTER GYM?\p"
-	.string "The LEADER uses ROCK-type POKéMON.$"
+	.string "회색시티의 체육관에는 가 봤니?\p"
+	.string "바위타입의 포켓몬을 쓰는\n"
+	.string "체육관 관장이 있단다!$"
 
 PewterCity_Text_BugCatcher:
-	.string "At night, CLEFAIRY come out to play at\n"
-	.string "MT.MOON.\p"
-	.string "But not every night.$"
+	.string "밤이 되면 달맞이산에\n"
+	.string "삐삐가 찾아오는 듯해.\p"
+	.string "매일은 아닌 것 같아도$"
 
 PewterCity_Text_Gramps:
-	.string "Ah, you came all the way out here from\n"
-	.string "JOHTO?\p"
-	.string "That brings back memories. When I was\n"
-	.string "young, I went to JOHTO to train.\p"
-	.string "You remind me so much of what I was like\n"
-	.string "as a young man.\p"
-	.string "Here. I want you to have this item I\n"
-	.string "found in JOHTO.$"
+	.string "오우!\n"
+	.string "성도에서 먼 길을 왔는가!\p"
+	.string "음 그립구먼.\n"
+	.string "나도 젊었을 때 성도에서\l"
+	.string "트레이너 수행을 했었지.\p"
+	.string "자네한테는 친근감이 드는구먼.\n"
+	.string "성도에서 발견한 이 날개\l"
+	.string "자네에게 주지!$"
 
 PewterCity_Text_Gramps_GotSilverWing:
-	.string "Going to new, unknown places and seeing\n"
-	.string "new people…\p"
-	.string "Those are the joys of travel.$"
+	.string "여러 곳에 가서\n"
+	.string "많은 발견을 한다\l"
+	.string "그것이 여행의 묘미란다.$"
 
 PewterCity_EventScript_CitySign::
 	msgbox PewterCity_Text_Sign, MSGBOX_NPC
@@ -102,23 +103,22 @@ PewterCity_EventScript_WelcomeSign::
 	end
 
 PewterCity_Text_Sign:
-	.string "PEWTER CITY\n"
-	.string "A Stone Gray City$"
+	.string "이곳은 회색시티\n"
+	.string "회색은 재와 돌의 색깔$"
 
 PewterCity_Text_GymSign:
-	.string "PEWTER CITY POKéMON GYM\n"
-	.string "LEADER: BROCK\p"
-	.string "The Rock Solid POKéMON Trainer$"
+	.string "회색시티 포켓몬체육관\n"
+	.string "관장 웅\l"
+	.string "강하고 딱딱한 바위의 남자$"
 
 PewterCity_Text_MuseumSign:
-	.string "There's a notice here…\p"
-	.string "PEWTER MUSEUM OF SCIENCE is closed for\n"
-	.string "renovations…$"
+	.string "여기에 안내문이 있다...\p"
+	.string "회색시티 과학 박물관$"
 
 PewterCity_Text_MtMoonGiftShopSign:
-	.string "There's a notice here…\p"
-	.string "MT.MOON GIFT SHOP NOW OPEN!$"
+	.string "알림이 붙어 있다…\p"
+	.string "달맞이산 기념품가게 영업 개시!$"
 
 PewterCity_Text_WelcomeSign:
-	.string "WELCOME TO PEWTER CITY!$"
+	.string "회색시티에 잘 오셨습니다!$"
 

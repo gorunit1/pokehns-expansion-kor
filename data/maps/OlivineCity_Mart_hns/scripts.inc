@@ -18,14 +18,14 @@ OlivineCity_EventScript_Lass::
 	end
 
 OlivineCity_Text_MartCooltrainerF:
-	.string "Do your POKéMON already know\n"
-	.string "the move for carrying people\l"
-	.string "across water?$"
+	.string "너의 포켓몬\n"
+	.string "사람을 태우고 바다를 건너는 기술은\l"
+	.string "이미 배운 상태이려나?$"
 
 OlivineCity_Text_MartLass:
-	.string "My BUTTERFREE came from my\n"
-	.string "boyfriend overseas.\p"
-	.string "It carried some MAIL from him.\p"
-	.string "Want to know what it says?\p"
-	.string "Let's see... Nope! It's a\n"
-	.string "secret!$"
+	.string "외국에 있는\n"
+	.string "그이한테 받은 버터플\l"
+	.string "메일을 지니고 있었어!\p"
+	.string "뭐라고 적혀 있는지 알고 싶니?\n"
+	.string "음 그러니까...\p"
+	.string "당연히 비 밀!$"

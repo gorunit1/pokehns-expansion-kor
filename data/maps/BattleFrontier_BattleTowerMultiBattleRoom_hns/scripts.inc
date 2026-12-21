@@ -438,28 +438,28 @@ BattleFrontier_BattleTowerMultiBattleRoom_Movement_WalkInPlaceLeft_hns:
 	step_end
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor2ndOpponentSet_hns:
-	.string "The 2nd set of opponents is next.\n"
-	.string "Are you ready?$"
+	.string "다음은 2번째 상대 팀입니다.\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor3rdOpponentSet_hns:
-	.string "The 3rd set of opponents is next.\n"
-	.string "Are you ready?$"
+	.string "다음은 3번째 상대 팀입니다.\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor4thOpponentSet_hns:
-	.string "The 4th set of opponents is next.\n"
-	.string "Are you ready?$"
+	.string "다음은 4번째 상대 팀입니다.\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor5thOpponentSet_hns:
-	.string "The 5th set of opponents is next.\n"
-	.string "Are you ready?$"
+	.string "다음은 5번째 상대 팀입니다.\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor6thOpponentSet_hns:
-	.string "The 6th set of opponents is next.\n"
-	.string "Are you ready?$"
+	.string "다음은 6번째 상대 팀입니다.\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor7thOpponentSet_hns:
-	.string "The 7th set of opponents is next.\n"
-	.string "Are you ready?$"
+	.string "다음은 7번째 상대 팀입니다.\n"
+	.string "준비되셨습니까?$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_2ndOpponentSetNext_hns:
@@ -492,7 +492,7 @@ BattleFrontier_BattleTowerMultiBattleRoom_Text_7thOpponentSetNext_hns:
 	.string "Do your best!$"
 
 gText_LinkStandby3_hns::
-	.string "Link standby…$"
+	.string "통신 대기 중...$"
 
 gText_YourPartnerHasRetired_hns::
 	.string "Your partner has retired.\p"

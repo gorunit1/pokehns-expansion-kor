@@ -1,8 +1,9 @@
 
 #if IS_HNS
 FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent:
-	.string "I welcome you to the BATTLE TENT!\p"
-	.string "I am your guide to the Set KO Tourney!$"
+	.string "배틀텐트에 어서 오십시오!\p"
+	.string "여기서는 연승팀배틀의\n"
+	.string "안내를 하고 있습니다!$"
 #else
 FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent:
 	.string "I welcome you to the BATTLE TENT\n"
@@ -11,41 +12,44 @@ FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent:
 #endif
 
 FallarborTown_BattleTentLobby_Text_TakeChallenge:
-	.string "Now, do you wish to take the challenge\n"
-	.string "of a Set KO Tourney?$"
+	.string "연승팀배틀에\n"
+	.string "도전하겠습니까?$"
 
 FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge:
-	.string "We await your challenge on\n"
-	.string "another occasion!$"
+	.string "다음에 또 도전해 주세요.\n"
+	.string "기다리고 있겠습니다!$"
 
 FallarborTown_BattleTentLobby_Text_ExplainFallarborTent:
 #if IS_HNS
-	.string "In the ARENA BATTLE TENT,\n"
+	.string "아레나 배틀텐트에서는\n"
 #else
 	.string "In the FALLARBOR BATTLE TENT,\n"
 #endif
-	.string "we undertake the Set KO Tourney.\p"
-	.string "All participants enter with a team of\n"
-	.string "three POKéMON.\p"
-	.string "The three POKéMON must be lined up\n"
-	.string "in the order that they are to appear in.\p"
-	.string "During battle, the POKéMON will appear\n"
-	.string "one at a time in the preset order.\p"
-	.string "Once a POKéMON enters battle, it must\n"
-	.string "remain out until the match is decided.\p"
-	.string "If a match remains undecided in\n"
-	.string "three turns, it goes to judging.\p"
-	.string "If you wish to interrupt your challenge,\n"
-	.string "please save the game.\p"
-	.string "If you don't save, you will not be able\n"
-	.string "to continue with your challenge.\p"
-	.string "If you pull off the feat of beating\n"
-	.string "three TRAINERS in succession,\l"
-	.string "we will present you with a fine prize.$"
+	.string "연승팀배틀에\l"
+	.string "참가하실 수 있습니다!\p"
+	.string "참가하는 분께서는\n"
+	.string "3마리의 포켓몬과 배틀에 내보낼\l"
+	.string "순서를 정해 주십시오!\p"
+	.string "배틀하는 동안은\n"
+	.string "이 순서대로\l"
+	.string "포켓몬을 내보내게 됩니다!\p"
+	.string "배틀에 한 번 내보낸 포켓몬은\n"
+	.string "결착이 날 때까지\l"
+	.string "교체할 수 없습니다!\p"
+	.string "게다가 3턴 이내에\n"
+	.string "배틀의 결착이 나지 않는다면\l"
+	.string "판정이 나게 됩니다!\p"
+	.string "또한 도중에 도전을\n"
+	.string "중단하고 싶을 경우에는\l"
+	.string "리포트를 작성하지 않으면\l"
+	.string "계속해서 도전을 할 수 없으므로\l"
+	.string "주의해 주십시오!\p"
+	.string "멋지게 3명을 돌파하시면\n"
+	.string "근사한 상품을 선물합니다!$"
 
 FallarborTown_BattleTentLobby_Text_SaveBeforeChallenge:
-	.string "Before showing you to the BATTLE\n"
-	.string "TENT, I must save. Is that okay?$"
+	.string "배틀텐트에 입장하기 전에\n"
+	.string "리포트를 작성합니다만 괜찮겠습니까?$"
 
 @ Unused
 FallarborTown_BattleTentLobby_Text_WhichLevelMode:
@@ -54,85 +58,87 @@ FallarborTown_BattleTentLobby_Text_WhichLevelMode:
 	.string "Which is your choice?$"
 
 FallarborTown_BattleTentLobby_Text_SelectThreeMons:
-	.string "Very well, now select your\n"
-	.string "three POKéMON, please.$"
+	.string "그럼 참가할 포켓몬을\n"
+	.string "3마리 선택해 주십시오.$"
 
 FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
-	.string "My dear challenger!\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for entry.\p"
-	.string "They also must not hold the same\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1} ineligible.\p"
-	.string "When you have made your preparations,\n"
-	.string "please do return.$"
+	.string "손님!!\p"
+	.string "참가할 수 있는 포켓몬이\n"
+	.string "3마리는 필요합니다!\p"
+	.string "또한 지니게 할 도구도\n"
+	.string "모두 다른 도구로 해주십시오!\p"
+	.string "알{STR_VAR_1}\p"
+	.string "준비되면\n"
+	.string "다시 방문해 주십시오!$"
 
 FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "My dear challenger!\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for entry.\p"
-	.string "To qualify, you must bring three\n"
-	.string "different kinds of POKéMON.\p"
-	.string "They also must not hold the same\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1} ineligible.\p"
-	.string "When you have made your preparations,\n"
-	.string "please do return.$"
+	.string "손님!!\p"
+	.string "참가할 수 있는 포켓몬이\n"
+	.string "3마리는 필요합니다!\p"
+	.string "참가하려면\n"
+	.string "종류가 다른 포켓몬을\l"
+	.string "3마리 준비해 주십시오!\p"
+	.string "또한 지니게 할 도구도\n"
+	.string "모두 다른 도구로 해주십시오!\p"
+	.string "알{STR_VAR_1}\p"
+	.string "준비되면\n"
+	.string "다시 방문해 주십시오!$"
 
 FallarborTown_BattleTentLobby_Text_GuideYouToBattleTent:
-	.string "I shall now guide you to\n"
-	.string "the BATTLE TENT.$"
+	.string "그럼 배틀텐트로\n"
+	.string "안내하겠습니다!$"
 
 FallarborTown_BattleTentLobby_Text_DidntSaveBeforeQuitting:
-	.string "My dear challenger!\p"
-	.string "You did not save the game before\n"
-	.string "shutting down, did you?\p"
-	.string "It is unfortunate, but that has\n"
-	.string "resulted in your disqualification\l"
-	.string "from your challenge.\p"
-	.string "You may, of course, start with a fresh\n"
-	.string "challenge.$"
+	.string "손님!\p"
+	.string "지난번 종료하기 전에\n"
+	.string "리포트를 제대로 작성하지 않으셨죠?\p"
+	.string "유감이지만 이런 경우에는\n"
+	.string "도전이 무효가 됩니다!\p"
+	.string "다시 처음부터\n"
+	.string "도전해 주십시오!!$"
 
 FallarborTown_BattleTentLobby_Text_BeatThreeTrainers:
-	.string "How splendid! You have beaten\n"
-	.string "three TRAINERS in succession!$"
+	.string "3명 돌파를 달성하셨군요\n"
+	.string "정말로 멋졌습니다!$"
 
 FallarborTown_BattleTentLobby_Text_WaitWhileSaveGame:
-	.string "Please wait while I save the game.$"
+	.string "성적을 리포트에 작성하므로\n"
+	.string "기다려 주십시오!$"
 
 FallarborTown_BattleTentLobby_Text_PresentYouWithPrize:
-	.string "In commemoration of your 3-win streak,\n"
-	.string "we present you with this prize.$"
+	.string "3명을 돌파하기를 달성하였으므로\n"
+	.string "이 상품을 드리겠습니다!$"
 
 FallarborTown_BattleTentLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
-	.string "{STR_VAR_1}.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "{STR_VAR_1}{K_EULREUL} 받았다!$"
 
 FallarborTown_BattleTentLobby_Text_BagFullReturnForPrize:
-	.string "Oh?\n"
-	.string "Your BAG seems to be full.\p"
-	.string "I urge you to clear space and\n"
-	.string "return for your prize.$"
+	.string "...오옷!\n"
+	.string "도구가 가득하시군요!\p"
+	.string "도구를 정리하고 나서\n"
+	.string "다시 와주십시오!$"
 
 FallarborTown_BattleTentLobby_Text_ThankYouWaitWhileSaving:
-	.string "Thank you so much for participating!\p"
-	.string "Please wait while I save the game.$"
+	.string "수고하셨습니다!\p"
+	.string "성적을 리포트에 작성하므로\n"
+	.string "기다려 주십시오$"
 
 FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge2:
-	.string "We await your challenge on\n"
-	.string "another occasion!$"
+	.string "다음에 도전해 주세요\n"
+	.string "기다리고 있겠습니다!$"
 
 FallarborTown_BattleTentLobby_Text_LookingForwardToArrival:
-	.string "We have been looking forward to\n"
-	.string "your arrival.\p"
-	.string "Before I show you to the BATTLE TENT,\n"
-	.string "I must save the game. Please wait.$"
+	.string "기다리고 있었습니다!\p"
+	.string "배틀텐트에 안내하기 전에\n"
+	.string "리포트를 작성하겠습니다.\p"
+	.string "잠시 기다려 주십시오.$"
 
 #if IS_HNS
 VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent:
-	.string "I welcome you to the BATTLE TENT!\p"
-	.string "Here, the TRAINER's trust toward\n"
-	.string "POKéMON is tested.$"
+	.string "배틀텐트에 어서 오게.\p"
+	.string "여기서는 트레이너의\n"
+	.string "신뢰하는 마음을 시험하고 있지.$"
 #else
 VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent:
 	.string "I welcome you to the BATTLE TENT\n"
@@ -142,39 +148,41 @@ VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent:
 #endif
 VerdanturfTown_BattleTentLobby_Text_TakeChallenge:
 #if IS_HNS
-	.string "Do you wish to take the PALACE\n"
+	.string "팰리스 배틀텐트에\n"
 #else
 	.string "Do you wish to take the VERDANTURF\n"
 #endif
-	.string "BATTLE TENT challenge?$"
+	.string "도전할 텐가?$"
 
 VerdanturfTown_BattleTentLobby_Text_ExplainVerdanturfTent:
 #if IS_HNS
-	.string "In the PALACE BATTLE TENT,\n"
+	.string "팰리스 배틀텐트에서의\n"
 #else
 	.string "In the VERDANTURF BATTLE TENT,\n"
 #endif
-	.string "there is one crucial rule that must\l"
-	.string "be obeyed.\p"
-	.string "TRAINERS are permitted only to switch\n"
-	.string "their POKéMON in and out.\p"
-	.string "TRAINERS are otherwise forbidden to\n"
-	.string "command their POKéMON.\p"
-	.string "The POKéMON are to behave according\n"
-	.string "to their nature and battle on their own.\p"
-	.string "You must put your trust in your\n"
-	.string "POKéMON and watch over them.\p"
-	.string "If you achieve the honor of beating\n"
-	.string "three TRAINERS in succession,\l"
-	.string "we will present you with a prize.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "배틀은 반드시 지켜야만 하는\l"
+	.string "하나의 규칙이 있지.\p"
+	.string "여기서는 포켓몬에게\n"
+	.string "교체만 명령할 수 있고\p"
+	.string "그 외의 명령은\n"
+	.string "일체 금지되어 있다네!\p"
+	.string "포켓몬이 성격대로\n"
+	.string "생각하고 행동해야 하지!\p"
+	.string "자네는 자신의\n"
+	.string "포켓몬들을 믿고\l"
+	.string "배틀을 지켜보면 된다네.\p"
+	.string "훌륭히 3명의 트레이너를\n"
+	.string "돌파하게 된다면\l"
+	.string "상품을 주도록 하지.\p"
+	.string "또한 도중에 도전을\n"
+	.string "중단하고 싶을 경우에는\l"
+	.string "제대로 리포트를 작성하지 않으면\l"
+	.string "계속해서 도전할 수 없게 되니\l"
+	.string "주의를 부탁하네...$"
 
 VerdanturfTown_BattleTentLobby_Text_ReturnFortified:
-	.string "When you have fortified your heart\n"
-	.string "and POKéMON, you must return.$"
+	.string "자신의 마음과 포켓몬을 단련하고 나서\n"
+	.string "다시 오도록 하게나...$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_WhichLevelMode:
@@ -183,66 +191,65 @@ VerdanturfTown_BattleTentLobby_Text_WhichLevelMode:
 	.string "Which is your choice of a challenge?$"
 
 VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
-	.string "Sigh…\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for the challenge.\p"
-	.string "To enter, you must provide three\n"
-	.string "different kinds of POKéMON.\p"
-	.string "They also must not be holding\n"
-	.string "the same kinds of items.\p"
-	.string "EGGS{STR_VAR_1} ineligible.\p"
-	.string "Come back when you have made\n"
-	.string "your preparations.$"
+	.string "자네...\p"
+	.string "도전할 수 있는 포켓몬이\n"
+	.string "3마리는 필요하다네!\p"
+	.string "도전하려면\n"
+	.string "종류가 다른 포켓몬을\l"
+	.string "3마리 준비해 주게.\p"
+	.string "또한 지니게 할 도구도\n"
+	.string "모두 다른 도구여야 하네.\p"
+	.string "알{STR_VAR_1}\p"
+	.string "준비되면 다시 와 주게나.$"
 
 VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Sigh…\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for the challenge.\p"
-	.string "To enter, you must provide three\n"
-	.string "different kinds of POKéMON.\p"
-	.string "They also must not be holding\n"
-	.string "the same kinds of items.\p"
-	.string "EGGS{STR_VAR_1} ineligible.\p"
-	.string "Come back when you have made\n"
-	.string "your preparations.$"
+	.string "자네...\p"
+	.string "도전할 수 있는 포켓몬이\n"
+	.string "3마리는 필요하다네!\p"
+	.string "도전하려면\n"
+	.string "종류가 다른 포켓몬을\l"
+	.string "3마리 준비해 주게.\p"
+	.string "또한 지니게 할 도구도\n"
+	.string "모두 다른 도구여야 하네.\p"
+	.string "알{STR_VAR_1}\p"
+	.string "준비되면 다시 와 주게나.$"
 
 VerdanturfTown_BattleTentLobby_Text_SelectThreeMons:
-	.string "Good. Now, you must select your\n"
-	.string "three POKéMON.$"
+	.string "그럼 도전할 포켓몬을\n"
+	.string "3마리 고르게나.$"
 
 VerdanturfTown_BattleTentLobby_Text_SaveBeforeChallenge:
-	.string "I must save before I show you to\n"
-	.string "the BATTLE TENT. Is that okay?$"
+	.string "배틀텐트로 가기 전에\n"
+	.string "리포트를 작성할 건데 괜찮겠는가?$"
 
 VerdanturfTown_BattleTentLobby_Text_NowFollowMe:
-	.string "Good.\n"
-	.string "Now, follow me.$"
+	.string "그럼\n"
+	.string "나를 따라오게...$"
 
 VerdanturfTown_BattleTentLobby_Text_ResultsWillBeRecorded:
-	.string "I feel privileged for having seen\n"
-	.string "your POKéMON's exploits.\p"
-	.string "The results will be recorded.\n"
-	.string "I must ask you to briefly wait.$"
+	.string "좋은 구경을 했구먼\p"
+	.string "그럼 성적을 리포트에 작성하겠네...\n"
+	.string "잠시 기다려 주게...$"
 
 VerdanturfTown_BattleTentLobby_Text_AchievedThreeWinStreak:
-	.string "To achieve a 3-win streak…\p"
-	.string "The bonds that bind your heart with\n"
-	.string "your POKéMON seem firm and true.$"
+	.string "3연승 달성이라니...\p"
+	.string "자네와 포켓몬의 마음속 유대감은\n"
+	.string "진짜로구먼...$"
 
 VerdanturfTown_BattleTentLobby_Text_FeatWillBeRecorded:
-	.string "Your feat will be recorded.\n"
-	.string "I must ask you to briefly wait.$"
+	.string "성적을 리포트에 작성할 테니\n"
+	.string "잠시 기다려 주게...$"
 
 VerdanturfTown_BattleTentLobby_Text_PresentYouWithPrize:
-	.string "For the feat of your 3-win streak,\n"
-	.string "we present you with this prize.$"
+	.string "3연승을 거둔 기념으로\n"
+	.string "이 상을 주겠네.$"
 
 
 #if IS_HNS
 SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent:
-	.string "Welcome to the BATTLE TENT!\p"
-	.string "I am your guide to the Battle Swap\n"
-	.string "Tournament.$"
+	.string "배틀텐트에 어서 오세요!\p"
+	.string "배틀트레이드의\n"
+	.string "안내를 하고 있습니다!$"
 #else
 SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent:
 	.string "Welcome to the BATTLE TENT\n"
@@ -253,33 +260,37 @@ SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent:
 
 
 SlateportCity_BattleTentLobby_Text_TakeChallenge:
-	.string "Would you like to take the Battle\n"
-	.string "Swap challenge?$"
+	.string "배틀트레이드에\n"
+	.string "도전하겠습니까?$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSlateportTent:
 #if IS_HNS
-	.string "Here at the FACTORY BATTLE TENT,\n"
+	.string "팩토리 배틀텐트에서는\n"
 #else
 	.string "Here at the SLATEPORT BATTLE TENT,\n"
 #endif
-	.string "we hold Battle Swap events\l"
-	.string "using rental POKéMON.\p"
-	.string "First, you will be loaned three\n"
-	.string "POKéMON specifically for this event.\p"
-	.string "Using the supplied rental POKéMON,\n"
-	.string "you must conduct a SINGLE BATTLE.\p"
-	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental POKéMON.\p"
-	.string "Repeat this cycle of battling and\n"
-	.string "trading--if you win three times in\l"
-	.string "a row, you will earn a fine prize.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "대여 포켓몬을 빌려서\l"
+	.string "배틀트레이드라는 이벤트를\l"
+	.string "열고 있습니다!\p"
+	.string "우선 배틀트레이드 전용의\n"
+	.string "포켓몬 3마리를 빌려드립니다!\p"
+	.string "다음은 그 포켓몬을\n"
+	.string "써서 싱글배틀을\l"
+	.string "치르시면 됩니다!\p"
+	.string "훌륭히 배틀에서 승리하면\n"
+	.string "싸웠던 트레이너와 포켓몬을\l"
+	.string "트레이드할 수 있습니다!\p"
+	.string "트레이드와 배틀을 반복해서\n"
+	.string "멋지게 3연승을 하시면\l"
+	.string "근사한 상품을 드립니다!\p"
+	.string "또한 도중에 도전을\n"
+	.string "중단하고 싶을 경우에는\l"
+	.string "제대로 리포트를 작성하지 않으면\l"
+	.string "계속해서 도전할 수 없습니다!\p"
+	.string "아무쪼록 주의를 부탁드립니다!$"
 
 SlateportCity_BattleTentLobby_Text_LookForwardToNextVisit:
-	.string "We look forward to your next visit.$"
+	.string "다음번 방문을 기다리고 있겠습니다!$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_WhichLevelMode:
@@ -287,8 +298,8 @@ SlateportCity_BattleTentLobby_Text_WhichLevelMode:
 	.string "Level 50 or Level 100?$"
 
 SlateportCity_BattleTentLobby_Text_SaveBeforeChallenge:
-	.string "Before you begin your challenge,\n"
-	.string "I need to save data. Is that okay?$"
+	.string "그럼 도전을 시작하기 전에\n"
+	.string "리포트를 작성합니다만 괜찮겠습니까?$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_HoldMonsForSafekeeping:
@@ -296,14 +307,15 @@ SlateportCity_BattleTentLobby_Text_HoldMonsForSafekeeping:
 	.string "safekeeping while you compete.$"
 
 SlateportCity_BattleTentLobby_Text_StepThisWay:
-	.string "Please step this way.$"
+	.string "그럼 이쪽으로 오세요!$"
 
 SlateportCity_BattleTentLobby_Text_ReturnRentalMonsSaveResults:
-	.string "Thank you for participating!\p"
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.\p"
-	.string "I must also save your event results.\n"
-	.string "Please wait.$"
+	.string "수고하셨습니다!\p"
+	.string "대여 포켓몬과\n"
+	.string "맡아두고 있던 포켓몬을\l"
+	.string "교환합니다!\p"
+	.string "성적을 리포트에 작성하므로\n"
+	.string "잠시 기다려 주십시오!$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_ReturnMonsExchangeRentals:
@@ -311,33 +323,34 @@ SlateportCity_BattleTentLobby_Text_ReturnMonsExchangeRentals:
 	.string "for our rental POKéMON.$"
 
 SlateportCity_BattleTentLobby_Text_WonThreeMatchesReturnMons:
-	.string "Congratulations!\n"
-	.string "You've won three straight matches!\p"
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.\p"
-	.string "I must also save your event results.\n"
-	.string "Please wait.$"
+	.string "3연승 축하합니다!\n"
+	.string "대여 포켓몬과\l"
+	.string "맡아두고 있던 포켓몬을\l"
+	.string "교환합니다!\p"
+	.string "리포트를 작성하므로\n"
+	.string "잠시 기다려 주십시오!$"
 
 SlateportCity_BattleTentLobby_Text_AwardYouThisPrize:
-	.string "In recognition of your 3-win streak,\n"
-	.string "we award you this prize.$"
+	.string "3연승을 기념하여\n"
+	.string "상품을 선물합니다!$"
 
 SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom:
-	.string "Oh?\n"
-	.string "You seem to have no room for this.\p"
-	.string "Please make room in your BAG and\n"
-	.string "let me know.$"
+	.string "어라?\n"
+	.string "도구가 가득찬 모양이군요-\p"
+	.string "도구를 정리하고 나서\n"
+	.string "다시 와 주세요!$"
 
 SlateportCity_BattleTentLobby_Text_BeenWaitingForYou:
-	.string "We've been waiting for you!\p"
-	.string "Before we resume your challenge,\n"
-	.string "I must save the game.$"
+	.string "기다리고 있었습니다!\p"
+	.string "도전을 재개하기 전에\n"
+	.string "리포트를 작성합니다!$"
 
 SlateportCity_BattleTentLobby_Text_DidntSaveBeforeQuitting:
-	.string "I'm sorry to say this, but you didn't\n"
-	.string "save before you quit playing last time.\p"
-	.string "As a result, you have been disqualified\n"
-	.string "from your challenge.$"
+	.string "손님-!!\p"
+	.string "지난번에 종료하기 전에 리포트를\n"
+	.string "제대로 작성하지 않으셨죠!\p"
+	.string "죄송합니다만\n"
+	.string "도전은 무효가 됩니다!$"
 
 @ Unused
 SlateportCity_BattleTentLobby_Text_ReturnPersonalMons:
@@ -357,42 +370,44 @@ SlateportCity_BattleTentLobby_Text_ReadWhichHeading:
 	.string "Which heading do you want to read?$"
 
 SlateportCity_BattleTentLobby_Text_ExplainBasicRules:
-	.string "In a Battle Swap event, you may use\n"
-	.string "only three POKéMON.\p"
-	.string "Whether you are renting or swapping,\n"
-	.string "your team may not have two or more\l"
-	.string "of the same POKéMON.$"
+	.string "배틀트레이드에서 사용할 수 있는\n"
+	.string "포켓몬은 3마리까지입니다.\p"
+	.string "대여할 때 트레이드할 때\n"
+	.string "어느 때라도\l"
+	.string "같은 종류의 포켓몬을\l"
+	.string "2마리 이상 지닐 수는 없습니다.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSwapPartnerRules:
-	.string "You may swap POKéMON only with\n"
-	.string "the TRAINER you have just defeated.\p"
-	.string "You may swap for only those POKéMON\n"
-	.string "used by the beaten TRAINER.$"
+	.string "트레이드할 수 있는 상대는\n"
+	.string "당신이 배틀에서\l"
+	.string "쓰러뜨린 트레이너입니다.\p"
+	.string "트레이드로 받을 수 있는 건\n"
+	.string "트레이너가 사용하던 포켓몬입니다.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules:
-	.string "After every battle you win, you may\n"
-	.string "swap for one of your defeated\l"
-	.string "opponent's POKéMON.\p"
-	.string "You will not be able to swap POKéMON\n"
-	.string "with the third TRAINER in the event.$"
+	.string "한 번 배틀에서 이길 때마다\n"
+	.string "1회에 1마리만 포켓몬을\l"
+	.string "트레이드할 수 있습니다.\p"
+	.string "1회의 도전으로\n"
+	.string "트레이드할 수 있는 건\l"
+	.string "2번째의 트레이너까지입니다.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainSwapNotes:
-	.string "There are two key points to be aware\n"
-	.string "of when swapping POKéMON.\p"
-	.string "First, when swapping, you can't check\n"
-	.string "the stats of the POKéMON you are\l"
-	.string "about to receive.\p"
-	.string "Second, the POKéMON on your team\n"
-	.string "are lined up in sequence, depending on\l"
-	.string "the order in which you rented them.\p"
-	.string "This sequence remains unchanged\n"
-	.string "even when swaps are made.$"
+	.string "트레이드를 할 때에는\n"
+	.string "2개 주의할 사항이 있습니다.\p"
+	.string "1번째로 트레이드를 할 때는\n"
+	.string "상대로부터 받는 포켓몬의\l"
+	.string "능력치를 확인할 수 없습니다.\p"
+	.string "2번째로 도전을 시작했을 때에\n"
+	.string "빌린 대여 포켓몬의 순서가\l"
+	.string "트레이드 이후의 배틀에도\l"
+	.string "이어지게 됩니다.$"
 
 SlateportCity_BattleTentLobby_Text_ExplainMonRules:
-	.string "The POKéMON of the SLATEPORT\n"
-	.string "BATTLE TENT are all rentals.\p"
-	.string "All rental POKéMON are kept at\n"
-	.string "Level 30.$"
+	.string "배틀텐트 잿빛회장의 포켓몬은\n"
+	.string "모두 대여 포켓몬입니다.\p"
+	.string "대여 포켓몬의 레벨은\n"
+	.string "모두 30입니다.$"
 
 @ Unused
 VerdanturfTown_BattleTentLobby_Text_RulesAreListed2:
@@ -460,16 +475,19 @@ VerdanturfTown_BattleTentLobby_Text_ExplainWhenInDangerRules:
 	.string "in a pinch, watch it carefully.$"
 
 BattleTentLobby_Text_ExplainLevelRules:
-	.string "At this BATTLE TENT, the levels of\n"
-	.string "your opponents will be adjusted to\l"
-	.string "match the levels of your POKéMON.\p"
-	.string "However, no TRAINER you face will\n"
-	.string "have any POKéMON below Level 30.$"
+	.string "배틀텐트에서는\n"
+	.string "당신의 포켓몬의 레벨에 맞춰서\l"
+	.string "대전하는 트레이너의 포켓몬의\l"
+	.string "레벨도 바뀝니다.\p"
+	.string "하지만 레벨 30보다 낮은 레벨의\n"
+	.string "포켓몬을 지닌 트레이너가\l"
+	.string "나타날 일은 없습니다.$"
 
 VerdanturfTown_BattleTentLobby_Text_RulesAreListed:
-	.string "The VERDANTURF BATTLE TENT\n"
-	.string "rules are listed.$"
+	.string "배틀텐트 잔디회장의\n"
+	.string "규칙이 적혀 있다!$"
 
 BattleTentLobby_Text_EarnedBattlePoints:
-	.string "You've earned {STR_VAR_1} Battle Points!$"
+	.string "배틀포인트를\n"
+	.string "{STR_VAR_1}BP 손에 넣었다!$"
 

@@ -52,11 +52,12 @@ Text_WantToCut:
 	.string "Would you like to CUT it?$"
 
 Text_MonUsedFieldMove:
-	.string "{STR_VAR_1} used {STR_VAR_2}!$"
+	.string "{STR_VAR_1}{K_EUNNEUN}\n"
+	.string "{STR_VAR_2}{K_EULREUL} 썼다!$"
 
 Text_CantCut:
-	.string "This tree looks like it can be\n"
-	.string "CUT down!$"
+	.string "이 나무는 왠지\n"
+	.string "자를 수 있을 것 같다!$"
 
 @ Use rock smash from party menu
 EventScript_UseRockSmash::
@@ -151,7 +152,8 @@ EventScript_EndHeadbutt::
 	end
 
 Text_MonUsedHeadbutt::
-	.string "{STR_VAR_1} used HEADBUTT!$"
+	.string "{STR_VAR_1}{K_EUNNEUN}\n"
+	.string "박치기를 썼다!$"
 
 
 EventScript_FollowerFieldMove:
@@ -310,16 +312,16 @@ Text_WantToSmash:
 	.string "Would you like to use ROCK SMASH?$"
 
 Text_CantSmash:
-	.string "It's a rugged rock, but a POKéMON\n"
-	.string "may be able to smash it.$"
+	.string "단단해 보이는 바위지만...\n"
+	.string "포켓몬 기술로 깰 수 있을지도?$"
 
 Text_WantToHeadbutt:
 	.string "This tree may house POKéMON.\n"
 	.string "Would you like to use HEADBUTT?$"
 
 Text_CantHeadbutt:
-	.string "It's a small tree, but a wild\n"
-	.string "POKéMON may be living within.$"
+	.string "작은 나무지만 야생 포켓몬이\n"
+	.string "살고 있을지도 모른다.$"
 
 EventScript_StrengthBoulder::
 	lockall
@@ -373,15 +375,16 @@ Text_WantToStrength:
 	.string "Would you like to use STRENGTH?$"
 
 Text_MonUsedStrength:
-	.string "{STR_VAR_1} used STRENGTH!$"
+	.string "{STR_VAR_1}{K_EUNNEUN}\n"
+	.string "괴력을 썼다!$"
 
 Text_CantStrength:
-	.string "It's a big boulder, but a POKéMON\n"
-	.string "may be able to push it aside.$"
+	.string "큰 바위이지만...\n"
+	.string "포켓몬 기술로 밀 수 있을지도?$"
 
 Text_StrengthActivated:
-	.string "STRENGTH made it possible to move\n"
-	.string "boulders around.$"
+	.string "괴력 덕분에\n"
+	.string "바위를 밀어 움직일 수 있다!$"
 
 EventScript_UseWaterfall::
 	lockall
@@ -407,15 +410,16 @@ EventScript_EndWaterfall::
 	end
 
 Text_CantWaterfall:
-	.string "A wall of water is crashing down with\n"
-	.string "a mighty roar.$"
+	.string "큰 소리를 내며\n"
+	.string "물이 흘러 떨어진다!$"
 
 Text_WantToWaterfall:
 	.string "It's a large waterfall.\n"
 	.string "Would you like to use WATERFALL?$"
 
 Text_MonUsedWaterfall:
-	.string "{STR_VAR_1} used WATERFALL.$"
+	.string "{STR_VAR_1}{K_EUNNEUN}\n"
+	.string "폭포오르기를 썼다!$"
 
 EventScript_UseDive::
 	lockall
@@ -533,8 +537,8 @@ Movement_WhirlpoolWest:
 	step_end
 
 Text_CantWhirlpool:
-	.string "The water is swirling and spinning\n"
-	.string "around with a mighty roar.$"
+	.string "큰 소리를 내며\n"
+	.string "물이 소용돌이치고 있다!$"
 
 Text_CantDive:
 	.string "The sea is deep here. A POKéMON\n"
@@ -560,7 +564,8 @@ EventScript_FailSweetScent::
 	end
 
 Text_FailSweetScent:
-	.string "Looks like there's nothing here…$"
+	.string "여기에는\n"
+	.string "아무것도 없는 것 같다...$"
 
 EventScript_DigCommon:
 	isfollowerfieldmoveuser VAR_0x8004

@@ -54,47 +54,51 @@ CeladonCity_House1_EventScript_Sign::
 	end
 
 CeladonCity_House1_Text_ChefEatathon:
-	.string "Hi!\p"
-	.string "We're holding an eatathon contest.\p"
-	.string "We can't serve you right now.\n"
-	.string "Sorry.$"
+	.string "어서 오세요-!\p"
+	.string "...라고 말하고 싶지만\n"
+	.string "지금 대식가콘테스트를\l"
+	.string "하는 중이야.\p"
+	.string "괜찮으면 선수들이\n"
+	.string "먹는 모습을 견학하고 가렴.$"
 
 CeladonCity_House1_Text_Fisher1Snarfle:
-	.string "…Snarfle, chew…$"
+	.string "와구와구...!$"
 
 CeladonCity_House1_Text_Fisher1Concentration:
-	.string "Don't talk to me!\p"
-	.string "You'll break my concentration!$"
+	.string "말 걸지 마!\n"
+	.string "김 빠지잖아!$"
 
 CeladonCity_House1_Text_Fisher2GulpChew:
-	.string "…Gulp… Chew…$"
+	.string "우걱우걱...!$"
 
 CeladonCity_House1_Text_Fisher2Quantity:
-	.string "I take quantity over quality!\p"
-	.string "I'm happy when I'm full!$"
+	.string "밥이란 맛보다는 양이 최고!\n"
+	.string "배가 띵띵하면 만족이다!$"
 
 CeladonCity_House1_Text_Fisher3MunchMunch:
-	.string "Munch, munch…$"
+	.string "쩝쩝...!$"
 
 CeladonCity_House1_Text_Fisher3GoldenrodIsBest:
-	.string "The food is good here, but\n"
-	.string "GOLDENROD has the best food\l"
-	.string "anywhere.$"
+	.string "이곳도 맛있지만\n"
+	.string "역시 음식은\l"
+	.string "금빛시티가 최고야!$"
 
 CeladonCity_House1_Text_TeacherCrunchCrunch:
-	.string "Crunch… Crunch…$"
+	.string "열심열심...!$"
 
 CeladonCity_House1_Text_TeacherNoCoinCase:
-	.string "Nobody here will give you a COIN\n"
-	.string "CASE. You should look in JOHTO.$"
+	.string "이 가게에 동전케이스를\n"
+	.string "주는 사람은 없어.\l"
+	.string "성도에서 찾아봐.$"
 
 CeladonCity_House1_Text_TeacherKeepEating:
-	.string "Crunch… Crunch…\p"
-	.string "I can keep eating!\p"
-	.string "More, CHEF!$"
+	.string "우걱우걱...!\p"
+	.string "아직 먹을 수 있어!\p"
+	.string "더 줘요! 주인 아저씨!$"
 
 CeladonCity_House1_Text_EatathonContestPoster:
-	.string "Eatathon Contest! No time limit!\p"
-	.string "A battle without end! The biggest\n"
-	.string "muncher gets it all for free!$"
+	.string "대식가콘테스트!\n"
+	.string "시간 무제한!\l"
+	.string "끝이 없는 배틀!\l"
+	.string "1등 한 사람은 공짜랍니다!$"
 

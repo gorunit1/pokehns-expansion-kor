@@ -12,26 +12,25 @@ SSAqua_RoomNE_EventScript_Ethan::
 	end
 
 SSAqua_RoomNE_Text_HikerNolandSeen:
-    .string "Are you alone?\n"
-    .string "Then let's battle!$"
+	.string "너 혼자니!?\n"
+	.string "그럼 포켓몬 승부다!$"
 
 SSAqua_RoomNE_Text_HikerNolandBeaten:
-    .string "That's too much to handle!$"
+	.string "너무 강해-!$"
 
 SSAqua_RoomNE_Text_HikerNolandAfterBattle:
-    .string "I wonder if there are any\n"
-    .string "mountains worth climbing in KANTO?$"
+	.string "나를 만족시킬 만한\n"
+	.string "험난한 산이\l"
+	.string "관동에도 있을까?$"
 
 SSAqua_RoomNE_Text_PokemaniacEthanSeen:
-    .string "Do you know LILY?\n"
-    .string "She's a hot DJ in KANTO.$"
+	.string "릴리를 알고 있어?\n"
+	.string "관동에서 인기 있는 DJ야.$"
 
 SSAqua_RoomNE_Text_PokemaniacEthanBeaten:
-    .string "Gyaaaah!$"
+	.string "우허-억!$"
 
 SSAqua_RoomNE_Text_PokemaniacEthanAfterBattle:
-    .string "LILY's nice, but\n"
-    .string "MARY's the best!\n"
-    .string "I want to check\n"
-    .string "out JOHTO's radio\n"
-    .string "programs!$"
+	.string "리리스도 좋지만\n"
+	.string "호두가 최고야!\p"
+	.string "성도의 라디오를 듣고 싶어!$"

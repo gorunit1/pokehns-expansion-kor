@@ -12,8 +12,8 @@ SinjohRuins_Temple_OpenDoor::
 	return
 
 SinjohRuins_Temple_Text_Mon:
-	.string "Some kind of ancient sensor.\n"
-	.string "What is it looking for?$"
+	.string "고대의 감지 장치 같은 것이다.\n"
+	.string "무엇을 찾고 있는 걸까?$"
 
 SinjohRuins_Temple_EventScript_RegiceScanner::
 	lock
@@ -103,11 +103,11 @@ SinjohRuins_Temple_EventScript_ScannerAlreadyDone::
 	end
 
 SinjohRuins_Temple_Text_ScannerAlreadyDone:
-	.string "This sensor has already been activated.$"
+	.string "이 감지 장치는 이미 작동했다.$"
 
 SinjohRuins_Temple_Text_Responds:
-	.string "The temple responds to your actions.$"
+	.string "신전이 행동에 반응하고 있다.$"
 
 SinjohRuins_Temple_Text_Door:
-	.string "The way is open.$"
+	.string "길이 열렸다.$"
 

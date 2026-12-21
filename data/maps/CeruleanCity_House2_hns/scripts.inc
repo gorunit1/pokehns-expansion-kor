@@ -20,13 +20,14 @@ CeruleanCity_House2_EventScript_Diglett::
 	end
 
 CeruleanPolice_Text_FishingGuru:
-	.string "I heard that some shady character\n"
-	.string "is skulking about.\p"
-	.string "I won't stand for it if he turns out\n"
-	.string "to be a thief.$"
+	.string "수상한 녀석이\n"
+	.string "어슬렁거리고 있다는 이야기다!\p"
+	.string "도둑이라면\n"
+	.string "내가 용서하지 않-아!!$"
 
 CeruleanPolice_Text_PokefanF:
-	.string "We were held up by robbers before.$"
+	.string "옛날에 우리 집\n"
+	.string "도둑 들었던 적이 있어.$"
 
 CeruleanPolice_Text_Diglett:
-	.string "DIGLETT: Dug dug.$"
+	.string "디그다: 디그 디그다$"

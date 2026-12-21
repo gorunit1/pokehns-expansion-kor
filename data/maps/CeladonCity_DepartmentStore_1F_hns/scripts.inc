@@ -19,25 +19,26 @@ CeladonDept1_EventScript_Directory::
     end
 
 CeladonDeptStore_Text_1FReceptionist:
-    .string "Hello! Welcome to CELADON DEPT.\n"
-    .string "STORE!\p"
-    .string "The directory is on the wall.$"
+	.string "어서 오세요!\n"
+	.string "무지개백화점에 잘 오셨습니다!\p"
+	.string "각 플로어 안내는\n"
+	.string "벽의 보드를 봐 주십시오!$"
 
 CeladonDeptStore_Text_1FGentleman:
-    .string "This DEPT.STORE is part of the same\n"
-    .string "chain as the one in GOLDENROD CITY.\p"
-    .string "They were both renovated at the same\n"
-    .string "time.$"
+	.string "자매점\n"
+	.string "금빛백화점에 맞추어\l"
+	.string "이 백화점도\l"
+	.string "새로 단장한 듯하구나.$"
 
 CeladonDeptStore_Text_1FTeacher:
-    .string "This is my first time here.\p"
-    .string "It's so big…\p"
-    .string "I'm afraid I'll get lost.$"
+	.string "처음 왔지만...\n"
+	.string "아주 커서\l"
+	.string "헤맬 것 같아!$"
 
 CeladonDeptStore_Text_1FDirectory:
-    .string "1F: SERVICE COUNTER\p"
-    .string "2F: TRAINER'S MARKET\p"
-    .string "3F: TM SHOP\p"
-    .string "4F: WISEMAN GIFTS\p"
-    .string "5F: DRUG STORE\p"
-    .string "6F: ROOFTOP SQUARE$"
+	.string "1층: 서비스 카운터\n"
+	.string "2층: 트레이너숍\l"
+	.string "3층: 기술머신숍\l"
+	.string "4층: 와이즈맨 기프트\l"
+	.string "5층: 드럭스토어\l"
+	.string "6층: 휴식의 장$"

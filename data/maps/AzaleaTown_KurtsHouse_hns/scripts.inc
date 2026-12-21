@@ -210,7 +210,8 @@ AzaleaTown_KurtsHouse_EventScript_KurtGsBall3::
 	release
 	end
 KurtsHouse_Text_BallAnyway:
-	.string "Anyway, can I make you some BALLS?$"
+	.string "그건 그렇고\n"
+	.string "볼을 만들어줄까?$"
 
 AzaleaTown_KurtsHouse_EventScript_OakPhoto::
 	msgbox KurtsHouse_Text_OakPhoto, MSGBOX_SIGN
@@ -260,76 +261,83 @@ AzaleaTown_KurtsHouse_Movement_KurtWalkDown:
 	step_end
 
 KurtsHouse_Text_KurtGetStarted:
-	.string "KURT: I'll get started right now!$"
+	.string "강집: 당장 시작하마!$"
 
 KurtsHouse_Text_KurtMakingBallsMustWait:
-	.string "Hm? Who are you?\p"
-	.string "{PLAYER}, eh? You want me to make\n"
-	.string "some BALLS?\p"
-	.string "Sorry, but that'll have to wait.\p"
-	.string "Do you know TEAM ROCKET?\n"
-	.string "Ah, don't worry.\p"
-	.string "I'll tell you anyhow.\p"
-	.string "TEAM ROCKET's an evil gang that\n"
-	.string "uses POKéMON for their dirty work.\p"
-	.string "They're supposed to have disbanded\n"
-	.string "three years ago.\p"
-	.string "Anyway, they're at the WELL,\n"
-	.string "cutting off SLOWPOKETAILS to sell!\p"
-	.string "So I'm going to go give them a\n"
-	.string "lesson in pain!\p"
-	.string "Hang on, SLOWPOKE! Old KURT\n"
-	.string "is on his way!$"
+	.string "오호 자네는 누군가?\p"
+	.string "그런가 {PLAYER}{K_I}로군.\n"
+	.string "볼을 만들어줬으면 하는가?\l"
+	.string "미안하지만 그럴 때가 아니야.\p"
+	.string "로켓단을 알고 있느냐?\n"
+	.string "뭐 몰라도 좋아.\l"
+	.string "이야기를 계속하지.\p"
+	.string "로켓단은\n"
+	.string "포켓몬을 강제로 나쁜 짓에 쓰는\l"
+	.string "아무 쓸모없는 녀석들이지.\p"
+	.string "3년 전에\n"
+	.string "해산했을 텐데...\p"
+	.string "어쨌든 그 녀석들이\n"
+	.string "우물에서 야돈의 꼬리를\l"
+	.string "잘라서 팔고 있어.\p"
+	.string "그래서 내가 가서\n"
+	.string "좀 혼내주려고 하네!\p"
+	.string "좋-아! 기다려라 야돈!\n"
+	.string "사나이 강집이 구해주겠다!$"
 
 KurtsHouse_Text_KurtHonoredToMakeBalls:
-	.string "KURT: Hi, {PLAYER}!\p"
-	.string "You handled yourself like a\n"
-	.string "real hero at the WELL.\p"
-	.string "I like your style!\p"
-	.string "I would be honored to make\n"
-	.string "BALLS for a trainer like you.\p"
-	.string "This is all I have now, \n"
-	.string "but take it.$"
+	.string "강집: 오호 {PLAYER}{K_AYA}!\n"
+	.string "우물에서는 정말 훌륭했다!\p"
+	.string "나는 네가 마음에 들었다!\p"
+	.string "너를 위해서라면 기꺼이\n"
+	.string "볼을 만들어주지!\p"
+	.string "지금 가지고 있는 것은\n"
+	.string "이것뿐이지만\l"
+	.string "우선 가져가거라!$"
 
 KurtsHouse_Text_KurtBallsFromApricorns:
-	.string "KURT: I make BALLS from BERRIES.\p"
-	.string "Collect them from trees and bring\n"
-	.string "'em to me.\p"
-	.string "I'll make POKé BALLS out of them.$"
+	.string "강집: 나는 나무열매를 써서\n"
+	.string "특제 볼을 만든다.\p"
+	.string "각지의 나무를 조사해서\n"
+	.string "열매를 모아오면 좋을 게다.\p"
+	.string "그러면 내가\n"
+	.string "몬스터볼을 만들어주지.$"
 
 KurtsHouse_Text_KurtAskYouHaveAnApricorn:
-	.string "KURT: You have BERRIES for me?\p"
-	.string "Fine! I'll turn them into POKé BALLS.$"
+	.string "강집: 오옷\n"
+	.string "나무열매를 가지고 있구나!\l"
+	.string "좋아 볼을 만들어주지!$"
 
 KurtsHouse_Text_KurtThatsALetdown:
 	.string "KURT: I don't see any {STR_VAR_1}s!$"
 
 KurtsHouse_Text_KurtFinishedPlural:
-	.string "KURT: {PLAYER}!\n"
-	.string "Your {STR_VAR_1}s are done. Here!$"
+	.string "강집: {PLAYER}{K_AYA}!\n"
+	.string "{STR_VAR_1}{K_IGA} 완성됐다. 가져가거라!$"
 
 KurtsHouse_Text_KurtObtainedPlural:
-	.string "{PLAYER} obtained\n"
-	.string "{STR_VAR_2} {STR_VAR_1}s!$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "{STR_VAR_1} {STR_VAR_2}개를\l"
+	.string "손에 넣었다!$"
 
 KurtsHouse_Text_KurtFinishedSingular:
-	.string "KURT: {PLAYER}!\n"
-	.string "Your {STR_VAR_1} is done. Here!$"
+	.string "강집: {PLAYER}{K_AYA}!\n"
+	.string "{STR_VAR_1}{K_IGA} 완성됐다. 가져가거라!$"
 
 KurtsHouse_Text_KurtObtainedSingular:
-	.string "{PLAYER} obtained\n"
-	.string "the {STR_VAR_1}!$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "{STR_VAR_1}{K_EULREUL} 손에 넣었다!$"
 
 KurtsHouse_Text_KurtTurnedOutGreat:
-	.string "KURT: That turned out great.\p"
-	.string "Try catching POKéMON with it.$"
+	.string "강집: 잘 만들어졌구먼!\p"
+	.string "그것으로 잡을 수 있는지\n"
+	.string "포켓몬과 승부해보게!$"
 
 KurtsHouse_Text_KurtWhatIsThat:
-	.string "Wh-what is that?\p"
-	.string "I've never seen one before.\p"
-	.string "It looks a like a POKé BALL, but\n"
-	.string "it appears to be something else.\p"
-	.string "Let me check it for you.$"
+	.string "이 이건 뭐지?\p"
+	.string "처음 보는 물건이군.\p"
+	.string "몬스터볼 같지만\n"
+	.string "뭔가 다른 것 같아.\p"
+	.string "내가 한번 조사해 주마.$"
 
 KurtsHouse_Text_KurtImCheckingItNow:
 	.string "I'm checking it now.$"
@@ -338,31 +346,35 @@ KurtsHouse_Text_KurtAhHaISee:
 	.string "Ah-ha! I see! So…$"
 
 KurtsHouse_Text_KurtThisBallStartedToShake:
-	.string "{PLAYER}!\p"
-	.string "This BALL started to shake\n"
-	.string "while I was checking it.\p"
-	.string "There must be something to this!$"
+	.string "{PLAYER}{K_AYA}!\p"
+	.string "조사하던 중에\n"
+	.string "이 볼이 흔들리기 시작했다!\p"
+	.string "분명 무언가가 있겠군!$"
 
 KurtsHouse_Text_Kurt_Whatwasthat:
-	.string "What was that sound?!\p"
-	.string "Let's go outside to investigate!$"
+	.string "방금 무슨 소리지?!\p"
+	.string "밖에 나가서 조사해 보자!$"
 
 KurtsHouse_Text_GranddaughterSlowpokeGone:
-	.string "The SLOWPOKE are gone… \n"
-	.string "Were they taken away by bad people?$"
+	.string "야돈이 사라져버렸어...\n"
+	.string "어떡해...\l"
+	.string "나쁜 사람이 잡아갔을까?$"
 
 KurtsHouse_Text_GranddaughterLonely:
-	.string "Grandpa's gone… I'm so lonely…$"
+	.string "할아버지가 어디 가셨지...?\n"
+	.string "나 너무 쓸쓸해...$"
 
 KurtsHouse_Text_GranddaughterSlowpokeBack:
-	.string "The SLOWPOKE my dad gave me came back!\p"
-	.string "Its TAIL is growing back too!$"
+	.string "아빠한테 받은\n"
+	.string "내 야돈이 돌아왔어!\l"
+	.string "꼬리도 다시 자랄 거야!$"
 
 KurtsHouse_Text_GranddaughterDad:
-	.string "Dad works at SILPH where\n"
-	.string "he studies POKé BALLS.\p"
-	.string "I have to stay home\n"
-	.string "with Grandpa and SLOWPOKE.$"
+	.string "아빠는 실프주식회사에서\n"
+	.string "새로운 몬스터볼의\l"
+	.string "연구를 하고 계셔\p"
+	.string "그동안 나는\n"
+	.string "할아버지와 야돈과 집을 지켜$"
 
 KurtsHouse_Text_GranddaughterHelp:
 	.string "I get to help Grandpa now!\p"
@@ -373,19 +385,18 @@ KurtsHouse_Text_GranddaughterFun:
 	.string "It's fun to make BALLS!$"
 
 KurtsHouse_Text_GranddaughterSound:
-	.string "Did that sound come from\n"
-	.string "ILEX FOREST????$"
+	.string "너도밤나무숲에서\n"
+	.string "난 소리였을까????$"
 
 KurtsHouse_Text_Forest:
-	.string "Did you check ILEX FOREST yet?\n"
-	.string "It sounds very restless.$"
+	.string "너도밤나무숲엔 가 봤나?\n"
+	.string "아주 소란스러운 것 같군.$"
 
 KurtsHouse_Text_Slowpoke:
 	.string "SLOWPOKE: … Yawn?$"
 
 KurtsHouse_Text_OakPhoto:
-	.string "…A young PROF. OAK?$"
+	.string "...젊었을 때의 오박사님?$"
 
 KurtsHouse_Text_CelebiStatue:
-	.string "It's a statue of the forest's\n"
-	.string "protector.$"
+	.string "숲의 신을 기리고 있다.$"

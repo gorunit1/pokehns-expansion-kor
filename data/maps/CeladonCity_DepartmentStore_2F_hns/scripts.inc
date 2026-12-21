@@ -15,17 +15,18 @@ CeladonDept2_EventScript_Directory::
 	end
 
 CeladonDeptStore2F_Text_PokefanM:
-	.string "I just recently became a trainer.\p"
-	.string "My son encouraged me to do it.\p"
-	.string "I'm impressed by the selection of\n"
-	.string "convenient items.$"
+	.string "이 나이에\n"
+	.string "아들의 영향을 받아\l"
+	.string "트레이너가 됐는데...\p"
+	.string "편리한 도구가\n"
+	.string "많이 있구나-$"
 
 CeladonDeptStore2F_Text_Youngster:
-	.string "My dad's having a hard time\n"
-	.string "learning the names of items and\l"
-	.string "how they are supposed to be used…$"
+	.string "아빠는 좀처럼\n"
+	.string "도구의 이름과 쓰는 방법을\l"
+	.string "외우지 않아-$"
 
 CeladonDeptStore2F_Text_Directory:
-	.string "Top Grade Items for Trainers!\p"
-	.string "2F: TRAINER'S MARKET$"
+	.string "트레이너 상품이 가득!\n"
+	.string "2층: 트레이너숍$"
 

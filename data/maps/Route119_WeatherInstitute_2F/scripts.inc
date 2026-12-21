@@ -285,8 +285,8 @@ Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon:
 
 @ Unused
 Route119_WeatherInstitute_2F_Text_NoRoomForPokemon:
-	.string "Hm? You don't seem to have any room\n"
-	.string "for this POKéMON.$"
+	.string "어라? 그 이상\n"
+	.string "포켓몬을 지닐 수 없나 보구나.$"
 
 Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform:
 	.string "{PLAYER} received CASTFORM!$"

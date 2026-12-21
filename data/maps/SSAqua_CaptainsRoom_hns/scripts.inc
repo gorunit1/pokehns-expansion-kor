@@ -40,23 +40,27 @@ SSAqua_CaptainsRoom_Movement_Jump:
 	step_end
 
 SSAqua_CaptainsRoom_Text_GranddaughterCaptainPlayWithMe:
-	.string "CAPTAIN, play with me, please?\p"
-	.string "I'm bored! I want to play more!$"
+	.string "선장님\n"
+	.string "나랑 놀자-!\p"
+	.string "지루해-!\n"
+	.string "더 놀고 싶어-!$"
 
 SSAqua_CaptainsRoom_Text_GranddaughterHasToFindGrandpa:
-	.string "Hi! Will you play with me?\p"
-	.string "…Oh!\p"
-	.string "Grandpa's worried about me?\p"
-	.string "I have to go!\p"
-	.string "I have to go find Grandpa!$"
+	.string "안녕! 나랑 놀래?\p"
+	.string "...아!\p"
+	.string "할아버지가 나를 걱정하고 계셔?\p"
+	.string "그럼 돌아가야겠다!\p"
+	.string "할아버지가 있는 곳으로 가야겠어!$"
 
 SSAqua_CaptainsRoom_Text_CaptainExhausting:
-	.string "Whew! Thanks for coming along.\p"
-	.string "Keeping that little girl amused\n"
-	.string "was exhausting.$"
+	.string "이야- 살았어!\p"
+	.string "저 여자아이\n"
+	.string "놀이 상대하기엔 지쳐서\l"
+	.string "곤란해하고 있던 중이란다.$"
 
 SSAqua_CaptainsRoom_Text_CaptainHowDoYouLike:
-	.string "How do you like S.S.AQUA's ride?\p"
-	.string "She practically skates across\n"
-	.string "the waves.$"
+	.string "우리 아쿠아호에\n"
+	.string "탄 기분은 어떤가!?\p"
+	.string "바다 위를 미끄러지듯\n"
+	.string "달리고 있지!$"
 

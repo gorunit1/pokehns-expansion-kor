@@ -433,8 +433,8 @@ BattleFrontier_BattleTowerBattleRoom_EventScript_RetireChallenge_hns::
 	end
 
 BattleFrontier_BattleTowerBattleRoom_Text_RestoreMonsToFullHealth_hns:
-	.string "We will restore your POKéMON to\n"
-	.string "full health.$"
+	.string "일단 포켓몬을\n"
+	.string "회복시킵시다.$"
 
 @ Unused
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent_hns:
@@ -442,121 +442,121 @@ BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent_hns:
 	.string "Are you ready?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor2ndOpponent_hns:
-	.string "You will be facing opponent no. 2.\n"
-	.string "Are you ready?$"
+	.string "다음은 2명째 상대입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor3rdOpponent_hns:
-	.string "You will be facing opponent no. 3.\n"
-	.string "Are you ready?$"
+	.string "다음은 3명째 상대입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor4thOpponent_hns:
-	.string "You will be facing opponent no. 4.\n"
-	.string "Are you ready?$"
+	.string "다음은 4명째 상대입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor5thOpponent_hns:
-	.string "You will be facing opponent no. 5.\n"
-	.string "Are you ready?$"
+	.string "다음은 5명째 상대입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor6thOpponent_hns:
-	.string "You will be facing opponent no. 6.\n"
-	.string "Are you ready?$"
+	.string "다음은 6명째 상대입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor7thOpponent_hns:
-	.string "You will be facing opponent no. 7.\n"
-	.string "Are you ready?$"
+	.string "다음은 7명째 상대입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordYourBattle_hns:
-	.string "Record your battle on your\n"
-	.string "FRONTIER PASS?$"
+	.string "방금 전 배틀을\n"
+	.string "프런티어패스에 기록하겠습니까?$"
 
 BattleFrontier_BattleTowerLobby_Text_BattleRecordedOnPass_hns:
 	.string "{PLAYER}'s battle was recorded\n"
 	.string "on the FRONTIER PASS.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SaveAndQuitGame_hns:
-	.string "Would you like to save and\n"
-	.string "quit the game?$"
+	.string "리포트를 작성하고\n"
+	.string "중단할까요?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SavingPleaseWait_hns:
-	.string "Saving your battle data.\n"
-	.string "Please wait.$"
+	.string "리포트를 작성하고 있습니다!\n"
+	.string "잠시 기다려 주십시오!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_CancelYourChallenge_hns:
-	.string "Would you like to cancel your BATTLE\n"
-	.string "ROOM challenge?$"
+	.string "도전을 중지할까요?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved_hns::
 	.string "There was an error of some sort.\n"
 	.string "Your record could not be saved.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay_hns:
-	.string "Excuse me, but…\p"
-	.string "Our leader, the SALON MAIDEN, is on\n"
-	.string "her way here in hopes of battling you.\p"
-	.string "She should be arriving very shortly.$"
+	.string "...손님\p"
+	.string "실은 저희의 주인이신\n"
+	.string "타워타이쿤께서\l"
+	.string "손님과의 대전을 위해 곧\l"
+	.string "배틀룸에 오시는 것 같습니다.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyForSalonMaiden_hns:
-	.string "You will be facing the SALON MAIDEN.\n"
-	.string "Are you prepared?$"
+	.string "타워타이쿤과의 승부입니다!\n"
+	.string "각오는 되셨나요?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel_hns:
-	.string "Greetings…\n"
-	.string "My name is ANABEL.\p"
-	.string "I am the SALON MAIDEN, and I am in\n"
-	.string "charge of running the BATTLE TOWER…\p"
-	.string "I have heard several rumors\n"
-	.string "about you…\p"
-	.string "In all honesty, what I have heard does\n"
-	.string "not seem attractive in any way…\p"
-	.string "The reason I've come to see you…\n"
-	.string "Well, there is but one reason…$"
+	.string "안녕하세요…\n"
+	.string "제 이름은 리라예요.\p"
+	.string "배틀타워를 맡고 있는\n"
+	.string "타워타이쿤이랍니다…\p"
+	.string "당신에 대한 소문은\n"
+	.string "몇 가지 들었어요…\p"
+	.string "솔직히 말하면 그다지\n"
+	.string "마음이 끌리는 이야기는 없었지만요…\p"
+	.string "제가 당신을 만나러 온 이유는…\n"
+	.string "그래요 단 한 가지뿐이랍니다…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_LetMeSeeYourTalent_hns:
-	.string "Let me see your talent in\n"
-	.string "its entirety…$"
+	.string "너의 재능을\n"
+	.string "여기서 증명해 봐...$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelTalentShallBeRecognized_hns:
-	.string "ANABEL: Fufufu, nicely done…\p"
-	.string "Your FRONTIER PASS, please…\n"
-	.string "Your talent shall be recognized.$"
+	.string "리라: 후후후 좋네...\p"
+	.string "그럼 프런티어패스를...\n"
+	.string "네 재능의 증거를 새기자.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol_hns:
-	.string "The Ability Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+	.string "프런티어패스에\n"
+	.string "어빌리티심볼이 새겨졌다!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_UntilNextTime_hns:
-	.string "… … … … … …\p"
-	.string "You have confidence in your POKéMON\n"
-	.string "battling talent, don't you?\p"
-	.string "I urge you to keep battling and\n"
-	.string "keep on winning.\p"
-	.string "I will be waiting for you.\n"
-	.string "Until the next time we meet…$"
+	.string "...... ...... ......\p"
+	.string "너도 포켓몬 배틀에\n"
+	.string "자신이 있는 거지?\p"
+	.string "그렇다면 더욱더 싸워서\n"
+	.string "더욱더 이겨나가겠구나.\p"
+	.string "다시 만날 그때를\n"
+	.string "나는 기다리고 있을게...$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack_hns:
-	.string "ANABEL: You really did come back to\n"
-	.string "see me…\p"
-	.string "… … … … … …\p"
-	.string "You've won straight matches to see me…\n"
-	.string "I won't have to hold back against you…\p"
-	.string "It's been too long now…\p"
-	.string "Too long since I've been able to battle\n"
-	.string "without thinking about anything…$"
+	.string "리라: 정말로 다시\n"
+	.string "저를 만나러 오셨군요…\p"
+	.string "…… …… ……\p"
+	.string "저를 만나려고 계속 이겨 오셨으니\n"
+	.string "힘을 아끼지 않아도 되겠지요…\p"
+	.string "정말 오래되었어요…\p"
+	.string "아무것도 생각하지 않고\n"
+	.string "배틀할 수 있었던 때가…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_LetsBeginShallWe_hns:
-	.string "Let's begin, shall we?$"
+	.string "자 시작하자!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelCongratsYourPassPlease_hns:
-	.string "ANABEL: Fufu, congratulations…\n"
-	.string "Your FRONTIER PASS, please…$"
+	.string "리라: 후훗 축하해...\n"
+	.string "자 너의 프런티어패스를...$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AbilitySymbolTookGoldenShine_hns:
-	.string "The Ability Symbol took on\n"
-	.string "a golden shine!$"
+	.string "어빌리티심볼이\n"
+	.string "금색으로 빛났다!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_WishICouldBattleYouAgain_hns:
-	.string "That was fun…\p"
-	.string "I have never had a POKéMON battle\n"
-	.string "so enjoyable before…\p"
-	.string "I wish I could battle with you again…$"
+	.string "즐거웠어...\p"
+	.string "포켓몬 배틀이 이렇게나\n"
+	.string "즐거운 건 처음이야...\p"
+	.string "또 너와 배틀할 수 있으면 좋겠다...$"
 

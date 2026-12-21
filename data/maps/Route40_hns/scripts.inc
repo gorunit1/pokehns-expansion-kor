@@ -17,16 +17,16 @@ Route40_EventScript_Simon::
 	end
 
 Route40_Text_SwimmermSimonSeen:
-	.string "You have to warm up before\n"
-	.string "going into the water.\p"
-	.string "That's basic.$"
+	.string "물에 들어가기 전에는\n"
+	.string "준비 운동!\p"
+	.string "이게 기본이라고!$"
 
 Route40_Text_SwimmermSimonBeaten:
-	.string "OK! Uncle! I give!$"
+	.string "우- 곤란하군!$"
 
 Route40_Text_SwimmermSimonAfter:
-	.string "CIANWOOD CITY is a good\n"
-	.string "distance away from here.$"
+	.string "여기에서 진청시티까지\n"
+	.string "상당히 거리가 멀지!$"
 
 Route40_EventScript_Randall::
 	trainerbattle_single TRAINER_RANDALL_HNS, Route40_Text_SwimmermRandallSeen, Route40_Text_SwimmermRandallBeaten
@@ -34,16 +34,15 @@ Route40_EventScript_Randall::
 	end
 
 Route40_Text_SwimmermRandallSeen:
-	.string "Hey, you're young and fit!\p"
-	.string "Don't ride your POKéMON!\n"
-	.string "Swim!$"
+	.string "소년\n"
+	.string "포켓몬에 타지 말고 헤엄을 쳐라!$"
 
 Route40_Text_SwimmermRandallBeaten:
-	.string "Uh-oh. I lost…$"
+	.string "졌다.$"
 
 Route40_Text_SwimmermRandallAfter:
-	.string "Swimming exercises your\n"
-	.string "entire body. It's healthy.$"
+	.string "헤엄치는 것은 전신을 움직이기 때문에\n"
+	.string "건강에 좋단다!$"
 
 Route40_EventScript_Elaine::
 	trainerbattle_single TRAINER_ELAINE_HNS, Route40_Text_SwimmerfElaineSeen, Route40_Text_SwimmerfElaineBeaten
@@ -51,16 +50,16 @@ Route40_EventScript_Elaine::
 	end
 
 Route40_Text_SwimmerfElaineSeen:
-	.string "Are you going to CIANWOOD?\p"
-	.string "How about a quick battle\n"
-	.string "first?$"
+	.string "진청시티까지 헤엄칠 생각이야?\p"
+	.string "그 전에 잠깐\n"
+	.string "승부하지 않을래?$"
 
 Route40_Text_SwimmerfElaineBeaten:
-	.string "I lost that one!$"
+	.string "나의 패배야.$"
 
 Route40_Text_SwimmerfElaineAfter:
-	.string "I'd say I'm a better swimmer\n"
-	.string "than you. Yeah!$"
+	.string "헤엄치는 거라면 내 쪽이\n"
+	.string "위라고 생각하는데$"
 
 Route40_EventScript_Paula::
 	trainerbattle_single TRAINER_PAULA_HNS, Route40_Text_SwimmerfPaulaSeen, Route40_Text_SwimmerfPaulaBeaten
@@ -68,16 +67,16 @@ Route40_EventScript_Paula::
 	end
 
 Route40_Text_SwimmerfPaulaSeen:
-	.string "No inner tube for me.\p"
-	.string "I'm hanging on to a sea\n"
-	.string "POKéMON!$"
+	.string "튜브 대신\n"
+	.string "바다의 포켓몬을 잡고 있어.$"
 
 Route40_Text_SwimmerfPaulaBeaten:
-	.string "Ooh, I'm feeling dizzy!$"
+	.string "으-음\n"
+	.string "빙빙 돈다.$"
 
 Route40_Text_SwimmerfPaulaAfter:
-	.string "While I float like this,\n"
-	.string "the waves carry me along.$"
+	.string "이렇게 둥둥 떠 있으면\n"
+	.string "파도에 떠내려 가버린다고.$"
 
 Route40_EventScript_Woman1::
 	lock
@@ -88,8 +87,9 @@ Route40_EventScript_Woman1::
 	end
 
 Route40_Text_Lass1:
-	.string "Although you can't see it from here,\n"
-	.string "CIANWOOD is across the sea.$"
+	.string "여기에서는 보이지 않지만\n"
+	.string "커다란 바다를 건너가면\l"
+	.string "진청시티라는 마을이 있어.$"
 
 Route40_EventScript_Woman2::
 	lock
@@ -115,42 +115,41 @@ Route40_EventScript_Youngster::
 	end
 
 Route40_Text_StandingYoungster:
-	.string "Have you gone to the TRAINER\n"
-	.string "HILL?\p"
-	.string "I think a lot of tough trainers\n"
-	.string "have gathered there already.\p"
-	.string "But since you have so many BADGES\n"
-	.string "you shouldn't do badly at all.$"
+	.string "트레이너힐에 가 봤니?\p"
+	.string "벌써 강한 트레이너들이\n"
+	.string "잔뜩 모인 것 같더라.\p"
+	.string "하지만 배지가 그렇게 많으니\n"
+	.string "너도 꽤 잘할 수 있을 거야.$"
 
 Route40_Text_Monica:
-	.string "MONICA: Glad to meet you.\n"
-	.string "I'm MONICA of the WEEKDAY FAMILY.\p"
-	.string "I bet you can't guess my favorite\n"
-	.string "day of the week!$"
+	.string "월희: 만나서 반갑습니다.\n"
+	.string "저는 요일남매의 월희입니다.\p"
+	.string "제가 좋아하는 요일을\n"
+	.string "맞히실 수 있겠어요?$"
 
 Route40_Text_MonicaGivesGift:
-	.string "That's right!\p"
-	.string "As a token of our friendship,\n"
-	.string "I have a gift for you!$"
+	.string "맞았어요!\p"
+	.string "당신과 알게 된 증표로\n"
+	.string "선물을 드릴게요!$"
 
 Route40_Text_MonicaGaveGift:
-	.string "MONICA: It's an item that raises\n"
-	.string "the power of FLYING-type moves.\p"
-	.string "You should equip a bird\n"
-	.string "POKéMON with that item.$"
+	.string "월희: 그것은 비행타입의\n"
+	.string "공격력을 올리는 도구입니다.\p"
+	.string "당신의 새포켓몬에게\n"
+	.string "지니게 하면 좋아요!$"
 
 Route40_Text_MonicaMonday:
-	.string "MONICA: My brothers and\n"
-	.string "sisters are all over the place.\p"
-	.string "See if you could find\n"
-	.string "them all!$"
+	.string "월희: 제 남동생이나\n"
+	.string "여동생들이\l"
+	.string "여러 장소에 있어요.\p"
+	.string "찾아보세요!$"
 
 Route40_Text_MonicaNotMonday:
 	.string "MONICA: I don't think today\n"
 	.string "is Monday. How sad…$"
 
 Route40_Text_MonicaNope:
-	.string "Not that one.$"
+	.string "그건 아니에요.$"
 
 Rotue40_EventScript_Monica::
 	lock

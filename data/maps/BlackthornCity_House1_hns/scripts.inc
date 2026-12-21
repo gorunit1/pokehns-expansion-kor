@@ -16,11 +16,12 @@ BlackthornCity_House1EventScript_Dratini::
 	end
 
 BlackthornCity_House1_Text_Granny:
-	.string "A clan of trainers who can freely\n"
-	.string "command dragons live right here in\l"
-	.string "BLACKTHORN.\p"
-	.string "As a result, there are many legends\n"
-	.string "about dragons in this town.$"
+	.string "이 검은먹시티에는\n"
+	.string "드래곤을 자유자재로 다루는\l"
+	.string "일족이 살고 있단다.\p"
+	.string "그래서인지 이 마을에는\n"
+	.string "드래곤에 얽힌 전설이\l"
+	.string "많이 남아 있단다.$"
 
 BlackthornCity_House1_Text_Dratini:
-	.string "DRATINI: Draa!$"
+	.string "미뇽: 뇽-$"

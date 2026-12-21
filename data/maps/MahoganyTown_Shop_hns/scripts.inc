@@ -228,12 +228,13 @@ MahoganyTown_Pokemart:
 	end
 
 MahoganyTown_Shop_Text_Granny:
-	.string "Please come back another time.\n"
-	.string "The store is... closed\l"
-	.string "right now.$"
+	.string "다음에 다시 오너라.\n"
+	.string "가게는... 지금은\l"
+	.string "문을 닫았단다.$"
 
 MahoganyMart1F_Text_Pharmacist_Lance:
-    .string "ROCKETS have hijacked my basement!$"
+	.string "로켓단이 우리 지하실을\n"
+	.string "빼앗아 버렸어!$"
 
 MahoganyMart1F_Text_BlackBelt:
     .string "Heheh! The experi- ment worked like\n"
@@ -246,18 +247,18 @@ MahoganyMart1F_Text_BlackBelt_Lance:
     .string "That guy's POKéMON are tough…$"
 
 MahoganyMart1F_Text_Lance_HyperBeam:
-    .string "LANCE: DRAGONITE, HYPER BEAM.$"
+	.string "목호: 망나뇽 파괴광선$"
 
 MahoganyMart1F_Text_Lance_Radio:
-    .string "What took you, {PLAYER}?\p"
-    .string "Just as we thought, that strange\n"
-    .string "radio signal is coming from here.$"
+	.string "왜 이렇게 늦었어 {PLAYER}{K_AYA}?\p"
+	.string "생각대로 그 이상한 전파는\n"
+	.string "이곳에서 나오고 있군.$"
 
 MahoganyMart1F_Text_Lance_Stairs:
-    .string "Excellent work finding the stairs,\n"
-	.string "DRAGONITE!$"
+	.string "계단을 찾아내다니\n"
+	.string "잘했다 망나뇽!$"
 
 MahoganyMart1F_Text_Lance_SplitUp:
-    .string "LANCE: {PLAYER}, we should split up\n"
-    .string "to check this place.\p"
-    .string "I'll go first.$"
+	.string "목호: {PLAYER}!\n"
+	.string "나뉘어서 안을 살펴보자!\l"
+	.string "내가 먼저 갈게!$"

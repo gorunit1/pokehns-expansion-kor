@@ -15,9 +15,11 @@ PewterCity_PokemonCenter_EventScript_BugCatcher::
 	end
 
 PewterCity_PokemonCenter1F_Text_Teacher:
-	.string "…Yeah, and the GYM in CINNABAR's gone.\p"
-	.string "I was really amazed.\p"
-	.string "…Yes? I'm on the phone. Go away!$"
+	.string "근데 근데...\n"
+	.string "홍련의 체육관이 없어졌어!\l"
+	.string "나 엄청- 놀랐어-!\p"
+	.string "...왜-? 전화 중이야.\n"
+	.string "방해하지 마!$"
 
 PewterCity_PokemonCenter1F_Text_Jigglypuff:
 	.string "JIGGLYPUFF: Puu pupuu.$"
@@ -48,29 +50,29 @@ PewterCity_PokemonCenter_EventScript_TradeCompleted::
 	end
 
 PewterCity_PokemonCenter_Text_WantToTrade:
-	.string "I've been traveling all over, looking\n"
-	.string "for a good {STR_VAR_1}.\p"
-	.string "Would you trade one for my\n"
-	.string "{STR_VAR_2}?$"
+	.string "좋은 {STR_VAR_1}{K_EULREUL} 찾으려고\n"
+	.string "여기저기 여행하고 있어.\p"
+	.string "너의 {STR_VAR_1}{K_WAGWA}\n"
+	.string "내 {STR_VAR_2}{K_EULREUL} 교환하지 않을래?$"
 
 PewterCity_PokemonCenter_Text_TakeCare:
-	.string "Thanks a bunch!\n"
-	.string "Take good care of my {STR_VAR_1}!$"
+	.string "정말 고마워!\n"
+	.string "내 고우스트를 잘 부탁해!$"
 
 PewterCity_PokemonCenter_Text_DeclineTrade:
-	.string "No? That's too bad…\n"
-	.string "I think you'd like my HAUNTER.$"
+	.string "싫어? 아쉽네…\n"
+	.string "내 고우스트를 좋아할 줄 알았는데.$"
 
 PewterCity_PokemonCenter_Text_NotRequestedMon:
-	.string "Hmm, that's not a {STR_VAR_1}.\n"
-	.string "That's not what I'm looking for.$"
+	.string "음 그건 {STR_VAR_1}{K_IGA} 아닌데.\n"
+	.string "내가 찾는 포켓몬이 아니야.$"
 
 PewterCity_PokemonCenter_Text_TradeCompleted:
-	.string "How's that HAUNTER treating you?\n"
-	.string "It's a real trickster!$"
+	.string "고우스트는 잘 지내?\n"
+	.string "정말 장난꾸러기라니까!$"
 
 PewterCity_PokemonCenter1F_Text_BugCatcher:
-	.string "Most POKéMON get drowsy if they hear a\n"
-	.string "JIGGLYPUFF singing.\p"
-	.string "There are several moves that can be\n"
-	.string "used only while a POKéMON is asleep.$"
+	.string "푸린의 노랫소리를 들으면...\n"
+	.string "대부분의 포켓몬은 졸려져\p"
+	.string "잠들어 있을 때 쓰는 기술이\n"
+	.string "몇 개 있지!$"

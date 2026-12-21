@@ -659,56 +659,62 @@ AzaleaTown_Gym_EventScript_Statue2::
 	end
 
 AzaleaTown_Gym_Text_GymStatue:
-	.string "AZALEA POKéMON GYM$"
+	.string "고동마을 포켓몬체육관$"
 
 AzaleaTown_Gym_Text_GymStatueCertified:
-	.string "AZALEA TOWN POKéMON GYM\p"
-	.string "BUGSY'S CERTIFIED TRAINERS:\n"
+	.string "고동마을 포켓몬체육관\p"
+	.string "관장 호일\n"
+	.string "인정 트레이너!\l"
 	.string "{PLAYER}$"
 
 AzaleaTown_Gym_Text_BugsyIntro:
-	.string "I'm BUGSY!\p"
-	.string "I never lose when it comes\n"
-	.string "to bug POKéMON.\p"
-	.string "My research is going to make me the\n"
-	.string "authority on bug POKéMON!\p"
-	.string "Let me demonstrate all I've\n"
-	.string "learned from my studies.$"
+	.string "호일: 내 이름은 호일!\n"
+	.string "벌레포켓몬에 대한 것이라면\l"
+	.string "누구한테도 지지 않아!\p"
+	.string "누가 뭐라고 하든 장래에는\n"
+	.string "벌레포켓몬 연구로\l"
+	.string "훌륭한 박사님이 될 거니까!\p"
+	.string "그러니까 내\n"
+	.string "연구 성과를 보여줄게.$"
 
 AzaleaTown_Gym_Text_BugsyBeaten:
-	.string "Whoa, amazing! You're an\n"
-	.string "expert on POKéMON!\p"
-	.string "My research isn't complete\n"
-	.string "yet.\p"
-	.string "OK, you win. Take this\n"
-	.string "BADGE.$"
+	.string "호일: 우와 대단해!\n"
+	.string "너 포켓몬을 잘 아는구나!\p"
+	.string "아-아\n"
+	.string "내 연구는 아직 멀었어!\p"
+	.string "응! 알았어\n"
+	.string "이 배지를 가지고 가!$"
 
 AzaleaTown_Gym_Text_ReceivedHiveBadge:
-	.string "{PLAYER} received HIVEBADGE.$"
+	.string "{PLAYER}{K_EUNNEUN} 호일에게\n"
+	.string "인섹트배지를 받았다!$"
 
 AzaleaTown_Gym_Text_HiveBadgeSpeech:
-	.string "Do you know the benefits\n"
-	.string "of HIVEBADGE?\p"
-	.string "If you have it, POKéMON up\n"
-	.string "to L30 will obey you,\l"
-	.string "even traded ones.\p"
-	.string "POKéMON that know CUT will be able\n"
-	.string "to use it outside of battle too.\p"
-	.string "Here, I also want you to\n"
-	.string "have this.$"
+	.string "호일: 인섹트배지의\n"
+	.string "효과는 알고 있니?\p"
+	.string "인섹트배지를 달고 있으면\n"
+	.string "다른 사람에게 받은 포켓몬이라도\l"
+	.string "레벨 30까지의 포켓몬이\l"
+	.string "잘 따르게 돼!\p"
+	.string "또 풀베기를 배운\n"
+	.string "포켓몬은 싸우지 않을 때도\l"
+	.string "그 기술을 쓸 수 있어!\p"
+	.string "그리고 이것도 가지고 가!$"
 
 AzaleaTown_Gym_Text_FuryCutterSpeech:
-	.string "TM89 contains U-TURN.\p"
-	.string "U-TURN lets you do damage and\n"
-	.string "switch your POKéMON in the same\l"
-	.string "turn!\p"
-	.string "Isn't that great?\n"
-	.string "I discovered it!$"
+	.string "기술머신89의 내용물은 유턴이야!\p"
+	.string "상대에게 데미지를 준 다음\n"
+	.string "같은 턴에 포켓몬을 교체할 수 있지!\p"
+	.string "어때 대단하지?\n"
+	.string "내가 발견했단다!$"
 
 AzaleaTown_Gym_Text_BugsyAdvice:
-	.string "Bug POKéMON are deep. There are\n"
-	.string "many mysteries to be explored.\p"
-	.string "Study your favorites thoroughly.$"
+	.string "호일: 벌레포켓몬은\n"
+	.string "깊이가 있어.\p"
+	.string "아직 연구할 것이\n"
+	.string "많이 있거든.\p"
+	.string "너도 좋아하는 포켓몬\n"
+	.string "철저하게 조사해보면 어때?$"
 
 AzaleaTown_Gym_Text_BugsyRematch:
 	.string "Wow, you're the JOHTO CHAMPION now!\p"
@@ -723,87 +729,89 @@ AzaleaTown_Gym_Text_BugsyRematchDefeat:
 	.string "My research must not be complete...$"
 
 AzaleaTown_Gym_Text_BugCatcherBennySeen:
-	.string "Bug POKéMON evolve young. So they\n"
-	.string "get stronger that much faster.$"
+	.string "벌레포켓몬은 진화가 빨라!\n"
+	.string "알아? 그만큼\l"
+	.string "빨리 강해진다는 거야!$"
 
 AzaleaTown_Gym_Text_BugCatcherBennyBeaten:
-	.string "Just evolving isn't enough!$"
+	.string "진화시킨 것만으로는 안되는가$"
 
 AzaleaTown_Gym_Text_BugCatcherBennyAfter:
-	.string "POKéMON become stronger\n"
-	.string "if they evolve. Really!$"
+	.string "포켓몬은 진화하면\n"
+	.string "더 강해져. 정말이야!$"
 
 AzaleaTown_Gym_Text_BugCatcherAlSeen:
-	.string "Bug POKéMON are cool and tough!\n"
-	.string "I'll prove it to you!$"
+	.string "벌레포켓몬은 멋지고 강해!\n"
+	.string "내가 증명해 주겠어!$"
 
 AzaleaTown_Gym_Text_BugCatcherAlBeaten:
-	.string "You proved how tough you are…$"
+	.string "네가 얼마나 강한지를 알게 되었다!$"
 
 AzaleaTown_Gym_Text_BugCatcherAlAfter:
-	.string "They're so cool, but most girls\n"
-	.string "don't like bug POKéMON.\p"
-	.string "I don't know why…$"
+	.string "벌레포켓몬은 이렇게 멋진데\n"
+	.string "여자애들은 대부분 싫어해.\p"
+	.string "왜 그런지 모르겠어...$"
 
 AzaleaTown_Gym_Text_BugCatcherJoshSeen:
-	.string "You saved all the SLOWPOKE?\n"
-	.string "Whew, you're mighty!\p"
-	.string "But my grown-up POKéMON are\n"
-	.string "pretty tough too!$"
+	.string "야돈을 구해줬다고?\n"
+	.string "꽤 하는데\p"
+	.string "하지만 나의 포켓몬도\n"
+	.string "열심히 키워서 꽤 강하지!$"
 
 AzaleaTown_Gym_Text_BugCatcherJoshBeaten:
-	.string "Urrgggh!$"
+	.string "으으으...$"
 
 AzaleaTown_Gym_Text_BugCatcherJoshAfter:
-	.string "I guess I should teach them\n"
-	.string "better moves…$"
+	.string "더 좋은 기술을\n"
+	.string "가르쳐야 할 것 같아...$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1Seen:
-	.string "AMY: Hi! Are you challenging\n"
-	.string "the LEADER? No way!$"
+	.string "루비: 관장님에게 \n"
+	.string "도전하는 건가요-?\l"
+	.string "그거 무리예요 무리-$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1Beaten:
-	.string "AMY & MAY: Oh, double\n"
-	.string "goodness!$"
+	.string "루비와 루미: 에고 에고네요.$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay1After:
-	.string "AMY: You're really strong!\p"
-	.string "But BUGSY's even stronger!\n"
-	.string "His SCYTHER's CUT almost\l"
-	.string "always makes critical hits!$"
+	.string "루비: 너 정말 강하구나!\p"
+	.string "하지만 호일님은 더 강해!\p"
+	.string "호일님의 스라크는 연속자르기를\n"
+	.string "쓸수록 위력이 강해져!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2Seen:
-	.string "MAY: You want to see the\n"
-	.string "LEADER? Good luck!\p"
-	.string "BUGSY is so strong!\n"
-	.string "His SCYTHER's CUT always\l"
-	.string "seems to crit!$"
+	.string "루미: 관장님을 만나고 싶어?\n"
+	.string "행운을 빌어!\p"
+	.string "호일님은 정말 강하거든!\p"
+	.string "스라크의 연속자르기는 계속 맞으면\n"
+	.string "점점 더 아파질 거야!$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2Beaten:
-	.string "AMY & MAY: Oh, double\n"
-	.string "goodness!$"
+	.string "루비와 루미: 에고 에고네요.$"
 
 AzaleaTown_Gym_Text_TwinsAmyMay2After:
-	.string "MAY: Our bug POKéMON lost!\n"
-	.string "Oh, what a shame.\p"
-	.string "BUGSY's won't lose though!\p"
-	.string "His PINECO makes short work\n"
-	.string "of ROCK-type POKéMON!$"
+	.string "루미: 우리 벌레포켓몬이 졌어!\n"
+	.string "아쉽다.\p"
+	.string "하지만 호일님의 포켓몬은\n"
+	.string "지지 않을 거야!\p"
+	.string "피콘은 구르기로 불꽃타입이나\n"
+	.string "비행타입의 약점을 찌를 수 있거든!$"
 
 AzaleaTown_Gym_Text_GymGuide:
-	.string "Yo, challenger!\p"
-	.string "BUGSY's young, but his knowledge\n"
-	.string "of bug POKéMON is for real.\p"
-	.string "It's going to be tough\n"
-	.string "without my advice.\p"
-	.string "Let's see… BUGSY's bagworm POKéMON\n"
-	.string "knows a move that covers its\l"
-	.string "ROCK-type weakness.\p"
-	.string "Oh, and don't forget about those\n"
-	.string "nasty critical hits! Good luck!$"
+	.string "여어, 도전자!\p"
+	.string "호일은 어리지만 벌레포켓몬에 대한\n"
+	.string "지식만큼은 진짜야.\p"
+	.string "내 조언이 없으면 힘들겠지.\p"
+	.string "어디 보자... 호일의 피콘은\n"
+	.string "바위타입 기술에 약하지만,\p"
+	.string "구르기로 불꽃타입이나 비행타입에\n"
+	.string "맞설 수 있으니 방심하지 마!\p"
+	.string "그리고 스라크의 연속자르기도\n"
+	.string "계속 맞지 않도록 조심해! 행운을 빈다!$"
 
 AzaleaTown_Gym_Text_GymGuideWin:
-	.string "Well done! That was a great\n"
-	.string "clash of talented young trainers.\p"
-	.string "With people like you, the\n"
-	.string "future of POKéMON is bright!$"
+	.string "제법인데!\n"
+	.string "어린 트레이너끼리의\l"
+	.string "세찬 배틀...\p"
+	.string "포켓몬 세계의\n"
+	.string "미래는 밝다!$"

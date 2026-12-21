@@ -250,10 +250,10 @@ SSAqua_1F_Movement_GrandpaLeave:
 	step_end
 
 SSAqua_1F_Text_Sailor1_ToVermilion:
-    .string "FAST SHIP S.S.AQUA is en route to\n"
-    .string "VERMILION CITY.\p"
-    .string "We will make an announcement when\n"
-    .string "we arrive.$"
+	.string "쾌속선 아쿠아호는\n"
+	.string "갈색시티로 향하고 있습니다.\p"
+	.string "갈색시티의 항구에 도착하면\n"
+	.string "방송으로 알려 드리겠습니다.$"
 
 SSAqua_1F_Text_Sailor1_ToOlivine:
     .string "FAST SHIP S.S.AQUA is en route to\n"
@@ -262,31 +262,34 @@ SSAqua_1F_Text_Sailor1_ToOlivine:
     .string "we arrive.$"
 
 SSAqua_1F_Text_Sailor2_FirstTime:
-    .string "Here's your cabin.\p"
-    .string "If your POKéMON are hurt, take a\n"
-    .string "nap in the bed.\p"
-    .string "That will heal them.$"
+	.string "네 방은 여기야\p"
+	.string "포켓몬들이 상처를 입었다면\n"
+	.string "침대에서 쉬는 게 좋아\l"
+	.string "모두 건강해질 테니까$"
 
 SSAqua_1F_Text_Sailor3:
-    .string "The passengers are all trainers.\p"
-    .string "They're all itching to battle in\n"
-    .string "their cabins.$"
+	.string "배에 탄 손님들은\n"
+	.string "모두 트레이너란다.\p"
+	.string "방에서 대전 상대를\n"
+	.string "기다리고 있지.$"
 
 SSAqua_1F_Text_Grandpa:
-    .string "Whoa! Excuse me. I was in a hurry!\p"
-    .string "My granddaughter is missing!\p"
-    .string "She's just a wee girl. If you see\n"
-    .string "her, please let me know!$"
+	.string "미안하구나 얘야!\n"
+	.string "할아버지가 너무 당황해서 그만...!\p"
+	.string "우리 손녀가 없어져서\n"
+	.string "찾고 있단다!\l"
+	.string "어린 여자아이란다!\l"
+	.string "발견하면 알려줬으면 좋겠구나!$"
 
 SSAqua_1F_Text_Sailor1_InOlivine:
     .string "FAST SHIP S.S.AQUA has arrived in\n"
     .string "OLIVINE CITY.$"
 
 SSAqua_1F_Text_Sailor1_InVermilion:
-    .string "FAST SHIP S.S.AQUA has arrived in\n"
-    .string "VERMILION CITY.$"
+	.string "쾌속선 아쿠아호는\n"
+	.string "갈색항에 도착했습니다!$"
 
 
 SSAqua_1F_Text_SailorDoorArrived:
-    .string "We have arrived in VERMILION CITY.\n"
-    .string "Would you like to disembark?$"
+	.string "갈색시티에 도착했습니다.\n"
+	.string "배에서 내리시겠습니까?$"

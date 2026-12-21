@@ -1,60 +1,63 @@
 BerryBlender_Text_BlendWithTheBlendMaster:
-	.string "BLEND MASTER: Indeed I am!\n"
-	.string "The BLEND MASTER am I!\p"
-	.string "Blend with me, and you shall witness\n"
-	.string "the mastery I bring to blending!$"
+	.string "명인: 그래 내가 바로!\n"
+	.string "블렌드 명인일세!\p"
+	.string "함께 돌려서\n"
+	.string "내 훌륭한 기술을 보는 게 좋을 걸세$"
 
 BerryBlender_Text_SeeMyMasteryInAction:
-	.string "BLEND MASTER: Hmmm! So, you wish to\n"
-	.string "see my mastery in action?$"
+	.string "명인: 흐으으음! 그대\n"
+	.string "내 훌륭한 기술을 보고 싶은 겐가?$"
 
 BerryBlender_Text_TooBusyNowIsee:
-	.string "Hmmm!\p"
-	.string "So, you are too busy now, I see!\p"
-	.string "But fear not!\n"
-	.string "I shall be here all day!\l"
-	.string "Hurry back from your errand!$"
+	.string "흐으으음!\p"
+	.string "지금은 바쁜 듯하구먼!\p"
+	.string "안심하는 좋다네!\n"
+	.string "나는 오늘 쭉 여기 있겠네.\l"
+	.string "볼일이 있다면 바로 오게!$"
 
 BerryBlender_Text_BlendMasterNoBerries:
-	.string "Hmmm!\p"
-	.string "You haven't got a single BERRY!\p"
-	.string "I shall be here all day!\n"
-	.string "Hurry back with some BERRIES!$"
+	.string "흐으으음! 그대\p"
+	.string "나무열매를 지니고 있지 않구먼!\p"
+	.string "나는 오늘 쭉 여기 있을 테니\n"
+	.string "빨리 나무열매를 찾아서 오게나!$"
 
 BerryBlender_Text_BlendMasterKnowHowToMakePokeblocks:
-	.string "Of course!\n"
-	.string "Of course!\p"
-	.string "Incidentally…\n"
-	.string "You do know how to blend {POKEBLOCK}S\l"
-	.string "from BERRIES?$"
+	.string "그렇지!\n"
+	.string "그렇지!\p"
+	.string "그나저나 자네...\n"
+	.string "당연히 포켓몬스낵을 만드는\l"
+	.string "방법은 알고 있겠지?$"
 
 BerryBlender_Text_BlendMasterExplainBerryBlending:
-	.string "Hmmm!\p"
-	.string "Ah, but it is a simple process!\p"
-	.string "When the BLENDER's arrow comes to\n"
-	.string "your marker, just press the A Button.\p"
-	.string "That's all you have to do.\p"
-	.string "When you see how precisely I press\n"
-	.string "the A Button, you will understand.$"
+	.string "흐으으음!\p"
+	.string "뭐어 간단한 걸세!\p"
+	.string "나무열매블렌더의 마크가\n"
+	.string "자신이 있는 쪽으로 오면\l"
+	.string "버튼을 누르는 게 다라네!\p"
+	.string "내 완벽한 손짓을 본다면\n"
+	.string "바로 알 수 있을 걸세!$"
 
 BerryBlender_Text_BlendMasterLetsBerryBlender:
-	.string "Fine!\p"
-	.string "Let's get started, then!\p"
-	.string "All together with the BLEND MASTER,\n"
-	.string "let's BERRY BLENDER!$"
+	.string "좋네!\p"
+	.string "그럼 시작해 봅세!\p"
+	.string "명인과 함께\n"
+	.string "렛츠 나무열매블렌더!$"
 
 BerryBlender_Text_BlendMasterNoPokeblockCase:
-	.string "Hmmm!\p"
-	.string "You don't appear to have gotten\n"
-	.string "the {POKEBLOCK} CASE!\p"
-	.string "I shall be here all day!\n"
-	.string "Obtain the {POKEBLOCK} CASE and hurry back!$"
+	.string "흐으으음!\p"
+	.string "그대 포켓몬스낵케이스를\n"
+	.string "아직 가지고 있지 않구먼!\p"
+	.string "나는 오늘 쭉 여기 있을 테니\n"
+	.string "포켓몬스낵케이스를 얻고 나서\l"
+	.string "다시 오게나!$"
 
 BerryBlender_Text_BlendMasterPokeblockCaseFull:
-	.string "Hmmm!\p"
-	.string "Your {POKEBLOCK} CASE appears to be full!\p"
-	.string "I shall be here all day!\n"
-	.string "Use some {POKEBLOCK}S and hurry back!$"
+	.string "흐으으음!\p"
+	.string "그대 포켓몬스낵케이스가\n"
+	.string "가득 찬 모양이구먼!\p"
+	.string "나는 오늘 쭉 여기 있을 테니\n"
+	.string "포켓몬스낵을 줄이고 나서\l"
+	.string "다시 오게나!$"
 
 BerryBlender_Text_WhoaAwesome:
 	.string "Whoa!\n"

@@ -27,24 +27,27 @@ Route12_House_EventScript_SuperRodGot::
 	end
 
 Route12_House_Text_OfferSuperRod:
-	.string "I'm the FISHING GURU's younger\n"
-	.string "brother.\p"
-	.string "I can see that you like fishing.\p"
-	.string "There's no doubt in my mind at\n"
-	.string "all!\p"
-	.string "So? I know I'm right.$"
+	.string "나는 낚시아저씨의 동생!\p"
+	.string "너는...\n"
+	.string "왠지 낚시를 좋아할 것 같은\l"
+	.string "얼굴을 하고 있구나-\p"
+	.string "어때! 맞았지?\n"
+	.string "내 사람 보는 눈이\l"
+	.string "날카롭다고 하더라고!$"
 
 Route12_House_Text_GiveSuperRod:
-	.string "Yes, yes. Just as I thought!\p"
-	.string "Here, fishing fan! Take this--\n"
-	.string "it's a SUPER ROD.$"
+	.string "음 음!\n"
+	.string "생각한 대로군!\p"
+	.string "낚시를 좋아하는 너에게 이것을 주마\n"
+	.string "이름하여 대단한낚싯대이지!$"
 
 Route12_House_Text_GaveSuperRod:
-	.string "Try your hand at fishing wherever\n"
-	.string "there is water.\p"
-	.string "Remember--you can catch different\n"
-	.string "POKéMON using different RODS.$"
+	.string "다양한 곳에서\n"
+	.string "낚시를 즐기길 바란다!\p"
+	.string "낚싯대가 바뀌면\n"
+	.string "잡히는 포켓몬도 바뀌지!$"
 
 Route12_House_Text_DontWantSuperRod:
-	.string "Huh? My own eyes deceived me?$"
+	.string "얼라리?\n"
+	.string "나의 예상이 빗나갔군...$"
 

@@ -22,8 +22,8 @@ TohjoFalls_GiovanniRoom_EventScript_Radio::
 	end
 
 TohjoFalls_GiovanniRoom_Text_RadioObject::
-	.string "A radio...\n"
-	.string "The battery is dead...$"
+	.string "라디오다...\n"
+	.string "건전지가 다 되었다...$"
 
 TohjoFalls_GiovanniRoom_CancelScene::
 	setvar VAR_TOHJO_FALLS_GIOVANNI_STATE, 0
@@ -189,45 +189,46 @@ TohjoFalls_Movement_GiovanniLeave:
 	step_end
 
 TohjoFalls_GiovanniRoom_Text_Radio:
-	.string "RADIO: ... ...\n"
-	.string "Ahem, we are TEAM ROCKET!\l"
-	.string "After three years of preparation,\l"
-	.string "we have risen again from the ashes!\l"
-	.string "GIOVANNI! Can you hear us?\l"
-	.string "We did it!\l"
-	.string "Where is our boss?\l"
-	.string "Is he listening?$"
+	.string "라디오: ... ...\n"
+	.string "에헴, 우리는 로켓단이다!\l"
+	.string "3년간의 노력이 성과를 얻어\l"
+	.string "지금 여기에 로켓단의\l"
+	.string "부활을 선언한다-!\l"
+	.string "비주기님-! 들리십니까-?\l"
+	.string "우리가 드디어 해냈습니다-!\l"
+	.string "우리 보스는 어디에 계신가요?\l"
+	.string "듣고 계십니까?$"
 
 TohjoFalls_GiovanniRoom_Text_GiovanniIntro:
-	.string "GIOVANNI: ...\p"
-	.string "I don't know why you have come\n"
-	.string "here.\p"
-	.string "Anyway, I have to warn you that\n"
-	.string "this is not a place for kids like\l"
-	.string "you.\p"
-	.string "You have a certain look.\n"
-	.string "It reminds me of the kid who stood\l"
-	.string "in front of me three years ago...\p"
-	.string "You have the same eyes...\p"
-	.string "...\p"
-	.string "I'm on my way to GOLDENROD CITY\n"
-	.string "to answer the call and join my team.\l"
-	.string "Are you going to get in my way?$"
+	.string "비주기: ...\p"
+	.string "네가 왜 여기까지 왔는지는\n"
+	.string "모르겠다.\p"
+	.string "하지만 이곳은 너 같은\n"
+	.string "어린아이가 올 곳이 아니야.\p"
+	.string "그 눈빛...\p"
+	.string "3년 전이 떠오르는군.\p"
+	.string "내 앞을 가로막던\n"
+	.string "그때의 아이...\l"
+	.string "그 녀석과 같은 눈을 하고 있어...\p"
+	.string "...... ...... ......\p"
+	.string "동료의 부름에 응하기 위해\n"
+	.string "금빛시티로 향하는\l"
+	.string "나를 방해하는 거냐!?$"
 
 TohjoFalls_GiovanniRoom_Text_GiovanniBeforeBattle:
-	.string "My old associates need me...\n"
-	.string "We will not repeat the failure of\l"
-	.string "three years ago!$"
+	.string "옛 친구들이\n"
+	.string "나를 필요로 하고 있다...\p"
+	.string "3년 전의 실패는\n"
+	.string "이제 두 번 다시 반복하지 않아!$"
 
 TohjoFalls_GiovanniRoom_Text_GiovanniDefeat:
-	.string "What in the world are you?$"
+	.string "너 뭐하는 녀석이냐?$"
 
 TohjoFalls_GiovanniRoom_Text_GiovanniAfter:
-	.string "GIOVANNI: How is this possible...?\n"
-	.string "The past three years have been a\l"
-	.string "waste...?\p"
-	.string "How can a kid like you manage to\n"
-	.string "destroy my dream once again?\p"
-	.string "The precious dream of TEAM ROCKET\n"
-	.string "has become little more than an\l"
-	.string "illusion...$"
+	.string "비주기: 어 어째서냐...!\p"
+	.string "내 3년간은\n"
+	.string "시간 낭비였나...!\p"
+	.string "또 다시 이런 어린애한테\n"
+	.string "내 야망이 박살 나다니!\p"
+	.string "로켓단 최고의 꿈이\n"
+	.string "환상이 되어 사라져 간다...$"

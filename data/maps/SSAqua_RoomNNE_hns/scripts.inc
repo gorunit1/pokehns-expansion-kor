@@ -12,25 +12,25 @@ SSAqua_RoomNNE_EventScript_Carol::
 	end
 
 SSAqua_RoomNNE_Text_CooltrainermSeanSeen:
-    .string "I'm going to KANTO\n"
-    .string "to test my skills.$"
+	.string "관동에 가서\n"
+	.string "실력을 겨룰 거야!$"
 
 SSAqua_RoomNNE_Text_CooltrainermSeanBeaten:
-    .string "I wanted to win!$"
+	.string "이기고 싶었는데...!$"
 
 SSAqua_RoomNNE_Text_CooltrainermSeanAfterBattle:
-    .string "Trainers from JOHTO\n"
-    .string "can battle with KANTO\l"
-    .string "GYM LEADERS.$"
+	.string "성도의 트레이너도\n"
+	.string "관동의 체육관 관장과\l"
+	.string "싸울 수 있단다!$"
 
 SSAqua_RoomNNE_Text_CooltrainerfCarolSeen:
-    .string "I'm training to\n"
-    .string "become the CHAMP!$"
+	.string "나도 챔피언을\n"
+	.string "목표로 열심히 하고 있어!$"
 
 SSAqua_RoomNNE_Text_CooltrainerfCarolBeaten:
-    .string "What's so different\n"
-    .string "between us?$"
+	.string "나와 너\n"
+	.string "무엇이 다를까...!?$"
 
 SSAqua_RoomNNE_Text_CooltrainerfCarolAfterBattle:
-    .string "I'm going to beat\n"
-    .string "you someday!$"
+	.string "언젠가 꼭\n"
+	.string "너를 이기고 말겠어!$"

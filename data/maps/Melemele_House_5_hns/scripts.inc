@@ -42,16 +42,16 @@ Melemele_House5_Son_Movement:
 	step_end
 
 Melemele_House5_Mom_Text_0:
-	.string "I'm thinking of moving to the ALOLA\n"
-	.string "region with my son, ELIO.\p"
-	.string "We're just getting a little taste here\n"
-	.string "on the ISLES!$"
+	.string "아들 영태와 함께\n"
+	.string "알로라지방으로 이사할까 해요.\p"
+	.string "이 제도에서 미리\n"
+	.string "분위기를 맛보는 중이죠!$"
 
 Melemele_House5_Son_Text_0:
-	.string "Hehe... tag is so fun!$"
+	.string "헤헤... 술래잡기는 정말 재미있어!$"
 
 Melemele_House5_Son_Text_1:
-	.string "Try to catch me MEOWTH!$"
+	.string "나옹! 날 잡아봐!$"
 
 Melemele_House5_Cat_Text_0:
-	.string "Mwaaawwwrrrrrrrr!!!$"
+	.string "냐아아아아옹!!!$"

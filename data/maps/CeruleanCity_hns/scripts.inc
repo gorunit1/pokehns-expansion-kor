@@ -24,34 +24,31 @@ CeruleanCity_EventScript_Guard::
 	end
 
 CeruleanCity_Text_ThisIsCeruleanCave::
-    .string "This is CERULEAN CAVE.\p"
-    .string "Horribly strong POKéMON live inside\n"
-    .string "there.\p"
-    .string "It takes a very special TRAINER to\n"
-    .string "be allowed inside there.\p"
-    .string "You'd have to be strong enough to\n"
-    .string "become the KANTO POKéMON LEAGUE\l"
-    .string "CHAMPION for starters.\p"
-    .string "And, you would have to have\n"
-    .string "made a great achievement.$"
+	.string "이곳은 블루시티 동굴이야.\p"
+	.string "안에는 무섭게 강한\n"
+	.string "포켓몬들이 살고 있지.\p"
+	.string "아주 특별한 트레이너만\n"
+	.string "들어갈 수 있어.\p"
+	.string "우선 관동 포켓몬리그의\n"
+	.string "챔피언이 될 만큼 강해야 하고\l"
+	.string "커다란 업적도 세워야 하지.$"
 
 CeruleanCity_Text_CooltrainerM1:
-	.string "KANTO's POWER PLANT?\p"
-	.string "It's near the end of ROUTE 9, the\n"
-	.string "road that heads east from here.\p"
-	.string "I think there was an accident of\n"
-	.string "some sort there.$"
+	.string "관동의 발전소라면\n"
+	.string "동쪽으로 늘어져 있는\l"
+	.string "9번도로 앞이란다.\p"
+	.string "사고가 있었던 것 같지만$"
 
 CeruleanCity_Text_CooltrainerM2:
-	.string "You're collecting every single\n"
-	.string "kind of POKéMON?\p"
-	.string "That must be quite a challenge,\n"
-	.string "but it sounds fun too.$"
+	.string "오호!\n"
+	.string "모든 포켓몬을 모으고 있어?\p"
+	.string "힘들겠지만\n"
+	.string "보람도 있는 일이겠지.$"
 
 CeruleanCity_Text_SuperNerd:
-	.string "The CAPE in the north is a good\n"
-	.string "place for dates.\p"
-	.string "Girls like it!$"
+	.string "북쪽에 있는 호수공원은\n"
+	.string "여자아이들에게 인기 있는\l"
+	.string "데이트 장소란다!$"
 
 CeruleanCity_EventScript_Slowbro::
 	lock
@@ -64,7 +61,7 @@ CeruleanCity_EventScript_Slowbro::
 	end
 
 CeruleanCity_Text_Slowbro:
-	.string "SLOWBRO: Yarah?$"
+	.string "야도란: 야-아?$"
 
 CeruleanCity_EventScript_SlowbroWoman::
 	msgbox CeruleanCity_Text_CooltrainerF1, MSGBOX_NPC
@@ -83,11 +80,12 @@ CeruleanCity_EventScript_SlowbroWoman::
 	end
 
 CeruleanCity_Text_CooltrainerF1:
-	.string "My SLOWBRO and I make an awesome\n"
-	.string "combination!$"
+	.string "나랑 야도란의 콤비\n"
+	.string "대단하거든!$"
 
 CeruleanCity_Text_CooltrainerF2:
-	.string "SLOWBRO, show me your CONFUSION!$"
+	.string "자 야도란\n"
+	.string "염동력을 발휘해라!$"
 
 CeruleanCity_Text_CooltrainerF3:
 	.string "…$"
@@ -102,20 +100,20 @@ CeruleanCity_EventScript_FisherDuringRocket::
 	end
 
 CeruleanCity_Text_Fisher:
-	.string "I'm a huge fan of CERULEAN GYM's\n"
-	.string "MISTY.$"
+	.string "블루시티 체육관의 이슬!\n"
+	.string "나 열성팬이야!$"
 
 CeruleanCity_Text_Fisher_RocketTip:
-	.string "I saw this shady guy go off toward\n"
-	.string "CERULEAN's CAPE.$"
+	.string "검은 옷의 수상한 녀석이\n"
+	.string "호수공원 쪽으로 도망갔어!$"
 
 CeruleanCity_EventScript_Youngster::
 	msgbox CeruleanCity_Text_Youngster1, MSGBOX_NPC
 	end
 
 CeruleanCity_Text_Youngster1:
-	.string "The cave north of town has\n"
-	.string "horribly powerful POKéMON in it.$"
+	.string "마을 북쪽 동굴에는\n"
+	.string "무섭게 강한 포켓몬이 살고 있대.$"
 
 CeruleanCity_Text_Youngster2:
 	.string "Ayuh?\p"
@@ -142,30 +140,28 @@ CeruleanCity_EventScript_CapeSign::
 	end
 
 CeruleanCity_Text_Sign:
-	.string "CERULEAN CITY\p"
-	.string "A Mysterious Blue Aura Surrounds It$"
+	.string "이곳은 블루시티\n"
+	.string "블루는 바닷빛 신비의 색깔$"
 
 CeruleanCity_Text_GymSign:
-	.string "CERULEAN CITY\n"
-	.string "POKéMON GYM\n"
-	.string "LEADER: MISTY\p"
-	.string "The Tomboyish Mermaid$"
+	.string "블루시티 포켓몬체육관\n"
+	.string "관장 이슬\l"
+	.string "말괄량이 인어$"
 
 CeruleanCity_Text_BikeShopSign:
-	.string "There's a notice here…\p"
-	.string "The BIKE SHOP has moved to\n"
-	.string "GOLDENROD CITY in JOHTO…$"
+	.string "...전단지가 붙어 있다!\p"
+	.string "...미라클사이클은\n"
+	.string "성도의 금빛시티로\l"
+	.string "이사했습니다...$"
 
 CeruleanCity_Text_PoliceSign:
-	.string "There's a notice here…\p"
-	.string "Stamp out thievery and make the\n"
-	.string "city a friendlier, more cheerful\l"
-	.string "place!\p"
-	.string "CERULEAN POLICE$"
+	.string "...전단이 붙어 있다!\p"
+	.string "도둑질은 하지 맙시다\n"
+	.string "모두 사이좋게 밝은 마을\l"
+	.string "     ...블루시티 경찰로부터$"
 
 CeruleanCity_Text_CapeSign:
-	.string "CERULEAN CAPE\n"
-	.string "AHEAD$"
+	.string "이 앞은 호수공원$"
 
 CeruleanCity_Text_LockedDoor:
 	.string "It's locked…$"

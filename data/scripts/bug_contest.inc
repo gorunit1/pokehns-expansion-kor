@@ -123,80 +123,76 @@ BugContest_EventScript_SideEnd::
 	end
 
 BugContest_Text_Judging0::
-	.string "The contest has now concluded.\n"
-	.string "Please pick the POKéMON you would\l"
-	.string "like to keep and have judged.$"
+	.string "대회가 끝났습니다.\p"
+	.string "데려갈 포켓몬을 선택해 주세요.\n"
+	.string "선택한 포켓몬으로 심사합니다.$"
 
 BugContest_Text_Judging1::
-	.string "We will now judge the POKéMON\n"
-	.string "you've caught.\p"
-	.string "...................\n"
-	.string "...................\p"
-	.string "We have chosen the winners! Are\n"
-	.string "ready for this?$"
+	.string "여러분이 잡은 포켓몬의\n"
+	.string "심사를 하겠습니다!\p"
+	.string "...... ...... ......\n"
+	.string "...... ...... ......\p"
+	.string "결과 발표-!!\n"
+	.string "짜자잔-!!$"
 
 BugContest_Text_WrongChoiceMon:
-	.string "Please pick the POKéMON you would\n"
-	.string "like to keep and have judged.$"
+	.string "심사를 받고 데려갈\n"
+	.string "포켓몬을 골라 주십시오.$"
 
 BugContest_Text_DidntCatch:
-	.string "Oh no! You didn't catch a POKéMON.\n"
-	.string "You've forfeited the competition.\p"
-	.string "Your party will now be returned.$"
+	.string "이런! 포켓몬을 잡지 못하셨군요.\n"
+	.string "대회 참가를 포기하신 것으로\l"
+	.string "처리하겠습니다.\p"
+	.string "맡아 두었던 포켓몬을\n"
+	.string "돌려드리겠습니다.$"
 
 BugContest_Text_TimesUp:
-	.string "Ding-dong! Time's up!$"
+	.string "딩동! 시간이 되었습니다!$"
 
 BugContest_Text_WhiteOut:
 	.string "{PLAYER} is out of useable POKéMON.\n"
 	.string "{PLAYER} forfeited the contest.$"
 
 BugContest_Text_First1:
-	.string "Placing third is the COOLTRAINER\n"
-	.string "BELINDA, who caught a wriggling\l"
-	.string "BUTTERFREE!$"
+	.string "3등은 건강한 버터플을 잡은\n"
+	.string "엘리트 트레이너 벨린다님입니다!$"
 BugContest_Text_First2:
-	.string "Placing second is the BUGCATCHER\n"
-	.string "SHAUN, who caught a writhing\l"
-	.string "PINSIR!$"
+	.string "2등은 기운찬 쁘사이저를 잡은\n"
+	.string "곤충채집소년 숀님입니다!$"
 BugContest_Text_First3:
-	.string "This Bug-Catching Contest Winner\n"
-	.string "is...\p"
-	.string "{PLAYER}, who caught a whopping\n"
-	.string "{STR_VAR_1}!$"
+	.string "그리고! 이번 대회\n"
+	.string "1등인 우승자는...\p"
+	.string "{STR_VAR_1}{K_EULREUL} 잡은\n"
+	.string "{PLAYER}님입니다!$"
 
 BugContest_Text_Second1:
-	.string "Placing third is the COOLTRAINER\n"
-	.string "BELINDA, who caught a wriggling\l"
-	.string "BUTTERFREE!$"
+	.string "3등은 건강한 버터플을 잡은\n"
+	.string "엘리트 트레이너 벨린다님입니다!$"
 BugContest_Text_Second2:
-	.string "Placing second is {PLAYER}, who\n"
-	.string "caught a writhing {STR_VAR_1}!$"
+	.string "2등은 기운찬 {STR_VAR_1}{K_EULREUL} 잡은\n"
+	.string "{PLAYER}님입니다!$"
 BugContest_Text_Second3:
-	.string "This Bug-Catching Contest Winner\n"
-	.string "is...\p"
-	.string "BUGCATCHER SHAUN, who caught a\n"
-	.string "whopping PINSIR!$"
+	.string "이번 곤충채집 대회의 우승자는...\p"
+	.string "커다란 쁘사이저를 잡은\n"
+	.string "곤충채집소년 숀님입니다!$"
 
 BugContest_Text_Third1:
-	.string "Placing third is {PLAYER}, who\n"
-	.string "caught a wriggling {STR_VAR_1}!$"
+	.string "3등은 건강한 {STR_VAR_1}{K_EULREUL} 잡은\n"
+	.string "{PLAYER}님입니다!$"
 BugContest_Text_Third2:
-	.string "Placing second is the COOLTRAINER\n"
-	.string "BELINDA, who caught a writhing\l"
-	.string "BUTTERFREE!$"
+	.string "2등은 기운찬 버터플을 잡은\n"
+	.string "엘리트 트레이너 벨린다님입니다!$"
 BugContest_Text_Third3:
-	.string "This Bug-Catching Contest Winner\n"
-	.string "is...\p"
-	.string "BUGCATCHER SHAUN, who caught a\n"
-	.string "whopping PINSIR!$"
+	.string "이번 곤충채집 대회의 우승자는...\p"
+	.string "커다란 쁘사이저를 잡은\n"
+	.string "곤충채집소년 숀님입니다!$"
 
 BugContest_Text_TakePartInFuture:
-	.string "Thank you for participating!\n"
-	.string "We hope you'll take part in the\l"
-	.string "future.$"
+	.string "참가해 주셔서 감사합니다!\n"
+	.string "다음에도 꼭 참가해 주세요!$"
 
 BugContest_Text_TransferAndReturn:
-	.string "Your chosen BUG POKéMON will now\n"
-	.string "be sent to the PC and your party\l"
-	.string "will be returned to you.$"
+	.string "선택한 벌레포켓몬은\n"
+	.string "PC로 보내 드리겠습니다.\p"
+	.string "맡아 두었던 포켓몬도\n"
+	.string "돌려드리겠습니다.$"

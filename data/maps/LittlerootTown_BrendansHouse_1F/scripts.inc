@@ -334,9 +334,9 @@ PlayersHouse_1F_Text_DidYouMeetProfBirch:
 	.string "PROF. BIRCH?$"
 
 PlayersHouse_1F_Text_YouShouldRestABit:
-	.string "MOM: How are you doing, {PLAYER}?\n"
-	.string "You look a little tired.\p"
-	.string "I think you should rest a bit.$"
+	.string "엄마: {PLAYER}{K_AYA} 잘 있었니?\n"
+	.string "조금 지쳐 보이네?\p"
+	.string "집에서 좀 쉬다 가렴$"
 
 PlayersHouse_1F_Text_TakeCareHoney:
 	.string "MOM: Take care, honey!$"

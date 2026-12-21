@@ -53,20 +53,17 @@ RuinsOfAlph_PuzzleAndRewardChambers_EventScript_GSBALL::
 	end
 
 RuinsOfAlph_B1F_Text_Presence:
-	.string "There is a strange presence here.$"
+	.string "뭔가의 기미가 느껴진다...$"
 
 RuinsOfAlph_B1F_Text_Hiker:
-	.string "This is a big room, but there's\n"
-	.string "nothing here.$"
+	.string "넓고 큰 방이지만\n"
+	.string "아무것도 없어.$"
 
 RuinsOfAlph_B1F_Text_Teacher:
-	.string "This place has a mystical\n"
-	.string "quality to it.\p"
-	.string "It feels sort of ethereal\n"
-	.string "even.$"
+	.string "장엄하다고들 말하던 곳인가?\n"
+	.string "신비한 장소네.$"
 
 RuinsOfAlph_B1F_Text_Gramps:
-	.string "Ancient buildings are often\n"
-	.string "tombs of kings.\p"
-	.string "Like the pyramids, for\n"
-	.string "instance.$"
+	.string "아주 오래전의 건물이라고 말하니까\n"
+	.string "임금님의 무덤을 연상해.\l"
+	.string "피라미드라든가 고분이라든가...$"

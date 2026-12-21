@@ -39,32 +39,34 @@ PewterCity_Gym_EventScript_Brock_Defeated::
 
 
 PewterCity_Gym_Text_Brock_Intro:
-	.string "BROCK: Wow, it's not often that we get a\n"
-	.string "challenger from JOHTO.\p"
-	.string "I'm BROCK, the PEWTER GYM LEADER.\p"
-	.string "I'm an expert on ROCK-type POKéMON.\p"
-	.string "My POKéMON are impervious to most\n"
-	.string "physical attacks. You'll have a hard\l"
-	.string "time inflicting any damage.\p"
-	.string "Come on!$"
+	.string "웅: 성도에서\n"
+	.string "도전해 오다니 희귀하구나!\p"
+	.string "나는 회색시티 포켓몬체육관\n"
+	.string "관장인 웅!\l"
+	.string "바위타입의 전문가야!\p"
+	.string "여간한 공격으로는\n"
+	.string "내 포켓몬들은 괜찮아\l"
+	.string "아무렇지 않다고!\p"
+	.string "덤벼 봐!$"
 
 PewterCity_Gym_Text_Brock_WinLoss:
-	.string "BROCK: Your POKéMON's powerful attacks\n"
-	.string "overcame my rock-hard defense…\p"
-	.string "You're stronger than I expected…\p"
-	.string "Go ahead--take this BADGE.$"
+	.string "웅: ...방어를 웃도는\n"
+	.string "강렬한 공격...\l"
+	.string "내 예상 이상이야...!\p"
+	.string "자 이 배지를 가져가렴!$"
 
 PewterCity_Gym_Text_ReceivedBoulderBadge:
-	.string "{PLAYER} received BOULDERBADGE.$"
+	.string "{PLAYER}{K_EUNNEUN} 웅에게\n"
+	.string "회색배지를 받았다!$"
 
 PewterCity_Gym_Text_Brock_GiveTM:
-	.string "Here, take this TM with you.$"
+	.string "이 기술머신도 가져가 줘.$"
 
 PewterCity_Gym_Text_Brock_ExplainTM:
-	.string "It contains ROCK SLIDE.\p"
-	.string "It drops rocks on your opponents\n"
-	.string "with a chance to cause flinching.\p"
-	.string "Use it to stop them in their tracks.$"
+	.string "그 안에는 스톤샤워가 들어 있어.\p"
+	.string "상대에게 바위를 떨어뜨려\n"
+	.string "풀죽게 할 수도 있는 기술이지.\p"
+	.string "상대의 움직임을 막아 봐!$"
 
 PewterCity_Gym_Text_Brock_BoulderBadge:
 	.string "BROCK: {PLAYER}, thanks. I enjoyed\n"
@@ -74,39 +76,42 @@ PewterCity_Gym_Text_Brock_BoulderBadge:
 	.string "POKéMON even more powerful.$"
 
 PewterCity_Gym_Text_Brock_FightDone:
-	.string "BROCK: The world is huge. There are\n"
-	.string "still many strong trainers like you.\p"
-	.string "Just wait and see. I'm going to become\n"
-	.string "a lot stronger too.$"
+	.string "웅: 세상은 넓구나...\n"
+	.string "이렇게 강한 트레이너가\l"
+	.string "아직 많이 있다니\p"
+	.string "나도 더욱더\n"
+	.string "강한 트레이너가 될래!$"
 
 PewterCity_Gym_Text_CamperJerry_Seen:
-	.string "The trainers of this GYM use ROCK-type\n"
-	.string "POKéMON.\p"
-	.string "The ROCK-type has high DEFENSE.\p"
-	.string "Battles could end up going a long time.\n"
-	.string "Are you ready for this?$"
+	.string "여기는 바위포켓몬을\n"
+	.string "사용하는 트레이너의 체육관!\p"
+	.string "바위타입은 방어력이\n"
+	.string "높기 때문에!\p"
+	.string "배틀이 길어지지!\n"
+	.string "각오하라고!$"
 
 PewterCity_Gym_Text_CamperJerry_Beaten:
-	.string "I have to win these battles…$"
+	.string "배틀은 이겨야 해...$"
 
 PewterCity_Gym_Text_CamperJerry_AfterBattle:
-	.string "Hey, you! Trainer from JOHTO! BROCK is\n"
-	.string "tough. He'll punish you if you don't\l"
-	.string "take him seriously.$"
+	.string "웅이님은 강해!\n"
+	.string "방심하면 호된 꼴을 당할 거다.\l"
+	.string "성도의 트레이너!$"
 
 PewterCity_Gym_Text_Guide:
-	.string "Yo! CHAMP in making! You're really\n"
-	.string "rocking.\p"
-	.string "Are you battling the GYM LEADERS of\n"
-	.string "KANTO?\p"
-	.string "They're strong and dedicated people,\n"
-	.string "just like JOHTO's GYM LEADERS.$"
+	.string "어-이!\n"
+	.string "미래의 레전드!\p"
+	.string "보니까...\n"
+	.string "컨디션은 좋아 보이는구나!\p"
+	.string "관동의 체육관 관장과\n"
+	.string "싸우고 있냐?\p"
+	.string "성도에 지지 않을 만큼\n"
+	.string "버거운 녀석들이라고!$"
 
 PewterCity_Gym_Text_Guide_Win:
-	.string "Yo! CHAMP in making! That GYM didn't\n"
-	.string "give you much trouble.\p"
-	.string "The way you took charge was really\n"
-	.string "inspiring. I mean that seriously.$"
+	.string "과연 미래의 레전드!\n"
+	.string "위태위태한 싸움이었어!\l"
+	.string "이야 정말 감동했어!$"
 
 PewterCity_Gym_EventScript_GymGuy::
 	goto_if_set FLAG_DEFEATED_PEWTER_GYM, PewterCity_Gym_EventScript_GymGuyAfter
@@ -131,16 +136,16 @@ PewterCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 PewterCity_Gym_Text_GymStatue::
-    .string "PEWTER POKéMON GYM\n"
-    .string "LEADER: BROCK\p"
-	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+	.string "회색시티 포켓몬체육관\p"
+	.string "체육관 관장 웅\n"
+	.string "인정 트레이너!\l"
+	.string "그린 레드$"
 
 PewterCity_Gym_Text_GymStatuePlayerWon::
-    .string "PEWTER POKéMON GYM\n"
-    .string "LEADER: BROCK\p"
-    .string "WINNING TRAINERS:\n"
-	.string "BLUE, RED, {PLAYER}$"
+	.string "회색시티 포켓몬체육관\n"
+	.string "체육관 관장 웅\p"
+	.string "인정 트레이너!\n"
+	.string "그린, 레드, {PLAYER}$"
 
 PewterCity_Gym_EventScript_Brock_Trade::
 	goto_if_set FLAG_PEWTER_GYM_NPC_TRADE_COMPLETED, PewterCity_Gym_EventScript_BrockTradeCompleted
@@ -166,26 +171,25 @@ PewterCity_Gym_EventScript_BrockTradeCompleted::
 	end
 
 PewterCity_Gym_Text_BrockWantToTrade:
-	.string "BROCK: Hey, {PLAYER}. I found this\n"
-	.string "little BONSLY while training in the\l"
-	.string "mountains.\p"
-	.string "It's cute, but I think it needs\n"
-	.string "a different kind of trainer.\p"
-	.string "Would you trade a {STR_VAR_1}\n"
-	.string "for my {STR_VAR_2}?$"
+	.string "웅: 어이 {PLAYER}. 산에서 수련하다\n"
+	.string "이 작은 꼬지지를 발견했어.\p"
+	.string "귀엽지만 나와는 다른 트레이너가\n"
+	.string "키워 주면 좋을 것 같아.\p"
+	.string "너의 {STR_VAR_1}{K_WAGWA}\n"
+	.string "내 {STR_VAR_2}{K_EULREUL} 교환하지 않을래?$"
 
 PewterCity_Gym_Text_BrockTakeCare:
-	.string "BROCK: Thanks! Take good care of\n"
-	.string "WOODY for me!$"
+	.string "웅: 고마워!\n"
+	.string "WOODY를 잘 부탁해!$"
 
 PewterCity_Gym_Text_BrockDeclineTrade:
-	.string "BROCK: No? That's okay.\n"
-	.string "WOODY and I will keep training.$"
+	.string "웅: 싫어? 괜찮아.\n"
+	.string "WOODY와 함께 계속 수련해야지.$"
 
 PewterCity_Gym_Text_BrockNotRequestedMon:
-	.string "BROCK: That's not a {STR_VAR_1}.\n"
-	.string "That's not what I'm after.$"
+	.string "웅: 그건 {STR_VAR_1}{K_IGA} 아니잖아.\n"
+	.string "내가 찾는 포켓몬이 아니야.$"
 
 PewterCity_Gym_Text_BrockTradeCompleted:
-	.string "BROCK: How's WOODY doing?\n"
-	.string "BONSLY are tougher than they look!$"
+	.string "웅: WOODY는 잘 지내?\n"
+	.string "꼬지지는 보기보다 튼튼하다고!$"

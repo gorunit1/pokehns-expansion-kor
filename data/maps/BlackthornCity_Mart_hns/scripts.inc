@@ -10,13 +10,14 @@ BlackthornMart_EventScript_BlackBelt::
 	end
 
 BlackthornMart_Text_CooltrainerM:
-	.string "You can't buy MAX REVIVE, but it\n"
-	.string "fully restores a fainted POKéMON.\p"
-	.string "Beware--it won't restore PP, the\n"
-	.string "POWER POINTS needed for moves.$"
+	.string "프렌들리숍에서 살 수 없지만\n"
+	.string "기력의덩어리를 주면\l"
+	.string "기절한 포켓몬도 부활한다!\p"
+	.string "단지 파워포인트는\n"
+	.string "회복되지 않으니까 주의하도록!$"
 
 BlackthornMart_Text_BlackBelt:
-	.string "MAX REPEL keeps weak POKéMON away\n"
-	.string "from you.\p"
-	.string "It's the longest lasting of the\n"
-	.string "REPEL sprays.$"
+	.string "골드스프레이는\n"
+	.string "약한 포켓몬이 접근하지 못하게 하지\p"
+	.string "여러 스프레이 중에서도\n"
+	.string "제일 오래 효과가 유지된다!$"

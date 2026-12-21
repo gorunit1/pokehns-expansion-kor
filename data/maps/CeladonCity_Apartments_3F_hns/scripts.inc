@@ -37,8 +37,8 @@ GameFreak_Text_GameDesignerCompletedPokedex:
 	.string "Congratulations!$"
 
 GameFreak_Text_GraphicArtist:
-	.string "I'm the GRAPHIC ARTIST.\p"
-	.string "I drew you!$"
+	.string "나는 그래픽 디자이너!\n"
+	.string "너를 그린 것은 나란다!$"
 
 GameFreak_Text_GraphicArtistPrintDiploma:
 	.string "I'm the GRAPHIC ARTIST.\p"
@@ -55,25 +55,24 @@ GameFreak_Text_GraphicArtistError:
 	.string "cancel printing.$"
 
 GameFreak_Text_Programmer:
-	.string "Who, me? I'm the PROGRAMMER.\p"
-	.string "Play the slot machines!$"
+	.string "나?\n"
+	.string "프로그래머다! 슬롯머신 하자!$"
 
 GameFreak_Text_CharacterDesigner:
-	.string "Aren't the TWINS adorable?\p"
-	.string "JASMINE's pretty too.\p"
-	.string "Oh, I love them!$"
+	.string "쌍둥이 귀엽지!\p"
+	.string "규리씨도 크-!\p"
+	.string "참지 못 하겠어!$"
 
 CeladonMansion3F_Text_DevRoomSign:
-	.string "GAME FREAK DEVELOPMENT ROOM$"
+	.string "GAME FREAK 개발실$"
 
 CeladonMansion3F_Text_Drawing:
-	.string "It's a detailed drawing of a\n"
-	.string "pretty girl.$"
+	.string "아름다운 그림이 그려져 있다\n"
+	.string "...매력적인 여자아이다!$"
 
 CeladonMansion3F_Text_GameProgram:
-	.string "It's the game program. Messing\n"
-	.string "with it could put a bug in the\n"
-	.string "game!$"
+	.string "게임 프로그램이다!\n"
+	.string "망가지니까 건드리면 안 돼!$"
 
 CeladonMansion3F_Text_ReferenceMaterial:
 	.string "It's crammed with reference\n"

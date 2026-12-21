@@ -33,60 +33,63 @@ Route8_EventScript_Tom::
 	end
 
 Route8_Text_BikerDwayneSeen:
-	.string "We're the KANTO POKéMON FEDERATION\n"
-	.string "trainer group.\p"
-	.string "We'll drive you under our wheels!$"
+	.string "우리는 트레이너 그룹\n"
+	.string "“관동 포켓몬 연합”!\l"
+	.string "너 따윈 이렇게 해주지!$"
 
 Route8_Text_BikerDwayneBeaten:
-	.string "S-sorry!$"
+	.string "미 미안해-요!$"
 
 Route8_Text_BikerDwayneAfter:
-	.string "The KANTO POKéMON FEDERATION will\n"
-	.string "never fall!$"
+	.string "“관동 포켓몬 연합”은\n"
+	.string "영원불멸이다!$"
 
 Route8_Text_BikerHarrisSeen:
-	.string "The cops shut down our\n"
-	.string "UNDERGROUND PATH!\p"
-	.string "That really fries me!$"
+	.string "우리의 세력권인\n"
+	.string "지하통로를 폐쇄했겠다!\l"
+	.string "화가 치미네-!$"
 
 Route8_Text_BikerHarrisBeaten:
-	.string "F-forgive me!$"
+	.string "요 용서해주세-요!$"
 
 Route8_Text_BikerHarrisAfter:
-	.string "Wiped out by some punk from\n"
-	.string "JOHTO…$"
+	.string "성도 녀석한테\n"
+	.string "져버렸다...!$"
 
 Route8_Text_BikerZekeSeen:
-	.string "We're the KANTO POKéMON FEDERA-\n"
-	.string "TION!\n"
-	.string "Right on!$"
+	.string "“관동 포켓몬 연합”\n"
+	.string "잘 부탁한다!$"
 
 Route8_Text_BikerZekeBeaten:
-	.string "Yikes! Sorry!$"
+	.string "죄 죄송해-요!$"
 
 Route8_Text_BikerZekeAfter:
-	.string "We'll try not to disturb anyone\n"
-	.string "from now on…$"
+	.string "이제부터는 \n"
+	.string "사람들에게 민폐를\l"
+	.string "끼치지 않도록 하겠어요 ...네.$"
 
 Route8_Text_SupernerdSamSeen:
-	.string "How does the MAGNET TRAIN work?$"
+	.string "리니어 기차의 메커니즘은\n"
+	.string "어떻게 되어 있는 걸까-?$"
 
 Route8_Text_SupernerdSamBeaten:
-	.string "I just want to see the MAGNET\n"
-	.string "TRAIN…$"
+	.string "리니어 기차를 한 번이라도\n"
+	.string "보고 싶었다....$"
 
 Route8_Text_SupernerdSamAfter:
-	.string "The power of magnets is awesome!$"
+	.string "자석의 힘이란\n"
+	.string "대단해-!$"
 
 Route8_Text_SupernerdTomSeen:
-	.string "Hm… You've got many GYM BADGES.$"
+	.string "호오... 너는 체육관 배지를\n"
+	.string "많이 가지고 있는 듯하구나.$"
 
 Route8_Text_SupernerdTomBeaten:
-	.string "Just as I thought… You're tough!$"
+	.string "생각했던 대로다... 강해!$"
 
 Route8_Text_SupernerdTomAfter:
-	.string "GYM BADGES give you advantages in\n"
-	.string "battles.$"
+	.string "체육관 배지가 있으면\n"
+	.string "배틀에서 유리해지지.$"
 
 Route8_Text_LockedDoor:
 	.string "It's locked…$"

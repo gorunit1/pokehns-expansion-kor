@@ -19,21 +19,22 @@ CeladonCity_PokemonCenter_EventScript_Eusine::
 	end
 
 CeladonCity_PokemonCenter1F_Text_CooltrainerF:
-	.string "ERIKA is a master of grass\n"
-	.string "POKéMON.\p"
-	.string "She'll make you pay if you don't\n"
-	.string "watch yourself.$"
+	.string "민화님은\n"
+	.string "풀포켓몬을 써!\p"
+	.string "깔보면\n"
+	.string "큰코다칠 거야-!$"
 
 CeladonCity_PokemonCenter1F_Text_Pharmacist:
-	.string "TEAM ROCKET's hideout is in the\n"
-	.string "basement of the GAME CORNER.\p"
-	.string "Oh, wait. That was three years\n"
-	.string "ago.$"
+	.string "게임코너의 지하에는\n"
+	.string "로켓단의 아지트가...\p"
+	.string "앗참!\n"
+	.string "이것은 오래전\l"
+	.string "3년 전의 이야기란다!$"
 
 Celadon_Text_Eusine1:
-	.string "EUSINE: Hi!\p"
-	.string "I'm back visiting my hometown.\p"
-	.string "It's been quite a while.$"
+	.string "수호: 안녕!\p"
+	.string "고향에 들르러 돌아왔어.\p"
+	.string "정말 오랜만이야.$"
 
 Celadon_Text_EusineLeaves:
 	.string "{PLAYER}, have you heard?\p"

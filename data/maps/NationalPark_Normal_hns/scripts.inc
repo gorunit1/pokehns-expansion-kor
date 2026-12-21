@@ -67,44 +67,49 @@ NationalPark_Normal_EventScript_Persian::
 
 
 NationalPark_Normal_Text_Lass:
-	.string "Look! Check out my bag!\p"
-	.string "I printed out my favorites from my\n"
-	.string "POKéDEX and stuck them on my bag.$"
+	.string "볼래 볼래!\n"
+	.string "내 가방!\p"
+	.string "포켓몬 도감에서 좋아하는\n"
+	.string "포켓몬 일러스트를 인쇄해서\l"
+	.string "가방에 붙였단다!$"
 
 NationalPark_Normal_Text_PokefanF:
 	.string "This is MAIL I got from my daughter.\n"
 	.string "It cheers me up.$"
 
 NationalPark_Normal_Text_Teacher1:
-	.string "Pay attention, please!\p"
-	.string "…Oops, I have to quit thinking like\n"
-	.string "a teacher all the time.\p"
-	.string "You must be a POKéMON trainer.\p"
-	.string "Since you're working so hard, I\n"
-	.string "want you to have this.$"
+	.string "자 주목-!\p"
+	.string "...어머 이게 아니지.\n"
+	.string "선생님 버릇이 나왔어.\p"
+	.string "너 포켓몬 트레이너지\p"
+	.string "열심히\n"
+	.string "하는 것 같으니까\l"
+	.string "이걸 줄게!$"
 
 NationalPark_Normal_Text_Teacher1_QuickClaw:
-	.string "Let a POKéMON hold that QUICK CLAW.\p"
-	.string "Sometimes it will strike first\n"
-	.string "during battle.$"
+	.string "그 선제공격손톱을\n"
+	.string "포켓몬에게 지니게 하면\l"
+	.string "가끔 먼저 공격을\l"
+	.string "할 수 있게 된단다!$"
 
 NationalPark_Normal_Text_Youngster1:
-	.string "I'm playing with stickers I printed\n"
-	.string "from my POKéDEX.$"
+	.string "포켓몬 도감에서 인쇄한\n"
+	.string "스티커를 가지고 놀고 있어!$"
 
 NationalPark_Normal_Text_Youngster2:
-	.string "I get the other guy's POKéDEX sticker\n"
-	.string "if I win.$"
+	.string "내가 이기면 상대의\n"
+	.string "포켓몬 도감 스티커를 받는 거야!$"
 
 NationalPark_Normal_Text_Teacher2:
-	.string "I take walks in the PARK, but I\n"
-	.string "never go into the grass.\p"
-	.string "Trainers always want to battle…\p"
-	.string "You must have been in many battles.\n"
-	.string "Let me heal your POKéMON for you.$"
+	.string "늘 공원을 산책하고 있어.\n"
+	.string "풀속에는 들어가지 않지만 말이야.\p"
+	.string "왜냐하면 포켓몬 트레이너가\n"
+	.string "승부를 걸어오기 때문이야!\p"
+	.string "너도 승부를 많이 했겠구나.\n"
+	.string "포켓몬을 쉬게 해줄게.$"
 
 NationalPark_Normal_Text_Persian:
-	.string "PERSIAN: Fufushaa!$"
+	.string "페르시온: 페 페르시온!$"
 
 NationalPark_Normal_EventScript_Jack::
 	trainerbattle_single TRAINER_JACK_HNS, NationalPark_Normal_Text_SchoolboyJack1_Seen, NationalPark_Normal_Text_SchoolboyJack1_Beaten, NationalPark_Normal_EventScript_RegisterJack
@@ -178,73 +183,79 @@ NationalPark_Normal_EventScript_Item_Soothe_Bell::
 	end
 
 NationalPark_Normal_Text_SchoolboyJack1_Seen:
-	.string "The world of POKéMON is deep.\p"
-	.string "There are still lots of things we\n"
-	.string "don't know.\p"
-	.string "But I know more than you do!$"
+	.string "포켓몬은 정말 깊이가 있어\n"
+	.string "아직도 모르는 게 잔뜩이야.\p"
+	.string "하지만 내 지식이\n"
+	.string "너보다는 많다고!$"
 
 NationalPark_Normal_Text_SchoolboyJack1_Beaten:
-	.string "Wha-wha-what?$"
+	.string "에구구?$"
 
 NationalPark_Normal_Text_SchoolboyJack_After:
-	.string "There is a lot to learn.\p"
-	.string "For example…\p"
-	.string "There are 92 kinds of TMs.\p"
-	.string "Traded POKéMON level up faster.$"
+	.string "외울 게 정말 많아.\p"
+	.string "예를 들면 기술머신은\n"
+	.string "92가지라는 거랑\l"
+	.string "다른 사람과 교환한 포켓몬은\l"
+	.string "키우기 쉽다든지 하는 것$"
 
 NationalPark_Normal_Text_JackRegister:
-	.string "There is a lot to learn.\p"
-	.string "For example…\p"
-	.string "There are 92 kinds of TMs.\p"
-	.string "Traded POKéMON level up faster.$"
+	.string "외울 게 정말 많아.\p"
+	.string "예를 들면 기술머신은\n"
+	.string "92가지라는 거랑\l"
+	.string "다른 사람과 교환한 포켓몬은\l"
+	.string "키우기 쉽다든지 하는 것$"
 
 NationalPark_Normal_Text_JackRematchIntro:
-	.string "I've learned a lot since we\n"
-	.string "last battled! Let's go!$"
+	.string "지난번 승부 이후로\n"
+	.string "많이 배웠어! 자 간다!$"
 
 NationalPark_Normal_Text_JackRematchDefeat:
-	.string "Wha-wha-what?$"
+	.string "에구구?$"
 
 NationalPark_Normal_Text_JackPostRematch:
-	.string "There is a lot to learn.\p"
-	.string "For example…\p"
-	.string "There are 92 kinds of TMs.\p"
-	.string "Traded POKéMON level up faster.$"
+	.string "외울 게 정말 많아.\p"
+	.string "예를 들면 기술머신은\n"
+	.string "92가지라는 거랑\l"
+	.string "다른 사람과 교환한 포켓몬은\l"
+	.string "키우기 쉽다든지 하는 것$"
 
 NationalPark_Normal_Text_PokefanFBeverly1_Seen:
-	.string "My POKéMON are simply darling.\p"
-	.string "Let me tell you how proud my\n"
-	.string "darlings make me.$"
+	.string "내 포켓몬\n"
+	.string "너무 귀엽지\l"
+	.string "조금 자랑해 보겠어.$"
 
 NationalPark_Normal_Text_PokefanFBeverly1_Beaten:
-	.string "I can beat you in pride, but…$"
+	.string "승부에선 이기지 못했네\n"
+	.string "자랑하는 거라면 지지 않을 텐데...$"
 
 NationalPark_Normal_Text_PokefanFBeverly_After:
-	.string "I must say, your POKéMON are quite\n"
-	.string "cute, too.$"
+	.string "너의 포켓몬도\n"
+	.string "정말 귀엽다고 생각해.$"
 
 NationalPark_Normal_Text_PokefanmWilliam_Seen:
-	.string "We adore our POKéMON, even if they\n"
-	.string "dislike us.\p"
-	.string "That's what being a FAN is about.$"
+	.string "한결같이 포켓몬을 귀여워한다!\n"
+	.string "미움받아도 귀여워한다!\l"
+	.string "그것이 애호가클럽의 규칙!$"
 
 NationalPark_Normal_Text_PokefanmWilliam_Beaten:
-	.string "M-my POKéMON!$"
+	.string "포 포켓몬아!$"
 
 NationalPark_Normal_Text_PokefanmWilliam_After:
-	.string "I lost the battle, but my POKéMON win\n"
-	.string "the prize for being most lovely.$"
+	.string "승부에는 졌지만\n"
+	.string "내 포켓몬이 더\l"
+	.string "사랑스러우니까 나의 승리!$"
 
 NationalPark_Normal_Text_LassKrise_Seen:
-	.string "Hello? Why are you staring at me?\p"
-	.string "Oh, a battle?$"
+	.string "뭐야?\n"
+	.string "남의 얼굴을 빤히 쳐다보다니\p"
+	.string "엥 승부하자는 거야!?$"
 
 NationalPark_Normal_Text_LassKrise_Beaten:
-	.string "…Hmmm…$"
+	.string "...으-음$"
 
 NationalPark_Normal_Text_LassKrise_After:
-	.string "I thought you were staring at me\n"
-	.string "because I'm cute!$"
+	.string "내가 귀여워서\n"
+	.string "그렇게 쳐다본 줄 알았지!$"
 
 NationalPark_Normal_Text_Sign_RelaxationSquare:
 	.string "RELAXATION SQUARE\n"
@@ -261,19 +272,19 @@ NationalPark_Normal_Text_TrainerTips:
 	.string "pressing START.$"
 
 NationalPark_Normal_Text_BeverlyRegister:
-	.string "I must say, your POKéMON are quite\n"
-	.string "cute, too.$"
+	.string "너의 포켓몬도\n"
+	.string "정말 귀엽다고 생각해.$"
 
 NationalPark_Normal_Text_BeverlyHasItem:
-	.string "Oh, hello! I have something\n"
-	.string "for you.\p"
-	.string "Please take it as a token of\n"
-	.string "my appreciation!$"
+	.string "어머 안녕!\n"
+	.string "너에게 줄 것이 있어.\p"
+	.string "내 마음이 담긴 선물이니\n"
+	.string "받아주렴!$"
 
 NationalPark_Normal_Text_BeverlyGaveItem:
-	.string "My darling POKéMON and I will\n"
-	.string "be cheering for you!$"
+	.string "내 소중한 포켓몬과 함께\n"
+	.string "너를 응원할게!$"
 
 NationalPark_Normal_Text_BeverlyNoRoom:
-	.string "Hmm, your BAG is full.\p"
-	.string "Come back when you have room.$"
+	.string "음 가방이 가득하구나.\p"
+	.string "짐을 정리하고 다시 와!$"

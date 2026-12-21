@@ -257,10 +257,10 @@ Route104_Text_GinaPostBattle:
 	.string "We have to train lots more!$"
 
 Route104_Text_GinaNotEnoughMons:
-	.string "GINA: Oh? Only one POKéMON?\n"
-	.string "Then, we don't battle with you.\p"
-	.string "If there's only one POKéMON, it will\n"
-	.string "be lonesome. That's not nice.$"
+	.string "치선: 어라? 포켓몬이 한 마리뿐이잖아요!?\n"
+	.string "그럼 우리랑 배틀할 수 없어요!\p"
+	.string "그야 한 마리뿐이면\n"
+	.string "포켓몬이 외로워보여서 불쌍하니까요!$"
 
 Route104_Text_MiaIntro:
 	.string "MIA: We are twins, so we battle\n"

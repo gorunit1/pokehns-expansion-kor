@@ -117,102 +117,102 @@ SafariZone_EventScript_PokeblockGone::
 	end
 
 SafariZone_Text_PokeblockGone:
-	.string "The {STR_VAR_1} was all\n"
-	.string "eaten up!$"
+	.string "{STR_VAR_1}{K_EUNNEUN}\n"
+	.string "모두 먹히고 말았다!$"
 
 SafariZone_Text_WouldYouLikeToExit:
-	.string "Would you like to exit the SAFARI\n"
-	.string "ZONE right now?$"
+	.string "사파리존을\n"
+	.string "이대로 종료하시겠습니까?$"
 
 SafariZone_Text_TimesUp:
-	.string "Ding-dong! Time's up!\n"
-	.string "Your SAFARI Game is over.$"
+	.string "딩동! 시간이 초과되었으므로\n"
+	.string "사파리게임을 종료합니다.$"
 
 SafariZone_Text_OutOfBalls:
-	.string "You've run out of SAFARI BALLS.\n"
-	.string "Your SAFARI Game is over.$"
+	.string "딩동! 볼을 다 썼으므로\n"
+	.string "사파리게임을 종료합니다.$"
 
 SafariZone_Text_PlacePokeblockOnFeeder:
-	.string "Would you like to place a {POKEBLOCK}\n"
-	.string "on the {POKEBLOCK} FEEDER?$"
+	.string "포켓몬스낵먹이통에\n"
+	.string "포켓몬스낵을 놓겠습니까?$"
 
 SafariZone_Text_PokeblockStillHere:
-	.string "The {STR_VAR_1} you left\n"
-	.string "before is still here.$"
+	.string "아직 {STR_VAR_1}{K_IGA} 남아 있습니다.$"
 
 SafariZone_Text_PokeblockWasPlaced:
-	.string "The {STR_VAR_1} was placed\n"
-	.string "on the {POKEBLOCK} FEEDER.$"
+	.string "{STR_VAR_1}{K_EULREUL}\n"
+	.string "놓았습니다!$"
 
 Route121_SafariZoneEntrance_Text_WelcomeToSafariZone:
-	.string "Welcome to the SAFARI ZONE!\p"
-	.string "Here, you may witness many kinds of\n"
-	.string "POKéMON rarely seen in this region.\p"
-	.string "And, you'll see them in their wild,\n"
-	.string "untamed state in natural habitats.\p"
-	.string "What's more, we've thrown open the\n"
-	.string "gates to POKéMON TRAINERS.\p"
-	.string "You're encouraged to catch POKéMON\n"
-	.string "for keeps!\p"
-	.string "Come in and enjoy the SAFARI ZONE!$"
+	.string "사파리존에 오신 것을 환영합니다!\p"
+	.string "이곳에서는 이 지방에서 보기 힘든\n"
+	.string "여러 포켓몬을 만날 수 있습니다.\p"
+	.string "자연 속에서 살아가는\n"
+	.string "야생 그대로의 모습을 볼 수 있죠.\p"
+	.string "포켓몬 트레이너 여러분을 위해\n"
+	.string "사파리존의 문을 열었습니다!\p"
+	.string "마음에 드는 포켓몬을 잡아 보세요!\n"
+	.string "사파리존에서 즐겁게 지내세요!$"
 
 Route121_SafariZoneEntrance_Text_WelcomeFirstTime:
-	.string "Welcome to the SAFARI ZONE!\n"
-	.string "Is it your first time here?$"
+	.string "사파리존에 어서 오세요!\n"
+	.string "사파리존은 처음입니까?$"
 
 Route121_SafariZoneEntrance_Text_ComeInAndEnjoy:
-	.string "Come in and enjoy the SAFARI ZONE!$"
+	.string "사파리존을 즐겨 주세요!$"
 
 Route121_SafariZoneEntrance_Text_FirstTimeInfo:
-	.string "When you enter the SAFARI ZONE, you\n"
-	.string "start with 30 SAFARI BALLS for\l"
-	.string "catching POKéMON.\p"
-	.string "The SAFARI Game is over when you run\n"
-	.string "out of SAFARI BALLS, or when you've\l"
-	.string "walked 500 steps.\p"
-	.string "Come in and enjoy the SAFARI ZONE!$"
+	.string "사파리존에서는\n"
+	.string "30개의 사파리볼을 사용해서\l"
+	.string "포켓몬을 잡을 수 있습니다.\p"
+	.string "사파리볼을 다 쓰거나\n"
+	.string "500걸음 걸으면\p"
+	.string "게임은 종료됩니다.\p"
+	.string "사파리존을 즐겨 주세요!$"
 
 Route121_SafariZoneEntrance_Text_WouldYouLikeToPlay:
-	.string "Welcome to the SAFARI ZONE!\p"
-	.string "All you can catch for just ¥500!\n"
-	.string "Would you like to play a SAFARI Game?$"
+	.string "사파리존에 어서 오세요!\p"
+	.string "500원으로 포켓몬 무제한 잡기!\n"
+	.string "사파리게임에 참가하시겠습니까?$"
 
 Route121_SafariZoneEntrance_Text_PlayAnotherTime:
-	.string "Okay.\n"
-	.string "Please play another time!$"
+	.string "그렇군요\n"
+	.string "다음번에는 꼭 참가해 주십시오!$"
 
 Route121_SafariZoneEntrance_Text_NotEnoughMoney:
-	.string "You don't have enough money.\n"
-	.string "Sorry.$"
+	.string "죄송합니다.\n"
+	.string "돈이 부족한 것 같습니다.$"
 
 Route121_SafariZoneEntrance_Text_ThatWillBe500Please:
-	.string "That will be ¥500, please.$"
+	.string "그럼 500원 받겠습니다.$"
 
 Route121_SafariZoneEntrance_Text_HereAreYourSafariBalls:
-	.string "Here are your SAFARI BALLS.$"
+	.string "여기 사파리볼입니다!$"
 
 Route121_SafariZoneEntrance_Text_Received30SafariBalls:
-	.string "{PLAYER} received 30 SAFARI BALLS.$"
+	.string "{PLAYER}{K_EUNNEUN} 사파리볼을\n"
+	.string "30개 받았다!$"
 
 Route121_SafariZoneEntrance_Text_PleaseEnjoyYourself:
-	.string "We'll let you know when your game\n"
-	.string "is over.\p"
-	.string "So, until then, enjoy yourself, please!\n"
-	.string "Off you go on your wild excursion!$"
+	.string "시간이 다 되면\n"
+	.string "이쪽에서 알려드리므로\p"
+	.string "충분히 즐겨 주십시오!\n"
+	.string "그럼 다녀오세요!$"
 
 Route121_SafariZoneEntrance_Text_PCIsFull:
-	.string "Excuse me!\n"
-	.string "Your PC BOX is full.$"
+	.string "손님!\n"
+	.string "박스가 가득합니다!$"
 
 Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase:
-	.string "Excuse me!\n"
-	.string "You seem to be without a {POKEBLOCK} CASE.\p"
-	.string "Your SAFARI Game will be much more\n"
-	.string "fruitful if you use {POKEBLOCK}S.\p"
-	.string "Please come back with a {POKEBLOCK} CASE.\p"
-	.string "You may obtain a {POKEBLOCK} CASE from\n"
+	.string "실례합니다!\n"
+	.string "포켓몬스낵케이스가 없으시군요.\p"
+	.string "포켓몬스낵이 있으면\n"
+	.string "사파리게임을 더 즐길 수 있어요.\p"
+	.string "포켓몬스낵케이스를 가지고\n"
+	.string "다시 찾아와 주세요.\p"
+	.string "포켓몬스낵케이스는\n"
 #if IS_HNS
-	.string "that boy over there.$"
+	.string "저기 있는 소년에게 받을 수 있어요.$"
 #else
 	.string "the LILYCOVE CONTEST HALL.$"
 #endif
@@ -226,11 +226,11 @@ SafariZone_South_Text_EnjoyTheRestOfYourAdventure:
 	.string "adventure!$"
 
 SafariZone_South_Text_ExitEarlyThankYouForPlaying:
-	.string "Okay.\p"
-	.string "I'll take back your remaining SAFARI\n"
-	.string "BALLS.\p"
-	.string "Thank you for playing.\n"
-	.string "We hope to see you again.$"
+	.string "알겠습니다.\p"
+	.string "그럼 남은 사파리볼은\n"
+	.string "이쪽으로 주세요.\p"
+	.string "수고하셨습니다.\n"
+	.string "또 이용해 주세요.$"
 
 SafariZone_South_Text_GoodLuck:
 	.string "Good luck!\p"

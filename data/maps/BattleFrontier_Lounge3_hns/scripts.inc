@@ -198,29 +198,30 @@ BattleFrontier_Lounge3_EventScript_FaceOriginalDirection_hns::
 	end
 
 BattleFrontier_Lounge3_Text_CantYouSeeWereBusyHere_hns::
-	.string "…What's that you want?\p"
-	.string "Can't you see we're kind of busy here?\n"
-	.string "Can't your business wait till later?$"
+	.string "뭐야?\p"
+	.string "우린 지금 바빠!\n"
+	.string "다음에 오도록 해!$"
 
 BattleFrontier_Lounge3_Text_YouLookToughExplainGambling_hns::
-	.string "…Huh?\n"
-	.string "You look to me like a tough TRAINER.\p"
-	.string "Heheh…\n"
-	.string "Listen, I have this proposition.\p"
-	.string "We have a little group going here,\n"
-	.string "and we play a little game with what\l"
-	.string "goes on in the BATTLE FRONTIER.\p"
-	.string "The rules are really simple.\p"
-	.string "First, we pick one of the facilities\n"
-	.string "in the BATTLE FRONTIER.\p"
-	.string "Then, we each pick a different TRAINER\n"
-	.string "who's taking that facility's challenge,\l"
-	.string "and bet with our Battle Points.\p"
-	.string "The guy who bet on the TRAINER with\n"
-	.string "the best record takes all the Battle\l"
-	.string "Points in the pool.\p"
-	.string "Sounds simple, huh?\n"
-	.string "So, anyway…$"
+	.string "... 응?\n"
+	.string "당신 강해 보이네...\p"
+	.string "헤헤... ......\n"
+	.string "잠깐 좋은 얘기가\l"
+	.string "있으니까 들어봐!\p"
+	.string "실은 우리 그룹이 말야\n"
+	.string "배틀프런티어 안에서\l"
+	.string "게임을 하고 있거든...\p"
+	.string "규칙은 간단하지-\n"
+	.string "우선 매번 시설 중\l"
+	.string "하나를 골라!\p"
+	.string "그리고 그곳에 도전하는\n"
+	.string "트레이너 중 한 명을 고르고\l"
+	.string "자신의 배틀포인트를 거는 거야!\p"
+	.string "그렇게 해서 가장 좋은 성적을\n"
+	.string "낸 트레이너에 건 녀석이\l"
+	.string "배틀포인트를 전부 가져가는 거지!\p"
+	.string "알겠어? 간단하지?\n"
+	.string "그래서...$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerSingle_hns::
 	.string "What I'm looking for is a TRAINER who's\n"
@@ -307,30 +308,27 @@ BattleFrontier_Lounge3_Text_ChallengeBattlePyramid_hns::
 	.string "that has that winning quality.$"
 
 BattleFrontier_Lounge3_Text_HowAboutEnteringEventForMe_hns::
-	.string "I'll see to it that you benefit, too.\n"
-	.string "So how about it?\l"
-	.string "How about entering that event for me?$"
+	.string "너한테도 포인트 벌게 해줄 테니까-\n"
+	.string "한번 도전해 보는 건 어때?$"
 
 BattleFrontier_Lounge3_Text_SpotMeSomeBattlePoints_hns::
-	.string "All right, that's perfect.\n"
-	.string "So, uh… How about spotting me some\l"
-	.string "of your Battle Points?\p"
-	.string "Trust me, I'll show you my gratitude\n"
-	.string "afterward.$"
+	.string "그럼... 너의\n"
+	.string "배틀포인트 잠깐이라도 좋으니까\l"
+	.string "나한테 맡겨보지 않을래?\p"
+	.string "제대로 은혜는 갚을 테니까!$"
 
 BattleFrontier_Lounge3_Text_HowMuchCanYouSpot_hns::
-	.string "Great, great!\n"
-	.string "So, how much can you spot me?$"
+	.string "좋아! 좋아!\n"
+	.string "그래서? 얼마나 빌려줄 거야?$"
 
 BattleFrontier_Lounge3_Text_YouDontHaveEnoughPoints_hns::
-	.string "Oh, no, no, no!\n"
-	.string "You don't have enough Battle Points!\p"
-	.string "I wish you wouldn't monkey around and\n"
-	.string "waste everyone's time!$"
+	.string "싫어 싫어 싫어-!!\p"
+	.string "배틀포인트가 부족하잖아!\n"
+	.string "재미없는 농담은 그만두라고!$"
 
 BattleFrontier_Lounge3_Text_ThanksOffYouGo_hns::
-	.string "Heheh! Thanks much!\n"
-	.string "So, off you go!$"
+	.string "헤헤헤... 고마워!\n"
+	.string "그럼-$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerSingle_hns::
 	.string "Get to the BATTLE TOWER's\n"
@@ -417,52 +415,49 @@ BattleFrontier_Lounge3_Text_GetToBattlePyramid_hns::
 	.string "Both of our futures depend on you!$"
 
 BattleFrontier_Lounge3_Text_NiceTryCantReturnPoints_hns::
-	.string "Oh, it's you…\n"
-	.string "Nice try…\p"
-	.string "I hate to break it to you, but I can't\n"
-	.string "return your Battle Points…\p"
-	.string "I guess we'll have to let it motivate\n"
-	.string "us to try harder next time!$"
+	.string "아아 너... 수고했어...\p"
+	.string "미안하지만 배틀포인트는\n"
+	.string "못 갚게 됐어...\p"
+	.string "...뭐 서로 다음 기회에\n"
+	.string "힘내 보자...$"
 
 BattleFrontier_Lounge3_Text_HelloChampHeresYourPoints_hns::
-	.string "Oh, yes!\n"
-	.string "Hello there, champ!\p"
-	.string "I knew you could!\n"
-	.string "I knew you would!\l"
-	.string "We're both big winners!\p"
-	.string "I'll return your Battle Points and,\n"
-	.string "of course, a little extra from me!$"
+	.string "어이! 선생님!!\p"
+	.string "역시! 당신이에요-!!\n"
+	.string "저 엄청 벌었어요!\p"
+	.string "배틀포인트 돌려드릴게요!\n"
+	.string "기꺼이 돌려드리겠습니다!$"
 
 BattleFrontier_Lounge3_Text_ObtainedBattlePoints_hns::
-	.string "{PLAYER} obtained\n"
-	.string "{STR_VAR_1} Battle Points.$"
+	.string "{PLAYER}{K_EUNNEUN} 배틀포인트를\n"
+	.string "{STR_VAR_1}BP 손에 넣었다!$"
 
 BattleFrontier_Lounge3_Text_ThinkOfMeForAnotherChallenge_hns::
-	.string "If you're up for another challenge,\n"
-	.string "please do think of me!$"
+	.string "또 뭔가 볼일이 있다면\n"
+	.string "잘 부탁드리겠습니다!!$"
 
 BattleFrontier_Lounge3_Text_NotInterested_hns::
-	.string "Not interested?! You shouldn't be\n"
-	.string "so afraid to take a chance!$"
+	.string "그건 아니지-!\n"
+	.string "세상 물정 모르는 꼬마구나!$"
 
 BattleFrontier_Lounge3_Text_Oh_hns::
-	.string "Oh…$"
+	.string "오옷...$"
 
 BattleFrontier_Lounge3_Text_BackedWrongTrainer_hns::
-	.string "I backed the wrong TRAINER again!\p"
-	.string "Maybe I should be battling normally\n"
-	.string "like everyone else…$"
+	.string "또- 빗-나-갔-어?\p"
+	.string "나도 평범하게\n"
+	.string "배틀하는 편이 좋으려나...$"
 
 BattleFrontier_Lounge3_Text_TrainerGoodButRattled_hns::
-	.string "That TRAINER…\p"
-	.string "He's good, but he gets rattled too\n"
-	.string "easily to survive the BATTLE DOME…$"
+	.string "저 트레이너... 강하지만\p"
+	.string "배틀돔에서는 엄청 긴장해\n"
+	.string "버린단 말이지..$"
 
 BattleFrontier_Lounge3_Text_KnowWinnerWhenISeeOne_hns::
-	.string "Giggle!\n"
-	.string "I know a winner when I see one!$"
+	.string "우후훗!\n"
+	.string "왕창! 왕창 벌 거야!$"
 
 BattleFrontier_Lounge3_Text_ShouldBeTakingChallenges_hns::
-	.string "Those TRAINERS…\n"
-	.string "What are they doing?\l"
-	.string "They should be taking challenges.$"
+	.string "저 녀석들 트레이너면서\n"
+	.string "도전하지 않고\l"
+	.string "뭐 하고 있는 걸까?$"

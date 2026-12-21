@@ -223,90 +223,94 @@ Route14_EventScript_RematchTrevorTryGiveItem::
 
 
 Route14_Text_Eusine:
-	.string "EUSINE: {PLAYER}! Not again!\n"
-	.string "I'll be there first next time!\p"
-	.string "Having followed it here, I'm\n"
-	.string "starting to understand what SUICUNE\l"
-	.string "is after.\p"
-	.string "To be honest, I would like to keep\n"
-	.string "this information to myself.\p"
-	.string "But I want to be an honest trainer\n"
-	.string "in front of SUICUNE!\p"
-	.string "That's why I am sharing a clue with\n"
-	.string "you.\p"
-	.string "It seems that...\n"
-	.string "SUICUNE prefers a hilly place...\l"
-	.string "Near water...\l"
-	.string "Somewhere north...\p"
-	.string "I don't know exactly where yet.\n"
-	.string "It will just be you and me!\p"
-	.string "Who'll find it first?\n"
-	.string "I challenge you!$"
+	.string "수호: 또 {PLAYER}{K_I}군-!\p"
+	.string "하지만 다음엔 지지 않겠어!\n"
+	.string "여기까지 쫓아온 덕분에\l"
+	.string "스이쿤이 목표로 하고 있는 곳을\l"
+	.string "좀 더 알게 되었어!\p"
+	.string "원래라면 이 정보는\n"
+	.string "혼자만 알고 싶지만\l"
+	.string "나는 스이쿤 앞에서는\l"
+	.string "솔직하고 싶어.\p"
+	.string "그러니까 너에게도\n"
+	.string "힌트를 알려 줄게!\p"
+	.string "스이쿤은 북쪽 방향...\n"
+	.string "물가를 좋아하고...\l"
+	.string "지대가 높은 곳...\l"
+	.string "그런 장소에 나타나는 것 같아!\p"
+	.string "그게 대체 어디인지는\n"
+	.string "아직 나도 몰라.\p"
+	.string "어느 쪽이 먼저 발견하는지\n"
+	.string "경쟁하는 거야!$"
 
 Route14_Text_PokefanmTrevorSeen:
-	.string "Hi. Did you know…?\p"
-	.string "POKéMON get more friendly if you\n"
-	.string "train them in a place that they\l"
-	.string "remember.$"
+	.string "안녕. 알고 있니?\p"
+	.string "포켓몬은 추억이 있는 장소에서\n"
+	.string "단련하면 더 잘 따르게 돼.$"
 
 Route14_Text_PokefanmTrevorBeaten:
-	.string "Where did I meet this SCIZOR?$"
+	.string "이 핫삼과는\n"
+	.string "언제 어디서 만났더라?$"
 
 Route14_Text_PokefanmTrevorAfterBattle:
-	.string "If only there were an easy way to\n"
-	.string "identify where I got my POKéMON…$"
+	.string "포켓몬을 어디에서 만났는지\n"
+	.string "쉽게 알 수 있으면 좋을 텐데...$"
 
 Route14_Text_TrevorRegister:
-	.string "You're interesting!\n"
-	.string "Can I have your number?$"
+	.string "너 재미있는 녀석이구나!\n"
+	.string "전화번호를 알려줄래?$"
 
 Route14_Text_TrevorRematchIntro:
-	.string "I've been training with my\n"
-	.string "POKéMON in familiar places!$"
+	.string "포켓몬에게 익숙한 장소에서\n"
+	.string "함께 단련하고 있었어!$"
 
 Route14_Text_TrevorRematchDefeat:
-	.string "Maybe I need new places…$"
+	.string "다른 장소를 찾아야 하나...$"
 
 Route14_Text_TrevorPostRematch:
-	.string "Friendship makes POKéMON\n"
-	.string "stronger. I'm sure of it!$"
+	.string "친해질수록 포켓몬도 강해져.\n"
+	.string "분명 그럴 거야!$"
 
 Route14_Text_PokefanmCarterSeen:
-	.string "Let me tell you, I had a hard time\n"
-	.string "catching my prized POKéMON.$"
+	.string "고생해서 손에 넣은\n"
+	.string "나의 포켓몬과 승부다!$"
 
 Route14_Text_PokefanmCarterBeaten:
-	.string "Awaaah!$"
+	.string "우와아...!$"
 
 Route14_Text_PokefanmCarterAfterBattle:
-	.string "TOTODILE, CYNDAQUIL, CHIKORITA…\p"
-	.string "I think that's a well-balanced mix.$"
+	.string "리아코, 브케인, 치코리타...\p"
+	.string "균형이 잘 잡힌 조합이라고\n"
+	.string "생각해!$"
 
 Route14_Text_CarterRegister:
-	.string "You know your starters!\n"
-	.string "Let me get your number!$"
+	.string "처음 받는 포켓몬에 대해 잘 아는구나!\n"
+	.string "전화번호를 알려줘!$"
 
 Route14_Text_CarterRematchIntro:
-	.string "I've found even more rare starters\n"
-	.string "to show off! Battle me!$"
+	.string "더 희귀한 처음 파트너들을\n"
+	.string "모아왔지! 승부하자!$"
 
 Route14_Text_CarterRematchDefeat:
-	.string "My precious starters…$"
+	.string "내 소중한 포켓몬들이...$"
 
 Route14_Text_CarterPostRematch:
-	.string "There are so many starters from\n"
-	.string "different regions to collect!$"
+	.string "각 지방에서 처음 받는 포켓몬은\n"
+	.string "모을 종류가 정말 많아!$"
 
 Route14_Text_BirdKeeperRoySeen:
-	.string "My dream is to fly with my beloved\n"
-	.string "bird POKéMON.$"
+	.string "제일 좋아하는 새포켓몬과\n"
+	.string "푸른 하늘을 나는 것이 나의 꿈!$"
 
 Route14_Text_BirdKeeperRoyBeaten:
-	.string "I can dream, but I can't ever fly…$"
+	.string "푸드득푸드득-!\n"
+	.string "날갯짓을 해도 나는 날 수 없어!$"
 
 Route14_Text_BirdKeeperRoyAfterBattle:
-	.string "You have POKéMON that know the HM\n"
-	.string "move FLY, don't you? I envy you.$"
+	.string "너의 포켓몬\n"
+	.string "비전기술 공중날기는\l"
+	.string "당연히 배운 거지?\l"
+	.string "부럽다-아-$"
 
 Route14_EventScript_Pidgeotto::
 	lockall
@@ -399,11 +403,13 @@ Route14_Movement_StuckPidgeottoJump:
 	step_end
 
 Route14_Text_Pidgeotto:
-	.string "PIDGEOTTO: Kaaaaa!$"
+	.string "피죤: 피이이!$"
 Route14_Text_PidgeottoBerry:
-	.string "Give the PIDGEOTTO a BERRY?$"
+	.string "피죤에게\n"
+	.string "나무열매를 주겠습니까?$"
 Route14_Text_PidgeottoAteBerry:
-	.string "PIDGEOTTO enjoyed the QUALOT BERRY!$"
+	.string "피죤은 파비열매를\n"
+	.string "맛있게 먹었다!$"
 Route14_Text_PidgeottoTurnedAway:
-	.string "PIDGEOTTO doesn't like it!$"
+	.string "피죤은 좋아하지 않는다!$"
 

@@ -289,49 +289,51 @@ VermilionCity_Gym_EventScript_Surge_Defeated::
 	end
 
 VermilionGym_Text_LtSurgeIntro:
-	.string "SURGE: Hey, you little tyke!\p"
-	.string "I have to hand it to you.\n"
-	.string "It may not be very smart to\l"
-	.string "challenge me, but it takes guts!\p"
-	.string "When it comes to electric\n"
-	.string "POKéMON, I'm number one!\p"
-	.string "I've never lost on the\n"
-	.string "battlefield.\p"
-	.string "I'll zap you just like I did my\n"
-	.string "enemies in war!$"
+	.string "마티스: 헤이 유-!\p"
+	.string "미한테 싸움을 걸어오다니\n"
+	.string "유는 분수를 모르는군요!\l"
+	.string "미의 일렉트릭 포켓몬\l"
+	.string "넘버원이에요-!\p"
+	.string "전쟁터에서는 진 적이\n"
+	.string "없어-요!!\p"
+	.string "유도 적군의 솔저처럼\n"
+	.string "찌릿찌릿 저리게 할 거예요!$"
 
 VermilionGym_Text_LtSurgeWinLoss:
-	.string "SURGE: Arrrgh! You are strong!\p"
-	.string "OK, kid. You get THUNDERBADGE!$"
+	.string "마티스: 오- 노-!\n"
+	.string "유는 스트롱!\p"
+	.string "오케이!\n"
+	.string "오렌지배지를 줄게요!$"
 
 VermilionGym_Text_ReceivedThunderBadge:
-	.string "{PLAYER} received THUNDERBADGE.$"
+	.string "{PLAYER}{K_EUNNEUN} 마티스에게\n"
+	.string "오렌지배지를 받았다!$"
 
 VermilionGym_Text_ThunderBadgeInfo:
-	.string "SURGE: THUNDERBADGE increases\n"
-	.string "POKéMON's speed.\p"
-	.string "Consider it proof that you\n"
-	.string "defeated me.\p"
-	.string "You wear it proudly, hear?$"
+	.string "마티스: 오렌지배지는\n"
+	.string "네가 나를 이겼다는 증거다!\p"
+	.string "그걸 당당하게 달고 다녀라!\n"
+	.string "알겠나?$"
 
 VermilionGym_Text_LtSurge_GiveTM:
-	.string "And take this TM. It served me\n"
-	.string "well in the war!$"
+	.string "이 기술머신도 받아요!\n"
+	.string "전쟁 때 미에게 큰 도움이 됐지요!$"
 
 VermilionGym_Text_LtSurge_ExplainTM:
-	.string "It's SHOCK WAVE.\p"
-	.string "A shockingly accurate move\n"
-	.string "which hits every time!$"
+	.string "전격파예요!\p"
+	.string "언제나 상대를 명중시키는\n"
+	.string "놀랍도록 정확한 기술이지요!$"
 
 VermilionGym_Text_LtSurgeThunderstone:
-	.string "And take this stone. It has real\n"
-	.string "thunder power!$"
+	.string "그리고 이 돌도 받아요!\n"
+	.string "진짜 번개의 힘이 담겨 있어요!$"
 
 
 VermilionGym_Text_LtSurgePostBattle:
-	.string "SURGE: Hey, kid! Still slugging\n"
-	.string "and chugging away?\p"
-	.string "My POKéMON and I are still at it!$"
+	.string "마티스: 헤이 유-!\n"
+	.string "열심히 하고 있나요-?\p"
+	.string "미랑 포켓몬도\n"
+	.string "열심히 지내고 있답니다!$"
 
 VermilionGym_Text_SurgeRematch:
 	.string "SURGE: So, you're now KANTO\n"
@@ -345,92 +347,97 @@ VermilionGym_Text_SurgeRematchDefeat:
 	.string "as strong!$"
 
 VermilionGym_Text_GentlemanGregorySeen:
-	.string "You're here to defeat LT.SURGE?\p"
-	.string "Not if I can help it!$"
+	.string "마티스 소령님을\n"
+	.string "쓰러뜨리려고 왔나!\l"
+	.string "그렇게 놔두지 않겠다!$"
 
 VermilionGym_Text_GentlemanGregoryBeaten:
-	.string "Sorry I failed you,\n"
-	.string "LT.SURGE, sir!$"
+	.string "죄송합니다!\n"
+	.string "마티스 소령님!$"
 
 VermilionGym_Text_GentlemanGregoryAfter:
-	.string "When I was still in the army,\n"
-	.string "LT.SURGE saved my life.$"
+	.string "군대에 있을 적 이야기다...\n"
+	.string "나는 마티스 소령님 덕에\l"
+	.string "생명을 건졌단다...!$"
 
 VermilionGym_Text_GuitaristVincentSeen:
-	.string "LT.SURGE recognized my potential\n"
-	.string "with electric POKéMON.\p"
-	.string "Think you can beat me?$"
+	.string "전기 조련사로서의 실력을\n"
+	.string "마티스님에게 인정받았다!\l"
+	.string "그런 나를 이길 수 있을까!?$"
 
 VermilionGym_Text_GuitaristVincentBeaten:
-	.string "Ooh, how shocking!$"
+	.string "휴우-! 짜릿했다!$"
 
 VermilionGym_Text_GuitaristVincentAfter:
-	.string "Mom told me not to quit my\n"
-	.string "day job, but what am I supposed\l"
-	.string "to do when I'm not finding\l"
-	.string "success there either?$"
+	.string "엄마는 음악 한다고 직장까지\n"
+	.string "그만두지는 말라고 하셨어.\p"
+	.string "하지만 직장 일도 잘 안 풀리는데\n"
+	.string "대체 어쩌라는 거야?$"
 
 VermilionGym_Text_JugglerHortonSeen:
-	.string "I'm going to take you down!\n"
-	.string "Prepare to be shocked!$"
+	.string "너는 내가 쓰러뜨린다!\n"
+	.string "각오해라!$"
 
 VermilionGym_Text_JugglerHortonBeaten:
-	.string "Gwaaah! I was overpowered…$"
+	.string "크하앗!\n"
+	.string "강하다!$"
 
 VermilionGym_Text_JugglerHortonAfter:
-	.string "Don't get too comfortable about\n"
-	.string "beating me…\p"
-	.string "LT.SURGE is tough.$"
+	.string "나에게 이겼다고 해서\n"
+	.string "안심하지 말아라...\l"
+	.string "마티스 소령님은 강하니까...$"
 
 VermilionCity_Gym_Text_GymGuyAdvice::
-    .string "Yo!\n"
-    .string "Champ in the making!\p"
-    .string "LT. SURGE has a nickname.\p"
-    .string "People refer to him as the\n"
-    .string "Lightning American!\p"
-    .string "He's an expert on electric\n"
-    .string "POKéMON.\p"
-    .string "FLYING/WATER-type POKéMON match\n"
-    .string "poorly against the ELECTRIC type.\p"
-    .string "Beware of paralysis, too.\p"
-    .string "LT. SURGE is very cautious.\p"
-    .string "He's locked himself in, so it won't\n"
-    .string "be easy getting to him.$"
+	.string "어이!\n"
+	.string "미래의 챔피언!\p"
+	.string "마티스에게는 별명이 있지.\n"
+	.string "사람들은 번개 아메리칸이라고 불러!\p"
+	.string "전기포켓몬의 전문가야.\p"
+	.string "비행타입이나 물타입 포켓몬은\n"
+	.string "전기타입과 상성이 좋지 않아.\p"
+	.string "마비에도 조심하라고.\p"
+	.string "마티스는 아주 신중한 사람이야.\p"
+	.string "문을 잠가 놓았으니\n"
+	.string "만나기가 쉽지는 않을걸!$"
 
 VermilionCity_Gym_Text_GymGuyPostVictory::
-	.string "Whew! That was an electrifying\n"
-	.string "bout!\p"
-	.string "It sure made me nervous.$"
+	.string "익사이팅한 시합이었어요!\n"
+	.string "긴장했네요!$"
 
 VermilionCity_Gym_Text_GymStatue::
-    .string "VERMILION POKéMON GYM\n"
-    .string "LEADER: LT. SURGE\p"
-	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+	.string "갈색시티 포켓몬체육관\p"
+	.string "체육관 관장 마티스\n"
+	.string "인정 트레이너!\l"
+	.string "그린 레드$"
 
 
 VermilionCity_Gym_Text_GymStatuePlayerWon::
-    .string "VERMILION POKéMON GYM\n"
-    .string "LEADER: LT. SURGE\p"
-    .string "WINNING TRAINERS:\n"
-    .string "BLUE, RED, {PLAYER}$"
+	.string "갈색시티 포켓몬체육관\n"
+	.string "체육관 관장 마티스\p"
+	.string "인정 트레이너!\n"
+	.string "그린, 레드, {PLAYER}$"
 
 VermilionCity_Gym_Text_NopeOnlyTrashHere::
-    .string "Nope!\n"
-    .string "There's only trash here.$"
+	.string "부스럭 부스럭...!\n"
+	.string "안에는 쓰레기뿐이다!$"
 
 VermilionCity_Gym_Text_SwitchUnderTrashFirstLockOpened::
-    .string "Hey! There's a switch under the\n"
-    .string "trash! Turn it on!\p"
-    .string "The first electric lock opened!$"
+	.string "부스럭 부스럭...\n"
+	.string "앗! 쓰레기통 바닥에\l"
+	.string "스위치가 있다!\l"
+	.string "눌러 보자! ...꾹!\p"
+	.string "전격배리어의\n"
+	.string "제1 잠금장치가 해제되었다!$"
 
 VermilionCity_Gym_Text_SecondLockOpened::
-    .string "The second electric lock opened!\n"
-    .string "The motorized door opened!$"
+	.string "전격배리어의\n"
+	.string "제2 잠금장치가 해제되었다!\p"
+	.string "관장 앞을 막고 있던 전격배리어가\n"
+	.string "완전히 열렸다!$"
 
 VermilionCity_Gym_Text_OnlyTrashLocksWereReset::
-    .string "Nope!\n"
-    .string "There's only trash here.\p"
-    .string "Hey!\n"
-    .string "The electric locks were reset!$"
+	.string "부스럭 부스럭...\n"
+	.string "안에는 쓰레기뿐이다!\l"
+	.string "앗! 전격배리어의\l"
+	.string "잠금장치가 채워졌다!$"
 

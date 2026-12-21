@@ -17,11 +17,12 @@ CianwoodGym_EventScript_Statue2::
 	end
 
 CianwoodGym_Text_GymStatue:
-	.string "CIANWOOD CITY POKéMON GYM$"
+	.string "진청시티 포켓몬체육관$"
 
 CianwoodGym_Text_GymStatueCertified:
-	.string "CIANWOOD CITY POKéMON GYM\p"
-	.string "CHUCK'S CERTIFIED TRAINERS:\n"
+	.string "진청시티 포켓몬체육관\p"
+	.string "체육관 관장 사도\n"
+	.string "인정 트레이너!\l"
 	.string "{PLAYER}$"
 
 CianwoodGym_EventScript_Chuck::
@@ -79,10 +80,10 @@ CianwoodGym_EventScript_ChuckGotoDojo::
 	end
 
 CianwoodGym_Text_ChuckGotoDojo:
-	.string "WAHAHAHA {PLAYER}!\n"
-	.string "I'm in the middle of my training!\p"
-	.string "If you want another match, come to\n"
-	.string "the FIGHTING DOJO in SAFFRON!$"	
+	.string "와하하하! {PLAYER}!\n"
+	.string "난 지금 한창 수련 중이다!\p"
+	.string "다시 시합하고 싶다면\n"
+	.string "노랑시티의 격투도장으로 와라!$"
 
 CianwoodGym_EventScript_ChuckAtDojo::
 	msgbox CianwoodGym_Text_ChuckAtDojo, MSGBOX_DEFAULT
@@ -91,8 +92,8 @@ CianwoodGym_EventScript_ChuckAtDojo::
 	end
 
 CianwoodGym_Text_ChuckAtDojo:
-	.string "I will see you at the DOJO!\n"
-	.string "WAHAHAHAHAHA$"
+	.string "격투도장에서 보자!\n"
+	.string "와하하하하!$"
 
 CianwoodGym_EventScript_OlivineCheckMahog::
 	goto_if_set FLAG_DEFEATED_MAHOGANY_TOWN_GYM, CianwoodGym_EventScript_Chuck_Battle3
@@ -129,24 +130,24 @@ CianwoodGym_Movement_ChuckRight:
 	step_end
 
 CianwoodGym_Text_ChuckIntro1:
-	.string "WAHAHAH!\p"
-	.string "So you've come this far!\p"
-	.string "Let me tell you, I'm tough!\p"
-	.string "My POKéMON will crush stones and\n"
-	.string "shatter bones!\p"
-	.string "Watch this!$"
+	.string "이얍!\n"
+	.string "여기까지 왔단 말인가!\l"
+	.string "말해 두겠지만 나는 강하단다!\p"
+	.string "단련시킨 포켓몬은\n"
+	.string "바위를 쪼개듯\l"
+	.string "상대방의 뼈도 가루를 낸다!\p"
+	.string "잠시 보여주마.$"
 
 CianwoodGym_Text_ChuckIntro2:
-	.string "CHUCK: Urggh!\n"
-	.string "…\p"
-	.string "Oooarrgh!$"
+	.string "으으-\n"
+	.string "...... ...... ......\p"
+	.string "이야아아!!$"
 
 CianwoodGym_Text_ChuckIntro3:
-	.string "There! Scared now, are you?\p"
-	.string "What? It has nothing to do with\n"
-	.string "POKéMON?\p"
-	.string "That's true!\p"
-	.string "Come on. We shall do battle!$"
+	.string "어떠냐! 겁먹었느냐!\p"
+	.string "뭐 포켓몬하곤 상관없다고?\n"
+	.string "그야 그렇지!!\l"
+	.string "그럼 승부해 볼까!$"
 
 CianwoodGym_Text_ChuckLoss:
 	.string "Wha? Huh? I lost?\p"
@@ -154,25 +155,28 @@ CianwoodGym_Text_ChuckLoss:
 	.string "You're worthy of STORMBADGE!$"
 
 CianwoodGym_Text_GetStormBadge:
-	.string "{PLAYER} received STORMBADGE.$"
+	.string "{PLAYER}{K_EUNNEUN} 사도에게\n"
+	.string "쇼크배지를 받았다!$"
 
 CianwoodGym_Text_ChuckBadgeSpeech:
-	.string "STORMBADGE makes all POKéMON up to\n"
-	.string "L70 obey, even traded ones.\p"
-	.string "It also lets your POKéMON use FLY\n"
-	.string "when you're not in a battle.\p"
-	.string "Here, take this too!$"
+	.string "쇼크배지가 있으면\n"
+	.string "다른 사람에게 받은 포켓몬도\l"
+	.string "레벨60까지는 말을 잘 듣는다.\p"
+	.string "공중날기를 배운 포켓몬은\n"
+	.string "배틀 밖에서도 쓸 수 있지.\p"
+	.string "자 이것도 받아라!$"
 
 CianwoodGym_Text_ChuckTMSpeech:
-	.string "That is FOCUS PUNCH.\p"
-	.string "It moves slow but deals huge\n"
-	.string "damage. Just don't get hit first!$"
+	.string "그것은 힘껏펀치다!\p"
+	.string "움직임은 느리지만\n"
+	.string "엄청난 데미지를 주지!\p"
+	.string "단 먼저 공격받지 않도록 해라!$"
 
 CianwoodGym_Text_ChuckAfter:
-	.string "WAHAHAH! I enjoyed battling you!\p"
-	.string "But a loss is a loss!\p"
-	.string "From now on, I'm going to train\n"
-	.string "24 hours a day!$"
+	.string "사도: 와하하!\n"
+	.string "즐거웠다!\p"
+	.string "하지만 진 건 진 것이니까\n"
+	.string "오늘부터 24시간 특훈이다!$"
 
 CianwoodGym_Text_ChuckRematch:
 	.string "WAHAHAH! JOHTO CHAMPION!\p"
@@ -190,16 +194,16 @@ CianwoodGym_EventScript_Yoshi::
 	end
 
 CianwoodGym_Text_BlackbeltYoshiSeen:
-	.string "My POKéMON and I are bound togeth-\n"
-	.string "er by friendship.\p"
-	.string "Our bond will never be broken!$"
+	.string "나와 포켓몬은\n"
+	.string "뜨거운 우정으로 이어져 있다!\l"
+	.string "누구도 끊어 놓을 수 없어!$"
 
 CianwoodGym_Text_BlackbeltYoshiBeaten:
-	.string "This isn't real!$"
+	.string "이게 정말인가-!?$"
 
 CianwoodGym_Text_BlackbeltYoshiAfter:
-	.string "You seem to have a strong bond\n"
-	.string "with your POKéMON too!$"
+	.string "너와 포켓몬도 꽤\n"
+	.string "강하게 이어져 있구나!$"
 
 CianwoodGym_EventScript_Lao::
 	trainerbattle_single TRAINER_LAO_HNS, CianwoodGym_Text_BlackbeltLaoSeen, CianwoodGym_Text_BlackbeltLaoBeaten
@@ -207,14 +211,15 @@ CianwoodGym_EventScript_Lao::
 	end
 
 CianwoodGym_Text_BlackbeltLaoSeen:
-	.string "We martial artists fear nothing!$"
+	.string "우리 격투가에게\n"
+	.string "무서운 것 따윈 없다!$"
 
 CianwoodGym_Text_BlackbeltLaoBeaten:
-	.string "That's shocking!$"
+	.string "띠딩-잉!$"
 
 CianwoodGym_Text_BlackbeltLaoAfter:
-	.string "Fighting POKéMON are afraid of\n"
-	.string "psychics…$"
+	.string "격투포켓몬은\n"
+	.string "초능력을 무서워하지$"
 
 
 CianwoodGym_EventScript_Nob::
@@ -223,14 +228,15 @@ CianwoodGym_EventScript_Nob::
 	end
 
 CianwoodGym_Text_BlackbeltNobSeen:
-	.string "Words are useless.\n"
-	.string "Let your fists do the talking!$"
+	.string "맨몸으로 일관!\n"
+	.string "말은 필요 없다.\l"
+	.string "주먹으로 겨루자!$"
 
 CianwoodGym_Text_BlackbeltNobBeaten:
 	.string "…$"
 
 CianwoodGym_Text_BlackbeltNobAfter:
-	.string "I lost! I'm speechless!$"
+	.string "지면 할 말이 없다!$"
 
 CianwoodGym_EventScript_Lung::
 	trainerbattle_single TRAINER_LUNG_HNS, CianwoodGym_Text_BlackbeltLungSeen, CianwoodGym_Text_BlackbeltLungBeaten
@@ -238,13 +244,13 @@ CianwoodGym_EventScript_Lung::
 	end
 
 CianwoodGym_Text_BlackbeltLungSeen:
-	.string "My raging fists will shatter your\n"
-	.string "POKéMON!$"
+	.string "꽉 쥔 주먹으로 너의\n"
+	.string "포켓몬을 박살 내주지!$"
 
 CianwoodGym_Text_BlackbeltLungBeaten:
-	.string "I got shattered!$"
+	.string "바 박살이다...$"
 
 CianwoodGym_Text_BlackbeltLungAfter:
-	.string "My POKéMON lost…\n"
-	.string "My… my pride is shattered…$"
+	.string "자랑스런 포켓몬이 지다니\n"
+	.string "자존심이 박살났구나...$"
 

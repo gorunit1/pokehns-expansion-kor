@@ -85,29 +85,33 @@ MtMoon_Cave_Movement_SilverLeave:
 	step_end
 
 MtMoon_Cave_Text_Rival_Before:
-	.string "..................................\p"
-	.string "It's been a while, {PLAYER}.\p"
-	.string "…Since I lost to you, I thought about\n"
-	.string "what I was lacking with my POKéMON…\p"
-	.string "And we came up with an answer.\p"
-	.string "{PLAYER}, now we'll show you!$"
+	.string "…… …… ……\p"
+	.string "오래간만이군 {PLAYER}.\p"
+	.string "…난 너에게 지고 나서\n"
+	.string "내 자신에게 무엇이 부족한가\l"
+	.string "이 녀석들과 함께 계속 생각해 왔다…\p"
+	.string "그리고 발견해 냈다. 대답을.\n"
+	.string "{PLAYER}! 너에게 보여주겠어!$"
 
 MtMoon_Cave_Text_Rival_Win:
-	.string "..................................\p"
-	.string "I thought I raised my POKéMON to be the\n"
-	.string "best they could be…\p"
-	.string "…But it still wasn't enough…$"
+	.string "…… …… ……\p"
+	.string "이 녀석들이 지닌 힘을\n"
+	.string "최대한 발휘할 수 있도록\l"
+	.string "키웠다고 생각했는데…\p"
+	.string "…아직 부족한 것인가…$"
 
 MtMoon_Cave_Text_Rival_After:
-	.string "..................................\p"
-	.string "…You won, fair and square.\p"
-	.string "I admit it. But this isn't the end.\p"
-	.string "I'm going to be the greatest POKéMON\n"
-	.string "trainer ever.\p"
-	.string "Because these guys are behind me.\p"
-	.string "…Listen, {PLAYER}.\p"
-	.string "One of these days I'm going to prove\n"
-	.string "how good I am by beating you.$"
+	.string "…… …… ……\p"
+	.string "…확실히 나의 패배다.\p"
+	.string "그건 인정하겠어.\n"
+	.string "하지만 이것으로 끝은 아니야.\p"
+	.string "언젠가 최강의\n"
+	.string "포켓몬 트레이너가 되어 보이겠어.\p"
+	.string "…이 녀석들도\n"
+	.string "내 의지에 따라와 줄 거야.\p"
+	.string "…잘 들어 둬 {PLAYER}.\n"
+	.string "언젠가 너를 쓰러뜨리고\l"
+	.string "나의 강함을 가르쳐 줄 테니까.$"
 
 MtMoon_Cave_Text_Rival_Loss:
 	.string "..................................\p"
@@ -117,4 +121,4 @@ MtMoon_Cave_Text_Rival_Loss:
 	.string "trainer.$"
 
 MtMoon_Cave_Text_Sign:
-	.string "MT MOON SQUARE ->$"
+	.string "달맞이산 광장 {RIGHT_ARROW}$"

@@ -18,12 +18,12 @@ Gate_Route29_Route46_EventScript_Youngster::
 	end
 
 Gate_Route29_Route46_Text_Officer:
-	.string "You can't climb ledges.\p"
-	.string "But you can jump down from\n"
-	.string "them to take a shortcut.$"
+	.string "턱이 진 언덕을 올라갈 수는 없어\p"
+	.string "하지만 내려갈 때는 빨리 갈 수 있으니\n"
+	.string "뭔가 득 본 기분이지.$"
 
 Gate_Route29_Route46_Text_Youngster:
-	.string "Different kinds of POKéMON\n"
-	.string "appear past here.\p"
-	.string "If you want to catch them all,\n"
-	.string "you have to look everywhere.$"
+	.string "이 앞엔 나타나는 포켓몬이\n"
+	.string "조금 달라\p"
+	.string "다양한 포켓몬을 모으려면\n"
+	.string "다양한 곳을 찾아야 해!$"

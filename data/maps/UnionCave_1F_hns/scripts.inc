@@ -71,63 +71,64 @@ UnionCave_1F_EventScript_Item_Awakening::
 	end
 
 UnionCave_1F_Text_HikerRussellSeen:
-	.string "You're headed to AZALEA, are you?\p"
-	.string "Let my POKéMON see if you are good\n"
-	.string "enough to battle.$"
+	.string "고동마을에 가는 건가?\n"
+	.string "여기를 빠져나갈 수 있을지\l"
+	.string "내 포켓몬으로 시험해 보지!$"
 
 UnionCave_1F_Text_HikerRussellBeaten:
-	.string "Oh, oh, oh!$"
+	.string "아이고 이런...$"
 
 UnionCave_1F_Text_HikerRussellAfter:
-	.string "All right, then! I've decided.\p"
-	.string "I'm not leaving until my POKéMON\n"
-	.string "get tougher!$"
+	.string "좋-아! 결정했어!\p"
+	.string "나의 포켓몬이 강해질 때까지\n"
+	.string "여기에서 나가지 않겠어!$"
 
 UnionCave_1F_Text_PokemaniacLarrySeen:
-	.string "I roam far and wide in search of\n"
-	.string "POKéMON.\p"
-	.string "Are you looking for POKéMON too?\p"
-	.string "Then you're my collecting rival!$"
+	.string "포켓몬 찾아 동에 번쩍 서에 번쩍\n"
+	.string "너도 포켓몬을 찾으러 왔니?\p"
+	.string "그럼 나의 수집\n"
+	.string "경쟁 상대로군!$"
 
 UnionCave_1F_Text_PokemaniacLarryBeaten:
-	.string "Ugh. My poor POKéMON…$"
+	.string "아아 나의 포켓몬...$"
 
 UnionCave_1F_Text_PokemaniacLarryAfter:
-	.string "Sometimes, you can hear POKéMON\n"
-	.string "roars from deep inside the cave.$"
+	.string "가끔 동굴 안쪽에서\n"
+	.string "포켓몬의 울음소리가 들려온다.$"
 
 UnionCave_1F_Text_HikerDanielSeen:
-	.string "Whoa! What a surprise!\p"
-	.string "I didn't expect to see anyone here!$"
+	.string "어이구 깜짝 두근\n"
+	.string "이런 곳에 사람이 있다니!$"
 
 UnionCave_1F_Text_HikerDanielBeaten:
-	.string "Whoa! I'm beaten big time!$"
+	.string "어이쿠 깜짝 두근\n"
+	.string "이런 곳에 강한 사람이 있다니!$"
 
 UnionCave_1F_Text_HikerDanielAfter:
-	.string "I was conned into buying a\n"
-	.string "SLOWPOKETAIL.\p"
-	.string "I feel sorry for the poor POKéMON.$"
+	.string "엉겁결에 속은 건가\n"
+	.string "야돈의 꼬리를 사 버렸어\l"
+	.string "어쩐지 야돈이 불쌍하군.$"
 
 UnionCave_1F_Text_FirebreatherBillSeen:
-	.string "ZUBAT's SUPERSONIC keeps confusing\n"
-	.string "my POKéMON.\p"
-	.string "I'm seriously upset about that!$"
+	.string "주뱃의 초음파로\n"
+	.string "혼란 당하기 일쑤라\l"
+	.string "어쩐지 화가 나!$"
 
 UnionCave_1F_Text_FirebreatherBillBeaten:
-	.string "I flamed out!$"
+	.string "다 타 버 렸 다.$"
 
 UnionCave_1F_Text_FirebreatherBillAfter:
-	.string "On weekends, you can hear strange\n"
-	.string "roars from deep in the cave.$"
+	.string "주말마다 동굴 안쪽에서\n"
+	.string "이상한 울음소리가 들려온다.$"
 
 UnionCave_1F_Text_FirebreatherRaySeen:
-	.string "If it's light, a cave isn't scary.\p"
-	.string "If you're strong, POKéMON aren't\n"
-	.string "scary.$"
+	.string "밝기만 하면 동굴도 무섭지 않지\n"
+	.string "강하다면 포켓몬도 무섭지 않아$"
 
 UnionCave_1F_Text_FirebreatherRayBeaten:
-	.string "FLASH!$"
+	.string "플래-시!!$"
 
 UnionCave_1F_Text_FirebreatherRayAfter:
-	.string "It's my POKéMON's fire that lights\n"
-	.string "up this cave.$"
+	.string "나의 포켓몬이\n"
+	.string "불꽃으로 밝혀주고 있어서\l"
+	.string "이 동굴은 밝은 것이지!$"

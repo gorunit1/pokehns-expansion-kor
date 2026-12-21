@@ -21,13 +21,13 @@ Route2_House_EventScript_ManAfter::
 	end
 
 Route2_House_Text_Fisher:
-	.string "Hi! Wow, I'm glad to see you.\p"
-	.string "You're the first visitor I've had in a\n"
-	.string "long time.\p"
-	.string "I'm super-happy! Let me give you a\n"
-	.string "little present.$"
+	.string "이런 깜짝 놀랐다!\n"
+	.string "오랜만의 손님이군!\l"
+	.string "아저씨 기뻐서 가만있을 수가 없구나!\p"
+	.string "좋아 똑똑해 보이는 너에게\n"
+	.string "선물을 주지!$"
 
 Route2_House_Text_Fisher_GotNugget:
-	.string "That's a NUGGET.\p"
-	.string "I can't give you any nuggets of\n"
-	.string "wisdom, so that'll have to do!$"
+	.string "그것은 아저씨의 금구슬!\n"
+	.string "유용하게 써주게.\l"
+	.string "아저씨의 금구슬이니까!$"

@@ -10,9 +10,8 @@ FuchsiaCity_Mart_EventScript_Woman::
 	end
 
 FuchsiaMart_Text_Fisher:
-	.string "The old SAFARI ZONE had way better\n"
-	.string "souvenirs...$"
+	.string "예전 사파리존의 기념품이 훨씬 좋았는데...$"
 
 FuchsiaMart_Text_CooltrainerF:
-	.string "The old SAFARI ZONE WARDEN's \n"
-	.string "granddaughter lives in town.$"
+	.string "예전 사파리존 원장의 손녀가\n"
+	.string "이 마을에 살고 있어.$"

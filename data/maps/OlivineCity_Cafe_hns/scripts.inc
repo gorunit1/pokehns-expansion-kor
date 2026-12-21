@@ -15,15 +15,17 @@ OlivineCity_Cafe_EventScript_Jasmine::
 	end
 
 OlivineCity_Cafe_Text_Jasmine:
-	.string "Oh... Hello, {PLAYER}.\p"
-	.string "These dishes in front of me are\n"
-	.string "not all mine...\p"
-	.string "Uh...\p"
-	.string "Actually, the person who sat here\n"
-	.string "before me ate a lot...\p"
-	.string "If you'd like to battle again,\n"
-	.string "please visit me at the FIGHTING\l"
-	.string "DOJO in SAFFRON CITY.$"
+	.string "규리: 아... 안녕하세요\n"
+	.string "{PLAYER}님.\p"
+	.string "아 아니 이 접시는\n"
+	.string "내가 전부\l"
+	.string "먹은 게 아니라...\p"
+	.string "그 그래!\n"
+	.string "내 앞에 있던 사람이\l"
+	.string "먹고 남긴 건데...\p"
+	.string "다시 승부하고 싶으시면\n"
+	.string "노랑시티의 격투 도장으로\l"
+	.string "찾아와 주세요.$"
 
 OlivineCity_EventScript_SailorA::
 	lock
@@ -55,27 +57,27 @@ OlivineCity_EventScript_SailorB::
 	end
 
 OlivineCity_Text_CafeSailorStrength:
-	.string "Hah! Your POKéMON sure look like\n"
-	.string "lightweights!\p"
-	.string "They don't have the power to\n"
-	.string "move boulders aside.\p"
-	.string "Here, use this and teach them\n"
-	.string "STRENGTH!$"
+	.string "하! 네 포켓몬은\n"
+	.string "하나같이 약골처럼 보이는군!\p"
+	.string "바위를 옆으로 밀어낼\n"
+	.string "힘도 없잖아.\p"
+	.string "자 이걸 써서\n"
+	.string "괴력을 가르쳐 봐!$"
 
 OlivineCity_Text_CafeSailorGotStrength:
-	.string "On the sea, the only thing you\n"
-	.string "can count on is your own self!\p"
-	.string "I'm so proud of my buff bod!\n"
-	.string "You should train like me!$"
+	.string "바다에서는 자기 자신만\n"
+	.string "믿을 수 있는 법이지!\p"
+	.string "난 이 우람한 몸이 자랑스러워!\n"
+	.string "너도 나처럼 단련하라고!$"
 
 OlivineCity_Text_CafeFishingGuru:
-	.string "OLIVINE CAFE's menu is packed\n"
-	.string "with hearty fare for beefy\l"
-	.string "SAILORS like me!$"
+	.string "이 담청식당에는\n"
+	.string "힘이 센 바다 사나이가\l"
+	.string "만족할 만한 메뉴가 가득하지!$"
 
 OlivineCity_Text_CafeSailor:
-	.string "Whenever I roll into this town,\n"
-	.string "I always visit the OLIVINE CAFE.\p"
-	.string "Everything on the menu makes me\n"
-	.string "feel stronger. I can't stop eating!$"
+	.string "담청시티에 왔을 때는 꼭\n"
+	.string "이 식당에 들르지.\p"
+	.string "여기 밥은 어떤 걸 먹어도\n"
+	.string "기운이 솟게 돼서 끊을 수가 없어!$"
 

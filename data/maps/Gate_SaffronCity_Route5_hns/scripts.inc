@@ -6,6 +6,6 @@ Gate_SaffronCity_Route5_EventScript_Guard::
 	end
 
 Route5_Text_SaffronGateOfficer:
-	.string "You're from JOHTO, aren't you?\p"
-	.string "How do you like KANTO?\n"
-	.string "It's nice, don't you agree?$"
+	.string "너는 성도의 사람이지?\n"
+	.string "처음 와본 관동지방은 어떠니?\l"
+	.string "좋은 곳이지.$"

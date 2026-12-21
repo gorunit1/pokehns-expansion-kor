@@ -99,112 +99,111 @@ Route38_EventScript_Item_LaxIncense::
 	end
 
 Route38_Text_BirdKeeperTobySeen:
-	.string "Fly high into the sky,\n"
-	.string "my beloved bird POKéMON!$"
+	.string "크게 날갯짓해라\n"
+	.string "나의 새포켓몬!$"
 
 Route38_Text_BirdKeeperTobyBeaten:
-	.string "I feel like just flying\n"
-	.string "away now.$"
+	.string "이대로 새포켓몬을 타고\n"
+	.string "어디론가 가고 싶은 기분이야.$"
 
 Route38_Text_BirdKeeperTobyAfter:
-	.string "I plan to train in CIANWOOD CITY\n"
-	.string "to teach my POKéMON how to FLY.$"
+	.string "포켓몬에게 공중날기 기술을\n"
+	.string "배우게 하기 위해서 진청시티로\l"
+	.string "수행하러 갈 생각이야!$"
 
 Route38_Text_SchoolboyChad1Seen:
-	.string "Let me try something\n"
-	.string "I learned today.$"
+	.string "지금 바로 오늘 공부한 것을\n"
+	.string "확인해볼까$"
 
 Route38_Text_SchoolboyChad1Beaten:
-	.string "I didn't study enough,\n"
-	.string "I guess.$"
+	.string "엥? 이상하네\n"
+	.string "아직도 공부가 부족한 건가?$"
 
 Route38_Text_SchoolboyChadAfter:
-	.string "I have to take so many\n"
-	.string "tests, I don't have much\l"
-	.string "time for POKéMON.\p"
-	.string "So when I do get to play,\n"
-	.string "I really concentrate.$"
+	.string "늘 시험만 봐서\n"
+	.string "그다지 포켓몬 배틀을 하지 못했어.\p"
+	.string "그러니까 포켓몬 배틀을 할 수 있을 때는\n"
+	.string "엄청나게 집중한다고!$"
 
 Route38_Text_ChadRegister:
-	.string "I have to take so many\n"
-	.string "tests, I don't have much\l"
-	.string "time for POKéMON.\p"
-	.string "So when I do get to play,\n"
-	.string "I really concentrate.$"
+	.string "늘 시험만 봐서\n"
+	.string "그다지 포켓몬 배틀을 하지 못했어.\p"
+	.string "그러니까 포켓몬 배틀을 할 수 있을 때는\n"
+	.string "엄청나게 집중한다고!$"
 
 Route38_Text_ChadRematchIntro:
-	.string "Let me try something\n"
-	.string "I learned today.$"
+	.string "지금 바로 오늘 공부한 것을\n"
+	.string "확인해볼까$"
 
 Route38_Text_ChadRematchDefeat:
-	.string "I didn't study enough,\n"
-	.string "I guess.$"
+	.string "엥? 이상하네\n"
+	.string "아직도 공부가 부족한 건가?$"
 
 Route38_Text_ChadPostRematch:
-	.string "I have to take so many\n"
-	.string "tests, I don't have much\l"
-	.string "time for POKéMON.\p"
-	.string "So when I do get to play,\n"
-	.string "I really concentrate.$"
+	.string "늘 시험만 봐서\n"
+	.string "그다지 포켓몬 배틀을 하지 못했어.\p"
+	.string "그러니까 포켓몬 배틀을 할 수 있을 때는\n"
+	.string "엄청나게 집중한다고!$"
 
 Route38_Text_LassDana1Seen:
-	.string "You seem to be good at\n"
-	.string "POKéMON.\p"
-	.string "If you are, how about\n"
-	.string "giving me some advice?$"
+	.string "너 말이야 포켓몬 강해?\p"
+	.string "강하다면\n"
+	.string "여러 가지 요령을 가르쳐 줬으면 해.$"
 
 Route38_Text_LassDana1Beaten:
-	.string "I see. So you can battle\n"
-	.string "that way.$"
+	.string "그렇구나-\n"
+	.string "그렇게 싸우는 방법이 있구나.$"
 
 Route38_Text_LassDanaAfter:
-	.string "I know something good!\p"
-	.string "MOOMOO FARM's milk is\n"
-	.string "famous for its flavor.$"
+	.string "나도 좋은 걸 알려줄게.\p"
+	.string "튼튼목장의 우유\n"
+	.string "맛있다고 소문이 자자해.$"
 
 Route38_Text_BeautyValerieSeen:
-	.string "Hi! Aren't you a cute\n"
-	.string "trainer!\p"
-	.string "May I see your POKéMON?$"
+	.string "아항-\n"
+	.string "귀여운 트레이너씨\p"
+	.string "어떤 포켓몬을 가졌는지\n"
+	.string "보여주지 않겠어?$"
 
 Route38_Text_BeautyValerieBeaten:
-	.string "I'm glad I got to see\n"
-	.string "your POKéMON!$"
+	.string "여러 포켓몬을\n"
+	.string "보게 돼서 행복해-$"
 
 Route38_Text_BeautyValerieAfter:
-	.string "When I see POKéMON, it\n"
-	.string "seems to soothe my nerves.$"
+	.string "포켓몬을 보고 있으면\n"
+	.string "온화해진다고 할까\l"
+	.string "마음이 진정돼.$"
 
 Route38_Text_SailorHarrySeen:
-	.string "I've been overseas, so I\n"
-	.string "know about all sorts of\l"
-	.string "POKéMON!$"
+	.string "나는 외국을 돌아다녀서\n"
+	.string "다양한 포켓몬을 알고 있지!$"
 
 Route38_Text_SailorHarryBeaten:
-	.string "Your skill is world class!$"
+	.string "그 강함\n"
+	.string "틀림없이 세계적인 수준!$"
 
 Route38_Text_SailorHarryAfter:
-	.string "All kinds of people around\n"
-	.string "the world live happily with\l"
-	.string "POKéMON.$"
+	.string "여러 나라에서\n"
+	.string "여러 사람이\l"
+	.string "포켓몬과 사이좋게 지낸단다.$"
 
 Route38_Text_BeautyOliviaSeen:
-	.string "Don't you think my POKéMON\n"
-	.string "and I are beautiful?$"
+	.string "어때? 나와 내 포켓몬\n"
+	.string "정말 아름답지?$"
 
 Route38_Text_BeautyOliviaBeaten:
-	.string "We drink MOOMOO MILK every\n"
-	.string "day.$"
+	.string "우리는 매일\n"
+	.string "튼튼밀크를 마셔.$"
 
 Route38_Text_BeautyOliviaAfter:
-	.string "MOOMOO MILK is good for\n"
-	.string "beauty and health,\p"
-	.string "but inconveniently, they\n"
-	.string "only sell one bottle at a time.$"
+	.string "튼튼밀크는\n"
+	.string "미용과 건강에 좋아.\p"
+	.string "하지만 한 번에 한 병씩만 팔아서\n"
+	.string "좀 불편하지.$"
 
 Route38_Text_Sign:
-	.string "ROUTE 38\p"
-	.string "OLIVINE CITY - ECRUTEAK CITY$"
+	.string "여기는 38번도로\p"
+	.string "담청시티 - 인주시티$"
 
 Route38_Text_TrainerTips:
 	.string "TRAINER TIPS\p"
@@ -217,39 +216,38 @@ Route38_Text_TrainerTips:
 
 
 Route38_Text_WaterSign:
-	.string "NO SWIMMING OR FISHING.\n"
-	.string "WATER FOR FARMING ONLY.\p"
-	.string "-ECRUTEAK COUNCIL$"
+	.string "수영 및 낚시 금지\n"
+	.string "농업용수 전용\p"
+	.string "-인주시티 의회$"
 
 Route38_Text_DanaRegister:
-	.string "I know something good!\p"
-	.string "MOOMOO FARM's milk is\n"
-	.string "famous for its flavor.$"
+	.string "나도 좋은 걸 알려줄게.\p"
+	.string "튼튼목장의 우유\n"
+	.string "맛있다고 소문이 자자해.$"
 
 Route38_Text_DanaRematchIntro:
-	.string "You seem to be good at\n"
-	.string "POKéMON.\p"
-	.string "If you are, how about\n"
-	.string "giving me some advice?$"
+	.string "너 말이야 포켓몬 강해?\p"
+	.string "강하다면\n"
+	.string "여러 가지 요령을 가르쳐 줬으면 해.$"
 
 Route38_Text_DanaRematchDefeat:
-	.string "I see. So you can battle\n"
-	.string "that way.$"
+	.string "그렇구나-\n"
+	.string "그렇게 싸우는 방법이 있구나.$"
 
 Route38_Text_DanaPostRematch:
-	.string "I know something good!\p"
-	.string "MOOMOO FARM's milk is\n"
-	.string "famous for its flavor.$"
+	.string "나도 좋은 걸 알려줄게.\p"
+	.string "튼튼목장의 우유\n"
+	.string "맛있다고 소문이 자자해.$"
 
 Route38_Text_DanaHasItem:
-	.string "Hey! I found something\n"
-	.string "interesting!\p"
-	.string "Here, you can have it!$"
+	.string "저기! 재미있는 걸\n"
+	.string "발견했어!\p"
+	.string "자 너한테 줄게!$"
 
 Route38_Text_DanaGaveItem:
-	.string "I'll let you know if I find\n"
-	.string "anything else!$"
+	.string "또 뭔가 발견하면\n"
+	.string "알려줄게!$"
 
 Route38_Text_DanaNoRoom:
-	.string "Hmm, your BAG is full.\p"
-	.string "Come back when you have room.$"
+	.string "음 가방이 가득하구나.\p"
+	.string "짐을 정리하고 다시 와!$"

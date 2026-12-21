@@ -81,76 +81,82 @@ Route37_EventScript_Sign::
 	end
 
 Route37_Text_TwinsAnnAndAnne1_Seen:
-	.string "ANN: ANNE and I are in this\n"
-	.string "together!$"
+	.string "마나: 카나랑 둘이서\n"
+	.string "힘을 합쳐 열심히 합니다!$"
 
 Route37_Text_TwinsAnnAndAnne1_Beaten:
-	.string "ANN & ANNE: Nnn… A little too\n"
-	.string "strong.$"
+	.string "마나와카나: 으응…\n"
+	.string "너무 강해요.$"
 
 Route37_Text_TwinsAnnAndAnne1_After:
-	.string "ANN: I can tell what my sister and\n"
-	.string "my POKéMON are thinking.$"
+	.string "마나: 언니랑 포켓몬이\n"
+	.string "생각하고 있는 것을 안다고요.$"
 
 Route37_Text_TwinsAnnAndAnne2_Seen:
-	.string "ANNE: ANN and I are in this\n"
-	.string "together!$"
+	.string "카나: 마나랑 둘이서\n"
+	.string "힘을 합쳐서 열심히 합니다!$"
 
 Route37_Text_TwinsAnnAndAnne2_Beaten:
-	.string "ANN & ANNE: Nnn… A little too\n"
-	.string "strong.$"
+	.string "마나와카나: 으응…\n"
+	.string "너무 강해요.$"
 
 Route37_Text_TwinsAnnAndAnne2_After:
-	.string "ANNE: We share the same feelings as\n"
-	.string "our POKéMON.$"
+	.string "카나: 우리 둘이랑\n"
+	.string "포켓몬은 같은 감정이에요.$"
 
 Route37_Text_PsychicGreg_Seen:
-	.string "POKéMON can't do a thing if they are\n"
-	.string "asleep.\p"
-	.string "I'll show you how scary that is!$"
+	.string "포켓몬이 잠들게 되면\n"
+	.string "아무것도 할 수 없게 되지.\l"
+	.string "그 무서움을 가르쳐주겠어!$"
 
 Route37_Text_PsychicGreg_Beaten:
-	.string "I lost. That's pretty sad…$"
+	.string "졌다...\n"
+	.string "굉장히 슬프구나.$"
 
 Route37_Text_PsychicGreg_After:
-	.string "Putting POKéMON to sleep or paralyz-\n"
-	.string "ing them are good battle techniques.$"
+	.string "잠들게 하거나 마비시키거나 해서\n"
+	.string "상대의 자유를 빼앗는 것은\l"
+	.string "중요한 테크닉이지.$"
 
 Route37_Text_Sunny_Meet:
-	.string "SUNNY: Hi!\p"
-	.string "I'm SUNNY of the WEEKDAY family!\p"
-	.string "If you can guess my favorite day,\n"
-	.string "I'll give you a reward.$"
+	.string "일식: 안녕!\p"
+	.string "난 요일남매의 일식이야!\p"
+	.string "내가 좋아하는 요일을 맞히면\n"
+	.string "선물을 줄게!$"
 
 Route37_Text_Sunny_GiveGift1:
 	.string "I was told to give you this if I saw\n"
 	.string "you!$"
 
 Route37_Text_Sunny_GiveGift2:
-	.string "I was told to give you this if I saw\n"
-	.string "you!$"
+	.string "너랑 만나면\n"
+	.string "이걸 건네주라는 말을 들었어!$"
 
 Route37_Text_Sunny_GaveGift:
-	.string "SUNNY: That thing…\p"
-	.string "Um…\p"
-	.string "… What was it now…\p"
-	.string "…\p"
-	.string "Oh! I remember now!\p"
-	.string "A POKéMON that knows electric\n"
-	.string "moves should hold it.\p"
-	.string "My sis MONICA said it powers up\n"
-	.string "electric moves!$"
+	.string "일식: 그건 말이지-\p"
+	.string "그러니까-\p"
+	.string "...뭐였지?\p"
+	.string "... ... ...\p"
+	.string "아!\n"
+	.string "생각났다!\p"
+	.string "전기타입 기술을 배운\n"
+	.string "포켓몬에게 지니게 하면\l"
+	.string "기술의 위력이 강해진다나 봐!\l"
+	.string "월희 누나가 그렇게 말했어!$"
 
 Route37_Text_Sunny_Sunday:
-	.string "SUNNY: My sisters and brothers are\n"
-	.string "MONICA, TUSCANY, WESLEY, ARTHUR,\l"
-	.string "FRIEDA and SANTOS.\p"
-	.string "They're all older than me!$"
+	.string "일식: 월희 누나랑-\n"
+	.string "화홍 누나랑-\l"
+	.string "수방 형이랑-\l"
+	.string "목인 형이랑-\l"
+	.string "금순 누나랑-\l"
+	.string "토영 형!\p"
+	.string "내가 막내야!$"
 
 Route37_Text_Sunny_NotSunday:
 	.string "SUNNY: Isn't today Sunday?\n"
 	.string "Um… I forgot!$"
 
 Route37_Text_Sign:
-	.string "ROUTE 37\n"
-	.string "ECRUTEAK CITY AHEAD$"
+	.string "여기는 37번도로\n"
+	.string "이 앞은 인주시티$"

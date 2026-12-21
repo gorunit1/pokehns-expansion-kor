@@ -248,11 +248,10 @@ BattleFrontier_Lounge1_Text_EvenICantTell_hns:
 	.string "A POKéMON is what I need to see!$"
 
 BattleFrontier_Lounge1_Text_SaidMyMonIsOutstanding_hns:
-	.string "He said my POKéMON is outstanding!\n"
-	.string "I'm glad I raised it carefully!$"
+	.string "내 포켓몬이 훌륭하대!\n"
+	.string "소중히 키워온 보람이 있었어!$"
 
 BattleFrontier_Lounge1_Text_DidntDoAnythingSpecialRaisingIt_hns:
-	.string "He said my POKéMON is outstanding!\n"
-	.string "But I didn't do anything special\l"
-	.string "raising it…$"
+	.string "내 포켓몬이 훌륭하대!\n"
+	.string "딱히 특별하게 키우진 않았는데...$"
 

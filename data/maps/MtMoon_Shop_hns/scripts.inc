@@ -29,6 +29,6 @@ MtMoon_Shop_Pokemart:
 	end
 
 MtMoon_Shop_Text_GiftShopLass:
-	.string "When the sun goes down, CLEFAIRY\n"
-	.string "come out to play.$"
+	.string "해님이 지면\n"
+	.string "삐삐가 놀러 온다고 해!$"
 

@@ -110,48 +110,53 @@ VioletCity_PokemonCenter_Text_BookshelfWoman::
 
 
 VioletCity_PokeCenter_Text_ElmsAideFavor:
-	.string "{PLAYER}, long time, no see.\p"
-	.string "PROF.ELM asked me to find you.\p"
-	.string "He has another favor to ask.\p"
-	.string "Would you take the POKéMON EGG?$"
+	.string "{PLAYER}님 오랜만입니다.\n"
+	.string "공박사님께 부탁을 받아서\l"
+	.string "당신을 기다리고 있었답니다.\p"
+	.string "사실은...\p"
+	.string "이 포켓몬알을\n"
+	.string "키워줬으면 합니다!$"
 
 VioletCity_PokeCenter_Text_ElmsAideNoRoom:
-	.string "{PLAYER}, long time, no see.\p"
-	.string "PROF.ELM asked me to find you.\p"
-	.string "He has another favor to ask.\p"
-	.string "Would you take the POKéMON EGG?\p"
-	.string "Oh, wait... You need to make room\n"
-	.string "in your party first.$"
+	.string "{PLAYER}님 오랜만입니다.\n"
+	.string "공박사님께 부탁을 받아서\l"
+	.string "당신을 찾고 있었답니다.\p"
+	.string "사실은...\p"
+	.string "이 포켓몬알을\n"
+	.string "키워줬으면 합니다!\p"
+	.string "아 이런... 먼저 포켓몬을\n"
+	.string "지닐 공간을 비워야겠군요.$"
 
 VioletCity_PokeCenter_Text_ElmsAideGiveEgg:
-	.string "We discovered that a POKéMON won't\n"
-	.string "hatch until it grows in the EGG.\p"
-	.string "It also has to be with other\n"
-	.string "active POKéMON to hatch.\p"
-	.string "{PLAYER}, you're the only person\n"
-	.string "we can rely on.$"
+	.string "알 속에서 포켓몬이 자라야\n"
+	.string "부화한다는 걸 알아냈답니다.\p"
+	.string "또 건강한 포켓몬과\n"
+	.string "함께 있어야 부화한다고 해요.\p"
+	.string "{PLAYER}님만 믿겠습니다.$"
 
 VioletCity_PokeCenter_Text_ElmsAideGiveItem:
-	.string "Oh, and this might help when it hatches.$"
+	.string "아 그리고 부화하면\n"
+	.string "이것이 도움이 될 거예요.$"
 
 VioletCity_PokeCenter_Text_ElmsAideFullParty:
-	.string "Oh, no. You can't carry any more\n"
-	.string "POKéMON with you.\p"
-	.string "I'll wait here while you make\n"
-	.string "room for the EGG.$"
+	.string "아 이런. 포켓몬을 더 이상\n"
+	.string "지닐 수 없군요.\p"
+	.string "알을 지닐 공간을 비울 때까지\n"
+	.string "여기서 기다리겠습니다.$"
 
 VioletCity_PokeCenter_Text_ElmsAideEggToPC:
-	.string "Oh, but you can't carry any more\n"
-	.string "POKéMON with you.\p"
-	.string "Don't worry--I sent the EGG to\n"
-	.string "BILL'S PC for you.$"
+	.string "아 포켓몬을 더 이상\n"
+	.string "지닐 수 없군요.\p"
+	.string "걱정 마세요. 알은\n"
+	.string "이수재의 PC로 보내두었습니다.$"
 
 VioletCity_PokeCenter_Text_ElmsAideRefuse:
-	.string "B-but… PROF.ELM asked for you…$"
+	.string "하 하지만... 공박사님께서\n"
+	.string "당신에게 부탁하셨는데...$"
 
 VioletCity_PokeCenter_Text_BooksAreGreat:
-	.string "While my POKéMON are recovering\n"
-	.string "I love to read a good book.$"
+	.string "포켓몬이 회복하는 동안\n"
+	.string "좋은 책을 읽는 걸 좋아해.$"
 
 VioletCity_PokeCenter_Text_MobileAdapter:
 	.string "I just battled a friend in\n"
@@ -161,18 +166,20 @@ VioletCity_PokeCenter_Text_MobileAdapter:
 	.string "away.$"
 
 VioletCity_PokeCenter_Text_GameboyKid:
-	.string "A guy named BILL made the\n"
-	.string "POKéMON PC storage system.$"
+	.string "이수재라는 사람이\n"
+	.string "PC에 포켓몬을 맡기는\l"
+	.string "시스템을 만들었대!$"
 
 VioletCity_PokeCenter_Text_Gentleman:
-	.string "It was around three years ago.\p"
-	.string "TEAM ROCKET was up to no good\n"
-	.string "with POKéMON.\p"
-	.string "But justice prevailed--a young\n"
-	.string "kid broke 'em up.$"
+	.string "3년쯤 전의 일이었지.\p"
+	.string "로켓단이 포켓몬을 이용해\n"
+	.string "나쁜 짓을 하고 있었단다.\p"
+	.string "하지만 정의는 이기는 법!\n"
+	.string "어린 소년이 해산시켰지.$"
 
 VioletCity_PokeCenter_Text_Youngster:
-	.string "POKéMON are smart. They won't\n"
-	.string "obey a trainer they don't respect.\p"
-	.string "Without the right GYM BADGES,\n"
-	.string "they will just do as they please.$"
+	.string "포켓몬은 영리해.\n"
+	.string "인정하지 않는 트레이너의\l"
+	.string "말은 듣지 않거든.\p"
+	.string "알맞은 체육관 배지가 없으면\n"
+	.string "자기 마음대로 행동하지.$"

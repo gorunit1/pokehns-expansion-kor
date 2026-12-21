@@ -16,14 +16,14 @@ BellchimeTrail_EventScript_Morty::
 	end
 
 BellchimeTrail_Text_Morty:
-	.string "MORTY: The legendary POKéMON\n"
-	.string "did not choose me...\p"
-	.string "But that does not mean that I\n"
-	.string "have lost out on my future.\p"
-	.string "I will continue my training until I\n"
-	.string "I discover a new future for me.\p"
-	.string "If you seek another battle, find\n"
-	.string "me at the FIGHTING DOJO.$"
+	.string "유빈: 나는 전설의\n"
+	.string "포켓몬에게 선택받지 못했어...\p"
+	.string "하지만 그렇다고 내 미래가\n"
+	.string "사라져 없어진 것은 아니야.\p"
+	.string "새로운 미래가 보일 때까지\n"
+	.string "나는 수행을 계속하겠어.\p"
+	.string "다시 승부하고 싶다면\n"
+	.string "격투 도장으로 찾아와.$"
 
 EcruteakBellchimeTrail_EventScript_Item_BigMushroom::
 	finditem ITEM_BIG_MUSHROOM

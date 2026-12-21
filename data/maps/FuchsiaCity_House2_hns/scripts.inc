@@ -16,22 +16,23 @@ FuchsiaCity_House2_EventScript_Photo::
 	end
 
 FuchsiaCity_House2_Text_WardensGranddaughter1:
-	.string "My grandpa is the SAFARI ZONE\n"
-	.string "WARDEN.\p"
-	.string "At least he was…\p"
-	.string "He decided to go on a vacation and\n"
-	.string "took off overseas all by himself.\p"
-	.string "He quit running SAFARI ZONE just\n"
-	.string "like that.$"
+	.string "우리 할아버지는 이곳 사파리존의\n"
+	.string "원장이셨어.\p"
+	.string "그런데 휴가를 내고\n"
+	.string "외국으로 여행을 가겠다며\l"
+	.string "혼자 떠나버리셨거든.\p"
+	.string "그때 이곳 사파리존도\n"
+	.string "그만두셨어!$"
 
 FuchsiaCity_House2_Text_WardensGranddaughter2:
-	.string "Many people were disappointed that\n"
-	.string "SAFARI ZONE closed down, but Grandpa\l"
-	.string "is so stubborn…$"
+	.string "사파리존이 문을 닫았을 때\n"
+	.string "아쉬워하는 사람이 많았어.\p"
+	.string "하지만 할아버지가\n"
+	.string "워낙 고집이 세셔서...$"
 
 FuchsiaCity_House2_Text_WardenPhoto:
-	.string "It's a photo of a grinning old man\n"
-	.string "who's surrounded by POKéMON.$"
+	.string "많은 포켓몬에 둘러싸여\n"
+	.string "웃는 얼굴의 할아버지가 찍혀 있다!$"
 
 FuchsiaCity_House2_Text_SafariZonePhoto:
 	.string "It's a photo of a huge grassy plain\n"

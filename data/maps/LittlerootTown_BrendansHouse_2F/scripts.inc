@@ -285,14 +285,13 @@ PlayersHouse_2F_Text_ClockIsStopped:
 	.string "시간을 맞춰 놔야지!$"
 
 PlayersHouse_2F_Text_HowDoYouLikeYourRoom:
-	.string "MOM: {PLAYER}, how do you like your\n"
-	.string "new room?\p"
-	.string "Good! Everything's put away neatly!\p"
-	.string "They finished moving everything in\n"
-	.string "downstairs, too.\p"
-	.string "POKéMON movers are so convenient!\p"
-	.string "Oh, you should make sure that\n"
-	.string "everything's all there on your desk.$"
+	.string "엄마: {PLAYER}{K_AYA}\n"
+	.string "새 방은 어때?\p"
+	.string "응! 깔끔하게 정리되어 있네!\n"
+	.string "아래도 이제 정리가 끝났단다.\l"
+	.string "포켓몬들이 도와주니까 정말 편해!\p"
+	.string "맞다! 책상 위의 물건들이\n"
+	.string "문제없는지 한번 확인해보렴$"
 
 PlayersHouse_2F_Text_Notebook:
 	.string "{PLAYER} flipped open the notebook.\p"
@@ -303,8 +302,8 @@ PlayersHouse_2F_Text_Notebook:
 	.string "The remaining pages are blank…$"
 
 Common_Text_LookCloserAtMap:
-	.string "{PLAYER} took a closer look at the\n"
-	.string "{REGION} region map.$"
+	.string "{PLAYER}{K_EUNNEUN} {REGION}의\n"
+	.string "타운맵에 얼굴을 가까이 댔다!$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
 	.string "It's a Nintendo GameCube.\p"

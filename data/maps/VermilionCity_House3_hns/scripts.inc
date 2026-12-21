@@ -6,7 +6,6 @@ VermilionCity_House3_EventScript_Gentleman::
 	end
 
 VermilionCity_House3_Text_Gentleman:
-	.string "Over many years, DIGLETT dug a\n"
-	.string "large tunnel.\p"
-	.string "That tunnel goes to a distant\n"
-	.string "town.$"
+	.string "디그다가 몇 년에 걸쳐서\n"
+	.string "판 지하통로는\l"
+	.string "먼 마을까지 통해 있단다.$"

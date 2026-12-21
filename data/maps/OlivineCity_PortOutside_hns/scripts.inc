@@ -16,10 +16,9 @@ OlivineCity_PortOutside_EventScript_Sabrina::
     end
 
 OlivineCity_PortOutside_Text_Sabrina:
-    .string "SABRINA: Out of the blue,\n"
-	.string "I get the urge to see the ocean.\p"
-	.string "I'll see you at the FIGHTING\n"
-	.string "DOJO.$"
+	.string "초련: 바다가 보고 싶어져...\n"
+	.string "가-끔은 말이지...\p"
+	.string "격투 도장에서 만나...$"
 
 OlivineCity_PortOutside_EventScript_Fisherman1::
 	lock
@@ -38,9 +37,11 @@ OlivineCity_PortOutside_EventScript_Fisherman2::
 	end
 
 OlivineCity_PortOutside_Text_PortFisherman1:
-	.string "FAST SHIP S.S.AQUA used to sail to\n"
-	.string "KANTO on Mondays and Fridays. But\l"
-	.string "now, it sails almost constantly!$"
+	.string "쾌속선 아쿠아호는 예전에\n"
+	.string "월요일과 금요일에만\l"
+	.string "관동으로 출항했지.\p"
+	.string "하지만 지금은\n"
+	.string "거의 언제든 출항하더군!$"
 
 OlivineCity_PortOutside_Text_Fisherman2:
-	.string "Aw yeah, I'm fishin'.$"
+	.string "오 좋아 낚시 중이다.$"

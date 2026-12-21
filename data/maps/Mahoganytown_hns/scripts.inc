@@ -248,72 +248,73 @@ MahoganyTown_Movement_PlayerMerchant2:
 	step_end
 
 MahoganyTown_Text_RageCandyBarMerchantTryOne:
-	.string "Hiya, kid!\p"
-	.string "I see you're new in MAHOGANY TOWN.\p"
-	.string "Since you're new, you should try a\n"
-	.string "yummy RAGECANDYBAR!\p"
-	.string "Right now, it can be yours for just\n"
-	.string "¥300! Want one?$"
+	.string "잠깐잠깐!\p"
+	.string "황토마을에 왔으면\n"
+	.string "분노의호두과자를 사는 게\l"
+	.string "여행의 상식이란 것이지.\p"
+	.string "지금이라면 겨우 300원!\n"
+	.string "어때? 살 거지?$"
 
 MahoganyTown_Text_RageCandyBarMerchantSavorIt:
-    .string "Good! Savor it!$"
+	.string "그럼 천천히 맛을 보거라!$"
 
 MahoganyTown_Text_RageCandyBarMerchantNotEnoughMoney:
-    .string "You don't have enough money.$"
+	.string "돈이 부족하구나.$"
 
 MahoganyTown_Text_RageCandyBarMerchantRefused:
-    .string "Oh, fine then…$"
+	.string "아 그래...$"
 
 MahoganyTown_Text_RageCandyBarMerchantSoldOut:
-    .string "RAGECANDYBAR's sold out.\p"
-    .string "I'm packing up. Don't bother me,\n"
-    .string "kiddo.$"
+	.string "분노의호두과자는 다 팔렸다.\p"
+	.string "짐을 싸고 있으니\n"
+	.string "귀찮게 하지 마라 꼬마야.$"
 
 MahoganyTown_Text_Gramps:
-    .string "Are you off to see the GYARADOS\n"
-    .string "rampage at the LAKE?$"
+	.string "너도 호수에 가서\n"
+	.string "갸라도스의 춤을 보려는 거냐$"
 
 MahoganyTown_Text_GrampsClearedRocketHideout:
-    .string "MAGIKARP have returned to LAKE\n"
-    .string "OF RAGE.\p"
-    .string "That should be good news for the\n"
-    .string "anglers there.$"
+	.string "분노의 호수 말인데\n"
+	.string "잉어킹이 돌아왔다는구나.\p"
+	.string "이걸로 호수 부근의\n"
+	.string "낚시꾼도 즐거워하겠구먼.$"
 
 MahoganyTown_Text_Fisher:
-    .string "Since you came this far, take the\n"
-    .string "time to do some sightseeing.\p"
-    .string "You should head north and check\n"
-    .string "out LAKE OF RAGE right now.$"
+	.string "이봐 이봐 애써서 왔잖아.\n"
+	.string "천천히 관광이나 하거라.\p"
+	.string "지금 북쪽에 있는\n"
+	.string "분노의 호수가 볼만하단다.$"
 
 MahoganyTown_Text_Lass:
-    .string "Visit Grandma's shop. She sells\n"
-    .string "stuff that nobody else has.$"
+	.string "할머니 가게에 가 봐.\n"
+	.string "다른 곳에서는 구할 수 없는\l"
+	.string "물건을 팔고 있거든.$"
 
 MahoganyTown_Text_Sign:
-    .string "MAHOGANY TOWN\p"
-    .string "Welcome to the Home of the Ninja$"
+	.string "여기는 황토마을\n"
+	.string "닌자의 마을에 어서 오세요$"
 
 MahoganyTown_Text_RagecandybarSign:
-    .string "While visiting MAHOGANY TOWN, try\n"
-    .string "a RAGECANDYBAR!$"
+	.string "황토마을에 왔다면\n"
+	.string "명물 “분노의호두과자”!!$"
 
 MahoganyTown_Text_GymSign:
-    .string "MAHOGANY TOWN POKéMON GYM\p"
-    .string "LEADER: PRYCE\p"
-    .string "The Teacher of Winter's Harshness$"
+	.string "황토마을 포켓몬체육관\n"
+	.string "관장 류옹\l"
+	.string "겨울의 혹독함을 가르쳐주는 자$"
 
 ElmPhoneRadioTowerRocketTakeoverText:
-	.string "PROF.ELM: {PLAYER}, how are\n"
-	.string "things going?\p"
-	.string "I called because something weird\n"
-	.string "is happening with the radio\l"
-	.string "broadcasts.\p"
-	.string "They were talking about TEAM\n"
-	.string "ROCKET.\p"
-	.string "{PLAYER}, do you know anything\n"
-	.string "about it?\p"
-	.string "Maybe TEAM ROCKET has returned.\n"
-	.string "No, that just can't be true.\p"
-	.string "Sorry to bug you.\n"
-	.string "Take care!$"
+	.string "공박사: {PLAYER}{KUN}!\n"
+	.string "요즘 좀 어떤가?\p"
+	.string "아니 어쩐지 라디오방송이 이상해서\n"
+	.string "신경이 쓰여서 전화했단다.\p"
+	.string "음 라디오를 들으면 로켓단이…\n"
+	.string "뭐 어쩌고 하는 이야기가 들려온다.\p"
+	.string "{PLAYER}{KUN}!\n"
+	.string "뭔가 모르겠느냐?\p"
+	.string "아니면 혹시\n"
+	.string "로켓단이 부활했다든가?\l"
+	.string "그런 일은 없는가…\p"
+	.string "이상한 전화를 해서 미안하구나.\n"
+	.string "그럼 조심하거라!$"
 

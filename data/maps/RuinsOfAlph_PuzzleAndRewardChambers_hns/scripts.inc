@@ -362,58 +362,58 @@ RuinsOfAlph_PuzzleAndRewardChambers_EventScript_RewardGotten::
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Reward:
-	.string "The chamber reacts!\n"
-	.string "The way is open.$"
+	.string "방 안의 장치가 반응했다!\n"
+	.string "길이 열렸다.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Mon:
-	.string "Some kind of ancient sensor.\n"
-	.string "What is it looking for?$"
+	.string "오래된 감지 장치인 듯하다...\n"
+	.string "무엇을 찾고 있는 걸까?$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Solved:
-	.string "The way is open.$"
+	.string "길이 열렸다.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist1:
-	.string "Welcome to this chamber.\p"
-	.string "There are sliding panels that depict\n"
-	.string "a POKéMON drawn by the ancients.\p"
-	.string "Slide the panels around to form\n"
-	.string "the picture.\p"
-	.string "To the left is a description of\n"
-	.string "the POKéMON.\p"
-	.string "Scientists in the lab are examin-\n"
-	.string "-ing some newly found patterns.$"
+	.string "이 방에 오신 것을 환영합니다.\p"
+	.string "옛사람들이 그린 포켓몬의 모습을\n"
+	.string "나누어 놓은 패널이 있습니다.\p"
+	.string "패널을 움직여서\n"
+	.string "그림을 완성해 보세요.\p"
+	.string "왼쪽에는 그 포켓몬에 대한\n"
+	.string "설명이 있습니다.\p"
+	.string "연구소에서는 과학자들이\n"
+	.string "새로 발견한 문양을 조사하고 있어요.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist2:
-	.string "A hole just opened up in the floor!\n"
-	.string "I'd better tell the others.$"
+	.string "바닥에 구멍이 생겼어요!\n"
+	.string "다른 분들께 알려야겠어요.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist3:
-	.string "Now a hole in the wall too?!\n"
-	.string "This is getting spooky.$"
+	.string "이번에는 벽에도 구멍이?!\n"
+	.string "점점 으스스해지네요.$"
 
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Kabuto:
-	.string "A POKéMON that hid on the sea floor.\n"
-	.string "Eyes on its back scanned the area.$"
+	.string "바다 밑에 숨어서 등 뒤의 눈으로\n"
+	.string "주변을 보던 포켓몬$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_UnownText:
-	.string "It's UNOWN text!$"
+	.string "안농의 문자다!$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Statue:
-	.string "It's a replica of an ancient\n"
-	.string "POKéMON.$"
+	.string "옛날의 포켓몬을\n"
+	.string "흉내 내서 만든 것$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Aerodactyl:
-	.string "This flying POKéMON attacked its\n"
-	.string "prey with saw-like fangs.$"
+	.string "톱같이 생긴 이빨로\n"
+	.string "사냥감을 덮치던 하늘의 포켓몬$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Omanyte:
-	.string "This POKéMON drifted in the sea\n"
-	.string "by twisting its ten tentacles.$"
+	.string "10개의 다리를 휘어 굽혀서\n"
+	.string "바다를 떠다녔던 포켓몬$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Hooh:
-	.string "A POKéMON that flew gracefully on\n"
-	.string "rainbow-colored wings.$"
+	.string "무지개 빛으로 빛나는 날개로\n"
+	.string "넓은 하늘을 우아하게 나는 포켓몬$"
 
 @==========================================================================================================================================================
 @ Hooh

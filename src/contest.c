@@ -36,6 +36,7 @@
 #include "contest_effect.h"
 #include "contest_link.h"
 #include "international_string_util.h"
+#include "korean.h"
 #include "data.h"
 #include "contest_ai.h"
 #include "constants/event_objects.h"
@@ -690,9 +691,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 {
     [CONTEST_CATEGORY_COOL] =
     {
-        .name = COMPOUND_STRING("COOL"),
-        .condition = COMPOUND_STRING("coolness"),
-        .generic = COMPOUND_STRING("COOL Move"),
+        .name = COMPOUND_STRING("근사함"),
+        .condition = COMPOUND_STRING("근사함"),
+        .generic = COMPOUND_STRING("근사한 기술"),
         .negativeTrait = COMPOUND_STRING("shyness"),
         .ribbon = MON_DATA_COOL_RIBBON,
         .imageEffect = IMAGE_EFFECT_OUTLINE_COLORED,
@@ -709,9 +710,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_BEAUTY] =
     {
-        .name = COMPOUND_STRING("BEAUTY"),
-        .condition = COMPOUND_STRING("beauty"),
-        .generic = COMPOUND_STRING("BEAUTY Move"),
+        .name = COMPOUND_STRING("아름다움"),
+        .condition = COMPOUND_STRING("아름다움"),
+        .generic = COMPOUND_STRING("아름다운 기술"),
         .negativeTrait = COMPOUND_STRING("anxiety"),
         .ribbon = MON_DATA_BEAUTY_RIBBON,
         .imageEffect = IMAGE_EFFECT_SHIMMER,
@@ -728,9 +729,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_CUTE] =
     {
-        .name = COMPOUND_STRING("CUTE"),
-        .condition = COMPOUND_STRING("cuteness"),
-        .generic = COMPOUND_STRING("CUTE Move"),
+        .name = COMPOUND_STRING("귀여움"),
+        .condition = COMPOUND_STRING("귀여움"),
+        .generic = COMPOUND_STRING("귀여운 기술"),
         .negativeTrait = COMPOUND_STRING("laziness"),
         .ribbon = MON_DATA_CUTE_RIBBON,
         .imageEffect = IMAGE_EFFECT_POINTILLISM,
@@ -747,9 +748,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_SMART] =
     {
-        .name = COMPOUND_STRING("SMART"),
-        .condition = COMPOUND_STRING("smartness"),
-        .generic = COMPOUND_STRING("SMART Move"),
+        .name = COMPOUND_STRING("슬기로움"),
+        .condition = COMPOUND_STRING("슬기로움"),
+        .generic = COMPOUND_STRING("슬기로운 기술"),
         .negativeTrait = COMPOUND_STRING("hesitancy"),
         .ribbon = MON_DATA_SMART_RIBBON,
         .imageEffect = IMAGE_EFFECT_CHARCOAL,
@@ -766,9 +767,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_TOUGH] =
     {
-        .name = COMPOUND_STRING("TOUGH"),
-        .condition = COMPOUND_STRING("toughness"),
-        .generic = COMPOUND_STRING("TOUGH Move"),
+        .name = COMPOUND_STRING("강인함"),
+        .condition = COMPOUND_STRING("강인함"),
+        .generic = COMPOUND_STRING("강인한 기술"),
         .negativeTrait = COMPOUND_STRING("fear"),
         .ribbon = MON_DATA_TOUGH_RIBBON,
         .imageEffect = IMAGE_EFFECT_GRAYSCALE_LIGHT,
@@ -792,12 +793,18 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 // Takes the .attentionLevel of a contestant as an index.
 static const u8 *const sRoundResultTexts[] =
 {
-    COMPOUND_STRING("{STR_VAR_1} failed to\nstand out at all…{PAUSE_UNTIL_PRESS}"),
-    COMPOUND_STRING("{STR_VAR_1} didn't stand\nout very much…{PAUSE_UNTIL_PRESS}"),
-    COMPOUND_STRING("{STR_VAR_1} caught a\nlittle attention.{PAUSE_UNTIL_PRESS}"),
-    COMPOUND_STRING("{STR_VAR_1} attracted a\nlot of attention.{PAUSE_UNTIL_PRESS}"),
-    COMPOUND_STRING("{STR_VAR_1} commanded\ntotal attention.{PAUSE_UNTIL_PRESS}"),
-    COMPOUND_STRING("{STR_VAR_1} hasn't made\nits appeal.{PAUSE_UNTIL_PRESS}"),
+    COMPOUND_STRING("{STR_VAR_1}{K_EUNNEUN}\n"
+            "전혀 눈에 띄지 않았다...{PAUSE_UNTIL_PRESS}"),
+    COMPOUND_STRING("{STR_VAR_1}{K_EUNNEUN}\n"
+            "그다지 눈에 띄지 않았다...{PAUSE_UNTIL_PRESS}"),
+    COMPOUND_STRING("{STR_VAR_1}{K_EUNNEUN}\n"
+            "그런대로 눈에 띄었다.{PAUSE_UNTIL_PRESS}"),
+    COMPOUND_STRING("{STR_VAR_1}{K_EUNNEUN}\n"
+            "상당히 눈에 띄었다!{PAUSE_UNTIL_PRESS}"),
+    COMPOUND_STRING("{STR_VAR_1}{K_EUNNEUN}\n"
+            "대단히 눈에 띄었다!{PAUSE_UNTIL_PRESS}"),
+    COMPOUND_STRING("{STR_VAR_1}{K_EUNNEUN}\n"
+            "어필하지 않았다!{PAUSE_UNTIL_PRESS}"),
 };
 
 static const struct BgTemplate sContestBgTemplates[] =
@@ -5612,6 +5619,35 @@ void ResetContestLinkResults(void)
             gSaveBlock2Ptr->contestLinkResults[i][j] = 0;
 }
 
+static void CopyContestWinnerNickname(u8 *dest, const u8 *src)
+{
+    u32 length = 0;
+    bool32 japanese = FALSE;
+
+    while (length < VANILLA_POKEMON_NAME_LENGTH && src[length] != EOS)
+    {
+        u32 charSize = ((!japanese && IsKoreanGlyph(src[length])) || src[length] == CHAR_EXTRA_SYMBOL) ? 2 : 1;
+
+        // Link nicknames may carry Japanese/Latin language markers.
+        if (src[length] == EXT_CTRL_CODE_BEGIN)
+        {
+            if (length + 1 >= VANILLA_POKEMON_NAME_LENGTH
+                || (src[length + 1] != EXT_CTRL_CODE_JPN && src[length + 1] != EXT_CTRL_CODE_ENG))
+                break;
+            japanese = src[length + 1] == EXT_CTRL_CODE_JPN;
+            charSize = 2;
+        }
+
+        if (length + charSize > VANILLA_POKEMON_NAME_LENGTH
+            || (charSize == 2 && src[length + 1] == EOS))
+            break;
+
+        StringCopyN(dest + length, src + length, charSize);
+        length += charSize;
+    }
+    dest[length] = EOS;
+}
+
 bool8 SaveContestWinner(u8 rank)
 {
     s32 i;
@@ -5638,7 +5674,7 @@ bool8 SaveContestWinner(u8 rank)
         gSaveBlock1Ptr->contestWinners[id].personality = gContestMons[i].personality;
         gSaveBlock1Ptr->contestWinners[id].species = gContestMons[i].species;
         gSaveBlock1Ptr->contestWinners[id].trainerId = gContestMons[i].otId;
-        StringCopyN(gSaveBlock1Ptr->contestWinners[id].monName, gContestMons[i].nickname, VANILLA_POKEMON_NAME_LENGTH);
+        CopyContestWinnerNickname(gSaveBlock1Ptr->contestWinners[id].monName, gContestMons[i].nickname);
         StringCopy(gSaveBlock1Ptr->contestWinners[id].trainerName, gContestMons[i].trainerName);
         if (gLinkContestFlags & LINK_CONTEST_FLAG_IS_LINK)
             gSaveBlock1Ptr->contestWinners[id].contestRank = CONTEST_RANK_LINK;
@@ -5657,7 +5693,7 @@ bool8 SaveContestWinner(u8 rank)
         gCurContestWinner.isShiny = gContestMons[i].isShiny;
         gCurContestWinner.trainerId = gContestMons[i].otId;
         gCurContestWinner.species = gContestMons[i].species;
-        StringCopyN(gCurContestWinner.monName, gContestMons[i].nickname, VANILLA_POKEMON_NAME_LENGTH);
+        CopyContestWinnerNickname(gCurContestWinner.monName, gContestMons[i].nickname);
         StringCopy(gCurContestWinner.trainerName, gContestMons[i].trainerName);
         gCurContestWinner.contestCategory = captionId;
     }

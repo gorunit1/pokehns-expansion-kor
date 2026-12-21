@@ -24,23 +24,24 @@ VermilionPokeCenter_EventScript_Bugcatcher::
 	end
 
 VermilionCity_PokemonCenter1F_Text_FishingGuru:
-	.string "A sleeping POKéMON is lying in\n"
-	.string "front of DIGLETT'S CAVE.\p"
-	.string "It's a fantastic opportunity to\n"
-	.string "get it, but how do you wake it up?$"
+	.string "길 가운데에\n"
+	.string "졸음포켓몬이 잠들어 있었어!\p"
+	.string "좋은 찬스니까\n"
+	.string "잡으려고 했는데\l"
+	.string "어떻게 깨우면 되는지\l"
+	.string "몰랐거든...$"
 
 VermilionCity_PokemonCenter1F_Text_FishingGuru_FoughtSnorlax:
-	.string "There used to be a sleeping\n"
-	.string "POKéMON lying in front of\l"
-	.string "DIGLETT'S CAVE.\p"
-	.string "But it seems to have disappeared.$"
+	.string "디그다의굴 앞에서\n"
+	.string "졸음포켓몬이 잠들어 있었는데\l"
+	.string "언제부턴지 없어졌어!$"
 
 VermilionCity_PokemonCenter1F_Text_Sailor:
-	.string "The FAST SHIP is a great place to\n"
-	.string "meet and battle trainers.$"
+	.string "트레이너와 대전하는 것도\n"
+	.string "고속선의 진정한 묘미야!$"
 
 VermilionCity_PokemonCenter1F_Text_BugCatcher:
-	.string "Oh? You have some BADGES I've\n"
-	.string "never seen before.\p"
-	.string "Oh, I get it. You got them in\n"
-	.string "JOHTO.$"
+	.string "엥? 본 적이 없는\n"
+	.string "체육관배지를 가지고 있네.\p"
+	.string "아 그렇구나.\n"
+	.string "성도에 살고 있는 사람이었구나!$"

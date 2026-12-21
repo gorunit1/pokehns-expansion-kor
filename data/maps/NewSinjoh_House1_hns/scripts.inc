@@ -36,35 +36,33 @@ NewSinjoh_House1_EventScript_GiveWooperPaldea::
     end
 
 NewSinjoh_House1_Text_Looking4Celebi:
-    .string "Hey there, Trainer!\p"
-	.string "You came all the way from\n"
-	.string "NEW BARK TOWN?\p"
-	.string "I have a request for someone as\n"
-	.string "well traveled as you are.\l"
-	.string "You see, my favorite POKEMON in the\l"
-	.string "whole world just so happens to be\l"
-	.string "the mythical POKEMON known as CELEBI.\p"
-	.string "If you happen to have one, would\n"
-	.string "you mind showing it to me?$"
+	.string "안녕 트레이너!\p"
+	.string "연두마을에서\n"
+	.string "여기까지 온 거야?\p"
+	.string "너처럼 여러 곳을 여행한 사람에게\n"
+	.string "부탁하고 싶은 게 있어.\p"
+	.string "내가 세상에서 제일 좋아하는\n"
+	.string "포켓몬은 환상의 포켓몬\l"
+	.string "세레비거든.\p"
+	.string "혹시 세레비가 있다면\n"
+	.string "나한테 보여주지 않을래?$"
 
 NewSinjoh_House1_Text_NicePokemonButNotCelebi:
-    .string "That's a very wonderful POKEMON\n"
-	.string "you have there but that's\l"
-	.string "not exactly what I was looking for..$"
+	.string "네 포켓몬도 정말 멋지지만\n"
+	.string "내가 찾던 포켓몬은 아니야...$"
 
 NewSinjoh_House1_OffersWooper:
-    .string "That's it! That's a real living CELEBI!!\p"
-	.string "Thank you show much for bringing it\n"
-	.string "all the way up north for me to see.\p"
-    .string "Here, my girlfriend happened to\n"
-	.string "catch a few too many of these during\l"
-	.string "her trip to a far away region..\p"
-    .string "Please take this special WOOPER as\n"
-	.string "thanks, {PLAYER}.$"
+	.string "맞아! 진짜 살아 있는 세레비야!!\p"
+	.string "보여주려고 이 먼 북쪽까지\n"
+	.string "데려와 줘서 정말 고마워.\p"
+	.string "내 여자친구가 먼 지방에 갔다가\n"
+	.string "이 포켓몬을 너무 많이 잡아왔거든...\p"
+	.string "답례로 이 특별한 우파를\n"
+	.string "받아줘 {PLAYER}.$"
 
 NewSinjoh_House1_Text_Decline:
-	.string "That's too bad. I really wanted\n"
-	.string "to see one.$"
+	.string "아쉽다.\n"
+	.string "정말 한번 보고 싶었는데.$"
 
 NewSinjoh_House1_Text_TakeCareOfWooper:
     .string "Take good care of that WOOPER\n"
@@ -76,10 +74,9 @@ NewSinjoh_House1_EventScript_Elizabeth_AfterGift::
 	end
 
 NewSinjoh_House1_Text_GoodToSeeYouAgain:
-    .string "It's good to see you again,\n"
+	.string "또 만나서 반가워\n"
 	.string "{PLAYER}.\p"
-	.string "How have you been treating that\n"
-	.string "that WOOPER?$"
+	.string "그 우파는 잘 지내고 있니?$"
 
 NewSinjoh_House1_Bookshelf::
     lock
@@ -88,8 +85,8 @@ NewSinjoh_House1_Bookshelf::
 	end
 
 NewSinjoh_House1_Bookshelf_Text:
-    .string "It's a shelf packed full of\n"
-	.string "computer games and graphic novels!$"
+	.string "컴퓨터 게임과 만화책이\n"
+	.string "가득 꽂힌 책장이다!$"
 
 NewSinjoh_House1_Eevee::
     lock
@@ -102,4 +99,4 @@ NewSinjoh_House1_Eevee::
 	end
 
 NewSinjoh_House1_Text_Eevee_Cry:
-    .string "Vee Vee?$"
+	.string "브이 브이?$"

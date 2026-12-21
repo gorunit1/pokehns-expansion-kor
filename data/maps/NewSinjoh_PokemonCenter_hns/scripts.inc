@@ -39,29 +39,29 @@ NewSinjoh_PokemonCenter_hns_Map::
 	end
 
 NewSinjoh_PokemonCenter_Text_Skiier:
-	.string "The snow makes it hard to navigate\n"
-	.string "this place.\p"
-	.string "It all looks the same.\p"
-	.string "So this map is a big help!\p"
-	.string "What a beautiful region!$"
+	.string "눈 때문에 이곳은\n"
+	.string "길을 찾기가 힘들어.\p"
+	.string "어디나 똑같아 보이거든.\p"
+	.string "그래서 이 지도가 큰 도움이 되지!\p"
+	.string "정말 아름다운 지방이야!$"
 
 NewSinjoh_Text_Artist:
-	.string "I've found great inspiration in\n"
-	.string "this hidden town!\p"
-	.string "Don't you think the landscape\n"
-    .string "is breathtaking?$"
+	.string "이 숨겨진 마을에서\n"
+	.string "멋진 영감을 얻었어!\p"
+	.string "숨이 멎을 만큼\n"
+	.string "아름다운 풍경이지 않니?$"
 
 Text_ItemGiveaway:
-	.string "I see!\n"
-	.string "You must be an artist as well!\p"
-	.string "I happen to have an extra something\n"
-	.string "that'll help you notice the tiny\l"
-    .string "details of life!$"
+	.string "그렇구나!\n"
+	.string "너도 예술가가 틀림없어!\p"
+	.string "마침 삶의 작은 부분까지\n"
+	.string "눈여겨볼 수 있게 해주는\l"
+	.string "물건이 하나 남아 있거든!$"
 
 NewSinjoh_Text_Artist_No:
-    .string "You aren't one of those anti-tourist\n"
-    .string "types are you?\n"
-	.string "Beauty is meant to be shared.$"
+	.string "설마 관광객을 싫어하는\n"
+	.string "그런 사람은 아니겠지?\p"
+	.string "아름다운 것은 함께 나눠야 해.$"
 
 NewSinjoh_EventScript_ZoomLens_No::
 	msgbox NewSinjoh_Text_Artist_No, MSGBOX_DEFAULT
@@ -74,19 +74,19 @@ NewSinjoh_EventScript_ZoomLens_Gotten::
 	end
 
 Text_WasGiven_ZoomLensAlready:
-	.string "I hope you enjoy that lens!$"
+	.string "그 렌즈가 마음에 들었으면 좋겠어!$"
 
 NewSinjoh_EventScript_FemAce::
 	msgbox NewSinjoh_Text_FemAce, MSGBOX_NPC
 	end
 
 NewSinjoh_Text_FemAce:
-	.string "We don't have many modern\n"
-	.string "commodities in NEW SINJOH.\p"
-	.string "But at least we have this\n"
-	.string "POKéMON CENTER.$"
+	.string "신도마을에는 현대적인 물건이\n"
+	.string "그리 많지 않아.\p"
+	.string "그래도 이 포켓몬센터는 있지.$"
 
 
 NewSinjoh_PokemonCenter_hns_Text_0:
-	.string "{PLAYER} took a closer look at the\n"
-	.string "SINJOH map.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "신도의 지도를\l"
+	.string "자세히 들여다봤다.$"

@@ -41,17 +41,19 @@ CherryGrove_Pokecenter_Chansey::
 	end
 
 CherryGrove_Pokecenter_Text_Fisher:
-	.string "It's great. I can store any number\n"
-	.string "of POKéMON, and it's all free.$"
+	.string "포켓몬을 몇 마리 맡겨도 \n"
+	.string "공짜라서 기뻐.$"
 
 CherryGrove_Pokecenter_Text_Gentleman:
-	.string "That PC is free for any\n"
-	.string "trainer to use.$"
+	.string "저기에 놓여 있는 PC는\n"
+	.string "포켓몬 트레이너라면 누구든지\l"
+	.string "자유롭게 사용해도 좋단다!$"
 
 CherryGrove_Pokecenter_Text_Lass:
-	.string "They say a watched pot never\n"
-	.string "boils. But watching the clock\l"
-	.string "in the POKéCENTER makes time fly!$"
+	.string "시계만 보고 있으면\n"
+	.string "시간이 안 가는 법이라지만...\p"
+	.string "포켓몬센터의 시계를 보고 있으면\n"
+	.string "시간이 금방 가버려!$"
 
 CherryGrove_Pokecenter_Text_Chansey:
-	.string "CHANSEY: Chaan! Sii!$"
+	.string "럭키: 럭키!!$"

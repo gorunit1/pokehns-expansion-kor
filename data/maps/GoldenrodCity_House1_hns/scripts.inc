@@ -31,10 +31,11 @@ GoldenrodCity_NameRatersHouse_EventScript_RenameRival::
 	end
 
 GoldenrodCity_NameRatersHouse_Text_RenameRival:
-	.string "It's the news...\p"
-	.string "The POLICE are looking for this\n"
-	.string "REDHEADED BOY!\p"
-	.string "Do YOU know his name?$"
+	.string "뉴스가 나오고 있다...\p"
+	.string "경찰이 이 빨간 머리 소년을\n"
+	.string "찾고 있습니다!\p"
+	.string "이 소년의 이름을\n"
+	.string "알고 있나요?$"
 
 GoldenrodCity_NameRatersHouse_EventScript_NameRater::
 	lock
@@ -97,41 +98,47 @@ GoldenrodCity_NameRatersHouse_EventScript_NewNameDifferent::
 	end
 
 GoldenrodCity_NameRatersHouse_Text_PleasedToRateMonNickname:
-	.string "Hi, hi! I'm the NAME RATER!\n"
-	.string "I'm the fortune-teller of names!\p"
-	.string "I shall be pleased to rate your\n"
-	.string "POKéMON's nickname.$"
+	.string "예 예...\n"
+	.string "나는 이름 감정사.\l"
+	.string "이른바 이름 점술가...\p"
+	.string "포켓몬의 닉네임을\n"
+	.string "감정해 드리지요.$"
 
 GoldenrodCity_NameRatersHouse_Text_CritiqueWhichMonNickname:
-	.string "Which POKéMON's nickname should\n"
-	.string "I critique?$"
+	.string "예 예...\n"
+	.string "어느 포켓몬의 닉네임을\l"
+	.string "감정할 텐가...?$"
 
 GoldenrodCity_NameRatersHouse_Text_FineNameSuggestBetterOne:
-	.string "Hmmm… {STR_VAR_1}, is it? That is\n"
-	.string "quite a fine name you bestowed.\p"
-	.string "But! What say you, if I were to\n"
-	.string "suggest a slightly better name?$"
+	.string "호호 {STR_VAR_1}{K_I}라.\n"
+	.string "꽤 좋은 닉네임을 지었군 그려.\p"
+	.string "하지만\n"
+	.string "그것보다 더 좋은 이름을\l"
+	.string "지어줄까?\p"
+	.string "...어떻겠나?$"
 
 GoldenrodCity_NameRatersHouse_Text_WhatShallNewNameBe:
-	.string "Ah, good. Then, what shall the new\n"
-	.string "nickname be?$"
+	.string "예 예.. 그럼\n"
+	.string "어떤 닉네임으로 할 텐가$"
 
 GoldenrodCity_NameRatersHouse_Text_MonShallBeKnownAsName:
-	.string "Done! From now on, this POKéMON\n"
-	.string "shall be known as {STR_VAR_1}!\p"
-	.string "It is a better name than before!\n"
-	.string "How fortunate for you!$"
+	.string "알았네!\n"
+	.string "지금부터 이 포켓몬은\l"
+	.string "{STR_VAR_1}일세!\p"
+	.string "훨씬 좋은 이름이 됐지?\n"
+	.string "그렇게 생각하지 않나?$"
 
 GoldenrodCity_NameRatersHouse_Text_DoVisitAgain:
-	.string "I see.\n"
-	.string "Do come visit again.$"
+	.string "알았네.\n"
+	.string "그럼 또 오게나.$"
 
 GoldenrodCity_NameRatersHouse_Text_NameNoDifferentYetSuperior:
-	.string "Done! From now on, this POKéMON\n"
-	.string "shall be known as {STR_VAR_1}!\p"
-	.string "It looks no different from before,\n"
-	.string "and yet, this is vastly superior!\p"
-	.string "How fortunate for you!$"
+	.string "좋아 이제부터\n"
+	.string "이 포켓몬은 {STR_VAR_1}!\p"
+	.string "전과 같아 보여?\n"
+	.string "그건 기분 탓이구먼.\p"
+	.string "이쪽이 나이스하니\n"
+	.string "다행이구려!$"
 
 GoldenrodCity_NameRatersHouse_Text_MagnificentName:
 	.string "Hmmm… {STR_VAR_1} it is!\p"
@@ -141,7 +148,7 @@ GoldenrodCity_NameRatersHouse_Text_MagnificentName:
 	.string "{STR_VAR_1} now and beyond.$"
 
 GoldenrodCity_NameRatersHouse_Text_ThatIsMerelyAnEgg:
-	.string "Now, now.\n"
-	.string "That is merely an EGG!$"
+	.string "이런 이런...\n"
+	.string "그건 알이 아닌가$"
 
 

@@ -122,76 +122,78 @@ Route30_EventScript_Mailbox::
 	end
 
 Route30_Text_Mailbox:
-	.string "MR.POKéMON's House$"
+	.string "포켓몬 할아버지의 집$"
 
 Route30_Text_UseTackle:
-	.string "Go, RATTATA!\p"
-	.string "TACKLE!$"
+	.string "가랏 꼬렛!\p"
+	.string "몸통박치기!!$"
 
 Route30_Text_ThisIsABigBattle:
-	.string "What? This is a big battle!\n"
-	.string "Leave me alone!$"
+	.string "뭐야?\n"
+	.string "중요한 승부라고!\l"
+	.string "저리 가란 말야!$"
 
 Route30_Text_YoungsterJoey1Seen:
-	.string "I just lost, so I'm trying to\n"
-	.string "find more POKéMON.\p"
-	.string "Wait! You look weak! Come on,\n"
-	.string "let's battle!$"
+	.string "아까 진 게 분해서\n"
+	.string "포켓몬을 찾고 있어\p"
+	.string "하지만 너 약해 보이네...\n"
+	.string "좋아! 승부하자!$"
 
 Route30_Text_YoungsterJoey1Beaten:
-	.string "Ack! I lost again!\n"
-	.string "Doggone it!$"
+	.string "아앗! 또 졌어!\n"
+	.string "제길!$"
 
 Route30_Text_YoungsterJoey1After:
-	.string "Do I have to have more POKéMON\n"
-	.string "in order to battle better?\p"
-	.string "No! I'm sticking with this one\n"
-	.string "no matter what!$"
+	.string "포켓몬을 더 많이 지니고 있어야\n"
+	.string "승부를 잘할 수 있는 걸까?\p"
+	.string "아니! 난 무슨 일이 있어도\n"
+	.string "이 녀석과 함께할 거야!$"
 
 Route30_Text_YoungsterMikeySeen:
-	.string "You're a POKéMON trainer,\n"
-	.string "right?\p"
-	.string "Then you have to battle!$"
+	.string "너 포켓몬 트레이너지?\n"
+	.string "그럼 포켓몬 승부다!$"
 
 Route30_Text_YoungsterMikeyBeaten:
-	.string "That's strange.\n"
-	.string "I won before.$"
+	.string "이상하네?\n"
+	.string "아깐 이겼는데.$"
 
 Route30_Text_YoungsterMikeyAfter:
-	.string "Becoming a good trainer is\n"
-	.string "really tough.\p"
-	.string "I'm going to battle other\n"
-	.string "people to get better.$"
+	.string "포켓몬의 길은\n"
+	.string "길고 험난하구나...\p"
+	.string "좋-아! 여러 트레이너와\n"
+	.string "승부해서 단련하겠어!$"
 
 Route30_Text_BugCatcherDonSeen:
-	.string "Instead of a bug POKéMON,\n"
-	.string "I found a trainer!$"
+	.string "벌레포켓몬 대신\n"
+	.string "트레이너 발견!$"
 
 Route30_Text_BugCatcherDonBeaten:
-	.string "Argh! You're too strong!$"
+	.string "아우 강하네-!$"
 
 Route30_Text_BugCatcherDonAfter:
-	.string "I ran out of POKé BALLS while\n"
-	.string "I was catching POKéMON.\p"
-	.string "I should've bought some more…$"
+	.string "포켓몬을 잡으면\n"
+	.string "몬스터볼이 없어져...\p"
+	.string "좀 더 많이\n"
+	.string "사두었으면 좋았을 텐데$"
 
 Route30_Text_YoungsterDirectionsToMrPokemon:
-	.string "MR. POKéMON's house?\n"
-	.string "It's a bit farther ahead.$"
+	.string "포켓몬 할아버지의 집?\n"
+	.string "여기서 조금 더 가면 돼.$"
 
 Route30_Text_YoungsterEveryoneIsBattling:
-	.string "Everyone's having fun\n"
-	.string "battling!\p"
-	.string "You should too!$"
+	.string "모두 포켓몬 승부를\n"
+	.string "즐기고 있어!\p"
+	.string "너도 함께 해봐!$"
 
 Route30_Text_CooltrainerF:
-	.string "I'm not a trainer.\p"
-	.string "But if you look one in the\n"
-	.string "eyes, prepare to battle.$"
+	.string "나는 트레이너가 아니야\p"
+	.string "하지만 트레이너끼리\n"
+	.string "시선이 마주치는 건\l"
+	.string "승부하자는 사인이지.$"
 
 Route30_Text_Sign:
-	.string "ROUTE 30\p"
-	.string "VIOLET CITY - CHERRYGROVE CITY$"
+	.string "여기는 30번도로\n"
+	.string "도라지시티 - 무궁시티$"
 
 Route30_Text_MrPokemonsHouseDirectionsSign:
 	.string "MR. POKéMON'S HOUSE\n"
@@ -201,35 +203,33 @@ Route30_Text_MrPokemonsHouseSign:
 	.string "MR. POKéMON'S HOUSE$"
 
 Route30_Text_TrainerTips:
-	.string "TRAINER TIPS\p"
-	.string "No stealing other people's\n"
-	.string "POKéMON!\p"
-	.string "POKé BALLS are to be thrown\n"
-	.string "only at wild POKéMON!$"
+	.string "정보 나눔 게시판!\p"
+	.string "다른 사람의 포켓몬을\n"
+	.string "잡으면 도둑!\p"
+	.string "몬스터볼은\n"
+	.string "야생 포켓몬에게만 던집시다!$"
 
 Route30_Text_JoeyRegister:
-	.string "You're pretty good!\p"
-	.string "My RATTATA's raring to go,\n"
-	.string "just like always.\p"
-	.string "It's the only one I have.\n"
-	.string "I'm going to become a great\l"
-	.string "TRAINER with it!\p"
-	.string "Let's battle again sometime!$"
+	.string "너 꽤 잘하는구나!\p"
+	.string "내 꼬렛은 언제나처럼\n"
+	.string "기운이 넘치고 있어!\p"
+	.string "내 포켓몬은 이 녀석뿐이야.\n"
+	.string "함께 훌륭한 트레이너가 될 거야!\p"
+	.string "다음에 또 승부하자!$"
 
 Route30_Text_JoeyRematchIntro:
-	.string "I promised things would be\n"
-	.string "different! Let's battle!$"
+	.string "이번에는 다를 거라고 약속했지!\n"
+	.string "좋아 승부하자!$"
 
 Route30_Text_JoeyRematchDefeat:
-	.string "Ack! I lost again!\n"
-	.string "Doggone it!$"
+	.string "아앗! 또 졌어!\n"
+	.string "제길!$"
 
 Route30_Text_JoeyPostRematch:
-	.string "I'm checking out my\n"
-	.string "RATTATA's moves and devising\l"
-	.string "some strategies.\p"
-	.string "When I come up with a good\n"
-	.string "one, let's battle!$"
+	.string "지금 내 꼬렛의 기술을 보고\n"
+	.string "작전을 세우고 있단다!\p"
+	.string "좋은 작전을 생각해내면\n"
+	.string "또 포켓몬 승부를 하자!$"
 
 Route30_Text_YoungsterJoeyGiveHPUp:
 	.string "I lost again…\n"
@@ -241,16 +241,16 @@ Route30_Text_YoungsterJoeyGiveHPUp:
 	.string "I'm going to get tougher too.$"
 
 Route30_Text_ElmName:
-	.string "PROF.ELM$"
+	.string "공박사$"
 
 Route30_Text_Elm_Disaster:
-	.string "PROF.ELM: H-hello? {PLAYER}? It's\n"
-	.string "a disaster!\p"
-	.string "Uh, um, it's just terrible!\p"
-	.string "What should I do? It…\n"
-	.string "Oh, no…\p"
-	.string "Please get back here now!$"
+	.string "공박사: 여 여보세요 {PLAYER}{K_I}냐?\p"
+	.string "크 큰일 났다!!\n"
+	.string "으음- 그러니까 당최 뭐가 뭔지...\p"
+	.string "이를 어쩐다...\n"
+	.string "아무튼 큰일이 났단다!\l"
+	.string "즉시 돌아오너라!!$"
 
 
 Route30_Text_Poliwag:
-	.string "POLIWAG: Wag waag!$"
+	.string "발챙이: 챙 채앵!$"

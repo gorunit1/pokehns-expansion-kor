@@ -527,139 +527,148 @@ BattleFrontier_BattlePyramidLobby_EventScript_ExitRules_hns::
 	end
 
 BattleFrontier_BattlePyramidLobby_Text_WelcomeToBattlePyramid_hns:
-	.string "Where the courage of TRAINERS\n"
-	.string "is put to the test!\p"
-	.string "Welcome to the BATTLE PYRAMID!\p"
-	.string "I am your guide to\n"
-	.string "the Battle Quest.$"
+	.string "트레이너의 용기를 시험하는 장소!\n"
+	.string "배틀피라미드에 어서 오십시오!\p"
+	.string "여기서는 배틀어드벤처의\n"
+	.string "안내를 하고 있습니다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_EmbarkOnChallenge_hns:
-	.string "Have you the courage to embark on\n"
-	.string "the Battle Quest challenge?$"
+	.string "배틀어드벤처에\n"
+	.string "도전하겠습니까?$"
 
 BattleFrontier_BattlePyramidLobby_Text_AwaitFutureChallenge_hns:
-	.string "We await your challenge in the future!$"
+	.string "다음 도전을\n"
+	.string "기다리고 있겠습니다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainBattlePyramid_hns:
-	.string "The Battle Quest is a battling\n"
-	.string "event in which you must explore\l"
-	.string "the PYRAMID and try to reach the top.\p"
-	.string "In the PYRAMID are seven floors of\n"
-	.string "mazes, all of them filled with not only\l"
-	.string "skilled TRAINERS but also wild POKéMON.\p"
-	.string "You must enter with three POKéMON,\n"
-	.string "none of them holding an item.\p"
-	.string "On your ascent, you will be provided\n"
-	.string "with a BATTLE BAG for items.\p"
-	.string "If you fail in your challenge, any item\n"
-	.string "placed in the BATTLE BAG disappears.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, you must select “REST”\l"
-	.string "and save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "배틀어드벤처는\n"
+	.string "피라미드 안에 들어가\l"
+	.string "정상 제패를 노리는\l"
+	.string "모험 이벤트입니다!\p"
+	.string "피라미드 안은\n"
+	.string "7층의 미로로 나눠져 있고\l"
+	.string "실력이 좋은 트레이너와\l"
+	.string "야생 포켓몬이 기다리고 있습니다!\p"
+	.string "도구를 지니지 않은\n"
+	.string "3마리의 포켓몬과\l"
+	.string "빌려드릴 배틀백을 가지고\l"
+	.string "정상을 노려주세요!\p"
+	.string "이 배틀백에 넣은 도구는\n"
+	.string "모험에 실패하면\l"
+	.string "없어져 버리므로\l"
+	.string "주의해 주십시오!\p"
+	.string "또한 모험을 중단할 때\n"
+	.string "“쉰다”를 선택하지 않으면\l"
+	.string "모험은 중지됩니다!\l"
+	.string "부디 주의해 주십시오!$"
 
 BattleFrontier_BattlePyramidLobby_Text_WhichLevelMode_hns:
-	.string "The PYRAMID offers two courses,\n"
-	.string "Level 50 and Open Level.\l"
-	.string "Which will you enter?$"
+	.string "레벨 50과 오픈 레벨\n"
+	.string "어느 쪽에 도전하시겠습니까?$"
 
 BattleFrontier_BattlePyramidLobby_Text_SelectThreeMons_hns:
-	.string "Very good. Now, please select the three\n"
-	.string "POKéMON you wish to accompany you.$"
+	.string "그럼 참가할 포켓몬을\n"
+	.string "3마리 선택해 주십시오.$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen_hns:
-	.string "A slight problem, adventurer!\p"
-	.string "You seem to not have the three\n"
-	.string "POKéMON qualified for the challenge.\p"
-	.string "Please also remember to take all\n"
-	.string "items from your POKéMON.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "모험자여!!\p"
+	.string "데려갈 수 있는 포켓몬이\n"
+	.string "3마리는 필요합니다!\p"
+	.string "또 포켓몬이 지니고 있는 도구를\n"
+	.string "모두 정리하여 주십시오!\p"
+	.string "그리고 알{STR_VAR_1}$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50_hns:
-	.string "A slight problem, adventurer!\p"
-	.string "You seem to not have the three\n"
-	.string "POKéMON qualified for the challenge.\p"
-	.string "The three POKéMON must be different\n"
-	.string "and each no higher than Level 50.\p"
-	.string "Please also remember to take all\n"
-	.string "items from your POKéMON.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "모험자여!!\p"
+	.string "데려갈 수 있는 포켓몬이\n"
+	.string "3마리는 필요합니다!\p"
+	.string "참가하려면 레벨100 이하의\n"
+	.string "종류가 다른 포켓몬을\l"
+	.string "3마리 준비해 주십시오!\p"
+	.string "또 포켓몬이 지니고 있는 도구를\n"
+	.string "모두 정리하여 주십시오!\p"
+	.string "그리고 알{STR_VAR_1}$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsEnd_hns:
-	.string "When you are ready, please have\n"
-	.string "a word with me.$"
+	.string "준비가 되시면\n"
+	.string "다시 말씀해 주십시오.$"
 
 BattleFrontier_BattlePyramidLobby_Text_OkayToSaveBeforeChallenge_hns:
-	.string "Before you enter the BATTLE PYRAMID,\n"
-	.string "the game must be saved. Is that okay?$"
+	.string "배틀피라미드로 안내하기 전에\n"
+	.string "리포트를 작성해야 합니다.\l"
+	.string "괜찮으시겠습니까?$"
 
 BattleFrontier_BattlePyramidLobby_Text_ShowYouIntoPyramid_hns:
-	.string "Very good. I will now show you into\n"
-	.string "the BATTLE PYRAMID.$"
+	.string "좋습니다.\n"
+	.string "그럼 배틀피라미드로\l"
+	.string "안내하겠습니다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_WeWillHoldBagForSafekeeping_hns:
-	.string "We will hold your BAG for safekeeping,\n"
-	.string "{PLAYER}, while you are exploring.$"
+	.string "{PLAYER}님이 가지고 계신 가방은\n"
+	.string "이쪽에서 맡도록 하겠습니다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_PleaseTakePreviousBattleBag_hns:
-	.string "In exchange, please take this BATTLE\n"
-	.string "BAG, the one you used previously.$"
+	.string "대신 전에 사용하셨던\n"
+	.string "이 배틀백을 가져가 주십시오!$"
 
 BattleFrontier_BattlePyramidLobby_Text_PleaseTakeThisBattleBag_hns:
-	.string "In exchange, please take this\n"
-	.string "BATTLE BAG.$"
+	.string "대신 이쪽의\n"
+	.string "배틀백을 가져가 주십시오!$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExchangedBagForBattleBag_hns:
-	.string "{PLAYER} exchanged the BAG for\n"
-	.string "the BATTLE BAG.$"
+	.string "{PLAYER}{K_EUNNEUN} 가방을 맡기고\n"
+	.string "배틀백을 받았다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_StepOnFloorPanel_hns:
-	.string "When you step on this floor panel,\n"
-	.string "you will be transported to a higher\l"
-	.string "floor in the PYRAMID.\p"
-	.string "I hope for your sake that your\n"
-	.string "quest goes safely!$"
+	.string "이쪽에 있는 마루를 밟아주시면\n"
+	.string "피라미드의 위층으로\l"
+	.string "나아갈 수 있습니다!\p"
+	.string "무사히 모험을 할 수 있기를\n"
+	.string "빌고 있겠습니다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_DidntSaveBeforeQuittingTakeBag_hns:
-	.string "A major problem, explorer!\p"
-	.string "You did not save before ending\n"
-	.string "your challenge the last time.\p"
-	.string "Consequently, your challenge has\n"
-	.string "been disqualified, I'm sorry to say.\p"
-	.string "Here is the BAG we've been holding\n"
-	.string "for you.\p"
-	.string "{PLAYER} got the BAG back.$"
+	.string "모험자여!\p"
+	.string "지난번 종료하기 전에\n"
+	.string "리포트를 제대로\l"
+	.string "작성하지 않으셨죠?\p"
+	.string "죄송하지만 이런 경우에는\n"
+	.string "도전이 무효가 됩니다!\p"
+	.string "맡고 있던\n"
+	.string "가방은 돌려드리겠습니다!\p"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "가방을 받았다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_YouveConqueredPyramid_hns:
-	.string "Excellent to see you back!\p"
-	.string "You've conquered the PYRAMID!\n"
-	.string "How splendid!$"
+	.string "돌아오셨습니까!\p"
+	.string "훌륭히 배틀피라미드를\n"
+	.string "제패하셨군요!$"
 
 BattleFrontier_BattlePyramidLobby_Text_MonHoldingItemCannotTake_hns:
-	.string "Ah, a slight problem.\p"
-	.string "At least one POKéMON is holding\n"
-	.string "an item.\p"
-	.string "I'm sorry to say, items obtained in\n"
-	.string "the PYRAMID cannot be taken away.$"
+	.string "아앗!\p"
+	.string "포켓몬에게\n"
+	.string "도구를 지니게 하셨군요...\p"
+	.string "죄송하지만\n"
+	.string "피라미드에서 얻은 도구는\l"
+	.string "가지고 가실 수 없습니다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_HeldItemsMovedToBag_hns:
-	.string "All items held by your POKéMON will be\n"
-	.string "moved to your BATTLE BAG, {PLAYER}.$"
+	.string "지니게 한 도구는\n"
+	.string "모두 {PLAYER}님의 배틀백에\l"
+	.string "넣어두겠습니다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_BagCannotHoldPickItemsToKeep_hns:
-	.string "The BATTLE BAG cannot hold all your\n"
-	.string "items, I'm sorry to say.\p"
-	.string "Please pick the items you'll keep in the\n"
-	.string "BATTLE BAG, and with your POKéMON.$"
+	.string "배틀백에는\n"
+	.string "모두 들어가지 않으므로\l"
+	.string "배틀백과 지니게 한 도구를\l"
+	.string "정리해 주세요!$"
 
 BattleFrontier_BattlePyramidLobby_Text_LeastOneMonHoldingItem_hns:
-	.string "At least one POKéMON is still\n"
-	.string "holding an item.$"
+	.string "아직 포켓몬이\n"
+	.string "도구를 지니고 있습니다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_PickItemsToKeep_hns:
-	.string "Please pick the items you'll keep in the\n"
-	.string "BATTLE BAG, and with your POKéMON.$"
+	.string "배틀백과 지니게 한 도구를\n"
+	.string "정리해 주세요!$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld_hns:
@@ -667,14 +676,15 @@ BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld_hns:
 	.string "the POKéMON held.$"
 
 BattleFrontier_BattlePyramidLobby_Text_UsedBattleBagWillBeKept_hns:
-	.string "The BATTLE BAG you used will be kept\n"
-	.string "in readiness for your next challenge.\p"
-	.string "{PLAYER} turned the BATTLE BAG over\n"
-	.string "for the BAG's return.$"
+	.string "수고하셨습니다 배틀백은\n"
+	.string "다음 도전까지\l"
+	.string "맡아두도록 하겠습니다!\p"
+	.string "{PLAYER}{K_EUNNEUN} 배틀백을 맡기고\n"
+	.string "가방을 받았다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_RecordResultsWait_hns:
-	.string "I must record your results.\n"
-	.string "Please wait.$"
+	.string "성적을 리포트에 작성하므로\n"
+	.string "기다려 주십시오!$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ForConqueringPyramidTakeThis_hns:
@@ -694,14 +704,15 @@ BattleFrontier_BattlePyramidLobby_Text_BagIsFull_hns:
 	.string "your BAG's contents.$"
 
 BattleFrontier_BattlePyramidLobby_Text_DisappointingHereIsBag_hns:
-	.string "How disappointing for you…\p"
-	.string "Here is the BAG we've been holding\n"
-	.string "for you.\p"
-	.string "{PLAYER} got the BAG back.$"
+	.string "아쉽게 되었군요...\p"
+	.string "맡아두었던\n"
+	.string "가방을 돌려드리겠습니다!\p"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "가방을 받았다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_LookForwardToNextChallenge_hns:
-	.string "We look forward to your\n"
-	.string "next challenge!$"
+	.string "또 이용해주시길\n"
+	.string "부탁드립니다.$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_HereIsPrize_hns:
@@ -711,195 +722,230 @@ BattleFrontier_BattlePyramidLobby_Text_HereIsPrize_hns:
 	.string "the PYRAMID.$"
 
 BattleFrontier_BattlePyramidLobby_Text_TellYouWhatMisfortunesAwait_hns:
-	.string "Welcome…\p"
-	.string "I shall be pleased to tell you what\n"
-	.string "misfortunes await in the PYRAMID…$"
+	.string "어서 오세요...\p"
+	.string "피라미드에서 일어날 일들을\n"
+	.string "점쳐 드리겠습니다...$"
 
 BattleFrontier_BattlePyramidLobby_Text_Aah_hns:
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "… … … … … …\n"
-	.string "Aah!$"
+	.string "...... ...... ......\n"
+	.string "...... ...... ......\p"
+	.string "...... ...... ......\n"
+	.string "아앗!$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintParalysis_hns:
-	.string "I see a shower of sparks…\p"
-	.string "…And in it, I see your POKéMON\n"
-	.string "struggling with paralysis…$"
+	.string "전기가 튀고 있는 게 보입니다...\p"
+	.string "...그리고\n"
+	.string "마비 때문에 생각대로 움직일 수 없는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPoison_hns:
-	.string "I see poison…\p"
-	.string "…And, I see your POKéMON suffering\n"
-	.string "from the effects of poison…$"
+	.string "독이 보입니다...\p"
+	.string "...그리고\n"
+	.string "독에 걸려 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintBurn_hns:
-	.string "I see bright red flames…\p"
-	.string "…And, I see your POKéMON suffering\n"
-	.string "from burns…$"
+	.string "새빨간 불꽃이 보입니다...\p"
+	.string "...그리고\n"
+	.string "화상으로 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPPWaste_hns:
-	.string "I sense the tremendous pressure of\n"
-	.string "unrequited anger…\p"
-	.string "It is a curse…\p"
-	.string "…And, I see your POKéMON drained of\n"
-	.string "Power Points and having no recourse\l"
-	.string "but to use STRUGGLE…$"
+	.string "굉장한 프레셔와 원념...\n"
+	.string "원한의 힘이 보입니다...\p"
+	.string "...그리고\n"
+	.string "파워포인트가 없어져서\l"
+	.string "발버둥치고 있는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintLevitate_hns:
-	.string "I see POKéMON loftily airborne…\p"
-	.string "…And, I see your POKéMON frustrated\n"
-	.string "by powerless GROUND-type moves…$"
+	.string "천천히 부유하는\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "땅 기술을 쓰지 못해 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintTrapAbility_hns:
-	.string "I sense terrific energy rising from\n"
-	.string "the ground below…\p"
-	.string "…And, I see your POKéMON unable to\n"
-	.string "escape the power's clutches…$"
+	.string "발밑에서 솟아오르는\n"
+	.string "강한 힘이 보입니다...\p"
+	.string "...그리고\n"
+	.string "도망치려고 해도 도망칠 수 없는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintIce_hns:
-	.string "I see ICE-type POKéMON…\p"
-	.string "…And, I see your POKéMON fighting\n"
-	.string "the freezing effects of ice…$"
+	.string "얼음타입의\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "얼음 기술로 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintExplosion_hns:
-	.string "I see a flurry of moves that imperil\n"
-	.string "the user…\p"
-	.string "…And, I see your POKéMON falling\n"
-	.string "to them…$"
+	.string "목숨을 깎으며\n"
+	.string "반복되는 기술이 보입니다...\p"
+	.string "...그리고\n"
+	.string "기술을 맞고 쓰러져 가는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPsychic_hns:
-	.string "I see PSYCHIC-type POKéMON…\p"
-	.string "…And, I see your POKéMON in torment\n"
-	.string "from PSYCHIC moves…$"
+	.string "에스퍼타입의\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "에스퍼 기술에 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintRock_hns:
-	.string "I see ROCK-type POKéMON…\p"
-	.string "…And, I see your POKéMON suffering\n"
-	.string "from ROCK moves…$"
+	.string "바위타입의\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "바위 기술에 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintFighting_hns:
-	.string "I see FIGHTING-type POKéMON…\p"
-	.string "…And, I see your POKéMON pummeled\n"
-	.string "by FIGHTING moves…$"
+	.string "격투타입의\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "격투 기술에 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintWeather_hns:
-	.string "RAIN DANCE… SUNNY DAY…\n"
-	.string "SANDSTORM… HAIL…\p"
-	.string "I see POKéMON that become stronger\n"
-	.string "with the weather…\p"
-	.string "…And, I see your POKéMON confounded\n"
-	.string "by different types of moves…$"
+	.string "비바라기... 쾌청...\n"
+	.string "모래바람... 싸라기눈...\p"
+	.string "날씨 변화로 강해지는\n"
+	.string "포켓몬들이 보입니다.\p"
+	.string "...그리고\n"
+	.string "여러 타입에 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintBug_hns:
-	.string "I see BUG-type POKéMON…\p"
-	.string "…And, I see your POKéMON suffering\n"
-	.string "from different kinds of attacks…$"
+	.string "벌레타입의\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "다양한 공격으로 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintDark_hns:
-	.string "I see DARK-type POKéMON…\p"
-	.string "…And, I see your POKéMON suffering\n"
-	.string "from DARK-type moves…$"
+	.string "악타입의\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "악 기술에 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintWater_hns:
-	.string "I see WATER-type POKéMON…\p"
-	.string "…And, I see your POKéMON suffering\n"
-	.string "from WATER-type moves…$"
+	.string "물타입의\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "물 기술에 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintGhost_hns:
-	.string "I see GHOST-type POKéMON…\p"
-	.string "…And, I see your POKéMON suffering\n"
-	.string "from GHOST-type moves…$"
+	.string "고스트타입의\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "고스트 기술에 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintSteel_hns:
-	.string "I see STEEL-type POKéMON…\p"
-	.string "…And, I see your POKéMON suffering\n"
-	.string "from enormously powerful moves…$"
+	.string "강철타입의\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "강한 기술에 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintFlyingDragon_hns:
-	.string "I see flying POKéMON…\p"
-	.string "…And, I see your POKéMON suffering\n"
-	.string "from enormously powerful moves…$"
+	.string "하늘을 나는\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "강한 기술에 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintStoneEvolve_hns:
-	.string "I see those that have evolved from\n"
-	.string "the power of stones…\p"
-	.string "I also sense fire, water,\n"
-	.string "and electricity…\p"
-	.string "…And, I see your POKéMON suffering\n"
-	.string "from those three powers…$"
+	.string "돌의 힘으로\n"
+	.string "진화한 자들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "불꽃... 물... 전기...\p"
+	.string "3개의 힘에 괴로워하는\n"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintNormal_hns:
-	.string "I see NORMAL-type POKéMON…\p"
-	.string "…And, I see your POKéMON suffering\n"
-	.string "from enormously powerful moves…$"
+	.string "노말타입의\n"
+	.string "포켓몬들이 보입니다...\p"
+	.string "...그리고\n"
+	.string "강한 기술에 괴로워하는\l"
+	.string "당신의 포켓몬의 모습도...$"
 
 BattleFrontier_BattlePyramidLobby_Text_BelieveMyFortunesOrNot_hns:
-	.string "Whether you believe my fortunes\n"
-	.string "or not, the choice is yours…\p"
-	.string "The future can be changed anytime…\n"
-	.string "I wish you safe passage…$"
+	.string "점을 믿든 그렇지 않든\n"
+	.string "선택은 당신의 몫...\p"
+	.string "미래는 언제나 바뀔 수 있습니다...\n"
+	.string "부디 무사하시길...$"
 
 BattleFrontier_BattlePyramidLobby_Text_TrainersNoticeRunning_hns:
-	.string "Did you know?\p"
-	.string "If you run fast, TRAINERS may notice\n"
-	.string "and come after you for a battle.\p"
-	.string "So, if you want to avoid TRAINERS,\n"
-	.string "don't catch their eyes, but sneak\l"
-	.string "cautiously and quietly past them.$"
+	.string "너 그거 알아?\p"
+	.string "빠르게 달리면\n"
+	.string "트레이너가 발소리를 듣고\l"
+	.string "승부를 걸어와!\p"
+	.string "그러니까 트레이너하고\n"
+	.string "눈을 마주치지 않으려면\l"
+	.string "트레이너의 움직임을 보면서\l"
+	.string "차분히 걷는 편이 좋지!$"
 
 BattleFrontier_BattlePyramidLobby_Text_LostLotOfItems_hns:
-	.string "Awaaaaaaarrrrgh!\p"
-	.string "I had a whole lot of items, but I lost\n"
-	.string "them all when I lost!\p"
-	.string "Awaaaaaaarrrrgh!$"
+	.string "우오오오------옷!\p"
+	.string "도구를 가득 가져왔었는데\n"
+	.string "져서 전부 없어져 버렸다...\p"
+	.string "우오오오------옷!$"
 
 BattleFrontier_BattlePyramidLobby_Text_YouveDefeatedPyramidKing_hns:
-	.string "Welcome back!\n"
-	.string "You've done the unthinkable!\p"
-	.string "You've defeated the PYRAMID KING\n"
-	.string "and conquered the BATTLE PYRAMID!$"
+	.string "돌아오셨습니까!\p"
+	.string "피라미드킹을 쓰러뜨리고\n"
+	.string "훌륭히 배틀피라미드를\l"
+	.string "제패하셨군요!$"
 
 BattleFrontier_BattlePyramidLobby_Text_GiveYouTheseBattlePoints_hns:
-	.string "Young explorer!\n"
-	.string "In commendation of your courage,\l"
-	.string "we give you these Battle Point(s)!$"
+	.string "모험자여!\n"
+	.string "당신의 뜨거운 용기를 기리며\l"
+	.string "배틀포인트를 드리겠습니다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_RulesAreListed_hns:
-	.string "The Battle Quest rules are listed.$"
+	.string "배틀어드벤처의\n"
+	.string "규칙이 적혀 있다!$"
 
 BattleFrontier_BattlePyramidLobby_Text_ReadWhichHeading_hns:
-	.string "Which heading do you want to read?$"
+	.string "어느 항목을\n"
+	.string "읽으시겠습니까?$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainMonRules_hns:
-	.string "When the PYRAMID is conquered,\n"
-	.string "the wild POKéMON that appear in it\l"
-	.string "are replaced by different kinds.\p"
-	.string "Explore, observe, and learn what kinds\n"
-	.string "of wild POKéMON you may encounter.$"
+	.string "피라미드 안에서 튀어나오는\n"
+	.string "야생 포켓몬은\l"
+	.string "피라미드를 제패하면 바뀝니다.\p"
+	.string "어떤 포켓몬이 나오는지는\n"
+	.string "실제로 모험하면서 알아봅시다.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainTrainerRules_hns:
-	.string "TRAINERS are lying in wait for you\n"
-	.string "inside the PYRAMID.\p"
-	.string "On each floor, there are up to\n"
-	.string "eight TRAINERS.\p"
-	.string "When you defeat a TRAINER, you will\n"
-	.string "get a helpful hint for your adventure.$"
+	.string "피라미드 안에서는\n"
+	.string "트레이너가 대기하고 있습니다.\p"
+	.string "한 층마다 최대\n"
+	.string "8명까지 트레이너가 있습니다.\p"
+	.string "또한 트레이너에게 이기면\n"
+	.string "조금 모험에 도움이 되는\l"
+	.string "힌트를 받을 수 있습니다.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainMazeRules_hns:
-	.string "The mazes in the PYRAMID rearrange\n"
-	.string "themselves every time you enter it.\p"
-	.string "The mazes are poorly lit.\n"
-	.string "You must advance with caution.\p"
-	.string "The light grows brighter whenever you\n"
-	.string "defeat a wild POKéMON or a TRAINER.$"
+	.string "피라미드의 미로는\n"
+	.string "들어갈 때마다 바뀝니다.\p"
+	.string "안은 매우 어두우므로\n"
+	.string "신중히 나아갑시다.\p"
+	.string "또한 야생 포켓몬이나 트레이너와\n"
+	.string "배틀할 때마다.\l"
+	.string "조금씩 주변이 밝아집니다.$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainBagRules_hns:
-	.string "The BATTLE BAG serves as your BAG\n"
-	.string "while in the PYRAMID.\p"
-	.string "There are two separate BATTLE BAGS--\n"
-	.string "one each for the Level 50 and\l"
-	.string "Open Level adventures.\p"
-	.string "They each can hold up to 99 pieces\n"
-	.string "of ten kinds of items.\p"
-	.string "The contents of the BATTLE BAG are\n"
-	.string "lost if you fail in your quest.$"
+	.string "배틀백은 피라미드에 있는 동안\n"
+	.string "쓸 수 있습니다.\p"
+	.string "레벨 50과 오픈 레벨의\n"
+	.string "가방이 각각 준비되어 있으며\l"
+	.string "10종류의 도구를\l"
+	.string "99개까지 넣을 수 있습니다.\p"
+	.string "또한 가방의 내용물은 모험에\n"
+	.string "실패하면 없어져 버립니다.$"
 

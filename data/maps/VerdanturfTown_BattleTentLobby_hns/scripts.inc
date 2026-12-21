@@ -328,44 +328,42 @@ VerdanturfTown_BattleTentLobby_hns_EventScript_ExitRules::
 	end
 
 VerdanturfTown_BattleTentLobby_hns_Text_MonsReluctantToUseDislikedMoves:
-	.string "If it doesn't like a certain move,\n"
-	.string "a POKéMON will be reluctant to use it.\p"
-	.string "It doesn't matter how strong it is,\n"
-	.string "either.\p"
-	.string "For example, a POKéMON with a GENTLE\n"
-	.string "nature probably won't enjoy hurting\l"
-	.string "its opponents.\p"
-	.string "If it can't seem to live up to its\n"
-	.string "potential, it's probably failing at\l"
-	.string "using a disliked move against its will.$"
+	.string "포켓몬은 싫어하는 기술을\n"
+	.string "사용하기 꺼려해.\p"
+	.string "아무리 강한 포켓몬이라도\n"
+	.string "그건 마찬가지야.\p"
+	.string "예를 들어 얌전한 성격의 포켓몬은\n"
+	.string "상대를 다치게 하는 걸\l"
+	.string "별로 좋아하지 않겠지.\p"
+	.string "제 실력을 발휘하지 못한다면\n"
+	.string "싫어하는 기술을 억지로 쓰려다가\l"
+	.string "실패하고 있는 걸지도 몰라.$"
 
 VerdanturfTown_BattleTentLobby_hns_Text_GentleMonsScaryIfAngry:
-	.string "My big sister is gentle usually.\n"
-	.string "But when she gets angry,\l"
-	.string "she's really, really scary!\p"
-	.string "I bet a gentle POKéMON will be scary\n"
-	.string "if it gets angry!$"
+	.string "우리 누나는 평소에는 얌전한데\n"
+	.string "화가 나면 정말 정말 무서워!\p"
+	.string "얌전한 포켓몬도 화가 나면\n"
+	.string "무서워질 것 같아!$"
 
 VerdanturfTown_BattleTentLobby_hns_Text_AttractionRunsDeep:
-	.string "My feelings toward my POKéMON…\n"
-	.string "The attraction runs deep…\p"
-	.string "Oh, hi, you didn't see that, did you?\n"
-	.string "Well, it doesn't matter.\p"
-	.string "How would you like this TM for\n"
-	.string "your POKéMON?$"
+	.string "내 포켓몬을 향한 마음은...\n"
+	.string "깊은 사랑...\p"
+	.string "아, 안녕! 못 봤지?\n"
+	.string "뭐, 상관없어.\p"
+	.string "네 포켓몬에게\n"
+	.string "이 기술머신을 주는 건 어때?$"
 
 VerdanturfTown_BattleTentLobby_hns_Text_AttractionMutual:
-	.string "My feelings toward my POKéMON…\n"
-	.string "I'm sure the attraction is mutual!\p"
-	.string "They battle exactly the way I want\n"
-	.string "them to!$"
+	.string "내 포켓몬을 향한 마음은...\n"
+	.string "분명 서로 통하고 있어!\p"
+	.string "내가 원하는 대로\n"
+	.string "배틀을 해주거든!$"
 
 VerdanturfTown_BattleTentLobby_hns_Text_TaughtWhatKindsOfMoves:
-	.string "What kind of moves have you taught\n"
-	.string "your POKéMON?\p"
-	.string "I think you would give yourself\n"
-	.string "an advantage if they knew how to\l"
-	.string "heal or protect themselves.$"
+	.string "네 포켓몬에게는\n"
+	.string "어떤 기술을 가르쳤니?\p"
+	.string "스스로 회복하거나 자신을 지키는\n"
+	.string "기술을 알고 있다면 유리할 것 같아.$"
 
 VerdanturfTown_BattleTentLobby_hns_Text_ScottCanMeetToughTrainers:
 	.string "SCOTT: Hey there, {PLAYER}{KUN}!\n"

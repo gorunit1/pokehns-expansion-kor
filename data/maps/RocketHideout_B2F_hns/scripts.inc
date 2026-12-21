@@ -166,11 +166,12 @@ RocketHideout_B2F_Movement_MurkrowGate2:
 	step_end
 
 RocketHideout_B2F_Text_MurkrowUnlock:
-    .string "MURKROW screamed the password,\n"
-    .string "mimicking the voice of PETREL.\p"
-    .string "..................\n"
-    .string "The voice-recognition system\l"
-    .string "unlocked the door!$"
+	.string "니로우는\n"
+	.string "람다와 똑 닮은 목소리로\l"
+	.string "키워드를 외쳤다!\p"
+	.string "...... ...... ......\p"
+	.string "음성 인식의\n"
+	.string "잠금장치가 해제되었다!$"
 
 @============================================================================================================================================
 
@@ -248,40 +249,45 @@ RocketHideout_B2F_Movement_Lance:
 	step_end
 
 RocketHideout_B2F_Text_ArianaHoldIt:
-    .string "ARIANA: Hold it right there!$"
+	.string "아테나: 거기까지다-!!$"
 
 RocketHideout_B2F_Text_ArianaChallenge:
-    .string "ARIANA: We can't let a brat like you\n"
-    .string "do as you please forever.\p"
-    .string "It'll hurt Team Rocket's pride over\n"
-    .string "and over again. Making it lessen,\l"
-    .string "you see.\p"
-    .string "...So, it's time to finish you.\n"
-    .string "However strong you may be,\p"
-    .string "if the two of us fight at the same\n"
-    .string "time, you'll have no chance of\l"
-    .string "winning. Don't you agree?\p"
-    .string "Hee hee hee! Sorry, baby.\n"
-    .string "Now, get ready to be thrashed.$"
+	.string "아테나: 너 같은 어린애를\n"
+	.string "언제까지고 설치게 두었다가는\l"
+	.string "로켓단의 프라이드는\l"
+	.string "상처 입고 상처 입어서\l"
+	.string "상처투성이가 돼 버린다고-!\p"
+	.string "...그러니까\n"
+	.string "슬슬 끝내자\p"
+	.string "아무리 네가 강하다고 해도\n"
+	.string "우리 두 사람을\l"
+	.string "동시에 상대한다고 하면\l"
+	.string "도저히 승산이 없겠지?\p"
+	.string "흐흐흐\n"
+	.string "미안하지만 각오하라고!$"
 
 RocketHideout_B2F_Text_LanceInterrupt:
-    .string "LANCE: Hold it!\n"
-    .string "A two-on-one battle?\p"
-    .string "That is so unfair!\n"
-    .string "Typical of Team Rocket to be so\l"
-    .string "sneaky.\p"
-    .string "Allow me to join the battle!$"
+	.string "목호: 잠깐 기다려!\p"
+	.string "2대 1 승부는\n"
+	.string "너무 불공평하지 않아?\p"
+	.string "역시 로켓단은\n"
+	.string "치사한 짓을 아주 좋아하는군\p"
+	.string "미안하지만 이 승부\n"
+	.string "나도 참가하겠어!$"
 
 RocketHideout_B2F_Text_ArianaOutraged:
-    .string "ARIANA: What? You had an accomplice?\n"
-    .string "Where is your sense of dignity?\p"
-    .string "As interim boss in place of GIOVANNI,\n"
-    .string "I'll show you how wrong it is to meddle\l"
-    .string "with Team Rocket!$"
+	.string "아테나: 어머 동료가 있었어?\n"
+	.string "마음에 안 드네...\p"
+	.string "비주기님이 안 계신 동안\n"
+	.string "자리를 지키는 내가\l"
+	.string "버릇없는 너희들에게\l"
+	.string "가르쳐주도록 하지...\p"
+	.string "로켓단에게 대들면\n"
+	.string "어떻게 되는지를!$"
 
 RocketHideout_B2F_Text_LanceChooseMons:
-    .string "LANCE: Quickly {PLAYER}, choose\n"
-	.string "your POKéMON!$"
+	.string "목호: 서둘러 {PLAYER}!\n"
+	.string "포켓몬을 골라!$"
 
 RocketHideout_B2F_EventScript_ReadyForBattlePrompt::
 	msgbox RocketHideout_B2F_Text_LanceChooseMons, MSGBOX_DEFAULT
@@ -593,74 +599,72 @@ RocketHideout_B2F_Text_ArianaLoss:
     .string "you could become an Executive.$"
 
 RocketHideout_Text_ArianaRetreat:
-    .string "ARIANA: But that's fine.\n"
-    .string "The broadcast experiment was a\l"
-    .string "total success.\p"
-    .string "It doesn't matter what happens to\n"
-    .string "this hideout now.\p"
-    .string "We have much bigger plans.\n"
-    .string "You'll come to appreciate Team\l"
-    .string "Rocket's true power soon enough.\p"
-    .string "Enjoy yourself while you can...\n"
-    .string "Hee hee hee...$"
+	.string "아테나: ...뭐 괜찮아\p"
+	.string "전파 실험도\n"
+	.string "제대로 된 것 같고\l"
+	.string "아지트 따위 어찌 되든 상관없어.\p"
+	.string "우리들의 목적은\n"
+	.string "더욱 더-욱 큰 것!\p"
+	.string "로켓단이 얼마나 무서운지\n"
+	.string "언젠가 알게 해주지.\p"
+	.string "그때를 기대하라고\n"
+	.string "오호호호...$"
 
 RocketHideout_Text_LanceStepBack:
-    .string "Sorry, {PLAYER}. I saw how well you\n"
-    .string "were doing, so I just hung back.\p"
-    .string "Now all there is left to do is to turn\n"
-    .string "off that odd radio signal.$"
+	.string "{PLAYER}, 미안했어.\n"
+	.string "네가 열심히 하는 것을 보고\l"
+	.string "내가 나설 때를 조금 기다려봤어.\p"
+	.string "자 다음은\n"
+	.string "이상한 전파를 멈추는 게 남았구나...$"
 
 
 RocketHideout_B2F_Text_LanceElectrodeFaint:
-    .string "It's this machine that's causing\n"
-    .string "all the problems.\p"
-    .string "I don't see a switch on it…\p"
-    .string "We have no choice. We have to\n"
-    .string "make all the ELECTRODE faint.\p"
-    .string "That should stop this machine\n"
-    .string "from transmitting that strange\l"
-    .string "signal.\p"
-    .string "It's no fault of the POKéMON, so\n"
-    .string "it makes me feel guilty.\p"
-    .string "{PLAYER}, let's split the job.$"
+	.string "이게 장치야...\n"
+	.string "스위치는 보이지 않네.\p"
+	.string "할 수 없지.\n"
+	.string "붐볼을 기절시키자.\p"
+	.string "그렇게 하면 이상한\n"
+	.string "전파도 나오지 않게 될 거야...\p"
+	.string "붐볼은 죄가 없으니까\n"
+	.string "불쌍하지만\l"
+	.string "아주 조금만 참으면 돼.\p"
+	.string "{PLAYER}, 나눠서 맡자.$"
 
 RocketHideout_B2F_Text_LanceSide:
-    .string "LANCE: Leave this side to me.$"
+	.string "목호: 여기는 맡겨 줘$"
 
 RocketHideout_B2F_Text_LanceElectrodeDone:
-    .string "LANCE: That odd signal has\n"
-    .string "finally stopped.\p"
-    .string "The LAKE should be back to\n"
-    .string "normal.\p"
-    .string "You're the hero! Let me thank\n"
-    .string "you on behalf of all the\l"
-    .string "POKéMON.\p"
-    .string "Oh, yes. You should take this.\n"
-    .string "I found it here, but I don't\l"
-    .string "have any need for it.$"
+	.string "목호: 겨우\n"
+	.string "이상한 전파가 멈췄어\p"
+	.string "이걸로 호수도\n"
+	.string "원래의 모습으로 돌아갈 거야\l"
+	.string "네가 활약해준 덕분이야.\p"
+	.string "포켓몬을 대신해서\n"
+	.string "감사의 뜻을 전할게!\p"
+	.string "그렇지!\p"
+	.string "이걸 가져가렴!\p"
+	.string "아까 찾아냈는데\n"
+	.string "나한테는 필요 없거든.$"
 
 RocketHideout_B2F_Text_LanceWhirlpool:
-    .string "That's WHIRLPOOL. Teach it to a\n"
-    .string "POKéMON to get across wild water.\p"
-    .string "But keep this in mind.\p"
-    .string "You can use that out of battle\n"
-    .string "only with the BADGE from\l"
-    .string "MAHOGANY GYM.$"
+	.string "목호: 그건 바다회오리!\p"
+	.string "포켓몬에게 배우게 하면\n"
+	.string "거친 물 위도 지나갈 수 있어!\p"
+	.string "하지만 황토의\n"
+	.string "체육관 배지를 가지고 있지 않으면\l"
+	.string "쓸 수 없으니까 주의해.$"
 
 RocketHideout_B2F_Text_LanceMonMaster:
-    .string "{PLAYER}…\p"
-    .string "The journey to becoming the\n"
-    .string "POKéMON MASTER is long and\l"
-    .string "difficult.\p"
-    .string "Knowing that, will you keep\n"
-    .string "going?\p"
-    .string "…\p"
-    .string "I see. No, you're right.\p"
-    .string "If you would give up that easily,\n"
-    .string "you would have never chased that\l"
-    .string "dream in the first place.\p"
-    .string "I look forward to seeing you\n"
-    .string "again!$"
+	.string "{PLAYER}!\p"
+	.string "포켓몬 마스터의 길은\n"
+	.string "길고 험하다고 해...\l"
+	.string "그래도 목표로 할 거야?\p"
+	.string "...... ...... ......\p"
+	.string "그래.\p"
+	.string "그렇지.\p"
+	.string "포기할 정도라면\n"
+	.string "처음부터 꿈꾸지 않지.\p"
+	.string "그럼 또 만나자!$"
 
 RocketHideout_B2F_Text_B2FTransmitter:
     .string "It's the radio transmitter that's\n"
@@ -753,28 +757,28 @@ RocketHideout_B2F_Movement_DragoniteGoDeeper:
 	step_end
 
 RocketHideout_B2F_Text_LanceHeals1:
-    .string "LANCE: Are you all right?\p"
-    .string "Your POKéMON are hurt and tired.\p"
-    .string "Here, give them some of my\n"
-    .string "medicine.$"
+	.string "목호: 괜찮아?\p"
+	.string "네 포켓몬\n"
+	.string "꽤 상처입은 것 같아\l"
+	.string "내 약 나눠 줄게$"
 
 RocketHideout_B2F_Text_LanceHeals2:
-    .string "LANCE: {PLAYER}, let's give it\n"
-    .string "our best for POKéMON.$"
+	.string "자 {PLAYER}\n"
+	.string "포켓몬을 위해서 힘내자!$"
 
 RocketHideout_B2F_Text_GruntM17Seen:
-    .string "The door won't open?\p"
-    .string "Well, duh. It has to have a\n"
-    .string "password that only TEAM ROCKET\l"
-    .string "knows.$"
+	.string "문이 열리지 않아?\p"
+	.string "그야 당연하지.\n"
+	.string "로켓단만 알고 있는\l"
+	.string "패스워드가 필요하거든.$"
 
 RocketHideout_B2F_Text_GruntM17Beaten:
-    .string "What? I lost?$"
+	.string "져 졌다?$"
 
 RocketHideout_B2F_Text_GruntM17After:
-    .string "Heh, I'm just a GRUNT.\p"
-    .string "I don't know the password.\n"
-    .string "Too bad for you.$"
+	.string "나 조무래기 중에도 제일 막내라\n"
+	.string "패스워드를 가르쳐주지 않더라고\l"
+	.string "유감이야.$"
 
 RocketHideout_B2F_EventScript_Grunt14::
 	trainerbattle_single TRAINER_GRUNT_14_HNS, RocketHideout_B2F_Text_GruntM17Seen, RocketHideout_B2F_Text_GruntM17Beaten
@@ -782,19 +786,19 @@ RocketHideout_B2F_EventScript_Grunt14::
 	end
 
 RocketHideout_B2F_Text_GruntM18Seen:
-    .string "Oh, a kid? I don't really like\n"
-    .string "this, but eliminate you I must.$"
+	.string "으으 꼬맹인가...\n"
+	.string "왠지 정말 안 좋은 느낌이 들지만\l"
+	.string "방해물은 쓰러뜨려야 하지!$"
 
 RocketHideout_B2F_Text_GruntM18Beaten:
-    .string "I knew I'd lose…$"
+	.string "으으 역시 졌다.$"
 
 RocketHideout_B2F_Text_GruntM18After:
-    .string "I got wiped out on the last\n"
-    .string "mission by a kid too.\p"
-    .string "When we were abducting POKéMON,\n"
-    .string "this kid with long red hair and\l"
-    .string "mean-looking eyes just\l"
-    .string "creamed me…$"
+	.string "으으 요전 임무에서\n"
+	.string "포켓몬을 훔칠 때에도\l"
+	.string "눈빛이 날카로운\l"
+	.string "빨간 긴머리를 한 어린애한테\l"
+	.string "무참히 당했는데...$"
 
 RocketHideout_B2F_EventScript_Grunt15::
 	trainerbattle_single TRAINER_GRUNT_15_HNS, RocketHideout_B2F_Text_GruntM18Seen, RocketHideout_B2F_Text_GruntM18Beaten
@@ -802,16 +806,16 @@ RocketHideout_B2F_EventScript_Grunt15::
 	end
 
 RocketHideout_B2F_Text_GruntM19Seen:
-    .string "You rotten little pest!$"
+	.string "촐랑거려서 눈에 거슬린다고!$"
 
 RocketHideout_B2F_Text_GruntM19Beaten:
-    .string "Grrrr…$"
+	.string "그아아악...$"
 
 RocketHideout_B2F_Text_GruntM19After:
-    .string "Heh, only the boss knows the\n"
-    .string "password for that door.\p"
-    .string "Where's the boss? Who knows?\n"
-    .string "Go look for yourself.$"
+	.string "거기 있는 문의 패스워드는\n"
+	.string "보스만 알고 있어.\p"
+	.string "보스가 어디 있냐고?\n"
+	.string "글쎄다 직접 찾아보라고.$"
 
 RocketHideout_B2F_EventScript_Grunt16::
 	trainerbattle_single TRAINER_GRUNT_16_HNS, RocketHideout_B2F_Text_GruntM19Seen, RocketHideout_B2F_Text_GruntM19Beaten

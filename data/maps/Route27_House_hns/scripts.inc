@@ -44,30 +44,30 @@ Route27_Movement_FollowerJump:
 	step_end
 
 SandstormHouse_Text_Woman1:
-    .string "Where are you off to with\n"
-    .string "POKéMON?\p"
-    .string "POKéMON LEAGUE?\p"
-    .string "Are your POKéMON loyal enough for\n"
-    .string "you to win?\p"
-    .string "Let me see…$"
+	.string "허허허\n"
+	.string "포켓몬을 데리고 어딜 가느냐?\p"
+	.string "포켓몬리그로 가는 게냐\n"
+	.string "모두 이겨낼 수 있는 강한\l"
+	.string "유대감을 지니고 있는가?\p"
+	.string "어디어디 너의 포켓몬...$"
 
 SandstormHouse_Text_LoyalMon:
-    .string "Ah! Your POKéMON trusts you very\n"
-    .string "much.\p"
-    .string "It's nice to see a good trainer.\p"
-    .string "Here. A gift for your journey.$"
+	.string "오오 꽤나 잘 따르는구나.\n"
+	.string "좋은 트레이너를 보면 기뻐지지.\p"
+	.string "이건 길을 떠나는 자네에게 주는 선물!\n"
+	.string "가지고 가거라.$"
 
 SandstormHouse_Text_TM37Description:
-    .string "TM37 happens to be SANDSTORM.\p"
-    .string "It's a move that inflicts damage\n"
-    .string "on both battlers.\p"
-    .string "It's for advanced trainers only.\p"
-    .string "Use it if you dare. Good luck!$"
+	.string "기술머신37은 모래바람!\p"
+	.string "사용하면 서로 데미지를 입는\n"
+	.string "상급자 수준의 기술이지.\p"
+	.string "용기가 있다면 써 보거라.\n"
+	.string "그럼 열심히 하거라!$"
 
 SandstormHouse_Text_DisloyalMon:
-    .string "If it doesn't come to trust you\n"
-    .string "some more, it could be tough going.\p"
-    .string "Trust is the tie that binds POKéMON\n"
-    .string "and trainers.$"
+	.string "조금 더 친해지지 않으면\n"
+	.string "이기기 어렵겠구나.\p"
+	.string "트레이너와 포켓몬을 이어주는 것은\n"
+	.string "신뢰이니까$"
 
 

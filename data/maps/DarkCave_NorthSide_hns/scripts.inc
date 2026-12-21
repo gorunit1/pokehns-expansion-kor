@@ -33,15 +33,15 @@ DarkCave2_EventScript_BlackGlassesGot::
 	end
 
 DarkCave2_Text_Nerd:
-    .string "Whoa! You startled me there!\p"
-    .string "I had my BLACK-GLASSES on, so I\n"
-    .string "didn't notice you at all.\p"
-    .string "What am I doing here?\p"
-    .string "Hey, don't you worry about it.\p"
-    .string "I'll give you a pair of BLACK-\n"
-    .string "GLASSES, so forget you saw me,\n"
-    .string "OK?$"
+	.string "앗! 놀랐어!\p"
+	.string "검은안경을 쓰고 있어서\n"
+	.string "전혀 눈치채지 못했어!\p"
+	.string "여기서 뭘 하는 거냐고?\p"
+	.string "뭐 됐잖아\n"
+	.string "너한테도 검은안경 줄 테니까\p"
+	.string "신경 쓰지 마$"
 
 DarkCave2_Text_Nerd2:
-    .string "BLACK-GLASSES ups the power of\n"
-    .string "DARK-type moves.$"
+	.string "검은안경...\n"
+	.string "포켓몬에게 지니게 하면 악타입\l"
+	.string "기술의 공격력이 강해져$"

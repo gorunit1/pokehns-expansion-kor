@@ -80,87 +80,104 @@ VermilionCity_FanClub_EventScript_Bayleef::
 
 
 PokemonFanClub_Text_Chairman_Intro:
-	.string "I'm the CHAIRMAN of the POKéMON\n"
-	.string "FAN CLUB.\p"
-	.string "I've raised over 150 POKéMON.\p"
-	.string "I'm very fussy when it comes to\n"
-	.string "POKéMON.\p"
-	.string "Did you visit just to hear about\n"
-	.string "my POKéMON?$"
+	.string "포켓몬 애호가클럽\n"
+	.string "회장은 나다!\p"
+	.string "키운 포켓몬은\n"
+	.string "150마리를 넘었지!\p"
+	.string "포켓몬에 관해서는\n"
+	.string "정말 유별나다고!\p"
+	.string "너는 내 포켓몬 자랑을\n"
+	.string "들으러 왔느냐?$"
 
 PokemonFanClub_Text_Chairman_Rapidash:
-	.string "Good! Then listen up!\p"
-	.string "So… my favorite RAPIDASH…\p"
-	.string "It… cute… lovely… smart…\n"
-	.string "unbearably…\l"
-	.string "plus… amazing… oh… you think\l"
-	.string "so?…\l"
-	.string "Too much… wild… beautiful…\l"
-	.string "kindly…\l"
-	.string "love it!\p"
-	.string "Hug it… when… sleeping… warm\n"
-	.string "and cuddly…\l"
-	.string "Oh, and… spectacular…\l"
-	.string "ravishing… simply divine…\p"
-	.string "Oops! Look at the time!\n"
-	.string "I've kept you too long!$"
+	.string "그래!\n"
+	.string "그렇다면 바로 시작해 볼까!\p"
+	.string "저기... 내 마음에 드는\n"
+	.string "날쌩마가...\p"
+	.string "...그래서 ...가 ...서\n"
+	.string "...귀여워서...\l"
+	.string "흐앗-! 참을 수 없어...\l"
+	.string "...게다가... 더...\l"
+	.string "끝없이... 원츄\l"
+	.string "...그렇게 생각하나?...\l"
+	.string "...푸핫!\p"
+	.string "...껴안고...\n"
+	.string "투나잇 잘 때도...\l"
+	.string "목욕할 때도...\l"
+	.string "...그렇지? 그러니까...\l"
+	.string "...훌륭해...!\l"
+	.string "...아름다워...\l"
+	.string "...쪼물딱쪼물딱...\l"
+	.string "...얼라리!?\l"
+	.string "벌써 이런 시간인가!\l"
+	.string "얘기를 너무 많이 했구나!$"
 
 PokemonFanClub_Text_Chairman_Gift:
-	.string "Thanks for hearing me out.\n"
-	.string "I want you to have this!$"
+	.string "내 포켓몬 자랑을\n"
+	.string "얌전하게 들어준 보답으로\l"
+	.string "감사의 마음을\l"
+	.string "프레젠트 포 유!$"
 
 PokemonFanClub_Text_Chairman_Candy:
-	.string "It's a RARE CANDY that makes\n"
-	.string "POKéMON stronger.\p"
-	.string "I prefer making my POKéMON\n"
-	.string "stronger by battling, so you\l"
-	.string "can have it.$"
+	.string "포켓몬이 강해지는\n"
+	.string "이상한사탕이야!\p"
+	.string "함께 싸워서\n"
+	.string "강해지는 것이\l"
+	.string "나는 더 좋거든.\p"
+	.string "그 사탕을 네게 주지!$"
 
 PokemonFanClub_Text_Chairman_MoreTales:
-	.string "Hello, {PLAYER}!\p"
-	.string "Did you come see me about my\n"
-	.string "POKéMON again?\p"
-	.string "No? Oh… I had more tales to\n"
-	.string "tell…$"
+	.string "야- 야- {PLAYER}!\p"
+	.string "또 내 포켓몬 자랑을\n"
+	.string "들으러 왔니?\p"
+	.string "...음? 아니라고?\n"
+	.string "뭐야... 재미없군.$"
 
 PokemonFanClub_Text_Chairman_Disappointed:
-	.string "How disappointing…\p"
-	.string "Come back if you want to listen.$"
+	.string "뭐야 재미없군...\p"
+	.string "내 자랑을 듣고 싶어지면\n"
+	.string "또 와주렴 어게인!$"
 
 PokemonFanClub_Text_Receptionist:
-	.string "Our CHAIRMAN is very vocal when\n"
-	.string "it comes to POKéMON…$"
+	.string "우리 회장님은\n"
+	.string "정말 포켓몬에 대해 유별나!$"
 
 @=Clefairy=Guy=========================================================================================================
 PokemonFanClub_Text_ClefairyGuy_Adorable:
-	.string "I love the way CLEFAIRY waggles\n"
-	.string "its finger when it's trying to\l"
-	.string "use METRONOME.\p"
-	.string "It's so adorable!$"
+	.string "손가락을 흔들고 있는\n"
+	.string "동작이라고 한다면...\l"
+	.string "므흣-!\l"
+	.string "삐삐 참을 수 없어!$"
 
 PokemonFanClub_Text_ClefairyGuy_MakingDo:
-	.string "I love CLEFAIRY, but I could\n"
-	.string "never catch one.\p"
-	.string "So I'm making do with a\n"
-	.string "POKé DOLL that I found.$"
+	.string "나 삐삐를 좋아하지만\n"
+	.string "도저히 잡을 수 없어서\p"
+	.string "할 수 없이\n"
+	.string "주운 삐삐인형으로\l"
+	.string "참고 있어...$"
 
 PokemonFanClub_Text_ClefairyGuy_ReturnDoll:
-	.string "Oh, I see now. The girl who lost\n"
-	.string "this POKé DOLL is sad…\p"
-	.string "OK. Could you take this POKé DOLL\n"
-	.string "back to that poor little girl?\p"
-	.string "I'll befriend a real CLEFAIRY on\n"
-	.string "my own one day. No worries!$"
+	.string "아 그렇구나...\n"
+	.string "이 삐삐인형을 잃어버린\l"
+	.string "여자아이가 슬퍼하고 있다고?\p"
+	.string "...알았어!\n"
+	.string "이 삐삐인형을\l"
+	.string "그 아이에게 돌려줘!\p"
+	.string "난 언젠가 내 힘으로\n"
+	.string "삐삐와 친구가 될 테니까!\l"
+	.string "걱정하지 마!$"
 
 PokemonFanClub_Text_ClefairyGuy_GoingToGetOne:
-	.string "You watch. I'm going to get a\n"
-	.string "real CLEFAIRY as my friend.$"
+	.string "진짜 삐삐랑\n"
+	.string "반드시 친구가 될 거야!$"
 
 @============================================================================================================================
 
 PokemonFanClub_Text_Teacher:
-	.string "Look at my darling BAYLEEF!\p"
-	.string "The leaf on its head is so cute!$"
+	.string "봐 봐!\n"
+	.string "내 베이리프!\p"
+	.string "머리의 잎사귀가\n"
+	.string "큐트하고 멋있지!$"
 
 PokemonFanClub_Text_ClefairyDoll:
 	.string "It's a CLEFAIRY! Huh?\p"
@@ -168,7 +185,7 @@ PokemonFanClub_Text_ClefairyDoll:
 	.string "DOLL.$"
 
 PokemonFanClub_Text_Bayleef:
-	.string "BAYLEEF: Li liif!$"
+	.string "베이리프: 리 리-프!$"
 
 PokemonFanClub_Text_Listen:
 	.string "Let's all listen politely to\n"

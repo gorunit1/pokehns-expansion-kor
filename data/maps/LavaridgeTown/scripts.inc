@@ -335,7 +335,8 @@ LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
 	.string "this here EGG!$"
 
 LavaridgeTown_Text_ReceivedTheEgg:
-	.string "{PLAYER} received the EGG.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "알을 받았다!$"
 
 LavaridgeTown_Text_NoRoomForThisEgg:
 	.string "Oh? You've too many POKéMON.\n"

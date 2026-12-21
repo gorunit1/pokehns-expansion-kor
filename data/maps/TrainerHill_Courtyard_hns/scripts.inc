@@ -67,38 +67,40 @@ TrainerHill_Courtyard_EventScript_Sailor::
 	end
 
 BattleTowerOutsideYoungsterText:
-	.string "Wow, the TRAINER HILL is huge!\p"
-	.string "There must be many kinds of\n"
-	.string "POKéMON in there!$"
+	.string "와 트레이너힐은 정말 크다!\p"
+	.string "안에는 여러 종류의 포켓몬이\n"
+	.string "있을 거야!$"
 
 BattleTowerOutsideBeautyText:
-	.string "In the BATTLE TENTS, you can\n"
-	.string "use only three POKéMON.\p"
-	.string "It's so hard to decide which\n"
-	.string "three should go into battle…$"
+	.string "배틀텐트에서는 포켓몬을\n"
+	.string "3마리만 사용할 수 있어.\p"
+	.string "어느 3마리로 승부할지\n"
+	.string "고르기 참 어렵네...$"
 
 BattleTowerOutsideSailorText:
-	.string "Hehehe, I snuck out from work.\p"
-	.string "I can't bail out until I've won!\p"
-	.string "I have to win it all. That I must!$"
+	.string "헤헤 일을 몰래 빠져나왔지.\p"
+	.string "우승하기 전에는\n"
+	.string "여기를 나갈 수 없어!\p"
+	.string "반드시 우승해야 해.\n"
+	.string "무슨 일이 있어도!$"
 
 BattleTowerOutsideSignText:
-	.string "{UP_ARROW} TRAINER HILL ENTRANCE\p"
-	.string "“Scale the heights, you hot-blooded\n"
-	.string "TRAINERS!”\p"
-	.string "{RIGHT_ARROW} BATTLE TENTS.$"
+	.string "{UP_ARROW} 트레이너힐 입구\p"
+	.string "“뜨거운 트레이너들이여\n"
+	.string "정상을 향해 도전하라!”\p"
+	.string "{RIGHT_ARROW} 배틀텐트$"
 
 BattleTower_Battle_Tent_Text_Factory:
-	.string "BATTLE TENT: FACTORY\n"
-	.string "“Find it! The ultimate POKéMON!”$"
+	.string "배틀텐트: 팩토리\n"
+	.string "“찾아라! 궁극의 포켓몬!”$"
 
 BattleTower_Battle_Tent_Text_Palace:
-	.string "BATTLE TENT: PALACE\n"
-	.string "“Feast Your Eyes on Battles!”$"
+	.string "배틀텐트: 팰리스\n"
+	.string "“눈으로 즐기는 포켓몬 승부!”$"
 
 BattleTower_Battle_Tent_Text_Arena:
-	.string "BATTLE TENT: ARENA\n"
-	.string "“May the Greatest Teams Gather!”$"
+	.string "배틀텐트: 아레나\n"
+	.string "“최강의 팀이여 모여라!”$"
 
 BattleTowerOutsideText_Closed:
 	.string "The TRAINER HILL is currently\n"
@@ -197,11 +199,12 @@ TrainerHill_Courtyard_ExchangeServiceCorner_EventScript_OldWTMan_Text:
 	.string "every POKéMON CENTER. Have fun!$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
-	.string "Hello, this is the EXCHANGE SERVICE\n"
-	.string "CORNER.\p"
-	.string "We exchange the Battle Points you\n"
-	.string "have collected for lovely prizes.\p"
-	.string "Please choose a prize from this list.$"
+	.string "어서 오세요!\n"
+	.string "배틀포인트 교환 코너입니다.\p"
+	.string "모으신 배틀포인트를\n"
+	.string "멋진 경품과 교환해 드립니다.\p"
+	.string "목록에서 원하시는\n"
+	.string "경품을 골라주세요.$"
 
 TrainerHill_Courtyard_ExchangeServiceCorner_Text_WishIHadAllDolls:
 	.string "Oh, they're so nice!\n"

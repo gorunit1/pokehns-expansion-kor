@@ -452,6 +452,7 @@ static void GenerateOPTSegment(struct Pokenav_Radio *radio)
     u32 n = 0;
     u32 buf = 0;
     u8 *dst;
+    u8 expandedLine[RADIO_LINE_BUF_SIZE];
 
     switch (radio->optPhase)
     {
@@ -470,37 +471,32 @@ static void GenerateOPTSegment(struct Pokenav_Radio *radio)
         const u8 *speciesName = GetSpeciesName(species);
         const struct MapHeader *header = Overworld_GetMapHeaderByGroupAndId(mg, mn);
 
-        // "OAK: Bayleef"
+        // Expand the Korean topic particle after the complete species name.
         dst = radio->lineBuffers[buf];
         StringCopy(dst, sRadioText_OPT_OakPrefix);
         StringAppend(dst, speciesName);
+        StringAppend(dst, sRadioText_OPT_MaryIs);
+        StringExpandPlaceholders(expandedLine, dst);
+        StringCopy(dst, expandedLine);
         radio->lines[n++] = radio->lineBuffers[buf++];
 
-        // "may be seen around Route 29."
+        // The location precedes the Korean habitat predicate.
         dst = radio->lineBuffers[buf];
-        StringCopy(dst, sRadioText_OPT_SeenAround);
-        {
-            u8 *end = dst + StringLength(dst);
-            *end++ = CHAR_SPACE;
-            *end = EOS;
-        }
         {
             u8 mapNameBuf[24];
             GetMapName(mapNameBuf, header->regionMapSectionId, 0);
-            StringAppend(dst, mapNameBuf);
-        }
-        {
-            u8 *end = dst + StringLength(dst);
-            *end++ = CHAR_PERIOD;
-            *end = EOS;
+            StringCopy(dst, mapNameBuf);
+            StringAppend(dst, sRadioText_OPT_SeenAround);
         }
         radio->lines[n++] = radio->lineBuffers[buf++];
 
-        // "MARY: Bayleef's"
+        // Mary uses the same subject-particle expansion as Oak.
         dst = radio->lineBuffers[buf];
         StringCopy(dst, sRadioText_OPT_MaryPrefix);
         StringAppend(dst, speciesName);
         StringAppend(dst, sRadioText_OPT_MaryIs);
+        StringExpandPlaceholders(expandedLine, dst);
+        StringCopy(dst, expandedLine);
         radio->lines[n++] = radio->lineBuffers[buf++];
 
         // "sweet and adorably cute."

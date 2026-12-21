@@ -46,19 +46,20 @@ RadioTower1F_EventScript_Whitney::
 	end
 
 RadioTower1F_Text_Whitney1::
-	.string "WHITNEY: Hi!\p"
-	.string "My name is WHITNEY!\p"
-	.string "I heard about the QUIZ to win a\n"
-	.string "RADIO CARD, so I came here to get\l"
-	.string "one...\p"
-	.string "But this QUIZ is so hard!$"
+	.string "꼭두: 안-녕!\n"
+	.string "난 꼭두라고 해!!\p"
+	.string "지금 라디오카드를 받을 수 있는\n"
+	.string "퀴즈를 하고 있대서\l"
+	.string "나도 받으러 왔는데...\p"
+	.string "이 퀴즈\n"
+	.string "너무 어렵다!$"
 
 RadioTower1F_Text_Whitney2::
-	.string "WHITNEY: Wow, you did it!\p"
-	.string "I thought the answer to the third\n"
-	.string "question was surely apricorns!\l"
-	.string "Oops!\p"
-	.string "It's time to go back to the GYM!$"
+	.string "꼭두: 와아 전부 맞혔구나!\p"
+	.string "3번 문제는 당연히\n"
+	.string "규토리라고 생각했는데!\l"
+	.string "이런!\p"
+	.string "이제 체육관으로 돌아가야겠다!$"
 
 RadioTower1F_EventScript_Reception::
 	lock
@@ -164,101 +165,107 @@ GoldenrodCity_RadioTower_1F_EventScript_Sign::
 	end
 
 RadioTower1F_Text_ReceptionistWelcome:
-    .string "Welcome!$"
+	.string "어서 오세요!$"
 
 RadioTower1F_Text_ReceptionistNoTours:
-    .string "Hello. I'm sorry, but we're not\n"
-    .string "offering any tours today.$"
+	.string "안녕하세요. 죄송하지만\n"
+	.string "오늘은 견학을 받지 않습니다.$"
 
 RadioTower1F_Text_RadioCardWomanOfferQuiz:
-    .string "We have a special QUIZ campaign on\n"
-    .string "right now.\p"
-    .string "Answer five questions correctly to\n"
-    .string "win a POKéGEAR RADIO CARD.\p"
-    .string "You and your POKéMON can use it to\n"
-    .string "play music anytime, anywhere.\p"
-    .string "Would you like to take the QUIZ?$"
+	.string "현재 캠페인 중입니다!\p"
+	.string "5문제 연속으로 퀴즈\n"
+	.string "정답을 맞히면\l"
+	.string "라디오카드를 선물합니다!\p"
+	.string "포켓기어에 꽂으면\n"
+	.string "언제라도 어디서도 라디오를\l"
+	.string "들을 수 있게 됩니다!\p"
+	.string "퀴즈에 도전하겠습니까?$"
 
 RadioTower1F_Text_QuizQuestion1:
-    .string "Question 1:\p"
-    .string "Is there a POKéMON that appears only\n"
-    .string "in the daytime?$"
+	.string "1번 문제:\p"
+	.string "낮에만 나타나는\n"
+	.string "포켓몬이 있습니까?$"
 
 RadioTower1F_Text_QuizQuestion2:
-    .string "Correct!\n"
-    .string "Question 2:\p"
-    .string "Is this statement correct?\p"
-    .string "You can't buy a BERRY at a MART.$"
+	.string "정답입니다!\n"
+	.string "2번 문제:\p"
+	.string "다음 말은 맞을까요?\p"
+	.string "프렌들리숍에서는\n"
+	.string "나무열매를 살 수 없다.$"
 
 RadioTower1F_Text_QuizQuestion3:
-    .string "Bull's-eye!\n"
-    .string "Question 3:\p"
-    .string "KURT, the POKéBALL creator, uses\n"
-	.string "apricorns as ingredients?$"
+	.string "맞혔습니다!\n"
+	.string "3번 문제:\p"
+	.string "몬스터볼을 만드는 강집 할아버지는\n"
+	.string "규토리를 재료로 사용합니까?$"
 
 RadioTower1F_Text_QuizQuestion4:
-    .string "So far so good!\n"
-    .string "Question 4:\p"
-    .string "Is FALKNER the VIOLET GYM LEADER\n"
-    .string "who uses bird POKéMON?$"
+	.string "잘하고 계시네요!\n"
+	.string "4번 문제:\p"
+	.string "새포켓몬을 사용하는 비상은\n"
+	.string "도라지체육관의 관장입니까?$"
 
 RadioTower1F_Text_QuizQuestion5:
-    .string "Wow! Right again!\n"
-    .string "Here's the final question:\p"
-    .string "Do GOLDENROD GAME CORNER's slots\n"
-    .string "have CHARMANDER on their reels?$"
+	.string "대단해요! 또 맞혔습니다!\n"
+	.string "마지막 문제입니다:\p"
+	.string "금빛시티 게임코너의 슬롯머신에는\n"
+	.string "파이리 그림이 있습니까?$"
 
 RadioTower1F_Text_QuizWin:
-    .string "Bingo! You got it!\n"
-    .string "Congratulations!\p"
-    .string "Here's your prize, a RADIO CARD!$"
+	.string "모든 문제 정답이에요.\n"
+	.string "축하합니다!\l"
+	.string "상품은 라디오카드입니다!$"
 
 RadioTower1F_Text_PokegearRadio:
-    .string "{PLAYER}'s POKéGEAR can now double as\n"
-    .string "a RADIO!$"
+	.string "{PLAYER}의 포켓기어에서\n"
+	.string "라디오를 들을 수 있게 되었다!$"
 
 RadioTower1F_Text_TuneIn:
-    .string "Please tune in to our RADIO shows.$"
+	.string "우리들의 방송\n"
+	.string "언제라도 듣고 즐겨줘!$"
 
 RadioTower1F_Text_WrongAnswer:
-    .string "Oh, dear.\n"
-    .string "Sorry, but you got it wrong.\p"
-    .string "Please try again!$"
+	.string "어머 어머 틀리셨네요.\n"
+	.string "유감이에요.\l"
+	.string "다음에 다시 도전해주세요!$"
 
 RadioTower1F_Text_DeclineQuiz:
-    .string "Oh. I see. Please see me if you\n"
-    .string "change your mind.$"
+	.string "그렇군요\n"
+	.string "마음이 내키면 또 오세요.$"
 
 RadioTower1F_Text_Lass:
-    .string "BEN is a fabulous DJ.\p"
-    .string "His sweet voice makes me melt!$"
+	.string "DJ 하면 준화지!\n"
+	.string "저 달콤한 목소리로 말하자면...\p"
+	.string "난 벌써 헤롱헤롱$"
 
 RadioTower1F_Text_Youngster:
-    .string "I love MARY, from POKéMON TALK.\p"
-    .string "I only know what she sounds like,\n"
-    .string "though.$"
+	.string "나는 포켓몬 강좌의\n"
+	.string "호두가 좋아!\p"
+	.string "...아직\n"
+	.string "목소리밖에 못 들었지만!$"
 
 RadioTower1F_Text_GruntM3Seen:
-    .string "We've finally taken over the\n"
-    .string "RADIO TOWER!\p"
-    .string "Now everyone will get to experience\n"
-    .string "the true terror of TEAM ROCKET!\p"
-    .string "We'll show you how scary we are!$"
+	.string "드디어 라디오타워를 점령했다!\p"
+	.string "이제 모두에게 로켓단의\n"
+	.string "진정한 공포를 맛보여주겠어!\p"
+	.string "우리가 얼마나 무서운지\n"
+	.string "똑똑히 보여주마!$"
 
 RadioTower1F_Text_GruntM3Beaten:
-    .string "Too strong! I'm sorry boss…$"
+	.string "너무 강해!\n"
+	.string "죄송합니다 보스...$"
 
 RadioTower1F_Text_GruntM3After:
-    .string "You're too strong.\p"
-    .string "Our plan could be ruined. I must\n"
-    .string "warn the others…$"
+	.string "너는 너무 강해.\p"
+	.string "계획이 엉망이 될지도 모르겠군.\n"
+	.string "다른 녀석들에게 알려야겠어...$"
 
 RadioTower1F_Text_Directory:
-    .string "1F RECEPTION\n"
-    .string "2F SALES\p"
-    .string "3F PERSONNEL\n"
-    .string "4F PRODUCTION\p"
-    .string "5F DIRECTOR'S OFFICE$"
+	.string "1층: 안내\n"
+	.string "2층: 영업부\l"
+	.string "3층: 총무부\l"
+	.string "4층: 제작실\l"
+	.string "5층: 국장실$"
 
 RadioTower1F_Text_GotRadio:
 	.string "{PLAYER} got the RADIO CARD\n"
@@ -368,79 +375,83 @@ GoldenrodCity_RadioTower_1F_EventScript_GivePrizeFromEarlier::
 	end
 
 GoldenrodCity_RadioTower_1F_Text_LotteryCornerDrawTicket:
-	.string "This is the POKéMON LOTTERY CORNER.\p"
-	.string "If the LOTO TICKET's number matches\n"
-	.string "the ID number of any of your POKéMON,\l"
-	.string "you will receive a fabulous gift.\p"
-	.string "Would you like to draw a POKéMON\n"
-	.string "LOTO TICKET?$"
+	.string "이곳은 포켓몬 추첨코너입니다.\p"
+	.string "추첨번호와 손님이 가진\n"
+	.string "포켓몬의 ID 넘버가 맞으면\l"
+	.string "멋진 상품을 받을 수 있습니다.\p"
+	.string "포켓몬 추첨번호를\n"
+	.string "뽑아보시겠습니까?$"
 
 GoldenrodCity_RadioTower_1F_Text_ComeBackTomorrow:
-	.string "Please come back tomorrow.$"
+	.string "내일 다시 찾아와 주세요.$"
 
 GoldenrodCity_RadioTower_1F_Text_PleaseVisitAgain:
-	.string "Please do visit again.$"
+	.string "그럼 또 방문해 주십시오.$"
 
 GoldenrodCity_RadioTower_1F_Text_PleasePickTicket:
-	.string "Please pick a LOTO TICKET.\n"
-	.string "…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+	.string "추첨번호를 뽑아주세요.\n"
+	.string "...{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}...{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}...{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
 
 GoldenrodCity_RadioTower_1F_Text_TicketNumberIsXPleaseWait:
-	.string "The LOTO TICKET number is {STR_VAR_1}.\p"
-	.string "I need to run a check on this number\n"
-	.string "to see if it matches any of your\l"
-	.string "POKéMON's ID numbers. Please wait.$"
+	.string "당첨 번호는\n"
+	.string "{STR_VAR_1}입니다!\p"
+	.string "당신의 포켓몬 ID와\n"
+	.string "번호가 맞았는지\l"
+	.string "알아봅시다! 잠시만 기다려주세요.$"
 
 GoldenrodCity_RadioTower_1F_Text_TicketMatchesPartyMon:
-	.string "Congratulations!\p"
-	.string "The ID number of your team's\n"
-	.string "{STR_VAR_1} matches your\l"
-	.string "LOTO TICKET's number!$"
+	.string "축하합니다!\p"
+	.string "당신이 데리고 있는\n"
+	.string "{STR_VAR_1}의 ID와\l"
+	.string "일치하는 숫자가 있군요!$"
 
 GoldenrodCity_RadioTower_1F_Text_TicketMatchesPCMon:
-	.string "Congratulations!\p"
-	.string "The ID number of your PC-boxed\n"
-	.string "{STR_VAR_1} matches your\l"
-	.string "LOTO TICKET's number!$"
+	.string "축하합니다!\p"
+	.string "PC에 맡겨놓은\n"
+	.string "{STR_VAR_1}의 ID와\l"
+	.string "일치하는 숫자가 있군요!$"
 
 GoldenrodCity_RadioTower_1F_Text_NoNumbersMatched:
-	.string "I'm sorry.\n"
-	.string "None of the numbers matched.$"
+	.string "안타깝지만\n"
+	.string "맞는 숫자가 없었습니다.$"
 
 GoldenrodCity_RadioTower_1F_Text_TwoDigitsMatched:
-	.string "Two digits matched, so you win the\n"
-	.string "third prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "2자리 수가 당첨되셨기에\n"
+	.string "3등 상품을 드리겠습니다!\p"
+	.string "상품은\n"
+	.string "{STR_VAR_1}입니다!$"
 
 GoldenrodCity_RadioTower_1F_Text_ThreeDigitsMatched:
-	.string "Three digits matched, so you win the\n"
-	.string "second prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "3자리 수가 당첨되셨기에\n"
+	.string "2등 상품을 드리겠습니다!\p"
+	.string "상품은\n"
+	.string "{STR_VAR_1}입니다!$"
 
 GoldenrodCity_RadioTower_1F_Text_FourDigitsMatched:
-	.string "Four digits matched, so you win the\n"
-	.string "first prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "4자리 수가 당첨되셨기에\n"
+	.string "1등 상품을 드리겠습니다!\p"
+	.string "상품은\n"
+	.string "{STR_VAR_1}입니다!$"
 
 GoldenrodCity_RadioTower_1F_Text_AllFiveDigitsMatched:
-	.string "Oh, my goodness, all five digits\n"
-	.string "matched!\p"
-	.string "You've won the jackpot prize!\n"
-	.string "You've won the {STR_VAR_1}!$"
+	.string "어머나 5자리 수 모두\n"
+	.string "당첨되셨습니다!\p"
+	.string "특등이군요! 대단해요!!\n"
+	.string "상품은 {STR_VAR_1}입니다!$"
 
 GoldenrodCity_RadioTower_1F_Text_NoRoomForThis:
-	.string "Oh?\n"
-	.string "You seem to have no room for this.\p"
-	.string "Please make room in your BAG and\n"
-	.string "let me know.$"
+	.string "...엥?\n"
+	.string "도구가 가득 찬 것 같네요.\p"
+	.string "도구를 정리하고 나서\n"
+	.string "다시 들러주세요.$"
 
 GoldenrodCity_RadioTower_1F_Text_PrizeWeveBeenHolding:
-	.string "{PLAYER}?\n"
-	.string "Yes, I've been expecting you.\p"
-	.string "This is the prize we've been holding\n"
-	.string "for you.$"
+	.string "{PLAYER}님\n"
+	.string "기다리고 있었습니다!\p"
+	.string "여기! 맡아둔 상품을\n"
+	.string "받아주세요!$"
 
 GoldenrodCity_RadioTower_1F_Text_PleaseVisitAgain2:
-	.string "Please do visit again.$"
+	.string "그럼 또 방문해 주십시오.$"
 
 

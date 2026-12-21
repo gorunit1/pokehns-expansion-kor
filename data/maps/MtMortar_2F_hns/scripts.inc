@@ -37,15 +37,16 @@ MtMortar_2F_EventScript_Nerd::
 	end
 
 MtMortar_2F_Text_SupernerdHughSeen::
-	.string "Yo! MARKUS!$"
+	.string "어-이! 학사-!$"
 
 MtMortar_2F_Text_SupernerdHughBeaten:
-	.string "Sorry, my mistake.\n"
-	.string "I misjudged you.$"
+	.string "미안해 내 실수야.\n"
+	.string "너를 잘못 봤어.$"
 
 MtMortar_2F_Text_SupernerdHughAfter:
-	.string "I'm investigating MT.MORTAR,\n"
-	.string "but my pal's gone AWOL.\p"
-	.string "Have you seen a trainer who\n"
-	.string "has a SLOWPOKE that can use\l"
-	.string "STRENGTH?$"
+	.string "절구산을 조사하러 왔다가\n"
+	.string "동료와 떨어지고 말았어…\p"
+	.string "야돈을 다루는\n"
+	.string "트레이너를 보지 못했니?\p"
+	.string "그 야돈의 괴력은\n"
+	.string "굉장한 괴력이지-$"

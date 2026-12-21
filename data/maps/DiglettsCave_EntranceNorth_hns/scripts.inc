@@ -16,11 +16,11 @@ DiglettsCave_EntranceNorth_EventScript_Brock::
     end
 
 DiglettsCave_EntranceNorth_Text_Brock:
-    .string "BROCK: Small spaces surrounded by\n"
-    .string "rocks make you feel peaceful,\l"
-    .string "don't you agree?\p"
-	.string "If you want another match, I'll be\n"
-	.string "at the FIGHTING DOJO.$"
+	.string "웅: 바위에 둘러싸인\n"
+	.string "좁은 곳에 있으면\l"
+	.string "마음이 편안해지지 않니?\p"
+	.string "다시 시합하고 싶다면\n"
+	.string "격투도장으로 와.$"
 
 
 

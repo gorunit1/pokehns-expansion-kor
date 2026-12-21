@@ -19,16 +19,16 @@ Melemele_House6_GameboyKid::
 
 
 Melemele_House6_Hiker_Text_0:
-	.string "I bought this place so that my son\n"
-	.string "and I could explore the outdoors…\p"
-	.string "All he wants to do is play on that\n"
-	.string "Game Boy Advance.$"
+	.string "아들과 함께 자연을 탐험하려고\n"
+	.string "이곳을 샀는데...\p"
+	.string "아들은 게임보이 어드밴스만\n"
+	.string "하고 싶어 하지 뭐니.$"
 
 Melemele_House6_GameboyKid_Text_0:
-	.string "I have a game on my Game Boy Advance\n"
-	.string "that lets me explore the ALOLA Region!\p"
-	.string "It's just like the real thing.\p"
-	.string "It's called ULTRA ECLIPSE,\n"
-	.string "by PHANTONOMY!\p"
-	.string "Haha, look!\n"
-	.string "I'm riding an icy NOIVERN!$"
+	.string "게임보이 어드밴스로\n"
+	.string "알로라지방을 탐험하는 게임을 해!\p"
+	.string "진짜하고 똑같다니까.\p"
+	.string "팬토노미가 만든\n"
+	.string "울트라 이클립스라는 게임이야!\p"
+	.string "하하 이것 봐!\n"
+	.string "얼음 같은 음번을 타고 있어!$"

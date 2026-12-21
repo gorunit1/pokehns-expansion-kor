@@ -296,28 +296,30 @@ GoldenrodCity_TrainStation_Movement_SlideRight:
 	step_end
 
 GoldenrodMagnetTrainStation_Text_OfficerTrainHasntComeIn:
-    .string "The train hasn't come in…\p"
-    .string "I know! I'll carry the passengers\n"
-    .string "on my back!\p"
-    .string "That won't work.$"
+	.string "기차가 오질 않아!\p"
+	.string "이렇게 되면 대신 내가\n"
+	.string "손님을 업고...\p"
+	.string "그건 무리인가$"
 
 GoldenrodMagnetTrainStation_Text_OfficerRightThisWay:
-    .string "May I see your rail PASS, please?\p"
-    .string "OK. Right this way, please.$"
+	.string "리니어패스를\n"
+	.string "보여주시겠습니까?\p"
+	.string "확인됐습니다.\n"
+	.string "이쪽으로 오십시오.$"
 
 GoldenrodMagnetTrainStation_Text_OfficerNoRailPass:
-    .string "Sorry. You don't have a rail PASS.$"
+	.string "죄송하지만\n"
+	.string "리니어패스가 없으시군요.$"
 
 GoldenrodMagnetTrainStation_Text_GentlemanPresident:
-    .string "I'm the PRESIDENT.\p"
-    .string "My dream was to build a train that\n"
-    .string "is faster than any POKéMON.\p"
-    .string "It really brings JOHTO much closer\n"
-    .string "to KANTO.$"
+	.string "내가 사장이지!\p"
+	.string "포켓몬보다 빠른 철도!\n"
+	.string "그게 꿈이었어!\p"
+	.string "이걸로 성도와 관동이\n"
+	.string "더욱 가까워졌단다!$"
 
 GoldenrodCity_TrainStation_Text_Boy:
-	.string "You brought the MAGNET TRAIN PASS,\n"
-	.string "right?$"
+	.string "리니어패스 가져왔지?$"
 
 GoldenrodCity_TrainStation_Text_Psychic:
-	.string "I thought you had it!$"
+	.string "가지고 있을 줄 알았어!$"

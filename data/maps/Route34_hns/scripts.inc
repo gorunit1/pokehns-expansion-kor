@@ -124,148 +124,155 @@ Route34_EventScript_Item_Embargo::
 
 
 Route34_Text_YoungsterSamuel_Seen:
-	.string "Hey! I'm looking for MANKEY!$"
+	.string "야!\n"
+	.string "나 망키를 찾고 있어!$"
 
 Route34_Text_YoungsterSamuel_Beaten:
-	.string "Beaten by a passing stranger!$"
+	.string "지나가던 사람한테\n"
+	.string "져 버렸어!$"
 
 Route34_Text_YoungsterSamuel_After:
-	.string "I'm going to train even harder.\p"
-	.string "After all, I'm trying to become\n"
-	.string "a GYM LEADER.$"
+	.string "더 열심히 단련할 거야.\p"
+	.string "왜냐면 내 목표는\n"
+	.string "체육관 관장이니까!$"
 
 Route34_Text_YoungsterIan_Seen:
-	.string "I'm the best in my class at\n"
-	.string "POKéMON.$"
+	.string "나 우리 반에서 제일\n"
+	.string "포켓몬에 대해서 강하다고!$"
 
 Route34_Text_YoungsterIan_Beaten:
-	.string "No! There are better trainers…$"
+	.string "에고고...\n"
+	.string "뛰는 놈 위에 나는 놈이 있는 건가...$"
 
 Route34_Text_YoungsterIan_After:
-	.string "I'm trying hard so I can be the\n"
-	.string "star in my class.$"
+	.string "반에서 자랑하기 위해\n"
+	.string "여러 가지로 노력하고 있어.$"
 
 Route34_Text_CamperTodd_Seen:
-	.string "I'm confident in my ability to\n"
-	.string "raise POKéMON.\p"
-	.string "Want to see?$"
+	.string "포켓몬 키우기엔 자신 있어\n"
+	.string "잠시 승부하자!$"
 
 Route34_Text_CamperTodd_Beaten:
-	.string "Did I screw up my training?$"
+	.string "단련을 잘못했나?$"
 
 Route34_Text_CamperTodd_After:
-	.string "Maybe I should take one to DAY-CARE,\n"
-	.string "or maybe use some items…$"
+	.string "키우미집에 맡겨볼까?\n"
+	.string "아니면 도구를 써 볼까...$"
 
 Route34_Text_ToddRegister:
-	.string "Maybe I should take one to DAY-CARE,\n"
-	.string "or maybe use some items…$"
+	.string "키우미집에 맡겨볼까?\n"
+	.string "아니면 도구를 써 볼까...$"
 
 Route34_Text_ToddRematchIntro:
-	.string "I'm confident in my ability to\n"
-	.string "raise POKéMON.\p"
-	.string "Want to see?$"
+	.string "포켓몬 키우기엔 자신 있어\n"
+	.string "잠시 승부하자!$"
 
 Route34_Text_ToddRematchDefeat:
-	.string "Did I screw up my training?$"
+	.string "단련을 잘못했나?$"
 
 Route34_Text_ToddPostRematch:
-	.string "Maybe I should take one to DAY-CARE,\n"
-	.string "or maybe use some items…$"
+	.string "키우미집에 맡겨볼까?\n"
+	.string "아니면 도구를 써 볼까...$"
 
 Route34_Text_GinaRegister:
-	.string "You're too strong to be a\n"
-	.string "practice partner.$"
+	.string "너는 너무 강해서\n"
+	.string "연습에 도움이 되지 않아!$"
 
 Route34_Text_PicnickerGina_Seen:
-	.string "Are you a TRAINER?\p"
-	.string "Let's have a practice battle.$"
+	.string "너 포켓몬 트레이너니?\n"
+	.string "그럼 연습 상대가 되어줘!$"
 
 Route34_Text_PicnickerGina_Beaten:
-	.string "Oh, no! I just can't win…$"
+	.string "안돼!\n"
+	.string "절대로 이길 수가 없어!$"
 
 Route34_Text_PicnickerGina_After:
-	.string "You're too strong to be a\n"
-	.string "practice partner.$"
+	.string "너는 너무 강해서\n"
+	.string "연습에 도움이 되지 않아!$"
 
 Route34_Text_OfficerKeith_Seen:
-	.string "Who goes there?\n"
-	.string "What are you up to?$"
+	.string "거기 누구냐?\n"
+	.string "무슨 일을 하고 있지?$"
 
 Route34_Text_OfficerKeith_Win:
-	.string "You're a tough little kid.$"
+	.string "어린 녀석이 꽤 강하군.$"
 
 Route34_Text_OfficerKeith_After:
-	.string "Yep, nothing wrong today.\p"
-	.string "Be good and stay out of trouble.$"
+	.string "음 오늘도 이상 없음!\p"
+	.string "착하게 지내고\n"
+	.string "말썽 피우지 말거라.$"
 
 Route34_Text_OfficerKeith_Daytime:
 	.string "I'm on patrol for suspicious\n"
 	.string "individuals.$"
 
 Route34_Text_PokefanBrandon_Seen:
-	.string "I just got my POKéMON back from\n"
-	.string "DAY-CARE.\p"
-	.string "Let's see how much stronger it got!$"
+	.string "키우미집에서\n"
+	.string "돌려받은 지 얼마 안 된 포켓몬\l"
+	.string "얼마나 강해졌는지 보겠어!$"
 
 Route34_Text_PokefanBrandon_Beaten:
-	.string "Why does it end this way?$"
+	.string "왜 이렇게 되는 거야!?$"
 
 Route34_Text_PokefanBrandon_After:
-	.string "My POKéMON came back with new moves.\p"
-	.string "That confounded me to no end!$"
+	.string "포켓몬 언제부턴가\n"
+	.string "모르는 기술을 배워버려서\l"
+	.string "내가 갈피를 못 잡았다.$"
 
 Route34_Text_Sign_IlexForest:
 	.string "ILEX FOREST\n"
 	.string "THROUGH THE GATE$"
 
 Route34_Text_Sign_Route34:
-	.string "ROUTE 34\n"
-	.string "GOLDENROD CITY - AZALEA TOWN\p"
-	.string "ILEX FOREST SOMEWHERE BETWEEN$"
+	.string "여기는 34번도로\n"
+	.string "금빛시티 - 고동마을\p"
+	.string "너도밤나무숲은 그 사이$"
 
 Route34_Text_TrainerTips:
-	.string "TRAINER TIPS\p"
-	.string "BERRY trees grow new BERRIES\n"
-	.string "several times a day.\p"
-	.string "Note which trees bear which\n"
-	.string "BERRIES.$"
+	.string "정보 나눔 게시판!\p"
+	.string "나무열매나무에는 시간이 지나면\n"
+	.string "새 나무열매가 열립니다\p"
+	.string "어떤 나무에서 어떤 나무열매가\n"
+	.string "열리는지 기억해 둡시다$"
 
 Route34_Text_CooltrainerIrene_Seen:
-	.string "IRENE: Who are you?!$"
+	.string "마리사: 잠깐잠깐!\n"
+	.string "너 누구야!$"
 
 Route34_Text_CooltrainerIrene_Beaten:
-	.string "IRENE: Ohhh! You're too strong!$"
+	.string "마리사: 이야-아 강하구나!$"
 
 Route34_Text_CooltrainerIrene_After1:
 	.string "IRENE: My sister KATE will get you\n"
 	.string "for this!$"
 
 Route34_Text_CooltrainerIrene_After2:
-	.string "IRENE: Isn't this beach great?\p"
-	.string "It's our secret little getaway!$"
+	.string "마리사: 이 해변 멋지지?\p"
+	.string "우리만의 비밀장소야!$"
 
 Route34_Text_CooltrainerJenn_Seen:
-	.string "JENN: What the...?\n"
-	.string "What are you doing?$"
+	.string "마리카: 잠깐잠깐!\n"
+	.string "뭘 하려고 온 거야!$"
 
 Route34_Text_CooltrainerJenn_Beaten:
-	.string "JENN: So sorry, IRENE! Dear Sis!$"
+	.string "마리카: 미안해\n"
+	.string "마리사! 언니!$"
 
 Route34_Text_CooltrainerJenn_After1:
 	.string "JENN: Don't get cocky! My sister\n"
 	.string "KATE is tough!$"
 
 Route34_Text_CooltrainerJenn_After2:
-	.string "JENN: Sunlight makes your body\n"
-	.string "stronger.$"
+	.string "마리카: 햇볕을 쬐면\n"
+	.string "몸이 튼튼해져.$"
 
 Route34_Text_CooltrainerKate_Seen:
-	.string "KATE: I must pay you back for\n"
-	.string "taking care of my sisters!$"
+	.string "마리아: 여동생들을\n"
+	.string "꽤나 귀여워해 줬구나!$"
 
 Route34_Text_CooltrainerKate_Beaten:
-	.string "KATE: No! I can't believe I lost.$"
+	.string "마리아: 내가\n"
+	.string "지다니!$"
 
 Route34_Text_CooltrainerKate_GiveSoftSand:
 	.string "KATE: You are so strong.\n"
@@ -273,11 +280,12 @@ Route34_Text_CooltrainerKate_GiveSoftSand:
 	.string "Here, take this!$"
 
 Route34_Text_CooltrainerKate_After:
-	.string "KATE: I'm sorry we jumped you.\p"
-	.string "We never expected anyone to find\n"
-	.string "us here. You sure startled us.$"
+	.string "마리아: 미안해.\n"
+	.string "갑자기 싸움을 걸어서\p"
+	.string "아무도 안 올 거라고 생각해서\n"
+	.string "조금 놀랐거든.$"
 
 
 Route34_Text_Sign_DayCare:
-	.string "DAY-CARE\p"
-	.string "LET US RAISE YOUR POKéMON FOR YOU!$"
+	.string "여기는 키우미집\n"
+	.string "당신의 포켓몬을 키워줍니다$"

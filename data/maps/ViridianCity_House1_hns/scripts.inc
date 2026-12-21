@@ -31,18 +31,19 @@ ViridianCity_House1_EventScript_Rattey::
 	end
 
 ViridianCity_House1_Text_PokefanM:
-	.string "Do you put a lot of thought into\n"
-	.string "naming your POKéMON?\p"
-	.string "Giving them good nicknames adds to\n"
-	.string "the fun of trading with others.$"
+	.string "포켓몬의 닉네임\n"
+	.string "제대로 생각해서 지었니?\p"
+	.string "좋은 닉네임을 지어두면\n"
+	.string "다른 사람과 교환할 때\l"
+	.string "즐거움이 플러스되지!$"
 
 ViridianCity_House1_Text_Lass:
-	.string "They're SPEARY--a SPEAROW--and\n"
-	.string "RATTEY--a RATTATA.$"
+	.string "깨비참인 깨비꼬와\n"
+	.string "꼬렛인 꼬지다!$"
 
 ViridianCity_House1_Text_Speary:
-	.string "SPEARY: Ch-chun!$"
+	.string "깨비꼬: 참 참참!$"
 
 ViridianCity_House1_Text_Rattey:
-	.string "RATTEY: Kikiii!$"
+	.string "꼬지: 꼬-렛!$"
 

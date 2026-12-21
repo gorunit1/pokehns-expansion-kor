@@ -10,14 +10,14 @@ LavenderTown_Mart_EventScript_Rocker::
 	end
 
 LavenderMart_Text_PokefanM:
-	.string "REPEL is a necessity if you are\n"
-	.string "going to explore a cave.\p"
-	.string "Even though I like exploring,\n"
-	.string "I still haven't made it to all\l"
-	.string "the caves.$"
+	.string "동굴을 탐험할 때는\n"
+	.string "벌레회피스프레이가 매우 활약!\p"
+	.string "탐험을 아주 좋아하는 나라도\n"
+	.string "동굴의 모든 장소에는\l"
+	.string "아직 가본 적이 없어$"
 
 LavenderMart_Text_Rocker:
-	.string "I heard about a craftsman who\n"
-	.string "makes custom BALLS in the JOHTO\l"
-	.string "town of AZALEA.\p"
-	.string "I wish I had some.$"
+	.string "성도의 고동이라는 곳에\n"
+	.string "특제 볼을 만드는\l"
+	.string "전문가가 있는 듯해!\p"
+	.string "나한테도 만들어줬으면 좋겠다!$"

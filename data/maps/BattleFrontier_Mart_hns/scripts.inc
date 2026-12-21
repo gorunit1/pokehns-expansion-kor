@@ -45,21 +45,20 @@ BattleFrontier_Mart_EventScript_Boy_hns::
 	end
 
 BattleFrontier_Mart_Text_ChaperonGrandson_hns:
-	.string "We came here to chaperon our\n"
-	.string "grandson.\p"
-	.string "But since we're here, we thought\n"
-	.string "we should get some souvenirs.$"
+	.string "우리는 손자를 도와주러\n"
+	.string "여기에 왔는데\p"
+	.string "모처럼이니까 기념품으로\n"
+	.string "뭘 사러 왔단다.$"
 
 BattleFrontier_Mart_Text_ProteinMakeNiceGift_hns:
-	.string "Dear, what do you think of this?\n"
-	.string "Wouldn't this make a nice gift?\p"
-	.string "It's…PRO…TE…IN?\n"
-	.string "It sounds delicious, doesn't it?$"
+	.string "저기 할아범\n"
+	.string "이거라면 좋을 거 같지 않수?\p"
+	.string "타... 우... 타우...린이라는 게\n"
+	.string "왠지 맛있어 보이는구먼.$"
 
 BattleFrontier_Mart_Text_FacilitiesDontAllowItems_hns:
-	.string "A lot of the BATTLE FRONTIER's\n"
-	.string "facilities don't allow the use of items\l"
-	.string "during battles.\p"
-	.string "That rule makes things tougher than\n"
-	.string "they already are!$"
+	.string "배틀프런티어의 시설에서는\n"
+	.string "전투 중에 도구를 쓸 수 없다는\l"
+	.string "규칙이 있는 곳이 많지.\l"
+	.string "힘들어 정말-$"
 

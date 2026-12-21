@@ -50,17 +50,16 @@ Cherrygrove_Pokemart_Pokemart:
 	end
 
 Cherrygrove_Pokemart_Text_CooltrainerM:
-	.string "They're fresh out of POKé BALLS!\p"
-	.string "When will they get more of them?$"
+	.string "몬스터볼이 품절이래!\n"
+	.string "다음에 언제쯤 살 수 있을까.$"
 
 Cherrygrove_Pokemart_Text_CooltrainerM_PokeBallsInStock:
-	.string "POKé BALLS are in stock!\n"
-	.string "Now I can catch POKéMON!$"
+	.string "몬스터볼을 살 수 있어!\n"
+	.string "이걸로 포켓몬을 마구 잡을 수 있어.$"
 
 Cherrygrove_Pokemart_Text_Youngster:
-	.string "When I was walking in the grass, a\n"
-	.string "bug POKéMON poisoned my POKéMON!\p"
-	.string "I just kept going, but then my\n"
-	.string "POKéMON fainted.\p"
-	.string "You should keep an ANTIDOTE\n"
-	.string "with you.$"
+	.string "풀숲을 걷다가\n"
+	.string "벌레포켓몬에게 독을 쏘였어!\p"
+	.string "그런데도 계속 걸었더니\n"
+	.string "결국 내 포켓몬이 기절했어.\p"
+	.string "해독제를 잊지 마.$"

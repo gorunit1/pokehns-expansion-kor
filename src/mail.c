@@ -86,7 +86,7 @@ static void CB2_WaitForPaletteExitOnKeyPress(void);
 static void CB2_ExitOnKeyPress(void);
 static void CB2_ExitMailReadFreeVars(void);
 
-static const u8 sText_FromSpace[] = _("From ");
+static const u8 sText_FromSpace[] = _("");
 
 static const struct BgTemplate sBgTemplates[] = {
     {
@@ -638,6 +638,29 @@ static void CB2_InitMailRead(void)
     } while (MenuHelpers_IsLinkActive() != TRUE);
 }
 
+// Older HnS loan Spearow mail stored an unpadded four-byte English sender.
+// Match that legacy record only; do not change other international-name handling.
+static bool32 IsLegacyHnsKenyaMail(const struct Mail *mail)
+{
+    return IS_HNS
+        && mail->species == SPECIES_SPEAROW
+        && mail->trainerId[0] == (61225 & 0xFF)
+        && mail->trainerId[1] == (61225 >> 8)
+        && mail->trainerId[2] == 0
+        && mail->trainerId[3] == 0
+        && StringCompare(mail->playerName, COMPOUND_STRING("RUDY")) == 0;
+}
+
+// A matching local Trainer ID and raw saved name identify the native HnS font.
+// Foreign sender names without language metadata must keep the legacy path.
+static bool32 IsLocalHnsMailSender(const struct Mail *mail)
+{
+    return IS_HNS
+        && mail->playerName[0] != EXT_CTRL_CODE_BEGIN
+        && memcmp(mail->trainerId, gSaveBlock2Ptr->playerTrainerId, TRAINER_ID_LENGTH) == 0
+        && StringCompare(mail->playerName, gSaveBlock2Ptr->playerName) == 0;
+}
+
 static void BufferMailText(void)
 {
     u16 i;
@@ -662,6 +685,8 @@ static void BufferMailText(void)
     }
     else
     {
+        if (IsLegacyHnsKenyaMail(sMailRead->mail) || IsLocalHnsMailSender(sMailRead->mail))
+            PadNameString(sMailRead->playerName, CHAR_SPACE);
         ConvertInternationalPlayerName(sMailRead->playerName);
         sMailRead->signatureWidth = sMailRead->layout->signatureWidth;
     }

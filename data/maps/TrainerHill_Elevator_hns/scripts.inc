@@ -77,5 +77,5 @@ TrainerHill_Elevator_hns_Movement_AttendantFaceDown:
 	step_end
 
 TrainerHill_Elevator_hns_Text_ReturnToReception:
-	.string "Would you like to return to\n"
-	.string "the reception counter?$"
+	.string "접수처로\n"
+	.string "돌아가시겠습니까?$"

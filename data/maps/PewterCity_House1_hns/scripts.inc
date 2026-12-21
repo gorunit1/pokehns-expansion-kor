@@ -16,7 +16,7 @@ PewterCity_House1_EventScript_Nidorian::
 	end
 
 PewterCity_House1_Text_SuperNerd:
-	.string "NIDORAN, shake!$"
+	.string "니드런♂, 손!$"
 
 PewterCity_House1_Text_Nidoran:
-	.string "NIDORAN: Gau gau!$"
+	.string "니드런♂: 캬오 캬오오!$"

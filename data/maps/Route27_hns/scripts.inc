@@ -17,7 +17,7 @@ Route27_EventScript_BaobaCall::
 	end
 
 Route27_Text_BaobaName:
-	.string "BAOBA$"
+	.string "바오바$"
 
 Route27_EventScript_FirstSteps::
     lock
@@ -170,144 +170,148 @@ Route27_EventScript_TohjoFallsSign::
     end
 
 Route27_Text_FisherHey:
-    .string "Hey!$"
+	.string "어이!$"
 
 Route27_Text_FisherMessage:
-    .string "Do you know what you just did?\p"
-    .string "You've taken your first step into\n"
-    .string "KANTO.\p"
-    .string "Check your POKéGEAR MAP and see.$"
+	.string "너는 지금!\p"
+	.string "관동지방으로\n"
+	.string "첫발을 내딛었다!\p"
+	.string "의심스러우면 타운맵으로\n"
+	.string "확인해 보거라!$"
 
 Route27_Text_CooltrainermBlakeSeen:
-    .string "You look pretty strong.\n"
-    .string "Let me battle you!$"
+	.string "꽤 강해 보이는데\n"
+	.string "어디 한번 겨루어볼까!$"
 
 Route27_Text_CooltrainermBlakeBeaten:
-    .string "Yow!$"
+	.string "아야!$"
 
 Route27_Text_CooltrainermBlakeAfter:
-    .string "If you prevail on this harsh trek,\n"
-    .string "the truth will be revealed!\p"
-    .string "Heh, sorry, I just wanted to say\n"
-    .string "something cool.$"
+	.string "이 긴 여정을 넘었을 때\n"
+	.string "분명히 무언가를 깨달을 수 있을 터\p"
+	.string "미안 아무 생각 없이\n"
+	.string "멋진 말을 해봤을 뿐이야.$"
 
 Route27_Text_CooltrainermBrianSeen:
-    .string "Hm? You're good, aren't you?$"
+	.string "끄응 너 꽤 하는구나!$"
 
 Route27_Text_CooltrainermBrianBeaten:
-    .string "Just as I thought!$"
+	.string "생각한 대로다!$"
 
 Route27_Text_CooltrainermBrianAfter:
-    .string "A good trainer can recognize other\n"
-    .string "good trainers.$"
+	.string "강한 트레이너는\n"
+	.string "강한 트레이너를 알아보는 거다!$"
 
 Route27_Text_CooltrainerfReenaSeen:
-    .string "You shouldn't underestimate the\n"
-    .string "wild POKéMON in these parts.$"
+	.string "이 부근의 야생 포켓몬을\n"
+	.string "얕봐서는 안 돼.$"
 
 Route27_Text_CooltrainerfReenaBeaten:
-    .string "Oh! You're much too strong!$"
+	.string "아아 강해!$"
 
 Route27_Text_CooltrainerfReenaAfter:
-    .string "You're just a kid, but you're not\n"
-    .string "to be underestimated either.$"
+	.string "너도 어린애라고\n"
+	.string "얕봐서는 안 되겠구나.$"
 
 Route27_Text_ReenaRegister:
-    .string "You're just a kid, but you're not\n"
-    .string "to be underestimated either.$"
+	.string "너도 어린애라고\n"
+	.string "얕봐서는 안 되겠구나.$"
 
 Route27_Text_ReenaRematchIntro:
-    .string "You shouldn't underestimate the\n"
-    .string "wild POKéMON in these parts.$"
+	.string "이 부근의 야생 포켓몬을\n"
+	.string "얕봐서는 안 돼.$"
 
 Route27_Text_ReenaRematchDefeat:
-    .string "Oh! You're much too strong!$"
+	.string "아아 강해!$"
 
 Route27_Text_ReenaPostRematch:
-    .string "You're just a kid, but you're not\n"
-    .string "to be underestimated either.$"
+	.string "너도 어린애라고\n"
+	.string "얕봐서는 안 되겠구나.$"
 
 Route27_Text_CooltrainerfMeganSeen:
-    .string "It's rare to see anyone come here.\p"
-    .string "Are you training on your own?$"
+	.string "어머 별일이네.\n"
+	.string "사람이 지나가다니\l"
+	.string "무사수행 중이니?$"
 
 Route27_Text_CooltrainerfMeganBeaten:
-    .string "Oh! You're really strong!$"
+	.string "에- 강하구나.$"
 
 Route27_Text_CooltrainerfMeganAfter:
-    .string "I'm checking out pre- and post-\n"
-    .string "evolution POKéMON.\p"
-    .string "Evolution really does make\n"
-    .string "POKéMON stronger.\p"
-    .string "But evolved forms also learn\n"
-    .string "moves later on.$"
+	.string "진화시켰다가 시키지 않았다가 하면서\n"
+	.string "포켓몬의 특징을\l"
+	.string "밝히려고 하고 있어\p"
+	.string "진화시키면 강해지지만\n"
+	.string "기술을 배우는게 늦어지네.$"
 
 Route27_Text_PsychicGilbertSeen:
-    .string "Don't say a thing!\p"
-    .string "Let me guess what you're thinking.\p"
-    .string "Mmmmmmm…\p"
-    .string "I got it! You're on the POKéMON\n"
-    .string "LEAGUE challenge!$"
+	.string "너의 생각을 맞혀보지.\p"
+	.string "...음음음\p"
+	.string "알았다!\n"
+	.string "포켓몬리그 도전이군!$"
 
 Route27_Text_PsychicGilbertBeaten:
-    .string "You're too much!$"
+	.string "...강하다!$"
 
 Route27_Text_PsychicGilbertAfter:
-    .string "With your skills, you'll do well at\n"
-    .string "the LEAGUE.\p"
-    .string "That's what my premonition says.$"
+	.string "너의 강함이면\n"
+	.string "포켓몬리그에서도 통할 거다\l"
+	.string "그런 예감이 든다.$"
 
 Route27_Text_BirdKeeperJoseSeen:
-    .string "Tweet! Tweet! Tetweet!$"
+	.string "휘-익 휘이익 휘이이!$"
 
 Route27_Text_BirdKeeperJoseBeaten:
-    .string "Tweet!$"
+	.string "휘-익!$"
 
 Route27_Text_BirdKeeperJoseAfter:
-    .string "BIRD KEEPERS like me mimic bird\n"
-    .string "whistles to command POKéMON.$"
+	.string "우리 새 조련사는\n"
+	.string "휘파람으로 포켓몬의 울음소리를\l"
+	.string "흉내 내서 명령한다.$"
 
 Route27_Text_JoseRegister:
-    .string "BIRD KEEPERS like me mimic bird\n"
-    .string "whistles to command POKéMON.$"
+	.string "우리 새 조련사는\n"
+	.string "휘파람으로 포켓몬의 울음소리를\l"
+	.string "흉내 내서 명령한다.$"
 
 Route27_Text_JoseRematchIntro:
-    .string "Tweet! Tweet! Tetweet!$"
+	.string "휘-익 휘이익 휘이이!$"
 
 Route27_Text_JoseRematchDefeat:
-    .string "Tweet!$"
+	.string "휘-익!$"
 
 Route27_Text_JosePostRematch:
-    .string "BIRD KEEPERS like me mimic bird\n"
-    .string "whistles to command POKéMON.$"
+	.string "우리 새 조련사는\n"
+	.string "휘파람으로 포켓몬의 울음소리를\l"
+	.string "흉내 내서 명령한다.$"
 
 Route27_Text_JoseHasItem:
-    .string "Hey! I found something\n"
-    .string "shiny while bird-watching!\p"
-    .string "Here, you can have it!$"
+	.string "새포켓몬을 관찰하다가\n"
+	.string "반짝이는 걸 주웠어!\p"
+	.string "자 이거 줄게!$"
 
 Route27_Text_JoseGaveItem:
-    .string "I find all sorts of things\n"
-    .string "out here on ROUTE 27.\p"
-    .string "I'll let you know if I find\n"
-    .string "anything else!$"
+	.string "여기 27번도로에서는\n"
+	.string "온갖 것을 발견하곤 해.\p"
+	.string "다른 걸 발견하면\n"
+	.string "다시 연락할게!$"
 
 Route27_Text_JoseNoRoom:
-    .string "Hmm, your BAG is full.\p"
-    .string "Come back when you have room.$"
+	.string "음 가방이 가득하구나.\p"
+	.string "짐을 정리하고 다시 와!$"
 
 TohjoFalls_Text_Sign:
-    .string "TOHJO FALLS\p"
-    .string "THE LINK BETWEEN KANTO AND JOHTO$"
+	.string "여기는 동성폭포\n"
+	.string "관동과 성도의 갈림길$"
 
 Route27_Text_FisherScottSeen:
-    .string "I'm feeling great today!\p"
-    .string "I feel like I could boot even the\n"
-    .string "LEAGUE CHAMP!$"
+	.string "오늘은 컨디션 최상이야!\n"
+	.string "지금이라면 포켓몬리그의\l"
+	.string "챔피언도 이길 수 있을 것 같다!$"
 
 Route27_Text_FisherScottBeaten:
-    .string "No! Not in this battle!$"
+	.string "얼라리\n"
+	.string "승부는 안되네.$"
 
 Route27_Text_FisherScottAfter:
-    .string "Just like in fishing, it's all over\n"
-    .string "in POKéMON if you give up.$"
+	.string "낚시도 포켓몬도\n"
+	.string "포기하면 그걸로 끝이구나.$"

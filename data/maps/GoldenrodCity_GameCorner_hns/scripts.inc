@@ -490,32 +490,32 @@ GoldenrodCity_GameCorner_PrizeRoom_EventScript_CancelTMSelect::
 	end
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_TM44:
-	.string "REST{CLEAR_TO 0x58}2,000 C.$"
+	.string "잠자기{CLEAR_TO 0x58}2000개$"
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_TM90:
-	.string "SUBSTITUTE{CLEAR_TO 0x58}2,000 C.$"
+	.string "대타출동{CLEAR_TO 0x58}2000개$"
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_TM75:
-	.string "SWORDS DANCE{CLEAR_TO 0x58}3,000 C.$"
+	.string "칼춤{CLEAR_TO 0x58}3000개$"
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_TM13:
-	.string "ICE BEAM{CLEAR_TO 0x58}4,000 C.$"
+	.string "냉동빔{CLEAR_TO 0x58}4000개$"
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_TM24:
-	.string "THUNDERBOLT{CLEAR_TO 0x58}4,000 C.$"
+	.string "10만볼트{CLEAR_TO 0x58}4000개$"
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_TM35:
-	.string "FLAMETHROWER{CLEAR_TO 0x58}4,000 C.$"
+	.string "화염방사{CLEAR_TO 0x58}4000개$"
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_Cancel:
-	.string "EXIT$"
+	.string "그만둔다$"
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_SoYourChoiceIsTM:
-	.string "So your choice is\n"
-	.string "the {STR_VAR_1} {STR_VAR_2}?$"
+	.string "{STR_VAR_1} {STR_VAR_2}{K_EU}로\n"
+	.string "괜찮으신 거죠?$"
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_YouAlreadyHaveThis:
-	.string "You already have that item.$"
+	.string "이미 가지고 있네요!$"
 
 GoldenrodCity_GameCorner_EventScript_PokefanM::
 	lock
@@ -582,54 +582,59 @@ GoldenrodCity_GameCorner_EventScript_Pharmacist::
 	end
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_YouWantPrize:
-	.string "{STR_VAR_1} is what you want?$"
+	.string "{STR_VAR_1}{K_EULREUL}\n"
+	.string "선택하시겠습니까?$"
 
 GoldenrodCity_GameCorner_Text_PlayerObtainedTheMon:
-	.string "{PLAYER} got {STR_VAR_1}!$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "{STR_VAR_1}{K_EULREUL} 받았다!$"
 
 GoldenrodGamecorner_Text_GiveNicknameToThisMon:
-	.string "Nickname {STR_VAR_1}?$"
+	.string "{STR_VAR_1}에게\n"
+	.string "닉네임을 붙이겠습니까?$"
 
 GoldenrodCity_GameCorner_Text_PrizeVendorIntro:
-    .string "Welcome!\p"
-    .string "We exchange your game coins for\n"
-    .string "fabulous prizes!$"
+	.string "어서 오세요!\p"
+	.string "게임으로 쌓은 동전은\n"
+	.string "여기서 마음에 드는\l"
+	.string "경품과 교환합니다!$"
 
 GoldenrodCity_GameCorner_Text_PrizeVendorWhichPrize:
-    .string "Which prize would you like?$"
+	.string "어떤 경품을\n"
+	.string "받으시겠습니까?$"
 
 GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo:
-    .string "Here you go!$"
+	.string "네 여기 있습니다!$"
 
 GoldenrodCity_GameCorner_Text_PrizeVendorNeedMoreCoins:
-    .string "Sorry! You need more coins.$"
+	.string "어라? 동전이 부족하네요.$"
 
 GoldenrodCity_GameCorner_Text_PrizeVendorNoMoreRoom:
     .string "Sorry. You can't carry any more.$"
 
 GoldenrodCity_GameCorner_Text_PrizeVendorQuit:
-    .string "OK. Please save your coins and come\n"
-    .string "again!$"
+	.string "어머 그렇군요\n"
+	.string "동전 모아서 와주세요!$"
 
 GoldenrodCity_GameCorner_Text_PrizeVendorNoCoinCase:
-    .string "Oh? You don't have a COIN CASE.$"
+	.string "어라? 동전케이스가 없군요.$"
 
 GoldenrodCity_GameCorner_Text_Pharmacist:
-    .string "I always play this slot machine.\n"
-    .string "It pays out more than others,\l"
-    .string "I think.$"
+	.string "나는 늘 이 슬롯머신으로 해.\n"
+	.string "다른 기계보다 동전이\l"
+	.string "잘 나오는 것 같거든.$"
 
 GoldenrodCity_GameCorner_Text_Woman:
     .string "I can't stop winning!$"
 
 GoldenrodCity_GameCorner_Text_PokefanM1:
-    .string "I just love this new slot machine.\p"
-    .string "It's more of a challenge than the\n"
-    .string "ones in CELADON.$"
+	.string "이 새 슬롯머신이 정말 좋아.\p"
+	.string "무지개시티의 기계보다\n"
+	.string "도전하는 맛이 있거든.$"
 
 GoldenrodCity_GameCorner_Text_CooltrainerM:
-    .string "Life is a gamble. I'm going to pull\n"
-    .string "till I drop!$"
+	.string "인생은 도박이지.\n"
+	.string "쓰러질 때까지 당겨보겠어!$"
 
 GoldenrodCity_GameCorner_Text_PokefanF:
     .string "Roulette…\p"
@@ -641,18 +646,20 @@ GoldenrodCity_GameCorner_Text_CooltrainerF:
     .string "I won't quit until I win!$"
 
 GoldenrodCity_GameCorner_Text_Gentleman:
-    .string "I taught ICE BEAM to my POKéMON.\p"
-    .string "It was hard to get enough coins for\n"
-    .string "it, but it was worth it.$"
+	.string "내 포켓몬에게\n"
+	.string "냉동빔을 가르쳤어.\p"
+	.string "동전을 모으느라 고생했지만\n"
+	.string "그만한 가치가 있었지!$"
 
 GoldenrodCity_GameCorner_Text_PokefanM2:
-    .string "I couldn't win at the slots, and I\n"
-    .string "blew it on roulette.\p"
-    .string "I got so furious, I tossed out my\n"
-    .string "COIN CASE in the UNDERGROUND.$"
+	.string "슬롯머신에서는 못 이기고\n"
+	.string "룰렛에서도 다 날렸어.\p"
+	.string "너무 화가 나서 동전케이스를\n"
+	.string "지하통로에 던져버렸지.$"
 
 GoldenrodCity_GameCorner_Text_MoveTutorInside:
-    .string "Wahahah! The coins keep rolling in!$"
+	.string "와하하하!\n"
+	.string "동전이 계속 굴러들어 오는군!$"
 
 GoldenrodCity_GameCorner_Text_LeftTheirDrink:
     .string "Someone left their drink.\p"
@@ -798,100 +805,124 @@ GoldenrodCity_GameCorner_EventScript_VFAttendant2::
 
 @ Voltorb Flip Menu Option Strings
 GoldenrodCity_GameCorner_Text_VF_OptPlay:
-	.string "PLAY$"
+	.string "즐긴다$"
 
 GoldenrodCity_GameCorner_Text_VF_OptGameInfo:
-	.string "GAME INFO$"
+	.string "설명을 듣는다$"
 
 GoldenrodCity_GameCorner_Text_VF_OptQuit:
-	.string "QUIT$"
+	.string "그만둔다$"
 
 GoldenrodCity_GameCorner_Text_VF_OptHowToPlay:
-	.string "HOW TO PLAY$"
+	.string "즐기는 방법$"
 
 GoldenrodCity_GameCorner_Text_VF_OptHint:
-	.string "HINT$"
+	.string "힌트!$"
 
 GoldenrodCity_GameCorner_Text_VF_OptAboutNotes:
-	.string "ABOUT NOTES$"
+	.string "메모 사용법$"
 
 GoldenrodCity_GameCorner_Text_VF_OptReturn:
-	.string "RETURN$"
+	.string "되돌아간다$"
 
 @ Voltorb Flip Dialogue Strings
 GoldenrodCity_GameCorner_Text_VF_Welcome:
-	.string "Welcome to VOLTORB FLIP!\p$"
+	.string "찌리리공 뒤집기에\n"
+	.string "잘 오셨습니다!\p"
+	.string "$"
 
 GoldenrodCity_GameCorner_Text_VF_PlayLevel:
-	.string "Play VOLTORB Flip Lv. {STR_VAR_1}?$"
+	.string "찌리리공 뒤집기 Lv.{STR_VAR_1}{K_EU}로\n"
+	.string "즐기겠습니까?$"
 
 GoldenrodCity_GameCorner_Text_VF_GameClear:
-	.string "Game clear!\p"
-	.string "You've found all the hidden\n"
-	.string "x2 and x3 cards!$"
+	.string "게임 클리어-!!\p"
+	.string "숨어 있던 2와 3의 패널이\n"
+	.string "모두 뒤집혔습니다!$"
 
 GoldenrodCity_GameCorner_Text_VF_ReceivedCoins:
-	.string "You have received\n"
-	.string "{STR_VAR_1} Coin(s)!$"
+	.string "동전을\n"
+	.string "{STR_VAR_1}개 손에 넣었다!$"
 
 GoldenrodCity_GameCorner_Text_VF_Advanced:
-	.string "Advanced to Game Lv. {STR_VAR_1}!$"
+	.string "게임 레벨이\n"
+	.string "Lv.{STR_VAR_1}{K_EU}로 올랐습니다!$"
 
 GoldenrodCity_GameCorner_Text_VF_OhNo:
-	.string "Oh no! You get 0 Coins!$"
+	.string "아쉽군요! 동전 0개!$"
 
 GoldenrodCity_GameCorner_Text_VF_Dropped:
-	.string "Dropped to Game Lv. {STR_VAR_1}.$"
+	.string "게임 레벨이\n"
+	.string "Lv.{STR_VAR_1}{K_EU}로 내려갔습니다.$"
 
 GoldenrodCity_GameCorner_Text_VF_CoinCap:
-	.string "You've gathered 9,999 COINS.\n"
-	.string "You cannot gather any more.$"
+	.string "동전이 9999개가 되었습니다.\n"
+	.string "더 이상 늘릴 수 없습니다.$"
 
 GoldenrodCity_GameCorner_Text_VF_WhichInfo:
-	.string "Which set of info?$"
+	.string "어떤 설명을 듣겠습니까?$"
 
 GoldenrodCity_GameCorner_Text_VF_HowToPlay:
-	.string "VOLTORB FLIP is a game in which you flip\n"
-	.string "cards to find numbers hidden beneath.\p"
-	.string "The cards hide the numbers 1 through 3,\n"
-	.string "and VOLTORB as well.\p"
-	.string "The first number you flip gives\n"
-	.string "you that many Coins.\p"
-	.string "Each new number multiplies your total.\n"
-	.string "A 2 by x2 and a 3 by x3.\p"
-	.string "But if you flip a VOLTORB, it's game over.\n"
-	.string "You lose all Coins collected that round!\p"
-	.string "QUIT the game at any time to keep\n"
-	.string "the Coins you've found so far.\p"
-	.string "Find all hidden x2 and x3 cards to clear\n"
-	.string "the game and advance to the next level!$"
+	.string "찌리리공 뒤집기는\n"
+	.string "패널을 뒤집어 숫자를\l"
+	.string "찾아내는 게임입니다.\p"
+	.string "패널에는 1~3까지의 숫자와\n"
+	.string "찌리리공이 숨어 있습니다.\p"
+	.string "1장째에 뒤집은 숫자는\n"
+	.string "획득 동전에 더해집니다.\p"
+	.string "2장째부터 뒤집은 숫자는\n"
+	.string "그때까지 획득한 동전에\l"
+	.string "그 숫자를 곱하게 됩니다.\p"
+	.string "2를 뒤집으면 x2\n"
+	.string "3을 뒤집으면 x3과 같이\l"
+	.string "획득 동전이 크게 늘어납니다.\p"
+	.string "찌리리공 패널을 뒤집으면\n"
+	.string "게임 오버입니다.\p"
+	.string "지금까지 손에 넣은\n"
+	.string "동전이 없어집니다.\p"
+	.string "그만둔다를 선택하면\n"
+	.string "그때까지 손에 넣은 동전을\l"
+	.string "가지고 게임을 끝낼 수 있습니다.\p"
+	.string "숨어 있는 2와 3을 모두\n"
+	.string "열면 게임 클리어입니다.\p"
+	.string "또 패널을 뒤집은 결과에 따라\n"
+	.string "다음 게임의 레벨이\l"
+	.string "변화합니다.$"
 
 GoldenrodCity_GameCorner_Text_VF_HintText:
-	.string "The numbers on the sides of the board\n"
-	.string "are hints about the numbers…\p"
-	.string "hidden in that row or column.\p"
-	.string "The larger the number, the more high-\n"
-	.string "value cards are in that row or column.\p"
-	.string "The VOLTORB count tells you how\n"
-	.string "many VOLTORBs lurk there.\p"
-	.string "Use both totals to figure out\n"
-	.string "which cards are safe to flip!$"
+	.string "패널의 세로와 가로에 있는\n"
+	.string "숫자는\p"
+	.string "패널 뒤에 적혀 있는\n"
+	.string "숫자의 합계입니다.\p"
+	.string "클수록 큰 숫자가\n"
+	.string "숨어 있을 가능성이 있습니다.\p"
+	.string "마찬가지로\n"
+	.string "세로와 가로에 적혀 있는\l"
+	.string "찌리리공의 수도 알 수 있습니다.\p"
+	.string "숫자의 합계와\n"
+	.string "찌리리공의 수에 주의해\l"
+	.string "패널을 뒤집읍시다.$"
 
 GoldenrodCity_GameCorner_Text_VF_AboutNotes:
-	.string "Use the notes mode ({L_BUTTON} & {R_BUTTON}) to mark\n"
-	.string "cards with numbers 1-3 or a VOLTORB.\p"
-	.string "Mark a card you think you know,\n"
-	.string "then flip it when you're sure.\p"
-	.string "Apply a note again to remove it.$"
+	.string "{L_BUTTON}이나 {R_BUTTON} 버튼으로 메모를 선택하고\n"
+	.string "{A_BUTTON} 버튼으로 패널에 마킹합니다.\p"
+	.string "마킹할 수 있는 표시는\n"
+	.string "1~3까지의 숫자와\l"
+	.string "찌리리공의 마크입니다.\p"
+	.string "패널 뒤에 무엇이 숨어 있는지\n"
+	.string "예상했다면 마킹해 보고\l"
+	.string "확신이 들 때 뒤집어 봅시다.\p"
+	.string "마킹을 지우고 싶을 때는\n"
+	.string "같은 마크를 다시 선택하면\l"
+	.string "마킹이 사라집니다.$"
 
 GoldenrodCity_GameCorner_Text_VF_NeedCoinCase:
-	.string "Oh? You don't have a COIN CASE.$"
+	.string "어라? 동전케이스가 없군요.$"
 
 GoldenrodCity_GameCorner_Text_VFAttendant1:
-	.string "You want to play VOLTORB FLIP?\p"
-	.string "You need to be on the other\n"
-	.string "side of the table.$"
+	.string "찌리리공 뒤집기를 하고 싶니?\p"
+	.string "테이블 반대편으로 와야 해.$"
 
 GoldenrodCity_GameCorner_Text_VFAttendant2:
-	.string "Try the other side of\n"
-	.string "the table, pal.$"
+	.string "테이블 반대편으로\n"
+	.string "와 봐 친구.$"

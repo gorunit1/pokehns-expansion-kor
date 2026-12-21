@@ -23,32 +23,35 @@ Route21_EventScript_Arnold::
 	end
 
 Route21_Text_SwimmermSethSeen:
-	.string "Land ho! Gotta keep going!$"
+	.string "힘내라!\n"
+	.string "육지가 보인다!$"
 
 Route21_Text_SwimmermSethBeaten:
-	.string "Glug…$"
+	.string "철써-억!$"
 
 Route21_Text_SwimmermSethAfterBattle:
-	.string "This arrogant guy was at CINNABAR's\n"
-	.string "volcano.$"
+	.string "홍련마을 분화구에\n"
+	.string "어떤 녀석 하나가 폼잡고 있었는데...$"
 
 Route21_Text_SwimmerfNikkiSeen:
-	.string "If I win, you have to help me with\n"
-	.string "my suntan lotion!$"
+	.string "내가 이기면 선탠로션 바르는 걸\n"
+	.string "도와줘야 해!$"
 
 Route21_Text_SwimmerfNikkiBeaten:
-	.string "I'm worried about sunburn…$"
+	.string "햇볕에 탈까봐 걱정이야...$"
 
 Route21_Text_SwimmerfNikkiAfterBattle:
-	.string "I have to watch out for blemishes\n"
-	.string "caused by the sun.$"
+	.string "기미 주근깨가 걱정되는\n"
+	.string "나이라고.$"
 
 Route21_Text_FisherArnoldSeen:
-	.string "I'm bored by fishing. Let's battle!$"
+	.string "낚시도 질렸다!\n"
+	.string "좋아!\l"
+	.string "승부다!$"
 
 Route21_Text_FisherArnoldBeaten:
-	.string "Utter failure…$"
+	.string "참패했다...$"
 
 Route21_Text_FisherArnoldAfterBattle:
-	.string "I'll just go back to fishing…$"
+	.string "가만히 낚시 하고 있어...$"
 

@@ -176,51 +176,59 @@ DragonsDen_Shrine_EventScript_ElderQuizFinish::
 
 
 DragonsDen_Shrine_Text_ElderGreeting:
-    .string "Hm… Good to see you here.\p"
-    .string "No need to explain why you came.\n"
-    .string "CLAIR sent you here, didn't she?\p"
-    .string "That girl is a handful…\n"
-    .string "I am sorry, but I must test you.\p"
-    .string "Not to worry, you are to answer\n"
-    .string "only a few questions.\l"
-    .string "Ready?$"
+	.string "흠... 잘 왔구먼.\p"
+	.string "아-무 걱정하지 않아도 되네.\n"
+	.string "아무것도 말하지 않아도 알고 있네!\l"
+	.string "이향 녀석 소리를 듣고\l"
+	.string "여기까지 온 거지?\p"
+	.string "그 애도 참 곤란하게 하는구먼...\p"
+	.string "뭐 자네한테는 미안하지만\n"
+	.string "조금만 시험해 보겠네.\l"
+	.string "뭐- 내 질문에\l"
+	.string "대답해 주기만 하면 되네.\p"
+	.string "자 가세...$"
 
 DragonsDen_Shrine_Text_Question1:
-    .string "What are POKéMON to you?$"
+	.string "자네에게 있어 포켓몬은\n"
+	.string "어떤 존재인가?$"
 
 DragonsDen_Shrine_Text_Question2:
-    .string "What helps you to win battles?$"
+	.string "포켓몬 승부에서 이기기 위해\n"
+	.string "필요한 것은 무엇인가?$"
 
 DragonsDen_Shrine_Text_Question3:
-    .string "What kind of trainer do you wish\n"
-    .string "to battle?$"
+	.string "어떤 포켓몬 트레이너와\n"
+	.string "싸우고 싶은가?$"
 
 DragonsDen_Shrine_Text_Question4:
-    .string "What is most important for\n"
-    .string "raising POKéMON?$"
+	.string "포켓몬을 키우는 데 제일\n"
+	.string "중요한 것은 무엇인가?$"
 
 DragonsDen_Shrine_Text_Question5:
-    .string "Strong POKéMON. Weak POKéMON.\n"
-    .string "Which is more important?$"
+	.string "강한 포켓몬과 약한 포켓몬\n"
+	.string "어느 쪽이 소중한가?$"
 
 DragonsDen_Shrine_Text_WrongAnswer1:
-    .string "Hah? I didn't quite catch that…$"
+	.string "음?\n"
+	.string "잘 안 들렸구먼...$"
 
 DragonsDen_Shrine_Text_WrongAnswer2:
     .string "What was it you said?$"
 
 DragonsDen_Shrine_Text_RightAnswer:
-    .string "Oh, I understand…$"
+	.string "그렇군 그렇군.$"
 
 DragonsDen_Shrine_Text_PassedTest:
-    .string "Hm… I see…\p"
-    .string "You care deeply for POKéMON.\p"
-    .string "Very commendable.\p"
-    .string "That conviction is what is\n"
-    .string "important!\p"
-    .string "{PLAYER}, don't lose that belief.\p"
-    .string "It will see you through at the\n"
-    .string "POKéMON LEAGUE.$"
+	.string "흠 그렇구려...\p"
+	.string "자네는 포켓몬을 매우\n"
+	.string "소중하게 여기는 듯하구먼...\p"
+	.string "기특해 기특해.\n"
+	.string "그런 마음이 중요한 것이야!\p"
+	.string "{PLAYER}{K_AYA}\n"
+	.string "지금 마음을 잊지 말게나.\l"
+	.string "그 마음을 잊지 않는다면\l"
+	.string "포켓몬리그에 가도\l"
+	.string "충분히 통할 것이오!$"
 
 DragonsDen_Shrine_EventScript_ClairEnter::
 	clearflag FLAG_HIDE_DRAGONS_DEN_SHRINE_CLAIR
@@ -336,55 +344,60 @@ DragonsDen_Shrine_Movement_ClairLeave:
 	step_end
 
 DragonsDen_Shrine_Text_ClairYouPassed:
-    .string "So how did it go?\p"
-    .string "I guess there's no point\n"
-	.string "in asking. You did fail?\p"
-    .string "..................................\p"
-    .string "…What? You passed?$"
+	.string "결과는 어땠어?\p"
+	.string "물을 필요도 없겠지만...\n"
+	.string "너한테는 무리였지?\l"
+	.string "...... ...... ......\l"
+	.string "...뭐! 합격?$"
 
 DragonsDen_Shrine_Text_ClairThatCantBe:
-    .string "That can't be!$"
+	.string "그럴 리가 없어!$"
 
 DragonsDen_Shrine_Text_ClairYoureLying:
-    .string "You're lying!\p"
-    .string "Even I haven't been approved!$"
+	.string "거짓말이지!\n"
+	.string "나 나도\l"
+	.string "아직 인정받지 못했는데!$"
 
 DragonsDen_Shrine_Text_MustIInformLance:
-    .string "CLAIR!\p"
-    .string "This child is impeccable,\n"
-    .string "in skill and spirit!\p"
-    .string "Admit defeat and confer the\n"
-    .string "RISINGBADGE!\p"
-    .string "…Or must I inform LANCE of this?$"
+	.string "이향아!\p"
+	.string "이자는\n"
+	.string "기술도 마음도 대단해\l"
+	.string "포기하고 얼른\l"
+	.string "라이징배지를 내놓도록 해라!\p"
+	.string "그렇지 않으면...\n"
+	.string "이 사실을 목호에게 말하겠다!$"
 
 DragonsDen_Shrine_Text_IUnderstand:
-    .string "I-I understand…$"
+	.string "아 알았어요...$"
 
 DragonsDen_Shrine_Text_HereRisingBadge:
-    .string "Here, this is the RISINGBADGE…\p"
-    .string "Hurry up! Take it!$"
+	.string "자 이게 라이징배지야...\n"
+	.string "얼른 받아!$"
 
 DragonsDen_Shrine_Text_PlayerReceivedRisingBadge:
-    .string "{PLAYER} received RISINGBADGE.$"
+	.string "{PLAYER}{K_EUNNEUN} 이향에게\n"
+	.string "라이징배지를 받았다!$"
 
 DragonsDen_Shrine_Text_RisingBadgeExplanation:
-    .string "RISINGBADGE will enable your\n"
-    .string "POKéMON to use the move for\l"
-    .string "climbing waterfalls.\p"
-    .string "Also, all POKéMON will recognize\n"
-    .string "you as a trainer and obey your\l"
-    .string "every command without question.$"
+	.string "라이징배지를 가지고 있으면\n"
+	.string "어떤 폭포라도\l"
+	.string "오를 수 있어...\l"
+	.string "그리고 모든 포켓몬이\l"
+	.string "너를 트레이너로 인정하고\l"
+	.string "어떤 명령이라도 듣게 돼...$"
 
 DragonsDen_Shrine_Text_ElderScoldsClair:
-    .string "CLAIR…\p"
-    .string "Reflect upon what it is that you\n"
-    .string "lack and this child has.$"
+	.string "이향...\p"
+	.string "너에게는 없고\n"
+	.string "이자에게 있는 것...\l"
+	.string "그게 무엇인지\l"
+	.string "잘 생각해 보거라.$"
 
 DragonsDen_Shrine_Text_Speechless:
     .string "..................................$"
 
 DragonsDen_Shrine_Text_ComeAgain:
-    .string "Come again, if you so desire.$"
+	.string "마음이 바뀌면 다시 오게.$"
 
 DragonsDen_Shrine_Text_SilverIsInTraining:
     .string "A boy close to your age is in\n"
@@ -401,16 +414,15 @@ DragonsDen_Shrine_EventScript_Elder3::
 	end
 
 DragonsDen_Shrine_Text_Elder2:
-    .string "It's been quite some time since a\n"
-    .string "trainer has gained our MASTER's\l"
-    .string "rare approval.\p"
-    .string "In fact, not since Master LANCE.$"
+	.string "장로님께\n"
+	.string "인정받은 자를 보는 것은\l"
+	.string "목호님 이후로 오랜만이구먼.$"
 
 DragonsDen_Shrine_Text_Elder3:
-    .string "You know young Master LANCE?\p"
-    .string "He looks so much like our MASTER\n"
-    .string "did in his youth.\p"
-    .string "It's in their blood.$"
+	.string "목호님을 알고 있는가?\p"
+	.string "목호님은 젊었을 때의\n"
+	.string "장로님과 똑 닮았어\l"
+	.string "피는 속일 수 없구먼...$"
 
 DragonsDen_Shrine_EventScript_ElderChooseDratini::
 	goto_if_eq VAR_DRAGONS_DEN_QUIZ, 0, DragonsDen_Shrine_EventScript_ElderGiveSpecialDratini
@@ -450,19 +462,18 @@ DragonsDen_Shrine_EventScript_ElderAlreadyGotDratini::
 	end
 
 DragonsDen_Shrine_Text_TakeThisDratini:
-    .string "Hm… Good to see you here.\p"
-    .string "Your arrival is most fortunate.\p"
-    .string "I have something for you.\p"
-    .string "Take this DRATINI as proof that I\n"
-    .string "have recognized your worth.$"
+	.string "흠... 잘 왔구려.\p"
+	.string "마침 잘 됐군\n"
+	.string "자네에게 건네줄 것이 있네!\p"
+	.string "나에게 인정받았다는 증거로\n"
+	.string "이것을 가져가도록 하게!$"
 
 DragonsDen_Shrine_Text_SymbolicDragon:
-    .string "Dragon POKéMON are symbolic of our\n"
-    .string "clan.\p"
-    .string "You have shown that you can be\n"
-    .string "entrusted with one.$"
+	.string "드래곤포켓몬은\n"
+	.string "우리 일족의 상징!\p"
+	.string "자네라면 맡길 수 있네.$"
 
 DragonsDen_Shrine_Text_ClairsGrandfather:
-    .string "CLAIR appears to have learned an\n"
-    .string "invaluable lesson from you.\p"
-    .string "I thank you as her grandfather.$"
+	.string "자네와의 만남으로 이향은\n"
+	.string "뭔가를 느낀 듯하네...\p"
+	.string "조부로서 감사하네.$"

@@ -450,14 +450,14 @@ void CB2_FlashNotDetectedScreen(void)
     InitWindows(textWin);
     DrawStdFrameWithCustomTileAndPalette(0, TRUE, 0x214, 0xE);
     static const u8 saveFailedMessage[] =_(
-        "{COLOR RED}ERROR! Flash memory not detected!\n"
+        "{COLOR RED}오류! 플래시 메모리를\n"
+        "찾을 수 없습니다.\n"
+        "에뮬레이터에서는 저장 형식을\n"
+        "Flash 1Mb/128K로 설정한 뒤\n"
+        "ROM을 다시 불러와 주세요.\n"
         "\n"
-        "If playing on an emulator, set your\n"
-        "save type setting to\n"
-        "Flash 1Mb/128K and reload the ROM.\n"
-        "\n"
-        "If playing on hardware, your cart\n"
-        "does not have a working flash chip.");
+        "실제 기기에서는 카트리지에\n"
+        "정상적인 플래시 칩이 없습니다.");
     SaveFailedScreenTextPrint(saveFailedMessage, 1, 0);
     TransferPlttBuffer();
     *(u16*)PLTT = RGB(17, 18, 31);

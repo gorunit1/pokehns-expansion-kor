@@ -91,39 +91,37 @@ NewSinjoh_KimonoHideout_Movement_KimonoWalksUp:
 
 NewSinjoh_KimonoHideout_Text_PlayerMeetsKimonos:
 	.string "{PLAYER}.\p"
-	.string "Please, approach.$"
+	.string "가까이 오시지요.$"
 
 NewSinjoh_KimonoHideout_Text_PlayerMeetsMiharu:
-    .string "MIHARU: Welcome to NEW SINJOH, \n"
-	.string "{PLAYER}.\p"
-	.string "For generations, this village has\n"
-	.string "peacefully coexisted with immensely\l"
-	.string "powerful POKéMON, in isolation from\l"
-	.string "the prying eyes of outsiders.\p"
-	.string "Recent events at our sacred temple\n"
-	.string "and a subsequent influx of uninvited\l"
-	.string "guests now threaten to disrupt the\l"
-	.string "careful balance we have long\l"
-	.string "protected.$"
+	.string "미하루: 신도마을에 오신 것을\n"
+	.string "환영합니다 {PLAYER}.\p"
+	.string "이 마을은 대대로 외부의 간섭을 피해\n"
+	.string "아주 강력한 포켓몬들과\l"
+	.string "평화롭게 살아왔습니다.\p"
+	.string "하지만 최근 신성한 신전에서\n"
+	.string "일어난 사건과 그 뒤로\l"
+	.string "초대하지 않은 손님들이 몰려오면서\l"
+	.string "우리가 오랫동안 지켜온 균형이\l"
+	.string "흔들릴 위기에 놓였습니다.$"
 
 NewSinjoh_KimonoHideout_Text_PlayerMeetsShizuko:
-	.string "SHIZUKO: Our cousins in ECRUTEAK\n"
-	.string "CITY made us aware of your\l"
-	.string "connection to the LEGENDARY POKéMON\l"
-	.string "of the JOHTO REGION, and your\l"
-	.string "prowess as a trainer.\p"
-	.string "We believe you can help us in these\n"
-	.string "trying times.$"
+	.string "시즈코: 인주시티에 있는 친척들에게\n"
+	.string "당신과 성도지방의 전설의 포켓몬들이\l"
+	.string "맺은 인연을 전해 들었습니다.\p"
+	.string "트레이너로서의 뛰어난 실력도요.\p"
+	.string "이 힘든 시기에 당신이\n"
+	.string "힘이 되어주실 거라 믿습니다.$"
 
 NewSinjoh_KimonoHideout_Text_PlayerMeetsYouko:
-	.string "YOUKO: Go to the SINJOH RUINS, to\n"
-	.string "the north of ROUTE 50.\p"
-	.string "Meet with the scientists there, and\n"
-	.string "investigate the events that invoked\l"
-	.string "their presence.\p"
-	.string "It is imperative that the LEGENDARY\n"
-	.string "POKéMON there are not disturbed\l"
-	.string "by the unworthy.$"
+	.string "요코: 50번도로 북쪽에 있는\n"
+	.string "신도유적으로 가주십시오.\p"
+	.string "그곳의 과학자들을 만나\n"
+	.string "그들이 오게 된 사건을\l"
+	.string "조사해 주시길 바랍니다.\p"
+	.string "자격 없는 자들이\n"
+	.string "그곳의 전설의 포켓몬들을\l"
+	.string "방해해서는 안 됩니다.$"
 
 
 @ ============KIMONO GIRL NPCs=====================================================================================
@@ -164,25 +162,24 @@ NewSinjoh_KimonoHideout_EventScript_MiharuAfter::
 	end
 
 NewSinjoh_KimonoHideout_Text_MiharuBeforeBattle:
-	.string "MIHARU: Just as we predicted.\p"
-	.string "The champion of stone sent you\n"
-	.string "to collect the PLATES.\p"
-	.string "Our order has guarded these\n"
-	.string "PLATES for centuries.\p"
-	.string "We will not part with them\n"
-	.string "readily.$"
+	.string "미하루: 예상대로군요.\p"
+	.string "돌의 챔피언이\n"
+	.string "플레이트를 모으라고 보냈군요.\p"
+	.string "우리는 수백 년 동안\n"
+	.string "이 플레이트들을 지켜왔습니다.\p"
+	.string "쉽게 내드리지는 않겠습니다.$"
 
 NewSinjoh_KimonoHideout_Text_MiharuAfter:
-	.string "MIHARU: You are worthy.$"
+	.string "미하루: 자격이 있으시군요.$"
 
 NewSinjoh_KimonoHideout_EventScript_MiharuFinal::
 	msgbox NewSinjoh_KimonoHideout_Text_MiharuFinal, MSGBOX_AUTOCLOSE
 	end
 
 NewSinjoh_KimonoHideout_Text_MiharuFinal:
-	.string "MIHARU: You have done our village\n"
-	.string "a great service, {PLAYER}.\p"
-	.string "We will not forget this.$"
+	.string "미하루: 우리 마을에 큰 도움을\n"
+	.string "주셨습니다 {PLAYER}.\p"
+	.string "이 일은 잊지 않겠습니다.$"
 
 NewSinjoh_KimonoHideout_EventScript_Youko::
 	lock
@@ -220,23 +217,24 @@ NewSinjoh_KimonoHideout_EventScript_YoukoAfter::
 	end
 
 NewSinjoh_KimonoHideout_Text_YoukoBeforeBattle:
-	.string "YOUKO: Our cousins speak so\n"
-	.string "highly of you.\p"
-	.string "Is it true?\p"
-	.string "I will find out.$"
+	.string "요코: 친척들이 당신을\n"
+	.string "아주 높이 평가하더군요.\p"
+	.string "정말 그런지...\p"
+	.string "직접 확인하겠습니다.$"
 
 NewSinjoh_KimonoHideout_Text_YoukoAfter:
-	.string "YOUKO: Our cousins were right\n"
-	.string "about you.$"
+	.string "요코: 친척들의 말이\n"
+	.string "옳았군요.$"
 
 NewSinjoh_KimonoHideout_EventScript_YoukoFinal::
 	msgbox NewSinjoh_KimonoHideout_Text_YoukoFinal, MSGBOX_AUTOCLOSE
 	end
 
 NewSinjoh_KimonoHideout_Text_YoukoFinal:
-	.string "YOUKO: I had my doubts, at first.\p"
-	.string "But after what you've done, it\n"
-	.string "cannot be denied.$"
+	.string "요코: 처음에는\n"
+	.string "의심하고 있었습니다.\p"
+	.string "하지만 당신이 해낸 일을 보니\n"
+	.string "부정할 수가 없군요.$"
 
 NewSinjoh_KimonoHideout_EventScript_Shizuko::
 	lock
@@ -274,25 +272,26 @@ NewSinjoh_KimonoHideout_EventScript_ShizukoAfter::
 	end
 
 NewSinjoh_KimonoHideout_Text_ShizukoBeforeBattle:
-	.string "SHIZUKO: We are trained in\n"
-	.string "battle as well as dance.\p"
-	.string "Obtaining the PLATEs will\n"
-	.string "require strength and determination.$"
+	.string "시즈코: 우리는 춤뿐 아니라\n"
+	.string "배틀도 수련하고 있습니다.\p"
+	.string "플레이트를 얻으려면\n"
+	.string "강함과 굳은 의지가 필요합니다.$"
 
 NewSinjoh_KimonoHideout_Text_ShizukoAfter:
-	.string "SHIZUKO: The bond you share\n"
-	.string "with your POKéMON is quite strong.\p"
-	.string "You have earned this PLATE.$"
+	.string "시즈코: 포켓몬과 나누는 유대가\n"
+	.string "참으로 깊으시군요.\p"
+	.string "이 플레이트를 받을\n"
+	.string "자격이 있으십니다.$"
 
 NewSinjoh_KimonoHideout_EventScript_ShizukoFinal::
 	msgbox NewSinjoh_KimonoHideout_Text_ShizukoFinal, MSGBOX_AUTOCLOSE
 	end
 
 NewSinjoh_KimonoHideout_Text_ShizukoFinal:
-	.string "SHIZUKO: Few trainers in all\n"
-	.string "of SINJOH's storied history have\l"
-	.string "managed what you've just done.\p"
-	.string "Quite impressive, {PLAYER}.$"
+	.string "시즈코: 신도의 오랜 역사 속에서도\n"
+	.string "당신이 방금 해낸 일을\l"
+	.string "이룬 트레이너는 드뭅니다.\p"
+	.string "참으로 훌륭하십니다 {PLAYER}.$"
 
 @ =================================================================================================
 
@@ -301,14 +300,14 @@ NewSinjoh_KimonoHideout_EventScript_OldMan::
 	end
 
 NewSinjoh_KimonoHideout_Text_OldMan:
-    .string "The KIMONO GIRLS have watched\n"
-	.string "over our village since its founding.\p"
-	.string "They have sacrificed much.\p"
-	.string "Blessed by the Gods themselves,\n"
-	.string "they have powers beyond that\l"
-	.string "of any normal trainer!\p"
-	.string "That is to say, be prepared\n"
-	.string "if you ever fight them, young one.$"
+	.string "전통무용수들은 마을이 세워진 뒤로\n"
+	.string "줄곧 이곳을 지켜왔지.\p"
+	.string "그동안 많은 것을 희생했어.\p"
+	.string "신들의 축복을 받아\n"
+	.string "보통 트레이너를 뛰어넘는\l"
+	.string "힘을 지니고 있단다!\p"
+	.string "그러니 혹시 그들과 싸우게 된다면\n"
+	.string "각오하는 게 좋을 게야 젊은이.$"
 
 NewSinjoh_KimonoHideout_Text_OldManAfter:
     .string "You have bested the champions of\n"

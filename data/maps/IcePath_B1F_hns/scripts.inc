@@ -19,8 +19,8 @@ IcePath_B1F_EventScript_PuzzleSkipButtonNo::
 	end
 
 IcePath_B1F_Text_PuzzleSkipButton::
-	.string "Would you like to skip this\n"
-	.string "puzzle?$"
+	.string "이 퍼즐을\n"
+	.string "건너뛰시겠습니까?$"
 
 IcePath_B1F_EventScript_Item_Iron::
 	finditem ITEM_IRON
@@ -34,9 +34,9 @@ IcePath_B1F_EventScript_Sign::
 	end
 
 IcePath_B1F_Text_Sign:
-	.string "DANGER CRACKED ICE\n"
-	.string "GO FAST ON BICYCLE\l"
-	.string "SWITCH GEARS BY\l"
-	.string "PRESSING ...\l"
-	.string "The sign is faded...$"
+	.string "위험 금이 간 얼음\n"
+	.string "자전거로 빨리 지나갈 것\l"
+	.string "기어를 바꾸려면\l"
+	.string "...을 누를 것\l"
+	.string "표지판이 바래 있다...$"
 

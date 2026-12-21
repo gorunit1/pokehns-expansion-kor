@@ -17,10 +17,10 @@ Alola_Melemele_Pokecenter_EventScript_Swimmer::
 	end
 
 Alola_Melemele_Pokecenter_Text_Swimmer:
-	.string "Ah, it's so hard to keep these\n"
-	.string "isles straight!\p"
-	.string "I always seem to mix them up!\p"
-	.string "Thank goodness for this map!$"
+	.string "아 이 섬들은\n"
+	.string "구분하기가 너무 어려워!\p"
+	.string "언제나 헷갈린다니까!\p"
+	.string "이 지도가 있어서 다행이야!$"
 
 Alola_Melemele_Pokecenter_Map::
 	lockall
@@ -70,16 +70,17 @@ Alola_Melemele_Pokecenter_BugCatcher_Movement_0:
 	step_end
 
 Alola_Melemele_Pokecenter_AceTrainer_Text_0:
-	.string "There are so many unique POKéMON here!\n"
-	.string "I'm gonna catch 'em all!$"
+	.string "여기에는 특이한 포켓몬이\n"
+	.string "정말 많구나!\l"
+	.string "전부 잡아주겠어!$"
 
 Alola_Melemele_Pokecenter_BugCatcher_Text_0:
-	.string "I found some brand new POKéMON\n"
-	.string "here on the ISLES!\p"
-	.string "Like my new friend RATTATA here!$"
+	.string "이 제도에서 처음 보는\n"
+	.string "포켓몬들을 발견했어!\p"
+	.string "여기 있는 새 친구 꼬렛처럼 말이야!$"
 
 Alola_Melemele_Pokecenter_Grubbin_Text_0:
-	.string "Grrr!$"
+	.string "꼬르르!$"
 
 
 @ Jessica's Paldean Tauros trade. Which Tauros she offers depends on the
@@ -150,20 +151,24 @@ Alola_Melemele_Pokecenter_Jessica_TradeCompleted::
 	end
 
 Alola_Melemele_Pokecenter_Jessica_Text_WantToTrade:
-	.string "The {STR_VAR_2} out here aren't like\n"
-	.string "the ones on the mainland.\p"
-	.string "Want to trade for my {STR_VAR_2}?$"
+	.string "이곳의 {STR_VAR_2}{K_EUNNEUN}\n"
+	.string "본토의 포켓몬과는 달라.\p"
+	.string "내 {STR_VAR_2}{K_WAGWA}\n"
+	.string "교환하지 않을래?$"
 
 Alola_Melemele_Pokecenter_Jessica_Text_TakeCare:
-	.string "Thanks!\n"
-	.string "TORY, you take care!$"
+	.string "고마워!\n"
+	.string "TORY 잘 지내!$"
 
 Alola_Melemele_Pokecenter_Jessica_Text_DeclineTrade:
-	.string "You don't want to trade? Aww...$"
+	.string "바꿔주지 않는 거야?\n"
+	.string "쳇 실망했어...$"
 
 Alola_Melemele_Pokecenter_Jessica_Text_TradeCompleted:
-	.string "Hi, how's my old TORY doing?$"
+	.string "야아! 나랑 바꾼 TORY\n"
+	.string "잘 지내?$"
 
 Alola_Melemele_Pokecenter_Map_Text_0:
-	.string "{PLAYER} took a closer look at the\n"
-	.string "ALOLA ISLES map.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "알로라제도의 지도를\l"
+	.string "자세히 들여다봤다.$"

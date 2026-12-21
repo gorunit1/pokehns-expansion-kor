@@ -82,14 +82,14 @@ RocketHideout_B3F_Movement_DragoniteLeave:
 	step_end
 
 RocketHideout_B3F_Text_LanceGetPassword:
-    .string "LANCE: It takes two passwords\n"
-    .string "to get into the boss' quarters.\p"
-    .string "Those passwords are known only\n"
-    .string "to a few ROCKETS.\p"
-    .string "That ROCKET there very graciously\n"
-    .string "told me so.\p"
-    .string "{PLAYER}, let's go get the\n"
-    .string "passwords.$"
+	.string "목호: 보스의 방에 들어가려면\n"
+	.string "패스워드가 두 개 필요해.\p"
+	.string "그 패스워드는 몇몇 로켓단만\n"
+	.string "알고 있다고 해.\p"
+	.string "저기 있는 로켓단이\n"
+	.string "아주 친절하게 알려주더군.\p"
+	.string "{PLAYER},\n"
+	.string "패스워드를 알아내자.$"
 
 RocketHideout_B3F_EventScript_RocketKO::
 	lock
@@ -99,8 +99,8 @@ RocketHideout_B3F_EventScript_RocketKO::
 	end
 
 RocketHideout_B3F_Text_B3FRocket:
-    .string "Urrggh… The guy in the cape is\n"
-    .string "incredibly tough…$"
+	.string "우우우...\n"
+	.string "망토의 사내놈 너무나도 강하군...$"
 
 
 RocketHideout_B3F_Trigger_MurkrowStairs::
@@ -269,34 +269,39 @@ RocketHideout_B3F_EventScript_Item_HyperPotion::
 	end
 
 RocketHideout_B3F_Text_B3FLockedDoorNeedsPassword:
-    .string "The door's closed…\p"
-    .string "It needs two passwords to open.$"
+	.string "문이 닫혀 있다...\p"
+	.string "열기 위해서는\n"
+	.string "패스워드가 2개 필요하다.$"
 
 RocketHideout_B3F_Text_B3FLockedDoorOpenSesame:
-    .string "The door's closed…\p"
-    .string "{PLAYER} entered the two passwords.\p"
-    .string "The door opened!$"
+	.string "문이 닫혀 있다...\p"
+	.string "{PLAYER}{K_EUNNEUN} 2개의\n"
+	.string "패스워드를 입력했다.\p"
+	.string "문이 열렸다!$"
 
 RocketHideout_B3F_Text_Rival:
-    .string "…\p"
-    .string "Didn't I tell you that I was\n"
-    .string "going to destroy TEAM ROCKET?\p"
-    .string "…Tell me, who was the guy in the\n"
-    .string "cape who used dragon POKéMON?\p"
-    .string "My POKéMON were no match at all.\p"
-    .string "It's what he said that bothers\n"
-    .string "me…\p"
-    .string "He told me that I don't love and\n"
-    .string "trust my POKéMON enough.\p"
-    .string "It's not my fault my team is so\n"
-    .string "useless.\p"
-    .string "I'm furious that I lost to a\n"
-    .string "bleeding heart like him.\p"
-    .string "But it makes me question myself.\p"
-    .string "Is there something I'm doing\n"
-    .string "wrong?\p"
-    .string "Could it be that love made his\n"
-    .string "team so powerful?$"
+	.string "...\p"
+	.string "로켓단은 내가 없애겠다고\n"
+	.string "말했을 텐데?\p"
+	.string "...그보다도 망토를 걸친\n"
+	.string "드래곤 조련사!\p"
+	.string "그 녀석은 정체가 뭐야?\n"
+	.string "내 포켓몬으로도\l"
+	.string "전혀 당해낼 수 없었어...\p"
+	.string "마음에 안 드는 건\n"
+	.string "그 녀석의 말이야...\p"
+	.string "내가 포켓몬에 대한 사랑과 신뢰가\n"
+	.string "부족하다고 하더군.\p"
+	.string "내 팀이 쓸모없는 게\n"
+	.string "내 탓은 아니잖아.\p"
+	.string "그렇게 미적지근하게 말하는\n"
+	.string "녀석에게 졌다고 생각하면\l"
+	.string "너무 화가 나!\p"
+	.string "하지만 나 자신을\n"
+	.string "돌아보게 되더군.\p"
+	.string "내가 뭔가 잘못하고 있는 걸까?\p"
+	.string "그 녀석의 포켓몬이 강했던 건\n"
+	.string "사랑 덕분이었을까?$"
 
 @=======[PETREL]==============================================================================================================================
 
@@ -561,52 +566,58 @@ RocketHideout_B3F_Movement_Spin2:
 	step_end
 
 RocketHideout_B3F_Text_PetrelIntro:
-    .string "Muhahaha, we've been waiting\n"
-    .string "for you. So, you are {PLAYER}...\p"
-    .string "Me? You don't know who I am?\n"
-    .string "It is me, GIOVANNI.\p"
-    .string "The majestic GIOVANNI himself!\n"
-    .string "Wahahaha!$"
+	.string "후후훗 잘 왔구나.\n"
+	.string "네가 {PLAYER}{K_I}구나...\p"
+	.string "오잉?\n"
+	.string "내가 누군지 알아?\p"
+	.string "비주기야 비주기님이라고!\n"
+	.string "우-하하!$"
 
 RocketHideout_B3F_Text_PetrelDisbelief:
-    .string "...Huh?\n"
-    .string "I don't sound anything like\l"
-    .string "GIOVANNI?\p"
-    .string "I don't even look like GIOVANNI?\n"
-    .string "How come? I've worked so hard\l"
-    .string "to mimic him!$"
+	.string "...엥?\p"
+	.string "전혀 안 닮았다고?\n"
+	.string "비주기님으로는 안 보인다고?\p"
+	.string "제길- 열심히\n"
+	.string "연습했는데!$"
 
 RocketHideout_B3F_Text_PetrelReveal:
-    .string "PETREL: I am a Team Rocket\n"
-    .string "Executive!\p"
-    .string "You must be trying to sneak into\n"
-    .string "the radio-transmitter room.\p"
-    .string "Well, that's not going to happen.\n"
-    .string "That room is protected with a\l"
-    .string "special password.\p"
-    .string "The password is “Hail GIOVANNI.”\n"
-    .string "Surprised to hear it from me?\p"
-    .string "Knowing the password won't help\n"
-    .string "you though.\p"
-    .string "The door won't open unless I say\n"
-    .string "the password. It only reacts to\l"
-    .string "my voice.$"
+	.string "람다: 나는 로켓단\n"
+	.string "간부 람다!\p"
+	.string "너는 어차피\n"
+	.string "괴전파 발생 장치\l"
+	.string "방에 숨어들어 가려고 하지?\p"
+	.string "하지만 그렇게는 안 될걸!\p"
+	.string "왜냐면 그 방은\n"
+	.string "특별한 키워드로\l"
+	.string "잠금장치가 되어 있으니까!\p"
+	.string "그 키워드는\n"
+	.string "“비주기님 만세!”\p"
+	.string "후후후 쉽게 얘기해서\n"
+	.string "놀랐지?\p"
+	.string "하지만 키워드 따위가 알려져도\n"
+	.string "전혀 문제없어.\p"
+	.string "왜냐면 그 문은 내 목소리로\n"
+	.string "키워드를 말하지 않으면\l"
+	.string "열리지 않게 되어 있으니까!$"
 
 RocketHideout_B3F_Text_PetrelBeaten:
-    .string "I… I couldn't do a thing…\p"
-    .string "GIOVANNI, please forgive me…$"
+	.string "크으으\n"
+	.string "이 내가 당해낼 수 없다니...\p"
+	.string "비주기님\n"
+	.string "용서해주십시오...$"
 
 RocketHideout_B3F_Text_PetrelAfterBattle:
-    .string "PETREL: Since disbanding Team\n"
-    .string "Rocket three years ago, our\l"
-    .string "GIOVANNI has been missing.\p"
-    .string "But we're certain he's been\n"
-    .string "waiting for the right time for\l"
-    .string "our revival... Wahahaha!\p"
-    .string "Losing to you won't change the\n"
-    .string "fact that you are unable to get\l"
-    .string "in the radio-transmitter room!\p"
-    .string "You need my voice to unlock it!$"
+	.string "람다: 비주기님은 3년 전\n"
+	.string "로켓단을 해산해\l"
+	.string "모습을 감췄다...\p"
+	.string "하지만 꼭 어디선가 부활의\n"
+	.string "찬스를 노리고 있을 것이다...\p"
+	.string "으하하하!\p"
+	.string "너 따위에게 져도\n"
+	.string "아무렇지 않-아!\p"
+	.string "무엇보다 내 목소리가 아니면\n"
+	.string "괴전파 발생 장치\l"
+	.string "방문은 열 수 없으니까!$"
 
 RocketHideout_B3F_EventScript_Murkrow::
 	lock
@@ -619,78 +630,78 @@ RocketHideout_B3F_EventScript_Murkrow::
 	end
 
 RocketHideout_B3F_Text_MurkrowSpeak1:
-    .string "MURKROW: Hail GIOVANNI.$"
+	.string "니로우: 비주기님 만세!$"
 
 RocketHideout_B3F_Text_MurkrowMimic:
-    .string "MURKROW is mimicking\n"
-    .string "the voice of PETREL!\p"
-    .string "You may be able to...!?$"
+	.string "니로우가 람다의 목소리를\n"
+	.string "똑같이 흉내 내고 있다!\p"
+	.string "이것은 혹시...!?$"
 
 RocketHideout_B3F_Text_Murkrow:
-    .string "MURKROW: The password is…\p"
-    .string "HAIL GIOVANNI.$"
+	.string "니로우: 비주기님 만세!$"
 
 RocketHideout_B3F_Text_GruntF5Seen:
-    .string "Do I know the password?\p"
-    .string "Maybe.\p"
-    .string "But no weakling's going to get\n"
-    .string "it!$"
+	.string "패스워드를 알고 있느냐고?\n"
+	.string "글쎄 알고 있을지도 모르지.\p"
+	.string "하지만 약한 녀석한테는\n"
+	.string "알려주지 않겠어!$"
 
 RocketHideout_B3F_Text_GruntF5Beaten:
-    .string "All right. Stop. I'll tell you.$"
+	.string "알았다니까.\n"
+	.string "가르쳐주면 되잖아.$"
 
 RocketHideout_B3F_Text_GruntF5After:
-    .string "The password to the boss' room\n"
-    .string "is SLOWPOKETAIL.\p"
-    .string "But it's useless unless you have\n"
-    .string "two passwords.$"
+	.string "보스의 문 패스워드는...\n"
+	.string "야돈의 꼬리\p"
+	.string "하지만 두 개 다 모으지 않으면\n"
+	.string "아-무런 의미가 없지만 말야$"
 
 RocketHideout_B3F_Text_GruntM28Seen:
-    .string "Hyuck-hyuck-hyuck!\p"
-    .string "I remember you from the well!\p"
-    .string "You're challenging me again?\p"
-    .string "Hah! You're nuts, but you have\n"
-    .string "guts!\p"
-    .string "I'll warn you, I got better!\p"
-    .string "If you can beat me, I'll tell\l"
-    .string "you a password to the boss'\n"
-    .string "room!$"
+	.string "핫핫핫!\p"
+	.string "우물에서 봤던 녀석이구나!\p"
+	.string "또 이 몸에게 도전하겠다는 거냐?\p"
+	.string "정말 배짱 한번 두둑하군!\p"
+	.string "미리 말해두지만\n"
+	.string "전보다 강해졌다고!\p"
+	.string "이 몸을 이기면\n"
+	.string "보스의 방 패스워드를\l"
+	.string "알려주지!$"
 
 RocketHideout_B3F_Text_GruntM28Beaten:
-    .string "Hyuck-hyuck-hyuck! You're good!$"
+	.string "으갸갸갸!\n"
+	.string "잘하잖아!$"
 
 RocketHideout_B3F_Text_GruntM28After:
-    .string "Hyuck-hyuck-hyuck!\p"
-    .string "The password to the boss' room…\p"
-    .string "Uh…, I think it is RATICATE TAIL.$"
+	.string "캬하하하!\p"
+	.string "두목님 방문의 패스워드는...\p"
+	.string "어..., 확실히\n"
+	.string "레트라의 꼬리였을 거야.$"
 
 RocketHideout_B3F_Text_ScientistRossSeen:
-    .string "I used to work for SILPH, but now\n"
-    .string "I run research for TEAM ROCKET.\p"
-    .string "A meddlesome child like you needs\n"
-    .string "to be punished.$"
+	.string "옛날에는 실프주식회사에서\n"
+	.string "지금은 로켓단에서\l"
+	.string "이렇게 실험하고 있지.\p"
+	.string "방해하는 어린이는 혼내주겠어.$"
 
 RocketHideout_B3F_Text_ScientistRossBeaten:
-    .string "A mere tactical error cost me…$"
+	.string "안 되겠어...\n"
+	.string "작전 실패야.$"
 
 RocketHideout_B3F_Text_ScientistRossAfter:
-    .string "A radio signal that drives\n"
-    .string "POKéMON mad…\p"
-    .string "My experiment is a complete\n"
-    .string "success.\p"
-    .string "My promotion is assured. This\n"
-    .string "loss means absolutely nothing.$"
+	.string "포켓몬을 괴롭히는 전파...\p"
+	.string "실험은 성공했어\n"
+	.string "나도 분명히 출세할 테니\l"
+	.string "진 것 따위 아무 상관없다고.$"
 
 RocketHideout_B3F_Text_ScientistMitchSeen:
-    .string "I don't care that POKéMON are hurt\n"
-    .string "by our experiment.$"
+	.string "실험 때문에 포켓몬이 괴로워해도\n"
+	.string "나하곤 상관없어.$"
 
 RocketHideout_B3F_Text_ScientistMitchBeaten:
-    .string "Thinking is my strong suit, not\n"
-    .string "battling.$"
+	.string "생각하는 건 자신 있지만\n"
+	.string "싸우는 건 자신 없다.$"
 
 RocketHideout_B3F_Text_ScientistMitchAfter:
-    .string "If we turn up the power of our\n"
-    .string "radio signal for broadcast\l"
-    .string "nationwide…\p"
-    .string "The very thought excites me!$"
+	.string "이상한 전파를 파워업해서\n"
+	.string "전국에 퍼뜨리면...\p"
+	.string "상상하는 것만으로도 두근거린다.$"

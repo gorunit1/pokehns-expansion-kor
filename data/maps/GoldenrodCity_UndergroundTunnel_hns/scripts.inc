@@ -111,17 +111,18 @@ GoldenrodCity_UndergroundTunnel_Movement_Kimono_Leave2:
 
 
 GoldenrodCity_UndergroundTunnel_Text_Kimono1:
-	.string "Team Rocket members in black suits\n"
-	.string "have been running around...\p"
-	.string "I was wondering what was going on.\n"
-	.string "So, you took on Team Rocket?\l"
-	.string "You are impressive!\p"
-	.string "You may be able to face the\n"
-	.string "legendary POKé...$"
+	.string "아까부터 검은 옷을 입은\n"
+	.string "로켓단들이\l"
+	.string "당황해서 왔다 갔다...\p"
+	.string "무슨 일인가 했는데\n"
+	.string "당신이 로켓단을?\l"
+	.string "정말 강하네요.\p"
+	.string "이 정도라면\n"
+	.string "전설의 포켓...$"
 
 GoldenrodCity_UndergroundTunnel_Text_Kimono2:
-	.string "Hahaha! Never mind.\n"
-	.string "I must go now.$"
+	.string "오호호! 아무것도 아니에요.\p"
+	.string "그럼 먼저 실례-$"
 
 GoldenrodUnderground_EventScript_Eric::
 	trainerbattle_single TRAINER_ERIC_HNS, GoldenrodUnderground_Text_SupernerdEricSeen, GoldenrodUnderground_Text_SupernerdEricBeaten
@@ -319,110 +320,118 @@ GoldenrodCity_UndergroundTunnel_EventScript_Item_Antidote::
 
 
 GoldenrodUnderground_Text_YoungerBrotherOffer:
-    .string "Welcome to the POKéMON SALON!\p"
-    .string "I'm the younger and less expensive\n"
-    .string "of the two HAIRCUT BROTHERS.\p"
-    .string "I'll spiff up your POKéMON for just\n"
-    .string "¥300.\p"
-    .string "So? How about it?$"
+	.string "포켓몬 미용실에 어서 와!\p"
+	.string "나는\n"
+	.string "미용사 형제 중의 동생!\p"
+	.string "값이 싼 게 장점이야!\n"
+	.string "300원으로 너의 포켓몬을\l"
+	.string "예쁘게 만들어 줄게!\p"
+	.string "어떻게 할래?\n"
+	.string "나한테 맡겨 볼래?$"
 
 GoldenrodUnderground_Text_YoungerBrotherAskWhich:
-    .string "OK, which POKéMON should I do?$"
+	.string "어떤 포켓몬을 다듬어 볼래?$"
 
 GoldenrodUnderground_Text_YoungerBrotherLookCool:
-    .string "OK! I'll make it look cool!$"
+	.string "좋아! 멋지게 꾸며줄게!$"
 
 GoldenrodUnderground_Text_YoungerBrotherAllDone:
-    .string "There we go! All done!$"
+	.string "자 끝났어!$"
 
 GoldenrodUnderground_Text_YoungerBrotherDisappointed:
-    .string "No? How disappointing!$"
+	.string "그래?\n"
+	.string "유감이구나.$"
 
 GoldenrodUnderground_Text_YoungerBrotherShortOnFunds:
-    .string "You're a little short on funds.$"
+	.string "돈이 부족한 것 같구나.$"
 
 GoldenrodUnderground_Text_YoungerBrotherOnePerDay:
-    .string "I can do only one haircut a day.\p"
-    .string "Sorry, but I'm all done for today.$"
+	.string "하루에 1마리씩이야.\n"
+	.string "미안 오늘은 끝났어!$"
 
 
 
 GoldenrodUnderground_Text_OlderBrotherOffer:
-    .string "Welcome!\p"
-    .string "I run the POKéMON SALON!\p"
-    .string "I'm the older and better of the two\n"
-    .string "HAIRCUT BROTHERS.\p"
-    .string "I can make your POKéMON beautiful\n"
-    .string "for just ¥500.\p"
-    .string "Would you like me to do that?$"
+	.string "어서 와!\n"
+	.string "여기는 포켓몬 미용실!\p"
+	.string "솜씨 좋은 나\n"
+	.string "미용사 형제 중의 형이\l"
+	.string "500원으로 너의 포켓몬을\l"
+	.string "예쁘게 만들어 줄게!\p"
+	.string "어때?\n"
+	.string "다듬어 볼래?$"
 
 GoldenrodUnderground_Text_OlderBrotherAskWhich:
-    .string "Which POKéMON should I work on?$"
+	.string "어떤 포켓몬을 다듬어 볼래?$"
 
 GoldenrodUnderground_Text_OlderBrotherWatchItBeautiful:
-    .string "OK! Watch it become beautiful!$"
+	.string "좋-아!\n"
+	.string "예쁘게 해 줄게!$"
 
 GoldenrodUnderground_Text_OlderBrotherAllDone:
-    .string "There! All done!$"
+	.string "자 끝났어!$"
 
 GoldenrodUnderground_Text_OlderBrotherThatsAShame:
-    .string "Is that right? That's a shame!$"
+	.string "그래?\n"
+	.string "유감이구나.$"
 
 GoldenrodUnderground_Text_OlderBrotherNeedMoreMoney:
-    .string "You'll need more money than that.$"
+	.string "돈이 부족한 것 같구나.$"
 
 GoldenrodUnderground_Text_OlderBrotherOnePerDay:
-    .string "I do only one haircut a day.\n"
-    .string "I'm done for today.$"
+	.string "하루에 1마리씩이야\n"
+	.string "미안 오늘은 끝났어!$"
 
 GoldenrodUnderground_Text_SupernerdEricSeen:
-    .string "I got booted out of the GAME CORNER.\p"
-    .string "I was trying to cheat using my\n"
-    .string "POKéMON…$"
+	.string "포켓몬을 사용해서\n"
+	.string "속임수 쓰려다가 들켜서\l"
+	.string "게임코너에서 쫓겨났다...$"
 
 GoldenrodUnderground_Text_SupernerdEricBeaten:
-    .string "…Grumble…$"
+	.string "...투덜투덜$"
 
 GoldenrodUnderground_Text_SupernerdEricAfterBattle:
-    .string "I guess I have to do things fair and\n"
-    .string "square…$"
+	.string "역시 정정당당하지 않으면\n"
+	.string "안되는 건가...$"
 
 GoldenrodUnderground_Text_SupernerdTeruSeen:
-    .string "Do you consider type alignments in\n"
-    .string "battle?\p"
-    .string "If you know your type advantages,\n"
-    .string "you'll do better in battle.$"
+	.string "너 포켓몬의\n"
+	.string "상성을 생각하고 있니?\p"
+	.string "타입의 상성을 알고 있으면\n"
+	.string "포켓몬이 강해진다고!$"
 
 GoldenrodUnderground_Text_SupernerdTeruBeaten:
-    .string "Ow, ow, ow!$"
+	.string "아고고 아파.$"
 
 GoldenrodUnderground_Text_SupernerdTeruAfterBattle:
-    .string "I know my POKéMON type alignments.\p"
-    .string "But I only use one type of POKéMON.$"
+	.string "타입의 상성은 잘 알고 있어도\n"
+	.string "난 같은 타입\l"
+	.string "포켓몬만 사용한다니까.$"
 
 GoldenrodUnderground_Text_PokemaniacIssacSeen:
-    .string "My POKéMON just got a haircut!\p"
-    .string "I'll show you how strong it is!$"
+	.string "미용한 지 얼마 안 된 포켓몬!\n"
+	.string "그 강함을 보여줘라!$"
 
 GoldenrodUnderground_Text_PokemaniacIssacBeaten:
-    .string "Aiyeeee!$"
+	.string "아히힛!!$"
 
 GoldenrodUnderground_Text_PokemaniacIssacAfterBattle:
-    .string "Your POKéMON will like you more if\n"
-    .string "you give them haircuts.$"
+	.string "미용하면\n"
+	.string "왠지 포켓몬과 더 친해져.$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldSeen:
-    .string "I think you have some rare POKéMON\n"
-    .string "with you.\p"
-    .string "Let me see them!$"
+	.string "너 뭔가\n"
+	.string "희귀한 포켓몬을 가지고 있구나.\l"
+	.string "좀 보여줘.$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldBeaten:
-    .string "Gaah! I lost! That makes me mad!$"
+	.string "열 뻗쳐!\n"
+	.string "졌어! 분하다!$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldAfterBattle:
-	.string "When I was walking near the BIKE\n"
-	.string "SHOP last night, I felt like I was\l"
-	.string "being watched from the rooftops...$"
+	.string "어젯밤 사이클숍 근처를 걷는데\n"
+	.string "누가 옥상에서 지켜보는 것 같은\l"
+	.string "기분이 들었어...$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldAfterBattleOld:
     .string "Are you making a POKéDEX? Here's a\n"
@@ -433,13 +442,14 @@ GoldenrodUnderground_Text_PokemaniacDonaldAfterBattleOld:
     .string "POKéMON.$"
 
 GoldenrodUnderground_Text_DoorsLocked:
-    .string "The door's locked…$"
+	.string "잠겨 있다!$"
 
 GoldenrodUnderground_Text_DoorIsOpen:
-    .string "The door is open.$"
+	.string "문이 열려 있다.$"
 
 GoldenrodUnderground_Text_KeyOpenedDoor:
-    .string "The BASEMENT KEY opened the door.$"
+	.string "지하의열쇠로\n"
+	.string "문이 열렸다!$"
 
 GoldenrodUnderground_Text_NoEntry:
     .string "NO ENTRY BEYOND THIS POINT$"

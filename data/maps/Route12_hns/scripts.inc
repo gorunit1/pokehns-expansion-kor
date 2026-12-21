@@ -83,77 +83,77 @@ Route12_EventScript_Tentacruel::
 	end
 
 Route12_Text_Magikarp:
-	.string "MAGIKARP: Kaaaarp.$"
+	.string "잉어킹: 잉어어.$"
 
 Route12_Text_NewFisher:
-	.string "Careful, something vicious lives in\n"
-	.string "these waters.$"
+	.string "조심해. 이 물속에는\n"
+	.string "사나운 녀석이 살고 있어.$"
 
 Route12_Text_FisherMartinSeen:
-	.string "Patience is the key to both\n"
-	.string "fishing and POKéMON.$"
+	.string "낚시는 인내\n"
+	.string "포켓몬도 인내!$"
 
 Route12_Text_FisherMartinBeaten:
-	.string "Gwaaah!$"
+	.string "으아아!$"
 
 Route12_Text_FisherMartinAfterBattle:
-	.string "I'm too impatient for fishing…$"
+	.string "성격이 급한 나는\n"
+	.string "낚시가 어울리지 않을지도...$"
 
 Route12_Text_FisherStephenSeen:
-	.string "I feel so content, fishing while\n"
-	.string "listening to some tunes on my\l"
-	.string "radio.$"
+	.string "낚시하면서 라디오에\n"
+	.string "귀를 기울이는 행복!$"
 
 Route12_Text_FisherStephenBeaten:
-	.string "My stupid radio distracted me!$"
+	.string "이 멍청한 라디오 때문에\n"
+	.string "집중을 못 했어!$"
 
 Route12_Text_FisherStephenAfterBattle:
-	.string "Have you checked out KANTO's radio\n"
-	.string "programs? We get a good variety\l"
-	.string "here.$"
+	.string "성도의 라디오방송이라도\n"
+	.string "관동에 가면\l"
+	.string "관동에 관한 이야기가 늘어난다\p"
+	.string "정말 청취자를 생각해 주는 \n"
+	.string "방식이지!$"
 
 Route12_Text_FisherBarneySeen:
-	.string "What's most important in our\n"
-	.string "everyday lives?$"
+	.string "일상 생활에서\n"
+	.string "소중한 것은 뭘까-요?$"
 
 Route12_Text_FisherBarneyBeaten:
-	.string "The answer is coming up next!$"
+	.string "정답은 잠시 후!$"
 
 Route12_Text_FisherBarneyAfterBattle:
-	.string "I think electricity is the most\n"
-	.string "important thing in our daily\l"
-	.string "lives.\p"
-	.string "If it weren't, people wouldn't\n"
-	.string "have made such a fuss when the\l"
-	.string "POWER PLANT went out of\l"
-	.string "commission.$"
+	.string "나는 역시\n"
+	.string "전기라고 생각한다.\p"
+	.string "그렇지 않다면 발전소가\n"
+	.string "움직이지 않는다고 해서 저렇게\l"
+	.string "모두가 허둥대지는 않을 거야$"
 
 Route12_Text_KyleRegister:
-	.string "I'll remember this.\n"
-	.string "Give me your number!$"
+	.string "이번 일을 기억해 두겠어.\n"
+	.string "전화번호를 알려줘!$"
 
 Route12_Text_KyleRematchIntro:
-	.string "Did you forget?\n"
-	.string "Let's see!$"
+	.string "잊어버린 건 아니겠지?\n"
+	.string "확인해 보자!$"
 
 Route12_Text_KyleRematchDefeat:
-	.string "You remembered.$"
+	.string "기억하고 있었구나.$"
 
 Route12_Text_KylePostRematch:
-	.string "The thrill of battle is almost\n"
-	.string "as good as a big catch!$"
+	.string "승부의 짜릿함도\n"
+	.string "대어를 낚는 것 못지않군!$"
 
 Route12_Text_FisherKyleSeen:
-	.string "Do you remember?$"
+	.string "너는 기억하고 있니...!?$"
 
 Route12_Text_FisherKyleBeaten:
-	.string "You do remember?$"
+	.string "기억하고 있냐고-!?$"
 
 Route12_Text_FisherKyleAfterBattle:
-	.string "The tug you feel on the ROD when\n"
-	.string "you hook a POKéMON…\p"
-	.string "That's the best feeling ever for\n"
-	.string "an angler like me.$"
+	.string "포켓몬이 낚일 때\n"
+	.string "낚싯대에 전해지는 그 손맛!\l"
+	.string "낚시의 묘미이지!$"
 
 Route12_EventScript_Sign::
 	msgbox Route12_Text_Sign, MSGBOX_SIGN
@@ -164,8 +164,8 @@ Route12_EventScript_FishingSign::
 	end
 
 Route12_Text_Sign:
-	.string "ROUTE 12\p"
-	.string "NORTH TO LAVENDER TOWN$"
+	.string "여기는 12번도로\n"
+	.string "북쪽 보라타운$"
 
 Route12_Text_FishingSpotSign:
-	.string "FISHING SPOT$"
+	.string "낚시 명소$"

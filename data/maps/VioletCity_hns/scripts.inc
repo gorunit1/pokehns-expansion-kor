@@ -391,63 +391,59 @@ VioletCity_EventScript_GymSign::
 	end
 
 VioletCity_Text_LiquidJustice:
-	.string "Look around!\p"
-	.string "It's easy to see what POKéMON\n"
-	.string "you can catch in an area without\l"
-	.string "having to run around in tall\l"
-	.string "grass all day!$"
+	.string "주위를 둘러봐!\p"
+	.string "풀숲을 온종일 헤매지 않아도\n"
+	.string "이 근처에서 잡을 수 있는\l"
+	.string "포켓몬을 쉽게 알 수 있지!$"
 
 VioletCity_Text_EarlAsksIfYouBeatFalkner:
-	.string "Hello!\n"
-	.string "You are trainer?\p"
-	.string "Battle GYM LEADER,\n"
-	.string "win you did?$"
+	.string "하-이 당신 트레이너로군요\n"
+	.string "체육관 관장에게는 이겼습니까?$"
 
 VioletCity_Text_VeryNiceIndeed:
-	.string "Ooh, la la!\n"
-	.string "Very indeed nice!$"
+	.string "그거 대-단하네요-!$"
 
 VioletCity_Text_FollowEarl:
-	.string "Is that so? Then study shall\n"
-	.string "you! Follow me!$"
+	.string "그-렇습니까?\n"
+	.string "그렇다면 공부-해야지요.\l"
+	.string "그럼 따라오시지요-$"
 
 VioletCity_Text_HereTeacherIAm:
-	.string "Here, teacher I am.\n"
-	.string "Good it is you study here!$"
+	.string "저는 여기 선생님입니다-!\p"
+	.string "당신이 여기서\n"
+	.string "공부-하면 좋겠네요-$"
 
 VioletCity_Text_Lass:
-	.string "Ghosts are rumored to appear\n"
-	.string "in SPROUT TOWER.\p"
-	.string "They say that GHOST-type\n"
-	.string "moves can bypass the defenses\p"
-	.string "of tough POKéMON like ONIX\n"
-	.string "and GEODUDE.$"
+	.string "모다피탑에 유령이 나온다는\n"
+	.string "소문이 있어.\p"
+	.string "고스트타입 기술은 롱스톤이나\n"
+	.string "꼬마돌처럼 튼튼한 포켓몬의\l"
+	.string "방어도 뚫는다더라.$"
 
 VioletCity_Text_Boy:
-	.string "Hey, you're a POKéMON trainer?\p"
-	.string "If you head to the ACADEMY,\n"
-	.string "you might learn something new!$"
+	.string "오옷 포켓몬 트레이너니?\p"
+	.string "학원에 가면\n"
+	.string "새로운 걸 배울 수 있을 거야!$"
 
 VioletCity_Text_Gramps:
-	.string "FALKNER, from the VIOLET\n"
-	.string "POKéMON GYM, is a fine trainer!\p"
-	.string "He inherited his father's gym\n"
-	.string "and has done a great job with\l"
-	.string "it.$"
+	.string "도라지시티 포켓몬체육관의\n"
+	.string "비상은 뛰어난 솜씨의 트레이너!\p"
+	.string "아버지의 뒤를 이어서\n"
+	.string "훌륭히 체육관을 지키고 있다네!$"
 
 VioletCity_Text_Youngster:
-	.string "I saw a wiggly tree up ahead!\p"
-	.string "If you touch it, it squirms\n"
-	.string "and dances! Cool!$"
+	.string "앞에서 움직이는 나무를 봤어!\p"
+	.string "건드리면 꿈틀거리면서\n"
+	.string "춤을 추더라! 멋져!$"
 
 VioletCity_Text_Sign:
 	.string "VIOLET CITY\p"
 	.string "The City of Nostalgic Scents$"
 
 VioletCity_Text_GymSign:
-	.string "VIOLET CITY POKéMON GYM\p"
-	.string "LEADER: FALKNER, The Elegant\n"
-	.string "Master of Flying POKéMON$"
+	.string "도라지시티 포켓몬체육관\n"
+	.string "관장 비상\l"
+	.string "화려한 비행포켓몬 조련사!$"
 
 VioletCity_Text_SproutTowerSign:
 	.string "SPROUT TOWER\p"
@@ -457,41 +453,42 @@ VioletCity_Text_EarlsAcademySign:
 	.string "EARL'S POKéMON ACADEMY$"
 
 VioletCity_Text_Pichu:
-	.string "PICHU: Chuuuu!$"
+	.string "피츄: 츄우우!$"
 
 VioletCity_Text_Bellsprout:
-	.string "BELLSPROUT: Sprouuuut.$"
+	.string "모다피: 모다아.$"
 
 VioletCity_Text_Rattata:
-	.string "RATTATA: RATTATARATTA!$"
+	.string "꼬렛: 꼬-렛$"
 
 VioletCity_Text_ElmName:
-	.string "PROF.ELM$"
+	.string "공박사$"
 
 VioletCity_Text_Elm_Call:
-	.string "PROF.ELM: Hello, {PLAYER}? We\n"
-	.string "discovered something about the EGG!\p"
-	.string "My assistant is at the POKéMON\n"
-	.string "CENTER in VIOLET CITY.\p"
-	.string "Could you talk to him?$"
+	.string "공박사: 여보세요 {PLAYER}{K_AYA}!\n"
+	.string "포켓몬의 알에 대해\l"
+	.string "알게 된 것이 있다!\p"
+	.string "도라지시티의 포켓몬센터에\n"
+	.string "내 조수가 있을 테니\l"
+	.string "얘기를 들어 보아라!$"
 
 VioletCity_Text_Kimono_Girl1:
-.string "Me oh my...\n"
-.string "That EGG must be...!$"
+	.string "어머 그 알은...!$"
 
 VioletCity_Text_Kimono_Girl2:
-.string "I see...\p"
-.string "So it was handed from MR. POKéMON\n"
-.string "to PROF.ELM, then from \l"
-.string "PROF.ELM to you.\p"
-.string "Now I get it...$"
+	.string "흐으음 역시...\n"
+	.string "포켓몬 할아버지로부터\l"
+	.string "공박사님에게\p"
+	.string "그리고 공박사님으로부터\n"
+	.string "당신에게\p"
+	.string "그렇군요...$"
 
 VioletCity_Text_Kimono_Girl3:
-.string "That EGG is truly an important EGG.\p"
-.string "Please do take good care of it\n"
-.string "for me. Is that understood?$"
+	.string "그건 정말 소중한 알이니\n"
+	.string "확실히 키워주세요.\p"
+	.string "알겠지요?$"
 
 VioletCity_Text_Kimono_Girl4:
-.string "I am counting on you.$"
+	.string "그럼 부탁해요-$"
 
 

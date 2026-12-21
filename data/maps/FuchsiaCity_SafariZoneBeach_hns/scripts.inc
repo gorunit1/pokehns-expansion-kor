@@ -61,16 +61,16 @@ SafariZoneFuchsia_Approved::
 	return
 
 SafariZoneFuchsia_Text_Attendant1:
-	.string "This area requires\n"
-	.string "SAFARI LEVEL 2.$"
+	.string "이 구역에 들어가려면\n"
+	.string "사파리레벨2가 필요합니다.$"
 
 SafariZoneFuchsia_Text_Attendant2:
-	.string "This area requires\n"
-	.string "SAFARI LEVEL 3.$"
+	.string "이 구역에 들어가려면\n"
+	.string "사파리레벨3가 필요합니다.$"
 
 SafariZoneFuchsia_Text_Attendant3:
-	.string "This area requires\n"
-	.string "SAFARI LEVEL 4.$"
+	.string "이 구역에 들어가려면\n"
+	.string "사파리레벨4가 필요합니다.$"
 
 SafariZoneFuchsia_Text_Approved:
-	.string "Go right ahead.$"
+	.string "그럼 지나가세요.$"

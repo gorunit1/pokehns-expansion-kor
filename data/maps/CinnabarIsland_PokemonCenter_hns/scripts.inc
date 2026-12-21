@@ -15,10 +15,10 @@ CinnabarIsland_PokemonCenter_EventScript_Fisher::
 	end
 
 CinnabarIsland_PokemonCenter1F_Text_CooltrainerF:
-	.string "CINNABAR GYM's BLAINE apparently\n"
-	.string "lives alone in the SEAFOAM ISLANDS\l"
-	.string "cave…$"
+	.string "홍련마을 체육관의 강연님\n"
+	.string "쌍둥이섬의 동굴에\l"
+	.string "혼자서 있다고 한다...$"
 
 CinnabarIsland_PokemonCenter1F_Text_Fisher:
-	.string "It's been a year since the volcano\n"
-	.string "erupted.$"
+	.string "여기 화산이 분화한 것은\n"
+	.string "1년 전이야.$"

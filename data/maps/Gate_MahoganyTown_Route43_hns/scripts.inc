@@ -11,10 +11,10 @@ Gate_MahoganyTown_Route43_EventScript_CopAfter::
 	end
 
 Route43MahoganyGate_Text_Officer:
-    .string "Only people headed up to LAKE OF\n"
-    .string "RAGE have been through here lately.$"
+	.string "최근 분노의 호수로\n"
+	.string "가는 사람뿐이란다.$"
 
 Route43MahoganyGate_Text_Officer_RocketsCleared:
-    .string "Nobody goes up to LAKE OF RAGE\n"
-    .string "these days.$"
+	.string "최근 분노의 호수에\n"
+	.string "아무도 가지 않는단다!$"
 

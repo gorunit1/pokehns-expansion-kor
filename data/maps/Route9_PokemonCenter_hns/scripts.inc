@@ -17,11 +17,12 @@ Route9_PokemonCenter_EventScript_Engineer2::
 	end
 
 Route9_PokemonCenter_Text_Engineer1:
-	.string "Sometimes us engineers come here\n"
-	.string "for our break. Or just to get away\l"
-	.string "from our MANAGER.\p"
-	.string "That guy is crazy.$"
+	.string "우리 기술자들은 가끔\n"
+	.string "여기서 쉬곤 하지.\p"
+	.string "소장님을 피해서\n"
+	.string "오는 경우도 있지만.\p"
+	.string "그 양반 정말 못 말리겠어.$"
 
 Route9_PokemonCenter_Text_Engineer2:
-	.string "The POWER PLANT is very remote, so\n"
-	.string "I travel far for work.$"
+	.string "발전소는 아주 외진 곳에 있어서\n"
+	.string "출근하려면 한참을 가야 해.$"

@@ -18,23 +18,24 @@ FuchsiaCity_EventScript_BaobaCall::
 	end
 
 FuchsiaCity_Text_BaobaName:
-	.string "BAOBA$"
+	.string "바오바$"
 
 FuchsiaCity_Text_Baoba:
-	.string "WARDEN BAOBA: {PLAYER}!\p"
-	.string "This is WARDEN BAOBA.\p"
-	.string "Something awful has happened!\n"
-	.string "My old SAFARI ZONE in FUCHSIA CITY\l"
-	.string "was bought out and reopened!\p"
-	.string "And apparently it has exotic new\n"
-	.string "POKéMON!\p"
-	.string "It's hurting my business!\p"
-	.string "{PLAYER}, you must venture into the\n"
-	.string "new SAFARI ZONE and catch a POKéMON\l"
-	.string "to show me. I must know about these\l"
-	.string "'exotic' POKéMON.\p"
-	.string "Please {PLAYER}, my business depends\n"
-	.string "on you!$"
+	.string "바오바: {PLAYER}!\p"
+	.string "나야 사파리 원장 바오바!\p"
+	.string "큰일이 났어!\p"
+	.string "연분홍시티에 있던 내 사파리존이\n"
+	.string "팔려서 다시 문을 열었단다!\p"
+	.string "게다가 처음 보는\n"
+	.string "희귀한 포켓몬까지 있다더군!\p"
+	.string "덕분에 내 장사가\n"
+	.string "잘 안 되고 있어!\p"
+	.string "{PLAYER}! 새로운 사파리에 가서\n"
+	.string "포켓몬을 잡아 보여주렴.\p"
+	.string "그 희귀한 포켓몬에 대해\n"
+	.string "알아야겠어.\p"
+	.string "부탁한다 {PLAYER}!\n"
+	.string "내 사업이 네게 달렸어!$"
 
 FuchsiaCity_EventScript_Dratini::
 	lock
@@ -97,27 +98,27 @@ FuchsiaCity_EventScript_SafariZone::
 	end
 
 FuchsiaCity_Text_Youngster:
-	.string "One of the ELITE FOUR used to be\n"
-	.string "the LEADER of FUCHSIA's GYM.$"
+	.string "지금 사천왕 중 한 명은\n"
+	.string "연분홍시티 체육관의\l"
+	.string "체육관 관장이었어!$"
 
 FuchsiaCity_Text_PokefanM:
-	.string "KOGA's daughter succeeded him as\n"
-	.string "the GYM LEADER after he joined the\l"
-	.string "ELITE FOUR.$"
+	.string "현재의 체육관 관장은\n"
+	.string "사천왕이 된\l"
+	.string "독수님의 따님이야!$"
 
 FuchsiaCity_Text_Teacher:
-	.string "The SAFARI ZONE is under new\n"
-	.string "management.\p"
-	.string "And it has tons of new POKéMON!$"
+	.string "사파리존의 경영자가 바뀌었대.\p"
+	.string "새로운 포켓몬도 아주 많고 말이야!$"
 
 FuchsiaCity_Text_Sign:
-	.string "FUCHSIA CITY\p"
-	.string "Behold! It's Passion Pink!$"
+	.string "이곳은 연분홍시티\n"
+	.string "연분홍은 핑크빛의 화려한 색깔$"
 
 FuchsiaCity_Text_GymSign:
-	.string "FUCHSIA CITY POKéMON GYM\n"
-	.string "LEADER: JANINE\p"
-	.string "The Poisonous Ninja Master$"
+	.string "연분홍시티 포켓몬체육관\n"
+	.string "관장 도희\l"
+	.string "독에 대한 것이라면 전문가$"
 
 FuchsiaCity_Text_SafariZoneOfficeSign:
 	.string "There's a notice here…\p"
@@ -125,9 +126,8 @@ FuchsiaCity_Text_SafariZoneOfficeSign:
 	.string "further notice.$"
 
 FuchsiaCity_Text_SafariZone:
-	.string "SAFARI ZONE\n"
-	.string "NOW OWNED BY\l"
-	.string "DEVON CORP.$"
+	.string "사파리존\n"
+	.string "현재 데봉 코포레이션 소유$"
 
 FuchsiaCity_Text_SafariZoneClosedSign:
 	.string "The WARDEN is traveling abroad.\p"

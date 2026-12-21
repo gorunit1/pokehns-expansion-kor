@@ -63,30 +63,35 @@ OlivineCity_PortInside_Movement_OakLeave:
 	step_end
 
 OlivineCity_PortInside_Text_Nationaldex1:
-	.string "PROF.OAK: Hello!\n"
-	.string "You are starting to have the\l"
-	.string "attitude of a CHAMPION, {PLAYER}!\p"
-	.string "It's time for your POKéDEX to\n"
-	.string "match who you are.\p"
-	.string "Let me see your POKéDEX for a\n"
-	.string "second.\p"
-	.string "I'll upgrade your POKéDEX with the\n"
-	.string "NATIONAL MODE.$"
+	.string "오박사: 오오 {PLAYER}{K_AYA}!\n"
+	.string "어딘지 모르게 챔피언다운\l"
+	.string "분위기가 나는구나!\p"
+	.string "챔피언이 되었으니까\n"
+	.string "포켓몬 도감도\l"
+	.string "그 위치에 어울리는 것으로\l"
+	.string "마련해야 한다.\p"
+	.string "그럼 도감을 꺼내 보아라!\n"
+	.string "내가 전국도감으로\l"
+	.string "파워업을 해주마!$"
 OlivineCity_PortInside_Text_Nationaldex2:
-	.string "{PLAYER}'s POKéDEX was upgraded\n"
-	.string "with the NATIONAL MODE!$"
+	.string "{PLAYER}의 포켓몬 도감이\n"
+	.string "전국판이 되었다!$"
 OlivineCity_PortInside_Text_Nationaldex3:
-	.string "PROF.OAK: It won't be easy to\n"
-	.string "complete the NATIONAL POKéDEX...\p"
-	.string "However, I'm sure you will make\n"
-	.string "honest attempt on our behalf!$"
+	.string "오박사: 전국도감을\n"
+	.string "완성시키는 일은\l"
+	.string "힘들지 않을까 생각하지만...\l"
+	.string "꼭 열심히 해주었으면 좋겠구나!$"
 OlivineCity_PortInside_Text_Nationaldex4:
-	.string "Oh, time flies!\p"
-	.string "I have a radio show to record at\n"
-	.string "GOLDENROD RADIO TOWER.\p"
-	.string "You must be heading for KANTO.\p"
-	.string "If you come near PALLET TOWN, do\n"
-	.string "drop by my POKéMON RESEARCH LAB!$"
+	.string "어이쿠!\n"
+	.string "벌써 시간이 이렇게 되었구나!\p"
+	.string "이제부터 금빛 라디오방송국에서\n"
+	.string "방송 녹음을 해야 한단다.\p"
+	.string "너는 드디어 지금부터\n"
+	.string "관동지방을 향하겠지?\p"
+	.string "태초마을이라는 마을에\n"
+	.string "내 연구소가 있다.\p"
+	.string "근처까지 오게 된다면\n"
+	.string "도감을 보이러 오도록 해라!$"
 
 OlivinePort_EventScript_CooltrainerF::
 	msgbox OlivinePort_Text_CooltrainerF, MSGBOX_NPC
@@ -254,61 +259,65 @@ OlivinePort_Movement_BoatLeave:
 	step_end
 
 OlivinePort_Text_NoPass:
-    .string "{PLAYER} tried to show the\n"
-    .string "{STR_VAR_1}…\p"
-    .string "…But no {STR_VAR_1}!\p"
-    .string "Sorry!\n"
-    .string "You may board only if you have an\l"
-    .string "{STR_VAR_1}.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "{STR_VAR_1}{K_EULREUL} 보여주려고 했지만...\p"
+	.string "...{STR_VAR_1}{K_IGA} 없다!\p"
+	.string "죄송합니다!\n"
+	.string "{STR_VAR_1}{K_IGA} 있어야만\l"
+	.string "배에 타실 수 있습니다.$"
 
 OlivinePort_Text_SailorGetOnBoard:
-    .string "We're departing soon.\n"
-    .string "Please get on board.$"
+	.string "곧 출항합니다.\n"
+	.string "승선해 주십시오.$"
 
 OlivinePort_Text_CantBoard:
     .string "Sorry. You can't board now.$"
 
 OlivinePort_Text_WhereSail:
-    .string "Where would you like to sail?$"
+	.string "어디로 가시겠습니까?$"
 
 OlivinePort_Text_AskBoard:
-    .string "Welcome to FAST SHIP S.S.AQUA.\p"
-    .string "Will you be boarding today?$"
+	.string "쾌속선 아쿠아호에 잘 왔습니다!\p"
+	.string "오늘 승선하시겠습니까?$"
 
 OlivinePort_Text_AskTicket:
     .string "May I see your S.S.TICKET?$"
 
 OlivinePort_Text_ComeAgain:
-    .string "We hope to see you again!$"
+	.string "그럼 다음에 또 이용해 주세요\n"
+	.string "기다리고 있겠습니다!$"
 
 OlivinePort_Text_FlashTicket:
-    .string "{PLAYER} flashed the S.S.TICKET.\p"
-    .string "That's it. Thank you!$"
+	.string "{PLAYER}{K_EUNNEUN} 관계자에게\n"
+	.string "승선티켓을 보여줬다!\p"
+	.string "확인됐습니다. 감사합니다!$"
 
 OlivinePort_Text_NoTicket:
-    .string "{PLAYER} tried to show the\n"
-    .string "S.S.TICKET…\p"
-    .string "…But no TICKET!\p"
-    .string "Sorry!\n"
-    .string "You may board only\l"
-    .string "if you have an S.S.TICKET.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "승선티켓을 보여주려고 했다.\p"
+	.string "...티켓이 없다.\p"
+	.string "죄송합니다!\n"
+	.string "승선티켓이 있어야\l"
+	.string "승선하실 수 있습니다.$"
 
 OlivinePort_Text_FishingGuru1:
-    .string "SHELLDER are easy to catch here.\p"
-    .string "They're kind of rare elsewhere.$"
+	.string "여기서는 셀러가 잘 잡혀.\p"
+	.string "다른 곳에서는 좀 드문 편이지.$"
 
 OlivinePort_Text_FishingGuru2:
-    .string "How many RODS do you have?\p"
-    .string "Different RODS catch different\n"
-    .string "POKéMON.$"
+	.string "낚싯대는 몇 종류 가지고 있니?\p"
+	.string "다른 낚싯대를 쓰면\n"
+	.string "다른 포켓몬이 잡히지.$"
 
 OlivinePort_Text_Youngster:
-    .string "S.S.AQUA uses jets to skim\n"
-    .string "over the waves!$"
+	.string "아쿠아호를 달리게 하는 건\n"
+	.string "제트의 힘이다!\p"
+	.string "수면에 살짝 떠올라\n"
+	.string "밀치며 간단다!$"
 
 OlivinePort_Text_CooltrainerF:
-    .string "There are lots of POKéMON in KANTO.\p"
-    .string "I wish I could go…$"
+	.string "관동에는 포켓몬이 많다는데.\p"
+	.string "나도 가보고 싶어...$"
 
 OlivinePort_Text_SailorBeforeHOF:
     .string "We don't want you to fall into the\n"

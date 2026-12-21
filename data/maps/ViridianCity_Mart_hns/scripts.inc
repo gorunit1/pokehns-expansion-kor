@@ -10,9 +10,11 @@ ViridianCity_Mart_EventScript_Cooltrainer::
 	end
 
 ViridianMart_Text_Lass:
-	.string "The GYM LEADER here is totally cool.$"
+	.string "이 마을의 체육관 관장\n"
+	.string "굉장히 쿨하고 멋있어!$"
 
 ViridianMart_Text_CooltrainerM:
-	.string "Have you been to CINNABAR?\p"
-	.string "It's an island way south of here.$"
+	.string "홍련마을에는 갔다 왔어?\p"
+	.string "여기서 먼 남쪽에 있는 섬이\n"
+	.string "홍련마을이야!$"
 

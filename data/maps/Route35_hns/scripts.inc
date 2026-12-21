@@ -109,135 +109,148 @@ Route35_EventScript_Item_ParalyzeHeal::
 	end
 
 Route35_Text_CamperIvanSeen:
-	.string "I've been getting POKéMON data off\n"
-	.string "my radio. I think I'm good.$"
+	.string "라디오에서 여러 가지 포켓몬의\n"
+	.string "정보를 수집하고 있으니까\l"
+	.string "꽤 강할 것이라고 생각해.$"
 
 Route35_Text_CamperIvanBeaten:
-	.string "I give!$"
+	.string "항복이야!$"
 
 Route35_Text_CamperIvanAfter:
-	.string "Music on the radio changes the\n"
-	.string "moods of wild POKéMON.$"
+	.string "라디오 방송국의 음악을 듣고\n"
+	.string "야생 포켓몬이 활발해지거나\l"
+	.string "얌전해지기도 한단다!$"
 
 Route35_Text_CamperElliotSeen:
-	.string "I'm gonna show my girlfriend I'm\n"
-	.string "hot stuff!$"
+	.string "좋아! 여자친구한테\n"
+	.string "멋진 모습을 보여 주지!$"
 
 Route35_Text_CamperElliotBeaten:
-	.string "I wish you would have lost for me…$"
+	.string "너...\n"
+	.string "좀 져 달라고...$"
 
 Route35_Text_CamperElliotAfter:
-	.string "I was humiliated in front of my\n"
-	.string "girlfriend…$"
+	.string "여자친구한테 꼴사나운 모습을\n"
+	.string "보여주고 말았네...$"
 
 Route35_Text_PicnickerBrookeSeen:
-	.string "My boyfriend's weak, so I can't rely\n"
-	.string "on him.$"
+	.string "내 남자친구는 약해서\n"
+	.string "의지가 되질 않아...$"
 
 Route35_Text_PicnickerBrookeBeaten:
-	.string "Oh, my! You're so strong!$"
+	.string "어머 강하네!$"
 
 Route35_Text_PicnickerBrookeAfter:
-	.string "I can count on my POKéMON more than\n"
-	.string "my boyfriend.$"
+	.string "남자친구보다 포켓몬이 더\n"
+	.string "의지할 만하다는 것도 문제야$"
 
 Route35_Text_PicnickerKimSeen:
-	.string "Are you going to the GYM? Me too!$"
+	.string "너 포켓몬체육관에 가고 있니?\n"
+	.string "나도 그렇거든.$"
 
 Route35_Text_PicnickerKimBeaten:
-	.string "Oh. I couldn't win…$"
+	.string "으-음 이길 수가 없어.$"
 
 Route35_Text_PicnickerKimAfter:
-	.string "The GYM BADGES are pretty. I collect\n"
-	.string "them.$"
+	.string "체육관에서 받을 수 있는 배지\n"
+	.string "예뻐서 모으고 있어.$"
 
 Route35_Text_BirdKeeperBryanSeen:
-	.string "What kinds of BALLS do you use?$"
+	.string "너 포켓몬을 잡을 때\n"
+	.string "어떤 볼을 사용해?$"
 
 Route35_Text_BirdKeeperBryanBeaten:
-	.string "Yikes! Not fast enough!$"
+	.string "이야\n"
+	.string "스피드가 부족하구나.$"
 
 Route35_Text_BirdKeeperBryanAfter:
-	.string "Some POKéMON flee right away.\p"
-	.string "Try catching them with KURT's\n"
-	.string "FAST BALL.\p"
-	.string "Whenever I find a ASPEAR BERRY, I\n"
-	.string "take it to KURT.\p"
-	.string "He turns it into a custom BALL.$"
+	.string "금방 도망가 버리는 포켓몬은\n"
+	.string "강집 할아버지의\l"
+	.string "스피드볼로 잡아봐!\p"
+	.string "나는 배리열매를 발견할 때마다\n"
+	.string "강집 할아버지한테 가지고 가서\l"
+	.string "특수한 볼을 만들어 달라고 해.$"
 
 Route35_Text_JugglerIrwinSeen:
-	.string "Behold my graceful BALL dexterity!$"
+	.string "보아라!\n"
+	.string "이 화려한 볼 놀림을!$"
 
 Route35_Text_JugglerIrwinBeaten:
-	.string "Whew! That was a jolt!$"
+	.string "휴- 짜릿짜릿했어.$"
 
 Route35_Text_JugglerIrwinAfter:
-	.string "I was going to dazzle you with my\n"
-	.string "prize POKéMON.\p"
-	.string "But your prowess electrified me!$"
+	.string "자랑스러운 포켓몬으로\n"
+	.string "짜릿하게 해주려고 했는데\l"
+	.string "너의 강함에 짜릿해졌어.$"
 
 Route35_Text_BugCatcherArnieSeen:
-	.string "I'll go anywhere if bug POKéMON\n"
-	.string "appear there.$"
+	.string "벌레포켓몬이 있다면\n"
+	.string "어떤 곳이든 찾아갈 거야$"
 
 Route35_Text_BugCatcherArnieBeaten:
-	.string "Huh? I shouldn't have lost that…$"
+	.string "어라?\n"
+	.string "질 리가 없는데...$"
 
 Route35_Text_BugCatcherArnieAfter:
-	.string "My VENONAT won me the Bug-Catching\n"
-	.string "Contest at the NATIONAL PARK.$"
+	.string "나의 소중한 콘팡은\n"
+	.string "공원의 곤충채집 대회에서\l"
+	.string "우승했던 때의 포켓몬이야.$"
 
 Route35_Text_IrwinRegister:
-	.string "I was going to dazzle you with my\n"
-	.string "prize POKéMON.\p"
-	.string "But your prowess electrified me!$"
+	.string "자랑스러운 포켓몬으로\n"
+	.string "짜릿하게 해주려고 했는데\l"
+	.string "너의 강함에 짜릿해졌어.$"
 
 Route35_Text_ArnieRegister:
-	.string "My VENONAT won me the Bug-Catching\n"
-	.string "Contest at the NATIONAL PARK.$"
+	.string "나의 소중한 콘팡은\n"
+	.string "공원의 곤충채집 대회에서\l"
+	.string "우승했던 때의 포켓몬이야.$"
 
 Route35_Text_ArnieRematchIntro:
-	.string "I'll go anywhere if bug POKéMON\n"
-	.string "appear there.$"
+	.string "벌레포켓몬이 있다면\n"
+	.string "어떤 곳이든 찾아갈 거야$"
 
 Route35_Text_ArnieRematchDefeat:
-	.string "Huh? I shouldn't have lost that…$"
+	.string "어라?\n"
+	.string "질 리가 없는데...$"
 
 Route35_Text_ArniePostRematch:
-	.string "My VENONAT won me the Bug-Catching\n"
-	.string "Contest at the NATIONAL PARK.$"
+	.string "나의 소중한 콘팡은\n"
+	.string "공원의 곤충채집 대회에서\l"
+	.string "우승했던 때의 포켓몬이야.$"
 
 Route35_Text_BugCatcherArnieYanma:
 	.string "Wow… Look at all those YANMA!\p"
 	.string "I'm so blown away, I can't move.$"
 
 Route35_Text_FirebreatherWaltSeen:
-	.string "I'm practicing my fire breathing.$"
+	.string "이런 곳에서\n"
+	.string "불을 뿜는 연습을!$"
 
 Route35_Text_FirebreatherWaltBeaten:
-	.string "Ow! I scorched the tip of my nose!$"
+	.string "아뜨뜨뜨\n"
+	.string "코끝이 타버렸어.$"
 
 Route35_Text_FirebreatherWaltAfter:
-	.string "The POKéMON March on the radio\n"
-	.string "lures wild POKéMON.$"
+	.string "라디오로 포켓몬마치를 듣고 있으면\n"
+	.string "평상시보다 포켓몬이 기운이 넘친다!$"
 
 Route35_Text_OfficerDirkSeen:
-	.string "Danger lurks in the night!$"
+	.string "밤은 위험이 가득하다!$"
 
 Route35_Text_OfficerDirkBeaten:
-	.string "Whoops!$"
+	.string "이런 이런.$"
 
 Route35_Text_OfficerDirkAfter:
-	.string "You know, night time is fun in its\n"
-	.string "own ways.\p"
-	.string "But don't overdo it, OK?$"
+	.string "밤은 밤대로 즐겁다고\n"
+	.string "그럼 너무 무리하지 말라고$"
 
 Route35_Text_OfficerDirkTough:
 	.string "Your POKéMON look pretty tough.\p"
 	.string "You could go anywhere safely.$"
 
 Route35_Text_Sign:
-	.string "ROUTE 35$"
+	.string "35번도로$"
 
 Route35_Text_Sign2:
-	.string "NATIONAL PARK GATE$"
+	.string "자연공원 게이트$"

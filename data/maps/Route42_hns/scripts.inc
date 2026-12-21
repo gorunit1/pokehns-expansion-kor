@@ -132,30 +132,31 @@ Route42_Movement_Eusine2:
 	step_end
 
 Route42_Text_EusineAdmireSuicune:
-	.string "EUSINE: SUICUNE...\n"
-	.string "How brave it is!\p"
-	.string "How refreshing it is!\n"
-	.string "How beautiful it is!\p"
-	.string "And how quickly it moves!$"
+	.string "수호: 스이쿤...\n"
+	.string "어쩜 그렇게 용감하고\l"
+	.string "어쩜 그렇게 윤기나고\l"
+	.string "어쩜 그렇게 아름답고\l"
+	.string "어쩜 그렇게 민첩한가!$"
 
 Route42_Text_EusineJealous:
-	.string "{PLAYER}!\p"
-	.string "You seem to be around where\n"
-	.string "SUICUNE would appear.\p"
-	.string "Well, that's OK.\l"
-	.string "My desire to search for\n"
-	.string "SUICUNE is far beyond yours...\p"
-	.string "My grandpa was... quite into\n"
-	.string "myths.\p"
-	.string "I've heard so many stories\n"
-	.string "about SUICUNE from him.$"
+	.string "{PLAYER}{K_AYA}!\n"
+	.string "너는 항상 스이쿤이\l"
+	.string "나타나는 장소에 있구나.\p"
+	.string "뭐 좋아.\n"
+	.string "스이쿤을 쫓는 마음은\l"
+	.string "내 쪽이 위야.\p"
+	.string "나의 조부는...\n"
+	.string "전설을 많이 아는 사람이라\l"
+	.string "특히 스이쿤에 대해서는\l"
+	.string "어릴 때부터\l"
+	.string "몇 번이나 들었었지.$"
 
 Route42_Text_EusineWontGiveUp:
-	.string "SUICUNE...\n"
-	.string "I won't stop following you\l"
-	.string "until I've found out what\l"
-	.string "you're after...\p"
-	.string "You hear me!$"
+	.string "스이쿤...\p"
+	.string "네가 어디로 향하고 있는지\n"
+	.string "그것을 알 때까지\l"
+	.string "난 쫓아갈 것이다...\p"
+	.string "알았지!$"
 
 
 Route42_EventScript_Tully::
@@ -226,84 +227,80 @@ Route42_EventScript_Item_UltraBall::
 	end
 
 Route42_Text_FisherTullySeen:
-	.string "Let me demonstrate the power\n"
-	.string "of the POKéMON I caught!$"
+	.string "내가 낚아 올린 포켓몬\n"
+	.string "얼마나 강한지 보여주겠다!$"
 
 Route42_Text_FisherTullyBeaten:
-	.string "What? That's not right.\n"
-	.string "I can't believe this!$"
+	.string "얼씨구? 이상하네.\n"
+	.string "믿을 수가 없군!$"
 
 Route42_Text_FisherTullyAfter:
-	.string "I want to become the trainer\n"
-	.string "CHAMP using the POKéMON I\l"
-	.string "caught myself.\p"
-	.string "That's the best part of fishing!$"
+	.string "홋홋호 낚아 올린 포켓몬으로\n"
+	.string "최강의 트레이너를 목표로 삼겠어!\l"
+	.string "이것이야말로 낚시꾼의 묘미$"
 
 Route42_Text_HikerBenjaminSeen:
-	.string "Ah, it's good to be outside!\n"
-	.string "I feel so free!$"
+	.string "아 바깥에 나오니 좋구나!\n"
+	.string "자유로운 기분이야!$"
 
 Route42_Text_HikerBenjaminBeaten:
-	.string "Gahahah! That was a good\n"
-	.string "battle!$"
+	.string "가하하!\n"
+	.string "좋은 승부였어!$"
 
 Route42_Text_HikerBenjaminAfter:
-	.string "Losing feels insignificant\n"
-	.string "if you look up at the big sky!$"
+	.string "커다란 하늘을 올려다보면\n"
+	.string "진 것 따위는 사소해 보이지!$"
 
 Route42_Text_PokemaniacShaneSeen:
-	.string "HEY!\p"
-	.string "This is my secret place!\n"
-	.string "Get lost, you outsider!$"
+	.string "어이!\p"
+	.string "이 주변은 비밀의 낚시터란다.\n"
+	.string "이방인은 소란피우지 말아줘!$"
 
 Route42_Text_PokemaniacShaneBeaten:
-	.string "I should have used my\n"
-	.string "MOON STONE…$"
+	.string "아아 달의돌을\n"
+	.string "사용하는 게 좋았으려나$"
 
 Route42_Text_PokemaniacShaneAfter:
-	.string "You're working on a POKéDEX?\p"
-	.string "Wow, you must know some\n"
-	.string "pretty rare POKéMON!\p"
-	.string "May I please see it?\n"
-	.string "Please?$"
+	.string "호오 포켓몬 도감을 만들고 있어?\n"
+	.string "그럼 진귀한 포켓몬이라든가\l"
+	.string "여러 가지를 알고 있겠구나?\p"
+	.string "저기 나한테도 도감 보여줘.$"
 
 Route42_Text_Sign1:
-	.string "ROUTE 42\p"
-	.string "ECRUTEAK CITY - MAHOGANY TOWN$"
+	.string "여기는 42번도로\n"
+	.string "동쪽 황토마을$"
 
 Route42_Text_MtMortarSign1:
-	.string "MT.MORTAR\p"
-	.string "WATERFALL CAVE INSIDE$"
+	.string "절구산\n"
+	.string "안은 큰 폭포의 동굴$"
 
 Route42_Text_TullyRegister:
-	.string "I want to become the trainer\n"
-	.string "CHAMP using the POKéMON I\l"
-	.string "caught myself.\p"
-	.string "That's the best part of fishing!$"
+	.string "홋홋호 낚아 올린 포켓몬으로\n"
+	.string "최강의 트레이너를 목표로 삼겠어!\l"
+	.string "이것이야말로 낚시꾼의 묘미$"
 
 Route42_Text_TullyRematchIntro:
-	.string "Let me demonstrate the power\n"
-	.string "of the POKéMON I caught!$"
+	.string "내가 낚아 올린 포켓몬\n"
+	.string "얼마나 강한지 보여주겠다!$"
 
 Route42_Text_TullyRematchDefeat:
-	.string "What? That's not right.\n"
-	.string "I can't believe this!$"
+	.string "얼씨구? 이상하네.\n"
+	.string "믿을 수가 없군!$"
 
 Route42_Text_TullyPostRematch:
-	.string "I want to become the trainer\n"
-	.string "CHAMP using the POKéMON I\l"
-	.string "caught myself.\p"
-	.string "That's the best part of fishing!$"
+	.string "홋홋호 낚아 올린 포켓몬으로\n"
+	.string "최강의 트레이너를 목표로 삼겠어!\l"
+	.string "이것이야말로 낚시꾼의 묘미$"
 
 Route42_Text_TullyHasItem:
-	.string "Hey! I found something\n"
-	.string "while I was fishing!\p"
-	.string "Here, you can have it!$"
+	.string "이봐! 낚시를 하다가\n"
+	.string "뭔가 낚아 올렸어!\p"
+	.string "자 네가 가져가게!$"
 
 Route42_Text_TullyGaveItem:
-	.string "I'll let you know if I\n"
-	.string "reel in anything else!$"
+	.string "또 뭔가 낚아 올리면\n"
+	.string "알려주겠네!$"
 
 Route42_Text_TullyNoRoom:
-	.string "Hmm, your BAG is full.\p"
-	.string "Come back when you have room.$"
+	.string "음 가방이 가득하구먼.\p"
+	.string "짐을 정리하고 다시 오게!$"

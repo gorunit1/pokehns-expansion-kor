@@ -186,18 +186,18 @@ Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation:
 	.string "It's like they have the will to live.$"
 
 Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers:
-	.string "I'm trying to be like my big sisters.\n"
-	.string "I'm growing flowers, too!\p"
-	.string "Here you go!\n"
-	.string "It's for you!$"
+	.string "언니들을 본받아서\n"
+	.string "열심히 꽃을 키우고 있어.\p"
+	.string "\n"
+	.string "자! 이거 줄게!$"
 
 Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries:
-	.string "You can plant a BERRY and grow it big,\n"
-	.string "or you can make a POKéMON hold it.\p"
-	.string "But now they have a machine that mixes\n"
-	.string "up different BERRIES and makes candies\l"
-	.string "for POKéMON.\p"
-	.string "I want some candy, too.$"
+	.string "나무열매는 심어서 자라게 하거나\n"
+	.string "포켓몬한테 지니게 할 수 있어.\p"
+	.string "그런데 최근에는 여러 나무열매를 섞으면\n"
+	.string "포켓몬의 과자를 만들어주는 기계가\l"
+	.string "있다고 하더라고\p"
+	.string "나도 과자 먹고 싶어-$"
 
 SootopolisCity_Text_NameIsKiriHaveOneOfThese:
 	.string "Hi, what's your name?\p"

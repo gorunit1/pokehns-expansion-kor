@@ -22,19 +22,23 @@ LavenderTown_House1_EventScript_Marowak::
 	end
 
 LavenderTown_House1_Text_Girl:
-	.string "Can you believe it?\p"
-	.string "Some people get bored with taking\n"
-	.string "care of POKéMON.\p"
-	.string "GRANPDA takes in such poor homeless\n"
-	.string "POKéMON and takes care of them.$"
+	.string "저기 너 믿어지니?\p"
+	.string "자신의 포켓몬한테 질려서\n"
+	.string "도중에 돌보지 않게 되는\l"
+	.string "사람이 있어\p"
+	.string "할아버지는\n"
+	.string "그렇게 버려진 포켓몬을\l"
+	.string "맡아서 키우고 있어$"
 LavenderTown_House1_Text_Guy:
-	.string "MR. FUJI does live here but he's\n"
-	.string "away now. He should be at the\l"
-	.string "SOUL HOUSE.$"
+	.string "등나무노인의 집은\n"
+	.string "확실히 여기지만...\l"
+	.string "지금은 안 계세요\p"
+	.string "영혼의 집에\n"
+	.string "가 보세요$"
 LavenderTown_House1_Text_Marowak:
 	.string ".............................$"
 
 LavenderTown_House1_Text_Marowak2:
-	.string "The MAROWAK is quiet, though it\n"
-	.string "appears quite happy.$"
+	.string "텅구리는 조용하지만\n"
+	.string "무척 행복해 보인다.$"
 

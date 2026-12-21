@@ -22,9 +22,8 @@ EventTicket_Text_ShowEonTicket:
 
 #if IS_HNS
 EventTicket_Text_SouthernIslandSailBack:
-	.string "Aye, mate, there's nothing here to\n"
-	.string "see or do on this forgettable island.\p"
-	.string "What say we sail back to OLIVINE?$"
+	.string "아무것도 없는 시시한 섬이구만...\p"
+	.string "담청시티로 돌아갈래?$"
 #else
 EventTicket_Text_SouthernIslandSailBack:
 	.string "Aye, mate, there's nothing here to\n"
@@ -34,16 +33,16 @@ EventTicket_Text_SouthernIslandSailBack:
 
 
 EventTicket_Text_SailHome:
-	.string "Aye, right, then!\n"
-	.string "Sail home we will!$"
+	.string "좋아! 그럼 돌아가자고!$"
 
 EventTicket_Text_AsYouLike:
-	.string "Aye, right, as you like, then.$"
+	.string "그러냐\n"
+	.string "뭐 마음대로 해$"
 
 SouthernIsland_Interior_Text_Sign:
 	.string "“All dreams are but another reality.\n"
 	.string "Never forget…”$"
 
 SouthernIsland_Exterior_Text_Sign:
-	.string "“Those whose memories fade seek to\n"
-	.string "carve them in their hearts…”$"
+	.string "(기억이 흐려지는 자는\n"
+	.string "마음에 새기는 것을 희망한다...)$"

@@ -23,25 +23,26 @@ SaffronCity_PokemonCenter_EventScript_Youngster::
 	end
 
 SaffronCity_PokemonCenter1F_Text_Teacher:
-	.string "What are JOHTO's POKéMON CENTERS\n"
-	.string "like?\p"
-	.string "…Oh, I see. So they're not much\n"
-	.string "different from the ones in KANTO.\p"
-	.string "I can go to JOHTO without\n"
-	.string "worrying, then!$"
+	.string "성도의 포켓몬센터는\n"
+	.string "어때?\p"
+	.string "...흐-음 관동과\n"
+	.string "별로 다르지 않네.\p"
+	.string "그럼 안심하고\n"
+	.string "성도에 갈 수 있겠어!$"
 
 SaffronCity_PokemonCenter1F_Text_Fisher:
-	.string "I just happened to come through\n"
-	.string "ROCK TUNNEL.\p"
-	.string "There was some commotion at the\n"
-	.string "POWER PLANT.$"
+	.string "아까 돌산터널을\n"
+	.string "지나왔는데\l"
+	.string "어쩐지 발전소 쪽이\l"
+	.string "소란스러웠던 것 같아...$"
 
 SaffronCity_PokemonCenter1F_Text_Fisher_ReturnedPart:
-	.string "There's an odd cave in CERULEAN.\p"
-	.string "As a pro HIKER, I should explore it,\n"
-	.string "but that place scares even me.$"
+	.string "블루시티에는 이상한 동굴이 있어.\p"
+	.string "프로 등산가로서 탐험해야겠지만\n"
+	.string "그곳은 나조차도 무섭다니까.$"
 
 SaffronCity_PokemonCenter1F_Text_Youngster:
-	.string "SILPH CO.'s HEAD OFFICE and the\n"
-	.string "MAGNET TRAIN STATION--they're the\l"
-	.string "places to see in SAFFRON.$"
+	.string "실프주식회사 본사와\n"
+	.string "리니어 기차역\p"
+	.string "이 두 곳이\n"
+	.string "노랑시티의 명소란다!$"

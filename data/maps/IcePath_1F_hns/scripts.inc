@@ -88,38 +88,41 @@ IcePath_Movement_KimonoLeave:
 	step_end
 
 IcePath_1F_Text_Leave:
-	.string "KIMONO GIRL: .....................$"
+	.string "전통무용수: .....................$"
 
 IcePath_1F_Text_Stuck1:
-    .string "Me oh my... Is that you, {PLAYER}?\n"
-    .string "Fancy meeting you here!\p"
-    .string "To tell the truth... my sandals are\n"
-    .string "frozen on the ice, and I am stuck.\p"
-    .string "In other words, my flip-flops are\n"
-    .string "quick-frozen to the ground.\p"
-    .string "Tee hee.\p"
-    .string "Well, it's no laughing matter.\p"
-    .string "Would you come around and push\n"
-    .string "my back?$"
+	.string "어머 {PLAYER}님\n"
+	.string "이런 곳에서 뵙다니... 안녕하세요.\p"
+	.string "사실...\n"
+	.string "가락신이 얼음 가락에 붙어서\l"
+	.string "움직일 수 없게 돼 버렸어요.\p"
+	.string "가락신이 얼음 가락에...\n"
+	.string "푸훗.\p"
+	.string "앗, 웃을 일이 아니에요!\n"
+	.string "부디 도와주세요.\p"
+	.string "내 뒤로 와서\n"
+	.string "등을 밀어주세요.$"
 
 IcePath_1F_Text_Stuck2:
-    .string "Me oh my... Is that you, {PLAYER}?\n"
-    .string "Fancy meeting you here!\p"
-    .string "To tell the truth... my sandals are\n"
-    .string "frozen on the ice, and I am stuck.\p"
-    .string "In other words, my flip-flops are\n"
-    .string "quick-frozen with the ground.\p"
-    .string "Tee hee.\p"
-    .string "Well, it's no laughing matter.\n"
-    .string "Would you push my back?$"
+	.string "어머 {PLAYER}님\n"
+	.string "이런 곳에서 뵙다니... 안녕하세요.\p"
+	.string "사실...\n"
+	.string "가락신이 얼음 가락에 붙어서\l"
+	.string "움직일 수 없게 돼 버렸어요.\p"
+	.string "가락신이 얼음 가락에...\n"
+	.string "푸훗.\p"
+	.string "앗, 웃을 일이 아니에요!\n"
+	.string "부디 등을 밀어서\l"
+	.string "도와주세요...$"
 
 IcePath_1F_Text_Shove:
-    .string "....SHOVE!....$"
+	.string "…영차!…$"
 
 IcePath_1F_Text_Cruel:
-    .string "Don't be so cruel.\n"
-    .string "You will push my back, won't you?$"
+	.string "그런 매정한 소리 하지 말고\n"
+	.string "내 등을\l"
+	.string "밀어주세요? 네?$"
 
 IcePath_1F_Text_Thanks:
-    .string "You really are kind.\n"
-    .string "Thank you so much!$"
+	.string "당신 좋은 사람이네요.\p"
+	.string "정말 고마워요-$"

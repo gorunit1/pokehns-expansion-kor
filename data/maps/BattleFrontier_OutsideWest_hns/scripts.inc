@@ -257,16 +257,16 @@ BattleFrontier_OutsideWest_EventScript_PokefanF_hns::
 	end
 
 BattleFrontier_OutsideWest_Text_BattleDomeSign_hns:
-	.string "This is the BATTLE DOME!\n"
-	.string "Your path to the invincible superstar!$"
+	.string "여기는 배틀돔!\n"
+	.string "노려라! 무적의 슈퍼스타!$"
 
 BattleFrontier_OutsideWest_Text_BattleFactorySign_hns:
-	.string "This is the BATTLE FACTORY!\n"
-	.string "Seek out the toughest POKéMON!$"
+	.string "여기는 배틀팩토리!\n"
+	.string "찾아라! 최강 포켓몬$"
 
 BattleFrontier_OutsideWest_Text_BattlePikeSign_hns:
-	.string "This is the BATTLE PIKE!\n"
-	.string "Choose one of three paths!$"
+	.string "여기는 배틀튜브!\n"
+	.string "선택하라! 3개의 길!$"
 
 BattleFrontier_OutsideWest_Text_ThisIsBattleTower_hns:
 	.string "This is the BATTLE TOWER.\p"
@@ -305,9 +305,9 @@ BattleFrontier_OutsideWest_Text_ThenWhereWouldYouLikeToGo_hns:
 	.string "Then, where would you like to go?$"
 
 BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends_hns:
-	.string "I'm the best out of all my friends.\n"
-	.string "But here…\l"
-	.string "I've been useless!$"
+	.string "나 친구들 중에서는\n"
+	.string "제일 강했는데\l"
+	.string "여기에 오니까 완전 안돼!$"
 
 BattleFrontier_OutsideWest_Text_CantFindBattleTower_hns:
 	.string "I want to go to the BATTLE TOWER,\n"
@@ -316,77 +316,72 @@ BattleFrontier_OutsideWest_Text_CantFindBattleTower_hns:
 	.string "This place is just too big!$"
 
 BattleFrontier_OutsideWest_Text_GotSeasickOnWayHere_hns:
-	.string "I wanted to take a challenge as soon\n"
-	.string "as I arrived here.\p"
-	.string "But on the way, I got seasick…\n"
-	.string "Urrrrp…$"
+	.string "바로 도전하고 싶은데\n"
+	.string "오는 도중에 뱃멀미가 나버렸어.\p"
+	.string "우웁...$"
 
 BattleFrontier_OutsideWest_Text_OnlyToughTrainersBroughtHere_hns:
-	.string "It's not as if just anyone can come\n"
-	.string "here, you know?\p"
-	.string "Only those TRAINERS who've been\n"
-	.string "recognized as tough are brought here.\p"
-	.string "That's why many TRAINERS don't even\n"
-	.string "know about the BATTLE FRONTIER.$"
+	.string "여기에는 누구나\n"
+	.string "올 수 있는 게 아냐.\p"
+	.string "강함을 인정받은 트레이너가\n"
+	.string "올 수 있는 곳이라고!\p"
+	.string "그래서... 배틀프런티어를\n"
+	.string "모르는 트레이너도 많은 거지.$"
 
 BattleFrontier_OutsideWest_Text_SureWeCanChallengeWithNoMons_hns:
-	.string "Hey, bro…\p"
-	.string "Are you sure we can make challenges\n"
-	.string "even if we don't have any POKéMON?$"
+	.string "있잖아 형...\p"
+	.string "정말로 자신의 포켓몬이 없어도\n"
+	.string "도전할 수 있어? 괜찮은 거야?$"
 
 BattleFrontier_OutsideWest_Text_BigGuySaidIllLendYouMons_hns:
-	.string "Uh…\n"
-	.string "I'm sure it'll be okay.\p"
-	.string "I think…\p"
-	.string "But remember that big scary guy?\n"
-	.string "He said, “I'll lend you POKéMON!”$"
+	.string "괘 괜찮을 거야!\p"
+	.string "분명...\p"
+	.string "뭔가 무서운 아저씨였는데\n"
+	.string "“포켓몬을 빌려주마!”라고\l"
+	.string "말했거든...$"
 
 BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons_hns:
-	.string "That's the BATTLE FACTORY.\n"
-	.string "You can rent strong POKéMON there.\p"
-	.string "But it makes me wonder.\n"
-	.string "Who's raising those rental POKéMON?$"
+	.string "저기에 있는 건 배틀팩토리\n"
+	.string "강한 포켓몬을 대여할 수 있어!\p"
+	.string "근데 대여 포켓몬은\n"
+	.string "대체 누가 키우고 있는 걸까?$"
 
 BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper_hns:
-	.string "I'm scared of going into the BATTLE\n"
-	.string "PIKE because of SEVIPER…\p"
-	.string "B-but I came all the way here, so I will\n"
-	.string "try to conquer everything!\l"
-	.string "…Shudder…$"
+	.string "세비퍼가 무서워서\n"
+	.string "배틀튜브에 못 들어가겠어...\p"
+	.string "하 하지만 모처럼 왔으니까\n"
+	.string "힘내서 제패해야지...! 부들부들$"
 
 BattleFrontier_OutsideWest_Text_LetsPlayRockPaperScissors_hns:
-	.string "Let's play rock, paper, scissors!\n"
-	.string "One, two, three!\p"
-	.string "… … … … … …$"
+	.string "저기! 나하고 가위바위보 하자!\n"
+	.string "가위 바위 보!\p"
+	.string "...... ...... ......$"
 
 BattleFrontier_OutsideWest_Text_WonIllTakePikeChallenge_hns:
-	.string "Yay! I won!\n"
-	.string "I will take the BATTLE PIKE challenge!$"
+	.string "와아 이겼다!\n"
+	.string "좋아 배틀튜브에 도전해야지!$"
 
 BattleFrontier_OutsideWest_Text_LostIllPutOffPikeChallenge_hns:
-	.string "Oh, no…\n"
-	.string "I lost.\p"
-	.string "I guess I'm not very lucky today.\n"
-	.string "I'll put off my BATTLE PIKE challenge\l"
-	.string "until tomorrow.$"
+	.string "아-아 져버렸다...\p"
+	.string "지금은 운이 나쁜가봐\n"
+	.string "배틀튜브는 내일 가야겠다.$"
 
 BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling_hns:
-	.string "I believe I'm the only person here who,\n"
-	.string "for some unknown reason, would choose\l"
-	.string "fishing over battling.\p"
-	.string "Huh? You can't catch anything here?\n"
-	.string "That's disappointing…$"
+	.string "이 근처에서 어째선가 낚시를\n"
+	.string "하려고 하는 사람은\l"
+	.string "나밖에 없는 거겠지!\p"
+	.string "... 에 아무것도 안 잡힌다고?\n"
+	.string "실망이야.$"
 
 BattleFrontier_OutsideWest_Text_KeepBattlingUntilIGetSymbol_hns:
-	.string "Today, I'm going to keep battling, no\n"
-	.string "matter what, until I get a Symbol.$"
+	.string "오늘은 심볼을 받을 때까지\n"
+	.string "절대로 포기하지 않고 힘내야지!$"
 
 BattleFrontier_OutsideWest_Text_YoureOffToChallengeDome_hns:
-	.string "Oh? You're off to challenge\n"
-	.string "the BATTLE DOME?\p"
-	.string "I'll wish you the best of luck.\n"
-	.string "Let us both win our way up and meet\l"
-	.string "in challenges.$"
+	.string "어라... 배틀돔에\n"
+	.string "도전하려고요?\p"
+	.string "그럼 서로 이겨서\n"
+	.string "만날 수 있도록 힘냅시다.$"
 
 BattleFrontier_OutsideWest_Text_DomeIsHereGrandpa_hns:
 	.string "Grandpa, over here!\n"
@@ -394,82 +389,76 @@ BattleFrontier_OutsideWest_Text_DomeIsHereGrandpa_hns:
 	.string "Go get 'em, Grandpa!$"
 
 BattleFrontier_OutsideWest_Text_WontLetGentlemenBeatMe_hns:
-	.string "Ah, so this here is the BATTLE DOME?\n"
-	.string "I won't let GENTLEMEN beat me!\p"
-	.string "But where is the entrance?$"
+	.string "허허 여기가 배틀돔인가...\n"
+	.string "좋아 신사에게는 지지 않겠다!\p"
+	.string "...근데 입구는 어디에 있지?$"
 
 BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo_hns:
-	.string "There used to be nothing here not all\n"
-	.string "that long ago.\p"
-	.string "But, now look at this place! Amazing!\n"
-	.string "I'll bring my mother out to see this.$"
+	.string "얼마 전까지는\n"
+	.string "아무것도 없었던 토지였는데...\p"
+	.string "굉-장한 곳이 되어버렸네!\n"
+	.string "다음엔 엄마도 데리고 올까$"
 
 BattleFrontier_OutsideWest_Text_FinallyArrivedAtFrontier_hns:
-	.string "I've finally arrived at the BATTLE\n"
-	.string "FRONTIER!\p"
-	.string "I'm sure to grab attention with\n"
-	.string "my looks and ability!$"
+	.string "드디어 배틀프런티어에 왔어!\p"
+	.string "모두 내 강함과 아름다움에\n"
+	.string "꼼짝도 못하게 될 거야!$"
 
 BattleFrontier_OutsideWest_Text_SquareFilledWithToughPeople_hns:
-	.string "Munch, munch…\p"
-	.string "It looks like this square's filled with\n"
-	.string "tough people.\p"
-	.string "Munch, munch…$"
+	.string "우물 우물\p"
+	.string "이 광장에는\n"
+	.string "강한 사람이 많이 있는 것 같네.\l"
+	.string "우물 우물$"
 
 BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike_hns:
-	.string "Crunch, munch…\p"
-	.string "A while back, I met this older girl\n"
-	.string "at the BATTLE PIKE.\p"
-	.string "She had these eyes that were scary\n"
-	.string "in a real ornery way.\p"
-	.string "Crunch, munch…\p"
-	.string "She got all furious: “Will you quit\n"
-	.string "eating!” Then she whaled on me.\p"
-	.string "It was a hair-raising kind of\n"
-	.string "scary experience, sure enough.\p"
-	.string "Crunch, munch…$"
+	.string "와구 와구\p"
+	.string "지난번에 배틀튜브에서\n"
+	.string "눈매가 나빠서 무서워 보이는\l"
+	.string "누님을 만났어.\l"
+	.string "와구 와구\p"
+	.string "그러더니 “언제까지 먹을 거야!”라고\n"
+	.string "화내서 엉망진창으로 당해버렸어.\p"
+	.string "이야 무서웠지-\p"
+	.string "와구 와구$"
 
 BattleFrontier_OutsideWest_Text_LastTimeOurEyesMet_hns:
-	.string "Huh? Will you listen to yourself?\n"
-	.string "That's nothing!\p"
-	.string "Why, the last time I cheered for him,\n"
-	.string "our eyes met and sparks flew!$"
+	.string "뭐!?\n"
+	.string "너 무슨 소릴 하는 거야?\p"
+	.string "나 왠지\n"
+	.string "지난번에 응원하고 있을 때\l"
+	.string "찌-릿하고 눈이 맞았다니까!$"
 
 BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering_hns:
-	.string "Whaaaaaat?!\n"
-	.string "Pfft!\p"
-	.string "That only happened because\n"
-	.string "I happened to be sitting next to you!\p"
-	.string "The DOME ACE only looked our way\n"
-	.string "because my cheering was so loud!$"
+	.string "뭐라고-!?\p"
+	.string "그건 옆에 내가\n"
+	.string "있어서 그런 거잖아!\p"
+	.string "그 사람은 내 응원을\n"
+	.string "듣고 쳐다본 거라고-오!$"
 
 BattleFrontier_OutsideWest_Text_DomeAceIsMine_hns:
-	.string "Oh, shush!\n"
-	.string "Keep that racket down!\p"
-	.string "You fair-weather fans should stick\n"
-	.string "to cheering for some GYM LEADER!\p"
-	.string "The DOME ACE is mine!\n"
-	.string "The only idol for me!$"
+	.string "아아 시끄러워! 시끄러워!\p"
+	.string "너희 같은 애들은\n"
+	.string "어딘가의 체육관 관장이나\l"
+	.string "응원하라고!!\p"
+	.string "돔슈퍼스타는 나만의!\n"
+	.string "나만의 아이돌이란 말이다!!$"
 
 BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers_hns:
-	.string "Those people squabbling over there…\p"
-	.string "It's hard to believe, but they once\n"
-	.string "were TRAINERS, and good ones, too.\p"
-	.string "They used to be incredibly tough,\n"
-	.string "and they were famous, too.\p"
-	.string "But they were obliterated by this\n"
-	.string "certain TRAINER at a tournament.\p"
-	.string "They were so thoroughly whipped,\n"
-	.string "they became smitten by the TRAINER.\p"
-	.string "Now they're just fans of the TRAINER.\n"
-	.string "They go cheer for their idol at the\l"
-	.string "BATTLE DOME every day now.$"
+	.string "저기서 싸우고 있는 사람들...\p"
+	.string "저래 봬도 원래는 엄청 강하고\n"
+	.string "유명한 트레이너였어.\p"
+	.string "하지만 배틀토너먼트에서\n"
+	.string "어떤 트레이너에게 엉망으로 져서\l"
+	.string "모두 그 트레이너의\l"
+	.string "엄청난 팬이 되어버렸지.\p"
+	.string "지금은 매일 도전하지도 않고\n"
+	.string "배틀돔에 응원하러 다니고 있어.$"
 
 BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier_hns:
-	.string "I heard a rumor that someone saw\n"
-	.string "a POKéMON with an unusually long tail\l"
-	.string "somewhere in the BATTLE FRONTIER.\p"
-	.string "It must be adorable. I'm sure of it…\p"
-	.string "Oh, challenges can wait. I feel driven\n"
-	.string "to find the delightful creature!$"
+	.string "배틀프런티어의 어딘가에서\n"
+	.string "엄청 꼬리가 긴 포켓몬을\l"
+	.string "봤다고 들었어-!\p"
+	.string "아아 귀여운 포켓몬일 거야 분명...\p"
+	.string "정말이지 도전보다도\n"
+	.string "그 애를 찾으러 가고 싶네-$"
 

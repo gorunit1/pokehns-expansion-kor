@@ -63,41 +63,42 @@ VerdanturfTown_FriendshipRatersHouse_EventScript_Pikachu::
 	end
 
 VerdanturfTown_FriendshipRatersHouse_Text_SeeHowMuchPokemonLikesYou:
-	.string "Let me see your POKéMON.\n"
-	.string "I'll check to see how much it likes you.\p"
-	.string "Oh.\n"
-	.string "Your POKéMON…$"
+	.string "당신의 포켓몬이\n"
+	.string "얼마나 따르고 있는지 봐줄게\p"
+	.string "어머...\n"
+	.string "당신의 포켓몬$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_AdoresYou:
-	.string "It adores you.\n"
-	.string "It can't possibly love you any more.\l"
-	.string "I even feel happy seeing it.$"
+	.string "더 이상은 없을 정도로\n"
+	.string "당신을 따르고 있네.\l"
+	.string "보고 있는 이쪽도 행복해지는걸!$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_VeryHappy:
-	.string "It seems to be very happy.\n"
-	.string "It obviously likes you a whole lot.$"
+	.string "왠지 행복해 보여\n"
+	.string "굉장히 당신을 따르고 있네.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_LikesYouQuiteALot:
-	.string "It likes you quite a lot.\n"
-	.string "It seems to want to be babied a little.$"
+	.string "꽤 따르고 있네\n"
+	.string "당신에게 어리광 부리고 싶은가 봐$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_GettingUsedToYou:
-	.string "It's getting used to you.\n"
-	.string "It seems to believe in you.$"
+	.string "조금 따르기 시작한 느낌이야\n"
+	.string "당신을 믿고 있는 것 같아$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_NotUsedToYou:
-	.string "It's not very used to you yet.\n"
-	.string "It neither loves nor hates you.$"
+	.string "아직 당신을 따르지는 않는 것 같아\n"
+	.string "보통 관계라는 느낌이 들어$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_VeryWary:
-	.string "It's very wary.\n"
-	.string "It has scary viciousness in its eyes.\l"
-	.string "It doesn't like you much at all.$"
+	.string "...왠지 경계하고 있는 듯해\n"
+	.string "눈초리도 조금 무섭고\l"
+	.string "전혀 당신을 따르지 않고 있어.$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou:
-	.string "This is a little hard for me to say…\p"
-	.string "Your POKéMON simply detests you.\n"
-	.string "Doesn't that make you uncomfortable?$"
+	.string "...좀 말하기 그렇지만\p"
+	.string "\n"
+	.string "당신 자기 포켓몬에게\l"
+	.string "그렇게 미움받아도 괜찮아?$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_Pikachu:
 	.string "PIKACHU: Pika pika!$"

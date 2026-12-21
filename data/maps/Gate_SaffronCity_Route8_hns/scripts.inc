@@ -6,5 +6,6 @@ Gate_SaffronCity_Route8_EventScript_Guard::
 	end
 
 Route8_Text_SaffronGateOfficer:
-	.string "Have you been to LAVENDER TOWN?\p"
-	.string "There's a tall RADIO TOWER there.$"
+	.string "보라타운에는\n"
+	.string "이미 가 봤니?\l"
+	.string "커다란 라디오타워가 있어.$"

@@ -70,15 +70,16 @@ CianwoodCity_EventScript_KirkReturnedShuckie::
 	end
 
 CianwoodCity_Text_ManiacAskShuckle:
-	.string "I, I'm in shock!\p"
-	.string "A guy about your age with piercing\n"
-	.string "eyes and long hair came in.\p"
-	.string "He scared me into giving him my\n"
-	.string "prized POKéMON!\p"
-	.string "I still have one left, but what if\n"
-	.string "he comes back?\p"
-	.string "You look strong. Could you look\n"
-	.string "after my POKéMON for a while?$"
+	.string "이 이럴 수가...\p"
+	.string "너하고 비슷한 나이에\n"
+	.string "눈빛이 날카롭고\l"
+	.string "머리카락이 길며\l"
+	.string "왠지 무서워 보이는 소년에게\l"
+	.string "소중한 포켓몬을 빼앗겼다고!\p"
+	.string "지닌 포켓몬이 한 마리 남아있지만\n"
+	.string "또 공격해 오면 어쩌지...\p"
+	.string "너 강해보인다.\n"
+	.string "잠시 포켓몬을 맡아줘!$"
 
 CianwoodCity_Text_ManiacTakeCareShuckle:
 	.string "Oh, thank you!\p"
@@ -91,39 +92,41 @@ CianwoodCity_Text_ManiacPartyFull:
 	.string "Your POKéMON party is full.$"
 
 CianwoodCity_Text_ManiacIfHeComesBack:
-	.string "Oh, no… What'll I do if he comes\n"
-	.string "back?$"
+	.string "그 그럴 수가\n"
+	.string "또 공격해 오면 어쩌지$"
 
 CianwoodCity_Text_ManiacHowsdoing:
-	.string "Hi! How's my POKéMON?$"
+	.string "내 포켓몬 건강해?$"
 
 CianwoodCity_Text_ManiacAskReturn:
-	.string "Hi! How's my POKéMON?\p"
-	.string "I think I'm safe now, so may I\n"
-	.string "have it back?$"
+	.string "내 포켓몬 건강해?\p"
+	.string "더는 공격해 올 것 같지 않으니\n"
+	.string "포켓몬 돌려줬으면 해.$"
 
 CianwoodCity_Text_ManiacThankYou:
-	.string "Thank you!$"
+	.string "고마워!$"
 
 CianwoodCity_Text_ManiacShuckleNotThere:
 	.string "Hey, you don't have my POKéMON\n"
 	.string "with you.$"
 
 CianwoodCity_Text_ManiacShuckleLikesYou:
-	.string "My POKéMON has come to like you.\p"
-	.string "All right, you should keep it.\p"
-	.string "But promise to be good to it!$"
+	.string "내 포켓몬\n"
+	.string "너를 잘 따르게 됐구나.\p"
+	.string "알았어! 포켓몬은 양보할게!\n"
+	.string "그 대신 소중히 해야 해$"
 
 CianwoodCity_Text_ManiacRobbed:
-	.string "Huh, something's not right.$"
+	.string "어라 뭔가 이상한데.$"
 
 CianwoodCity_Text_ManiacRobbed2:
-	.string "Oh, no, no… That's the same as\n"
-	.string "being robbed.$"
+	.string "그 그럴 수가\n"
+	.string "그럼 빼앗긴 거나 마찬가지잖아.$"
 
 CianwoodCity_Text_ManiacHappinessSpeech:
-	.string "For POKéMON, happiness is being\n"
-	.string "with a person who treats them well.$"
+	.string "포켓몬에게 있어서 행복이란\n"
+	.string "소중히 해주는 사람과\l"
+	.string "함께 있는 것이 아닐까$"
 
 CianwoodCity_Text_ManiacLastMon:
 	.string "If I take my POKéMON back,\n"
@@ -132,4 +135,5 @@ CianwoodCity_Text_ManiacLastMon:
 
 
 CianwoodCity_Text_ManiacReturnedMon:
-	.string "{PLAYER} returned SHUCKIE.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "단단지를 돌려주었다.$"

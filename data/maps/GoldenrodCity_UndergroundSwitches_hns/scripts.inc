@@ -54,9 +54,9 @@ GoldenrodCity_UndergroundSwitches_EventScript_AntiSoftLock_TP::
 	end
 
 GoldenrodCity_UndergroundSwitches_EventScript_AntiSoftLock_Text::
-	.string "You may be stuck.\p"
-	.string "Go back to the entrance\n"
-	.string "and reset switches?$"
+	.string "꼼짝할 수 없게 된 것 같습니다.\p"
+	.string "입구로 돌아가서\n"
+	.string "스위치를 초기화하겠습니까?$"
 
 @ 3->2->1
 
@@ -522,35 +522,34 @@ GoldenrodCity_UndergroundSwitches_EventScript_Item_SmokeBall::
 	end
 
 GoldenrodUnderground_Text_SilverBefore:
-    .string "Hold it!\p"
-    .string "I saw you, so I tailed you.\p"
-    .string "I don't need you underfoot while I\n"
-    .string "take care of TEAM ROCKET.\p"
-    .string "…Wait a second. You beat me before,\n"
-    .string "didn't you?\p"
-    .string "That was just a fluke.\p"
-    .string "I've been training my team and now\n"
-    .string "I will repay my debts!$"
+	.string "거기 서!\p"
+	.string "너를 보고 뒤를 밟아왔지.\p"
+	.string "내가 로켓단을 처리하는 데\n"
+	.string "네가 발밑에서 얼쩡거리면 곤란해.\p"
+	.string "...잠깐 전에는\n"
+	.string "네가 나를 이겼었지?\p"
+	.string "그건 그저 우연이었다.\p"
+	.string "포켓몬을 단련해 왔으니\n"
+	.string "이제 빚을 갚아주마!$"
 
 GoldenrodUnderground_Text_SilverWin:
-    .string "…Why… Why do I lose?\p"
-    .string "I've assembled the toughest POKéMON.\p"
-    .string "I didn't ease up on the gas.\p"
-    .string "So why do I lose?$"
+	.string "...왜지\n"
+	.string "왜 진 거지\p"
+	.string "최강의 포켓몬을 모았고\n"
+	.string "봐주지도 않았어...\p"
+	.string "그런데 어째서지?$"
 
 GoldenrodUnderground_Text_SilverAfter:
-    .string "…I don't understand…\p"
-    .string "Is what that LANCE guy said true?\p"
-    .string "That I don't treat POKéMON properly?\p"
-    .string "Love…\p"
-    .string "Trust…\p"
-    .string "Are they really what I lack?\p"
-    .string "Are they keeping me from winning?\p"
-    .string "I… I just don't understand.\p"
-    .string "But it's not going to end here.\p"
-    .string "Not now. Not because of this.\p"
-    .string "I won't give up my dream of becoming\n"
-    .string "the world's best POKéMON trainer!$"
+	.string "...흥 알 수 없군.\p"
+	.string "그 목호라는 녀석이 말했듯이\n"
+	.string "나는 포켓몬에 대한\p"
+	.string "애정이...\p"
+	.string "신뢰가...\p"
+	.string "부족해서 이길 수 없는 건가.\p"
+	.string "그게 뭘 말하는 건지 모르겠어.\p"
+	.string "하지만 이대로 끝낼 수 없어.\p"
+	.string "이런 일로 최강이 된다는\n"
+	.string "꿈을 포기할 수 없어...$"
 
 GoldenrodUnderground_Text_SilverLoss:
     .string "Humph. This is my real power, wimp.\p"
@@ -559,93 +558,102 @@ GoldenrodUnderground_Text_SilverLoss:
     .string "under my heels.$"
 
 GoldenrodUnderground_Text_GruntM11Seen:
-    .string "Open one shutter, another closes.\p"
-    .string "Bet you can't get where you want!$"
+	.string "어딘가의 문이 열리면\n"
+	.string "어딘가의 문이 닫힌다.\l"
+	.string "목적지에 도착할 수 있을까?$"
 
 GoldenrodUnderground_Text_GruntM11Beaten:
-    .string "Drat! I was sunk by indecision!$"
+	.string "큭! 어떻게 싸울지\n"
+	.string "헤매고 있군.$"
 
 GoldenrodUnderground_Text_GruntM11After:
-    .string "I'm confused too… The switch on the\n"
-    .string "end is the one to press first, but…$"
+	.string "...실은 나도 헤매고 있다고.\p"
+	.string "어쨌건 맨 끝에 있는 스위치를\n"
+	.string "먼저 눌러야 하는데...$"
 
 GoldenrodUnderground_Text_GruntM25Seen:
-    .string "Kwahaha!\p"
-    .string "Confounded by the shutters, are we?\p"
-    .string "I'll let you in on a secret if you\n"
-    .string "can beat me!$"
+	.string "크하하!\p"
+	.string "문의 구조를 몰라서\n"
+	.string "곤란해하고 있군\p"
+	.string "이 몸을 이기면\n"
+	.string "좋은 걸 알려주지.$"
 
 GoldenrodUnderground_Text_GruntM25Beaten:
-    .string "Uwww… I blew it.$"
+	.string "으으...\n"
+	.string "졌다$"
 
 GoldenrodUnderground_Text_GruntM25After:
-    .string "All right. A hint!\p"
-    .string "Change the order of switching.\p"
-    .string "That'll change the ways the shutters\n"
-    .string "open and close.$"
+	.string "좋아 힌트를 주지!\p"
+	.string "스위치를 누르는 순서를 바꿔봐.\p"
+	.string "그러면 문이 열리고 닫히는\n"
+	.string "방식도 달라진다!$"
 
 GoldenrodUnderground_Text_BurglarDuncanSeen:
-    .string "Fork over your goodies!$"
+	.string "너의 소중한 것을\n"
+	.string "훔쳐버리겠어!$"
 
 GoldenrodUnderground_Text_BurglarDuncanBeaten:
-    .string "Mercy!$"
+	.string "쓰윽 슬쩍$"
 
 GoldenrodUnderground_Text_BurglarDuncanAfter:
-    .string "Steal and sell! That's basic in\n"
-    .string "crime, kid!$"
+	.string "남의 것을 훔쳐서\n"
+	.string "팔아 치운다...\l"
+	.string "이것이야말로 악당의 자세이지.$"
 
 GoldenrodUnderground_Text_BurglarEddieSeen:
-    .string "They ditched this project before they\n"
-    .string "finished.\p"
-    .string "I'm searching for leftover loot.$"
+	.string "여기는 개발 중에\n"
+	.string "발견된 장소...\l"
+	.string "뭔가 없을까 하고 살피는 중이지.$"
 
 GoldenrodUnderground_Text_BurglarEddieBeaten:
-    .string "Over the top!$"
+	.string "너무 지나친 거 아냐!$"
 
 GoldenrodUnderground_Text_BurglarEddieAfter:
-    .string "UNDERGROUND WAREHOUSE?\p"
-    .string "What do you want to go there for?\p"
-    .string "There's nothing down there.$"
+	.string "지하창고에 가는 건가?\p"
+	.string "그만둬\n"
+	.string "거기엔 아무것도 없다.$"
 
 GoldenrodUnderground_Text_GruntM13Seen:
-    .string "I don't care if you're lost.\p"
-    .string "You show up here, you're nothing but\n"
-    .string "a victim!$"
+	.string "미아인지 뭔지 간에\n"
+	.string "내 앞에 나타나는 녀석은\l"
+	.string "전부 쓰러뜨려 주지!$"
 
 GoldenrodUnderground_Text_GruntM13Beaten:
-    .string "Urk! Yeah, think you're cool, huh?$"
+	.string "큭!\n"
+	.string "멋진 척하지 말라고.$"
 
 GoldenrodUnderground_Text_GruntM13After:
-    .string "You must have ice in your veins to\n"
-    .string "diss TEAM ROCKET.$"
+	.string "로켓단한테 대들다니\n"
+	.string "무서움을 모르는군...$"
 
 GoldenrodUnderground_Text_GruntF3Seen:
-    .string "Are you lost? No, you can't be.\p"
-    .string "You don't have that scared look.\p"
-    .string "I'll give you something to be\n"
-    .string "scared about!$"
+	.string "헤매고 있는 거야? 아니구나.\p"
+	.string "겁에 질린 눈빛이 아닌걸\n"
+	.string "그럼 내가 알려줄게.\l"
+	.string "진짜 무서움이란 걸!$"
 
 GoldenrodUnderground_Text_GruntF3Beaten:
-    .string "How could you?$"
+	.string "어머 이게 뭐람.$"
 
 GoldenrodUnderground_Text_GruntF3After:
-    .string "Go wherever you'd like! Get lost!\n"
-    .string "See if I care!$"
+	.string "뭐 좋아\n"
+	.string "가고 싶은 곳이라면 어디든 가서\l"
+	.string "헤매보라고!$"
 
 GoldenrodUnderground_Text_Switch1:
-    .string "SWITCH 1 activated.$"
+	.string "스위치 1을 켰다.$"
 
 GoldenrodUnderground_Text_Switch2:
-    .string "SWITCH 2 activated.$"
+	.string "스위치 2를 켰다.$"
 
 GoldenrodUnderground_Text_Switch3:
-    .string "SWITCH 3 activated.$"
+	.string "스위치 3을 켰다.$"
 
 GoldenrodUnderground_Text_Switch1Off:
-    .string "SWITCH 1 deactivated.$"
+	.string "스위치 1을 껐다.$"
 
 GoldenrodUnderground_Text_Switch2Off:
-    .string "SWITCH 2 deactivated.$"
+	.string "스위치 2를 껐다.$"
 
 GoldenrodUnderground_Text_Switch3Off:
-    .string "SWITCH 3 deactivated.$"
+	.string "스위치 3을 껐다.$"

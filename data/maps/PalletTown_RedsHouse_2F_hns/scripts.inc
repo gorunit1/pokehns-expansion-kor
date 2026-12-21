@@ -10,9 +10,11 @@ PalletTown_RedsHouse_2F_EventScript_PC::
 	end
 
 RedsHouse_Text_NES:
-	.string "{PLAYER} played the NES.\p"
-	.string "Better get going--no time to lose!$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "현대 컴보이로 게임을 했다.\p"
+	.string "이제 가야지!\n"
+	.string "꾸물거릴 시간이 없어!$"
 
 RedsHouse_Text_PC:
-	.string "It looks like it hasn't been used\n"
-	.string "in a long time…$"
+	.string "...긴 시간 동안\n"
+	.string "사용되지 않은 것 같다.$"

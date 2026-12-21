@@ -76,45 +76,49 @@ AzaleaTown_House1_EventScript_Farfetchd::
 
 
 CharcoalKiln_Text_Boss1:
-	.string "All the SLOWPOKE have disappeared\n"
-	.string "from the town.\p"
-	.string "The forest's protector may be\n"
-	.string "angry with us…\p"
-	.string "It may be a bad omen. We should\n"
-	.string "stay in.$"
+	.string "마을에서 야돈이 사라졌다.\p"
+	.string "으-음 숲의 신이\n"
+	.string "분노하셨나...?\p"
+	.string "뭔가 좋지 않은 징조일지도 모르지.\n"
+	.string "이럴 때는 가만히 있는 게 좋아$"
 
 CharcoalKiln_Text_Boss2:
-	.string "The SLOWPOKE have returned…$"
+	.string "야돈은 돌아왔지만...$"
 
 CharcoalKiln_Text_Boss3:
-	.string "The SLOWPOKE have returned…\p"
-	.string "But my APPRENTICE hasn't come back\n"
-	.string "from ILEX FOREST.\p"
-	.string "Where in the world is that lazy guy?$"
+	.string "야돈은 돌아왔지만...\p"
+	.string "우리 수습생 녀석이\n"
+	.string "너도밤나무숲에서\l"
+	.string "아직도 돌아오지 않았어.\p"
+	.string "하여튼! 그 게으른 녀석은\n"
+	.string "대체 어디 있는 거야!$"
 
 CharcoalKiln_Text_Boss4:
-	.string "You chased off TEAM ROCKET and\n"
-	.string "went to ILEX FOREST alone?\p"
-	.string "That takes guts! I like that.\n"
-	.string "Come train with us.$"
+	.string "로켓단을 쫓아내고\n"
+	.string "너도밤나무숲에 겁도 없이 들어가는\l"
+	.string "너의 배짱이 마음에 들었다!\p"
+	.string "어떤가! 나와 함께\n"
+	.string "수행하지 않겠는가!$"
 
 CharcoalKiln_Text_Apprentice1:
-	.string "Where have all the SLOWPOKE gone?\p"
-	.string "Are they out playing somewhere?$"
+	.string "어째서 야돈이 사라졌을까\n"
+	.string "어디 놀러 갔나?$"
 
 CharcoalKiln_Text_Apprentice2:
-	.string "The SLOWPOKE came back!$"
+	.string "야돈이 돌아왔어!$"
 
 CharcoalKiln_Text_Apprentice3:
-	.string "I'm sorry--I forgot to thank you.\p"
-	.string "This is CHARCOAL that I made.\p"
-	.string "FIRE-type POKéMON would be happy\n"
-	.string "to hold that.$"
+	.string "그건 그렇고 너한테\n"
+	.string "답례 안 했나?\p"
+	.string "이거 내가 만든 숯이야.\n"
+	.string "포켓몬에게 지니게 하면\l"
+	.string "불꽃타입 기술의 위력이\l"
+	.string "올라가!$"
 
 CharcoalKiln_Text_Apprentice4:
-	.string "The SLOWPOKE came back, and you even\n"
-	.string "found FARFETCH'D.\p"
-	.string "You're the coolest, man!$"
+	.string "야돈도 돌아왔고\n"
+	.string "파오리도 찾았어.\l"
+	.string "너 꽤 멋있구나!$"
 
 CharcoalKiln_Text_Farfetchd:
-	.string "FARFETCH'D: Kwaa!$"
+	.string "파오리: 파오-리$"

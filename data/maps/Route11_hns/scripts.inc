@@ -36,32 +36,34 @@ Route11_EventScript_Item_Grass_Knot::
     end
 
 Route11_Text_Engineer:
-	.string "I saw a strange POKéMON climbing\n"
-	.string "in the trees, but it didn't\l"
-	.string "look like MANKEY...$"
+	.string "이상한 포켓몬이 나무를\n"
+	.string "타고 올라가는 걸 봤어.\p"
+	.string "하지만 망키처럼\n"
+	.string "생기지는 않았던데...$"
 
 Route11_Text_YoungsterOwenSeen:
-	.string "There's no cheating in POKéMON.\p"
-	.string "Let's keep it fair and square!$"
+	.string "포켓몬에게 교활함이란 없어!\n"
+	.string "정정당당하게 싸우자!$"
 
 Route11_Text_YoungsterOwenBeaten:
-	.string "Huh? How did this happen?$"
+	.string "얼라리?\n"
+	.string "이럴 리가...$"
 
 Route11_Text_YoungsterOwenAfterBattle:
-	.string "I fought fair and square with\n"
-	.string "honor.\p"
-	.string "I don't regret this at all.$"
+	.string "정정당당히 싸웠다!\n"
+	.string "그렇기 때문에 후회하지 않아!$"
 
 Route11_Text_YoungsterJasonSeen:
-	.string "It itches and tickles a bit when\n"
-	.string "I wear shorts in the grass.$"
+	.string "반바지 입고 풀숲을 걸으면\n"
+	.string "잎사귀 때문에 따끔따끔하고 간지러워!$"
 
 Route11_Text_YoungsterJasonBeaten:
-	.string "Aiyaaah! I got stomped!$"
+	.string "우히-잇\n"
+	.string "졌다-!$"
 
 Route11_Text_YoungsterJasonAfterBattle:
-	.string "I'm going to catch more POKéMON in\n"
-	.string "the grass.$"
+	.string "풀숲에서 좀 더 포켓몬을\n"
+	.string "잡으려고!$"
 
 Route11_Text_PsychicHermanSeen:
 	.string "…$"
@@ -70,20 +72,22 @@ Route11_Text_PsychicHermanBeaten:
 	.string "…$"
 
 Route11_Text_PsychicHermanAfterBattle:
-	.string "…\p"
-	.string "I lost while I had my eyes closed…$"
+	.string "...... ...... ......\p"
+	.string "눈을 감고 있는 사이에\n"
+	.string "졌다...$"
 
 Route11_Text_PsychicFidelSeen:
-	.string "I can see it…\p"
-	.string "Everything to see about you…$"
+	.string "나에게는 보인다...\n"
+	.string "너의 모든 것이...$"
 
 Route11_Text_PsychicFidelBeaten:
-	.string "I couldn't foresee your power…$"
+	.string "너의 강함은\n"
+	.string "예지할 수 없었다...$"
 
 Route11_Text_PsychicFidelAfterBattle:
-	.string "Strength in conviction…\p"
-	.string "You're strong because you believe\n"
-	.string "in your POKéMON.$"
+	.string "믿음의 힘...\p"
+	.string "포켓몬들을 믿기 때문에\n"
+	.string "너는 강한 거구나...$"
 
 Route11_Text_Sign:
 	.string "ROUTE 11$"

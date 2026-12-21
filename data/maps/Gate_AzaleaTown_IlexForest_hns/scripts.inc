@@ -18,11 +18,9 @@ Gate_AzaleaTown_IlexForest_EventScript_Granny::
 	end
 
 Gate_AzaleaTown_IlexForest_Text_Officer:
-	.string "ILEX FOREST is big.\n"
-	.string "Be careful!\l"
-	.string "Don't get lost.$"
+	.string "너도밤나무숲은 넓으니까\n"
+	.string "헤매지 않도록 조심해!$"
 
 Gate_AzaleaTown_IlexForest_Text_Granny:
-	.string "The ILEX FOREST is watched\n"
-	.string "over by its protector.\p"
-	.string "Stay out of mischief!$"
+	.string "숲에는 신이 있다고 하네...\n"
+	.string "나쁜 짓을 해서는 아니 되지.$"

@@ -209,64 +209,75 @@ SaffronCity_CopyCatsHouse_2F_EventScript_CopycatAfterDollReturned_Female::
 	end
 
 Copycat_Text_Male_1:
-	.string "{PLAYER}: Hi! Do you like POKéMON?\p"
-	.string "{PLAYER}: Uh, no, I just asked you.\p"
-	.string "{PLAYER}: Huh? You're strange!$"
+	.string "{PLAYER}: 야아! 안녕!\n"
+	.string "너 포켓몬 좋아하니?\p"
+	.string "{PLAYER}: 내가 아니고\n"
+	.string "너한테 물어보고 있는데.\p"
+	.string "{PLAYER}: 엥- 뭐야!\n"
+	.string "이상한 녀석이잖아!$"
 
 Copycat_Text_QuickMimicking:
-	.string "COPYCAT: Hmm? Quit mimicking?\p"
-	.string "But that's my favorite hobby!$"
+	.string "흉내내기 아가씨: ...뭐?\n"
+	.string "사람 흉내를 내지 말라고?\p"
+	.string "하지만 나는\n"
+	.string "흉내내기가 취미라고!$"
 
 Copycat_Text_Male_2:
-	.string "{PLAYER}: Hi! I heard that you\n"
-	.string "lost your favorite POKé DOLL.\p"
-	.string "{PLAYER}: If I find it, you'll give\n"
-	.string "me a rail PASS?\p"
-	.string "{PLAYER}: I'll go find it for you.\p"
-	.string "You think you lost it when you\n"
-	.string "went to VERMILION CITY?$"
+	.string "{PLAYER}: 하이! 안녕!\n"
+	.string "삐삐인형을 잃어버리고\l"
+	.string "곤란해하는 것 같구나!\p"
+	.string "{PLAYER}: 찾아주면\n"
+	.string "리니어패스를 받을 수 있니?\p"
+	.string "{PLAYER}: 그럼 내가\n"
+	.string "찾아줄게!\p"
+	.string "갈색시티에 갔을 때\n"
+	.string "떨어뜨렸을지도 몰라!$"
 
 Copycat_Text_Worried:
-	.string "COPYCAT: Pardon?\p"
-	.string "I shouldn't decide what you\n"
-	.string "should do?\p"
-	.string "But I'm really worried… What if\n"
-	.string "someone finds it?$"
+	.string "흉내내기 아가씨: ...뭐?\n"
+	.string "멋대로 정하지 말라고?\p"
+	.string "그래도 난 속상하단 말이야...\n"
+	.string "누군가 주워 갔을까...?$"
 
 Copycat_Text_GiveDoll:
-	.string "COPYCAT: Yay! That's my CLEFAIRY\n"
-	.string "POKé DOLL!\p"
-	.string "See the tear where the right leg\n"
-	.string "is sewn on? That's proof!$"
+	.string "흉내내기 아가씨: 와아-!\n"
+	.string "내 삐삐인형!\p"
+	.string "여기 오른쪽 다리의 이음매에\n"
+	.string "찢어진 자국!\l"
+	.string "이게 증거야!$"
 
 Copycat_Text_GivePass:
-	.string "OK. Here's the MAGNET TRAIN PASS\n"
-	.string "like I promised!$"
+	.string "약속대로 좋은 거 줄게!\n"
+	.string "리니어패스야!$"
 
 Copycat_Text_ExplainPass:
-	.string "COPYCAT: That's the PASS for the\n"
-	.string "MAGNET TRAIN.\p"
-	.string "The rail company man gave me\n"
-	.string "that when they tore down our old\l"
-	.string "house for the STATION.$"
+	.string "흉내내기 아가씨: 역 개찰구에서\n"
+	.string "이 패스를 보여주면\l"
+	.string "리니어 기차에 태워줘!\p"
+	.string "전에 살았던 집이\n"
+	.string "리니어 기차역이 돼버렸을 때\l"
+	.string "철도회사 사람이\l"
+	.string "준 거야.$"
 
 Copycat_Text_Male_3:
-	.string "{PLAYER}: Hi! Thanks a lot for the\n"
-	.string "rail PASS!\p"
-	.string "{PLAYER}: Pardon?\p"
-	.string "{PLAYER}: Is it that fun to mimic\n"
-	.string "my every move?$"
+	.string "{PLAYER}: 야아!\n"
+	.string "아까 리니어패스 고마워!\p"
+	.string "{PLAYER}: ...뭐-야?\p"
+	.string "{PLAYER}: 내 흉내 내는 게\n"
+	.string "그렇게 재밌어?$"
 
 Copycat_Text_ItsAScream:
-	.string "COPYCAT: You bet! It's a scream!$"
+	.string "흉내내기 아가씨: 응...!\n"
+	.string "매우 재미있어-!$"
 
 Copycat_Text_Dodrio1:
-	.string "DODRIO: Gii giii!$"
+	.string "두트리오: 두- 트리오!$"
 
 Copycat_Text_Dodrio2:
-	.string "MIRROR, MIRROR ON THE WALL,\n"
-	.string "WHO'S THE FAIREST ONE OF ALL?$"
+	.string "... 거울아 거울아!\n"
+	.string "세계에서 제일 예쁜\l"
+	.string "여자아이는 누구?$"
 
 Copycat_Text_2FDoll:
-	.string "This is a rare POKéMON! Huh?\p"
-	.string "It's only a doll…$"
+	.string "희귀한 포켓몬이다! 응?\p"
+	.string "뭐야 인형이잖아...$"

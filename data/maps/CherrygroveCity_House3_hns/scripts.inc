@@ -18,10 +18,11 @@ CherrygroveCity_House3_EventScript_Girl::
 	end
 
 CherrygroveCity_EvolutionHouse_Text_Youngster:
-	.string "POKéMON gain experience in\n"
-	.string "battle and change their form.$"
+	.string "포켓몬은\n"
+	.string "싸움을 거치면 경험을 쌓아\l"
+	.string "모습이 변해.$"
 
 CherrygroveCity_EvolutionHouse_Text_Lass:
-	.string "POKéMON change?\p"
-	.string "I would be shocked if one did\n"
-	.string "that!$"
+	.string "포켓몬의 모습이 변한다고?\p"
+	.string "실제로 보게 되면\n"
+	.string "깜짝 놀랄 것 같아!$"

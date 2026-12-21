@@ -20,8 +20,8 @@ GoldenrodCity_FlowerShop_EventScript_MintClerkNotReady::
 	end
 
 GoldenrodCity_FlowerShop_Text_MintClerkNotReady:
-	.string "We are currently out of stock.\p"
-	.string "Please come back later.$"
+	.string "현재 품절입니다.\p"
+	.string "나중에 다시 찾아와 주세요.$"
 
 	.align 2
 GoldenrodCity_FlowerShop_Mints:
@@ -109,53 +109,52 @@ GoldenrodCity_FlowerShop_EventScript_Floria3::
 	end
 
 GoldenrodCity_FlowerShop_Text_Floria:
-	.string "When I told my sis about the jiggly\n"
-	.string "tree, she said it's dangerous.\p"
-	.string "If I beat WHITNEY, I wonder if\n"
-	.string "she'll lend me her water bottle…$"
+	.string "언니한테 움직이는 나무 얘기를\n"
+	.string "했더니 위험하다고 하더라.\p"
+	.string "내가 꼭두에게 이기면\n"
+	.string "물뿌리개를 빌려줄까...$"
 
 GoldenrodCity_FlowerShop_Text_Owner1:
-.string "Apparently, there is an odd tree\n"
-.string "on ROUTE 36.\p"
-.string "They say it dances when you water\n"
-.string "it...\p"
-.string "Oh, of course not!\p"
-.string "This is a flower shop, so we do\n"
-.string "have watering cans...\p"
-.string "But I cannot let you have one!\n"
-.string "It's too dangerous!\p"
-.string "Well, maybe if you manage to\n"
-.string "defeat gym leader WHITNEY, it\l"
-.string "might be okay.$"
+	.string "저기 말야 36번도로에\n"
+	.string "이상한 나무가 있다고 해\p"
+	.string "듣기론 물을 뿌리면\n"
+	.string "춤을 추기 시작한다는데...\p"
+	.string "앗! 안돼안돼!\p"
+	.string "그야 우리 집은 꽃집이니까\n"
+	.string "물뿌리개쯤 당연히 있지만\l"
+	.string "위험해서 빌려줄 수 없어.\p"
+	.string "그래...\n"
+	.string "금빛시티의 체육관 관장을 이기면\l"
+	.string "빌려줄 수도 있어...$"
 
 GoldenrodCity_FlowerShop_Text_Owner2:
-.string "Apparently, there is an odd tree\n"
-.string "on ROUTE 36.\p"
-.string "They say it dances when you water\n"
-.string "it...\p"
-.string "Oh, that's a PLAINBADGE from\n"
-.string "the GOLDENROD GYM!\p"
-.string "Did you defeat WHITNEY?!\p"
-.string "Well, then there's nothing to worry\n"
-.string "about, is there?\p"
-.string "I'll let you use this SQUIRTBOTTLE\n"
-.string "for a while then.\l"
-.string "...\p"
-.string "Oh, never mind. Keep it!$"
+	.string "저기 말야 36번도로에\n"
+	.string "이상한 나무가 있다고 해\p"
+	.string "듣기론 물을 뿌리면\n"
+	.string "춤을 추기 시작한다는데...\p"
+	.string "어머 그건\n"
+	.string "금빛시티 체육관 배지!\p"
+	.string "너 꼭두를\n"
+	.string "쓰러뜨린 거니!?\p"
+	.string "그렇다면 걱정 없겠구나\n"
+	.string "이 꼬부기물뿌리개를 빌려줄...\l"
+	.string "아니 줄게!$"
 
 GoldenrodCity_FlowerShop_Text_Owner3:
-.string "The odd tree is on ROUTE 36.\n"
-.string "Please be careful!$"
+	.string "이상한 나무가 있는 곳은\n"
+	.string "36번도로야.\p"
+	.string "부디 조심하렴!$"
 
 GoldenrodCity_FlowerShop_Text_Owner4:
-    .string "Lalala lalalala. Have plenty of\n"
-    .string "water, my lovely!$"
+	.string "라라라 라라라라\n"
+	.string "듬-뿍 물을 줄게$"
 
 GoldenrodCity_FlowerShop_Text_FloriaYouBeatWhitney:
-    .string "Wow, you beat WHITNEY? Cool!$"
+	.string "와 꼭두한테 이겼어?\n"
+	.string "대단하다!$"
 
 GoldenrodCity_FlowerShop_Text_FloriaItWasAMon:
-    .string "So it really was a POKéMON!$"
+	.string "정말 포켓몬이었구나!$"
 
 
 GoldenrodCity_FlowerShop_EventScript_RandomBerryGirl::

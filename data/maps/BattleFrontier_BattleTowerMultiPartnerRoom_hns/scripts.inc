@@ -277,23 +277,26 @@ BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_Partner8_hns::
 	end
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner_hns:
-	.string "Please find a partner from out of\n"
-	.string "the TRAINERS gathered here.$"
+	.string "그럼\n"
+	.string "여기에 있는 트레이너 중에서\l"
+	.string "파트너를 찾으세요!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_QuitLookingForPartner_hns:
-	.string "{PLAYER}, you have not found a partner\n"
-	.string "for your tag team.\p"
-	.string "Would you like to quit looking and\n"
-	.string "return to the reception counter?$"
+	.string "{PLAYER}님은 아직\n"
+	.string "파트너를 찾지 못했습니다!\p"
+	.string "파트너 찾기를 중지하고\n"
+	.string "접수처로 되돌아갈까요?$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner_hns2_hns:
-	.string "Then, please find a partner from\n"
-	.string "the TRAINERS gathered here.$"
+	.string "그럼\n"
+	.string "여기에 있는 트레이너 중에서\l"
+	.string "파트너를 찾으세요!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_ThankYouForChoosingPartner_hns::
-	.string "Thank you for choosing a partner.\p"
-	.string "I will now show you to your\n"
-	.string "MULTI BATTLE ROOM.$"
+	.string "파트너 찾기\n"
+	.string "수고하셨습니다!\p"
+	.string "그럼 멀티배틀룸으로\n"
+	.string "안내하겠습니다!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Intro_hns::
 	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"

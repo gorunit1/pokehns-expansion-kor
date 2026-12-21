@@ -35,24 +35,25 @@ IndigoPlateau_EventScript_ShigyNinja::
 	end
 
 IndigoPlateau_Text_ShigyNinja:
-	.string "Congrats on making it here!\p"
-	.string "I've seen tons of trainers come\n"
-	.string "through here over the years, and\l"
-	.string "all of them are wonderfully unique.\p"
-	.string "You should be proud of yourself\n"
-	.string "for getting this far!\p"
-	.string "Now, go get 'em!$"
+	.string "여기까지 온 걸 축하해!\p"
+	.string "오랜 세월 동안 이곳을 지나가는\n"
+	.string "수많은 트레이너를 봤는데\l"
+	.string "모두 저마다 멋진 개성이 있었지.\p"
+	.string "너도 여기까지 온 걸\n"
+	.string "자랑스럽게 생각해도 돼!\p"
+	.string "자, 가서 멋지게 해내!$"
 
 IndigoPlateau_Text_Blackbelt:
-	.string "The POKéMON LEAGUE is not taking\n"
-	.string "new challengers at the moment.\p"
-	.string "Please check back later.$"
+	.string "지금 포켓몬리그에서는\n"
+	.string "새로운 도전자를 받지 않습니다.\p"
+	.string "나중에 다시 와주십시오.$"
 
 IndigoPlateau_Text_CooltrainerM:
-    .string "At the POKéMON LEAGUE, you'll get\n"
-    .string "tested by the ELITE FOUR.\p"
-    .string "You have to beat them all. If you\n"
-    .string "lose, you have to start all over!$"
+	.string "포켓몬리그는\n"
+	.string "사천왕 4명 전부를\l"
+	.string "이겨나갈 수 있는지를 시험한다.\p"
+	.string "진다면 물론\n"
+	.string "처음부터 다시 해야지!$"
 
 IndigoPlateau_EventScript_Silver::
 	lock
@@ -86,24 +87,30 @@ IndigoPlateau_Silver_Battle_Chikorita::
 	return
 
 IndigoPlateau_Text_RivalEntrance1:
-    .string "Hold it.\p"
-    .string "You're going to take the POKéMON\n"
-    .string "LEAGUE challenge now?\p"
-    .string "That's not going to happen.\p"
-    .string "My super-well-trained POKéMON\n"
-    .string "are going to pound you.\p"
-    .string "{PLAYER}!\n"
-    .string "I challenge you!$"
+	.string "기다려.\p"
+	.string "지금부터 포켓몬리그에\n"
+	.string "도전할 거냐?\p"
+	.string "하지만...\n"
+	.string "그걸 포기하게 해 주지.\p"
+	.string "왜냐면 몰라볼 만큼\n"
+	.string "강해진 내 포켓몬이\l"
+	.string "이번에야말로\l"
+	.string "너희를 쓰러뜨리니까!\p"
+	.string "{PLAYER}!\n"
+	.string "나와 승부해!$"
 
 IndigoPlateau_Text_RivalWin:
-    .string "…\p"
-    .string "OK--I lost…$"
+	.string "...... ...... ......\p"
+	.string "내 패배를 인정하지...$"
 
 IndigoPlateau_Text_RivalAfter:
-    .string "…Darn… I still can't win…\p"
-    .string "I… I have to think more about my\n"
-    .string "POKéMON…\p"
-    .string "Humph! Try not to lose!$"
+	.string "...크윽\n"
+	.string "그래도 또 졌단 말인가...\p"
+	.string "더욱...\n"
+	.string "더 포켓몬에 대해\l"
+	.string "생각해볼 필요가 있다...\p"
+	.string "...흥!\n"
+	.string "전력을 다하는 것이 좋을 거다.$"
 
 IndigoPlateau_EventScript_Psychic::
 	lock
@@ -146,19 +153,22 @@ IndigoPlateau_EventScript_Abra::
 	end
 
 IndigoPlateau_Text_TeleportGuy1:
-    .string "Ah! You're challenging the ELITE\n"
-    .string "FOUR? Are you sure you're ready?\p"
-    .string "If you need to train some more,\n"
-    .string "my ABRA can help you.\p"
-    .string "It can TELEPORT you home.\p"
-    .string "Would you like to go home now?$"
+	.string "오! 사천왕에게 도전할 건가?\n"
+	.string "정말 준비는 다 되었나?\p"
+	.string "수련이 더 필요하다면\n"
+	.string "내 캐이시가 도와줄 수 있네.\p"
+	.string "순간이동으로 집까지\n"
+	.string "보내줄 수 있지.\p"
+	.string "지금 집으로 돌아가겠나?$"
 
 IndigoPlateau_Text_TeleportGuyYes:
-    .string "OK, OK. Picture your house in your\n"
-    .string "mind…$"
+	.string "그렇구먼 그렇구먼.\n"
+	.string "그럼 자신의 집을\l"
+	.string "머릿속에 떠올려보게나$"
 
 IndigoPlateau_Text_TeleportGuyNo:
-    .string "OK, OK. The best of luck to you!$"
+	.string "그렇구먼 그렇구먼\n"
+	.string "그럼 힘내게!$"
 
 IndigoPlateau_Text_Abra:
-    .string "ABRA: Aabra…$"
+	.string "캐이시: 캐이시...$"

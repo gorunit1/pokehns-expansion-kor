@@ -278,10 +278,10 @@ Debug_EventScript_LanceMultiWin::
 	end
 
 Debug_Text_ArianaDefeat:
-	.string "You haven't seen the last of me!$"
+	.string "이걸로 끝이라고 생각하지 마!$"
 
 Debug_Text_Grunt23Defeat:
-	.string "I won't accept this!$"
+	.string "인정할 수 없어!$"
 
 Debug_Text_LanceMultiVictory:
 	.string "Lance multi battle complete!$"

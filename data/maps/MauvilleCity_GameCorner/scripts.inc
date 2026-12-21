@@ -944,70 +944,69 @@ MauvilleCity_GameCorner_EventScript_NoCoinCase::
 	end
 
 MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner:
-	.string "This is the GAME CORNER.$"
+	.string "이곳은 게임코너입니다.$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins:
-	.string "Okay, you wanted some COINS for\n"
-	.string "the games?\p"
-	.string "But you don't have a COIN CASE for\n"
-	.string "stowing the COINS.$"
+	.string "게임용 동전 말이죠?\p"
+	.string "어머? 동전을 넣는\n"
+	.string "동전케이스가 없네요.$"
 
 MauvilleCity_GameCorner_Text_WereYouLookingForCoins:
-	.string "Were you looking for COINS?\p"
-	.string "It's ¥500 for 50 COINS.\n"
-	.string "Would you like some?$"
+	.string "코인을 찾으시나요?\p"
+	.string "코인 50개에 500원입니다.\n"
+	.string "구입하시겠습니까?$"
 
 MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins:
-	.string "Thank you very much!\n"
-	.string "Here are your COINS!$"
+	.string "네 감사합니다!\n"
+	.string "동전입니다! 여기 있습니다!$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoneyFor50:
-	.string "Um… You don't appear to have\n"
-	.string "enough money to buy COINS…\p"
-	.string "Please come back when you have\n"
-	.string "at least ¥1000!$"
+	.string "앗... 코인을 사기에는\n"
+	.string "돈이 부족하신 것 같네요...\p"
+	.string "500원 이상을 가지고\n"
+	.string "다시 찾아와 주세요!$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoney:
-	.string "Um… You don't appear to have\n"
-	.string "enough money for that many COINS…$"
+	.string "앗... 그만큼의 코인을 사기에는\n"
+	.string "돈이 부족하신 것 같네요...$"
 
 MauvilleCity_GameCorner_Text_NoRoomFor50Coins:
-	.string "Oh! Your COIN CASE is too full to buy\n"
-	.string "any more COINS!\p"
-	.string "Enjoy the GOLDENROD GAME CORNER or\n"
-	.string "exchange your COINS for prizes before\l"
-	.string "coming back!$"
+	.string "앗! 코인케이스가 가득 차서\n"
+	.string "더는 코인을 살 수 없어요!\p"
+	.string "금빛시티 게임코너에서 즐기거나\n"
+	.string "코인을 경품과 교환한 다음\l"
+	.string "다시 찾아와 주세요!$"
 
 MauvilleCity_GameCorner_Text_NoRoomForCoins:
-	.string "Oh?\n"
-	.string "Your COIN CASE can't fit those COINS...$"
+	.string "앗? 코인케이스에\n"
+	.string "코인을 더 넣을 수 없어요...$"
 
 MauvilleCity_GameCorner_Text_DontNeedCoinsThen:
-	.string "Oh… You don't need COINS, then?\n"
-	.string "Good luck on your adventure!$"
+	.string "... 필요 없으시군요!\n"
+	.string "그럼 또 와주세요!$"
 
 MauvilleCity_GameCorner_Text_ThanksBuyCoins:
-	.string "Thank you for buying some COINS!\n"
-	.string "Good luck on your adventure!$"
+	.string "코인을 구입해 주셔서 감사합니다!\n"
+	.string "모험에 행운이 함께하길 빌어요!$"
 
 MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes:
-	.string "Welcome.\p"
-	.string "You can exchange your COINS for\n"
-	.string "prizes here.$"
+	.string "어서 오세요!\p"
+	.string "여기서는 게임으로 쌓은 동전을\n"
+	.string "마음에 드는 경품과 교환합니다!$"
 
 MauvilleCity_GameCorner_Text_WhichPrize:
-	.string "Which prize would you like?$"
+	.string "어느 것이 좋으세요?$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX:
-	.string "So your choice is\n"
-	.string "the {STR_VAR_1} {STR_VAR_2}?$"
+	.string "{STR_VAR_1} {STR_VAR_2}{K_EU}로\n"
+	.string "괜찮으신 거죠?$"
 
 MauvilleCity_GameCorner_Text_SendToYourHomePC:
 	.string "Thank you!\n"
 	.string "We'll send it to your PC at home.$"
 
 MauvilleCity_GameCorner_Text_NotEnoughCoins:
-	.string "You don't have enough COINS.$"
+	.string "동전이 모자라네요.$"
 
 @ Unused
 MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor:
@@ -1015,15 +1014,14 @@ MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor:
 	.string "placing {STR_VAR_1}.$"
 
 MauvilleCity_GameCorner_Text_OhIsThatSo:
-	.string "Oh, is that so? \n"
-	.string "You need to save some COINS before\l"
-	.string "coming back here.$"
+	.string "어머 그렇군요\n"
+	.string "동전 모아서 와주세요!$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsX:
 	.string "So your choice is {STR_VAR_1}?$"
 
 MauvilleCity_GameCorner_Text_HereYouGo:
-	.string "Here you go!$"
+	.string "이것을 받으세요!$"
 
 @ Unused
 MauvilleCity_GameCorner_Text_CantCarryAnyMore:
@@ -1107,6 +1105,6 @@ MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo:
 	.string "very difficult to get.$"
 
 MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
-	.string "You can't play if you don't have\n"
-	.string "a COIN CASE.$"
+	.string "게임기가 있다!\p"
+	.string "동전케이스를 가지고 다시 오자!$"
 

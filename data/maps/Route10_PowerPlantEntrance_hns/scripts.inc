@@ -107,61 +107,63 @@ Route10_PowerPlantEntrance_Movement_WalkBack:
 	step_end
 
 Route10_PowerPlantEntrance_Text_Officer1AThiefBrokeIn:
-	.string "A thief broke into the POWER\n"
-	.string "PLANT…\p"
-	.string "What is the world coming to?$"
+	.string "발전소에\n"
+	.string "도둑이 들다니\l"
+	.string "전대미문의 사건이라고...$"
 
 Route10_PowerPlantEntrance_Text_Officer1CeruleanShadyCharacter:
-	.string "I just got word from CERULEAN.\p"
-	.string "It appears that a shady\n"
-	.string "character has been loitering\l"
-	.string "around.$"
+	.string "블루시티로부터\n"
+	.string "연락이 있었습니다!\p"
+	.string "괴상한 남자가 \n"
+	.string "길 한복판을 어슬렁거린다는\l"
+	.string "것이었습니다!$"
 
 Route10_PowerPlantEntrance_Text_Officer1CouldIAskForYourCooperation:
-	.string "Could I ask for your\n"
-	.string "cooperation?$"
+	.string "괜찮다면 너도\n"
+	.string "협력해주지 않겠니!$"
 
 Route10_PowerPlantEntrance_Text_Officer1HaveToBeefUpSecurity:
-	.string "We'll have to beef up our\n"
-	.string "security presence.$"
+	.string "이런 사건이\n"
+	.string "두 번 다시 일어나지 않도록\l"
+	.string "이제부터는 경비를\l"
+	.string "강화하지 않으면 안 되겠다!$"
 
 Route10_PowerPlantEntrance_Text_Engineer1SomeoneStoleAPart:
-	.string "Someone made off with a part\n"
-	.string "that's essential for the\l"
-	.string "generator.\p"
-	.string "Without it, the new generator's\n"
-	.string "useless!$"
+	.string "발전기의 부품을\n"
+	.string "어떤 자가 훔쳐가 버렸다!\p"
+	.string "부품이 없으면 신형 발전기를\n"
+	.string "움직이게 할 수 없다구!$"
 
 Route10_PowerPlantEntrance_Text_Engineer1GeneratorUpAndRunning:
-	.string "The generator's up and running.\n"
-	.string "It's making electricity to spare.$"
+	.string "매일 많은 전기를\n"
+	.string "만들 수 있게 되었단다!$"
 
 Route10_PowerPlantEntrance_Text_Engineer2PowerPlantUpAndRunning:
-	.string "This POWER PLANT had been\n"
-	.string "abandoned in the past.\p"
-	.string "We got it back up and running to\n"
-	.string "provide power to the MAGNET\l"
-	.string "TRAIN.$"
+	.string "여기는 원래\n"
+	.string "무인 발전소였단다.\p"
+	.string "그러나 리니어 기차의\n"
+	.string "전력을 생산하기 위해\l"
+	.string "다시 만들어진 것이다.$"
 
 Route10_PowerPlantEntrance_Text_Engineer2GeneratorIsRunningAgain:
-	.string "The generator's running again!$"
+	.string "무사히 발전기가\n"
+	.string "움직이게끔 되었단다!$"
 
 Route10_PowerPlantEntrance_Text_Officer2ManagerHasBeenSadAndFurious:
-	.string "The POWER PLANT's MANAGER is in\n"
-	.string "the back room with the generator.\p"
-	.string "But since someone wrecked the\n"
-	.string "generator, he's been both sad and\l"
-	.string "furious…$"
+	.string "발전소 소장님은\n"
+	.string "안쪽 발전기가 있는 방에 계셔요.\p"
+	.string "누군가 발전기를 망가뜨린 뒤로\n"
+	.string "슬퍼하다가 화를 내다가 하세요…$"
 
 Route10_PowerPlantEntrance_Text_Officer2ManagerHasBeenCheerful:
-	.string "Since the generator's been fixed,\n"
-	.string "the MANAGER has been cheerful.$"
+	.string "기계가 고쳐져서\n"
+	.string "소장님도 기운이 넘친다!$"
 
 Route10_PowerPlantEntrance_Text_Engineer4MagnetTrainConsumesElectricity:
-	.string "The MAGNET TRAIN consumes a lot\n"
-	.string "of electricity.\p"
-	.string "It can't move if the new\n"
-	.string "generator isn't operating.$"
+	.string "리니어 기차는 많은 전기를\n"
+	.string "사용하는 교통수단이니까\p"
+	.string "신형 발전기가 움직이지 않으면\n"
+	.string "리니어 기차도 움직여 주지 않는다고$"
 
 Route10_PowerPlantEntrance_EventScript_Lorenzo::
 	lock
@@ -189,30 +191,29 @@ Route10_PowerPlantEntrance_EventScript_TradeCompleted::
 	end
 
 Route10_PowerPlantEntrance_Text_WantToTrade:
-	.string "I work here at the POWER PLANT.\n"
-	.string "My MAGNETON's been my partner\l"
-	.string "for years.\p"
-	.string "But I've always wanted a\n"
-	.string "{STR_VAR_1}.\p"
-	.string "Would you trade one for my\n"
-	.string "{STR_VAR_2}?$"
+	.string "나는 이 발전소에서 일하고 있어.\n"
+	.string "레어코일은 오랜 세월 함께한 친구지.\p"
+	.string "하지만 전부터\n"
+	.string "{STR_VAR_1}{K_EULREUL} 갖고 싶었거든.\p"
+	.string "너의 {STR_VAR_1}{K_WAGWA}\n"
+	.string "내 {STR_VAR_2}{K_EULREUL} 교환하지 않을래?$"
 
 Route10_PowerPlantEntrance_Text_TakeCare:
-	.string "Thanks! Take good care of\n"
-	.string "MAGGIE for me!$"
+	.string "고마워!\n"
+	.string "사철이를 잘 부탁해!$"
 
 Route10_PowerPlantEntrance_Text_DeclineTrade:
-	.string "No? That's a shame.\n"
-	.string "My MAGNETON's a hard worker.$"
+	.string "싫어? 아쉽네.\n"
+	.string "내 레어코일은 아주 성실하다고.$"
 
 Route10_PowerPlantEntrance_Text_NotRequestedMon:
-	.string "Hmm, that's not a {STR_VAR_1}.\n"
-	.string "That's not what I had in mind.$"
+	.string "음 그건 {STR_VAR_1}{K_IGA} 아닌데.\n"
+	.string "내가 생각한 포켓몬이 아니야.$"
 
 Route10_PowerPlantEntrance_Text_TradeCompleted:
-	.string "How's MAGGIE doing?\n"
-	.string "She loves magnetic fields!$"
+	.string "사철이는 잘 지내?\n"
+	.string "자기장이 있는 곳을 아주 좋아하지!$"
 
 Route10_PowerPlantEntrance_Text_Engineer4WeCanGetMagnetTrainRunning:
-	.string "All right! We can finally get the\n"
-	.string "MAGNET TRAIN running again.$"
+	.string "이제 드디어 \n"
+	.string "리니어 기차를 움직이게 할 수 있다!$"

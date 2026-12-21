@@ -441,134 +441,132 @@ BattleFrontier_BattlePalaceBattleRoom_Movement_SpenserEnter_hns:
 	step_end
 
 BattleFrontier_BattlePalaceBattleRoom_Text_LetMeRestoreYourMons_hns:
-	.string "Excellent…\n"
-	.string "Let me restore your POKéMON.$"
+	.string "훌륭하군...\n"
+	.string "포켓몬을 회복시켜 주겠네.$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor2ndOpponent_hns:
-	.string "The 2nd opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "다음은 2차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor3rdOpponent_hns:
-	.string "The 3rd opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "다음은 3차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor4thOpponent_hns:
-	.string "The 4th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "다음은 4차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor5thOpponent_hns:
-	.string "The 5th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "다음은 5차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor6thOpponent_hns:
-	.string "The 6th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "다음은 6차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor7thOpponent_hns:
-	.string "The 7th opponent is next.\n"
-	.string "Are you prepared?$"
+	.string "다음은 7차전입니다!\n"
+	.string "준비되셨습니까?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SaveAndQuitGame_hns:
-	.string "Would you like to save and quit\n"
-	.string "the game?$"
+	.string "리포트를 작성하고\n"
+	.string "중단할까요?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_WishToQuitChallenge_hns:
-	.string "Do you wish to quit your challenge?$"
+	.string "도전을 중단할 텐가?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SavingData_hns:
-	.string "Saving the data.\n"
-	.string "Have patience…$"
+	.string "리포트를 작성하고 있습니다.\n"
+	.string "조금만 기다려 주십시오.$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_RecordLastMatch_hns:
-	.string "Do you wish to record your latest\n"
-	.string "match on your FRONTIER PASS?$"
+	.string "지금의 배틀을\n"
+	.string "프런티어패스에 기록하겠나?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ChallengingPalaceMaven_hns:
-	.string "And now…\p"
-	.string "By winning consistently, you have\n"
-	.string "earned the privilege of challenging\l"
-	.string "our master, the PALACE MAVEN…$"
+	.string "자 그럼...\p"
+	.string "지금까지 연승해 온 자네는\n"
+	.string "우리들의 주인 팰리스가디언께\l"
+	.string "도전할 자격을 얻었다네...$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ReadyForPalaceMaven_hns:
-	.string "I shall send for the PALACE MAVEN.\n"
-	.string "Are you ready?$"
+	.string "팰리스가디언을 부르겠네.\n"
+	.string "...각오는 되었는가?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_AnnounceArrivalOfSpenser_hns:
-	.string "Let great fanfare announce the arrival\n"
-	.string "of the PALACE MAVEN, SPENSER!$"
+	.string "팰리스가디언 우근님---!\n"
+	.string "입장하십니다---!!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserFirstIntro_hns:
-	.string "SPENSER: My physical being is with\n"
-	.string "POKéMON always!\p"
-	.string "My heart beats as one with\n"
-	.string "POKéMON always!\p"
-	.string "Young one of a TRAINER!\n"
-	.string "Do you believe in your POKéMON?\p"
-	.string "Can you believe them through\n"
-	.string "and through?\p"
-	.string "If your bonds of trust are frail,\n"
-	.string "you will never beat my brethren!$"
+	.string "우근: 이 몸\n"
+	.string "항상 포켓몬과 함께하리!\p"
+	.string "이 마음\n"
+	.string "항상 포켓몬과 함께하리!\p"
+	.string "젊은 트레이너여!!\n"
+	.string "자네는 포켓몬을\l"
+	.string "믿고 있는가?\p"
+	.string "자네는 포켓몬을\n"
+	.string "계속 믿어나갈 수 있는가!\p"
+	.string "약한 유대감으로는\n"
+	.string "내 형제를 이길 수 없다!!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ProveYourBondWithMons_hns:
-	.string "The bond you share with your POKéMON!\n"
-	.string "Prove it to me here!$"
+	.string "포켓몬과의 유대감!!\n"
+	.string "여기에 보여 봐라!!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserPostSilverBattle_hns:
-	.string "SPENSER: Gwahahah!\p"
-	.string "Hah, you never fell for my bluster!\n"
-	.string "Sorry for trying that stunt!\p"
-	.string "Here!\n"
-	.string "Bring me the thing!$"
+	.string "우근: 크하하핫!\p"
+	.string "역시 허세는 안 통하는군!!\n"
+	.string "겁줘서 미안했네!!\p"
+	.string "이봐! 그걸 가져오게!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_LetsSeeFrontierPass_hns:
-	.string "My, my, if only you could maintain that\n"
-	.string "facade of distinguished authority…\p"
-	.string "Here!\n"
-	.string "Let's see your FRONTIER PASS!$"
+	.string "이런이런 그대로 위엄을\n"
+	.string "유지해 주셨으면 좋았을 텐데...\p"
+	.string "이보게! 프런티어패스를 줘보게나!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ReceivedSpiritsSymbol_hns:
-	.string "The Spirits Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+	.string "프런티어패스에\n"
+	.string "스피릿심볼이 새겨졌다!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserAwaitNextTime_hns:
-	.string "SPENSER: Your POKéMON's eyes are \n"
-	.string "truly clear and unclouded.\p"
-	.string "I will eagerly await the next\n"
-	.string "opportunity to see you.$"
+	.string "우근: 자네의 포켓몬들은\n"
+	.string "정말 맑은 눈을 하고 있군!\p"
+	.string "다음을 기대하고 있겠네!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserThisTimeWontHoldBack_hns:
-	.string "SPENSER: Gwahahah!\n"
-	.string "You've battled your way up again?\p"
-	.string "You must have developed a truly\n"
-	.string "formidable bond with your POKéMON.\p"
-	.string "So be it!\p"
-	.string "This time, I won't bluster or hold back.\n"
-	.string "This time, there's no fooling around.\p"
-	.string "Ready now?\n"
-	.string "Prepare to lose!$"
+	.string "우근: 크하하핫!\n"
+	.string "여기까지 이겨왔단 말인가!\p"
+	.string "자넨 포켓몬들과\n"
+	.string "정말 좋은 관계를\l"
+	.string "맺은 것 같구먼!\p"
+	.string "음!\p"
+	.string "그렇다면 이번엔 우리도\n"
+	.string "허세나 적당히 봐주는 건\l"
+	.string "전부 그만두도록 하지!\p"
+	.string "알았나? 각오하거라!!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_Kaaah_hns:
-	.string "… … …Kaaah!$"
+	.string "...... ...... ...... 카-악!!!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserYourTeamIsAdmirable_hns:
-	.string "SPENSER: Well, that was some display!\n"
-	.string "Even fully unleashed, my brethren\l"
-	.string "could not overpower you.\p"
-	.string "Your team spirit is truly admirable!\p"
-	.string "Here!\n"
-	.string "Bring me that thing, will you?$"
+	.string "우근: 거 참 정말로 해냈구먼!!\n"
+	.string "전력을 다한 내 형제가\l"
+	.string "지다니 말이야!\p"
+	.string "이야- 자네들은 정말 대단하군!\n"
+	.string "이보게-! 빨리 그걸 가져오게!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_HurryWithFrontierPass_hns:
-	.string "My, my, if only you could maintain\n"
-	.string "a certain level of decorum…\p"
-	.string "Gaaah, here!\n"
-	.string "Hurry with that FRONTIER PASS, you!$"
+	.string "정말 이곳의 체면은\n"
+	.string "생각해 주지 않는 분이시군...\p"
+	.string "에잇! 자네!!\n"
+	.string "빨리 프런티어패스를 줘보게!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpiritsSymbolTookGoldenShine_hns:
-	.string "The Spirits Symbol took on\n"
-	.string "a golden shine!$"
+	.string "스피릿심볼이\n"
+	.string "금색으로 빛났다!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserComeSeeMeAgain_hns:
-	.string "SPENSER: Gwahahah!\p"
-	.string "Come see me time and again!\n"
-	.string "My brethren and I will be waiting!$"
+	.string "우근: 크하하핫!\p"
+	.string "앞으로도 가끔씩 찾아오거라!\n"
+	.string "나도 형제도 기다리고 있을 테니!!$"

@@ -26,26 +26,26 @@ PalletTown_EventScript_OaksLabSign::
 	end	
 
 PalletTown_Text_Teacher:
-	.string "I'm raising POKéMON too.\p"
-	.string "They serve as my private\n"
-	.string "guards.$"
+	.string "나도\n"
+	.string "포켓몬을 키우고 있어!\l"
+	.string "지금은 보디가드 대용이지!$"
 
 PalletTown_Text_Fisher:
-	.string "Technology is incredible!\p"
-	.string "You can now trade POKéMON\n"
-	.string "across time like e-mail.$"
+	.string "과학의 힘이란 대단해-!\p"
+	.string "이제는 메일을 주고받듯\n"
+	.string "시간을 넘어서\l"
+	.string "포켓몬을 교환할 수 있대!$"
 
 PalletTown_Text_Sign:
-	.string "PALLET TOWN\p"
-	.string "A Tranquil Setting of Peace\n"
-	.string "& Purity$"
+	.string "이곳은 태초마을\n"
+	.string "태초는 새하얀 근원의 색$"
 
 PalletTown_Text_RedsHouseSign:
 	.string "RED'S HOUSE$"
 
 PalletTown_Text_OaksLabSign:
-	.string "OAK POKéMON\n"
-	.string "RESEARCH LAB$"
+	.string "여기는 오박사의\n"
+	.string "포켓몬 연구소$"
 
 PalletTown_Text_BluesHouseSign:
 	.string "BLUE'S HOUSE$"

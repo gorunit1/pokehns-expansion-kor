@@ -72,9 +72,9 @@ GoldenrodDeptStore7_EventScript_Bugcatcher::
 	end
 
 GoldenrodDeptStore_Text_RoofPokefanF:
-    .string "Whew, I'm tired.\p"
-    .string "I sometimes come up to the rooftop\n"
-    .string "to take a break from shopping.$"
+	.string "후우 지쳤다.\p"
+	.string "쇼핑하다가 쉬고 싶을 땐\n"
+	.string "가끔 옥상에 올라오곤 해.$"
 
 GoldenrodDeptStore_Text_RoofFisher:
     .string "Pardon? Who says an adult can't get\n"
@@ -87,23 +87,23 @@ GoldenrodDeptStore_Text_RoofTwin:
     .string "so often.$"
 
 GoldenrodDeptStore_Text_RoofSuperNerdOhWow:
-    .string "Oh, wow!$"
+	.string "오-$"
 
 GoldenrodDeptStore_Text_RoofSuperNerdQuitBotheringMe:
-    .string "Will you quit bothering me?$"
+	.string "이제 그만 귀찮게 해줄래?$"
 
 GoldenrodDeptStore_Text_RoofPokefanM:
-    .string "There's something I really want,\n"
-    .string "but I don't have the necessary cash…\p"
-    .string "Maybe I'll sell off the BERRIES I've\n"
-    .string "collected…$"
+	.string "정말 갖고 싶은 게 있는데\n"
+	.string "돈이 모자라...\p"
+	.string "모아둔 나무열매를\n"
+	.string "팔아버릴까...$"
 
 GoldenrodDeptStore_Text_RoofTeacher:
     .string "Oh, everything is so cheap!\p"
     .string "I bought so much, my PACK's crammed!$"
 
 GoldenrodDeptStore_Text_RoofBugCatcher:
-    .string "My POKéMON always get paralyzed or\n"
-    .string "poisoned when the chips are down…\p"
-    .string "So I came to buy some FULL HEAL.\p"
-    .string "I wonder if there's any left?$"
+	.string "내 포켓몬은 중요한 순간마다\n"
+	.string "마비나 독에 걸려...\p"
+	.string "그래서 만병통치제를 사러 왔어.\p"
+	.string "아직 남아 있으려나?$"

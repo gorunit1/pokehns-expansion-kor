@@ -24,8 +24,9 @@ ViridianCity_PokemonCenter_EventScript_BugCatcher::
 	end
 
 ViridianCity_PokemonCenter_Text_1FCooltrainerM:
-	.string "Where in the world is VIRIDIAN's GYM\n"
-	.string "LEADER? I wanted to challenge him.$"
+	.string "상록시티의 체육관 관장\n"
+	.string "어디로 갔지?\l"
+	.string "도전해보고 싶었는데...$"
 
 ViridianCity_PokemonCenter_Text_1FCooltrainerM_BlueReturned:
 	.string "There are no GYM TRAINERS at the\n"
@@ -34,10 +35,11 @@ ViridianCity_PokemonCenter_Text_1FCooltrainerM_BlueReturned:
 	.string "win without having any underlings.$"
 
 ViridianCity_PokemonCenter_Text_1FCooltrainerF:
-	.string "I heard that the GYM in CINNABAR is\n"
-	.string "gone.\p"
-	.string "I wonder what became of BLAINE, the\n"
-	.string "GYM LEADER.$"
+	.string "홍련마을의 체육관이\n"
+	.string "없어진 것 같아\p"
+	.string "관장 강연님은\n"
+	.string "어디서 뭘 하고 있는 걸까?$"
 
 ViridianCity_PokemonCenter_Text_1FBugCatcher:
-	.string "My dream is to become a GYM LEADER.$"
+	.string "체육관 관장이 되는 게\n"
+	.string "내 꿈이야!$"

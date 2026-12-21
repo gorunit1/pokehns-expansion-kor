@@ -40,14 +40,15 @@ CeladonDeptStore6F_Text_VendingNoSpace:
 	.string "There's no more room for stuff…$"
 
 CeladonDeptStore6F_Text_SuperNerd:
-	.string "A vending machine with a prize\n"
-	.string "roulette…\p"
-	.string "You never see those anymore.$"
+	.string "경품 추첨이 있는 자동판매기라...\p"
+	.string "요즘은 좀처럼\n"
+	.string "보기 힘들지.$"
 
 CeladonDeptStore6F_Text_Youngster:
-	.string "Aww! There's no games here!\p"
-	.string "I wanted to play…$"
+	.string "저기- 들어봐-!\n"
+	.string "여기 게임이 없어-\l"
+	.string "나 게임 하면서 놀고 싶은데-$"
 
 CeladonDeptStore6F_Text_Directory:
-	.string "6F: ROOFTOP SQUARE VENDING\n"
-	.string "MACHINES$"
+	.string "6층: 휴식의 장\n"
+	.string "자동판매기에서 잠시 쉬기$"

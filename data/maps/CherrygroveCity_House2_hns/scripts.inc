@@ -10,8 +10,10 @@ CherrygroveCity_House2_EventScript_GuideGent::
 	end
 
 CherrygroveCity_GuideHouse_Text_GuideGent:
-	.string "When I was a wee lad, I was a\n"
-	.string "hotshot trainer!\p"
-	.string "Here's a word of advice:\n"
-	.string "Catch lots of POKéMON!\p"
-	.string "Treat them all with kindness!$"
+	.string "나도 젊었을 때는\n"
+	.string "왕성한 트레이너였다네!\p"
+	.string "그런 내가 조언해 주겠네!\n"
+	.string "포켓몬을 많이 잡아라!\p"
+	.string "잡은 포켓몬에게는\n"
+	.string "최선을 다해 상냥하게\l"
+	.string "대해 주게...$"

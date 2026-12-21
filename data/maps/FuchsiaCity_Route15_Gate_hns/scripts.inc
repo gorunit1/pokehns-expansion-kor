@@ -6,6 +6,6 @@ Route15_EventScript_Officer::
 	end
 
 Route15FuchsiaGate_Text_Officer:
-	.string "You're working on a POKéDEX? That's\n"
-	.string "really something.\p"
-	.string "Don't give up!$"
+	.string "포켓몬 도감 완성을\n"
+	.string "목표로 하고 있는 것 같군!\l"
+	.string "힘내라!$"

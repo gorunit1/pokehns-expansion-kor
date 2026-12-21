@@ -1378,25 +1378,24 @@ LilycoveCity_ContestLobby_EventScript_DelayForRSPlayer::
 	return
 
 LilycoveCity_ContestLobby_Text_ReceptionDontHavePokeblockCase:
-	.string "Hello!\p"
-	.string "This is the reception counter for\n"
-	.string "POKéMON CONTESTS.\p"
-	.string "Oh? It appears that you don't have\n"
-	.string "a {POKEBLOCK} CASE yet.\p"
-	.string "In that case, we need to provide you\n"
-	.string "with this!$"
+	.string "안녕하세요!\p"
+	.string "여기에서는 포켓몬 콘테스트의\n"
+	.string "접수를 받고...\p"
+	.string "어라?\p"
+	.string "손님은 아직 포켓몬스낵케이스를\n"
+	.string "가지고 있지 않으시군요.\p"
+	.string "그럼 이걸 드리겠습니다!$"
 
 LilycoveCity_ContestLobby_Text_NowThatWeveClearedThatUp:
-	.string "Okay, now that we've cleared that\n"
-	.string "up…\p"
-	.string "Hello!\p"
-	.string "This is the reception counter for\n"
-	.string "POKéMON CONTESTS.$"
+	.string "그러면 다시 한번...\p"
+	.string "안녕하세요!\p"
+	.string "여기에서는 포켓몬 콘테스트의\n"
+	.string "접수를 받고 있습니다!$"
 
 LilycoveCity_ContestLobby_Text_ContestReception:
-	.string "Hello!\p"
-	.string "This is the reception counter for\n"
-	.string "POKéMON CONTESTS.$"
+	.string "안녕하세요!\p"
+	.string "여기에서는 포켓몬 콘테스트의\n"
+	.string "접수를 받고 있습니다!$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests:
@@ -1405,195 +1404,198 @@ LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests:
 	.string "for 4-player POKéMON CONTESTS.$"
 
 LilycoveCity_ContestLobby_Text_EnterContest1:
-	.string "Would you like to enter your POKéMON\n"
-	.string "in our CONTESTS?$"
+	.string "당신의 포켓몬도\n"
+	.string "참가시켜 보겠습니까?$"
 
 LilycoveCity_ContestLobby_Text_WhichTopic1:
-	.string "Which topic would you like?$"
+	.string "어느 설명을 듣겠습니까?$"
 
 LilycoveCity_ContestLobby_Text_ExplainContests:
-	.string "A POKéMON CONTEST involves four\n"
-	.string "TRAINERS entering one POKéMON each\l"
-	.string "in competitive judging.\p"
-	.string "A CONTEST has two stages of judging,\n"
-	.string "primary and secondary.\p"
-	.string "Primary judging is a popularity poll\n"
-	.string "involving the audience.\p"
-	.string "Secondary judging features appeals\n"
-	.string "by the POKéMON using their moves.\p"
-	.string "Plan appeals carefully to earn the\n"
-	.string "most attention of the JUDGE and\l"
-	.string "excite the audience.\l"
-	.string "Do your best to stand out.\p"
-	.string "The primary and secondary scores are\n"
-	.string "added at the end.\p"
-	.string "The POKéMON garnering the highest\n"
-	.string "score is declared the winner.$"
+	.string "포켓몬 콘테스트는 4명의 트레이너가\n"
+	.string "1마리씩 포켓몬을 데리고 와서\l"
+	.string "총 4마리로 진행됩니다!\p"
+	.string "콘테스트에는 1차 심사와\n"
+	.string "2차 심사가 있습니다!\p"
+	.string "1차 심사에서는 회장의\n"
+	.string "관객이 맘에 드는 포켓몬에게\l"
+	.string "투표를 합니다!\p"
+	.string "2차 심사에서는 포켓몬이 순서대로\n"
+	.string "특기인 기술로 어필을 합니다!\l"
+	.string "심사위원의 주목을 받거나\l"
+	.string "관객을 기술로 열광시키거나...\l"
+	.string "어쨌든 마구 눈에 띄면 됩니다!\p"
+	.string "1차 심사와 2차 심사의 결과로\n"
+	.string "종합 포인트를 합산하여\l"
+	.string "가장 평가가 높은 포켓몬이\l"
+	.string "우승하게 됩니다!$"
 
 LilycoveCity_ContestLobby_Text_ExplainContestTypes:
-	.string "There are five kinds of CONTESTS.\p"
-	.string "COOL, BEAUTY, CUTE, SMART, and\n"
-	.string "TOUGH are the five categories.\p"
-	.string "Choose the CONTEST that is right for\n"
-	.string "the POKéMON you plan to enter.$"
+	.string "콘테스트는 총 5종류!\n"
+	.string "근사함 아름다움 귀여움\l"
+	.string "슬기로움 그리고 강인함입니다!\p"
+	.string "참가할 포켓몬에게\n"
+	.string "어울리는 콘테스트를\l"
+	.string "선택해 주세요!$"
 
 LilycoveCity_ContestLobby_Text_ExplainContestRanks:
-	.string "There are four ranks of POKéMON\n"
-	.string "CONTESTS.\p"
-	.string "NORMAL, SUPER, HYPER, and MASTER\n"
-	.string "are the four ranks.\p"
-	.string "In the NORMAL Rank, any POKéMON may\n"
-	.string "enter.\p"
-	.string "Any POKéMON that won a NORMAL Rank\n"
-	.string "CONTEST may move up to the SUPER Rank\l"
-	.string "in the same category.\p"
-	.string "In the same way, a SUPER Rank winner\n"
-	.string "can move up to the HYPER Rank, and\l"
-	.string "a HYPER Rank winner can advance to\l"
-	.string "the MASTER Rank in the same category.\p"
-	.string "A POKéMON that won in the MASTER Rank\n"
-	.string "may compete in the MASTER Rank as\l"
-	.string "often as its TRAINER wants.$"
+	.string "포켓몬 콘테스트에는\n"
+	.string "노말랭크 슈퍼랭크\l"
+	.string "하이퍼랭크 마스터랭크라고 하는\l"
+	.string "4개의 랭크가 있습니다.\p"
+	.string "노말랭크에는 모든\n"
+	.string "포켓몬이 나갈 수 있습니다.\p"
+	.string "노말랭크에서 우승한\n"
+	.string "포켓몬은 같은 종류의\l"
+	.string "슈퍼랭크 콘테스트에 나갈 수 있게 됩니다.\p"
+	.string "마찬가지로 슈퍼에서 우승하면\n"
+	.string "하이퍼에 하이퍼에서 우승하면\l"
+	.string "마스터랭크에 나갈 수 있습니다.\p"
+	.string "마스터랭크에서 우승한\n"
+	.string "포켓몬은 몇 번이고 마스터랭크의\l"
+	.string "콘테스트에 나갈 수 있습니다.$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichRank:
-	.string "Which Rank would you like to enter?$"
+	.string "어느 랭크에 참가하겠습니까?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichContest1:
-	.string "Which CONTEST would you like to enter?$"
+	.string "어느 콘테스트에 참가하겠습니까?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon1:
-	.string "Which POKéMON would you like to enter?$"
+	.string "어느 포켓몬을\n"
+	.string "참가시키겠습니까?$"
 
 LilycoveCity_ContestLobby_Text_MonNotQualifiedForRank:
-	.string "I'm terribly sorry, but your POKéMON\n"
-	.string "is not qualified to compete at this\l"
-	.string "Rank yet…$"
+	.string "죄송합니다만\n"
+	.string "손님의 포켓몬으로는\l"
+	.string "이 랭크에는 아직\l"
+	.string "참가할 수 없는 듯합니다...$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart:
-	.string "I'm sorry, but an EGG cannot take part\n"
-	.string "in a POKéMON CONTEST.$"
+	.string "죄송합니다!\n"
+	.string "알은 참가할 수 없습니다...$"
 
 LilycoveCity_ContestLobby_Text_MonInNoConditionForContest:
-	.string "Your POKéMON appears to be in no\n"
-	.string "condition to take part in a CONTEST…$"
+	.string "그 포켓몬은 건강하지 않은 것\n"
+	.string "같으니 참가할 수 없습니다...$"
 
 LilycoveCity_ContestLobby_Text_AlreadyWonEnterAnyway:
-	.string "Oh, but that RIBBON…\p"
-	.string "Your POKéMON has won this CONTEST\n"
-	.string "before, hasn't it?\p"
-	.string "Would you like to enter it in this\n"
-	.string "CONTEST anyway?$"
+	.string "어라 그 리본은...\p"
+	.string "손님의 포켓몬은 이미\n"
+	.string "이 콘테스트에서 우승한 적이\l"
+	.string "있습니다... 그래도 괜찮겠습니까?$"
 
 LilycoveCity_ContestLobby_Text_ConfirmContestMon:
 	.string "Is that your CONTEST POKéMON?$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNum4:
-	.string "Okay, your POKéMON will be entered\n"
-	.string "in this CONTEST.\p"
-	.string "Your POKéMON is Entry No. 4.\n"
-	.string "The CONTEST will begin shortly.$"
+	.string "그럼 손님의 포켓몬을\n"
+	.string "참가시킵니다!\l"
+	.string "손님의 참가 번호는\l"
+	.string "4번입니다!\l"
+	.string "콘테스트가 곧 시작됩니다!$"
 
 LilycoveCity_ContestLobby_Text_ComeThroughHere:
-	.string "Please come in through here.\n"
-	.string "Good luck!$"
+	.string "그럼 이쪽으로 오세요!\n"
+	.string "힘내세요!$"
 
 LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize:
-	.string "Congratulations! Your POKéMON is the\n"
-	.string "CONTEST winner!\p"
-	.string "We have your prize right here.\n"
-	.string "Please, right this way!$"
+	.string "콘테스트 우승\n"
+	.string "축하합니다!\p"
+	.string "상품은 이쪽에\n"
+	.string "있습니다! 자 받으세요!$"
 
 LilycoveCity_ContestLobby_Text_ComeBackForPrizeLater:
-	.string "Please come back for your prize\n"
-	.string "later on.$"
+	.string "그럼 다음에\n"
+	.string "가지러 와주세요!$"
 
 ContestHall_Text_GettingStartedParticipantsAsFollows:
-	.string "MC: Hello! We're just getting started\n"
-	.string "with a {STR_VAR_3} Rank POKéMON\l"
-	.string "{STR_VAR_2}!\p"
-	.string "The participating TRAINERS and their\n"
-	.string "POKéMON are as follows:$"
+	.string "사회자: 네! 이제부터\n"
+	.string "{STR_VAR_3}랭크\l"
+	.string "포켓몬 {STR_VAR_2}를\l"
+	.string "시작하겠습니다!\p"
+	.string "참가한 트레이너와\n"
+	.string "포켓몬들은 모두 이쪽!$"
 
 ContestHall_Text_GettingStartedParticipantsAsFollowsLink:
-	.string "MC: Hello! We're just getting started\n"
-	.string "with a 4-player linked POKéMON\l"
-	.string "{STR_VAR_2}!\p"
-	.string "The participating TRAINERS and their\n"
-	.string "POKéMON are as follows:$"
+	.string "사회자: 네! 이제부터\n"
+	.string "친구 4인 통신\l"
+	.string "포켓몬 {STR_VAR_2}를\l"
+	.string "시작하겠습니다!\p"
+	.string "참가한 트레이너와\n"
+	.string "포켓몬들은 모두 이쪽!$"
 
 ContestHall_Text_EntryXTrainersMon:
-	.string "MC: Entry No. {STR_VAR_2}!\n"
-	.string "{STR_VAR_1}'s {STR_VAR_3}!$"
+	.string "사회자: 참가 번호 {STR_VAR_2}번!\n"
+	.string "{STR_VAR_1}님의 {STR_VAR_3}입니다!$"
 
 ContestHall_Text_SeenContestantsAudienceWillVote:
-	.string "MC: We've just seen the four POKéMON\n"
-	.string "contestants.\p"
-	.string "Now it's time for primary judging!\p"
-	.string "The audience will vote on their\n"
-	.string "favorite POKéMON contestants.\p"
-	.string "Without any further ado, let the\n"
-	.string "voting begin!$"
+	.string "사회자: 자\n"
+	.string "포켓몬의 소개가 끝났습니다.\l"
+	.string "1차 심사를 시작합니다!\p"
+	.string "회장의 관객은\n"
+	.string "포켓몬의 인기투표를 해주십시오!\p"
+	.string "그럼 바로 시작합시다!\n"
+	.string "투표 부탁드립니다!$"
 
 ContestHall_Text_VotingUnderWay:
-	.string "Voting under way…$"
+	.string "                      투표 중...$"
 
 ContestHall_Text_VotingCompleteLetsAppeal:
-	.string "Voting is now complete!\p"
-	.string "While the votes are being tallied,\n"
-	.string "let's move on to secondary judging!\p"
-	.string "The second stage of judging is the\n"
-	.string "much anticipated appeal time!\p"
-	.string "May the contestants amaze us with\n"
-	.string "superb appeals of dazzling moves!\p"
-	.string "Let's see a little enthusiasm!\n"
-	.string "Let's appeal!$"
+	.string "자!\n"
+	.string "투표가 끝났습니다!\l"
+	.string "집계하는 동안에\l"
+	.string "2차 심사를 시작하겠습니다!\p"
+	.string "2차 심사는 드디어\n"
+	.string "기다리시던 어필타임!\l"
+	.string "기술로 마구 어필합시다-!\p"
+	.string "그럼 힘내서 갑시다!\n"
+	.string "렛츠! 어필!$"
 
 ContestHall_Text_ThatsItForJudging:
-	.string "MC: That's it for judging!$"
+	.string "사회자: 네에 거기까지--!$"
 
 ContestHall_Text_ThankYouForAppeals:
-	.string "Thank you all for a most wonderful\n"
-	.string "display of quality appeals!\p"
-	.string "This concludes all judging!\n"
-	.string "Thank you for your fine efforts!$"
+	.string "여러분들 대단한 어필이었습니다!\n"
+	.string "이것으로 모두 종료입니다!\l"
+	.string "수고하셨습니다!$"
 
 ContestHall_Text_JudgeLooksReady:
-	.string "Now, all that remains is the pulse-\n"
-	.string "pounding proclamation of the winner.\p"
-	.string "The JUDGE looks ready to make\n"
-	.string "the announcement!$"
+	.string "자 그럼 남은 것은\n"
+	.string "두근거리는 결과 발표군요!\l"
+	.string "발표는 심사위원 쪽에서\l"
+	.string "이루어집니다!$"
 
 ContestHall_Text_WeWillNowDeclareWinner:
-	.string "JUDGE: We will now declare the winner!$"
+	.string "심사위원: 그럼... 발표하겠습니다!$"
 
 ContestHall_Text_CongratsTrainerXandMon:
-	.string "MC: Entry No. {STR_VAR_2}!\p"
-	.string "{STR_VAR_3} and {STR_VAR_1},\n"
-	.string "congratulations!$"
+	.string "사회자: 참가 번호 {STR_VAR_2}번\n"
+	.string "{STR_VAR_3}님! 그리고 {STR_VAR_1}!\l"
+	.string "축하합니다!$"
 
 ContestHall_Text_CongratsPleaseCompeteAgain:
-	.string "MC: Congratulations!\n"
-	.string "Please do compete again!$"
+	.string "사회자: 축하합니다!\n"
+	.string "또 참가해 주세요!$"
 
 ContestHall_Text_AcceptYourPrize:
-	.string "MC: Here you are!\n"
-	.string "Please accept your prize!$"
+	.string "사회자: 자!\n"
+	.string "상품을 받아 주세요!$"
 
 ContestHall_Text_ConferRibbonAsPrize:
-	.string "We confer on you this RIBBON\n"
-	.string "as your prize!$"
+	.string "상품으로\n"
+	.string "이 리본을 받아 주세요!$"
 
 ContestHall_Text_ReceivedRibbon:
-	.string "{PLAYER} received a RIBBON.$"
+	.string "{PLAYER}{K_EUNNEUN} 리본을 받았다!$"
 
 ContestHall_Text_PutRibbonOnMon:
-	.string "{PLAYER} put the RIBBON on\n"
-	.string "{STR_VAR_1}.$"
+	.string "{PLAYER}{K_EUNNEUN} 리본을\n"
+	.string "{STR_VAR_1}에게 달아 줬다!$"
 
 ContestHall_Text_PickUpPrizeAtCounterLater:
-	.string "Please pick up your prize at\n"
-	.string "the reception counter later.\l"
-	.string "Please do compete again!$"
+	.string "그럼 상품은 나중에\n"
+	.string "접수처에서 받아 주세요!\l"
+	.string "다음번 참가를 기다리고 있겠습니다!$"
 
 @ Unused
 ContestHall_Text_OnlyRegister4Players:
@@ -1604,12 +1606,11 @@ ContestHall_Text_OnlyRegister4Players:
 	.string "Would you like to take part?$"
 
 LilycoveCity_ContestLobby_Text_ProgressWillBeSaved:
-	.string "Before entering a CONTEST, your\n"
-	.string "progress will be saved.$"
+	.string "콘테스트에 참가하기 전에\n"
+	.string "리포트를 작성하겠습니다.$"
 
 LilycoveCity_ContestLobby_Text_ParticipateAnotherTime:
-	.string "We hope you will participate another\n"
-	.string "time.$"
+	.string "다음번 참가를 기다리고 있겠습니다!$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterContest2:
@@ -1636,22 +1637,22 @@ LilycoveCity_ContestLobby_Text_EnterWhichPokemon2:
 	.string "Which POKéMON would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_Transmitting:
-	.string "Transmitting…$"
+	.string "통신하고 있습니다...$"
 
 LilycoveCity_ContestLobby_Text_TransmissionError:
-	.string "Transmission error…$"
+	.string "통신에 실패했습니다.$"
 
 LilycoveCity_ContestLobby_Text_PlayersChoseDifferentContest:
-	.string "You may have chosen a different\n"
-	.string "CONTEST than another player.$"
+	.string "선택한 콘테스트가\n"
+	.string "친구들과 다른 것 같습니다!$"
 
 LilycoveCity_ContestLobby_Text_PlayersMadeDifferentChoice:
-	.string "You may have made a different\n"
-	.string "choice than another player.$"
+	.string "서로의 선택이\n"
+	.string "다른 것 같습니다.$"
 
 LilycoveCity_ContestLobby_Text_PleaseWaitBButtonCancel:
-	.string "Please wait.\n"
-	.string "… … B Button: Cancel$"
+	.string "그대로 기다려 주십시오\n"
+	.string "B 버튼...그만둔다.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_ParticipateAnotherTime2:
@@ -1664,144 +1665,150 @@ LilycoveCity_ContestLobby_Text_TransmissionErrorTryAgain:
 	.string "Please try again.$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNumX:
-	.string "Your POKéMON will be entered in\n"
-	.string "the CONTEST.\p"
-	.string "Your POKéMON is Entry No. {STR_VAR_2}.$"
+	.string "그럼 손님의 포켓몬을\n"
+	.string "참가시킵니다!\p"
+	.string "손님의 참가 번호는\n"
+	.string "{STR_VAR_2}번입니다!$"
 
 LilycoveCity_ContestLobby_Text_ContestBeginShortly:
-	.string "The CONTEST will begin shortly.$"
+	.string "콘테스트가 곧 시작됩니다!$"
 
 LilycoveCity_ContestLobby_Text_LinkContestReception:
-	.string "Welcome! This is the POKéMON CONTEST\n"
-	.string "link reception counter.\p"
-	.string "You may enter CONTESTS together with\n"
-	.string "one or more friends.$"
+	.string "포켓몬 콘테스트\n"
+	.string "통신 접수처에 어서 오세요!\p"
+	.string "여기에서는 친구들과\n"
+	.string "같은 콘테스트에 나갈 수 있습니다.$"
 
 LilycoveCity_ContestLobby_Text_WhichTopic2:
-	.string "Which topic would you like?$"
+	.string "어느 설명을 듣겠습니까?$"
 
 LilycoveCity_ContestLobby_Text_EnterContest3:
-	.string "Would you like to enter a CONTEST?$"
+	.string "콘테스트에\n"
+	.string "참가하겠습니까?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichContest3:
-	.string "Which CONTEST would you like to enter?$"
+	.string "어느 콘테스트에 참가하겠습니까?$"
 
 LilycoveCity_ContestLobby_Text_MonInNoCondition2:
-	.string "Your POKéMON appears to be in no\n"
-	.string "condition to take part in a CONTEST…$"
+	.string "그 포켓몬은 건강하지 않은 것\n"
+	.string "같으니 참가할 수 없습니다...$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart2:
-	.string "I'm sorry, but an EGG cannot take part\n"
-	.string "in a POKéMON CONTEST.$"
+	.string "죄송합니다!\n"
+	.string "알은 참가할 수 없습니다...$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon3:
-	.string "Which POKéMON would you like to enter?$"
+	.string "어느 포켓몬을\n"
+	.string "참가시키겠습니까?$"
 
 LilycoveCity_ContestLobby_Text_PleaseDecideLinkLeader:
-	.string "Please decide which of you will\n"
-	.string "become the GROUP LEADER.\p"
-	.string "The other players must then choose\n"
-	.string "“JOIN GROUP.”$"
+	.string "모두와 의논해서 한 명이\n"
+	.string "그룹의 리더가 되어 주십시오\p"
+	.string "다른 사람은 그룹에 들어간다를\n"
+	.string "선택해 주십시오$"
 
 LilycoveCity_ContestLobby_Text_PlayerAt4PCounterUseGMode:
-	.string "At least one player has entered using\n"
-	.string "the 4-player reception counter.\p"
-	.string "There must be four players connected\n"
-	.string "using a GBA Game Link cable.\p"
-	.string "When the four players are ready,\n"
-	.string "select G-MODE (GLOBAL MODE),\l"
-	.string "then register to enter again, please.$"
+	.string "친구 중에서\n"
+	.string "4인 전용의 접수처에서\l"
+	.string "참가하신 분이 있습니다.\p"
+	.string "통신케이블을 연결한 친구를\n"
+	.string "4명 모아서\l"
+	.string "글로벌 모드를 선택한 뒤\l"
+	.string "다시 등록해 주십시오$"
 
 LilycoveCity_ContestLobby_Text_ExplainLinkContest:
-	.string "This is a CONTEST for two to four\n"
-	.string "players linked using a Wireless\l"
-	.string "Adapter or a GBA Game Link cable.\p"
-	.string "Participants are first asked to choose\n"
-	.string "the mode they wish to enter.\p"
-	.string "There are two different modes.\p"
-	.string "E-MODE (EMERALD MODE) is for\n"
-	.string "two to four players, each with a\l"
-	.string "POKéMON Emerald Game Pak.\p"
-	.string "G-MODE (GLOBAL MODE) is only for\n"
-	.string "four players, each with a POKéMON\l"
-	.string "Emerald, Ruby, or Sapphire Game Pak.\p"
-	.string "The players should discuss which mode\n"
-	.string "they want, then choose the same mode.\p"
-	.string "Once all the players have chosen\n"
-	.string "the same CONTEST in the same mode,\l"
-	.string "the entry registration is complete.\p"
-	.string "After that, a CONTEST will start in\n"
-	.string "the usual manner.$"
+	.string "무선어댑터나 통신케이블을\n"
+	.string "연결한 친구가 2인 이상\l"
+	.string "있으면 할 수 있습니다!\p"
+	.string "참가하실 분은\n"
+	.string "먼저 참가할 모드를\p"
+	.string "선택해 주십시오!\p"
+	.string "2인부터 4인까지 자유롭게\n"
+	.string "등록할 수 있는 에메랄드 모드와\p"
+	.string "4인 전용 접수처에서 참가하는\n"
+	.string "친구들과도 함께 등록할 수 있는\l"
+	.string "글로벌 모드의\p"
+	.string "2종류의 모드가 있으므로\n"
+	.string "친구들과 상담해서\l"
+	.string "같은 모드를 선택해 주십시오!\p"
+	.string "친구들과 같은 모드로\n"
+	.string "같은 콘테스트를 선택하면\l"
+	.string "참가가 완료됩니다!\p"
+	.string "그러면 언제나처럼 콘테스트가\n"
+	.string "시작되니 힘내주세요!$"
 
 LilycoveCity_ContestLobby_Text_ExplainEMode:
-	.string "In E-MODE (EMERALD MODE),\n"
-	.string "a LINK CONTEST can be held with\l"
-	.string "two to four players. Each player must\l"
-	.string "have a POKéMON Emerald Game Pak.\p"
-	.string "The players must be linked with each\n"
-	.string "other using Wireless Adapters or\l"
-	.string "GBA Game Link cables.\p"
-	.string "If there are fewer than four players,\n"
-	.string "TRAINERS in the hall will join to fill\l"
-	.string "the 4-player CONTEST lineup.\p"
-	.string "Please be aware that E-MODE is not\n"
-	.string "available in POKéMON Ruby or Sapphire.$"
+	.string "에메랄드 모드에서는\n"
+	.string "통신케이블이나 무선어댑터를\l"
+	.string "연결한 친구가\l"
+	.string "2인 이상 모이면\l"
+	.string "통신 콘테스트를 할 수 있습니다!\p"
+	.string "4명이 아닐 때는\n"
+	.string "회장에 있는 트레이너가\l"
+	.string "콘테스트에 참가해 옵니다!\p"
+	.string "단 모드를 선택할 수 없는\n"
+	.string "4인 전용 접수처에서\l"
+	.string "참가하는 친구가 있는 경우엔\l"
+	.string "이쪽의 모드로는 할 수 없으니\l"
+	.string "주의해 주십시오!$"
 
 LilycoveCity_ContestLobby_Text_ExplainGMode:
-	.string "G-MODE (GLOBAL MODE) is specifically\n"
-	.string "for four players who are linked using\l"
-	.string "GBA Game Link cables.\p"
-	.string "Each player must have a POKéMON\n"
-	.string "Emerald, Ruby, or Sapphire Game Pak.\p"
-	.string "The CONTEST starts after all players\n"
-	.string "choose G-MODE (POKéMON Emerald) or\l"
-	.string "enter through the 4-player reception\l"
-	.string "counter (POKéMON Ruby or Sapphire).$"
+	.string "글로벌 모드에서는\n"
+	.string "모드를 선택할 수 없는\l"
+	.string "4인 전용 접수처에서\l"
+	.string "참가하는 친구와도\l"
+	.string "통신 콘테스트를 할 수 있습니다!\p"
+	.string "이 모드에서는\n"
+	.string "통신케이블을 연결한\l"
+	.string "친구가 4인 모이지 않으면\l"
+	.string "콘테스트를 할 수 없습니다!$"
 
 LilycoveCity_ContestLobby_Text_NoWirelessAdapterInGMode:
-	.string "I'm terribly sorry.\p"
-	.string "G-MODE does not function\n"
-	.string "with Wireless Adapters.\p"
-	.string "Please select E-MODE or try\n"
-	.string "again using a GBA Game Link cable.$"
+	.string "죄송합니다!\p"
+	.string "무선어댑터로는\n"
+	.string "글로벌 모드를 실행할 수 없습니다!\p"
+	.string "에메랄드 모드를 선택하거나\n"
+	.string "통신케이블을 연결해서\l"
+	.string "다시 시도해 주십시오!$"
 
 LilycoveCity_ContestLobby_Text_WhichContestMode:
-	.string "Which CONTEST MODE would you like\n"
-	.string "to enter?$"
+	.string "어느 모드로\n"
+	.string "콘테스트에 참가하겠습니까?$"
 
 ContestHall_Text_GettingStartedWireless:
-	.string "MC: Hello! We're just getting started\n"
-	.string "with a 4-player linked POKéMON\l"
-	.string "{STR_VAR_2}!$"
+	.string "사회자: 네! 이제부터\n"
+	.string "친구 4인 통신\l"
+	.string "포켓몬 {STR_VAR_2}를\l"
+	.string "시작하겠습니다!$"
 
 ContestHall_Text_ParticipantsAsFollows:
-	.string "The participating TRAINERS and their\n"
-	.string "POKéMON are as follows:$"
+	.string "참가한 트레이너와\n"
+	.string "포켓몬들은 모두 이쪽!$"
 
 ContestHall_Text_WeveSeenContestants:
-	.string "MC: We've just seen the four POKéMON\n"
-	.string "contestants.\p"
-	.string "Now it's time for primary judging!$"
+	.string "사회자: 자\n"
+	.string "포켓몬의 소개가 끝났습니다.\l"
+	.string "1차 심사를 시작합니다!$"
 
 ContestHall_Text_AudienceWillVote:
-	.string "The audience will vote on their\n"
-	.string "favorite POKéMON contestants.$"
+	.string "회장의 관객은\n"
+	.string "포켓몬의 인기투표를 해주십시오!$"
 
 ContestHall_Text_LetVotingBegin:
-	.string "Without any further ado,\n"
-	.string "let the voting begin!$"
+	.string "그럼 바로 시작합시다!\n"
+	.string "투표 부탁드립니다!$"
 
 ContestHall_Text_VotingComplete:
-	.string "Voting is now complete!\p"
-	.string "While the votes are being tallied,\n"
-	.string "let's move on to secondary judging!$"
+	.string "자!\n"
+	.string "투표가 끝났습니다!\l"
+	.string "포인트를 집계하는 동안에\l"
+	.string "2차 심사를 시작하겠습니다!$"
 
 ContestHall_Text_SecondStageOfJudging:
-	.string "The second stage of judging is\n"
-	.string "the much-anticipated appeal time!\p"
-	.string "May the contestants amaze us with\n"
-	.string "superb appeals of dazzling moves!$"
+	.string "2차 심사는 드디어\n"
+	.string "기다리시던 어필타임!\l"
+	.string "기술로 마구 어필합시다-!$"
 
 ContestHall_Text_LetsAppeal:
-	.string "Let's see a little enthusiasm!\n"
-	.string "Let's appeal!$"
+	.string "그럼 힘내서 갑시다!\n"
+	.string "렛츠! 어필!$"

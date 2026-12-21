@@ -30,37 +30,37 @@ Route6_EventScript_Item_Silver_Wind::
     end
 
 Route6_Text_PokefanM:
-	.string "The road is closed until the\n"
-	.string "problem at the POWER PLANT is\l"
-	.string "solved.$"
+	.string "발전소의 사고가\n"
+	.string "해결될 때까지\l"
+	.string "통행금지라고 하더군!$"
 
 Route6_Text_UndergroundPathSign:
-	.string "UNDERGROUND PATH\p"
-	.string "CERULEAN CITY - VERMILION CITY$"
+	.string "지하통로\p"
+	.string "블루시티 - 갈색시티$"
 
 PokefanM_Text_RexSeen:
-	.string "My STANTLER is the cutest in the\n"
-	.string "world.$"
+	.string "그러니까 내 노라키가\n"
+	.string "세상에서 제일 귀여워요!$"
 
 PokefanM_Text_RexBeaten:
-	.string "My STANTLER!$"
+	.string "내 노라키!$"
 
 PokefanM_Text_RexAfter:
-	.string "Look how adorable my STANTLER\n"
-	.string "acts!\p"
-	.string "Isn't it cute enough to make\n"
-	.string "your heart melt?$"
+	.string "내 노라키의\n"
+	.string "귀여운 모습을 봐!\p"
+	.string "마음이 사르르 녹을 만큼\n"
+	.string "귀엽지 않아?$"
 
 PokefanM_Text_AllanSeen:
-	.string "My GRANBULL is the cutest in the\n"
-	.string "world.$"
+	.string "그러니까 내 그랑블루가\n"
+	.string "세상에서 제일 귀여워요!$"
 
 PokefanM_Text_AllanBeaten:
-	.string "My GRANBULL!$"
+	.string "내 그랑블루!$"
 
 PokefanM_Text_AllanAfter:
-	.string "Look how adorable my GRANBULL\n"
-	.string "acts!\p"
-	.string "Isn't it cute enough to make\n"
-	.string "your heart melt?$"
+	.string "내 그랑블루의\n"
+	.string "귀여운 모습을 봐!\p"
+	.string "마음이 사르르 녹을 만큼\n"
+	.string "귀엽지 않아?$"
 

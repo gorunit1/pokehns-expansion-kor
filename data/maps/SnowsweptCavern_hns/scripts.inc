@@ -173,16 +173,16 @@ Snowswept_Cavern_Eventscript_Machamp_AfterBoulder::
 
 
 Snowswept_Cavern_Text_DroppedItem:
-    .string "The MACHAMP dropped an item...$"
+	.string "괴력몬이 도구를 떨어뜨렸다...$"
 
 
 Snowswept_Text_Machamp_Cry:
-    .string "Mahh!!$"
+	.string "괴력!!$"
 
 Snowswept_Text_Machamp_Plate:
-    .string "The MACHAMP seems to be holding\n"
-    .string "a PLATE in one of its hands.\p"
-    .string "Battle it?$"
+	.string "괴력몬이 한 손에\n"
+	.string "플레이트를 들고 있는 것 같다.\p"
+	.string "배틀을 하겠습니까?$"
 
 Snowswept_Machamp_Movement:
     jump_in_place_down

@@ -16,7 +16,7 @@ Route28_EventScript_Item_Flamethrower::
     end
 
 Route28_Text_Sign:
-	.string "ROUTE 28$"
+	.string "28번도로$"
 
 Route28_EventScript_Trigger_Scientist::
 	lock
@@ -72,18 +72,19 @@ Route28_Movement_ScientistLeave:
 	step_end
 
 Route28_Text_Scientist:
-	.string "Hiya, Boss.\p"
-	.string "Yes, I've found several artifacts,\n"
-	.string "but no sign of the AZURE FLUTE.\p"
-	.string "It may be inside the MOUNTAIN, but\n"
-	.string "the wild POKéMON here are strong,\l"
-	.string "and my team needs some rest...\p"
+	.string "네 보스.\p"
+	.string "유물은 몇 개 발견했지만\n"
+	.string "아직 천계의피리는 찾지 못했습니다.\p"
+	.string "산속에 있을지도 모르지만\n"
+	.string "이곳의 야생 포켓몬은 강해서\l"
+	.string "제 포켓몬들도 좀 쉬어야겠습니다...\p"
 	.string "..................\p"
-	.string "You're breaking up...\l"
-	.string "Boss....?\p"
-	.string "I'm going to the POKéMON CENTER.\p"
-	.string "I'll call back if I find the FLUTE.$"
+	.string "잘 안 들립니다...\n"
+	.string "보스...?\p"
+	.string "포켓몬센터에 가겠습니다.\p"
+	.string "피리를 발견하면\n"
+	.string "다시 연락드리겠습니다.$"
 
 Route28_Text_Scientist2:
-	.string ".......CLICK\p"
-	.string "The signal in SINJOH sucks...$"
+	.string ".......뚝\p"
+	.string "신도는 전파가 엉망이군...$"

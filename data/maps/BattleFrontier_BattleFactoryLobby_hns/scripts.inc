@@ -323,44 +323,44 @@ BattleFrontier_BattleFactoryLobby_EventScript_ExitRules_hns::
 	end
 
 BattleFrontier_BattleFactoryLobby_Text_WelcomeForSingleBattle_hns:
-	.string "Where the intelligence of TRAINERS\n"
-	.string "is put to the test!\p"
-	.string "Welcome to the BATTLE FACTORY!\p"
-	.string "I am your guide to the Battle Swap\n"
-	.string "Single Tournament.$"
+	.string "트레이너의 지능을 시험하는 곳!\p"
+	.string "배틀팩토리에 잘 오셨습니다!\p"
+	.string "저는 배틀트레이드 싱글 대회의\n"
+	.string "안내를 맡고 있습니다.$"
 
 BattleFrontier_BattleFactoryLobby_Text_TakeSinglesChallenge_hns:
-	.string "Would you like to take the Battle\n"
-	.string "Swap Single challenge?$"
+	.string "포켓몬 교환 싱글배틀에\n"
+	.string "도전하시겠습니까?$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSinglesChallenge_hns:
-	.string "The Battle Swap Single Tournament\n"
-	.string "is a SINGLE BATTLE competition using\l"
-	.string "only rental POKéMON.\p"
-	.string "First, you will be loaned three\n"
-	.string "POKéMON specifically for this event.\p"
-	.string "Using the supplied rental POKéMON,\n"
-	.string "you must conduct a SINGLE BATTLE.\p"
-	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental POKéMON.\p"
-	.string "Repeat this cycle of battling and\n"
-	.string "trading--if you win seven times in\l"
-	.string "a row, you will earn Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save, you will be\n"
-	.string "disqualified from your challenge.$"
+	.string "배틀트레이드 싱글 대회는\n"
+	.string "대여 포켓몬만을 사용한\l"
+	.string "싱글배틀 대회입니다.\p"
+	.string "먼저 대회 전용 포켓몬\n"
+	.string "3마리를 대여해 드립니다.\p"
+	.string "대여받은 포켓몬을 사용해서\n"
+	.string "싱글배틀을 해주시기 바랍니다.\p"
+	.string "배틀에 승리하시면 한 번만\n"
+	.string "포켓몬 1마리를 트레이드할 수 있습니다.\p"
+	.string "트레이드와 배틀을 반복하면서\n"
+	.string "멋지게 7연승을 하면\l"
+	.string "배틀포인트를 드립니다!\p"
+	.string "또한 도전을\n"
+	.string "중단하고 싶을 경우에는\p"
+	.string "리포트를 작성하지 않으면\n"
+	.string "계속해서 도전을 할 수 없습니다!$"
 
 BattleFrontier_BattleFactoryLobby_Text_LookForwardToNextVisit_hns:
-	.string "We look forward to your next visit.$"
+	.string "또 이용해주시길\n"
+	.string "부탁드립니다.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WhichLevelMode_hns:
-	.string "Which level do you wish to challenge?\n"
-	.string "Level 50 or Open Level?$"
+	.string "레벨 50과 오픈 레벨 중\n"
+	.string "어느 쪽으로 도전하겠습니까?$"
 
 BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge_hns:
-	.string "Before you begin your challenge,\n"
-	.string "I need to save the game. Is that okay?$"
+	.string "그럼 도전을 시작하기 전에\n"
+	.string "리포트를 작성합니다만 괜찮겠습니까?$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping_hns:
@@ -368,14 +368,14 @@ BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping_hns:
 	.string "safekeeping while you compete.$"
 
 BattleFrontier_BattleFactoryLobby_Text_StepThisWay_hns:
-	.string "Please step this way.$"
+	.string "그럼 이쪽으로 오세요!$"
 
 BattleFrontier_BattleFactoryLobby_Text_ReturnMons_hnsSaveResults_hns:
-	.string "Thank you for participating!\p"
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.\p"
-	.string "I must also save the event results.\n"
-	.string "Please wait.$"
+	.string "참가해 주셔서 감사합니다!\p"
+	.string "렌탈포켓몬을 돌려받고\n"
+	.string "맡아두신 포켓몬을 돌려드리겠습니다.\p"
+	.string "대회 결과를 기록하겠습니다.\n"
+	.string "잠시 기다려 주십시오.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReturnMons_hns:
@@ -383,8 +383,9 @@ BattleFrontier_BattleFactoryLobby_Text_ReturnMons_hns:
 	.string "for our rental POKéMON.$"
 
 BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins_hns:
-	.string "Congratulations! You've won seven\n"
-	.string "straight Battle Swap matches!$"
+	.string "축하드립니다!\n"
+	.string "포켓몬을 교환하며\l"
+	.string "멋지게 7연승을 하셨습니다!$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints_hnsForStreak_hns:
@@ -399,15 +400,15 @@ BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints_hns:
 	.string "some Battle Points.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WaitingForYouToResume_hns:
-	.string "We've been waiting for you!\p"
-	.string "Before we resume your challenge,\n"
-	.string "I must save the game.$"
+	.string "기다리고 있었습니다!\p"
+	.string "도전을 계속하기 전에\n"
+	.string "리포트를 작성하겠습니다.$"
 
 BattleFrontier_BattleFactoryLobby_Text_DidntSaveBeforeQuitting_hns:
-	.string "I'm sorry to say this, but you didn't\n"
-	.string "save before you quit playing last time.\p"
-	.string "As a result, you have been disqualified\n"
-	.string "from your challenge.$"
+	.string "손님-!!\p"
+	.string "지난번에 종료하기 전에\n"
+	.string "리포트를 제대로 작성하지 않으셨네요!\p"
+	.string "도전은 무효가 됩니다!$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WellReturnMons_hns:
@@ -419,84 +420,83 @@ BattleFrontier_BattleFactoryLobby_Text_ReceivedPrizeItem_hns:
 	.string "{STR_VAR_1}.$"
 
 BattleFrontier_BattleFactoryLobby_Text_WelcomeForDoubleBattle_hns:
-	.string "Where the intelligence of TRAINERS\n"
-	.string "is put to the test!\p"
-	.string "Welcome to the BATTLE FACTORY!\p"
-	.string "I am your guide to the Battle Swap\n"
-	.string "Double Tournament.$"
+	.string "트레이너의 지능을 시험하는 곳!\p"
+	.string "배틀팩토리에 잘 오셨습니다!\p"
+	.string "저는 배틀트레이드 더블 대회의\n"
+	.string "안내를 맡고 있습니다.$"
 
 BattleFrontier_BattleFactoryLobby_Text_TakeDoublesChallenge_hns:
-	.string "Would you like to take the Battle\n"
-	.string "Swap Double challenge?$"
+	.string "포켓몬 교환 더블배틀에\n"
+	.string "도전하시겠습니까?$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainDoublesChallenge_hns:
-	.string "The Battle Swap Double Tournament\n"
-	.string "is a DOUBLE BATTLE competition using\l"
-	.string "only rental POKéMON.\p"
-	.string "First, you will be loaned three\n"
-	.string "POKéMON specifically for this event.\p"
-	.string "Using the supplied rental POKéMON,\n"
-	.string "you must conduct a DOUBLE BATTLE.\p"
-	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental POKéMON.\p"
-	.string "Repeat this cycle of battling and\n"
-	.string "trading--if you win seven times in\l"
-	.string "a row, you will earn Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "배틀트레이드 더블 대회는\n"
+	.string "대여 포켓몬만을 사용한\l"
+	.string "더블배틀 대회입니다.\p"
+	.string "먼저 대회 전용 포켓몬\n"
+	.string "3마리를 대여해 드립니다.\p"
+	.string "대여받은 포켓몬을 사용해서\n"
+	.string "더블배틀을 해주시기 바랍니다.\p"
+	.string "배틀에 승리하시면 한 번만\n"
+	.string "포켓몬 1마리를 트레이드할 수 있습니다.\p"
+	.string "트레이드와 배틀을 반복하면서\n"
+	.string "멋지게 7연승을 하면\l"
+	.string "배틀포인트를 드립니다!\p"
+	.string "또한 도전을\n"
+	.string "중단하고 싶을 경우에는\p"
+	.string "리포트를 작성하지 않으면\n"
+	.string "계속해서 도전을 할 수 없습니다!$"
 
 BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead_hns:
-	.string "Congratulations for defeating\n"
-	.string "the FACTORY HEAD and winning\l"
-	.string "seven matches in a row!$"
+	.string "팩토리책임자에게서 승리!\n"
+	.string "또 7연승 달성을\l"
+	.string "축하드립니다!$"
 
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints_hns:
-	.string "In recognition of your wealth of\n"
-	.string "knowledge and keen intelligence,\l"
-	.string "we award you these Battle Point(s).$"
+	.string "풍부한 지식과 뛰어난 지능을\n"
+	.string "인정하여\l"
+	.string "배틀포인트를 드리겠습니다!$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave_hns:
-	.string "Let me exchange your POKéMON\n"
-	.string "for our rental POKéMON.\p"
-	.string "I need to save the battle data,\n"
-	.string "so please wait.$"
+	.string "대여 포켓몬과\n"
+	.string "맡아두고 있던 포켓몬을\l"
+	.string "교환합니다!\p"
+	.string "성적을 리포트에 작성하므로\n"
+	.string "잠시 기다려 주십시오!$"
 
 BattleFrontier_BattleFactoryLobby_Text_RecordLastMatch_hns:
-	.string "Would you like to record your last\n"
-	.string "BATTLE FACTORY match on your\l"
-	.string "FRONTIER PASS?$"
+	.string "배틀팩토리에서\n"
+	.string "마지막으로 한 배틀을\l"
+	.string "프런티어패스에 기록하겠습니까?$"
 
 BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves_hns:
-	.string "Hi!\n"
-	.string "You, there!\p"
-	.string "Are you thinking that the events here\n"
-	.string "are easy since you don't need to have\l"
-	.string "a raised team of POKéMON?\p"
-	.string "I wouldn't be too sure about winning\n"
-	.string "that easily.\p"
-	.string "If you don't have thorough knowledge\n"
-	.string "about POKéMON and their moves,\l"
-	.string "it will be tough to keep winning.$"
+	.string "잠깐! 너!\p"
+	.string "포켓몬을 키우지 않아도\n"
+	.string "도전할 수 있으니까 쉽네-!\p"
+	.string "라고 생각하는 거 아냐?\p"
+	.string "여기는 포켓몬과 그 기술에\n"
+	.string "관한 지식이 없으면\l"
+	.string "이겨나가기 엄-청나게\l"
+	.string "힘든 장소라고!!$"
 
 BattleFrontier_BattleFactoryLobby_Text_SwappedForWeakMon_hns:
-	.string "I swapped for a weak POKéMON…\n"
-	.string "I thought it was a good kind to have…\p"
-	.string "They wiped the floor with us…$"
+	.string "종류에 속아서 약한 포켓몬과\n"
+	.string "교환해 버렸어...\p"
+	.string "완패야...$"
 
 BattleFrontier_BattleFactoryLobby_Text_NeedToCheckOpponentsMons_hns:
-	.string "Things haven't been going my way\n"
-	.string "at all.\p"
-	.string "You need to check your opponent's\n"
-	.string "POKéMON during battle to see if\l"
-	.string "they're any good.$"
+	.string "안되겠네-!\p"
+	.string "트레이너가 좋은 포켓몬을 가지고\n"
+	.string "있으면 배틀하는 도중에\l"
+	.string "체크해야겠어!$"
 
 BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints_hns:
-	.string "You know how the staff here give you\n"
-	.string "a few hints about your next opponent?\p"
-	.string "Well, I'm a full-grown man, but I have\n"
-	.string "trouble figuring out their hints.$"
+	.string "여기 스태프 말야 배틀하기 전에\n"
+	.string "다음에 싸울 트레이너에 대해\l"
+	.string "조금만 알려주잖아-?\p"
+	.string "근데 나 어른인데도\n"
+	.string "그 녀석들이 하는 설명을\l"
+	.string "전혀 못 알아듣겠어.$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried_hns:
@@ -508,44 +508,46 @@ BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried_hns:
 	.string "varied the rental POKéMON.$"
 
 BattleFrontier_BattleFactoryLobby_Text_RulesAreListed_hns:
-	.string "The Battle Swap rules are listed.$"
+	.string "배틀트레이드의 규칙이 적혀 있다!$"
 
 BattleFrontier_BattleFactoryLobby_Text_ReadWhichHeading_hns:
-	.string "Which heading do you want to read?$"
+	.string "어느 항목을\n"
+	.string "읽으시겠습니까?$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainBasicRules_hns:
-	.string "In a Battle Swap event, you may use\n"
-	.string "only three POKéMON.\p"
-	.string "Whether you are renting or swapping,\n"
-	.string "your team may not have two or more\l"
-	.string "of the same POKéMON.$"
+	.string "배틀트레이드에서 사용할 수 있는\n"
+	.string "포켓몬은 3마리까지입니다.\p"
+	.string "대여할 때 트레이드할 때\n"
+	.string "어느 때라도\l"
+	.string "같은 종류의 포켓몬을\l"
+	.string "2마리 이상 지닐 수는 없습니다.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapPartnerRules_hns:
-	.string "You may swap POKéMON only with\n"
-	.string "the TRAINER you have just defeated.\p"
-	.string "You may swap for only those POKéMON\n"
-	.string "used by the beaten TRAINER.$"
+	.string "트레이드할 수 있는 상대는\n"
+	.string "당신이 배틀에서\l"
+	.string "쓰러뜨린 트레이너입니다.\p"
+	.string "트레이드로 받을 수 있는 건\n"
+	.string "트레이너가 사용하던 포켓몬입니다.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules_hns:
-	.string "After every battle you win, you may\n"
-	.string "swap for one of your defeated\l"
-	.string "opponent's POKéMON.\p"
-	.string "You will not be able to swap POKéMON\n"
-	.string "with the seventh TRAINER in the event.$"
+	.string "배틀에서 이길 때마다\n"
+	.string "상대 포켓몬 중 1마리와\l"
+	.string "교환할 수 있습니다.\p"
+	.string "단 7번째 트레이너와는\n"
+	.string "포켓몬을 교환할 수 없습니다.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules_hns:
-	.string "There are two key points to be aware\n"
-	.string "of when swapping POKéMON.\p"
-	.string "First, when swapping, you can't check\n"
-	.string "the stats of the POKéMON you are\l"
-	.string "about to receive.\p"
-	.string "Second, the POKéMON on your team\n"
-	.string "are lined up in sequence, depending on\l"
-	.string "the order in which you rented them.\p"
-	.string "This sequence remains unchanged\n"
-	.string "even when swaps are made.$"
+	.string "트레이드를 할 때에는\n"
+	.string "2개 주의할 사항이 있습니다.\p"
+	.string "1번째로 트레이드를 할 때는\n"
+	.string "상대로부터 받는 포켓몬의\l"
+	.string "능력치를 확인할 수 없습니다.\p"
+	.string "2번째로 도전을 시작했을 때에\n"
+	.string "빌린 대여 포켓몬의 순서가\l"
+	.string "트레이드 이후의 배틀에도\l"
+	.string "이어지게 됩니다.$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainOpenLvRules_hns:
-	.string "In the Open Level, the rental POKéMON\n"
-	.string "and the opposing TRAINERS' POKéMON\l"
-	.string "are all Level 100.$"
+	.string "오픈 레벨에서는 대여 포켓몬과\n"
+	.string "상대 트레이너의 포켓몬 모두\l"
+	.string "레벨 100으로 싸웁니다.$"

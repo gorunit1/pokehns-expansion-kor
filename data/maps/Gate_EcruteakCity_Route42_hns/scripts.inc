@@ -10,8 +10,7 @@ Gate_EcruteakCity_Route42_EventScript_Policeman::
 	end
 
 Route42_Text_EcruteakGateOfficer:
-	.string "MT.MORTAR is like a maze\n"
-	.string "inside.\p"
-	.string "Be careful. Don't get lost\n"
-	.string "in there.$"
+	.string "절구산 안은\n"
+	.string "천연의 미로\l"
+	.string "길을 잃지 않도록 주의해.$"
 

@@ -15,13 +15,13 @@ ReceptionGate_EventScript_Janine::
     end
 
 ReceptionGate_Text_Janine:
-    .string "JANINE: I'm on the way to my dad's\n"
-    .string "house to give him his lunch.\p"
-    .string "The ELITE FOUR has no time to rest\n"
-    .string "day or night. It's such hard work,\l"
-    .string "you know?\p"
-    .string "If you're ready for another battle,\n"
-    .string "I'll be at the DOJO later.$"
+	.string "도희: 아버님께 도시락을\n"
+	.string "전해 드리러 가는 중이야.\p"
+	.string "사천왕 정도가 되면\n"
+	.string "낮에도 밤에도 상관없이\l"
+	.string "정말 힘겹단다!\p"
+	.string "다시 승부할 준비가 됐다면\n"
+	.string "나중에 도장으로 찾아와!$"
 
 
 ReceptionGate_EventScript_Officer::
@@ -67,30 +67,32 @@ ReceptionGate_EventScript_KantoGuard::
     end
 
 VictoryRoadGate_Text_Officer:
-    .string "Only trainers who have proven\n"
-    .string "themselves may pass.$"
+	.string "여기서부터 앞은\n"
+	.string "진정 강한 포켓몬 트레이너만\l"
+	.string "지나갈 수 있습니다.$"
 
 VictoryRoadGate_Text_Kimono:
-    .string "Sorry kid, this way is closed until\n"
-    .string "someone deals with that LEGENDARY\l"
-    .string "POKéMON...$"
+	.string "미안하구나. 누군가 저 전설의\n"
+	.string "포켓몬을 어떻게 해주기 전까지는\l"
+	.string "이 길은 통행금지야…$"
 
 VictoryRoadGate_Text_NotEnoughBadges:
-    .string "You don't have all the GYM BADGES\n"
-    .string "of JOHTO.\p"
-    .string "I'm sorry, but I can't let you go\n"
-    .string "through.$"
+	.string "당신은 아직 성도의 배지를\n"
+	.string "전부 가지고 있지 않습니다!\p"
+	.string "정해진 규칙이기 때문에\n"
+	.string "지나가실 수 없습니다!$"
 
 VictoryRoadGate_Text_EightBadges:
-    .string "Oh! The eight BADGES of JOHTO!\p"
-    .string "Please, go right on through!$"
+	.string "오오-옷!\n"
+	.string "그것은 성도의 8개 배지!\l"
+	.string "자 어서 들어오십시오!$"
 
 VictoryRoadGate_Text_LeftBlackBelt:
-    .string "This way leads to MT.SILVER.\p"
-    .string "You'll see scary-strong POKéMON out\n"
-    .string "there.$"
+	.string "이 앞은... 은빛산이야.\n"
+	.string "무서울 정도로 강한 포켓몬이\l"
+	.string "서식하고 있다.$"
 
 VictoryRoadGate_Text_RightBlackBelt:
-    .string "Off to the POKéMON LEAGUE, are you?\p"
-    .string "The ELITE FOUR are so strong it's\n"
-    .string "scary, and they're ready for you!$"
+	.string "포켓몬리그에 도전인가?\n"
+	.string "무서울 정도로 강한 사천왕이\l"
+	.string "도전을 기다리고 있다!$"

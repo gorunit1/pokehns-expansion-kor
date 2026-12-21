@@ -31,9 +31,10 @@ AzaleaPokeCenter_EventScript_PokefanF::
 	end
 
 AzaleaPokecenter_Text_Gentleman:
-	.string "Do your POKéMON know HM moves?\p"
-	.string "Those moves can be used even if\n"
-	.string "your POKéMON has fainted.$"
+	.string "포켓몬에게 비전기술을\n"
+	.string "가르쳐 보았나?\p"
+	.string "그런 기술은 포켓몬이\n"
+	.string "기절해 있어도 사용할 수 있지.$"
 
 AzaleaPokecenter_Text_UnusedPCExplanation:
 	.string "This BILL guy created the system\n"
@@ -42,13 +43,18 @@ AzaleaPokecenter_Text_UnusedPCExplanation:
 	.string "POKéMON per BOX.$"
 
 AzaleaPokecenter_Text_FishingGuru:
-	.string "BILL's PC can store up to 30\n"
-	.string "POKéMON per BOX.$"
+	.string "이수재가 만든\n"
+	.string "포켓몬 보관 시스템은\p"
+	.string "하나의 박스에 포켓몬을\n"
+	.string "30마리까지 맡길 수 있어!$"
 
 AzaleaPokecenter_Text_PokefanF:
-	.string "Do you know about BERRIES?\p"
-	.string "Crack one open, hollow it out and\n"
-	.string "fit it with a special device.\p"
-	.string "Then you can catch POKéMON with it.\p"
-	.string "Before POKé BALLS were invented,\n"
-	.string "everyone used BERRIES.$"
+	.string "너 나무열매라고 아니?\p"
+	.string "나무열매를 잘라서\n"
+	.string "내용물을 꺼내\l"
+	.string "특수한 장치를 넣는단다.\p"
+	.string "그러면 포켓몬을\n"
+	.string "잡을 수 있게 돼!\p"
+	.string "몬스터볼이 팔리기 전까지\n"
+	.string "모두 나무열매를 써서\l"
+	.string "포켓몬을 잡았었어.$"

@@ -25,20 +25,21 @@ SaffronCity_CopyCatsHouse_1F_EventScript_Blissey::
 	end
 
 CopycatsHouse1F_Text_PokefanM:
-	.string "My daughter likes to mimic people.\p"
-	.string "Her mimicry has earned her the\n"
-	.string "nickname COPYCAT around here.$"
+	.string "...곤란하게도 딸이\n"
+	.string "사람 흉내를 좋아해!\p"
+	.string "자주 사람을 놀려서\n"
+	.string "근처에서 흉내내기 아가씨\l"
+	.string "라고 불리지!$"
 
 CopycatsHouse1F_Text_PokefanF:
-	.string "My daughter is so self-centered…\p"
-	.string "She only has a few friends.$"
+	.string "우리 딸은 제멋대로라서…\p"
+	.string "친구도 몇 명 없답니다.$"
 
 CopycatsHouse1F_Text_PokefanF_ReturnedPart:
-	.string "She recently lost the POKé DOLL\n"
-	.string "that a boy gave her three years\l"
-	.string "ago.\p"
-	.string "Ever since then, she's gotten even\n"
-	.string "better at mimicry…$"
+	.string "3년 전 남자아이에게 받은\n"
+	.string "삐삐인형을 잃어버리고부터\p"
+	.string "저 아이는 점점 흉내내기에\n"
+	.string "열중하게 되어서...$"
 
 CopycatsHouse1F_Text_Blissey:
-	.string "BLISSEY: Bliisii!$"
+	.string "해피너스: 해피!$"

@@ -36,34 +36,32 @@ Route33_EventScript_Lass::
 	end
 
 Route33_Text_HikerAnthony2Seen:
-	.string "I came through the tunnel,\n"
-	.string "but I still have plenty\l"
-	.string "of energy left.$"
+	.string "방금 동굴을 빠져나왔지만\n"
+	.string "아직 힘이 넘친다고-!$"
 
 Route33_Text_HikerAnthony2Beaten:
-	.string "Whoa! You've got more zip\n"
-	.string "than me!$"
+	.string "오옷!\n"
+	.string "네가 더 힘이 넘치는구나-!$"
 
 Route33_Text_HikerAnthony2After:
-	.string "We HIKERS are at our best\n"
-	.string "in the mountains.$"
+	.string "등산가는 산에 있을 때\n"
+	.string "힘이 100배가 된다는 거지!$"
 
 Route33_Text_AnthonyRegister:
-	.string "We HIKERS are at our best\n"
-	.string "in the mountains.$"
+	.string "등산가는 산에 있을 때\n"
+	.string "힘이 100배가 된다는 거지!$"
 
 Route33_Text_AnthonyRematchIntro:
-	.string "I came through the tunnel,\n"
-	.string "but I still have plenty\l"
-	.string "of energy left.$"
+	.string "방금 동굴을 빠져나왔지만\n"
+	.string "아직 힘이 넘친다고-!$"
 
 Route33_Text_AnthonyRematchDefeat:
-	.string "Whoa! You've got more zip\n"
-	.string "than me!$"
+	.string "오옷!\n"
+	.string "네가 더 힘이 넘치는구나-!$"
 
 Route33_Text_AnthonyPostRematch:
-	.string "We HIKERS are at our best\n"
-	.string "in the mountains.$"
+	.string "등산가는 산에 있을 때\n"
+	.string "힘이 100배가 된다는 거지!$"
 
 Route33_Text_HikerAnthonyDunsparce:
 	.string "Hey, did you get a DUNSPARCE?\p"
@@ -72,8 +70,8 @@ Route33_Text_HikerAnthonyDunsparce:
 	.string "It's got a funny face!$"
 
 Route33_Text_Lass:
-	.string "Pant, pant…\p"
-	.string "That cave was bigger than\n"
-	.string "I'd expected.\p"
-	.string "I got too tired exploring\n"
-	.string "for MARILL, so I came outside.$"
+	.string "하아 하아...\p"
+	.string "생각했던 것보다\n"
+	.string "동굴 안이 꽤 넓었어.\p"
+	.string "마릴을 찾다가\n"
+	.string "너무 지쳐서 나와버렸어.$"

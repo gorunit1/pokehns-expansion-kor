@@ -26,22 +26,22 @@ EventScript_MomGiftCall_Decoration::
 	end
 
 Mom_Text_GiftCall_Item:
-	.string "MOM: Hi, sweetie!\p"
-	.string "I bought something nice\n"
-	.string "for you with your savings!\p"
-	.string "I sent it to your PC.\n"
-	.string "Take care!$"
+	.string "엄마: 잘 지내니?\p"
+	.string "네가 저금한 돈으로\n"
+	.string "좋아 보이는 도구를 샀단다!\p"
+	.string "네 PC로 보내 두었어.\n"
+	.string "몸조심하렴!$"
 
 Mom_Text_GiftCall_Berry:
-	.string "MOM: Hi, sweetie!\p"
-	.string "I found some nice BERRIES\n"
-	.string "at the store for you!\p"
-	.string "I sent them to your PC.\n"
-	.string "Take care!$"
+	.string "엄마: 잘 지내니?\p"
+	.string "가게에서 널 위해\n"
+	.string "좋아 보이는 나무열매를 샀단다!\p"
+	.string "네 PC로 보내 두었어.\n"
+	.string "몸조심하렴!$"
 
 Mom_Text_GiftCall_Decoration:
-	.string "MOM: Hi, sweetie!\p"
-	.string "I bought a cute POKé DOLL\n"
-	.string "for your room!\p"
-	.string "Check your DECORATIONS when you\n"
-	.string "come home. Take care!$"
+	.string "엄마: 잘 지내니?\p"
+	.string "네 방에 놓을\n"
+	.string "귀여운 포켓몬인형을 샀단다!\p"
+	.string "집에 오면 장식품을\n"
+	.string "확인해 보렴. 몸조심하렴!$"

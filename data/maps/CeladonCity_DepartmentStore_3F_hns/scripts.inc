@@ -43,26 +43,29 @@ CeladonDept3_EventScript_Directory::
 	end
 
 CeladonDeptStore3F_Text_Youngster:
-	.string "I can't decide which POKéMON I\n"
-	.string "should use this TM on…$"
+	.string "어느 포켓몬에게\n"
+	.string "기술머신을 쓸까...\l"
+	.string "우- 망설여져-$"
 
 CeladonDeptStore3F_Text_GameboyKid1:
-	.string "Uh-oh! I traded my POKéMON without\n"
-	.string "removing the UPGRADE from it.$"
+	.string "얼라리!\n"
+	.string "업그레이드를 지니게 한 채로\l"
+	.string "교환해 버렸어!$"
 
 CeladonDeptStore3F_Text_GameboyKid2:
-	.string "Yeah! I'm finally getting a\n"
-	.string "PORYGON!\p"
-	.string "I'm no good at the slots, so I\n"
-	.string "could never get enough coins…\p"
-	.string "…Huh?\p"
-	.string "The traded PORYGON turned into a\n"
-	.string "different POKéMON!$"
+	.string "신난다-!\n"
+	.string "드디어 폴리곤을 받을 수 있어!\p"
+	.string "나 슬롯머신이 서투니까\n"
+	.string "동전이 모이지 않았어...\p"
+	.string "...아?\p"
+	.string "전송된 폴리곤이\n"
+	.string "다른 포켓몬으로!?$"
 
 CeladonDeptStore3F_Text_SuperNerd:
-	.string "The TM SHOP sells some rare moves.$"
+	.string "기술머신숍에서는\n"
+	.string "희귀-한 것을 팔고 있어.$"
 
 CeladonDeptStore3F_Text_Directory:
-	.string "3F: TM SHOP\p"
-	.string "Make Your POKéMON Stronger!$"
+	.string "3층: 기술머신 숍\p"
+	.string "당신의 포켓몬을 강하게 만들자!$"
 

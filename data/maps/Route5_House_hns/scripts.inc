@@ -19,16 +19,16 @@ Route5_House_EventScript_Woman::
 	end
 
 Route5_House_Text_Granny1:
-	.string "Eeyaaaah!\p"
-	.string "I sense a sinister shadow\n"
-	.string "hovering over you.\l"
-	.string "Take this to ward it off!$"
+	.string "히이익!\p"
+	.string "그대에게 불길한 그림자가\n"
+	.string "붙어 있도다!\l"
+	.string "이것을 지니고 가는 것이 좋을 터!$"
 
 Route5_House_Text_Granny2:
-	.string "You were in mortal danger, but\n"
-	.string "you're protected now.$"
+	.string "큰일 날 뻔했구나!\n"
+	.string "이것으로 안심이란다!$"
 
 Route5_House_Text_Woman:
-	.string "My grandma is into warding off what\n"
-	.string "she believes to be evil spirits.\p"
-	.string "I'm sorry that she startled you.$"
+	.string "우리 할머니\n"
+	.string "요즘 액땜에 빠지셨어\l"
+	.string "미안해 놀라게 해서.$"

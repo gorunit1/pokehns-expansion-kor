@@ -345,10 +345,9 @@ BattleFrontier_Lounge7_Text_IllTakeBattlePoints:
 	.string "I'll take your Battle Points, thanks!$"
 
 BattleFrontier_Lounge7_Text_YouDontWantTo:
-	.string "What's that?\n"
-	.string "You don't want to…\p"
-	.string "If you want to see how skilled I am,\n"
-	.string "you come see me anytime!$"
+	.string "뭔가? 관두는 겐가...\p"
+	.string "나의 대단함을 알고 싶다면\n"
+	.string "언제든지 와도 좋네!$"
 
 BattleFrontier_Lounge7_Text_RightTutorIntro:
 	.string "Ihihihi!\p"

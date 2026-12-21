@@ -38,37 +38,45 @@ SSAqua_RoomNW_EventScript_Corey::
 
 
 SSAqua_RoomNW_Text_SailorStanlySeen:
-	.string "Yeah, I'm a sailor, all right.\p"
-	.string "I wasn't goofing off!\p"
-	.string "This cabin was vacant, so I\n"
-	.string "just took a quick nap!\p"
-	.string "Ah, forget it! Let's battle!$"
+	.string "어떻든 나는 선원이다!\n"
+	.string "그러나 게으름 피우는 건 아니야!\l"
+	.string "아무도 없는 방이라서\l"
+	.string "잠시 낮잠을 자고 있었어...!\p"
+	.string "에이!\n"
+	.string "포켓몬 승부다!$"
 
 SSAqua_RoomNW_Text_SailorStanlyBeaten:
-	.string "Sorry! It's all my fault!$"
+	.string "미안!\n"
+	.string "내가 잘못했다!$"
 
 SSAqua_RoomNW_Text_SailorStanlyAfterBattle:
-	.string "Being a sailor, I have to do\n"
-	.string "physical labor. It's exhausting!$"
+	.string "선원이란 직업은 힘을 쓰는 일.\n"
+	.string "정말 지친단다...$"
 
 SSAqua_RoomNW_Text_GentlemanEdwardSeen:
-	.string "Oh, no. I've lost something\n"
-	.string "that's very important.$"
+	.string "으-음 곤란하군\n"
+	.string "소중한 것을 잃어버렸다.$"
 
 SSAqua_RoomNW_Text_GentlemanEdwardBeaten:
-	.string "I… I can't find it…$"
+	.string "차...\n"
+	.string "찾을 수가 없어...!$"
 
 SSAqua_RoomNW_Text_GentlemanEdwardAfterBattle:
-	.string "I give up. You don't have to\n"
-	.string "look.\p"
-	.string "Just forget about it!$"
+	.string "어쩔 수 없지 포기해야겠군.\n"
+	.string "아- 너 너!\l"
+	.string "찾지 않아도 괜찮으니까\l"
+	.string "잊어줘!$"
 
 SSAqua_RoomNW_Text_BurglarCoreySeen:
-	.string "Yeehaw! Lucky!$"
+	.string "아-싸!\n"
+	.string "럭키-!$"
 
 SSAqua_RoomNW_Text_BurglarCoreyBeaten:
-	.string "How unlucky! I lost!$"
+	.string "진 것은\n"
+	.string "언럭키-!$"
 
 SSAqua_RoomNW_Text_BurglarCoreyAfterBattle:
-	.string "I found a pretty coin here.\p"
-	.string "Someone must have lost it…$"
+	.string "예쁜 동전을\n"
+	.string "방에서 주웠어.\p"
+	.string "전에 이 방을 사용한\n"
+	.string "손님이 떨어뜨린 건가...?$"

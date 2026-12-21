@@ -26,19 +26,20 @@ RuinsOfAlph_Lab_EventScript_Fossils::
 	end
 
 RuinsOfAlph_Lab_Text_Scientist1:
-	.string "The RUINS are about 1500 years old.\p"
-	.string "But it's not known why they were\n"
-	.string "built--or by whom.$"
+	.string "약 1500년 전에\n"
+	.string "이 유적이 만들어진 것은\l"
+	.string "알고 있지만...\p"
+	.string "누가 무엇을 위해 만들었는지\n"
+	.string "그것은 아직 모릅니다.$"
 
 RuinsOfAlph_Lab_Text_Scientist2:
-	.string "There are odd patterns drawn on\n"
-	.string "on the walls of the RUINS.\p"
-	.string "They must be the keys for\n"
-	.string "unraveling the RUINS' mystery.$"
+	.string "벽에 그려진 모양이\n"
+	.string "유적의 수수께끼를 푸는 열쇠!\p"
+	.string "...라고 생각하는데 말이지.$"
 
 RuinsOfAlph_Lab_Text_Fossils:
-	.string "Fossils found within the RUINS.\n"
-	.string "Maybe there are more somewhere...$"
+	.string "유적에서 발견된 화석이다.\n"
+	.string "다른 곳에도 더 있을지도 모른다...$"
 
 
 RuinsOfAlph_Lab_EventScript_FossilScientist::
@@ -656,59 +657,56 @@ RuinsOfAlph_Lab_Text_DeviceToVisualizePokemonDreams:
 	.string "But it's not going well.$"
 
 RuinsOfAlph_Lab_Text_DevelopDeviceToResurrectFossils:
-	.string "I've been trying to develop a device\n"
-	.string "that resurrects POKéMON from fossils…\p"
-	.string "And, it's working!$"
+	.string "화석에서 포켓몬을 복원하는\n"
+	.string "장치를 개발하고 있었는데...\p"
+	.string "드디어 성공했어!$"
 
 RuinsOfAlph_Lab_Text_WantToBringFossilBackToLife:
-	.string "Wait! That thing you have there…\n"
-	.string "Is that a POKéMON fossil?\p"
-	.string "Would you like to bring that POKéMON\n"
-	.string "back to life?\p"
-	.string "I can with my newly developed\n"
-	.string "FOSSIL REGENERATOR.$"
+	.string "잠깐! 네가 가지고 있는 그것...\n"
+	.string "포켓몬의 화석 아니니?\p"
+	.string "그 포켓몬을\n"
+	.string "복원해 보고 싶지 않니?\p"
+	.string "내가 새로 개발한\n"
+	.string "화석 복원 장치라면 할 수 있어!$"
 
 RuinsOfAlph_Lab_Text_OhIsThatSo:
-	.string "Oh, is that so?\p"
-	.string "My technological expertise\n"
-	.string "is outstanding, I tell you.$"
+	.string "아 그래?\p"
+	.string "내 기술은 정말 뛰어나다니까.$"
 
 RuinsOfAlph_Lab_Text_OhIsThatSo2:
-	.string "Oh, you don't have this fossil.\n"
-	.string "Come back if you manage to find it.$"
+	.string "아 그 화석은 없구나.\n"
+	.string "발견하면 다시 찾아오렴.$"
 
 RuinsOfAlph_Lab_Text_TwoFossilsPickOne:
-	.string "Oh, now that's a surprise!\n"
-	.string "You have more than one fossil?\p"
-	.string "Unfortunately, my machine can only\n"
-	.string "regenerate one POKéMON at a time.\p"
-	.string "Which fossil would you like to\n"
-	.string "regenerate?$"
+	.string "오 이거 놀라운데!\n"
+	.string "화석을 여러 개 가지고 있구나?\p"
+	.string "안타깝지만 내 장치는\n"
+	.string "한 번에 1마리만 복원할 수 있어.\p"
+	.string "어느 화석을 복원하고 싶니?$"
 
 RuinsOfAlph_Lab_Text_HandedFossilToResearcher:
-	.string "Excellent!\n"
-	.string "Let's do this right away.\p"
-	.string "{PLAYER} handed the {STR_VAR_1} to\n"
-	.string "the RUINS RESEARCHER.$"
+	.string "좋아!\n"
+	.string "당장 시작하겠네.\p"
+	.string "{PLAYER}{K_EUNNEUN} 유적 연구원에게\n"
+	.string "{STR_VAR_1}{K_EULREUL} 건네주었다!$"
 
 RuinsOfAlph_Lab_Text_FossilRegeneratorTakesTime:
-	.string "The FOSSIL REGENERATOR, which I made,\n"
-	.string "is incredible.\p"
-	.string "But it has one drawback--it takes\n"
-	.string "a long time to work.\p"
-	.string "So, uh… How about you go for a stroll\n"
-	.string "and look around for a while?$"
+	.string "제가 만든\n"
+	.string "화석 재생 머신은 굉장하지만\l"
+	.string "시간이 조금 걸리는 게 단점이죠...\p"
+	.string "잠깐 다른 곳을\n"
+	.string "견학하시는 게 어떨까요?$"
 
 RuinsOfAlph_Lab_Text_FossilizedMonBroughtBackToLife:
-	.string "Thanks for waiting!\p"
-	.string "Your fossilized POKéMON has been\n"
-	.string "brought back to life!\p"
-	.string "The fossil was an ancient POKéMON.\n"
-	.string "{STR_VAR_2}, it was!$"
+	.string "기다리던 화석이\n"
+	.string "완벽하게 복원됐어!\p"
+	.string "옛날에 살았던 포켓몬\n"
+	.string "{STR_VAR_2}였구나!$"
 
 RuinsOfAlph_Lab_Text_ReceivedMonFromResearcher:
-	.string "{PLAYER} received {STR_VAR_2} from\n"
-	.string "the RESEARCHER.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "연구원에게서\l"
+	.string "{STR_VAR_2}{K_EULREUL} 받았다!$"
 
 @ Unused
 RuinsOfAlph_Lab_Text_TooManyPokemon:

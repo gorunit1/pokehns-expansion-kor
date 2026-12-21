@@ -39,34 +39,34 @@ PewterCity_Museum_1F_EventScript_Bones::
 	end
 
 PewterCity_Museum_1F_Text_Recptionist:
-	.string "Welcome!\p"
-	.string "Just to let you know, all the large\n"
-	.string "specimens have been taken to the\l"
-	.string "other museums for display.\p"
-	.string "So for now, admission is free of\n"
-	.string "charge!\p"
-	.string "Please go ahead.$"
+	.string "어서 오세요\p"
+	.string "현재 큰 표본은\n"
+	.string "다른 박물관에\l"
+	.string "대여 중입니다.\p"
+	.string "그러니까 지금만 특별히\n"
+	.string "입장 무료!\p"
+	.string "그럼\n"
+	.string "자유롭게 들어가 주시기 바랍니다.$"
 
 PewterCity_Museum_1F_Text_FossilWoman:
-	.string "You must be a strong trainer.\p"
-	.string "We don't have much use for the\n"
-	.string "fossils on the counter over there.\p"
-	.string "A strange man with silver hair\n"
-	.string "dropped a ton of them off here.\p"
-	.string "Go ahead and take them if you like.$"
+	.string "너는 강한 트레이너인 것 같구나.\p"
+	.string "저기 카운터에 놓인 화석들은\n"
+	.string "우리에게는 그다지 쓸모가 없단다.\p"
+	.string "은발의 이상한 남자가\n"
+	.string "잔뜩 두고 갔거든.\p"
+	.string "원한다면 가져가도 좋아.$"
 
 PewterCity_Museum_1F_Text_FossilWomanAfter:
-	.string "We often share research with the\n"
-	.string "RUINS OF ALPH researchers.\p"
-	.string "We even share fossils with them\n"
-	.string "through the PC!$"
+	.string "우리는 알프의유적 연구원들과\n"
+	.string "종종 연구 자료를 나누지.\p"
+	.string "PC를 통해서\n"
+	.string "화석을 주고받기도 한단다!$"
 
 PewterCity_Museum_1F_Text_Oldman:
-	.string "I should be grateful for my long\n"
-	.string "life.\p"
-	.string "Never did I think I would get to\n"
-	.string "see the bones of a dragon!$"
+	.string "감사하여라! 감사하여라!\p"
+	.string "용왕님의\n"
+	.string "뼈를 뵐 수 있을 줄이야!$"
 
 PewterCity_Museum_1F_Text_Bones:
-	.string "Bones of an ancient dragon\n"
-	.string "POKéMON.$"
+	.string "아주 옛날에 살았던\n"
+	.string "드래곤포켓몬의 뼈$"

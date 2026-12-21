@@ -120,30 +120,25 @@ BattleFrontier_BattlePalaceCorridor_Movement_AttendantEnterBattleRoom_hns:
 	step_end
 
 BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame_hns:
-	.string "People and POKéMON, they are but\n"
-	.string "the same…\p"
-	.string "Their individual nature makes them\n"
-	.string "good at certain things, and not good\l"
-	.string "at others.$"
+	.string "사람도 포켓몬도 모두 같다...\p"
+	.string "각자 성격에 따라\n"
+	.string "능숙하고 서투른 것이 있지...$"
 
 BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes_hns:
-	.string "Rather than trying to make a POKéMON\n"
-	.string "do what it dislikes, try to let it do\l"
-	.string "what it likes and is good at doing.\p"
-	.string "Put yourself in the POKéMON's position\n"
-	.string "and consider what moves it would like.$"
+	.string "서투른 것보단 능숙한 것...\p"
+	.string "포켓몬의 기분으로\n"
+	.string "배우게 할 기술을 생각해 봐라.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered_hns:
-	.string "A POKéMON's nature is a remarkable\n"
-	.string "thing…\p"
-	.string "Some POKéMON behave in a completely\n"
-	.string "different way when they are cornered.$"
+	.string "성격이란 신기한 것이지...\p"
+	.string "궁지에 몰림으로써 갑자기\n"
+	.string "행동이 바뀌기도 한다네.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature_hns:
-	.string "Are you beginning to understand how\n"
-	.string "a POKéMON's nature makes it behave?$"
+	.string "... 슬슬 포켓몬의 성격을\n"
+	.string "지켜볼 수 있게 되었나?$"
 
 BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons_hns:
-	.string "Ah… I see a strong, heartfelt bond\n"
-	.string "between you and your POKéMON…$"
+	.string "오오... 자네와 포켓몬 사이에\n"
+	.string "강한 유대감이 보이는구먼...$"
 

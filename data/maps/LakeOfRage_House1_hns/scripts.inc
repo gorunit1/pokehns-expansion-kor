@@ -20,18 +20,21 @@ LakeOfRage_House1_EventScript_HiddenPowerGuyAfter::
 	end
 
 HiddenPowerGuy_Text_Intro:
-    .string "…You have strayed far…\p"
-    .string "Here I have meditated. Inside me,\n"
-    .string "a new power has been awakened.\p"
-    .string "Let me share my power with your\n"
-    .string "POKéMON. Take this, child.$"
+	.string "...... ...... ......\n"
+	.string "일부러 이런 곳까지...\p"
+	.string "나는 이곳에서 명상해서\n"
+	.string "새로운 힘을 얻었다!\p"
+	.string "그 힘\n"
+	.string "너의 포켓몬에게도 나누어 주지.\l"
+	.string "이것을 가지고 가라$"
 
 HiddenPowerGuy_Text_Explanation:
-    .string "Do you see it? It is HIDDEN POWER!\p"
-    .string "It draws out the power of POKéMON\n"
-    .string "for attacking.\p"
-    .string "Remember this: its type and power\n"
-    .string "depend on the POKéMON using it.$"
+	.string "...알겠나\n"
+	.string "그것은 잠재파워!\p"
+	.string "포켓몬의 힘을 끌어내\n"
+	.string "공격하는 기술!\p"
+	.string "단 배우게 한 포켓몬에 따라\n"
+	.string "타입과 위력이 달라진다.$"
 
 HiddenPowerGuy_Text_Meditating:
-    .string "I am meditating…$"
+	.string "현재 명상 중...$"

@@ -357,232 +357,244 @@ Route32_Movement_SlowpokeRight::
 	step_end
 
 Route32_Text_CooltrainerM_WhatsTheHurry:
-	.string "Wait up!\n"
-	.string "What's the hurry?$"
+	.string "카-앗!!\n"
+	.string "기다려랏!!$"
 
 Route32_Text_CooltrainerM_AideIsWaiting:
-	.string "{PLAYER}, right?\n"
-	.string "Some guy wearing glasses\p"
-	.string "was looking for you.\p"
-	.string "See for yourself. He's waiting for\n"
-	.string "you at the POKéMON CENTER.$"
+	.string "{PLAYER}{K_I}라는 사람이 그댄가?\n"
+	.string "그대를 찾아다니는\l"
+	.string "안경을 쓴 사내가 있었다.\p"
+	.string "포켓몬센터에서\n"
+	.string "그대를 기다리고 있을 것이다.\l"
+	.string "가 보거라!$"
 
 Route32_Text_CooltrainerM_SproutTower:
-	.string "Have you gone to SPROUT TOWER?\n"
-	.string "If you ever visit VIOLET CITY,\p"
-	.string "they'll expect you to train there.\n"
-	.string "That's basic for trainers.\p"
-	.string "Go to SPROUT TOWER!$"
+	.string "모다피의탑엔 가 봤나?\p"
+	.string "도라지시티에 들렀다면\n"
+	.string "그곳에서 단련하는 것이\l"
+	.string "트레이너의 상식 아닌가.\p"
+	.string "모다피의탑에 가 보아라!$"
 
 Route32_Text_CooltrainerM_VioletGym:
-	.string "Have you gone to the POKéMON GYM?\n"
-	.string "You can test your POKéMON and\p"
-	.string "yourself there.\n"
-	.string "It's a rite of passage for all\p"
-	.string "trainers!$"
+	.string "포켓몬체육관엔 가 봤나?\n"
+	.string "포켓몬체육관에 들러서\l"
+	.string "너와 포켓몬을 단련하는 것이\p"
+	.string "트레이너의 상식 아닌가\n"
+	.string "가 보아라!$"
 
 Route32_Text_CooltrainerM_HaveThisSeed:
-	.string "You have some good POKéMON there.\n"
-	.string "It must be from the training you\p"
-	.string "gave them around VIOLET CITY.\n"
-	.string "The training at the GYM must have\p"
-	.string "been especially helpful. As a\n"
-	.string "souvenir of VIOLET CITY, take this.\p"
-	.string "It increases the power of GRASS-\n"
-	.string "type moves.$"
+	.string "음 좋은 포켓몬을 데리고 있군\n"
+	.string "모든 것은 도라지시티에서\l"
+	.string "여러모로 단련시켰기 때문이겠지.\p"
+	.string "특히 포켓몬체육관에서의\n"
+	.string "수행이 이득이 되었을 터\p"
+	.string "좋아! 도라지시티에 온 기념이다.\n"
+	.string "이것을 가지고 가거라.\p"
+	.string "포켓몬에게 지니게 하면\n"
+	.string "풀타입 기술의 위력이\l"
+	.string "올라가는 물건이다!$"
 
 Route32_Text_CooltrainerM_Experiences:
-	.string "Your experiences in VIOLET CITY\n"
-	.string "should be useful for your journey.$"
+	.string "도라지시티에서의 경험은\n"
+	.string "그대의 여행에 도움이 될 것이다.$"
 
 Route32_Text_SlowpokeTailOffer:
-	.string "How would you like to have this\n"
-	.string "tasty, nutritious SLOWPOKETAIL?\p"
-	.string "For you right now, just\n"
-	.string "¥1,000,000!\p"
-	.string "You'll want this!$"
+	.string "맛있고 영양만점인\n"
+	.string "맛있는꼬리는 필요 없니?\p"
+	.string "지금이라면 겨우 100만원!\n"
+	.string "어때 살 거지?$"
 
 Route32_Text_ThoughtKidsLoaded:
-	.string "Tch! I thought kids\n"
-	.string "these days were loaded…$"
+	.string "돈이 부족하잖아!\p"
+	.string "쳇! 요즘 아이들은\n"
+	.string "부자라고 생각했는데...$"
 
 Route32_Text_RefusedSlowpokeTail:
-	.string "You don't want it?\n"
-	.string "Then scram. Shoo!$"
+	.string "필요 없구나!\n"
+	.string "그럼 저리 가! 저리 가!$"
 
 Route32_Text_FisherJustin_Seen:
-	.string "Whoa!\p"
-	.string "You made me lose that fish!$"
+	.string "우왓!\p"
+	.string "놀라게 하니까\n"
+	.string "잡으려 하던 게 도망갔잖아!$"
 
 Route32_Text_FisherJustin_Beaten:
-	.string "Sploosh!$"
+	.string "풍덩!$"
 
 Route32_Text_FisherJustin_After:
-	.string "Calm, collected… The essence of\n"
-	.string "fishing and POKéMON is the same.$"
+	.string "허둥대지 말고 소란 피지 말고...\p"
+	.string "낚시도 포켓몬도\n"
+	.string "비법은 동일하지.$"
 
 Route32_Text_FisherRalph1_Seen:
-	.string "I'm really good at both\n"
-	.string "fishing and POKéMON.\p"
-	.string "I'm not about to lose to any kid!$"
+	.string "낚시도 포켓몬도\n"
+	.string "정말 자신 있지!\p"
+	.string "어린애한테는\n"
+	.string "지지 않을 거다!$"
 
 Route32_Text_FisherRalph1_Beaten:
-	.string "Tch! I tried to rush\n"
-	.string "things…$"
+	.string "너무 서둘렀군...$"
 
 Route32_Text_FisherRalph1_After:
-	.string "Fishing is a lifelong\n"
-	.string "passion.\p"
-	.string "POKéMON are lifelong friends!$"
+	.string "낚시는 평생의 즐거움!\n"
+	.string "포켓몬은 평생의 친구!$"
 
 Route32_Text_RalphRegister:
-	.string "Fishing is a lifelong\n"
-	.string "passion.\p"
-	.string "POKéMON are lifelong friends!$"
+	.string "낚시는 평생의 즐거움!\n"
+	.string "포켓몬은 평생의 친구!$"
 
 Route32_Text_RalphRematchIntro:
-	.string "I'm really good at both\n"
-	.string "fishing and POKéMON.\p"
-	.string "I'm not about to lose to any kid!$"
+	.string "낚시도 포켓몬도\n"
+	.string "정말 자신 있지!\p"
+	.string "어린애한테는\n"
+	.string "지지 않을 거다!$"
 
 Route32_Text_RalphRematchDefeat:
-	.string "Tch! I tried to rush\n"
-	.string "things…$"
+	.string "너무 서둘렀군...$"
 
 Route32_Text_RalphPostRematch:
-	.string "Fishing is a lifelong\n"
-	.string "passion.\p"
-	.string "POKéMON are lifelong friends!$"
+	.string "낚시는 평생의 즐거움!\n"
+	.string "포켓몬은 평생의 친구!$"
 
 Route32_Text_FisherHenry_Seen:
-	.string "My POKéMON? Freshly caught!$"
+	.string "나의 포켓몬\n"
+	.string "방금 잡아서 팔딱팔딱!$"
 
 Route32_Text_FisherHenry_Beaten:
-	.string "SPLASH?$"
+	.string "텀벙텀벙$"
 
 Route32_Text_FisherHenry_After:
-	.string "Freshly caught POKéMON are\n"
-	.string "no match for properly raised ones.$"
+	.string "잡은 지 얼마 안 됐으면\n"
+	.string "키운 포켓몬에게 이길 수 없어.$"
 
 Route32_Text_YoungsterAlbert_Seen:
-	.string "I haven't seen you around before.\n"
-	.string "So you think you are pretty tough?$"
+	.string "못 보던 얼굴이군\n"
+	.string "너 강하냐?$"
 
 Route32_Text_YoungsterAlbert_Beaten:
-	.string "You're strong!$"
+	.string "강하군!$"
 
 Route32_Text_YoungsterAlbert_After:
-	.string "I'm going to try to be the\n"
-	.string "best with my favorites.\p"
-	.string "I'm not using the same tough\n"
-	.string "POKéMON as everyone else.$"
+	.string "나는 내가 좋아하는 포켓몬으로\n"
+	.string "최강을 목표로 한다!\p"
+	.string "강한 포켓몬이라고 해도\n"
+	.string "남들과 같은 건 쓰지 않는다!$"
 
 Route32_Text_YoungsterGordon_Seen:
-	.string "I found some good POKéMON\n"
-	.string "in the grass!\p"
-	.string "I think they'll do it for me!$"
+	.string "풀숲에서 좋은 포켓몬을 발견했어!\n"
+	.string "뭔가 해줄 것 같은 기분이야!$"
 
 Route32_Text_YoungsterGordon_Beaten:
-	.string "Darn. I thought I could win.$"
+	.string "이길 거라고 생각했는데...!$"
 
 Route32_Text_YoungsterGordon_After:
-	.string "The grass is full of\n"
-	.string "clingy things.$"
+	.string "풀숲에는 달라붙는 녀석들이\n"
+	.string "가득하네.$"
 
 Route32_Text_CamperRoland_Seen:
-	.string "That glance… It's intriguing.$"
+	.string "그 시선...\n"
+	.string "왠지 신경쓰이는군$"
 
 Route32_Text_CamperRoland_Beaten:
-	.string "Hmmm. This is disappointing.$"
+	.string "으-음 유감이다.$"
 
 Route32_Text_CamperRoland_After:
-	.string "If you don't want to battle,\n"
-	.string "just avoid eye contact.$"
+	.string "싸우고 싶지 않다면\n"
+	.string "시선을 마주치지 않으면 된다.$"
 
 Route32_Text_PicnickerLiz1_Seen:
-	.string "Uh-huh. Yeah, and you know…\p"
-	.string "Pardon? Battle? I'm on the phone.\n"
-	.string "Oh, all right. But make it fast.$"
+	.string "...맞아 맞아\n"
+	.string "그게 그렇다니까-\l"
+	.string "엥? 뭐? 포켓몬 승부?\p"
+	.string "음- 전화하고 있었는데...\n"
+	.string "좋아! 상대해 줄게!$"
 
 Route32_Text_PicnickerLiz1_Beaten:
-	.string "Oh! I've got to relieve\n"
-	.string "my anger!$"
+	.string "아-!\n"
+	.string "화풀이 좀 해야겠어!$"
 
 Route32_Text_PicnickerLiz1_After:
-	.string "I was having a nice chat too.$"
+	.string "한창 재미있게\n"
+	.string "얘기하고 있었는데.$"
 
 Route32_Text_LizRegister:
-	.string "I was having a nice chat too.$"
+	.string "한창 재미있게\n"
+	.string "얘기하고 있었는데.$"
 
 Route32_Text_LizRematchIntro:
-	.string "Uh-huh. Yeah, and you know…\p"
-	.string "Pardon? Battle? I'm on the phone.\n"
-	.string "Oh, all right. But make it fast.$"
+	.string "...맞아 맞아\n"
+	.string "그게 그렇다니까-\l"
+	.string "엥? 뭐? 포켓몬 승부?\p"
+	.string "음- 전화하고 있었는데...\n"
+	.string "좋아! 상대해 줄게!$"
 
 Route32_Text_LizRematchDefeat:
-	.string "Oh! I've got to relieve\n"
-	.string "my anger!$"
+	.string "아-!\n"
+	.string "화풀이 좀 해야겠어!$"
 
 Route32_Text_LizPostRematch:
-	.string "I was having a nice chat too.$"
+	.string "한창 재미있게\n"
+	.string "얘기하고 있었는데.$"
 
 Route32_Text_BirdKeeperPeter_Seen:
-	.string "That BADGE! It's from VIOLET CITY!\n"
-	.string "You beat FALKNER?$"
+	.string "어라 그 배지는...\p"
+	.string "도라지시티의 체육관 배지!\n"
+	.string "너 비상님을 이긴 거냐!$"
 
 Route32_Text_BirdKeeperPeter_Beaten:
-	.string "I know what my weaknesses are.$"
+	.string "자신의 미숙함을 알았다.$"
 
 Route32_Text_BirdKeeperPeter_After:
-	.string "I should train again at the\n"
-	.string "GYM in VIOLET CITY.$"
+	.string "도라지시티의 포켓몬체육관에서\n"
+	.string "다시 단련해볼까$"
 
 Route32_Text_RoarIntro:
-	.string "WROOOOAR! PEOPLE RUN WHEN I\n"
-	.string "ROAR! BUT YOU CAME LOOKING!\p"
-	.string "THAT PLEASES ME! NOW TAKE THIS!$"
+	.string "우오오옷!\p"
+	.string "소리치면 모두 도망가는데\n"
+	.string "너는 와 주었다아아앗\l"
+	.string "감동했다아아앗!\l"
+	.string "이것을 가지고 가거라아아앗!$"
 
 Route32_Text_RoarOutro:
-	.string "WROOOOAR! IT'S ROAR!\p"
-	.string "EVEN POKéMON RUN FROM A GOOD\n"
-	.string "ROAR!$"
+	.string "우오오오옷!\n"
+	.string "내용물은 울부짖기!\l"
+	.string "울부짖으면 포켓몬도 도망친단다.$"
 
 Route32_Text_MeetFrieda:
-	.string "FRIEDA: Yahoo!\p"
-	.string "I'm FRIEDA of the WEEKDAY FAMILY!\n"
-	.string "Nice to meet you!\p"
-	.string "If you can guess my favorite day,\n"
-	.string "I'll give you a reward.$"
+	.string "금순: 야호-!\p"
+	.string "난 요일남매의 금순!\n"
+	.string "잘 부탁해-!\p"
+	.string "내가 좋아하는 요일을 맞히면\n"
+	.string "선물을 줄게!$"
 
 Route32_Text_FriedaGivesGift:
-	.string "Here's a POISON BARB for you!$"
+	.string "자 독바늘!\n"
+	.string "네게 줄게!$"
 
 Route32_Text_FriedaGaveGift:
-	.string "FRIEDA: Give it to a POKéMON\n"
-	.string "that has POISON-type moves.\p"
-	.string "Oh!\p"
-	.string "It's wicked!\p"
-	.string "You'll be shocked how good it\n"
-	.string "makes poison moves!$"
+	.string "금순: 독타입의 기술을 배운\n"
+	.string "포켓몬에게 지니게 해봐!\p"
+	.string "앗!\p"
+	.string "하고 깜짝 놀라게 될 거야!\p"
+	.string "기술의 위력이 강해지니까!$"
 
 Route32_Text_FriedaFriday:
-	.string "FRIEDA: Hiya! What day do\n"
-	.string "you like?\p"
-	.string "I love Friday. No doubt about\n"
-	.string "it!\p"
-	.string "Don't you think it's great too?$"
+	.string "금순: 안녕!\n"
+	.string "넌 무슨 요일을 좋아해?\p"
+	.string "나는 금요일이야!\n"
+	.string "절대로!\p"
+	.string "그렇게 생각하지 않니?$"
 
 Route32_Text_FriedaNope:
-	.string "FRIEDA: Not that one!$"
+	.string "금순: 그건 아니야!$"
 
 Route32_Text_Sign1:
-	.string "ROUTE 32\p"
-	.string "VIOLET CITY - AZALEA TOWN$"
+	.string "여기는 32번도로\n"
+	.string "남쪽 고동마을$"
 
 Route32_Text_Sign2:
-	.string "RUINS OF ALPH\n"
-	.string "EAST ENTRANCE$"
+	.string "알프의 유적\n"
+	.string "동쪽 입구$"
 
 Route32_Text_Sign3:
-	.string "UNION CAVE\n"
-	.string "AHEAD$"
+	.string "이 앞은 연결동굴$"

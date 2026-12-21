@@ -342,110 +342,118 @@ AzaleaTown_Movement_KurtLeave:
 	step_end
 
 AzaleaTown_Text_RivalBefore:
-	.string "…Tell me something.\p"
-	.string "Is it true that TEAM ROCKET\n"
-	.string "has returned?\p"
-	.string "What? You beat them? Hah! Quit\n"
-	.string "lying.\p"
-	.string "You're not joking?\n"
-	.string "Then let's see how good you are.$"
+	.string "{RIVAL}: ...물어보고 싶은 게 있다.\p"
+	.string "로켓단이\n"
+	.string "부활했다는 게 정말이냐?\p"
+	.string "뭐!?\n"
+	.string "네가 쓰러뜨렸다고?\p"
+	.string "거짓말하지 마라.\n"
+	.string "그게 정말이라면...\l"
+	.string "그 실력을\l"
+	.string "나한테 보여봐라!\p"
+	.string "$"
 
 AzaleaTown_Text_RivalWin:
-	.string "…Humph! Useless POKéMON!\p"
-	.string "Listen, you. You only won because\n"
-	.string "my POKéMON were weak.$"
+	.string "...흥!\n"
+	.string "쓸모없는 포켓몬이군\p"
+	.string "...잘 들어 네가 이긴 것은\n"
+	.string "내 포켓몬이 약했기 때문이야.$"
 
 AzaleaTown_Text_RivalAfter:
-	.string "I hate the weak.\p"
-	.string "POKéMON, trainers. It doesn't\n"
-	.string "matter who or what.\p"
-	.string "I'm going to be strong and wipe\n"
-	.string "out the weak.\p"
-	.string "That goes for TEAM ROCKET too.\p"
-	.string "They act big and tough in a group.\p"
-	.string "But get them alone, and they're weak.\n"
-	.string "I hate them all.\p"
-	.string "You stay out of my way. A weakling\n"
-	.string "like you is only a distraction.$"
+	.string "{RIVAL}: ...나는\n"
+	.string "약한 녀석이 정말 싫다.\p"
+	.string "포켓몬이든지\n"
+	.string "트레이너든지...\p"
+	.string "나는 강해져서\n"
+	.string "약한 녀석들을 전부 없애겠어.\p"
+	.string "로켓단도 똑같아.\p"
+	.string "한 명 한 명은 약한 주제에\n"
+	.string "모여서 잘난 체하고\l"
+	.string "훌륭한 척하는\l"
+	.string "그런 녀석들을 용서할 수 없어.\p"
+	.string "너는 어슬렁거리지 마.\p"
+	.string "너 같은 약한 녀석은\n"
+	.string "방해만 될 뿐이니까.$"
 
 AzaleaTown_Text_RivalLoss:
 	.string "…Humph! I knew you were lying.$"
 
 AzaleaTown_Text_Rocket1:
-	.string "It's unsafe to go in there,\n"
-	.string "so I'm standing guard.\p"
-	.string "Aren't I a good Samaritan?$"
+	.string "안은 위험하니까요.\n"
+	.string "이렇게 망보고 있답니다.\p"
+	.string "크으- 나 좋은 사람이죠?$"
 
 AzaleaTown_Text_Rocket2:
-	.string "Do you know about SLOWPOKETAIL?\n"
-	.string "I heard it's tasty!\p"
-	.string "Aren't you glad I told you that?$"
+	.string "너 야돈의 꼬리에 대해 알고 있니?\n"
+	.string "소문으로는 맛있다는 것 같아\p"
+	.string "이런 좋은 것을 가르쳐 주다니\n"
+	.string "크으- 나 좋은 사람이지?$"
 
 AzaleaTown_Text_GrampsBefore:
-	.string "The SLOWPOKE have disappeared\n"
-	.string "from town…\p"
-	.string "I heard their TAILS are being\n"
-	.string "sold somewhere.$"
+	.string "마을에서 야돈이 사라졌네...\p"
+	.string "어디에선가 야돈의 꼬리가\n"
+	.string "팔리고 있다는 이야기가 있다지...$"
 
 AzaleaTown_Text_GrampsAfter:
-	.string "The SLOWPOKE have returned.\p"
-	.string "Knowing them, they could've just\n"
-	.string "been goofing off somewhere.$"
+	.string "야돈이 돌아왔네\n"
+	.string "뭐 느긋한 야돈이니까\l"
+	.string "어디선가 느긋하게 있었을지도 모르지.$"
 
 AzaleaTown_Text_Teacher:
-	.string "Did you come to get KURT to make\n"
-	.string "some BALLS?\p"
-	.string "A lot of people do just that.$"
+	.string "너도 강집 할아버지에게\n"
+	.string "볼을 만들어 달라고 왔니?\l"
+	.string "그런 사람 참 많단다.$"
 
 AzaleaTown_Text_Youngster:
-	.string "Cut through AZALEA and you'll be\n"
-	.string "in ILEX FOREST.\p"
-	.string "But these skinny trees make it\n"
-	.string "impossible to get through.\p"
-	.string "The CHARCOAL MAN's POKéMON\n"
-	.string "can CUT down trees.$"
+	.string "고동마을을 빠져나가면\n"
+	.string "너도밤나무숲이야.\p"
+	.string "하지만 가느다란 나무가 방해해서\n"
+	.string "앞으로 나아갈 수 없어\p"
+	.string "숯전문가의 포켓몬이라면\n"
+	.string "가느다란 나무를 벨 수 있을 텐데$"
 
 AzaleaTown_Text_Slowpoke1:
-	.string "SLOWPOKE:..........\p"
-	.string "...............YAWN?$"
+	.string "야돈: ...야아?$"
 
 AzaleaTown_Text_Kurt1:
-	.string "ILEX FOREST is restless!\p"
-	.string "What is going on?$"
+	.string "너도밤나무숲이 소란스럽군!\p"
+	.string "무슨 일이지?$"
 
 AzaleaTown_Text_Kurt2:
-	.string "{PLAYER}, here's your GS BALL back!$"
+	.string "{PLAYER}{K_AYA}\n"
+	.string "GS볼을 돌려주마!$"
 
 AzaleaTown_Text_Kurt3:
-	.string "Could you go see why ILEX FOREST\n"
-	.string "is so restless?$"
+	.string "너도밤나무숲이 왜 소란스러운지\n"
+	.string "보고 와주겠나?$"
 
 AzaleaTown_Text_Sign:
-	.string "AZALEA TOWN\n"
-	.string "Where People and POKéMON Live in\l"
-	.string "Happy Harmony.$"
+	.string "여기는 고동마을\n"
+	.string "사람들과 포켓몬이\l"
+	.string "소박하게 살고 있는 마을$"
 
 AzaleaTown_Text_KurtsHouseSign:
-	.string "KURT'S HOUSE$"
+	.string "강집의 집$"
 
 AzaleaTown_Text_GymSign:
-	.string "AZALEA TOWN\n"
-	.string "POKéMON GYM\p"
-	.string "LEADER: BUGSY\p"
-	.string "The Walking Bug POKéMON\n"
-	.string "Encyclopedia$"
+	.string "고동마을 포켓몬체육관\n"
+	.string "관장 호일\l"
+	.string "걸어 다니는 벌레포켓몬 만물박사$"
 
 AzaleaTown_Text_SlowpokeWellSign:
-	.string "SLOWPOKE WELL\p"
-	.string "Also known as the RAINMAKER WELL.\p"
-	.string "Locals believe that a SLOWPOKE's\n"
-	.string "yawn summons rain.\p"
-	.string "Records show that a SLOWPOKE's\n"
-	.string "yawn ended a drought 400 years ago.$"
+	.string "야돈우물\n"
+	.string "다른 이름은 비를 내리는 우물\p"
+	.string "이 지방에서는\n"
+	.string "야돈이 하품을 할 때마다\l"
+	.string "비가 내린다고 믿고 있습니다\p"
+	.string "실제로 400년 전\n"
+	.string "가뭄 때 모두를 구한 것은\l"
+	.string "야돈이 하품을 했기 때문이라고\l"
+	.string "당시의 기록에 남아 있습니다$"
 
 AzaleaTown_Text_CharcoalKilnSign:
-	.string "CHARCOAL KILN$"
+	.string "숯 굽는 집$"
 
 AzaleaTown_Text_IlexForestSign:
-	.string "ILEX FOREST\p"
-	.string "Enter through the gate.$"
+	.string "게이트를 빠져나가면\n"
+	.string "바로 너도밤나무숲$"

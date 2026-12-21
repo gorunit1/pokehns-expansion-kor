@@ -18,7 +18,7 @@ RuinsOfAlph_Outside_EventScript_Quagsire::
 	end
 
 RuinsOfAlph_Outside_Text_Quagsire:
-	.string "QUAGSIRE: Quag Quag$"
+	.string "누오: 누오 누오$"
 
 RuinsOfAlph_Outside_EventScript_Stan::
 	trainerbattle_single TRAINER_STAN_HNS, RuinsOfAlph_Outside_Text_SuperNerdStan_Seen, RuinsOfAlph_Outside_Text_SuperNerdStan_Beaten
@@ -100,58 +100,59 @@ RuinsOfAlph_Outside_Text_Scientist:
 	.string "POKéDEX. Follow me.$"
 
 RuinsOfAlph_Outside_Text_SuperNerdStan_Seen:
-	.string "What do you want? I'm studying--\n"
-	.string "don't disturb me!$"
+	.string "뭐야 너는?\n"
+	.string "연구에 방해되는 일은 곤란하지!$"
 
 RuinsOfAlph_Outside_Text_SuperNerdStan_Beaten:
-	.string "Sorry…\n"
-	.string "I'm frustrated by our lack of\p"
-	.string "real understanding…$"
+	.string "미안...\p"
+	.string "알 수 없는 것이 많아서\n"
+	.string "화가 치밀어 못 견디겠어서...$"
 
 RuinsOfAlph_Outside_Text_SuperNerdStan_After:
-	.string "The RUINS are from about 1500\n"
-	.string "years ago.\p"
-	.string "Nobody knows who built them.\p"
-	.string "It's also not known if the POKéMON\n"
-	.string "statues have any meaning.\p"
-	.string "It's all one big mystery…$"
+	.string "이 유적이 만들어진 것은\n"
+	.string "지금으로부터 1500년쯤 전이다.\p"
+	.string "하지만 누가 만들었나 하는 것과\n"
+	.string "포켓몬 동상에 의미가 있는가 같은\l"
+	.string "모르는 것만 있어서 말야...$"
 
 RuinsOfAlph_Outside_Text_PsychicNathan_Seen:
-	.string "Hmmm… This is a strange place.$"
+	.string "...으-음\n"
+	.string "여기는 이상한 곳이구나.$"
 
 RuinsOfAlph_Outside_Text_PsychicNathan_Beaten:
 	.string "…$"
 
 RuinsOfAlph_Outside_Text_PsychicNathan_After:
-	.string "I like thinking here.$"
+	.string "유적에서 생각하는 것을\n"
+	.string "제일 좋아한다고.$"
 
 RuinsOfAlph_Outside_Text_MysteryChamberSign:
-	.string "MYSTERY STONE PANEL CHAMBER$"
+	.string "수수께끼 석판의 방$"
 
 RuinsOfAlph_Outside_Text_MainSign:
-	.string "RUINS OF ALPH\n"
-	.string "VISITORS WELCOME$"
+	.string "알프의 유적\n"
+	.string "견학 중입니다$"
 
 RuinsOfAlph_Outside_Text_ResearchSign:
-	.string "RUINS OF ALPH RESEARCH CENTER\p"
-	.string "THE AUTHORITY ON THE\n"
-	.string "RUINS OF ALPH$"
+	.string "알프의 유적 연구소\n"
+	.string "유적의 질문 접수 중!$"
 
 RuinsOfAlph_Outside_Text_Fisher1:
-	.string "While exploring the RUINS, we\n"
-	.string "suddenly noticed an odd presence.\p"
-	.string "We all got scared and ran away.\n"
-	.string "You should be careful too.$"
+	.string "유적을 탐험하다가 갑자기\n"
+	.string "이상한 기척을 느꼈어.\p"
+	.string "우리는 모두 겁이 나서 도망쳤지.\n"
+	.string "너도 조심하는 게 좋을 거야.$"
 
 RuinsOfAlph_Outside_Text_Fisher2:
-	.string "The RUINS hide a huge secret!\p"
-	.string "…I think…$"
+	.string "이 유적에는 엄청난 비밀이\n"
+	.string "숨겨져 있어!\p"
+	.string "...아마도...$"
 
 RuinsOfAlph_Outside_Text_Youngster1:
-	.string "There are many kinds of UNOWN, so\n"
-	.string "we use them for our secret codes.$"
+	.string "안농은 종류가 많아서\n"
+	.string "우리끼리 암호로 쓰고 있어.$"
 
 RuinsOfAlph_Outside_Text_Youngster2:
-	.string "A… H… E… A… D… Hmm…\p"
-	.string "What?\p"
-	.string "I'm decoding this message!$"
+	.string "A... H... E... A... D... 흐음...\p"
+	.string "뭐야?\p"
+	.string "지금 이 문자를 해독하고 있단 말이야!$"

@@ -27,21 +27,24 @@ BlackthornCity_House2_EventScript_TradeCompleted::
 	end
 
 BlackthornCity_House2_Text_YouWillTradeWontYou:
-	.string "I collect POKéMON!\n"
-	.string "Do you have a {STR_VAR_1}?\p"
-	.string "Want to trade it for my\n"
-	.string "{STR_VAR_2}?$"
+	.string "나 포켓몬 모으고 있어.\n"
+	.string "너 {STR_VAR_1} 가지고 있어?\p"
+	.string "내 {STR_VAR_2}{K_WAGWA}\n"
+	.string "교환할래?$"
 
 BlackthornCity_House2_Text_MonYouTakeCare:
-	.string "Yay! I got myself {STR_VAR_1}!\p"
-	.string "{STR_VAR_2}, you take care!$"
+	.string "야호! {STR_VAR_1}{K_EULREUL} 받았다!\p"
+	.string "마임맨 잘 가!$"
 
 BlackthornCity_House2_Text_ThisIsntAMon:
-	.string "Uh, no, I don't think so.\n"
-	.string "That isn't a {STR_VAR_1}.$"
+	.string "아니 그거\n"
+	.string "{STR_VAR_1}{K_IGA} 아니잖아.$"
 
 BlackthornCity_House2_Text_YouWontTradeMe:
-	.string "You don't want to trade? Aww...$"
+	.string "바꿔주지 않는 거야?\n"
+	.string "쳇 실망했어...$"
 
 BlackthornCity_House2_Text_After:
-	.string "Hi, how's my old MR MIME doing?$"
+	.string "야아!\n"
+	.string "나랑 바꾼 마임맨\l"
+	.string "잘 지내?$"

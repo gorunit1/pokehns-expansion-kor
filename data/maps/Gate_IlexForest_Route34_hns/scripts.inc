@@ -20,12 +20,11 @@ Route34IlexForestGate_EventScript_Butterfree::
 	end
 
 Route34IlexForestGate_Text_Lass:
-	.string "Did you see the shrine honoring\n"
-	.string "the protector?\p"
-	.string "It watches over the FOREST from\n"
-	.string "across time.\p"
-	.string "I think that it must be a\n"
-	.string "GRASS-type POKéMON.$"
+	.string "너 숲의 신의\n"
+	.string "사당에 참배했니?\p"
+	.string "숲의 신은 시간을 초월해서\n"
+	.string "숲을 지켜준단다.\l"
+	.string "분명 풀포켓몬일 거야.$"
 
 Route34IlexForestGate_Text_Butterfree:
-	.string "BUTTERFREE: Freeh!$"
+	.string "버터플: 더플!$"

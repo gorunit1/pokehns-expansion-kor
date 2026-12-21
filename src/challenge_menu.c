@@ -334,13 +334,13 @@ static const u16 sTextPal[] = INCGFX_U16("graphics/interface/option_menu_text_cu
 // =============================================================================
 
 static const u8 *const sChoices_OffOn[] = {
-    COMPOUND_STRING("OFF"),
-    COMPOUND_STRING("ON"),
+    COMPOUND_STRING("끄기"),
+    COMPOUND_STRING("켜기"),
 };
 
 static const u8 *const sChoices_OnOff[] = {
-    COMPOUND_STRING("ON"),
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("켜기"),
+    COMPOUND_STRING("끄기"),
 };
 
 static const u8 *const sChoices_Gamemode[] = {
@@ -511,7 +511,7 @@ static const u8 sText_ConfirmSave[] = _("이 설정으로 결정하겠습니까?
 // =============================================================================
 
 static const u8 *const sChoices_OffRandom[] = {
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("끄기"),
     COMPOUND_STRING("랜덤"),
 };
 
@@ -521,7 +521,7 @@ static const u8 *const sChoices_GenScope[] = {
 };
 
 static const u8 *const sChoices_OffChaos[] = {
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("끄기"),
     COMPOUND_STRING("카오스"),
 };
 
@@ -549,7 +549,7 @@ static const u8 *const sChoices_ShinyChance[] = {
 };
 
 static const u8 *const sChoices_Nuzlocke[] = {
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("끄기"),
     COMPOUND_STRING("이지"),
     COMPOUND_STRING("노말"),
     COMPOUND_STRING("하드"),
@@ -561,7 +561,7 @@ static const u8 *const sChoices_CemeteryRelease[] = {
 };
 
 static const u8 *const sChoices_PartyLimit[] = {
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("끄기"),
     COMPOUND_STRING("5"),
     COMPOUND_STRING("4"),
     COMPOUND_STRING("3"),
@@ -570,7 +570,7 @@ static const u8 *const sChoices_PartyLimit[] = {
 };
 
 static const u8 *const sChoices_LevelCap[] = {
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("끄기"),
     COMPOUND_STRING("노말"),
     COMPOUND_STRING("하드"),
 };
@@ -583,13 +583,13 @@ static const u8 *const sChoices_ExpMult[] = {
 };
 
 static const u8 *const sChoices_TrainerIVs[] = {
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("끄기"),
     COMPOUND_STRING("비례"),
     COMPOUND_STRING("하드"),
 };
 
 static const u8 *const sChoices_TrainerEVs[] = {
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("끄기"),
     COMPOUND_STRING("비례"),
     COMPOUND_STRING("하드"),
     COMPOUND_STRING("익스트림"),
@@ -607,20 +607,20 @@ static const u8 *const sChoices_PkmnCenter[] = {
 };
 
 static const u8 *const sChoices_Expensive[] = {
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("끄기"),
     COMPOUND_STRING("x5"),
     COMPOUND_STRING("x10"),
     COMPOUND_STRING("x50!"),
 };
 
 static const u8 *const sChoices_EvoLimit[] = {
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("끄기"),
     COMPOUND_STRING("1단계"),
     COMPOUND_STRING("모두"),
 };
 
 static const u8 *const sChoices_BstEqual[] = {
-    COMPOUND_STRING("OFF"),
+    COMPOUND_STRING("끄기"),
     COMPOUND_STRING("100"),
     COMPOUND_STRING("255"),
     COMPOUND_STRING("500"),
@@ -1509,7 +1509,7 @@ static void ChallengeMenu_ItemPrintFunc(u8 windowId, u32 itemId, u8 y)
         u8 n = sel;
         const u8 *text;
         static const u8 sText_Random[] = _("랜덤");
-        static const u8 sText_Off[] = _("OFF");
+        static const u8 sText_Off[] = _("해제");
         if (n > 18)
             text = sText_Off;
         else if (n == 18)

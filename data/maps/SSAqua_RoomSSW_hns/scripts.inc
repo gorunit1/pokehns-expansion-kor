@@ -12,23 +12,28 @@ SSAqua_RoomSSW_EventScript_Ken::
 	end
 
 SSAqua_RoomSSW_Text_FirebreatherLyleSeen:
-    .string "I'm going to KANTO to put\n"
-    .string "on fire-breathing shows!$"
+	.string "관동에 가서\n"
+	.string "불꽃의 퍼포먼스를\l"
+	.string "펼칠 거야!$"
 
 SSAqua_RoomSSW_Text_FirebreatherLyleBeaten:
-    .string "Fizzle… The flame's tiny…$"
+	.string "아른 아른...\n"
+	.string "불꽃이 작아...$"
 
 SSAqua_RoomSSW_Text_FirebreatherLyleAfterBattle:
-    .string "I guess fire is weak on the sea.\n"
-    .string "It doesn't matter? Really?$"
+	.string "역시 바다 위에서는\n"
+	.string "불꽃이 약하구나...\p"
+	.string "상관없어?\n"
+	.string "그래?$"
 
 SSAqua_RoomSSW_Text_BugCatcherKenSeen:
-    .string "I'm visiting my grandma to\n"
-    .string "catch me some bugs!$"
+	.string "할머니 댁에 가서\n"
+	.string "곤충채집할 거야!$"
 
 SSAqua_RoomSSW_Text_BugCatcherKenBeaten:
-    .string "Ooh, wow. You're tough!$"
+	.string "우하-!\n"
+	.string "강하구나- 너!$"
 
 SSAqua_RoomSSW_Text_BugCatcherKenAfterBattle:
-    .string "You can find lots of POKéMON\n"
-    .string "in the trees of JOHTO!$"
+	.string "성도의 나무에는\n"
+	.string "많은 포켓몬이 있단다!$"

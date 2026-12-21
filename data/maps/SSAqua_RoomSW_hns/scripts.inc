@@ -12,24 +12,25 @@ SSAqua_RoomSW_EventScript_Clyde::
 	end
 
 SSAqua_RoomSW_Text_BeautyCassieSeen:
-    .string "I'm trying to forget my woes.\n"
-    .string "Let's battle!$"
+	.string "포켓몬 승부로\n"
+	.string "슬픔을 달랠 거란다.\l"
+	.string "상대해 줘야겠어!$"
 
 SSAqua_RoomSW_Text_BeautyCassieBeaten:
-    .string "My heart weeps…$"
+	.string "내 마음이 울고 있어...$"
 
 SSAqua_RoomSW_Text_BeautyCassieAfterBattle:
-    .string "A voyage is best for getting over\n"
-    .string "a broken heart.\p"
-    .string "But a FAST SHIP trip is too short\n"
-    .string "for grieving.$"
+	.string "실연의 슬픔을 치유하는 데는\n"
+	.string "배를 타는 여행이 최고지만...\p"
+	.string "쾌속선은 너무 빨라서\n"
+	.string "정취가 없어.$"
 
 SSAqua_RoomSW_Text_GuitaristClydeSeen:
-    .string "I'm going to audition my songs\n"
-    .string "at GOLDENROD's RADIO STATION.$"
+	.string "금빛시티의 라디오방송국에\n"
+	.string "오디션하러 가는 거야!$"
 
 SSAqua_RoomSW_Text_GuitaristClydeBeaten:
-    .string "Yowza! Total distortion!$"
+	.string "지이이잉!$"
 
 SSAqua_RoomSW_Text_GuitaristClydeAfterBattleMobile:
     .string "I was going to make my debut at\n"
@@ -38,5 +39,6 @@ SSAqua_RoomSW_Text_GuitaristClydeAfterBattleMobile:
     .string "redo my training…$"
 
 SSAqua_RoomSW_Text_GuitaristClydeAfterBattle:
-    .string "Speaking of the RADIO STATION,\n"
-    .string "what's this week's lucky number?$"
+	.string "라디오 방송국이라고 하면\n"
+	.string "이번 주 럭키채널의\l"
+	.string "당첨 번호는 무엇일까...$"

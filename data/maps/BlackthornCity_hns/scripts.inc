@@ -36,20 +36,20 @@ BlackthornCity_EventScript_Call::
 	end
 
 BlackthornCity_Text_ElmName:
-	.string "PROF.ELM$"
+	.string "공박사$"
 
 BlackthornCity_Text_BaobaCall:
-	.string "WARDEN BAOBA: {PLAYER}!\p"
-	.string "This is WARDEN BAOBA.\p"
-	.string "I'm calling to tell you that\n"
-	.string "the SAFARI ZONE has expanded!\p"
-	.string "Please come visit!$"
+	.string "바오바 원장: {PLAYER}!\p"
+	.string "나 바오바 원장일세.\p"
+	.string "사파리존이 확장되었다는\n"
+	.string "소식을 전하려고 전화했네!\p"
+	.string "꼭 놀러 오게나!$"
 
 BlackthornCity_Text_ElmCall:
-	.string "PROF.ELM: Hello, {PLAYER}?\p"
-	.string "I have something here for you.\n"
-	.string "Could you swing by my LAB?\p"
-	.string "See you later!$"
+	.string "공박사: 여보세요 {PLAYER}{K_AYA}?\p"
+	.string "건네줄 물건이 있단다.\n"
+	.string "잠깐 연구소에 와주지 않겠느냐.\p"
+	.string "그럼 부탁한다!$"
 
 BlackThornCity_EventScript_Sage::
 	lock
@@ -179,83 +179,91 @@ BlackthornCity_EventScript_SantosCompleted::
 
 
 BlackthornCity_Text_ClairNotReady:
-	.string "CLAIR, our GYM LEADER, has been\n"
-	.string "following your progress.\p"
-	.string "However, she only battles trainers\n"
-	.string "who already have 7 badges.$"
+	.string "우리 체육관 관장 이향님은\n"
+	.string "네가 성장하는 모습을\l"
+	.string "지켜보고 계셔.\p"
+	.string "하지만 배지를 7개 모은\n"
+	.string "트레이너하고만 승부하시지.$"
 
 BlackthornCity_Text_ClairIsIn:
-	.string "CLAIR, our GYM LEADER, is waiting\n"
-	.string "for you.\p"
-	.string "However, it would be impossible for\n"
-	.string "a run-of-the-mill trainer to win.$"
+	.string "체육관 관장인 이향님이\n"
+	.string "기다리고 계십니다.\p"
+	.string "그러나 보통 실력으로는\n"
+	.string "이길 수 없을 겁니다.$"
 
 BlackthornCity_Text_ClairIsBeaten:
-	.string "You defeated CLAIR?\p"
-	.string "That's amazing!\p"
-	.string "I've never heard of her losing to\n"
-	.string "anyone other than LANCE.$"
+	.string "이향님에게 이기신 건가요!\n"
+	.string "그거 대단하군요...\p"
+	.string "목호님 외의 분에게\n"
+	.string "지신 것을 본 것은 처음입니다!$"
 
 BlackthornGrampsRefusesEntryText:
-	.string "No. Only chosen trainers may train\n"
-	.string "here.\p"
-	.string "Please leave.$"
+	.string "여기는 선택된 트레이너에게만\n"
+	.string "수행이 허락되는 장소\l"
+	.string "돌아가 주십시오.$"
 
 BlackthornGrampsGrantsEntryText:
-	.string "If CLAIR allows it, her grand-\n"
-	.string "father--our MASTER--will also.\p"
-	.string "You may enter.$"
+	.string "손녀인 이향님이\n"
+	.string "허락하셨다면\p"
+	.string "장로님도\n"
+	.string "분명 허락하실 테지...\p"
+	.string "자 지나가도 좋습니다.$"
 
 BlackBeltText_VoicesInMyHead:
-	.string "Arooo! Voices in my head!\p"
-	.string "Huh? I'm listening to my radio!$"
+	.string "우오-옷\n"
+	.string "전파 찌릿찌릿이군-!\p"
+	.string "응?\n"
+	.string "라디오 듣고 있지.$"
 
 BlackthornCooltrainerF1Text:
-	.string "Are you going to make your POKéMON\n"
-	.string "remember some moves?$"
+	.string "포켓몬의 기술을\n"
+	.string "다시 떠올리게 하러 왔니?$"
 
 BlackthornYoungsterText:
-	.string "Dragon masters all come from the city\n"
-	.string "of BLACKTHORN.$"
+	.string "드래곤 조련사들은 모두\n"
+	.string "이곳 검은먹시티 출신이야.$"
 
 BlackthornCity_MeetSantosText:
-	.string "SANTOS: …\p"
-	.string "I'm SANTOS of the weekday family.\p"
-	.string "Take a guess.$"
+	.string "토영: ... ... ...\p"
+	.string "난 요일남매의 토영...\p"
+	.string "어느 요일인지 맞혀봐...$"
 
 BlackthornCity_SantosGivesGiftText:
-	.string "You can have this…$"
+	.string "이걸 줄게...$"
 
 BlackthornCity_SantosGaveGiftText:
-	.string "SANTOS: …\p"
-	.string "SPELL TAG…\p"
-	.string "GHOST-type moves get stronger…\p"
-	.string "It will frighten you…$"
+	.string "토영: ... ... ...\p"
+	.string "저주의부적...\p"
+	.string "고스트타입 기술이 강해진다...\n"
+	.string "네가 놀랄 정도로...$"
 
 BlackthornCity_SantosSaturdayText:
-	.string "SANTOS: …\p"
-	.string "See you again on another Saturday…\p"
-	.string "I won't have any more gifts…$"
+	.string "토영: ... ... ...\p"
+	.string "다음 토요일에\n"
+	.string "다시 만나자...\p"
+	.string "더 줄 선물은 없지만...$"
 
 BlackthornCity_SantosNopeText:
-	.string "SANTOS: No.$"
+	.string "토영: 아니야.$"
 
 BlackthornCooltrainerF2Text:
-	.string "Wow, you came through the ICE PATH?\p"
-	.string "You must be a real hotshot trainer!$"
+	.string "흠!\n"
+	.string "얼음샛길을 지나온 거니!\p"
+	.string "너 포켓몬 트레이너로서\n"
+	.string "제법 좋은 실력을 갖추고 있구나!!$"
 
 BlackthornCitySignText:
-	.string "BLACKTHORN CITY\p"
-	.string "A Quiet Mountain Retreat$"
+	.string "여기는 검은먹시티\n"
+	.string "조용한 산골짜기 마을$"
 
 BlackthornGymSignText:
-	.string "BLACKTHORN CITY POKéMON GYM\n"
-	.string "LEADER: CLAIR\p"
-	.string "The Blessed User of Dragon POKéMON$"
+	.string "검은먹시티 포켓몬체육관\n"
+	.string "관장 이향\l"
+	.string "성스러운 드래곤포켓몬 조련사$"
 
 BlackthornCity_Text_MoveDeletersHouseSign:
-	.string "MOVE BROS' HOUSE$"
+	.string "기술 형제의 집$"
 
 BlackthornCity_Text_DragonDenSign:
-	.string "DRAGON'S DEN AHEAD$"
+	.string "이 앞은 용의 굴$"
 

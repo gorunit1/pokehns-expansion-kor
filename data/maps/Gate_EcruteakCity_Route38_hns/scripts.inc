@@ -10,9 +10,8 @@ Route38_EventScript_Officer::
 	end
 
 Route38_Text_EcruteakGateOfficer:
-	.string "Where did you say you're from?\p"
-	.string "NEW BARK TOWN?\p"
-	.string "PROF.ELM lives over there,\n"
-	.string "right?\p"
-	.string "You've come a long way to get\n"
-	.string "here.$"
+	.string "너는 어디서 왔니?\p"
+	.string "엥? 연두마을!?\p"
+	.string "거긴 분명...\n"
+	.string "공박사님이 계신 마을이지?\l"
+	.string "꽤 멀리서 왔구나-$"

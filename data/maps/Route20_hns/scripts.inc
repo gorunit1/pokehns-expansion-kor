@@ -97,74 +97,76 @@ Route20_EventScript_Headlocker::
 	end
 
 Route20_Text_Dennis:
-	.string "DENNIS: SHAAAAAAAA!$"
+	.string "데니스: 샤아아아!$"
 
 Route20_Text_Headlocker:
-	.string "There's a rare POKéMON on this\n"
-	.string "route.\p"
-	.string "And sometimes it carries a rare\n"
-	.string "evolution item.\p"
-	.string "That's double rare!\p"
-	.string "I need to finish my POKéDEX, so\n"
-	.string "I've been fishing here for hours!$"
+	.string "이 도로에는\n"
+	.string "희귀한 포켓몬이 있어.\p"
+	.string "가끔은 희귀한\n"
+	.string "진화 도구를 지니고 있지.\p"
+	.string "희귀한 게 두 가지나!\p"
+	.string "도감을 완성해야 해서\n"
+	.string "몇 시간째 여기서 낚시 중이야!$"
 
 Route20_Text_Seel:
-	.string "SEEL: Seel seel!$"
+	.string "쥬쥬: 쥬쥬!$"
 
 Route20_Text_Dewgong:
-	.string "DEWGONG: Goooong!$"
+	.string "쥬레곤: 고오옹!$"
 
 Route20_Text_SeafoamSign:
-	.string "SEAFOAM ISLANDS$"
+	.string "여기는 쌍둥이섬$"
 
 Route20_Text_NicoleRegister:
-	.string "Your POKéMON swims fast!\n"
-	.string "Let me get your number!$"
+	.string "네 포켓몬은 헤엄도 빠르구나!\n"
+	.string "전화번호를 알려줄래?$"
 
 Route20_Text_NicoleRematchIntro:
-	.string "All this swimming has made my\n"
-	.string "POKéMON stronger! Let's battle!$"
+	.string "수영을 잔뜩 해서\n"
+	.string "내 포켓몬도 강해졌어!\p"
+	.string "승부하자!$"
 
 Route20_Text_NicoleRematchDefeat:
-	.string "Swept away again…$"
+	.string "또 휩쓸려 버렸네...$"
 
 Route20_Text_NicolePostRematch:
-	.string "Win or lose, I'm getting fit and\n"
-	.string "so are my POKéMON!$"
+	.string "이기든 지든 나도 포켓몬도\n"
+	.string "건강해지고 있어!$"
 
 Route20_Text_SwimmerfNicoleSeen:
-	.string "I feel so much lighter in water.$"
+	.string "물 속에 들어가면\n"
+	.string "몸이 가벼워지는 기분이 들어$"
 
 Route20_Text_SwimmerfNicoleBeaten:
-	.string "Oh, no!$"
+	.string "아아앙-!$"
 
 Route20_Text_SwimmerfNicoleAfterBattle:
-	.string "Swimming exercises your full body.\p"
-	.string "It's really good for you.$"
+	.string "수영은 전신을 사용하니까\n"
+	.string "건강에 굉장히 좋단다!$"
 
 Route20_Text_SwimmerfLoriSeen:
-	.string "What an impressive collection of\n"
-	.string "GYM BADGES. We should battle!$"
+	.string "배지를 굉장히 많이 모았구나!\n"
+	.string "승부하자!$"
 
 Route20_Text_SwimmerfLoriBeaten:
-	.string "No!$"
+	.string "안돼!$"
 
 Route20_Text_SwimmerfLoriAfterBattle:
-	.string "SURF is no longer the only HM move\n"
-	.string "you use in water.$"
+	.string "물에서 사용하는 비전기술은\n"
+	.string "파도타기만이 아니지!$"
 
 Route20_Text_SwimmermCameronSeen:
-	.string "I guess it's impossible to swim\n"
-	.string "all the way to JOHTO.$"
+	.string "이대로 성도까지\n"
+	.string "헤엄치는 건 무리겠지.$"
 
 Route20_Text_SwimmermCameronBeaten:
-	.string "Aiyah!$"
+	.string "우히-익!$"
 
 Route20_Text_SwimmermCameronAfterBattle:
-	.string "Besides the sea, I can also swim\n"
-	.string "in ponds and rivers.$"
+	.string "바다 외에 연못이나 강은\n"
+	.string "여기저기에 있지...$"
 
 Route20_Text_CinnabarIsland_GymUnusedSign:
-	.string "What does this sign say?\p"
-	.string "CINNABAR GYM LEADER: BLAINE$"
+	.string "뭐라고 쓰여 있는 걸까?\p"
+	.string "홍련체육관 관장 강연$"
 

@@ -29,15 +29,18 @@ CeruleanCity_House3_EventScript_Zubat::
 	end
 
 CeruleanHouse_Text_Granny:
-	.string "My husband lives happily with\n"
-	.string "POKéMON he got through trades.$"
+	.string "우리 집 양반은\p"
+	.string "여러 사람과 교환한\n"
+	.string "포켓몬들과 지낼 수 있어서\l"
+	.string "매우 행복한 듯했구먼...$"
 
 CeruleanHouse_Text_Gramps:
-	.string "Ah… I'm so happy…$"
+	.string "아-\n"
+	.string "나는 행복하다네...$"
 
 CeruleanHouse_Text_Kangaskhan:
-	.string "KANGASKHAN: Garu garuu.$"
+	.string "캥카: 캥카 캥카!$"
 
 CeruleanHouse_Text_Zubat:
-	.string "ZUBAT: Zuba zubaa.$"
+	.string "주뱃: 주뱃 주뱃-!$"
 

@@ -158,32 +158,32 @@ NationalPark_BugContest_Movement_AttendantSide:
 	step_end
 
 NationalPark_BugContest_Text_Trash:
-	.string "Nothing here.$"
+	.string "아무것도 없다.$"
 
 NationlParkBugContest_Text_EnjoyTheContest:
-	.string "ATTENDANT: Enjoy the Contest!$"
+	.string "안내원: 대회를 즐겨주세요!$"
 
 NationalParkBugContest_Text_Attendant:
-	.string "ATTENDANT: Would you like to end\n"
-	.string "the contest?$"
+	.string "안내원: 대회를\n"
+	.string "끝내겠습니까?$"
 
 NationalParkBugContest_Text_ContestantBelinda:
-	.string "BELINDA: I'm going to win!\n"
-	.string "Don't bother me.$"
+	.string "벨린다: 우승은 바로 나야!\n"
+	.string "방해하지 마!$"
 
 NationalParkBugContest_Text_Contestant2A:
-	.string "ED: My PARASECT puts POKéMON to\n"
-	.string "sleep with SPORE.$"
+	.string "태민: 내 파라섹트는\n"
+	.string "버섯포자를 써서\p"
+	.string "나온 포켓몬을 재우거든.$"
 
 NationalParkBugContest_Text_ContestantShaun:
-	.string "SHAUN: I'm not concerned about\n"
-	.string "winning.\p"
-	.string "I'm just looking for rare POKéMON.$"
+	.string "숀: 우승하지 않아도 돼.\n"
+	.string "희귀한 포켓몬을 찾고 있어.$"
 
 NationalParkBugContest_Text_Contestant6A:
-	.string "BARRY: You should weaken bug\n"
-	.string "POKéMON first,\p"
-	.string "then throw a BALL.$"
+	.string "웅일: 곤충포켓몬을\n"
+	.string "잡을 때는 약하게 한 뒤에\p"
+	.string "볼을 던지는 게 중요해.$"
 
 NationalParkBugContest_Text_Contestant7A:
 	.string "CINDY: I love bug POKéMON.\p"
@@ -204,16 +204,16 @@ NationalParkBugContest_Text_Contestant10A:
 	.string "I'm going to win for sure.$"
 
 NationalParkBugContest_Text_Sign_RelaxationSquare:
-	.string "RELAXATION SQUARE\n"
-	.string "NATIONAL PARK$"
+	.string "모두의 휴식 광장\n"
+	.string "자연공원$"
 
 NationalParkBugContest_Text_Sign_BattleNotice:
-	.string "What is this notice?\p"
-	.string "Please battle only in the grass.\p"
-	.string "NATIONAL PARK WARDEN'S OFFICE$"
+	.string "전단이 붙어 있다!\p"
+	.string "공원에서 포켓몬 승부를 하실 때는\n"
+	.string "풀숲에서만 하시기를 부탁드립니다\l"
+	.string "          ...관리사무소에서 알립니다$"
 
 NationalParkBugContest_Text_TrainerTips:
-	.string "The NATIONAL PARK has different\n"
-	.string "POKéMON during the BUG-CATCHING\l"
-	.string "CONTEST.$"
+	.string "벌레잡기대회가 열릴 때는\n"
+	.string "자연공원에 나타나는 포켓몬이 달라진다$"
 

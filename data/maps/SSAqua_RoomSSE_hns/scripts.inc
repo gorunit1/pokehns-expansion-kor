@@ -73,33 +73,33 @@ SSAqua_RoomSSE_Movement_PlayerEnter:
     step_end
 
 SSAqua_RoomSSE_Text_CantFindGranddaughter:
-    .string "Oh, hello…\p"
-    .string "I still can't find my\n"
-    .string "granddaughter.\p"
-    .string "If she's on the ship,\n"
-    .string "that's OK.\p"
-    .string "She's an energetic child,\n"
-    .string "so she may be bugging someone\l"
-    .string "I'm worried…$"
+	.string "이봐 얘야...\n"
+	.string "손녀가 아직 발견되지 않는구나.\p"
+	.string "배의 어딘가에 있다면\n"
+	.string "그렇게 걱정할 필요는 없지만\p"
+	.string "활발한 여자아이라서\n"
+	.string "누군가에게 실례를\l"
+	.string "범하지 않을지 모르겠구나...\l"
+	.string "아아 걱정이다!$"
 
 SSAqua_RoomSSE_Text_EntertainedGranddaughter:
-    .string "{PLAYER}, was it?\n"
-    .string "I heard you entertained my\l"
-    .string "granddaughter.\p"
-    .string "I want to thank you for that.$"
+	.string "그러니까 {PLAYER}{K_I}라고 했던가.\n"
+	.string "손녀랑 놀아줘서\l"
+	.string "정말 고맙구나!$"
 
 SSAqua_RoomSSE_Text_GrandpaHaveThis:
-    .string "I know! I'd like you\n"
-    .string "to have this!$"
+	.string "그렇지! 괜찮다면\n"
+	.string "이것을 받아주지 않겠나!$"
 
 SSAqua_RoomSSE_Text_GrandpaTravelling:
-    .string "We're traveling around\n"
-    .string "the world.$"
+	.string "우리들은 온 세상을\n"
+	.string "여행하며 돌고 있단다.$"
 
 SSAqua_RoomSSE_Text_GranddaughterWasPlaying:
-    .string "Grandpa, here I am!\n"
-    .string "I was playing with\l"
-    .string "the CAPTAIN and this person!$"
+	.string "할아버지 다녀왔습니다!\n"
+	.string "선장님이랑\l"
+	.string "같이 온 분이랑\l"
+	.string "놀았어요!$"
 
 SSAqua_RoomSSE_Text_GranddaughterHadFun:
-    .string "I had lots of fun playing!$"
+	.string "엄청 재미있었어!$"

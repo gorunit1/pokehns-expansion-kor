@@ -81,92 +81,93 @@ SlowpokeWell_B1F_Movement_Kurt:
 	step_end
 
 SlowpokeWell_B1F_Text_KurtIntro:
-	.string "KURT: Hey there, {PLAYER}!\p"
-	.string "The guard up top took off when\n"
-	.string "I shouted at him.\p"
-	.string "But then I took a tumble down\n"
-	.string "the WELL.\p"
-	.string "I slammed down hard on my back,\n"
-	.string "so I can't move.\p"
-	.string "Rats! If I were fit, my POKéMON\n"
-	.string "would've punished them…\p"
-	.string "Ah, it can't be helped.\p"
-	.string "{PLAYER}, show them how gutsy\n"
-	.string "you are in my place!$"
+	.string "강집: 오오 {PLAYER}{K_I}로구나.\p"
+	.string "위에서 망보던 녀석은\n"
+	.string "큰소리로 혼쭐을 냈더니\l"
+	.string "도망쳤지만...\p"
+	.string "나는 우물로 떨어져서\n"
+	.string "허리를 다쳐 움직일 수 없단다.\p"
+	.string "이런... 다치지만 않았으면\n"
+	.string "내 포켓몬이\l"
+	.string "착착 혼을 낼 수 있을 텐데...\p"
+	.string "뭐 괜찮다 {PLAYER}{K_AYA}!\n"
+	.string "나 대신\l"
+	.string "트레이너의 정신을 보여주거라!$"
 
 SlowpokeWell_B1F_Text_KurtAfter:
-	.string "KURT: Way to go, {PLAYER}!\p"
-	.string "TEAM ROCKET has taken off.\p"
-	.string "My back's better too.\n"
-	.string "Let's get out of here.$"
+	.string "강집: {PLAYER} 잘해주었다.\n"
+	.string "로켓단 녀석들은\l"
+	.string "도망쳤단다.\p"
+	.string "허리 상태도 좋아졌고\n"
+	.string "나도 돌아가 봐야겠다.$"
 
 SlowpokeWell_B1F_Text_GruntM29Seen:
-	.string "Darn! I was standing guard up\n"
-	.string "top when some old coot yelled\l"
-	.string "at me.\p"
-	.string "He startled me so much that\n"
-	.string "I fell down here.\p"
-	.string "I think I'll vent my anger by\n"
-	.string "taking it out on you!$"
+	.string "제길 위에서 감시하고 있었는데\n"
+	.string "뭐야 그 아저씨\p"
+	.string "갑자기 큰 소리 내는 바람에\n"
+	.string "놀라서 우물에 빠져버렸잖아\p"
+	.string "에-이 기분전환 삼아\n"
+	.string "너나 괴롭혀볼까!$"
 
 SlowpokeWell_B1F_Text_GruntM29Beaten:
-	.string "Arrgh! This is NOT my day!$"
+	.string "아- 진짜-\n"
+	.string "전혀 안되겠군!$"
 
 SlowpokeWell_B1F_Text_GruntM29After:
-	.string "Sure, we've been hacking the\n"
-	.string "tails off SLOWPOKE and selling\l"
-	.string "them.\p"
-	.string "Everything we do is for profit.\p"
-	.string "That's right! We're TEAM ROCKET,\n"
-	.string "and we'll do anything for money!$"
+	.string "그렇다 야돈의 꼬리를\n"
+	.string "잘라 팔고 있던 건 우리다!\p"
+	.string "돈 벌기 위해서라면\n"
+	.string "뭐든지 하는 것이 로켓단이다!$"
 
 SlowpokeWell_B1F_Text_ProtonSeen:
-	.string "What do you want?\p"
-	.string "If you interrupt our work,\n"
-	.string "don't expect any mercy!$"
+	.string "무슨 일이지?\p"
+	.string "우리 일을 방해한다면\n"
+	.string "용서하지 않겠다!$"
 
 SlowpokeWell_B1F_Text_ProtonBeaten:
-	.string "You did OK today,\n"
-	.string "but wait till next time!$"
+	.string "오늘은 제법이었지만\n"
+	.string "다음에는 두고 보자!$"
 
 SlowpokeWell_B1F_Text_ProtonAfter:
-	.string "Yeah, TEAM ROCKET was broken up\n"
-	.string "three years ago.\p"
-	.string "The boss went into hiding.\p"
-	.string "But we continued our activities\n"
-	.string "underground!\p"
-	.string "A small obstacle like you won't be\n"
-	.string "much of a problem for our mission.\p"
-	.string "I advise you to be very afraid of\n"
-	.string "what is to come!$"
+	.string "랜스: ...후후\n"
+	.string "확실히 우리 로켓단은\l"
+	.string "3년 전에 해산했습니다.\p"
+	.string "보스는 모습을 감췄지만\n"
+	.string "우리는 이렇게 지하에 파고들어\l"
+	.string "활동을 계속하고 있습니다.\p"
+	.string "당신 따위가 방해해도\n"
+	.string "우리들의 활동은\l"
+	.string "멈출 수 없어요!\p"
+	.string "지금부터 무슨 일이 생길지\n"
+	.string "떨면서 기다리라고요!$"
 
 SlowpokeWell_B1F_Text_GruntM2Seen:
-	.string "Hyuck-hyuck-hyuck!\n"
-	.string "Quit taking SLOWPOKETAILS?\p"
-	.string "You're nuts!\n"
-	.string "If we obeyed you, TEAM ROCKET's\l"
-	.string "rep would be ruined!$"
+	.string "핫핫핫!\n"
+	.string "꼬리를 잘라가는 걸 그만두라고?\p"
+	.string "너 제정신이냐?\n"
+	.string "누가 말해서 그만둔다면\l"
+	.string "로켓단의 명예가 손상된다고!$"
 
 SlowpokeWell_B1F_Text_GruntM2Beaten:
-	.string "Hyuck…\n"
-	.string "Too strong…$"
+	.string "너 너무 강해...$"
 
 SlowpokeWell_B1F_Text_GruntM2After:
-	.string "We need the money,\n"
-	.string "but selling SLOWPOKETAILS?\p"
-	.string "It's tough being a ROCKET GRUNT!$"
+	.string "돈 벌기라곤 하지만\n"
+	.string "야돈의 꼬리를 팔고 있다니...\p"
+	.string "조무래기는 괴로워...$"
 
 SlowpokeWell_B1F_Text_GruntF1Seen:
-	.string "Stop taking TAILS?\p"
-	.string "Yeah, just try to defeat all\n"
-	.string "of us!$"
+	.string "꼬리를 잘라가는 걸 그만두라고?\p"
+	.string "그렇게 그만두게 하고 싶으면\n"
+	.string "우리 전부를\l"
+	.string "쓰러뜨려 보시지!$"
 
 SlowpokeWell_B1F_Text_GruntF1Beaten:
-	.string "You rotten brat!$"
+	.string "어머 밉살스러워라.$"
 
 SlowpokeWell_B1F_Text_GruntF1After:
-	.string "SLOWPOKETAILS grow back fast!\p"
-	.string "What's wrong with selling them?$"
+	.string "야돈의 꼬리는 금방 자라나!\p"
+	.string "파는 게 뭐가 나쁘다는 거야?$"
 
 SlowpokeWell_B1F_Text_SlowpokeWithMail:
 	.string "A SLOWPOKE with its TAIL cut off…\p"

@@ -131,25 +131,26 @@ GoldenrodCity_RadioTower_3F_EventScript_Sign2::
 	end
 
 GoldenrodCity_RadioTower_3F_Text_CardKeySlot:
-	.string "It's the CARD KEY slot.$"
+	.string "카드키를 끼울 곳이다.$"
 
 GoldenrodCity_RadioTower_3F_Text_InsertedCardKey:
-	.string "{PLAYER} inserted the CARD KEY.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "카드키를 끼웠다!$"
  
 GoldenrodCity_RadioTower_3F_Text_Open:
-	.string "The gate is open.$"
+	.string "문이 열려 있다.$"
 
 GoldenrodCity_RadioTower_3F_Text_PersonnelSign:
-	.string "3F PERSONNEL$"
+	.string "3층 ...... 총무부$"
 
 GoldenrodCity_RadioTower_3F_Text_PokemonMusicSign:
-	.string "POKéMON MUSIC with Host DJ BEN$"
+	.string "포켓몬 뮤직\n"
+	.string "진행자는 준화일세$"
 
 GoldenrodCity_RadioTower_3F_Text_SuperNerd:
-	.string "We have recordings of the cries\n"
-	.string "of all POKéMON that have been\l"
-	.string "found.\p"
-	.string "We must have about 400 kinds.$"
+	.string "지금까지 발견된 포켓몬의\n"
+	.string "울음소리를 모아두었어.\p"
+	.string "400종류 정도 있어!$"
 
 GoldenrodCity_RadioTower_3F_Text_GymGuideRockets:
 	.string "To trainers, POKéMON are their\n"
@@ -164,71 +165,73 @@ GoldenrodCity_RadioTower_3F_Text_GymGuide:
 	.string "clock too!$"
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFPleaseSave:
-	.string "The TEAM ROCKET boss has locked\n"
-	.string "himself in.\p"
-	.string "But the DIRECTOR can open it.\p"
-	.string "He's up on the fifth floor.\p"
-	.string "Please save him!$"
+	.string "이 녀석들 보스가\n"
+	.string "문 저편에 틀어박혀 있어\p"
+	.string "안에서 열쇠를 잠갔지만\n"
+	.string "국장님이라면 열 수 있을 거야!\p"
+	.string "국장님은 5층에 있어!\n"
+	.string "부탁해 제발 도와줘!$"
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFDirectorSafe:
 	.string "Is the DIRECTOR safe?$"
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFHeroGift:
-	.string "Thank you! You're my hero!\p"
-	.string "This is a token of my appreciation.$"
+	.string "고마워 꼬마 영웅님!\n"
+	.string "이건 내 감사의 선물이야!$"
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFSunnyDay:
-	.string "It's SUNNY DAY.\p"
-	.string "It powers up fire-type moves\n"
-	.string "for a while.$"
+	.string "내용물은 쾌청이야\n"
+	.string "한번 쓰면 당분간은\l"
+	.string "불꽃타입의 위력이 올라가.$"
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFMarvelous:
-	.string "You were simply marvelous!$"
+	.string "대활약이었어!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM7Seen:
-	.string "I've been given strict orders.\p"
-	.string "I'm to crush anyone who challenges\n"
-	.string "TEAM ROCKET!$"
+	.string "...나의 임무\p"
+	.string "로켓단을 방해하는 녀석을\n"
+	.string "재기불능 상태로 만드는 것!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM7Beaten:
-	.string "What?!$"
+	.string "...오잉!?$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM7After:
-	.string "I failed in my duties…\p"
-	.string "ARCHER will be so upset...$"
+	.string "임무에 실패했어...\p"
+	.string "아폴로님이 무척 화내시겠군...$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM8Seen:
-	.string "It feels great ordering POKéMON\n"
-	.string "to commit crimes.$"
+	.string "포켓몬에게 나쁜 짓을 하라고\n"
+	.string "명령하는 건 기분 좋지!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM8Beaten:
-	.string "You're kidding!$"
+	.string "...뭐야!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM8After:
-	.string "I feel lousy over losing!\p"
-	.string "Darn it! I hate useless POKéMON!$"
+	.string "지면 기분 나쁘잖아!\n"
+	.string "제길!\l"
+	.string "쓸모없는 포켓몬 같으니!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM9Seen:
-	.string "Why did the shutter open? Did you\n"
-	.string "have something to do with this?$"
+	.string "문이 열려 있어? 어째서지?\n"
+	.string "너하고 뭔가 관련된 것이냐?$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM9Beaten:
-	.string "I'm done for!$"
+	.string "이제 끝장이야!$"
 
 GoldenrodCity_RadioTower_3F_Text_GruntM9After:
-	.string "What?! You made it past our men in\n"
-	.string "the UNDERGROUND?\p"
-	.string "How could you?$"
+	.string "뭐어!\n"
+	.string "지하통로를 돌파했다고!?\l"
+	.string "뭐 이런 녀석이!$"
 
 GoldenrodCity_RadioTower_3F_Text_ScientistMarcSeen:
-	.string "An unknown child wandering here?\p"
-	.string "Who are you?$"
+	.string "못 보던 꼬마가 눈 앞에서 촐랑촐랑...\n"
+	.string "뭐야 넌!?$"
 
 GoldenrodCity_RadioTower_3F_Text_ScientistMarcBeaten:
-	.string "Tch! I took you too lightly!$"
+	.string "쳇\n"
+	.string "너무 깔봤나.$"
 
 GoldenrodCity_RadioTower_3F_Text_ScientistMarcAfter:
-	.string "Bwahahaha…\p"
-	.string "I can transmit as strong a signal\n"
-	.string "as I need from here.$"
+	.string "크크크... 이곳부터라면\n"
+	.string "마음껏 전파를 날릴 수 있다.$"
 

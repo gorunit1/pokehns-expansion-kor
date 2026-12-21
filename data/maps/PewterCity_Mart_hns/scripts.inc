@@ -10,13 +10,15 @@ PewterCity_Mart_EventScript_Nerd::
 	end
 
 PewterCity_Mart_Text_Youngster:
-	.string "Hi! Check out my GYARADOS!\p"
-	.string "I raised it from a MAGIKARP. I can't\n"
-	.string "believe how strong it has become.$"
+	.string "있잖아 들어봐!\n"
+	.string "나 갸라도스 가지고 있어!\p"
+	.string "약했던 잉어킹에서\n"
+	.string "천천히 천천히 키워서\l"
+	.string "겨우 진화했거든!$"
 
 PewterCity_Mart_Text_SuperNerd:
-	.string "There once was a weird old man who sold\n"
-	.string "MAGIKARP.\p"
-	.string "He was saying the MAGIKARP from the\n"
-	.string "LAKE OF RAGE were excellent.$"
+	.string "예전에 포켓몬을 강매하는\n"
+	.string "이상한 아저씨가 있었단다.\p"
+	.string "분노의 호수에 사는\n"
+	.string "잉어킹이 좋다고 말했었단다.$"
 

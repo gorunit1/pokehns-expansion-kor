@@ -177,76 +177,73 @@ SafariZoneGate_SafariZoneEntrance_EventScript_Test::
 	end
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaBeachDone:
-	.string "Thank you, {PLAYER}!\n"
-	.string "Here, take this money to upgrade\l"
-	.string "your SAFARI LEVEL and show me an\l"
-	.string "exotic POKéMON from the BRUSH area\l"
-	.string "next!$"
+	.string "고맙다 {PLAYER}!\p"
+	.string "이 돈으로 사파리 레벨을 올리고\n"
+	.string "이번에는 풀숲 구역의\l"
+	.string "희귀한 포켓몬을 보여주렴!$"
 	
 SafariZoneGate_SafariZoneEntrance_Text_BaobaBrushDone:
-	.string "Thank you, {PLAYER}!\n"
-	.string "Here, take this money to upgrade\l"
-	.string "your SAFARI LEVEL and show me an\l"
-	.string "exotic POKéMON from the MOUNTAIN\l"
-	.string "area next!$"
+	.string "고맙다 {PLAYER}!\p"
+	.string "이 돈으로 사파리 레벨을 올리고\n"
+	.string "이번에는 산 구역의\l"
+	.string "희귀한 포켓몬을 보여주렴!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaMountainDone:
-	.string "Thank you, {PLAYER}!\n"
-	.string "Here, take this money to upgrade\l"
-	.string "your SAFARI LEVEL and show me an\l"
-	.string "exotic POKéMON from the CAVE area\l"
-	.string "next!$"
+	.string "고맙다 {PLAYER}!\p"
+	.string "이 돈으로 사파리 레벨을 올리고\n"
+	.string "이번에는 동굴 구역의\l"
+	.string "희귀한 포켓몬을 보여주렴!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaCaveDone:
-	.string "Thank you, {PLAYER}!\n"
-	.string "That's all I need to see.\p"
-	.string "Now that I know what DEVON is up\n"
-	.string "to, I'll be able to keep my SAFARI\l"
-	.string "competitive. Here, take this as a\l"
-	.string "reward for your troubles.$"
+	.string "고맙다 {PLAYER}!\n"
+	.string "이제 필요한 건 모두 봤어.\p"
+	.string "데봉이 뭘 하는지 알았으니\n"
+	.string "우리 사파리도 경쟁할 수 있겠군.\p"
+	.string "자 수고한 보답으로\n"
+	.string "이걸 받아라!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaWrong:
-	.string "That can't be right!$"
+	.string "그럴 리가 없는데!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaBeach:
-	.string "Ah, {PLAYER}!\p"
-	.string "Did you bring an exotic POKéMON\n"
-	.string "from the BEACH area of the FUCHSIA\l"
-	.string "SAFARI ZONE to show me?$"
+	.string "오 {PLAYER}!\p"
+	.string "연분홍시티 사파리존의\n"
+	.string "해변 구역에 사는\l"
+	.string "희귀한 포켓몬을 보여주러 왔니?$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaBrush:
-	.string "Ah, {PLAYER}!\p"
-	.string "Did you bring an exotic POKéMON\n"
-	.string "from the BRUSH area of the FUCHSIA\l"
-	.string "SAFARI ZONE to show me?$"
+	.string "오 {PLAYER}!\p"
+	.string "연분홍시티 사파리존의\n"
+	.string "풀숲 구역에 사는\l"
+	.string "희귀한 포켓몬을 보여주러 왔니?$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaMountain:
-	.string "Ah, {PLAYER}!\p"
-	.string "Did you bring an exotic POKéMON\n"
-	.string "from the MOUNTAIN area of the\l"
-	.string "FUCHSIA SAFARI ZONE to show me?$"
+	.string "오 {PLAYER}!\p"
+	.string "연분홍시티 사파리존의\n"
+	.string "산 구역에 사는\l"
+	.string "희귀한 포켓몬을 보여주러 왔니?$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaCave:
-	.string "Ah, {PLAYER}!\p"
-	.string "Did you bring an exotic POKéMON\n"
-	.string "from the CAVE area of the FUCHSIA\l"
-	.string "SAFARI ZONE to show me?$"
+	.string "오 {PLAYER}!\p"
+	.string "연분홍시티 사파리존의\n"
+	.string "동굴 구역에 사는\l"
+	.string "희귀한 포켓몬을 보여주러 왔니?$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaDeclined:
-	.string "What will I do now?\n"
-	.string "We'll never keep up with DEVON!$"
+	.string "이걸 어쩌지?\n"
+	.string "이러다간 데봉을 따라잡을 수 없어!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaLastMon:
 	.string "I can't take your last POKéMON!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaDone:
-	.string "Ah, {PLAYER}!\p"
-	.string "Thanks to you, the SAFARI ZONE is\n"
-	.string "thriving!\p"
-	.string "Maybe I should name you OWNER of\n"
-	.string "the safari zone...\p"
-	.string "No, that would be ridiculous.\n"
-	.string "Ahahahaha.$"
+	.string "오 {PLAYER}!\p"
+	.string "네 덕분에 사파리존이\n"
+	.string "아주 잘되고 있단다!\p"
+	.string "네게 사파리존의 주인 자리를\n"
+	.string "물려줘야 하나...\p"
+	.string "아니 그건 너무한가.\n"
+	.string "아하하하.$"
 
 SafariZoneGate_SafariZoneEntrance_EventScript_EntranceCounterTrigger::
 	lockall
@@ -376,47 +373,43 @@ SafariZoneGate_SafariZoneEntrance_Movement_ReturnToTable:
 	step_end
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaWelcome:
-	.string "Hi {PLAYER}!\n"
-	.string "I've been waiting for you.\n"
-	.string "What do you think?\p"
-	.string "This is a brand new SAFARI ZONE\n"
-	.string "by the way...\p"
-	.string "And it's still expanding!\p"
-	.string "So far, we have two zones open\n"
-	.string "and 4 more on the way!\p"
-	.string "Enjoy the SAFARI ZONE! I'll\n"
-	.string "call you when the other zones\l"
-	.string "are ready!$"
+	.string "바오바: 오- {PLAYER}!\n"
+	.string "기다리고 있었단다.\p"
+	.string "어떠니?\n"
+	.string "새로운 사파리존이란다...\p"
+	.string "앞으로도 계속 커질 거야!\p"
+	.string "지금은 2개 구역을 열었고\n"
+	.string "4개 구역을 더 준비하고 있지!\p"
+	.string "사파리를 즐기고 가렴!\p"
+	.string "다른 구역도 준비되면\n"
+	.string "포켓기어로 연락해줄게.$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BaobaPokeblocks:
-	.string "Oh! I almost forgot.\p"
-	.string "POKéBLOCKS are an essential\n"
-	.string "feature of my SAFARI ZONE, so\l"
-	.string "you'd better have one of these!$"
+	.string "아! 잊을 뻔했구나.\p"
+	.string "우리 사파리존에서는\n"
+	.string "포켓몬스낵이 꼭 필요하니\l"
+	.string "이걸 가지고 가렴!$"
 
 SafariZoneGate_SafariZoneEntrance_Text_Baoba:
-	.string "Hi {PLAYER}!\p"
-	.string "How are you enjoying the SAFARI\n"
-	.string "ZONE?$"
+	.string "바오바: 안녕 {PLAYER}!\p"
+	.string "사파리존은 재미있니?$"
 
 SafariZoneGate_SafariZoneEntrance_Text_Boy:
-	.string "Do you know about POKéBLOCK\n"
-	.string "feeders?\p"
-	.string "Putting a POKéBLOCK in the feeder\n"
-	.string "brings out POKéMON with HIDDEN\l"
-	.string "ABILITIES!\p"
-	.string "The type of POKéBLOCK also affects\n"
-	.string "the POKéMON's nature.\p"
-	.string "And best of all, the type of POKéBLOCK\n"
-	.string "you use can attract POKéMON with\l"
-	.string "perfect IVs!\p"
-	.string "Those charts on the wall have all\n"
-	.string "the details.$"
+	.string "포켓몬스낵 먹이통을 알고 있니?\p"
+	.string "먹이통에 포켓몬스낵을 넣으면\n"
+	.string "숨겨진 특성을 가진\l"
+	.string "포켓몬이 나타나!\p"
+	.string "포켓몬스낵의 종류는\n"
+	.string "포켓몬의 성격에도 영향을 줘.\p"
+	.string "게다가 종류에 따라\n"
+	.string "타고난 능력이 최고인\l"
+	.string "포켓몬도 불러올 수 있지!\p"
+	.string "자세한 내용은\n"
+	.string "벽에 붙은 표에 나와 있어.$"
 
 SafariZoneGate_SafariZoneEntrance_Text_BoyGiveCase:
-	.string "Here, you seem like you need this.$"
+	.string "자 네게 이게 필요할 것 같네.$"
 
 SafariZoneGate_SafariZoneEntrance_Text_Engineer:
-	.string "Sorry Trainer, this area is still\n"
-	.string "under construction. Check back\l"
-	.string "later!$"
+	.string "미안하지만 아직 공사 중이야.\n"
+	.string "나중에 다시 와줘!$"

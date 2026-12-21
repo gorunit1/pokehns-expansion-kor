@@ -19,11 +19,12 @@ SaffronCity_FightingDojoVIP_EventScript_Nurse::
 	end
 
 SaffronCity_FightingDojoVIP_Text_Nurse1:
-	.string "Hi! Welcome to the TRAINING DOJO!\n"
-	.string "I will heal your POKéMON.$"
+	.string "안녕하세요! 격투도장에 잘 오셨습니다!\n"
+	.string "포켓몬을 회복시켜 드리겠습니다!$"
 
 SaffronCity_FightingDojoVIP_Text_Nurse2:
-	.string "We hope to see you again!$"
+	.string "그럼 다음에 또 이용해 주세요\n"
+	.string "기다리고 있겠습니다!$"
 
 
 SaffronCity_FightingDojoVIP_EventScript_Declined::
@@ -511,7 +512,7 @@ SaffronCity_FightingDojoVIP_EventScript_Scizor::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Scizor:
-	.string "SCIZOR: Scii-zor!$"
+	.string "핫삼: 핫싸암!$"
 
 SaffronCity_FightingDojoVIP_EventScript_Miltank::
 	lock
@@ -525,7 +526,7 @@ SaffronCity_FightingDojoVIP_EventScript_Miltank::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Miltank:
-	.string "MILTANK: MooOOO!$"
+	.string "밀탱크: 밀 태앵-!$"
 
 SaffronCity_FightingDojoVIP_EventScript_Poliwhirl::
 	lock
@@ -539,7 +540,7 @@ SaffronCity_FightingDojoVIP_EventScript_Poliwhirl::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Poliwhirl:
-	.string "POLIWHIRL: Whirl-whirl!$"
+	.string "슈륙챙이: 슈륙슈륙!$"
 
 SaffronCity_FightingDojoVIP_EventScript_Dewgong::
 	lock
@@ -553,7 +554,7 @@ SaffronCity_FightingDojoVIP_EventScript_Dewgong::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Dewgong:
-	.string "DEWGONG: Goooooong!$"
+	.string "쥬레곤: 고오오옹!$"
 
 SaffronCity_FightingDojoVIP_EventScript_Steelix::
 	lock
@@ -567,7 +568,7 @@ SaffronCity_FightingDojoVIP_EventScript_Steelix::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Steelix:
-	.string "STEELIX: GraaAAANk!$"
+	.string "강철톤: 그아아앙!$"
 
 SaffronCity_FightingDojoVIP_EventScript_Kingdra::
 	lock
@@ -581,7 +582,7 @@ SaffronCity_FightingDojoVIP_EventScript_Kingdra::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Kingdra:
-	.string "KINGDRA: Draaa...$"
+	.string "킹드라: 드라아...$"
 
 SaffronCity_FightingDojoVIP_EventScript_Onix::
 	lock
@@ -595,7 +596,7 @@ SaffronCity_FightingDojoVIP_EventScript_Onix::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Onix:
-	.string "ONIX: Oooonix!$"
+	.string "롱스톤: 롱스톤!$"
 
 SaffronCity_FightingDojoVIP_EventScript_Starmie::
 	lock
@@ -609,7 +610,7 @@ SaffronCity_FightingDojoVIP_EventScript_Starmie::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Starmie:
-	.string "STARMIE: Hyaaa!$"
+	.string "아쿠스타: 햐아!$"
 
 SaffronCity_FightingDojoVIP_EventScript_Victreebel::
 	lock
@@ -623,7 +624,7 @@ SaffronCity_FightingDojoVIP_EventScript_Victreebel::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Victreebel:
-	.string "VICTREEBEL: Vreeee!$"
+	.string "우츠보트: 우츠우!$"
 
 SaffronCity_FightingDojoVIP_EventScript_Muk::
 	lock
@@ -637,7 +638,7 @@ SaffronCity_FightingDojoVIP_EventScript_Muk::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Muk:
-	.string "MUK: Muuuk...$"
+	.string "질뻐기: 질뻐억...$"
 
 SaffronCity_FightingDojoVIP_EventScript_Kadabra::
 	lock
@@ -651,7 +652,7 @@ SaffronCity_FightingDojoVIP_EventScript_Kadabra::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Kadabra:
-	.string "KADABRA: Kadabra!$"
+	.string "윤겔라: 윤겔라!$"
 
 SaffronCity_FightingDojoVIP_EventScript_Magmar::
 	lock
@@ -665,7 +666,7 @@ SaffronCity_FightingDojoVIP_EventScript_Magmar::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Magmar:
-	.string "MAGMAR: Magmaaaar!$"
+	.string "마그마: 마그마아!$"
 
 SaffronCity_FightingDojoVIP_EventScript_Raichu::
 	lock
@@ -679,7 +680,7 @@ SaffronCity_FightingDojoVIP_EventScript_Raichu::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Raichu:
-	.string "RAICHU: Rai-CHU!$"
+	.string "라이츄: 라이-츄!$"
 
 SaffronCity_FightingDojoVIP_EventScript_Machamp::
 	lock
@@ -693,233 +694,236 @@ SaffronCity_FightingDojoVIP_EventScript_Machamp::
 	release
 	end
 SaffronCity_FightingDojoVIP_Text_Machamp:
-	.string "MACHAMP: Maa-champ!$"
+	.string "괴력몬: 괴려억!$"
 
 SaffronCity_FightingDojo_EventScript_Chased::
 	msgbox SaffronCity_FightingDojoVIP_Text_Chased, MSGBOX_NPC
 	end
 
 SaffronCity_FightingDojoVIP_Text_Chased:
-	.string "Help!$"
+	.string "도와줘!$"
 
 SaffronCity_FightingDojoVIP_EvetScript_Statue::
 	msgbox SaffronCity_FightingDojoVIP_Text_Statue, MSGBOX_SIGN
 	end
 
 SaffronCity_FightingDojoVIP_Text_Statue:
-	.string "FIGHTING DOJO VIP LOUNGE$"
+	.string "격투도장 VIP 라운지$"
 
 SaffronCity_FightingDojoVIP_Text_Falkner_Rematch:
-	.string "Congratulations on defeating\n"
-	.string "the ELITE 4!\p"
-	.string "I've been training my\n"
-	.string "FLYING-type POKéMON even harder.\p"
-	.string "Think you can take on the power\n"
-	.string "of the skies again?$"
+	.string "사천왕을 쓰러뜨린 걸 축하해!\p"
+	.string "비행타입의 포켓몬과\n"
+	.string "더욱 단련했어.\p"
+	.string "파란 하늘을 화려하게 나는\n"
+	.string "새포켓몬의 진정한 강함을\l"
+	.string "다시 상대할 준비는 됐니?$"
 
 SaffronCity_FightingDojoVIP_Text_Falkner_RematchDefeat:
-	.string "Wow… You beat me again.\p"
-	.string "I'm going to train harder to\n"
-	.string "become the greatest bird master!$"
+	.string "으-음... 또 졌구나.\p"
+	.string "최강의 새 조련사가 되기 위해\n"
+	.string "포켓몬과 더욱 단련하겠다!$"
 
 SaffronCity_FightingDojoVIP_Text_Bugsy_Rematch:
-	.string "Wow, you're the JOHTO CHAMPION\n"
-	.string "now!\p"
-	.string "Your skills are truly impressive!\p"
-	.string "I've been busy with my research.\p"
-	.string "I'm ready to show you my new\n"
-	.string "findings.\p"
-	.string "Want to have a rematch with me?$"
+	.string "또 만났구나!\p"
+	.string "이제 성도 챔피언이라니!\n"
+	.string "네 실력은 정말 대단해!\p"
+	.string "벌레포켓몬의 연구도\n"
+	.string "계속하고 있었어.\p"
+	.string "새로운 연구 성과를\n"
+	.string "확실히 보고 가라고!\p"
+	.string "나와 다시 승부해 볼래?$"
 
 SaffronCity_FightingDojoVIP_Text_Bugsy_RematchDefeat:
-	.string "Wow, you must be an expert\n"
-	.string "trainer.\p"
-	.string "My research must not be\n"
-	.string "complete…$"
+	.string "꽤 포켓몬에 대해\n"
+	.string "연구하고 있는 것 같구나!\p"
+	.string "내 연구는 아직\n"
+	.string "끝나지 않았나 봐...$"
 
 SaffronCity_FightingDojoVIP_Text_Whitney_Rematch:
-	.string "Hi! It's you!\p"
-	.string "Wow, JOHTO CHAMPION now?\p"
-	.string "You really are amazing!\p"
-	.string "I want to see how strong you are.\p"
-	.string "Want to have a rematch with me?$"
+	.string "안-녕! 너구나!\p"
+	.string "와- 이제 성도 챔피언이야?\p"
+	.string "정말 대단하다!\p"
+	.string "얼마나 강한지 보고 싶어!\n"
+	.string "나랑 다시 싸워볼래?$"
 
 SaffronCity_FightingDojoVIP_Text_Whitney_RematchDefeat:
-	.string "Waaaaah!\p"
-	.string "Waaaaah!\p"
-	.string "…Snivel, hic… …You meanie!$"
+	.string "꼭두: 아-앙!!\p"
+	.string "아-앙!!\p"
+	.string "...훌쩍 흑\n"
+	.string "...너무해-!!$"
 
 SaffronCity_FightingDojoVIP_Text_Morty_Rematch:
-	.string "Ah, the JOHTO CHAMPION! Good of\n"
-	.string "you to come.\p"
-	.string "You've shown your strength and\n"
-	.string "skill, but have you improved\l"
-	.string "since our last battle?\p"
-	.string "I've been training with my\n"
-	.string "GHOST-type POKéMON.\p"
-	.string "Let's see if you can overcome\n"
-	.string "the shadows once again.\p"
-	.string "Want to have a rematch with me?$"
+	.string "아 성도 챔피언이구나!\n"
+	.string "잘 왔구나.\p"
+	.string "강한 실력은 이미 보여주었지만\n"
+	.string "지난번보다 더 성장했을까?\p"
+	.string "나도 고스트포켓몬들과\n"
+	.string "수행을 계속해 왔어.\p"
+	.string "다시 한번 어둠을\n"
+	.string "이겨낼 수 있는지 보자.\p"
+	.string "자 승부할까!$"
 
 SaffronCity_FightingDojoVIP_Text_Morty_RematchDefeat:
-	.string "I'm not good enough yet…\p"
-	.string "You have witnessed much more\n"
-	.string "than I.\p"
-	.string "I envy you for that…$"
+	.string "아직 수행이 부족한가...\p"
+	.string "너는 나보다 훨씬 많은 것을\n"
+	.string "보아왔구나.\p"
+	.string "그 점이 부러워...$"
 
 SaffronCity_FightingDojoVIP_Text_Chuck_Rematch:
-	.string "WAHAHAH! JOHTO CHAMPION!\p"
-	.string "You've come back for more!\p"
-	.string "I see your skills have improved!\p"
-	.string "Ready to see who's stronger?$"
+	.string "와하하하! 성도 챔피언!\p"
+	.string "이야이야 또 왔구나!\p"
+	.string "네 실력도 더 강해졌구나!\p"
+	.string "어느 쪽이 더 강한지\n"
+	.string "승부를 겨뤄보겠나?$"
 
 SaffronCity_FightingDojoVIP_Text_Chuck_RematchDefeat:
-	.string "Wha? Huh? I lost? Again?$"
+	.string "또 당했다-!$"
 
 SaffronCity_FightingDojoVIP_Text_Jasmine_Rematch:
-	.string "…Congratulations, JOHTO\n"
-	.string "CHAMPION.\p"
-	.string "You have become so strong…\p"
-	.string "I wonder if I have improved.\p"
-	.string "Would you like to test that?\p"
-	.string "Want to have a rematch with me?$"
+	.string "...축하해요 성도 챔피언.\p"
+	.string "정말 강해지셨네요...\p"
+	.string "저도 더 강해졌는지\n"
+	.string "확인해 보고 싶어요.\p"
+	.string "저와 다시 한번\n"
+	.string "승부해 주시겠어요?$"
 
 SaffronCity_FightingDojoVIP_Text_Jasmine_RematchDefeat:
-	.string "…You are a better trainer than\n"
-	.string "me,\p"
-	.string "in both skill and kindness.$"
+	.string "포켓몬 트레이너로서\n"
+	.string "당신 쪽이 더 뛰어난 것 같네요.\l"
+	.string "강함도 부드러움도요.$"
 
 SaffronCity_FightingDojoVIP_Text_Pryce_Rematch:
-	.string "Ah, JOHTO CHAMPION!\p"
-	.string "Your skills are indeed\n"
-	.string "remarkable.\p"
-	.string "I am impressed.\p"
-	.string "But even now, there is much to\n"
-	.string "learn from each other.\p"
-	.string "I, PRYCE--the winter trainer--\p"
-	.string "still have a few tricks left.\p"
-	.string "Want to have a rematch with me?$"
+	.string "오오 성도 챔피언인가!\p"
+	.string "자네의 실력은\n"
+	.string "참으로 뛰어나구나.\p"
+	.string "감탄했네.\p"
+	.string "하지만 지금도 서로에게\n"
+	.string "배울 점은 많을 터.\p"
+	.string "겨울의 류옹이라 불리는\n"
+	.string "내게도 아직 몇 가지 수가 남아 있지.\p"
+	.string "다시 한번 상대해 주지 않겠나?$"
 
 SaffronCity_FightingDojoVIP_Text_Pryce_RematchDefeat:
-	.string "Ah, yet again I'm impressed by\n"
-	.string "your prowess.\p"
-	.string "With your strong will, I know\n"
-	.string "you will overcome all life's\l"
-	.string "obstacles.$"
+	.string "류옹: 음음\n"
+	.string "다시 한번 훌륭한 시합이었다.\p"
+	.string "그 강한 마음이 있다면\n"
+	.string "어떤 어려움도\l"
+	.string "이겨낼 수 있겠지.$"
 
 SaffronCity_FightingDojoVIP_Text_Clair_Rematch:
-	.string "You did it, huh?\p"
-	.string "You are now the JOHTO CHAMP.\p"
-	.string "You've proven your strength but\n"
-	.string "can you handle me again?\p"
-	.string "As a Dragon Master, I won't hold\n"
-	.string "back.\p"
-	.string "Not this time.\p"
-	.string "Want to have a rematch with me?$"
+	.string "해냈구나.\p"
+	.string "이제 성도 챔피언이네.\p"
+	.string "실력은 증명했지만\n"
+	.string "이번에도 나를 이길 수 있을까?\p"
+	.string "드래곤 조련사로서\n"
+	.string "이번에는 봐주지 않겠어.\p"
+	.string "전력을 다해 싸워 주겠어!\n"
+	.string "다시 한번 승부할 거지?$"
 
 SaffronCity_FightingDojoVIP_Text_Clair_RematchDefeat:
-	.string "I lost?\p"
-	.string "Again?\p"
-	.string "I don't believe it. There must\n"
-	.string "be some mistake…$"
+	.string "내가 지다니...\p"
+	.string "믿을 수 없어\n"
+	.string "뭔가 잘못된 거야...$"
 
 SaffronCity_FightingDojoVIP_Text_Brock_Rematch:
-	.string "BROCK: Hey there, {PLAYER}!\p"
-	.string "I heard you are now the KANTO\n"
-	.string "CHAMPION.\p"
-	.string "That's incredible!\p"
-	.string "You must be even stronger now.\p"
-	.string "Want to have a rematch with me?$"
+	.string "웅: 어이 {PLAYER}!\p"
+	.string "이제 챔피언이\n"
+	.string "되었다고 들었어.\p"
+	.string "정말 대단한걸!\p"
+	.string "한층 더 강해졌겠구나.\n"
+	.string "나와 다시 포켓몬 승부 어때?$"
 
 SaffronCity_FightingDojoVIP_Text_Brock_RematchDefeat:
-	.string "BROCK: Your POKéMON once again\n"
-	.string "overcame my rock-hard defense…$"
+	.string "웅: 네 포켓몬의 강렬한 공격이\n"
+	.string "또다시 바위처럼 단단한\l"
+	.string "내 방어를 웃돌았구나...$"
 
 SaffronCity_FightingDojoVIP_Text_Misty_Rematch:
-	.string "MISTY: Wow, you're the KANTO\n"
-	.string "CHAMPION now!\p"
-	.string "That's amazing! You've come a\n"
-	.string "long way, {PLAYER}.\p"
-	.string "But I'm not backing down.\p"
-	.string "Want to have a rematch with me?$"
+	.string "이슬: 챔피언이 됐다며!\p"
+	.string "대단해!\n"
+	.string "{PLAYER}! 많이 성장했구나.\p"
+	.string "하지만 나도 물러서지는 않아.\p"
+	.string "자 솜씨를 보여줘!\n"
+	.string "다시 한번 싸워볼래?$"
 
 SaffronCity_FightingDojoVIP_Text_Misty_RematchDefeat:
-	.string "MISTY: You really are good…$"
+	.string "이슬: 꽤 하는군...$"
 
 SaffronCity_FightingDojoVIP_Text_Surge_Rematch:
-	.string "SURGE: So, you're now KANTO\n"
-	.string "CHAMPION!\p"
-	.string "Impressive work, kid! But don't\n"
-	.string "think I'm done!\p"
-	.string "How about we have a go again?$"
+	.string "마티스: 헤이!\n"
+	.string "이제 챔피언이에요!\p"
+	.string "대단한 활약이에요 키드!\n"
+	.string "하지만 미는 아직 끝나지 않았어요!\p"
+	.string "한 번 더 승부해요-!$"
 
 SaffronCity_FightingDojoVIP_Text_Surge_RematchDefeat:
-	.string "SURGE: Arrrgh! You're still just\n"
-	.string "as strong!$"
+	.string "마티스: 오- 노-!\n"
+	.string "유는 여전히 베리 스트롱!$"
 
 SaffronCity_FightingDojoVIP_Text_Erika_Rematch:
-	.string "ERIKA: Oh, hello.\p"
-	.string "What a surprise, CHAMPION!\p"
-	.string "It's so lovely to see you again.\p"
-	.string "Your journey must have been so\n"
-	.string "exciting.\p"
-	.string "Even champions enjoy a challenge.\p"
-	.string "Want to have a rematch with me?$"
+	.string "민화: 안-녕...\p"
+	.string "어머 챔피언이시네요!\n"
+	.string "또 뵈어서 기뻐요.\p"
+	.string "정말 즐거운 여행을\n"
+	.string "해오셨겠어요.\p"
+	.string "챔피언도 도전은 즐기시겠지요.\n"
+	.string "저와 다시 승부하시겠어요?$"
 
 SaffronCity_FightingDojoVIP_Text_Erika_RematchDefeat:
-	.string "ERIKA: Losing still leaves a\n"
-	.string "bitter aftertaste…\p"
-	.string "But knowing that there are strong\n"
-	.string "trainers spurs me to do better…$"
+	.string "민화: 진다는 건\n"
+	.string "분하군요...\p"
+	.string "그래도 강한 분이 계셔서\n"
+	.string "자극이 된답니다.$"
 
 SaffronCity_FightingDojoVIP_Text_Sabrina_Rematch:
-	.string "SABRINA: Ah, the CHAMPION.\p"
-	.string "I sensed your return.\p"
-	.string "Your power has grown immensely.\p"
-	.string "Even now, I feel your aura.\p"
-	.string "Want to have a rematch with me?$"
+	.string "초련: 아 챔피언이구나.\p"
+	.string "네가 돌아올 것 같은\n"
+	.string "예감이 들었어.\p"
+	.string "너의 힘은 무척 강해졌구나.\n"
+	.string "지금도 너의 기운이 느껴져.\p"
+	.string "다시 나와 승부해 볼래?$"
 
 SaffronCity_FightingDojoVIP_Text_Sabrina_RematchDefeat:
-	.string "SABRINA: Your love for your\n"
-	.string "POKéMON again overwhelmed my\l"
-	.string "psychic power…$"
+	.string "초련: 너의 포켓몬을 향한 애정이\n"
+	.string "또다시 나의 초능력을\l"
+	.string "뛰어넘었구나...$"
 
 SaffronCity_FightingDojoVIP_Text_Janine_Rematch:
-	.string "Fufufufu…\p"
-	.string "Wow, you did it!\p"
-	.string "You're the CHAMPION now!\p"
-	.string "I'm so proud of you! But don't\n"
-	.string "think I'll go easy on you.\p"
-	.string "Want to have a rematch with me?$"
+	.string "후후후...\p"
+	.string "와 해냈구나!\n"
+	.string "이제 챔피언이네!\p"
+	.string "정말 자랑스러워!\n"
+	.string "하지만 봐줄 생각은 없어.\p"
+	.string "난 지지 않아!\n"
+	.string "나와 다시 한번 싸워볼래?$"
 
 SaffronCity_FightingDojoVIP_Text_Janine_RematchDefeat:
-	.string "JANINE: You're still just as\n"
-	.string "tough!\p"
-	.string "You definitely won…$"
+	.string "도희: 여전히 강하구나!\p"
+	.string "확실히 네가 이겼어...$"
 
 SaffronCity_FightingDojoVIP_Text_Blaine_Rematch:
-	.string "BLAINE: Whoa!\p"
-	.string "I see you've become the KANTO\n"
-	.string "CHAMPION!\p"
-	.string "That's blazing!\p"
-	.string "Your skills are top-notch.\p"
-	.string "I'm always up for a battle.\p"
-	.string "Want to have a rematch with me?$"
+	.string "강연: 우오오-옷!\p"
+	.string "챔피언이 되었구나!\p"
+	.string "정말 불타오르는걸!\p"
+	.string "네 실력은 최고야.\n"
+	.string "나는 언제든 배틀할 준비가 됐다.\p"
+	.string "다시 한번 싸워보겠느냐?$"
 
 SaffronCity_FightingDojoVIP_Text_Blaine_RematchDefeat:
-	.string "BLAINE: Your skills are truly\n"
-	.string "fiery!\p"
-	.string "You've burned right through my\n"
-	.string "defenses.$"
+	.string "강연: 훌... 훌륭해!\n"
+	.string "네 실력은 정말 불타오르는구나!\p"
+	.string "내 방어를 완전히\n"
+	.string "불태워버렸어.$"
 
 SaffronCity_FightingDojoVIP_Text_Blue_Rematch:
-	.string "BLUE: Well, well. CHAMPION!\p"
-	.string "Looks like you've come a long way.\p"
-	.string "I used to have that title too,\n"
-	.string "you know. But I won't go easy.\p"
-	.string "Let's see if you can keep it up.\p"
-	.string "Want to have a rematch with me?$"
+	.string "그린: 좋-아 챔피언!\p"
+	.string "꽤 먼 길을 왔구나.\p"
+	.string "나도 한때는 챔피언이었지.\n"
+	.string "그렇다고 봐줄 생각은 없어.\p"
+	.string "어디 그 실력을\n"
+	.string "계속 지킬 수 있는지 볼까.\p"
+	.string "나와 다시 승부할 거지?$"
 
 SaffronCity_FightingDojoVIP_Text_Blue_RematchDefeat:
-	.string "BLUE: What?\p"
-	.string "How the heck did I lose again?$"
+	.string "그린: 뭐야?\p"
+	.string "내가 또 이런 녀석에게 지다니!!$"

@@ -32,18 +32,18 @@ EventTicket_Text_OddTicketGetOnBoard:
 	.string "Get on board, youngster!$"
 
 FarawayIsland_Entrance_Text_SailorReturn:
-	.string "CAPT. BRINEY can be so maddeningly\n"
-	.string "fickle…\p"
+	.string "하선박사님은 정말\n"
+	.string "변덕스러운 분이라니까...\p"
 #if IS_HNS
-	.string "Do you want to return to OLIVINE?$"
+	.string "담청시티로 돌아갈래?$"
 #else
 	.string "Do you want to return to LILYCOVE?$"
 #endif
 
 BirthIsland_Harbor_Text_SailorReturn:
-	.string "What an oddly shaped island, eh?\n"
+	.string "정말 이상한 모양의 섬이구나!\n"
 #if IS_HNS
-	.string "Do you want to return to OLIVINE?$"
+	.string "담청시티로 돌아갈래?$"
 #else
 	.string "Do you want to return to LILYCOVE?$"
 #endif
@@ -76,4 +76,4 @@ FarawayIsland_Entrance_Text_Sign:
 	.string "…ith that hope, I depar…”$"
 
 FarawayIsland_Interior_Text_Mew:
-	.string "Myuu…$"
+	.string "뮤...$"

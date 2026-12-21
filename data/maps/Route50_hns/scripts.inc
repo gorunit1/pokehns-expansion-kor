@@ -6,19 +6,19 @@ Route50_EventScript_BlackBelt1::
 	end
 
 Route50_Text_BlackBelt1::
-	.string "The body must be hardened\n"
-    .string "and the mind strengthened\l"
-    .string "in the harshest of conditions!$"
+	.string "가장 혹독한 환경 속에서\n"
+	.string "육체를 단련하고\l"
+	.string "정신을 강하게 만들어야 한다!$"
 
 Route50_EventScript_BlackBelt2::
 	msgbox Route50_Text_BlackBelt2, MSGBOX_NPC
 	end
 
 Route50_Text_BlackBelt2::
-    .string "Phew!\p"
-    .string "I'm not as hardcore as he is.\p"
-	.string "There's really not much else\n"
-    .string "to do here but train.$"
+	.string "후우!\n"
+	.string "난 저 녀석만큼 독하지는 않아.\p"
+	.string "하지만 여기서는\n"
+	.string "수련 말고 딱히 할 일이 없지.$"
   
 
 Route50_EventScript_Wessel::
@@ -49,27 +49,27 @@ Route50_EventScript_WesselAfter::
 	end
 
 Route50_Text_WesselBefore:
-	.string "Incredible, A VOLTORB!\p"
-    .string "But it appears to be made\n"
-    .string "of... Wood?\p"
-    .string "My hypothesis that this route\n"
-    .string "would contain many STEEL TYPE\l"
-    .string "POKéMON is disproven yet again.\p"
-    .string "But why else would I have found\n"
-    .string "this STEEL PLATE here?\p"
-    .string "I must collect more data!$"
+	.string "놀라워! 찌리리공이잖아!\p"
+	.string "그런데 몸이…\n"
+	.string "나무로 된 것 같군?\p"
+	.string "이 도로에 강철타입 포켓몬이\n"
+	.string "많을 거라는 내 가설은\l"
+	.string "또다시 틀렸어.\p"
+	.string "그렇다면 어째서 이곳에서\n"
+	.string "강철플레이트를 발견한 걸까?\p"
+	.string "자료를 더 모아야겠어!$"
 
 Route50_Text_WesselBeforeBattle:
-	.string "You want this PLATE?\n"
-	.string "But I haven't analyzed it yet!\p"
-	.string "Fine, we will battle for it.$"
+	.string "이 플레이트를 달라고?\n"
+	.string "아직 분석도 못 했는데!\p"
+	.string "좋아. 대결로 정하자!$"
 
 Route50_Text_WesselDefeat:
-	.string "My hypothesis was wrong...$"
+	.string "내 가설이 틀렸어…$"
 
 Route50_Text_WesselAfter:
-	.string "Take the PLATE. I don't want to\n"
-	.string "talk about it.$"
+	.string "플레이트는 가져가.\n"
+	.string "더는 얘기하고 싶지 않아.$"
 
 Route50_EventScript_Finley::
 	goto_if_defeated TRAINER_FINLEY_HNS, Route50_EventScript_FinleyAfter
@@ -99,32 +99,31 @@ Route50_EventScript_FinleyAfter::
 	end
 
 Route50_Text_FinleyBefore:
-	.string "How are the villagers treating\n"
-    .string "you?\p"
-    .string "They can be very unwelcoming to\n"
-    .string "strangers.\p"
-    .string "But meeting new people is one\n"
-    .string "of life's greatest joys.\p"
-    .string "One day, I hope to meet CHAMPION\n"
-    .string "LANCE.\p"
-    .string "He is a legendary dragon tamer,\n"
-    .string "much like myself.\l"
-    .string "Who am I?\p"
-    .string "Well, I am FINLEY, keeper of the\n"
-    .string "DRACO PLATE.$"
+	.string "마을 사람들은 잘 대해 주던가?\p"
+	.string "낯선 사람에게\n"
+	.string "쌀쌀맞게 굴 때도 있지.\p"
+	.string "하지만 새로운 사람을 만나는 것은\n"
+	.string "인생의 큰 기쁨 중 하나야.\p"
+	.string "언젠가는 챔피언 목호를\n"
+	.string "만나 보고 싶어.\p"
+	.string "나처럼 드래곤을 다루는\n"
+	.string "전설적인 트레이너지.\p"
+	.string "내가 누구냐고?\p"
+	.string "나는 용의플레이트를 지키는\n"
+	.string "승도라고 해.$"
 
 Route50_Text_FinleyBeforeBattle:
-	.string "I know the KIMONO's have sent you\n"
-	.string "to collect these PLATES.\p"
-	.string "They say you are worthy...\n"
-	.string "But can you conquer my dragons?$"
+	.string "전통무용수들이 플레이트를\n"
+	.string "모으라며 너를 보낸 건 알고 있어.\p"
+	.string "네게 그럴 자격이 있다고 하더군…\n"
+	.string "과연 내 드래곤들을 이길 수 있을까?$"
 
 Route50_Text_FinleyDefeat:
-	.string "My dragons fought well.$"
+	.string "내 드래곤들은 잘 싸워 주었어.$"
 
 Route50_Text_FinleyAfter:
-	.string "Perhaps you are even strong enough\n"
-	.string "to beat LANCE...$"
+	.string "어쩌면 너라면\n"
+	.string "목호도 이길 수 있겠군…$"
 
 Route50_EventScript_Item_ULtraBall::
     finditem ITEM_ULTRA_BALL

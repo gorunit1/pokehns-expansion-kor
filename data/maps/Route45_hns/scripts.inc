@@ -105,70 +105,71 @@ Route45_EventScript_Item_Nugget::
 	end
 
 Route45_Text_HikerErikSeen:
-    .string "Be prepared for anything!\p"
-    .string "Let me see if your POKéMON have\n"
-    .string "been raised properly!$"
+	.string "유비무환!\n"
+	.string "포켓몬을 단련시키고 있는지 보겠다!$"
 
 Route45_Text_HikerErikBeaten:
-    .string "Oh, I lost that!$"
+	.string "우옷 졌다.$"
 
 Route45_Text_HikerErikAfter:
-    .string "I'll head back to BLACKTHORN's\n"
-    .string "ICE PATH and train some more.$"
+	.string "검은먹시티의 얼음샛길로\n"
+	.string "돌아가서 다시 단련시킬까$"
 
 Route45_Text_HikerMichaelSeen:
-    .string "Yo! You're spunky! But you know\n"
-    .string "what?\p"
-    .string "When it comes to sheer\n"
-    .string "spunkiness, I'm the man!$"
+	.string "오우! 기운이 넘쳐 보이는군.\n"
+	.string "하지만 기운이라면\l"
+	.string "아저씨도 지지 않는다!$"
 
 Route45_Text_HikerMichaelBeaten:
-    .string "My POKéMON weren't spunky enough!$"
+	.string "아저씨는 지지 않았지만\n"
+	.string "포켓몬이 기운이 없었다.$"
 
 Route45_Text_HikerMichaelAfter:
-    .string "Boy, do I love HP UP! Mmmm, yum!\p"
-    .string "I keep drinking my POKéMON's!\p"
-    .string "I can't help it!$"
+	.string "아저씨가 제일 좋아하는 것은\n"
+	.string "맥스업!\p"
+	.string "맛있어서 나도 모르게\n"
+	.string "포켓몬 것까지 마셔버린단다.$"
 
 Route45_Text_HikerParrySeen:
-    .string "My POKéMON are power packed!$"
+	.string "나의 포켓몬은\n"
+	.string "힘이 자랑이지!$"
 
 Route45_Text_HikerParryBeaten:
-    .string "Wahahah! I'm the big loser!$"
+	.string "와하핫\n"
+	.string "아저씨가 졌다!$"
 
 Route45_Text_HikerParryAfter:
-    .string "I'm not much good at thinking,\n"
-    .string "see?\p"
-    .string "So, I just plow ahead with power!$"
+	.string "생각하는 것에 소질이 없다 보니\n"
+	.string "어떻게든 계속 밀어붙인단다.$"
 
 Route45_Text_ParryRegister:
-    .string "I'm not much good at thinking,\n"
-    .string "see?\p"
-    .string "So, I just plow ahead with power!$"
+	.string "생각하는 것에 소질이 없다 보니\n"
+	.string "어떻게든 계속 밀어붙인단다.$"
 
 Route45_Text_ParryRematchIntro:
-    .string "My POKéMON are power packed!$"
+	.string "나의 포켓몬은\n"
+	.string "힘이 자랑이지!$"
 
 Route45_Text_ParryRematchDefeat:
-    .string "Wahahah! I'm the big loser!$"
+	.string "와하핫\n"
+	.string "아저씨가 졌다!$"
 
 Route45_Text_ParryPostRematch:
-    .string "I'm not much good at thinking,\n"
-    .string "see?\p"
-    .string "So, I just plow ahead with power!$"
+	.string "생각하는 것에 소질이 없다 보니\n"
+	.string "어떻게든 계속 밀어붙인단다.$"
 
 Route45_Text_HikerTimothySeen:
-    .string "Why do I climb mountains?\p"
-    .string "Because they're there.\p"
-    .string "Why do I train POKéMON?\p"
-    .string "Because they're there!$"
+	.string "어째서 산에 오르는가\n"
+	.string "...거기에 산이 있기 때문이다.\p"
+	.string "어째서 포켓몬 승부를 하는가\n"
+	.string "그건 포켓몬이 있기 때문이다!$"
 
 Route45_Text_HikerTimothyBeaten:
-    .string "Losses… They're there too!$"
+	.string "거기에 패배가 있었다-!$"
 
 Route45_Text_HikerTimothyAfter:
-    .string "The best thing to ever happen to\n"
-    .string "me was discovering POKéMON.$"
+	.string "인생 최고의 기쁨\n"
+	.string "그건 포켓몬과 만난 것이다!$"
 
 Route45_Text_HikerParryGivesIron:
     .string "I just can't find a way to win!\p"
@@ -178,48 +179,48 @@ Route45_Text_HikerParryGivesIron:
     .string "last met.$"
 
 Route45_Text_BlackbeltKenjiSeen:
-    .string "I was training here alone.\p"
-    .string "Behold the fruits of my labor!$"
+	.string "여기서 혼자\n"
+	.string "수행을 하고 있었다...\p"
+	.string "그 성과를 보여주지!$"
 
 Route45_Text_BlackbeltKenjiBeaten:
-    .string "Waaaargh!$"
+	.string "커헉-!$"
 
 Route45_Text_BlackbeltKenjiAfter:
-    .string "This calls for extreme measures.\p"
-    .string "I must take to the hills and train\n"
-    .string "in solitude.$"
+	.string "눈썹을 깎고\n"
+	.string "산에 들어가야 하는 건가...$"
 
 Route45_Text_KenjiRegister:
-    .string "This calls for extreme measures.\p"
-    .string "I must take to the hills and train\n"
-    .string "in solitude.$"
+	.string "눈썹을 깎고\n"
+	.string "산에 들어가야 하는 건가...$"
 
 Route45_Text_KenjiRematchIntro:
-    .string "I was training here alone.\p"
-    .string "Behold the fruits of my labor!$"
+	.string "여기서 혼자\n"
+	.string "수행을 하고 있었다...\p"
+	.string "그 성과를 보여주지!$"
 
 Route45_Text_KenjiRematchDefeat:
-    .string "Waaaargh!$"
+	.string "커헉-!$"
 
 Route45_Text_KenjiPostRematch:
-    .string "This calls for extreme measures.\p"
-    .string "I must take to the hills and train\n"
-    .string "in solitude.$"
+	.string "눈썹을 깎고\n"
+	.string "산에 들어가야 하는 건가...$"
 
 Route45_Text_KenjiHasItem:
-    .string "Hey! I'm taking a break from\n"
-    .string "training.\p"
-    .string "I found something good while I\n"
-    .string "was out. Here, take it!$"
+	.string "여어! 지금은\n"
+	.string "수행을 잠깐 쉬는 중이야.\p"
+	.string "밖에서 좋은 것을 주웠지.\n"
+	.string "자 받아!$"
 
 Route45_Text_KenjiGaveItem:
-    .string "Use it well!\p"
-    .string "I need to get back to my\n"
-    .string "training. Oooooaaarrrgh!$"
+	.string "잘 써라!\p"
+	.string "나는 다시\n"
+	.string "수행하러 가야겠군.\l"
+	.string "으랏차-!!$"
 
 Route45_Text_KenjiNoRoom:
-    .string "Hmm, your BAG is full.\p"
-    .string "Come back when you have room.$"
+	.string "음 가방이 가득하군.\p"
+	.string "짐을 정리하고 다시 오게!$"
 
 Route45_Text_BlackbeltKenjiMorning:
     .string "I'm going to train a bit more\n"
@@ -231,42 +232,43 @@ Route45_Text_BlackbeltKenjiNight:
     .string "We're going to train again!$"
 
 Route45_Text_CooltrainermRyanSeen:
-    .string "What are your thoughts on\n"
-    .string "raising POKéMON?$"
+	.string "너는 어떤 생각으로\n"
+	.string "포켓몬을 키우고 있지?$"
 
 Route45_Text_CooltrainermRyanBeaten:
-    .string "You've won my respect.$"
+	.string "역시 대단하군.$"
 
 Route45_Text_CooltrainermRyanAfter:
-    .string "I see you're raising your POKéMON\n"
-    .string "with care.\p"
-    .string "The bond you build will save you\n"
-    .string "in tough situations.$"
+	.string "소중히 포켓몬을 키우고 있구나.\p"
+	.string "그런 인연이\n"
+	.string "여차할 때에 소중하게 느껴질 거다!$"
 
 Route45_Text_CooltrainerfKellySeen:
-    .string "What is your battle strategy?\p"
-    .string "It is foolish to use strong moves\n"
-    .string "indiscriminately.$"
+	.string "포켓몬으로 싸울 때\n"
+	.string "너 생각하고 하니?\p"
+	.string "앞뒤 생각 안 하고 강한 기술을\n"
+	.string "명령하면 안 된단다.$"
 
 Route45_Text_CooltrainerfKellyBeaten:
-    .string "Fine. I lost.$"
+	.string "...나의 패배네.$"
 
 Route45_Text_CooltrainerfKellyAfter:
-    .string "I'm not in favor of overly\n"
-    .string "powerful moves.\p"
-    .string "I want to win, but I also don't\n"
-    .string "want to harm POKéMON.$"
+	.string "그래 그다지 강한\n"
+	.string "기술은 내 취향이 아니야\p"
+	.string "승부는 이기고 싶지만\n"
+	.string "딱히 포켓몬에게 상처를\l"
+	.string "입히고 싶진 않으니까$"
 
 Route45_Text_CamperQuentinSeen:
-    .string "I'm really, really tough!$"
+	.string "난 정말 정말 강하다고!$"
 
 Route45_Text_CamperQuentinBeaten:
-    .string "I was tough at the TRAINER HILL…$"
+	.string "트레이너힐에서는 강했는데…$"
 
 Route45_Text_CamperQuentinAfter:
-    .string "Have you been to the TRAINER HILL?\p"
-    .string "I never, ever lose there, but…$"
+	.string "트레이너힐에 가 봤니?\n"
+	.string "거기서는 절대로 지지 않는데…$"
 
 Route45_Text_Sign:
-    .string "ROUTE 45\n"
-    .string "MOUNTAIN RD. AHEAD$"
+	.string "여기는 45번도로\n"
+	.string "이 앞은 마운틴 로드$"

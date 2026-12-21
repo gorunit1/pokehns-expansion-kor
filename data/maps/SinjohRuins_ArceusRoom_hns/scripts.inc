@@ -321,12 +321,12 @@ SinjohRuins_ArceusRoom_EventScript_ArceusRan::
 	end
 
 SinjohRuins_ArceusRoom_Text_CryArceus:
-    .string "ARCEUS: Dodogyuuun!$"
+	.string "아르세우스: 구콰-쾅!!$"
 
 SinjohRuins_ArceusRoom_Text_CryArceus2:
-	.string "ARCEUS: Dodogyuuun!\p"
-	.string "The ARCEUS is weakened...\n"
-	.string "Can be caught?$"
+	.string "아르세우스: 구콰-쾅!!\p"
+	.string "아르세우스가 약해졌다...\n"
+	.string "잡을 수 있을까?$"
 
 SinjohRuins_ArceusRoom_TriggerSteven::
 	lock
@@ -362,23 +362,24 @@ SinjohRuins_ArceusRoom_Movement_StevenWalkDown:
 	step_end
 
 SinjohRuins_ArceusRoom_Text_StevenCongrats:
-    .string "STEVEN: You did it, {PLAYER}!\p"
-	.string "That battle was breathtaking.\p"
-	.string "Seeing your power made me realize.\p"
-	.string "The KIMONO GIRLS didn't send you\n"
-	.string "to help our research.\p"
-	.string "I think they sent you because\n"
-	.string "you were the only one worthy of\l"
-	.string "taming the legendary POKéMON.\p"
-	.string "They didn't trust my team and I\n"
-	.string "to handle it.\p"
-	.string "And after what I've just seen...\p"
-	.string "I think they were right.\p"
-	.string "I've brought a lot of unwanted\n"
-	.string "attention to this town.\p"
-	.string "I think I'll spend some time\n"
-	.string "with the locals.\p"
-	.string "After all of this, you and your\n"
-	.string "POKéMON deserve some rest.\p"
-	.string "I'll be at the village if you need me.\p"
-	.string "Fufufu, what could you need from me?$"
+	.string "성호: 해냈구나 {PLAYER}!\p"
+	.string "숨이 멎을 듯한 배틀이었어.\p"
+	.string "네 힘을 보고 깨달았어.\p"
+	.string "전통무용수들은 우리 조사를\n"
+	.string "도와주라고 너를 보낸 게 아니었어.\p"
+	.string "전설의 포켓몬을 다룰 자격이\n"
+	.string "있는 건 너뿐이기 때문에\l"
+	.string "너를 보냈던 것 같아.\p"
+	.string "나와 내 포켓몬들에게는\n"
+	.string "맡길 수 없다고 생각한 거지.\p"
+	.string "그리고 방금 네 모습을 보고 나니...\p"
+	.string "그들의 판단이 옳았던 것 같아.\p"
+	.string "나 때문에 이 마을이 원치 않는\n"
+	.string "관심을 너무 많이 받게 되었어.\p"
+	.string "당분간은 마을 사람들과\n"
+	.string "시간을 보내려고 해.\p"
+	.string "이 많은 일을 겪었으니\n"
+	.string "너와 포켓몬들도 좀 쉬어야겠지.\p"
+	.string "내가 필요하면 마을로 와.\p"
+	.string "후후후, 나한테 무슨 부탁을\n"
+	.string "하려는 걸까?$"

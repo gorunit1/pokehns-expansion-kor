@@ -44,10 +44,11 @@ LakeOfRage_EventScript_Pryce::
     end
 
 LakeOfRage_Text_Pryce:
-    .string "{PLAYER}.\p"
-	.string "Even here, the cold keeps me sharp.\p"
-	.string "If you wish to battle again, come\n"
-	.string "to the FIGHTING DOJO.$"
+	.string "류옹: {PLAYER}.\p"
+	.string "이곳에서도 찬 기운이\n"
+	.string "나를 단련시켜주는군.\p"
+	.string "다시 승부하고 싶다면\n"
+	.string "격투도장으로 오게.$"
 
 LakeOfRage_EventScript_Gramps::
 	goto_if_ge VAR_MAHOGANY_TOWN_STATE, 14, LakeOfRage_EventScript_Gramps2
@@ -239,13 +240,13 @@ LakeOfRage_Movement_DragoniteLeave:
 	step_end
 
 LakeOfRage_Text_Dragonite:
-	.string "DRAGONITE: Gyafooha!$"
+	.string "망나뇽: 캬후우...$"
 
 LakeOfRage_Text_LanceForcedToEvolve:
-    .string "This lake is full of GYARADOS\n"
-    .string "but nothing else…\p"
-    .string "So the MAGIKARP are being forced\n"
-    .string "to evolve…$"
+	.string "이 호수에는\n"
+	.string "갸라도스만 있구나...\p"
+	.string "역시 잉어킹은 누군가의 소행으로\n"
+	.string "강제로 진화하게 된 것인가...$"
 
 LakeOfRage_Text_LanceIntro1:
     .string "Did you come here because of\n"
@@ -254,109 +255,111 @@ LakeOfRage_Text_LanceIntro1:
     .string "trainer like you.$"
 
 LakeOfRage_Text_LanceIntro2:
-    .string "This man here informed me of\n"
-    .string "some rumors.\p"
-    .string "So we came to investigate…$"
+	.string "여기 있는 분에게 소문을 듣고\n"
+	.string "우리가 진상을 조사하러 왔는데...$"
 
 LakeOfRage_Text_LanceIntro3:
-    .string "I saw the way you battled\n"
-    .string "earlier, {PLAYER}.\p"
-    .string "I can tell that you're a trainer\n"
-    .string "with considerable skill.\p"
-    .string "If you don't mind, could you help\n"
-    .string "us investigate?$"
+	.string "{PLAYER}!\n"
+	.string "아까 시합을 보니\l"
+	.string "네가 상당한 실력의\l"
+	.string "트레이너란 것을 알았다.\p"
+	.string "괜찮다면 우리 조사에 잠시\n"
+	.string "힘을 빌려주지 않겠어?$"
 
 LakeOfRage_Text_LanceRadioSignal:
-    .string "LANCE: Excellent!\p"
-    .string "It seems that the LAKE's MAGIKARP\n"
-    .string "are being forced to evolve.\p"
-    .string "A mysterious radio broadcast\n"
-    .string "coming from MAHOGANY is the cause.\p"
-    .string "We'll be waiting for you,\n"
-    .string "{PLAYER}.$"
+	.string "목호: 그래 한시름 놓았다!\p"
+	.string "호수의 잉어킹들은\n"
+	.string "황토마을의 알 수 없는 전파 때문에\l"
+	.string "억지로 진화해버린\l"
+	.string "그런 느낌이 든다.\p"
+	.string "{PLAYER}!\n"
+	.string "우리는 한발 먼저\l"
+	.string "황토마을에서 기다리고 있겠다!$"
 
 LakeOfRage_Text_LanceRefused:
-    .string "Oh… Well, if you change your mind,\n"
-    .string "please help us.$"
+	.string "그런가...\n"
+	.string "마음이 바뀌면 와 줘$"
 
 LakeOfRage_Text_LanceAskHelp:
-    .string "LANCE: Hm? Are you going to help\n"
-    .string "us?$"
+	.string "목호: 음?\n"
+	.string "우리를 도와주겠다고?$"
 
 LakeOfRage_Text_GyaradosCry:
-    .string "GYARADOS: Gyashaa!$"
+	.string "갸라도스: 카 카아-!!$"
 
 LakeOfRage_Text_Gramps:
-    .string "The GYARADOS are angry!\p"
-    .string "It's a bad omen!$"
+	.string "갸라도스가 화가 났구먼!\n"
+	.string "뭔가 좋지 않은 일이 일어나겠어.$"
 
 LakeOfRage_Text_GrampsCleared:
-    .string "Hahah! The MAGIKARP are biting!$"
+	.string "헛헛!\n"
+	.string "좋은 잉어킹이 낚인단다.$"
 
 LakeOfRage_Text_SuperNerd:
-    .string "I heard this lake was made by\n"
-    .string "rampaging GYARADOS.\p"
-    .string "I wonder if there is any\n"
-    .string "connection to their mass outbreak\l"
-    .string "now?$"
+	.string "여기는 예전에 갸라도스가\n"
+	.string "날뛰어서 만들어졌다고 해\p"
+	.string "이번 사건과\n"
+	.string "어떤 관계가 있는 걸까?$"
 
 LakeOfRage_Text_CooltrainerF:
-    .string "Did my eyes deceive me? I saw a\n"
-    .string "red GYARADOS in the LAKE…\p"
-    .string "But I thought GYARADOS were\n"
-    .string "usually blue?$"
+	.string "내가 잘못 본 건가\n"
+	.string "호수 한가운데에\l"
+	.string "빨간 갸라도스가 있었어...\p"
+	.string "하지만 갸라도스는\n"
+	.string "보통 파란색이잖아?$"
 
 
 LakeOfRage_Text_FisherAndreSeen:
-    .string "Let me battle with the POKéMON I\n"
-    .string "just caught!$"
+	.string "아까 낚아 올린\n"
+	.string "자랑스런 포켓몬으로 승부다!$"
 
 LakeOfRage_Text_FisherAndreBeaten:
-    .string "I might be an expert angler, but\n"
-    .string "I stink as a POKéMON trainer…$"
+	.string "낚시는 프로급이지만\n"
+	.string "포켓몬 배틀은 아마추어인가...$"
 
 LakeOfRage_Text_FisherAndreAfter:
-    .string "I won't lose as an angler! I catch\n"
-    .string "POKéMON all day.$"
+	.string "낚시 실력이라면 지지 않지!\n"
+	.string "그도 그럴 게 온종일\l"
+	.string "포켓몬을 낚고 있으니까!$"
 
 
 LakeOfRage_Text_FisherRaymondSeen:
-    .string "No matter what I do, all I catch\n"
-    .string "are the same POKéMON…$"
+	.string "아무리 열심히 해도\n"
+	.string "똑같은 포켓몬만 낚인다고!$"
 
 LakeOfRage_Text_FisherRaymondBeaten:
-    .string "My line's all tangled up…$"
+	.string "...낚싯줄 엉켜버렸다.$"
 
 LakeOfRage_Text_FisherRaymondAfter:
-    .string "Why can't I catch any good\n"
-    .string "POKéMON?$"
+	.string "어째서 좋은 포켓몬이\n"
+	.string "낚이지 않는 거야!$"
 
 LakeOfRage_Text_CooltrainermAaronSeen:
-    .string "If a trainer spots another trainer,\n"
-    .string "he has to make a challenge.\p"
-    .string "That is our destiny.$"
+	.string "트레이너를 발견하면\n"
+	.string "반드시 도전한다!\l"
+	.string "그것이 트레이너의 숙명!$"
 
 LakeOfRage_Text_CooltrainermAaronBeaten:
-    .string "Whew… Good battle.$"
+	.string "후우...\n"
+	.string "좋은 시합이었다.$"
 
 LakeOfRage_Text_CooltrainermAaronAfter:
-    .string "POKéMON and their trainer become\n"
-    .string "powerful through constant battling.$"
+	.string "포켓몬과 트레이너는\n"
+	.string "싸우고 또 싸워서\l"
+	.string "자신을 단련시킨다!$"
 
 LakeOfRage_Text_CooltrainerfLoisSeen:
-    .string "What happened to the red\n"
-    .string "GYARADOS?\p"
-    .string "It's gone?\p"
-    .string "Oh, darn. I came here for\n"
-    .string "nothing?\p"
-    .string "I know--let's battle!$"
+	.string "빨간 갸라도스는 어떻게 됐어?\p"
+	.string "에에 이젠 없는 거야?\n"
+	.string "그럴 수가 애써 왔는데...\p"
+	.string "좋아 너 승부하자!$"
 
 LakeOfRage_Text_CooltrainerfLoisBeaten:
-    .string "Good going!$"
+	.string "훌륭하구나.$"
 
 LakeOfRage_Text_CooltrainerfLoisAfter:
-    .string "Come to think of it, I've seen a\n"
-    .string "pink BUTTERFREE.$"
+	.string "그러고 보니 나\n"
+	.string "핑크색 버터플을 본 적이 있어!$"
 
 
 
@@ -405,26 +408,27 @@ LakeOfRage_EventScript_WesleyCompleted::
 	end
 
 LakeOfRage_Text_MeetWesley:
-    .string "WESLEY: Well, how do you do?\p"
-    .string "I'm a member of the WEEKDAY family!\n"
-	.string "Can you guess my favorite day?$"
+	.string "수방: 안녕!\p"
+	.string "나는 요일남매의 일원이야!\n"
+	.string "내가 좋아하는 요일을 맞혀볼래?$"
 
 LakeOfRage_Text_WesleyGivesGift:
-    .string "Pleased to meet you. Please take a\n"
-    .string "souvenir.$"
+	.string "모처럼 만났으니까\n"
+	.string "이걸 받아줘!$"
 
 LakeOfRage_Text_WesleyGaveGift:
-    .string "WESLEY: BLACK BELT beefs up the\n"
-    .string "power of fighting moves.$"
+	.string "수방: 그 검은띠는\n"
+	.string "격투타입 기술의\l"
+	.string "위력을 높여주는 도구야!$"
 
 LakeOfRage_Text_WesleyWednesday:
-    .string "WESLEY: Since you found me, you\n"
-    .string "must have met my brothers and\l"
-    .string "sisters.\p"
-    .string "Or did you just get lucky?$"
+	.string "수방: 나를 발견했다면\n"
+	.string "다른 누나들은\l"
+	.string "이미 만난 거냐?\p"
+	.string "아니면 운이 좋았던 거냐?$"
 
 LakeOfRage_Text_WesleyNotWednesday:
-    .string "WESLEY: Not exactly...$"
+	.string "수방: 그건 아닌데...$"
 
 LakeOfRage_EventScript_Sign1::
 	msgbox LakeOfRage_Text_Sign, MSGBOX_SIGN
@@ -435,8 +439,8 @@ LakeOfRage_EventScript_Sign2::
 	end
 
 LakeOfRage_Text_Sign:
-    .string "LAKE OF RAGE,\n"
-    .string "also known as GYARADOS LAKE.$"
+	.string "여기는 분노의 호수\n"
+	.string "다른 이름으로 갸라도스호$"
 
 LakeOfRage_Text_FishingGuruSign:
-    .string "FISHING GURU'S HOUSE$"
+	.string "여기는 낚시 명인의 집$"

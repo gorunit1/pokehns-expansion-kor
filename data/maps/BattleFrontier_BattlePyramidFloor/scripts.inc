@@ -128,603 +128,601 @@ BattleFacility_TrainerBattle_PlaceholderText:
 	.string "This is a sample message.$"
 
 gText_BattlePyramidConfirmRest::
-	.string "Your BATTLE PYRAMID quest will be\n"
-	.string "saved so that you may quit for now.\l"
-	.string "Is that okay?$"
+	.string "배틀피라미드의 상황을\n"
+	.string "리포트에 작성하고 중단합니다.\l"
+	.string "괜찮겠습니까?$"
 
 gText_BattlePyramidConfirmRetire::
-	.string "Are you sure you want to quit your\n"
-	.string "PYRAMID quest?$"
+	.string "배틀피라미드의 도전을\n"
+	.string "중지해도 정말 괜찮겠습니까?$"
 
 BattlePyramid_Text_ExitHintUp1::
-	.string "This floor's exit is in\n"
-	.string "that direction: {UP_ARROW}$"
+	.string "이 층의 출구는\n"
+	.string "{UP_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintLeft1::
-	.string "This floor's exit is in\n"
-	.string "that direction: {LEFT_ARROW}$"
+	.string "이 층의 출구는\n"
+	.string "{LEFT_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintRight1::
-	.string "This floor's exit is in\n"
-	.string "that direction: {RIGHT_ARROW}$"
+	.string "이 층의 출구는\n"
+	.string "{RIGHT_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintDown1::
-	.string "This floor's exit is in\n"
-	.string "that direction: {DOWN_ARROW}$"
+	.string "이 층의 출구는\n"
+	.string "{DOWN_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintUp2::
-	.string "The exit on this floor is in\n"
-	.string "the {UP_ARROW} direction.$"
+	.string "이 층의 출구는\n"
+	.string "{UP_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintLeft2::
-	.string "The exit on this floor is in\n"
-	.string "the {LEFT_ARROW} direction.$"
+	.string "이 층의 출구는\n"
+	.string "{LEFT_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintRight2::
-	.string "The exit on this floor is in\n"
-	.string "the {RIGHT_ARROW} direction.$"
+	.string "이 층의 출구는\n"
+	.string "{RIGHT_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintDown2::
-	.string "The exit on this floor is in\n"
-	.string "the {DOWN_ARROW} direction.$"
+	.string "이 층의 출구는\n"
+	.string "{DOWN_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintUp3::
-	.string "The exit is over\n"
-	.string "that {UP_ARROW} way.$"
+	.string "출구는\n"
+	.string "{UP_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintLeft3::
-	.string "The exit is over\n"
-	.string "that {LEFT_ARROW} way.$"
+	.string "출구는\n"
+	.string "{LEFT_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintRight3::
-	.string "The exit is over\n"
-	.string "that {RIGHT_ARROW} way.$"
+	.string "출구는\n"
+	.string "{RIGHT_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintDown3::
-	.string "The exit is over\n"
-	.string "that {DOWN_ARROW} way.$"
+	.string "출구는\n"
+	.string "{DOWN_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintUp4::
-	.string "On this floor, the exit is somewhere\n"
-	.string "in the {UP_ARROW} direction.$"
+	.string "이 층의 출구는\n"
+	.string "{UP_ARROW} 방향의 어딘가에 있어.$"
 
 BattlePyramid_Text_ExitHintLeft4::
-	.string "On this floor, the exit is somewhere\n"
-	.string "in the {LEFT_ARROW} direction.$"
+	.string "이 층의 출구는\n"
+	.string "{LEFT_ARROW} 방향의 어딘가에 있어.$"
 
 BattlePyramid_Text_ExitHintRight4::
-	.string "On this floor, the exit is somewhere\n"
-	.string "in the {RIGHT_ARROW} direction.$"
+	.string "이 층의 출구는\n"
+	.string "{RIGHT_ARROW} 방향의 어딘가에 있어.$"
 
 BattlePyramid_Text_ExitHintDown4::
-	.string "On this floor, the exit is somewhere\n"
-	.string "in the {DOWN_ARROW} direction.$"
+	.string "이 층의 출구는\n"
+	.string "{DOWN_ARROW} 방향의 어딘가에 있어.$"
 
 BattlePyramid_Text_ExitHintUp5::
-	.string "The exit?\n"
-	.string "It's that {UP_ARROW} way.$"
+	.string "출구는\n"
+	.string "{UP_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintLeft5::
-	.string "The exit?\n"
-	.string "It's that {LEFT_ARROW} way.$"
+	.string "출구는\n"
+	.string "{LEFT_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintRight5::
-	.string "The exit?\n"
-	.string "It's that {RIGHT_ARROW} way.$"
+	.string "출구는\n"
+	.string "{RIGHT_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintDown5::
-	.string "The exit?\n"
-	.string "It's that {DOWN_ARROW} way.$"
+	.string "출구는\n"
+	.string "{DOWN_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintUp6::
-	.string "The exit happens to be in\n"
-	.string "the {UP_ARROW} direction.$"
+	.string "출구는\n"
+	.string "{UP_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintLeft6::
-	.string "The exit happens to be in\n"
-	.string "the {LEFT_ARROW} direction.$"
+	.string "출구는\n"
+	.string "{LEFT_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintRight6::
-	.string "The exit happens to be in\n"
-	.string "the {RIGHT_ARROW} direction.$"
+	.string "출구는\n"
+	.string "{RIGHT_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_ExitHintDown6::
-	.string "The exit happens to be in\n"
-	.string "the {DOWN_ARROW} direction.$"
+	.string "출구는\n"
+	.string "{DOWN_ARROW} 방향에 있어.$"
 
 BattlePyramid_Text_EightItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are eight items left to\n"
-	.string "be found.$"
+	.string "도구를 찾고 있니?\p"
+	.string "도구는\n"
+	.string "앞으로 8개 남았어!$"
 
 BattlePyramid_Text_SevenItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are seven items left to\n"
-	.string "be found.$"
+	.string "도구를 찾고 있니?\p"
+	.string "도구는\n"
+	.string "앞으로 7개 남았어!$"
 
 BattlePyramid_Text_SixItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are six items left to\n"
-	.string "be found.$"
+	.string "도구를 찾고 있니?\p"
+	.string "도구는\n"
+	.string "앞으로 6개 남았어!$"
 
 BattlePyramid_Text_FiveItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are five items left to\n"
-	.string "be found.$"
+	.string "도구를 찾고 있니?\p"
+	.string "도구는\n"
+	.string "앞으로 5개 남았어!$"
 
 BattlePyramid_Text_FourItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are four items left to\n"
-	.string "be found.$"
+	.string "도구를 찾고 있니?\p"
+	.string "도구는\n"
+	.string "앞으로 4개 남았어!$"
 
 BattlePyramid_Text_ThreeItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are three items left to\n"
-	.string "be found.$"
+	.string "도구를 찾고 있니?\p"
+	.string "도구는\n"
+	.string "앞으로 3개 남았어!$"
 
 BattlePyramid_Text_TwoItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There are two items left to\n"
-	.string "be found.$"
+	.string "도구를 찾고 있니?\p"
+	.string "도구는\n"
+	.string "앞으로 2개 남았어!$"
 
 BattlePyramid_Text_OneItemRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There is one item left to\n"
-	.string "be found.$"
+	.string "도구를 찾고 있니?\p"
+	.string "도구는\n"
+	.string "앞으로 1개 남았어!$"
 
 BattlePyramid_Text_ZeroItemsRemaining1::
-	.string "Are you looking for items?\p"
-	.string "There isn't anything left to\n"
-	.string "be found!$"
+	.string "도구를 찾고 있니?\p"
+	.string "도구는\n"
+	.string "이제 어디에도 없어!$"
 
 BattlePyramid_Text_EightItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are eight items\n"
-	.string "lying around here.$"
+	.string "이긴 기념으로\n"
+	.string "힌트를 알려 줄게!\p"
+	.string "여기에는 도구가\n"
+	.string "앞으로 8개 남았어.$"
 
 BattlePyramid_Text_SevenItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are seven items left\n"
-	.string "lying around here.$"
+	.string "이긴 기념으로\n"
+	.string "힌트를 알려 줄게!\p"
+	.string "여기에는 도구가\n"
+	.string "앞으로 7개 남았어.$"
 
 BattlePyramid_Text_SixItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are six items left\n"
-	.string "lying around here.$"
+	.string "이긴 기념으로\n"
+	.string "힌트를 알려 줄게!\p"
+	.string "여기에는 도구가\n"
+	.string "앞으로 6개 남았어.$"
 
 BattlePyramid_Text_FiveItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are five items left\n"
-	.string "lying around here.$"
+	.string "이긴 기념으로\n"
+	.string "힌트를 알려 줄게!\p"
+	.string "여기에는 도구가\n"
+	.string "앞으로 5개 남았어.$"
 
 BattlePyramid_Text_FourItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are four items left\n"
-	.string "lying around here.$"
+	.string "이긴 기념으로\n"
+	.string "힌트를 알려 줄게!\p"
+	.string "여기에는 도구가\n"
+	.string "앞으로 4개 남았어.$"
 
 BattlePyramid_Text_ThreeItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are three items left\n"
-	.string "lying around here.$"
+	.string "이긴 기념으로\n"
+	.string "힌트를 알려 줄게!\p"
+	.string "여기에는 도구가\n"
+	.string "앞으로 3개 남았어.$"
 
 BattlePyramid_Text_TwoItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There are two items left\n"
-	.string "lying around here.$"
+	.string "이긴 기념으로\n"
+	.string "힌트를 알려 줄게!\p"
+	.string "여기에는 도구가\n"
+	.string "앞으로 2개 남았어.$"
 
 BattlePyramid_Text_OneItemRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There is just one item\n"
-	.string "lying around here.$"
+	.string "이긴 기념으로\n"
+	.string "힌트를 알려 줄게!\p"
+	.string "여기에는 도구가\n"
+	.string "앞으로 1개 남았어.$"
 
 BattlePyramid_Text_ZeroItemsRemaining2::
-	.string "Because you won, I'll tell you\n"
-	.string "a little secret!\p"
-	.string "There isn't anything left\n"
-	.string "lying around here.$"
+	.string "이긴 기념으로\n"
+	.string "힌트를 알려 줄게!\p"
+	.string "여기에는 도구가\n"
+	.string "이제 없어.$"
 
 BattlePyramid_Text_EightItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are eight items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "도구가 부족해?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 8개 정도 있나 봐!$"
 
 BattlePyramid_Text_SevenItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are seven items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "도구가 부족해?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 7개 정도 있나 봐!$"
 
 BattlePyramid_Text_SixItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are six items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "도구가 부족해?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 6개 정도 있나 봐!$"
 
 BattlePyramid_Text_FiveItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are five items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "도구가 부족해?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 5개 정도 있나 봐!$"
 
 BattlePyramid_Text_FourItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are four items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "도구가 부족해?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 4개 정도 있나 봐!$"
 
 BattlePyramid_Text_ThreeItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are three items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "도구가 부족해?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 3개 정도 있나 봐!$"
 
 BattlePyramid_Text_TwoItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are two items left\n"
-	.string "waiting to be found on this floor.$"
+	.string "도구가 부족해?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 2개 정도 있나 봐!$"
 
 BattlePyramid_Text_OneItemRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there's but one item left\n"
-	.string "waiting to be found on this floor.$"
+	.string "도구가 부족해?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 1개 정도 있나 봐!$"
 
 BattlePyramid_Text_ZeroItemsRemaining3::
-	.string "How's your stock of items holding up?\p"
-	.string "I reckon there are no more items\n"
-	.string "waiting to be found on this floor.\l"
-	.string "You take care now!$"
+	.string "도구가 부족해?\p"
+	.string "이 층에는\n"
+	.string "이제 도구가 없으니까\l"
+	.string "조심해!$"
 
 BattlePyramid_Text_EightItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be eight more\n"
-	.string "items on the ground.$"
+	.string "강한 당신에게 힌트를 줄게!\p"
+	.string "도구는\n"
+	.string "앞으로 8개 떨어져 있나 봐!$"
 
 BattlePyramid_Text_SevenItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be seven more\n"
-	.string "items on the ground.$"
+	.string "강한 당신에게 힌트를 줄게!\p"
+	.string "도구는\n"
+	.string "앞으로 7개 떨어져 있나 봐!$"
 
 BattlePyramid_Text_SixItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be six more\n"
-	.string "items on the ground.$"
+	.string "강한 당신에게 힌트를 줄게!\p"
+	.string "도구는\n"
+	.string "앞으로 6개 떨어져 있나 봐!$"
 
 BattlePyramid_Text_FiveItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be five more\n"
-	.string "items on the ground.$"
+	.string "강한 당신에게 힌트를 줄게!\p"
+	.string "도구는\n"
+	.string "앞으로 5개 떨어져 있나 봐!$"
 
 BattlePyramid_Text_FourItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be four more\n"
-	.string "items on the ground.$"
+	.string "강한 당신에게 힌트를 줄게!\p"
+	.string "도구는\n"
+	.string "앞으로 4개 떨어져 있나 봐!$"
 
 BattlePyramid_Text_ThreeItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be three more\n"
-	.string "items on the ground.$"
+	.string "강한 당신에게 힌트를 줄게!\p"
+	.string "도구는\n"
+	.string "앞으로 3개 떨어져 있나 봐!$"
 
 BattlePyramid_Text_TwoItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be two more\n"
-	.string "items on the ground.$"
+	.string "강한 당신에게 힌트를 줄게!\p"
+	.string "도구는\n"
+	.string "앞으로 2개 떨어져 있나 봐!$"
 
 BattlePyramid_Text_OneItemRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appears to be only one more\n"
-	.string "item on the ground.$"
+	.string "강한 당신에게 힌트를 줄게!\p"
+	.string "도구는\n"
+	.string "앞으로 1개 떨어져 있나 봐!$"
 
 BattlePyramid_Text_ZeroItemsRemaining4::
-	.string "You're strong, so you've earned\n"
-	.string "a hint!\p"
-	.string "There appear to be no more\n"
-	.string "items on the ground.$"
+	.string "강한 당신에게 힌트를 줄게!\p"
+	.string "도구는\n"
+	.string "이제 하나도 없나 봐!$"
 
 BattlePyramid_Text_EightItemsRemaining5::
-	.string "On this floor of the PYRAMID,\n"
-	.string "I hear there are eight items…$"
+	.string "피라미드의 이 층에는\n"
+	.string "도구가 8개 있는 듯해...$"
 
 BattlePyramid_Text_SevenItemsRemaining5::
-	.string "On this floor of the PYRAMID,\n"
-	.string "I hear there are seven items…$"
+	.string "피라미드의 이 층에는\n"
+	.string "도구가 7개 있는 듯해...$"
 
 BattlePyramid_Text_SixItemsRemaining5::
-	.string "On this floor of the PYRAMID,\n"
-	.string "I hear there are six items…$"
+	.string "피라미드의 이 층에는\n"
+	.string "도구가 6개 있는 듯해...$"
 
 BattlePyramid_Text_FiveItemsRemaining5::
-	.string "On this floor of the PYRAMID,\n"
-	.string "I hear there are five items…$"
+	.string "피라미드의 이 층에는\n"
+	.string "도구가 5개 있는 듯해...$"
 
 BattlePyramid_Text_FourItemsRemaining5::
-	.string "On this floor of the PYRAMID,\n"
-	.string "I hear there are four items…$"
+	.string "피라미드의 이 층에는\n"
+	.string "도구가 4개 있는 듯해...$"
 
 BattlePyramid_Text_ThreeItemsRemaining5::
-	.string "On this floor of the PYRAMID,\n"
-	.string "I hear there are three items…$"
+	.string "피라미드의 이 층에는\n"
+	.string "도구가 3개 있는 듯해...$"
 
 BattlePyramid_Text_TwoItemsRemaining5::
-	.string "On this floor of the PYRAMID,\n"
-	.string "I hear there are two items…$"
+	.string "피라미드의 이 층에는\n"
+	.string "도구가 2개 있는 듯해...$"
 
 BattlePyramid_Text_OneItemRemaining5::
-	.string "On this floor of the PYRAMID,\n"
-	.string "I hear there is one item…$"
+	.string "피라미드의 이 층에는\n"
+	.string "도구가 1개 있는 듯해...$"
 
 BattlePyramid_Text_ZeroItemsRemaining5::
-	.string "On this floor of the PYRAMID,\n"
-	.string "I hear there are no items…$"
+	.string "피라미드의 이 층에는\n"
+	.string "도구가 없는 듯해...$"
 
 BattlePyramid_Text_EightItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are eight more\n"
-	.string "items on this floor.$"
+	.string "도구는 가지고 있어?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 8개 있나 봐.$"
 
 BattlePyramid_Text_SevenItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are seven more\n"
-	.string "items on this floor.$"
+	.string "도구는 가지고 있어?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 7개 있나 봐.$"
 
 BattlePyramid_Text_SixItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are six more\n"
-	.string "items on this floor.$"
+	.string "도구는 가지고 있어?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 6개 있나 봐.$"
 
 BattlePyramid_Text_FiveItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are five more\n"
-	.string "items on this floor.$"
+	.string "도구는 가지고 있어?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 5개 있나 봐.$"
 
 BattlePyramid_Text_FourItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are four more\n"
-	.string "items on this floor.$"
+	.string "도구는 가지고 있어?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 4개 있나 봐.$"
 
 BattlePyramid_Text_ThreeItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are three more\n"
-	.string "items on this floor.$"
+	.string "도구는 가지고 있어?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 3개 있나 봐.$"
 
 BattlePyramid_Text_TwoItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are two more\n"
-	.string "items on this floor.$"
+	.string "도구는 가지고 있어?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 2개 있나 봐.$"
 
 BattlePyramid_Text_OneItemRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there is one more\n"
-	.string "item on this floor.$"
+	.string "도구는 가지고 있어?\p"
+	.string "이 층에는\n"
+	.string "도구가 앞으로 1개 있나 봐.$"
 
 BattlePyramid_Text_ZeroItemsRemaining6::
-	.string "Have you collected any items?\p"
-	.string "I believe there are no more\n"
-	.string "items on this floor.$"
+	.string "도구는 가지고 있어?\p"
+	.string "이 층에는\n"
+	.string "도구가 이제 없나 봐.$"
 
 BattlePyramid_Text_SevenTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still seven tough\n"
-	.string "TRAINERS other than me!$"
+	.string "엄청 강하구나-!!\p"
+	.string "하지만 강한 트레이너는\n"
+	.string "아직 7명이나 있다고-!$"
 
 BattlePyramid_Text_SixTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still six tough\n"
-	.string "TRAINERS other than me!$"
+	.string "엄청 강하구나-!!\p"
+	.string "하지만 강한 트레이너는\n"
+	.string "아직 6명이나 있다고-!$"
 
 BattlePyramid_Text_FiveTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still five tough\n"
-	.string "TRAINERS other than me!$"
+	.string "엄청 강하구나-!!\p"
+	.string "하지만 강한 트레이너는\n"
+	.string "아직 5명이나 있다고-!$"
 
 BattlePyramid_Text_FourTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still four tough\n"
-	.string "TRAINERS other than me!$"
+	.string "엄청 강하구나-!!\p"
+	.string "하지만 강한 트레이너는\n"
+	.string "아직 4명이나 있다고-!$"
 
 BattlePyramid_Text_ThreeTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still three tough\n"
-	.string "TRAINERS other than me!$"
+	.string "엄청 강하구나-!!\p"
+	.string "하지만 강한 트레이너는\n"
+	.string "아직 3명이나 있다고-!$"
 
 BattlePyramid_Text_TwoTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there are still two tough\n"
-	.string "TRAINERS other than me!$"
+	.string "엄청 강하구나-!!\p"
+	.string "하지만 강한 트레이너는\n"
+	.string "아직 2명이나 있다고-!$"
 
 BattlePyramid_Text_OneTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "But there's still one tough\n"
-	.string "TRAINER other than me!$"
+	.string "엄청 강하구나-!!\p"
+	.string "하지만 강한 트레이너는\n"
+	.string "아직 1명이나 있다고-!$"
 
 BattlePyramid_Text_ZeroTrainersRemaining1::
-	.string "You were really awesome!\p"
-	.string "There's no one left that\n"
-	.string "can beat you!$"
+	.string "엄청 강하구나-!!\p"
+	.string "이제 아무도\n"
+	.string "널 이길 사람은 없어-!!$"
 
 BattlePyramid_Text_SevenTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are seven TRAINERS left!\n"
-	.string "Someone will humble you!$"
+	.string "분하다-!\p"
+	.string "하지만 남은 7명의 트레이너가\n"
+	.string "분명 널 쓰러뜨려 줄 거야.$"
 
 BattlePyramid_Text_SixTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are six TRAINERS left!\n"
-	.string "Someone will humble you!$"
+	.string "분하다-!\p"
+	.string "하지만 남은 6명의 트레이너가\n"
+	.string "분명 널 쓰러뜨려 줄 거야.$"
 
 BattlePyramid_Text_FiveTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are five TRAINERS left!\n"
-	.string "Someone will humble you!$"
+	.string "분하다-!\p"
+	.string "하지만 남은 5명의 트레이너가\n"
+	.string "분명 널 쓰러뜨려 줄 거야.$"
 
 BattlePyramid_Text_FourTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are four TRAINERS left!\n"
-	.string "Someone will humble you!$"
+	.string "분하다-!\p"
+	.string "하지만 남은 4명의 트레이너가\n"
+	.string "분명 널 쓰러뜨려 줄 거야.$"
 
 BattlePyramid_Text_ThreeTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are three TRAINERS left!\n"
-	.string "Someone will humble you!$"
+	.string "분하다-!\p"
+	.string "하지만 남은 3명의 트레이너가\n"
+	.string "분명 널 쓰러뜨려 줄 거야.$"
 
 BattlePyramid_Text_TwoTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are two TRAINERS left!\n"
-	.string "Someone will humble you!$"
+	.string "분하다-!\p"
+	.string "하지만 남은 2명의 트레이너가\n"
+	.string "분명 널 쓰러뜨려 줄 거야.$"
 
 BattlePyramid_Text_OneTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there's one TRAINER left!\n"
-	.string "I'm sure you will be humbled!$"
+	.string "분하다-!\p"
+	.string "하지만 남은 1명의 트레이너가\n"
+	.string "분명 널 쓰러뜨려 줄 거야.$"
 
 BattlePyramid_Text_ZeroTrainersRemaining2::
-	.string "This is so upsetting!\p"
-	.string "But there are no more TRAINERS\n"
-	.string "who can engage you!$"
+	.string "분하다-!\p"
+	.string "하지만 이제 싸울 수 있는\n"
+	.string "트레이너가 없네-$"
 
 BattlePyramid_Text_SevenTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are seven more TRAINERS\n"
-	.string "on this floor. Can you beat them all?$"
+	.string "꽤 잘하는데-!\p"
+	.string "하지만 이 층에 있는 7명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있을까?$"
 
 BattlePyramid_Text_SixTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are six more TRAINERS\n"
-	.string "on this floor. Can you beat them all?$"
+	.string "꽤 잘하는데-!\p"
+	.string "하지만 이 층에 있는 6명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있을까?$"
 
 BattlePyramid_Text_FiveTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are five more TRAINERS\n"
-	.string "on this floor. Can you beat them all?$"
+	.string "꽤 잘하는데-!\p"
+	.string "하지만 이 층에 있는 5명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있을까?$"
 
 BattlePyramid_Text_FourTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are four more TRAINERS\n"
-	.string "on this floor. Can you beat them all?$"
+	.string "꽤 잘하는데-!\p"
+	.string "하지만 이 층에 있는 4명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있을까?$"
 
 BattlePyramid_Text_ThreeTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are three more TRAINERS\n"
-	.string "on this floor. Can you beat them all?$"
+	.string "꽤 잘하는데-!\p"
+	.string "하지만 이 층에 있는 3명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있을까?$"
 
 BattlePyramid_Text_TwoTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there are two more TRAINERS\n"
-	.string "on this floor. Can you beat them both?$"
+	.string "꽤 잘하는데-!\p"
+	.string "하지만 이 층에 있는 2명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있을까?$"
 
 BattlePyramid_Text_OneTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "But there's still one more TRAINER\n"
-	.string "on this floor. Can you prevail?$"
+	.string "꽤 잘하는데-!\p"
+	.string "하지만 이 층에 있는 1명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있을까?$"
 
 BattlePyramid_Text_ZeroTrainersRemaining3::
-	.string "That's pretty impressive!\p"
-	.string "You've gone through all the TRAINERS\n"
-	.string "on this floor.$"
+	.string "꽤 잘하는데-!\p"
+	.string "이 층에 싸울 수 있는 트레이너는\n"
+	.string "이제 아무도 없어.$"
 
 BattlePyramid_Text_SevenTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the seven TRAINERS left on this floor.$"
+	.string "당신이라면 아직 싸우지 않은\n"
+	.string "7명의 트레이너를 쓰러뜨릴지도...$"
 
 BattlePyramid_Text_SixTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the six TRAINERS left on this floor.$"
+	.string "당신이라면 아직 싸우지 않은\n"
+	.string "6명의 트레이너를 쓰러뜨릴지도...$"
 
 BattlePyramid_Text_FiveTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the five TRAINERS left on this floor.$"
+	.string "당신이라면 아직 싸우지 않은\n"
+	.string "5명의 트레이너를 쓰러뜨릴지도...$"
 
 BattlePyramid_Text_FourTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the four TRAINERS left on this floor.$"
+	.string "당신이라면 아직 싸우지 않은\n"
+	.string "4명의 트레이너를 쓰러뜨릴지도...$"
 
 BattlePyramid_Text_ThreeTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the three TRAINERS left on this floor.$"
+	.string "당신이라면 아직 싸우지 않은\n"
+	.string "3명의 트레이너를 쓰러뜨릴지도...$"
 
 BattlePyramid_Text_TwoTrainersRemaining4::
-	.string "Maybe you could sweep through\n"
-	.string "the two TRAINERS left on this floor.$"
+	.string "당신이라면 아직 싸우지 않은\n"
+	.string "2명의 트레이너를 쓰러뜨릴지도...$"
 
 BattlePyramid_Text_OneTrainersRemaining4::
-	.string "Maybe you could complete your sweep\n"
-	.string "with the one TRAINER left on this floor.$"
+	.string "당신이라면 아직 싸우지 않은\n"
+	.string "1명의 트레이너를 쓰러뜨릴지도...$"
 
 BattlePyramid_Text_ZeroTrainersRemaining4::
-	.string "There isn't a single person left who\n"
-	.string "can defeat you now…$"
+	.string "당신이 쓰러뜨릴 트레이너는\n"
+	.string "이제 아무도 없어...$"
 
 BattlePyramid_Text_SevenTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the seven expert TRAINERS who remain.$"
+	.string "너라면\n"
+	.string "앞으로 7명 남은 대단한 트레이너를\l"
+	.string "쓰러뜨릴지도 몰라.$"
 
 BattlePyramid_Text_SixTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the six expert TRAINERS who remain.$"
+	.string "너라면\n"
+	.string "앞으로 6명 남은 대단한 트레이너를\l"
+	.string "쓰러뜨릴지도 몰라.$"
 
 BattlePyramid_Text_FiveTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the five expert TRAINERS who remain.$"
+	.string "너라면\n"
+	.string "앞으로 5명 남은 대단한 트레이너를\l"
+	.string "쓰러뜨릴지도 몰라.$"
 
 BattlePyramid_Text_FourTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the four expert TRAINERS who remain.$"
+	.string "너라면\n"
+	.string "앞으로 4명 남은 대단한 트레이너를\l"
+	.string "쓰러뜨릴지도 몰라.$"
 
 BattlePyramid_Text_ThreeTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the three expert TRAINERS who remain.$"
+	.string "너라면\n"
+	.string "앞으로 3명 남은 대단한 트레이너를\l"
+	.string "쓰러뜨릴지도 몰라.$"
 
 BattlePyramid_Text_TwoTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the two expert TRAINERS who remain.$"
+	.string "너라면\n"
+	.string "앞으로 2명 남은 대단한 트레이너를\l"
+	.string "쓰러뜨릴지도 몰라.$"
 
 BattlePyramid_Text_OneTrainersRemaining5::
-	.string "You may have what it takes to beat\n"
-	.string "the one expert TRAINER who remains.$"
+	.string "너라면\n"
+	.string "앞으로 1명 남은 대단한 트레이너를\l"
+	.string "쓰러뜨릴지도 몰라.$"
 
 BattlePyramid_Text_ZeroTrainersRemaining5::
-	.string "Your skills are beyond reproach.\p"
-	.string "There are no more TRAINERS here\n"
-	.string "who have any chance of beating you.$"
+	.string "너는 정말로 강하구나.\p"
+	.string "이제 여기에는 어디에도\n"
+	.string "너를 쓰러뜨릴 트레이너가 없어.$"
 
 BattlePyramid_Text_SevenTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the seven remaining TRAINERS?$"
+	.string "남은 7명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있겠어?$"
 
 BattlePyramid_Text_SixTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the six remaining TRAINERS?$"
+	.string "남은 6명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있겠어?$"
 
 BattlePyramid_Text_FiveTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the five remaining TRAINERS?$"
+	.string "남은 5명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있겠어?$"
 
 BattlePyramid_Text_FourTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the four remaining TRAINERS?$"
+	.string "남은 4명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있겠어?$"
 
 BattlePyramid_Text_ThreeTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the three remaining TRAINERS?$"
+	.string "남은 3명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있겠어?$"
 
 BattlePyramid_Text_TwoTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the two remaining TRAINERS?$"
+	.string "남은 2명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있겠어?$"
 
 BattlePyramid_Text_OneTrainersRemaining6::
-	.string "Can you keep winning against\n"
-	.string "the last remaining TRAINER?$"
+	.string "남은 1명의\n"
+	.string "트레이너를 쓰러뜨릴 수 있겠어?$"
 
 BattlePyramid_Text_ZeroTrainersRemaining6::
-	.string "There aren't any TRAINERS left that\n"
-	.string "can take you on now…$"
+	.string "여기에는 당신과 싸울 수 있는\n"
+	.string "트레이너가 이제 없어...$"

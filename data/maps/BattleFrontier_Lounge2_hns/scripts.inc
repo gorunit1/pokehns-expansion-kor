@@ -113,18 +113,16 @@ BattleFrontier_Lounge2_EventScript_TriathleteF_hns::
 	end
 
 BattleFrontier_Lounge2_Text_FrontierManiacIntro_hns::
-	.string "Howdy! When it comes to news about\n"
-	.string "the BATTLE FRONTIER, I'm no. 1.\p"
-	.string "You can think of me as\n"
-	.string "the FRONTIER MANIAC.\p"
-	.string "Just checking, but you are a TRAINER,\n"
-	.string "isn't that right?\p"
-	.string "I'll happily share the hottest news\n"
-	.string "I gathered about the BATTLE FRONTIER.$"
+	.string "나는 배틀프런티어 최고의\n"
+	.string "정보통!\p"
+	.string "프런티어마니아라고 불러줘!\p"
+	.string "너 트레이너지?\p"
+	.string "내가 모은 배틀프런티어의\n"
+	.string "핫한 정보를 알려줄게!$"
 
 BattleFrontier_Lounge2_Text_SwingByForTheLatestWord_hns::
-	.string "Howdy! Did you swing by to grill me\n"
-	.string "about the latest word? Oh, all right!$"
+	.string "이봐이봐 또 내 정보를\n"
+	.string "들으러 왔구나! 어쩔 수 없구만-!$"
 
 @ Unused
 BattleFrontier_Lounge2_Text_MyInformationsBeenUsefulRight_hns::
@@ -133,14 +131,14 @@ BattleFrontier_Lounge2_Text_MyInformationsBeenUsefulRight_hns::
 	.string "seriously useful to you, right?$"
 
 BattleFrontier_Lounge2_Text_FacilityIsHottest_hns::
-	.string "Let's see now…\p"
-	.string "It sounds like the {STR_VAR_1}\n"
-	.string "is the hottest place going.$"
+	.string "그렇군...\p"
+	.string "지금은 {STR_VAR_1}{K_IGA}\n"
+	.string "인기인 거 같아!$"
 
 BattleFrontier_Lounge2_Text_BattleTowerIsHottest_hns::
-	.string "Let's see now…\p"
-	.string "It sounds like BATTLE TOWER\n"
-	.string "{STR_VAR_1} is the hottest.$"
+	.string "그렇군...\p"
+	.string "지금은 배틀타워 {STR_VAR_1}{K_IGA}\n"
+	.string "인기인 거 같아!$"
 
 BattleFrontier_Lounge2_Text_SalonMaidenIsThere_hns::
 	.string "Bet you didn't know this!\p"
@@ -352,18 +350,18 @@ BattleFrontier_Lounge2_Text_LinkMultiBattleAdvice_hns::
 	.string "you can expect to see tough foes!$"
 
 BattleFrontier_Lounge2_Text_NewsGatheringPower_hns::
-	.string "What amazing news-gathering power!\n"
-	.string "My mentor's like none other!$"
+	.string "굉장한 정보력-!!\n"
+	.string "역시 선배는 다르군요-$"
 
 BattleFrontier_Lounge2_Text_AmazingPowersOfObservation_hns::
-	.string "What amazing powers of observation!\n"
-	.string "My mentor's like none other!$"
+	.string "굉장한 관찰력-!!\n"
+	.string "역시 선배는 다르군요-$"
 
 BattleFrontier_Lounge2_Text_AmazingPowerOfPersuasion_hns::
-	.string "What amazing power of persuasion!\n"
-	.string "My mentor's like none other!$"
+	.string "굉장한 설득력-!!\n"
+	.string "역시 선배는 다르군요-$"
 
 BattleFrontier_Lounge2_Text_ThisPlaceIsScaringMe_hns::
-	.string "…What is this place?\n"
-	.string "It's scaring me…$"
+	.string "여기 뭐야...\n"
+	.string "좀 무서워...$"
 

@@ -288,58 +288,61 @@ GoldenrodCity_EventScript_Beauty::
 	end
 
 GoldenrodCity_Text_Beauty:
-	.string "This is the GOLDENROD GYM!\p"
-	.string "Our leader WHITNEY is not here\n"
-	.string "right now. She might be at the\l"
-	.string "RADIO TOWER.$"
+	.string "여기는 금빛체육관이야!\p"
+	.string "관장 꼭두는 지금 없어.\n"
+	.string "라디오타워에 있을지도 몰라.$"
 
 GoldenrodCity_Text_Woman:
-	.string "I used to train in WHITNEY's GYM,\n"
-	.string "but all her crying gave me a\l"
-	.string "headache.$"
+	.string "나도 꼭두의 체육관에서\n"
+	.string "단련했었는데 울음소리 때문에\l"
+	.string "머리가 아팠어.$"
 
 GoldenrodCity_Text_HikerDay:
-	.string "When I went into the GAME CORNER\n"
-	.string "it was night time... How long was I\l"
-	.string "in there?!$"
+	.string "게임코너에 들어갔을 땐\n"
+	.string "밤이었는데...\p"
+	.string "대체 얼마나 있었던 거지?!$"
 
 GoldenrodCity_Text_HikerNight:
-	.string "When I went into the GAME CORNER\n"
-	.string "it was day time... How long was I\l"
-	.string "in there?!$"
+	.string "게임코너에 들어갔을 땐\n"
+	.string "낮이었는데...\p"
+	.string "대체 얼마나 있었던 거지?!$"
 
 GoldenrodCity_Text_Snubbull:
-	.string "SNUBBULL: SNUUUBUUUULL!$"
+	.string "블루: 블루우우!$"
 
 GoldenrodCity_Text_MrMime:
 	.string "............................$"
 
 GoldenrodCity_Text_ElmName:
-	.string "PROF.ELM$"
+	.string "공박사$"
 
 GoldenrodCity_Text_ElmCall:
-	.string "PROF.ELM: Hello, {PLAYER}?\n"
-	.string "Has that EGG hatched yet?\p"
-	.string "Once it hatches, don't forget to\n"
-	.string "bring it by the lab! I need to\l"
-	.string "see it!$"
+	.string "공박사: 여보세요 {PLAYER}{K_AYA}?\n"
+	.string "그 알은 부화했느냐?\p"
+	.string "부화하면 잊지 말고\n"
+	.string "연구소에 데리고 오너라!\l"
+	.string "꼭 보고 싶구나!$"
 
 GoldenrodCity_Text_PokefanM:
-	.string "They built the new RADIO TOWER\n"
-	.string "to replace the old creaky one.$"
+	.string "여기는 탑이 오래돼서\n"
+	.string "무너져 버릴 뻔한 것을\l"
+	.string "최신 라디오방송국으로 만들었단다.$"
 
 GoldenrodCity_Text_Youngster1:
-	.string "I know there's a new BIKE SHOP,\n"
-	.string "but I can't find it anywhere.$"
+	.string "사이클숍이\n"
+	.string "새로 생겼다고 하던데\l"
+	.string "어디에 있지?\p"
+	.string "아무리 해도 찾을 수가 없어...$"
 
 GoldenrodCity_Text_CooltrainerF1:
-	.string "Is that man in black dressed up\n"
-	.string "like a TEAM ROCKET member?\p"
-	.string "How silly!$"
+	.string "저 검은 복장을 한 사람은\n"
+	.string "로켓단 흉내를 내는 걸까?\l"
+	.string "이상한 사람!$"
 
 GoldenrodCity_Text_CooltrainerF1_Cleared:
-	.string "Was that man in black really part\n"
-	.string "of TEAM ROCKET? I can't believe it!$"
+	.string "그 검은 복장을 한 사람\n"
+	.string "진짜 로켓단이었던 거니?\l"
+	.string "지금도 믿기질 않아.$"
 
 GoldenrodCity_Text_CooltrainerF2:
 	.string "The RADIO TOWER in GOLDENROD CITY\n"
@@ -353,90 +356,93 @@ GoldenrodCity_Text_CooltrainerF2_GotCard:
 	.string "as a radio!$"
 
 GoldenrodCity_Text_Youngster2:
-	.string "E-he-he-he…\p"
-	.string "I got in trouble for playing in\n"
-	.string "the DEPT.STORE basement.$"
+	.string "헤헤헤...\n"
+	.string "백화점 지하창고에서\l"
+	.string "숨바꼭질하다가 혼났어$"
 
 GoldenrodCity_Text_Lass:
-	.string "That man inside rates your\n"
-	.string "POKéMON nicknames.\p"
-	.string "He can even rename them.$"
+	.string "저 안에 있는 분은\n"
+	.string "포켓몬의 닉네임을 감정해 줘.\p"
+	.string "좋은 이름을\n"
+	.string "지어주는 것도 할 수 있다고.$"
 
 GoldenrodCity_Text_Gramps:
-	.string "Whew! This town is so big,\n"
-	.string "I can't find anything at all.$"
+	.string "그렇지만 정말이지 큰 마을이구나!\n"
+	.string "너무 넓어서 어디에 뭐가 있는지\l"
+	.string "전혀 모르겠어.$"
 
 GoldenrodCity_Text_RocketScout1:
-	.string "So this is the RADIO TOWER…$"
+	.string "여기가 라디오타워군...$"
 
 GoldenrodCity_Text_RocketScout2:
-	.string "What do you want, pest?\n"
-	.string "Scram already!$"
+	.string "뭐야 너 저리 가!$"
 
 GoldenrodCity_Text_Rocket1:
-	.string "Stay out of the way!\n"
-	.string "Beat it, kid!$"
+	.string "방해하지 마!\n"
+	.string "저리 꺼져 꼬마!$"
 
 GoldenrodCity_Text_Rocket2:
-	.string "Take over the RADIO TOWER…\p"
-	.string "What? It's none of your business!$"
+	.string "라디오타워를 빼앗아서...\p"
+	.string "뭐야!\n"
+	.string "어린애하고는 상관없어!$"
 
 GoldenrodCity_Text_Rocket3:
-	.string "POKéMON? They're just tools\n"
-	.string "we use to make money!$"
+	.string "포켓몬?\n"
+	.string "돈 벌기 위한 도구지!$"
 
 GoldenrodCity_Text_Rocket4:
-	.string "Our dream will soon come true…\p"
-	.string "It was a long, hard struggle…$"
+	.string "이제 곧 우리의 야망이...\n"
+	.string "여기까지 오는데 참 길었어...$"
 
 GoldenrodCity_Text_Rocket5:
-	.string "Hey, brat! You don't belong here!\n"
-	.string "Get lost already!$"
+	.string "야아!\n"
+	.string "어린애가 무슨 일이야!?\l"
+	.string "저리 가!$"
 
 GoldenrodCity_Text_Rocket6:
-	.string "Come and taste the terror of\n"
-	.string "TEAM ROCKET!$"
+	.string "와서 로켓단의\n"
+	.string "공포를 맛봐라!$"
 
 GoldenrodCity_Text_StationSign:
-	.string "GOLDENROD CITY STATION$"
+	.string "금빛시티역$"
 
 GoldenrodCity_Text_RadioTowerSign:
-	.string "GOLDENROD CITY RADIO TOWER$"
+	.string "금빛시티 라디오타워$"
 
 GoldenrodCity_Text_DeptStoreSign:
-	.string "Full Selection of POKéMON Goods!\p"
-	.string "GOLDENROD CITY DEPT.STORE$"
+	.string "포켓몬 상품이 가득\p"
+	.string "금빛시티 백화점$"
 
 GoldenrodCity_Text_GymSign:
-	.string "GOLDENROD CITY POKéMON GYM\n"
-	.string "LEADER: WHITNEY\p"
-	.string "The Incredibly Pretty Girl!$"
+	.string "금빛시티 포켓몬체육관\n"
+	.string "관장 꼭두\l"
+	.string "다이너마이트 프리티 걸!$"
 
 GoldenrodCity_Text_CitySign:
 	.string "GOLDENROD CITY\p"
 	.string "The Festive City of Opulent Charm$"
 
 GoldenrodCity_Text_BikeShopSign:
-	.string "The World is a Cycle Path!\n"
-	.string "BIKE SHOP$"
+	.string "어디든 씽씽 달리자\n"
+	.string "사이클숍$"
 
 GoldenrodCity_Text_GameCornerSign:
-	.string "Your Playground!\p"
-	.string "GOLDENROD CITY GAME CORNER$"
+	.string "모두의 놀이터\p"
+	.string "금빛시티 게임코너$"
 
 GoldenrodCity_Text_NameRaterSign:
-	.string "NAME RATER\p"
-	.string "Get Your POKéMON Nicknames Rated$"
+	.string "여기는 이름 감정사의 집\n"
+	.string "포켓몬의 이름으로 점을 봅니다$"
 
 GoldenrodCity_Text_UndergroundNorthSign:
 	.string "UNDERGROUND ENTRANCE$"
 
 GoldenrodCity_Text_UndergroundSouthSign:
-	.string "UNDERGROUND ENTRANCE$"
+	.string "지하통로 입구$"
 
 
 GoldenrodCity_Text_FlowerShopSign:
-	.string "Blooming Beautiful FLOWER SHOP$"
+	.string "아름다운 꽃이 피는 플라워숍$"
 
 GoldenrodCity_Text_MoveTutorAsk:
 	.string "I can teach your POKéMON some\n"

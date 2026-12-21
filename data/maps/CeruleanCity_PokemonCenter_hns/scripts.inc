@@ -15,13 +15,15 @@ CeruleanCity_PokemonCenter_EventScript_Guy::
 	end
 
 CeruleanCity_PokemonCenter1F_Text_SuperNerd:
-	.string "For battles, I'd much rather use\n"
-	.string "POKéMON I've been raising, even if\p"
-	.string "they're weaker than some newly\n"
-	.string "caught POKéMON.$"
+	.string "역시 대전할 때는\n"
+	.string "비록 약하다고 해도\l"
+	.string "갓 잡은 포켓몬보다\l"
+	.string "계속 키워온 포켓몬을\l"
+	.string "쓰고 싶지!$"
 
 CeruleanCity_PokemonCenter1F_Text_GymGuide:
-	.string "The MAGNET TRAIN travels at over\n"
-	.string "340 mph. It goes between KANTO and\l"
-	.string "JOHTO in almost no time at all.\p"
-	.string "It really makes JOHTO accessible.$"
+	.string "리니어 기차는 시속 550km!\n"
+	.string "관동과 성도를\l"
+	.string "순식간에 왕복해!\p"
+	.string "이것으로 성도에도\n"
+	.string "가기 쉬워졌어!$"

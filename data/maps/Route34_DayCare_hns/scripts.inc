@@ -30,20 +30,20 @@ Route34_DayCare_Bookshelf4::
 	end
 
 Route34_DayCare_Text_Bookshelf1:
-	.string "A BABY POKéMON encyclopedia!\p"
-	.string "VOLUME 1: ALL ABOUT ABILITIES$"
+	.string "아기 포켓몬 백과사전!\p"
+	.string "제1권 특성에 대하여$"
 
 Route34_DayCare_Text_Bookshelf2:
-	.string "A BABY POKéMON encyclopedia!\p"
-	.string "VOLUME 2: TYPICAL TYPES$"
+	.string "아기 포켓몬 백과사전!\p"
+	.string "제2권 대표적인 타입$"
 
 Route34_DayCare_Text_Bookshelf3:
-	.string "A BABY POKéMON encyclopedia!\p"
-	.string "VOLUME 3: BABIES' CRIES$"
+	.string "아기 포켓몬 백과사전!\p"
+	.string "제3권 아기 포켓몬의 울음소리$"
 
 Route34_DayCare_Text_Bookshelf4:
-	.string "A BABY POKéMON encyclopedia!\p"
-	.string "VOLUME 4: ADORABLE ACTIONS$"
+	.string "아기 포켓몬 백과사전!\p"
+	.string "제4권 귀여운 행동$"
 
 Route34_DayCare_EventScript_Clerk::
 	lock
@@ -152,40 +152,41 @@ Route34_DayCare_EventScript_ClerkAfter::
 	end
 
 Route34_DayCare_Text_ClerkBefore:
-	.string "I'm the DAY-CARE couple's son.\p"
-	.string "An ODD EGG was found with a TRAINER's\n"
-	.string "POKéMON, but they didn't want it...\p"
-	.string "I'd offer it to you...\n"
-	.string "But how can I know you'll take good\l"
-	.string "care of it?$"
+	.string "저는 키우미집 부부의 아들이에요.\p"
+	.string "어떤 트레이너의 포켓몬에게서\n"
+	.string "이상한 알이 발견됐는데\l"
+	.string "그분은 원하지 않더군요...\p"
+	.string "당신에게 드리고는 싶지만...\n"
+	.string "잘 돌봐주실 분인지\l"
+	.string "어떻게 알 수 있을까요?$"
 
 Route34_DayCare_Text_ClerkNoRoom:
-	.string "It looks like you can't carry another\n"
-	.string "POKéMON anyway.$"
+	.string "그런데 지금은 포켓몬을\n"
+	.string "더 지닐 수 없으신 것 같네요.$"
 
 Route34_DayCare_Text_ClerkQuestion:
-	.string "Answer this question for me.\n"
-	.string "How do you feel about this ODD EGG?$"
+	.string "이 질문에 대답해 주세요.\n"
+	.string "이상한 알에 대해 어떻게 생각하세요?$"
 
 Route34_DayCare_Text_Rejection:
-	.string "Hmm, I think this EGG isn't for you.\p"
-	.string "It would be irresponsible of me to\n"
-	.string "give out a precious EGG like this\l"
-	.string "to someone who isn't as well-read\l"
-	.string "on the subject of baby POKéMON!$"
+	.string "음 이 알은 드릴 수 없겠네요.\p"
+	.string "아기 포켓몬에 대해 잘 모르는 분께\n"
+	.string "이렇게 소중한 알을 드린다면\l"
+	.string "제가 무책임한 거겠지요!$"
 
 Route34_DayCare_Text_ReceivedOddEgg:
-	.string "{PLAYER} Received the ODD EGG.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "이상한알을 받았다!$"
 
 Route34_DayCare_Text_TakeCare:
-	.string "I knew you were the right trainer\n"
-	.string "for the job. Take good care of it!$"
+	.string "당신이라면 맡길 수 있을 줄 알았어요.\n"
+	.string "소중하게 잘 키워주세요!$"
 
 Route34_DayCare_Text_ClerkAfter:
-	.string "We see a lot of those eggs around\n"
-	.string "here.\p"
-	.string "Something was different about that\n"
-	.string "one, though.$"
+	.string "여기서는 그런 알을\n"
+	.string "많이 보게 돼요.\p"
+	.string "그래도 그 알은\n"
+	.string "어딘가 달랐어요.$"
 
 Route34_DayCare_EventScript_Ditto::
 	lock
@@ -198,7 +199,7 @@ Route34_DayCare_EventScript_Ditto::
 	end
 
 Route34_DayCare_Text_Ditto:
-	.string "DITTO: Tto!$"
+	.string "메타몽: 몽!$"
 
 Route34_EventScript_DaycareMan::
 	lock
@@ -331,9 +332,9 @@ Route34_DayCare_EventScript_ClosedForChallenge::
 	end
 
 Route34_DayCare_Text_ClosedForChallenge:
-	.string "Sorry, we can't look after your\n"
-	.string "POKéMON during a party limit\l"
-	.string "challenge!$"
+	.string "죄송하지만 지닌 포켓몬 수를\n"
+	.string "제한하는 도전 중에는\l"
+	.string "포켓몬을 맡아드릴 수 없습니다!$"
 
 Route34_DayCare_EventScript_OnlyOneMon::
 	msgbox Route34_DayCare_Text_YouHaveJustOneMon, MSGBOX_DEFAULT
@@ -468,46 +469,50 @@ Route34_DayCare_EventScript_TwoMonsInDaycare::
 	end
 
 Route34_Text_SeeWifeIfYoudLikeMeToRaiseMon:
-	.string "I'm the DAY-CARE MAN.\p"
-	.string "I help take care of the precious\n"
-	.string "POKéMON of TRAINERS.\p"
-	.string "If you'd like me to raise your POKéMON,\n"
-	.string "have a word with my wife.$"
+	.string "나는 키우미집 할아버지라네\p"
+	.string "여기서 모두의 소중한\n"
+	.string "포켓몬을 돌보고 있구먼.\p"
+	.string "뭔가 키우고 싶다면\n"
+	.string "할머니에게 부탁하구려$"
 
 Route34_Text_DoYouWantEgg:
-	.string "Ah, it's you!\p"
-	.string "We were raising your POKéMON,\n"
-	.string "and my goodness, were we surprised!\p"
-	.string "Your POKéMON had an EGG!\p"
-	.string "We don't know how it got there,\n"
-	.string "but your POKéMON had it.\p"
-	.string "You do want it, yes?$"
+	.string "오오! 자네구먼.\p"
+	.string "맡고 있던 포켓몬을\n"
+	.string "키우고 있더니... 글쎄!\p"
+	.string "포켓몬이 알을\n"
+	.string "가지고 있었구먼!\p"
+	.string "어디서 가져왔는지 모르겠지만\n"
+	.string "자네의 포켓몬이 가지고 있던\l"
+	.string "알이구먼.\p"
+	.string "역시 갖고 싶겠지?$"
 
 Route34_Text_YourMonIsDoingFine:
-	.string "Ah, it's you! Good to see you.\n"
-	.string "Your {STR_VAR_1}'s doing fine.$"
+	.string "오오 자네구먼! 잘 왔네.\n"
+	.string "{STR_VAR_1}{K_IGA} 잘 있구먼.$"
 
 Route34_Text_IllKeepIt:
-	.string "Well then, I'll keep it.\n"
-	.string "Thanks!$"
+	.string "그럼 내가 가지지.\n"
+	.string "고맙구먼.$"
 
 Route34_Text_YouHaveNoRoomForIt:
-	.string "You have no room for it…\n"
-	.string "Come back when you've made room.$"
+	.string "포켓몬을 더 이상 지닐 수 없구먼...\n"
+	.string "지니고 있는 포켓몬을 정리하고\l"
+	.string "다시 와 주구려.$"
 
 Route34_Text_ReceivedEgg:
-	.string "{PLAYER} received the EGG from\n"
-	.string "the DAY-CARE MAN.$"
+	.string "{PLAYER}{K_EUNNEUN} 포켓몬키우미집\n"
+	.string "할아버지에게서 알을 받았다!$"
 
 Route34_Text_TakeGoodCareOfIt:
-	.string "Take good care of it.$"
+	.string "소중하게 키우게!$"
 
 Route34_Text_FriendlyWithOtherTrainersMon:
-	.string "By the way, about your {STR_VAR_1},\n"
-	.string "it seemed to be friendly with\l"
-	.string "{STR_VAR_2}'s {STR_VAR_3}.\p"
-	.string "I may even have seen it receiving\n"
-	.string "a piece of MAIL.$"
+	.string "그러고 보니 자네의\n"
+	.string "{STR_VAR_1}{K_EUNNEUN} 말이네.\p"
+	.string "{STR_VAR_2}의 포켓몬인\n"
+	.string "{STR_VAR_3}{K_WAGWA} 친해 보이네.\p"
+	.string "메일을 받는 모습도\n"
+	.string "본 것 같더구먼.$"
 
 @ Unused
 Route34_Text_SeeWifeIfYouWantToPickUpMon:
@@ -515,94 +520,96 @@ Route34_Text_SeeWifeIfYouWantToPickUpMon:
 	.string "have a word with my wife.$"
 
 Route34_Text_YourMonsAreDoingFine:
-	.string "Ah, it's you! Your {STR_VAR_1} and\n"
-	.string "{STR_VAR_2} are doing fine.$"
+	.string "오오 자네구먼! 잘 왔네.\p"
+	.string "{STR_VAR_1}{K_WAGWA}\n"
+	.string "{STR_VAR_2}{K_EUNNEUN} 잘 있구먼!$"
 
 Route34_Text_IWillKeepDoYouWantIt:
-	.string "I really will keep it.\n"
-	.string "You do want this, yes?$"
+	.string "내가 가져 버리겠네\n"
+	.string "사실은 갖고 싶지?$"
 
 Route34_DayCare_Text_WouldYouLikeUsToRaiseAMon:
-	.string "I'm the DAY-CARE LADY.\p"
-	.string "We can raise POKéMON for you.\p"
-	.string "Would you like us to raise one?$"
+	.string "나는 키우미집 할머니라네\n"
+	.string "자네를 대신해서 포켓몬을 키워주지.\p"
+	.string "뭔가 키우고 싶은가?$"
 
 Route34_DayCare_Text_WhichMonShouldWeRaise:
-	.string "Which POKéMON should we raise for\n"
-	.string "you?$"
+	.string "어느 아이를 키워 볼 텐가?$"
 
 Route34_DayCare_Text_WellRaiseYourMon:
-	.string "Fine, we'll raise your {STR_VAR_1}\n"
-	.string "for a while.\p"
-	.string "Come back for it later.$"
+	.string "그럼 {STR_VAR_1}{K_EULREUL}\n"
+	.string "당분간 맡아주지.\p"
+	.string "적당히 시간이\n"
+	.string "지나면 다시 오너라.$"
 
 Route34_DayCare_Text_WeCanRaiseOneMore:
-	.string "We can raise two of your POKéMON.\n"
-	.string "Would you like us to raise one more?$"
+	.string "2마리까지 맡을 수 있는데\n"
+	.string "다른 1마리도 키워 볼 텐가?$"
 
 Route34_DayCare_Text_HusbandWasLookingForYou:
-	.string "My husband was looking for you.$"
+	.string "오오! 할아버지가\n"
+	.string "자네를 찾고 있었구먼.$"
 
 Route34_DayCare_Text_FineThenComeAgain:
-	.string "Oh, fine, then.\n"
-	.string "Come again.$"
+	.string "그래\n"
+	.string "그럼 다시 오너라.$"
 
 Route34_DayCare_Text_NotEnoughMoney:
-	.string "You don't have enough money…$"
+	.string "돈이 부족한가 보구먼...$"
 
 Route34_DayCare_Text_TakeOtherOneBackToo:
-	.string "Will you take back the other one,\n"
-	.string "too?$"
+	.string "다른 1마리도 데리고 갈 텐가?$"
 
 Route34_DayCare_Text_ComeAgain:
-	.string "Fine.\n"
-	.string "Come again.$"
+	.string "그래\n"
+	.string "그럼 다시 오너라.$"
 
 Route34_DayCare_Text_GoodToSeeYou:
-	.string "Ah, it's you! Good to see you.\n"
-	.string "Your POKéMON can only be doing good!$"
+	.string "오오 자네인가! 잘 왔구먼.\n"
+	.string "자네 포켓몬은 잘 있네.$"
 
 Route34_DayCare_Text_YourMonHasGrownXLevels:
-	.string "By level, your {STR_VAR_1} has\n"
-	.string "grown by {STR_VAR_2}.$"
+	.string "{STR_VAR_1}{K_IGA} 레벨로 말하면\n"
+	.string "{STR_VAR_2}정도 자랐구먼.$"
 
 Route34_DayCare_Text_YourTeamIsFull:
-	.string "Your POKéMON team is full.\n"
-	.string "Make room, then come see me.$"
+	.string "지닌 포켓몬이 가득하구먼!\n"
+	.string "포켓몬을 정리하고 오너라.$"
 
 @ Unused
 Route34_DayCare_Text_TakeBackWhichMon:
 	.string "Which POKéMON will you take back?$"
 
 Route34_DayCare_Text_ItWillCostX:
-	.string "If you want your {STR_VAR_1} back,\n"
-	.string "it will cost ¥{STR_VAR_2}.$"
+	.string "{STR_VAR_1}{K_EULREUL} 데리고 갈 거면\n"
+	.string "요금은 {STR_VAR_2}원이구먼.$"
 
 Route34_DayCare_Text_HeresYourMon:
-	.string "Perfect!\n"
-	.string "Here's your POKéMON.$"
+	.string "여기 있네!\n"
+	.string "자 포켓몬을 데리고 가게!$"
 
 Route34_DayCare_Text_TookBackMon:
-	.string "{PLAYER} took back {STR_VAR_1} from\n"
-	.string "the DAY-CARE LADY.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "키우미집 할머니한테서\l"
+	.string "{STR_VAR_1}{K_EULREUL} 데리고 왔다!$"
 
 Route34_DayCare_Text_YouHaveJustOneMon:
-	.string "Oh? But you have just one\n"
-	.string "POKéMON.\p"
-	.string "Come back another time.$"
+	.string "얼라리? 포켓몬이\n"
+	.string "1마리밖에 없나 보구먼.\p"
+	.string "다시 오너라.$"
 
 Route34_DayCare_Text_TakeYourMonBack:
-	.string "Will you take your POKéMON back?$"
+	.string "포켓몬을 데리고 갈 텐가?$"
 
 Route34_DayCare_Text_WhatWillYouBattleWith:
-	.string "If you leave me that POKéMON,\n"
-	.string "what will you battle with?\p"
-	.string "Come back another time.$"
+	.string "그 포켓몬을 맡기면\n"
+	.string "싸울 수 없게 되네\p"
+	.string "다시 오너라.$"
 
 Route34_DayCare_Text_YoullBeLeftWithJustOne:
-	.string "Huh?\n"
-	.string "Now, now.\p"
-	.string "If you leave that POKéMON with\n"
-	.string "me, you'll be left with just one.\p"
-	.string "You will be better off if you catch\n"
-	.string "some more, I dare say.$"
+	.string "어라? 자네\n"
+	.string "그 포켓몬을 맡기면\l"
+	.string "자네가 가진 포켓몬이\l"
+	.string "1마리밖에 남지 않는구먼.\p"
+	.string "좀 더 많이 잡은 뒤\n"
+	.string "오는 게 어떤가?$"

@@ -39,9 +39,10 @@ Alola_Pokemart_BaldMan::
 
 
 Alola_Pokemart_Cook_Text_0:
-	.string "The MALASADAS here are delicious.\n"
-	.string "Just like the real ones in ALOLA!$"
+	.string "여기 말라사다는 맛있네요.\n"
+	.string "알로라지방의 원조와 똑같아요!$"
 
 Alola_Pokemart_BaldMan_Text_0:
-	.string "I'm looking for some sunscreen!\p"
-	.string "It's sunnier here on the ISLES!$"
+	.string "선크림을 찾고 있어요!\p"
+	.string "이 제도는 햇볕이\n"
+	.string "훨씬 강하네요!$"

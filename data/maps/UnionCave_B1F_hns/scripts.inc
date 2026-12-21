@@ -30,51 +30,53 @@ UnionCave_B1F_EventScript_Item_Xdefend::
 	end
 
 UnionCave_B1F_Text_HikerPhillipSeen:
-	.string "It's been a while since I last saw\n"
-	.string "another person.\p"
-	.string "Don't be shy. Let's battle!$"
+	.string "아아 오랜만에 사람을 봤다...\n"
+	.string "자 그럼 바로 포켓몬 배틀이야!$"
 
 UnionCave_B1F_Text_HikerPhillipBeaten:
-	.string "Uurggh…$"
+	.string "크으...$"
 
 UnionCave_B1F_Text_HikerPhillipAfter:
-	.string "I've been lost for a long time…\p"
-	.string "I don't mind it here, but I am\n"
-	.string "soooo hungry!$"
+	.string "계-속 헤매는 바람에...\p"
+	.string "여기에서 나갈 수 없는 건 상관없지만\n"
+	.string "정말이지 배가 고파$"
 
 UnionCave_B1F_Text_HikerLeonardSeen:
-	.string "What do you know! A visitor!$"
+	.string "오옷!\n"
+	.string "오랜만에 손님이 왔군!$"
 
 UnionCave_B1F_Text_HikerLeonardBeaten:
-	.string "Wahahah! You're a feisty one!$"
+	.string "와하하하-\n"
+	.string "활기찬 녀석이군!$"
 
 UnionCave_B1F_Text_HikerLeonardAfter:
-	.string "I live down here.\p"
-	.string "You can, too, if you'd like.\p"
-	.string "There's plenty of room, you see.$"
+	.string "나는 이곳에 살고 있지.\p"
+	.string "너도 원한다면 살아도 돼.\p"
+	.string "보다시피 자리는 넉넉하니까.$"
 
 UnionCave_B1F_Text_PokemaniacAndrewSeen:
-	.string "Who's there?\p"
-	.string "Leave me and my POKéMON alone!$"
+	.string "누구? 나와 포켓몬밖에\n"
+	.string "없는 세계를 방해하지 마!$"
 
 UnionCave_B1F_Text_PokemaniacAndrewBeaten:
-	.string "Go… Go away!$"
+	.string "으으...\n"
+	.string "저리 가!$"
 
 UnionCave_B1F_Text_PokemaniacAndrewAfter:
-	.string "Just me and my POKéMON. I'm de-\n"
-	.string "lirious with joy.$"
+	.string "나와 포켓몬뿐...\n"
+	.string "아아 나는 참 행복해.$"
 
 UnionCave_B1F_Text_PokemaniacCalvinSeen:
-	.string "I came all the way here to conduct\n"
-	.string "my POKéMON research.\p"
-	.string "Let me demonstrate my findings in a\n"
-	.string "real battle!$"
+	.string "포켓몬에 대해 알아보기 위해\n"
+	.string "이런 곳까지 왔습니다.\p"
+	.string "나의 조사 결과를\n"
+	.string "실전을 통해 가르쳐 주지요!$"
 
 UnionCave_B1F_Text_PokemaniacCalvinBeaten:
-	.string "You demonstrated on me!$"
+	.string "나한테 시범을 보여줬군!$"
 
 UnionCave_B1F_Text_PokemaniacCalvinAfter:
-	.string "I should compile and announce my\n"
-	.string "study findings.\p"
-	.string "I might even become famous like\n"
-	.string "PROF.ELM.$"
+	.string "슬슬 조사한 것을\n"
+	.string "정리해서 발표해 볼까 해요.\p"
+	.string "그럼 공박사님처럼\n"
+	.string "유명해 질지도 모르죠.$"

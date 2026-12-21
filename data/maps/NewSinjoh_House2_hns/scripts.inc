@@ -9,13 +9,13 @@ NewSinjoh_House2_EventScripts_DeskLady::
 	end
 
 NewSinjoh_House2_DeskLady_Text::
-    .string "Hello, little one..\p"
-	.string "Welcome to New Sinjoh's...\n"
-	.string "Well, you might call it a library.\p"
-	.string "Really, this is where we keep all\n"
-	.string "the records of our town's history,\l"
-	.string "as well as any literature we\l"
-	.string "import from other regions..$"
+	.string "안녕, 꼬마야...\p"
+	.string "신도마을의...\n"
+	.string "도서관이라고 하면 되려나.\p"
+	.string "사실 이곳은 우리 마을의\n"
+	.string "역사 기록을 모두 보관하고\l"
+	.string "다른 지방에서 들여온 책도\l"
+	.string "모아 두는 곳이란다...$"
 
 NewSinjoh_House2_EventScript_Torkoal::
 	lock
@@ -28,7 +28,7 @@ NewSinjoh_House2_EventScript_Torkoal::
 	end
 
 NewSinjoh_Hosue2_Text_CryTorkoal:
-	.string "Tooor?$"
+	.string "코오?$"
 
 NewSinjoh_House2_EventScript_BookShelf_North::
     lock
@@ -37,9 +37,9 @@ NewSinjoh_House2_EventScript_BookShelf_North::
 	end
 
 NewSinjoh_House2_Text_Bookshelf_North:
-    .string "It's crammed full of ancient\n"
-	.string "leather-bound books.\p"
-	.string "The language is unrecognizeable.$"
+	.string "가죽으로 장정한 옛 책들이\n"
+	.string "빽빽하게 꽂혀 있다.\p"
+	.string "무슨 말로 쓰여 있는지 알 수 없다.$"
 
 NewSinjoh_House2_EventScript_BookShelf_South::
     lock
@@ -48,6 +48,6 @@ NewSinjoh_House2_EventScript_BookShelf_South::
 	end
 
 NewSinjoh_House2_Text_Bookshelf_South:
-    .string "It's crammed full of POKéMON\n"
-	.string "books.\p"
-	.string "These look newer and more familiar.$"
+	.string "포켓몬에 관한 책들이\n"
+	.string "빽빽하게 꽂혀 있다.\p"
+	.string "더 최근에 나온 익숙한 책들이다.$"

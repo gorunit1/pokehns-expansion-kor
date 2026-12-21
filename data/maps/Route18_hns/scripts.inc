@@ -34,28 +34,28 @@ Route18_EventScript_Sign::
 	end
 
 Route18_Text_BirdKeeperBorisSeen:
-	.string "If you're looking for POKéMON,\n"
-	.string "you have to look in the tall grass.$"
+	.string "포켓몬 찾기의 요령은\n"
+	.string "풀숲을 발견하면\l"
+	.string "일단 들어가고 보는 거야!$"
 
 Route18_Text_BirdKeeperBorisBeaten:
-	.string "Ayieee!$"
+	.string "아이이잇!$"
 
 Route18_Text_BirdKeeperBorisAfterBattle:
-	.string "Since you're so strong, it must be\n"
-	.string "fun to battle.$"
+	.string "너처럼 강하다면\n"
+	.string "대전하는 것도 즐겁겠지.$"
 
 Route18_Text_BirdKeeperBobSeen:
-	.string "CYCLING ROAD is a quick shortcut\n"
-	.string "to CELADON.$"
+	.string "사이클링 로드가\n"
+	.string "무지개시티로 가는 지름길이지!$"
 
 Route18_Text_BirdKeeperBobBeaten:
-	.string "…Whew!$"
+	.string "...... ......후우!$"
 
 Route18_Text_BirdKeeperBobAfterBattle:
-	.string "If you don't have a BICYCLE,\n"
-	.string "you're not allowed to use the\l"
-	.string "shortcut.$"
+	.string "자전거를 가지고 있지 않으면\n"
+	.string "지름길을 이용할 수 없지.$"
 
 Route18_Text_Sign:
-	.string "ROUTE 18\p"
-	.string "CELADON CITY - FUCHSIA CITY$"
+	.string "여기는 18번도로\p"
+	.string "무지개시티 - 연분홍시티$"

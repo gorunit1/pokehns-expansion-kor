@@ -667,8 +667,8 @@ LilycoveCity_Text_CitySign:
 	.string "sea begins.”$"
 
 LilycoveCity_Text_ContestHallSign:
-	.string "POKéMON CONTEST HALL\n"
-	.string "“The gathering place for TRAINERS!”$"
+	.string "포켓몬 콘테스트 회장\n"
+	.string "모여라! 포켓몬 트레이너$"
 
 LilycoveCity_Text_MotelSign:
 	.string "COVE LILY MOTEL\p"

@@ -284,48 +284,49 @@ Route124_DivingTreasureHuntersHouse_EventScript_ShardTradeBoard::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_Greeting:
-	.string "I'm the DIVING TREASURE HUNTER!\p"
-	.string "I'm the awesome dude who makes\n"
-	.string "deep-sea dives to gather treasures\l"
-	.string "resting at the bottom.$"
+	.string "난 다이빙 트레져헌터!\p"
+	.string "깊은 바닷속으로 잠수해서\n"
+	.string "해저에 잠들어 있는 보물을 모으는\l"
+	.string "대단한 녀석이야!$"
 
 Route124_DivingTreasureHuntersHouse_Text_HaveYouSeenAnyShards:
-	.string "Tell me, have you seen any SHARDS of\n"
-	.string "tools made in ancient times?$"
+	.string "머나먼 옛날에 만들어졌다고 하는\n"
+	.string "다양한 조각 발견했어?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YouHaventGotAnyShards:
-	.string "You haven't got any treasures\n"
-	.string "for me…\p"
-	.string "If you see any SHARDS, like the RED\n"
-	.string "SHARD, you've got to trade it with me!$"
+	.string "너 보물 안 가지고 있구나...\p"
+	.string "빨강조각이라든가\n"
+	.string "다양한 조각 발견하면\l"
+	.string "교환해 줘!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ThatsAShardIllTradeYou:
-	.string "Oh, hey! That…\n"
-	.string "That's a SHARD! I'm looking for those!\p"
-	.string "Oh, man, you've got to trade that\n"
-	.string "with me! I'll give you something good!$"
+	.string "오오! 그건!\n"
+	.string "내가 찾고 있던 조각!!\p"
+	.string "저기 말이야!\n"
+	.string "네가 가지고 있는 보물이랑\l"
+	.string "내 보물이랑 교환해 줘!$"
 
 Route124_DivingTreasureHuntersHouse_Text_WhatDoYouWantToTrade:
-	.string "What do you want to trade?$"
+	.string "어떤 거랑 교환해 줄 거야?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YoullTradeShardForStone:
-	.string "You'll trade your {STR_VAR_1} for\n"
-	.string "my {STR_VAR_2}, then?$"
+	.string "{STR_VAR_1}{K_EULREUL} {STR_VAR_2}{K_I}랑\n"
+	.string "교환하는 거지?$"
 
 Route124_DivingTreasureHuntersHouse_Text_ItsADeal:
-	.string "It's a done deal!\n"
-	.string "Use that wisely!$"
+	.string "교환 성립!\n"
+	.string "소중하게 써 줘!$"
 
 Route124_DivingTreasureHuntersHouse_Text_TradeSomethingElse:
-	.string "Do you want to trade something else?$"
+	.string "또 교환할래?$"
 
 Route124_DivingTreasureHuntersHouse_Text_BagFull:
-	.string "Whoops, your BAG's full.\n"
-	.string "Get rid of some items, friend!$"
+	.string "어이쿠 가방이 가득하잖아\n"
+	.string "도구를 줄이고 와$"
 
 Route124_DivingTreasureHuntersHouse_Text_ComeBackIfYouChangeMind:
-	.string "No? That's a downer.\n"
-	.string "Well, if you change your mind, come back.$"
+	.string "그거 실망인데\n"
+	.string "마음이 바뀌면 다시 와 줘!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ShardTradeBoard:
 	.string "{CLEAR_TO 10}Wanted item{CLEAR_TO 124}Trade item\n"

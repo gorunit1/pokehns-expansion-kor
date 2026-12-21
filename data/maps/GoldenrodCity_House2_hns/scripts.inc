@@ -18,13 +18,13 @@ GoldenrodCity_House2_EventScript_Woman::
 	end
 
 GoldenrodPPSpeechHouse_Text_Man:
-    .string "Once while I was battling, my\n"
-    .string "POKéMON couldn't make any moves.\p"
-    .string "The POWER POINTS, or PP, of its\n"
-    .string "moves were all gone.$"
+	.string "요전에 싸우고 있을 때\n"
+	.string "포켓몬의 기술을 쓸 수 없었다.\p"
+	.string "파워포인트가\n"
+	.string "0이 되어 있었지.$"
 
 GoldenrodPPSpeechHouse_Text_Lass:
-    .string "Sometimes, a healthy POKéMON may be\n"
-    .string "unable to use its moves.\p"
-    .string "If that happens, heal it at a\n"
-    .string "POKéMON CENTER or use an item.$"
+	.string "포켓몬이 기운이 넘쳐도\n"
+	.string "기술을 쓸 수 없을 때도 있어!\p"
+	.string "그럴 때에는 포켓몬센터나\n"
+	.string "도구로 치료해줘야 해!$"

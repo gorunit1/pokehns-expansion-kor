@@ -63,30 +63,29 @@ MtSilver_PokemonCenter_EventScript_Meara_WarpToSinjoh::
 	end
 
 MtSilver_PokemonCenter_Text_Meara1:
-	.string "I'm a researcher from... Uhh...\n"
-	.string "the PEWTER CITY museum!\p"
-	.string "An unusual amount of artifacts have\n"
-	.string "been discovered in this area, so\l"
-	.string "I've come here to investigate.\p"
-	.string "Have you found anything strange\n"
-	.string "in the mountain?\p"
-	.string "Maybe something like a FLUTE?\p"
-	.string "If you do, please show me.$"
+	.string "나는… 그게…\n"
+	.string "회색시티 박물관의 연구원이에요!\p"
+	.string "이 근처에서 유물이 유난히 많이\n"
+	.string "발견되어서 조사하러 왔어요.\p"
+	.string "혹시 산에서\n"
+	.string "이상한 물건을 발견했나요?\p"
+	.string "피리 같은 것 말이에요.\p"
+	.string "찾으면 꼭 보여주세요.$"
 
 MtSilver_PokemonCenter_Text_Meara2:
-	.string "That flute!\p"
-	.string "You have the spirit of a true\n"
-	.string "archaeologist!\p"
-	.string "There's a branch of the cave\n"
-	.string "where the POKéMON are too strong\l"
-	.string "for me to safely explore.\p"
-	.string "If I take you there, would you\n"
-	.string "explore it for more artifacts?$"
+	.string "그 피리는!\p"
+	.string "당신은 진정한 고고학자의\n"
+	.string "정신을 지니고 있군요!\p"
+	.string "동굴 안쪽에 갈림길이 있는데\n"
+	.string "그곳 포켓몬들은 너무 강해서\l"
+	.string "저 혼자서는 탐험하기 어려워요.\p"
+	.string "제가 안내해 드리면\n"
+	.string "유물을 더 찾아봐 주시겠어요?$"
 
 MtSilver_PokemonCenter_Text_Prompt:
-	.string "If I take you there, would you\n"
-	.string "explore it for more artifacts?$"
+	.string "제가 안내해 드리면\n"
+	.string "유물을 더 찾아봐 주시겠어요?$"
 
 MtSilver_PokemonCenter_Text_Meara3:
-	.string "Ready to search for more artifacts?$"
+	.string "유물을 더 찾으러 갈 준비가 됐나요?$"
 

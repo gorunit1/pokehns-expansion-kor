@@ -232,8 +232,8 @@ static const struct MatchCallBirch sProfBirchMatchCallHeader =
     .type = MC_TYPE_BIRCH,
     .mapSec = MAPSEC_NEW_BARK_TOWN,
     .flag = FLAG_ENABLE_PROF_BIRCH_MATCH_CALL,
-    .desc = COMPOUND_STRING("{PKMN} PROF."),
-    .name = COMPOUND_STRING("PROF. ELM")
+    .desc = COMPOUND_STRING("포켓몬박사"),
+    .name = COMPOUND_STRING("공박사")
 };
 
 static const match_call_text_data_t sMomTextScripts[] = {
@@ -248,8 +248,8 @@ static const struct MatchCallStructNPC sMomMatchCallHeader =
     .type = MC_TYPE_NPC,
     .mapSec = MAPSEC_NEW_BARK_TOWN,
     .flag = ALWAYS_AVAILABLE,
-    .desc = COMPOUND_STRING("CALM & KIND"),
-    .name = COMPOUND_STRING("MOM"),
+    .desc = COMPOUND_STRING("차분하고 친절한"),
+    .name = COMPOUND_STRING("엄마"),
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Mom3, ALWAYS_AVAILABLE,            NO_FLAG_TO_SET },
         { MatchCall_Text_Mom3, FLAG_DEFEATED_CIANWOOD_GYM,  NO_FLAG_TO_SET },
@@ -263,8 +263,8 @@ static const struct MatchCallStructNPC sBaobaMatchCallHeader =
     .type = MC_TYPE_NPC,
     .mapSec = MAPSEC_SAFARI_ZONE_GATE,
     .flag = FLAG_ENABLE_BAOBA_MATCH_CALL,
-    .desc = COMPOUND_STRING("SAFARI WARDEN"),
-    .name = COMPOUND_STRING("BAOBA"),
+    .desc = COMPOUND_STRING("사파리원장"),
+    .name = COMPOUND_STRING("바오바"),
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Baoba1, ALWAYS_AVAILABLE,       NO_FLAG_TO_SET },
         { MatchCall_Text_Baoba2, FLAG_AMPHAROS_HEALED,   NO_FLAG_TO_SET },

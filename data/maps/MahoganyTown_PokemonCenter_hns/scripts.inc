@@ -19,19 +19,17 @@ MahoganyTown_PokemonCenter_EventScript_Girl::
 	end
 
 MahoganyTown_PokemonCenter_Text_PokefanM:
-    .string "What's this? TEAM ROCKET has come\n"
-    .string "back?\p"
-    .string "I saw some men in black at LAKE OF\n"
-    .string "RAGE…$"
+	.string "뭐야 뭐야\n"
+	.string "로켓단 부활한 거냐?\p"
+	.string "분노의 호수에서\n"
+	.string "검은 복장을 한 녀석을 봤는데.$"
 
 MahoganyTown_PokemonCenter_Text_Youngster:
-    .string "I stop my POKéMON from evolving too\n"
-    .string "early.\p"
-    .string "I make them learn certain moves\n"
-    .string "before I let them evolve.$"
+	.string "나는 진화캔슬을 사용해서\n"
+	.string "먼저 기술을 배우게 한 다음에\l"
+	.string "포켓몬을 키우고 있어$"
 
 MahoganyTown_PokemonCenter_Text_CooltrainerF:
-    .string "POKéMON do become stronger when they\n"
-    .string "evolve,\p"
-    .string "but they also learn moves more\n"
-    .string "slowly.$"
+	.string "포켓몬은 진화하면\n"
+	.string "강하게 되지만\l"
+	.string "기술을 배우는 건 느려져.$"

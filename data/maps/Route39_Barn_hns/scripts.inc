@@ -140,43 +140,46 @@ Route39_Barn_EventScript_TwinsAfter::
 	end
 
 Route39_Text_BarnTwinMoomooIsSick:
-	.string "MOOMOO is sick…\p"
-	.string "She needs lots of ORAN BERRIES.$"
+	.string "튼튼이가 기운이 없어...\n"
+	.string "제일 좋아하는 오랭열매를\l"
+	.string "많이 먹여야 하는데...$"
 
 Route39_Text_BarnTwinFeedingMoomoo:
-	.string "MOOMOO is all better!\n"
-	.string "Thank you!$"
+	.string "밀탱크가 다 나았어!\n"
+	.string "고마워!$"
 
 Route39_Text_MoomooWeakMoo:
-	.string "MILTANK: …Moo…$"
+	.string "밀탱크: ...밀탱$"
 
 Route39_Text_BarnCryIsWeak:
-	.string "Its cry is weak…\n"
-	.string "Give an ORAN BERRY to MILTANK?$"
+	.string "울음소리에 힘이 없다...\n"
+	.string "밀탱크에게 오랭열매를 주겠습니까?$"
 
 Route39_Text_MoomooHappyMoo:
-	.string "MILTANK: Mooo!$"
+	.string "밀탱크: 밀탱-!$"
 
 Route39_Text_BarnGaveBerry:
-	.string "{PLAYER} gave an ORAN BERRY to\n"
-	.string "MILTANK.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "오랭열매를 먹였다!$"
 
 Route39_Text_BarnLittleHealthier:
-	.string "MILTANK became a little\n"
-	.string "healthier!$"
+	.string "밀탱크는\n"
+	.string "조금 기운을 차렸다!$"
 
 Route39_Text_BarnQuiteHealthy:
-	.string "MILTANK became quite\n"
-	.string "healthy!$"
+	.string "밀탱크가\n"
+	.string "제법 기운을 차렸다!$"
 
 Route39_Text_BarnTotallyHealthy:
-	.string "MILTANK became totally\n"
-	.string "healthy!$"
+	.string "밀탱크는\n"
+	.string "완전히 기운을 차렸다!$"
 
 Route39_Text_BarnNoBerries:
-	.string "{PLAYER} has no ORAN BERRIES…$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "오랭열매를 가지고 있지 않다.$"
 
 Route39_Text_BarnRefusedBerry:
-	.string "{PLAYER} wouldn't give an\n"
-	.string "ORAN BERRY.\p"
-	.string "MILTANK looks sad.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "오랭열매를 주지 않았다...\p"
+	.string "밀탱크는\n"
+	.string "슬픈 눈빛을 하고 있다...$"

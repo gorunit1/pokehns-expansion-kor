@@ -51,36 +51,38 @@ MountMortar4_EventScript_KiyoAfter::
 
 
 MountMortar4_Text_KiyoIntro:
-	.string "Hey!\p"
-	.string "I am the KARATE KING!\n"
-	.string "I train alone here in the dark!\p"
-	.string "You! Battle with me!\n"
-	.string "Hwaaarggh!$"
+	.string "안녕요!\n"
+	.string "내가 태권도 대왕이다!\p"
+	.string "어두운 동굴에서 혼자\n"
+	.string "수행하는 남자다!\p"
+	.string "어이!\n"
+	.string "자네!\l"
+	.string "나와 싸우자고!\l"
+	.string "이얍-!$"
 
 MountMortar4_Text_KiyoWin:
-	.string "Waaaarggh!\n"
-	.string "I'm beaten!$"
+	.string "으랏차!\n"
+	.string "타앗-! 당했다-!$"
 
 MountMortar4_Text_KiyoTyrogueReward:
-	.string "I... I'm crushed...\p"
-	.string "My training is still not\n"
-	.string "enough...\p"
-	.string "But a loss is a loss.\n"
-	.string "I admit it.\p"
-	.string "As proof that you defeated me,\n"
-	.string "I'll give you a rare fighting\l"
-	.string "POKéMON.$"
+	.string "끄응... 원통하도다!\n"
+	.string "아직 수행이 부족한 것인가...!\p"
+	.string "분하지만 패배는 패배!\n"
+	.string "깨끗이 인정하지!\p"
+	.string "자네! 이긴 증거로\n"
+	.string "나의 소중한\l"
+	.string "격투포켓몬을 주지!$"
 
 MountMortar4_Text_ReceiveTyrogue:
 	.string "{PLAYER} received TYROGUE.$"
 
 MountMortar4_Text_KiyoGotTyrogue:
-	.string "TYROGUE is a FIGHTING-type.\p"
-	.string "It evolves into a tougher\n"
-	.string "POKéMON.\p"
-	.string "Keep up the hard work.\n"
-	.string "I'll keep training too.\p"
-	.string "Farewell!$"
+	.string "배루키는 격투타입!\p"
+	.string "키우면 강-한 포켓몬으로\n"
+	.string "진화하는 듯하다!\p"
+	.string "자네도 열심히 하게!\n"
+	.string "나도 수행을 계속할 거야!\l"
+	.string "안녕!$"
 
 MountMortar4_Text_KiyoFullParty:
 	.string "You have no room in your party!$"

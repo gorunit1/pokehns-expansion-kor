@@ -42,14 +42,12 @@ BattleFrontier_Lounge5_EventScript_LittleBoy_hns::
 	end
 
 BattleFrontier_Lounge5_Text_NatureGirlGreeting_hns::
-	.string "Ehehe!\n"
-	.string "I can tell what POKéMON are thinking!\p"
-	.string "Please!\n"
-	.string "Can I see your POKéMON?$"
+	.string "에헤헤! 나 포켓몬의\n"
+	.string "기분을 알 수 있어!\p"
+	.string "저기! 포켓몬 보여줘! 보여줘!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlNoneShown_hns::
-	.string "Boo!\n"
-	.string "Cheapie!$"
+	.string "메롱-! 너무해!!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighAttackLow_hns::
 	.string "Hmhm…\p"
@@ -106,19 +104,19 @@ BattleFrontier_Lounge5_Text_NatureGirlSupportHighSupportLow_hns::
 	.string "if it has a lot of ouchies!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlEgg_hns::
-	.string "That's silly! An EGG is asleep!\n"
-	.string "I can't talk to it!$"
+	.string "알은 쿨쿨 자고 있어서\n"
+	.string "얘기할 수 없어!$"
 
 BattleFrontier_Lounge5_Text_LadyClaimsSheUnderstandsPokemon_hns::
-	.string "How charming!\n"
-	.string "That little lady claims she can\l"
-	.string "understand POKéMON!$"
+	.string "포켓몬의 기분을 안다니\n"
+	.string "저 소녀분 꽤나\l"
+	.string "재치가 있군요!$"
 
 BattleFrontier_Lounge5_Text_GirlSayingSomethingProfound_hns::
-	.string "I have this feeling that the little girl\n"
-	.string "is saying something profound.$"
+	.string "저는 저 애가 엄청 중요한 걸\n"
+	.string "말하고 있다고 생각합니다!$"
 
 BattleFrontier_Lounge5_Text_GirlPlaysAtRedHouseALot_hns::
-	.string "I know something!\p"
-	.string "That little girl plays at the red house\n"
-	.string "a lot!$"
+	.string "나 알고 있다고!\p"
+	.string "저 애가 빨간 저택에\n"
+	.string "자주 간다는 걸!$"

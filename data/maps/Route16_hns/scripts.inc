@@ -12,6 +12,5 @@ Route16_EventScript_Sign::
 	end
 
 Route16_Text_Sign:
-	.string "CYCLING ROAD\n"
-	.string "DOWNHILL COASING\l"
-	.string "ALL THE WAY DOWN!$"
+	.string "사이클링 로드\n"
+	.string "끝까지 쭉 내려가는 내리막길$"

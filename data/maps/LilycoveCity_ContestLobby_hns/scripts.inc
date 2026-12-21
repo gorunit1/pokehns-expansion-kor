@@ -960,104 +960,109 @@ LilycoveCity_ContestLobby_EventScript_LittleGirlHaveCase_hns::
 	end
 
 LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase_hns:
-	.string "Yippee!\p"
-	.string "The lady at the reception counter\n"
-	.string "gave me a case for {POKEBLOCK}S!$"
+	.string "우와-!\p"
+	.string "접수원 언니한테서\n"
+	.string "포켓몬스낵 넣는 케이스 받았다!$"
 
 LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries_hns:
-	.string "Make {POKEBLOCK}S and put them in there.\p"
-	.string "When you make a {POKEBLOCK}, everyone\n"
-	.string "has to put in a different BERRY.$"
+	.string "포켓몬스낵케이스에\n"
+	.string "포켓몬스낵을 만들고 넣어!\p"
+	.string "근데 포켓몬스낵을 만들 때는\n"
+	.string "모두 다른 나무열매로\l"
+	.string "만들지 않으면 안 돼!$"
 
 LilycoveCity_ContestLobby_Text_YourPokemonSpurredMeToPaint_hns:
-	.string "Congratulations!\p"
-	.string "I did a painting of your POKéMON to\n"
-	.string "commemorate its victory…\p"
-	.string "Well, your POKéMON's appeals were\n"
-	.string "so fantastic, it spurred me into\l"
-	.string "painting better than I usually do.\l"
-	.string "Look, see?$"
+	.string "우승 축하해!\p"
+	.string "서둘러서 기념으로\n"
+	.string "네 포켓몬의 그림을\l"
+	.string "그려 봤는데...\p"
+	.string "뭔가 네 포켓몬 어필이\n"
+	.string "정말 굉장해서\l"
+	.string "평소보다 잘 그렸어!\l"
+	.string "자 이거!$"
 
 LilycoveCity_ContestLobby_Text_ShouldITakePaintingToMuseum_hns:
-	.string "What do you think? I'm confident in\n"
-	.string "what I've done, but do you like it?\p"
-	.string "A work of this caliber, it wouldn't look\n"
-	.string "out of place in an art museum.\p"
-	.string "Huh? An art museum really is looking\n"
-	.string "for paintings?\p"
-	.string "Do you think I should take this there?$"
+	.string "어때? 자신 있는 작품인데\n"
+	.string "마음에 들지?\p"
+	.string "이 정도 완성도라면\n"
+	.string "미술관에 장식되어 있어도\l"
+	.string "이상하지 않겠는걸!\p"
+	.string "...엇 정말로 미술관에서\n"
+	.string "그림을 찾아보고 있다고?\l"
+	.string "그럼 이거 가져가 볼까?$"
 
 LilycoveCity_ContestLobby_Text_IllTakePaintingToMuseum_hns:
-	.string "What, really? Then, sure, I will take\n"
-	.string "this painting there right now.\p"
-	.string "I'll give it a proper title, too.\p"
-	.string "I hope they'll like it and consider\n"
-	.string "exhibiting this.\p"
-	.string "Please check if they did accept this.\n"
-	.string "Thank you!$"
+	.string "그 그래!\n"
+	.string "그럼 지금 바로 가져가볼게.\l"
+	.string "제목도 붙여둘 테니까!\p"
+	.string "이게 마음에 들어서\n"
+	.string "장식될지 어떨지\l"
+	.string "너도 다음에 보러 와줘!\l"
+	.string "그럼 고마워!$"
 
 LilycoveCity_ContestLobby_Text_TakeMementoOfPainting_hns:
-	.string "Oh, that's right!\p"
-	.string "As a memento of me painting your\n"
-	.string "POKéMON, please take this.$"
+	.string "...아 맞다.\p"
+	.string "포켓몬을 그리게 해준 기념으로\n"
+	.string "이걸 받아줘!$"
 
 LilycoveCity_ContestLobby_Text_ReceivedARibbon_hns:
-	.string "{PLAYER} received a RIBBON.$"
+	.string "{PLAYER}{K_EUNNEUN} 리본을 받았다!$"
 
 LilycoveCity_ContestLobby_Text_PutTheRibbonOnMon_hns:
-	.string "{PLAYER} put the RIBBON on\n"
-	.string "{STR_VAR_1}.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "{STR_VAR_1}에게\l"
+	.string "리본을 달아 줬다!$"
 
 LilycoveCity_ContestLobby_Text_OkaySeeYou_hns:
-	.string "Okay, see you!$"
+	.string "그럼 이만!$"
 
 LilycoveCity_ContestLobby_Text_TakeHomeButIdLikeToTakeToMuseum_hns:
-	.string "Oh… Then, I guess I'll just take\n"
-	.string "this home with me…\p"
-	.string "But, you know, I would like to take\n"
-	.string "this to the art museum… Okay?$"
+	.string "으-음... 그럼 이건\n"
+	.string "내가 가지고 돌아갈까...\p"
+	.string "하지만 역시 가져가고 싶은데...\n"
+	.string "어떻게 생각해?$"
 
 LilycoveCity_ContestLobby_Text_FineThatsTheWayItIs_hns:
-	.string "Oh, fine, that's the way it is.\n"
-	.string "I will hang this in my own house.\p"
-	.string "I'll just have to try harder next time.\n"
-	.string "Well, be seeing you.$"
+	.string "그렇구나 어쩔 수 없지.\n"
+	.string "그럼 이건\l"
+	.string "내 집에 장식할게.\p"
+	.string "다음에 열심히 해야겠다...\n"
+	.string "그럼 안녕$"
 
 LilycoveCity_ContestLobby_Text_MasterRankHereICome_hns:
-	.string "Hoo, boy… Master Rank CONTESTS,\n"
-	.string "here I come.\p"
-	.string "The world will know that my dearest\n"
-	.string "POKéMON is the cutest being in all\l"
-	.string "existence. The time has come!\l"
-	.string "Uheheheh.$"
+	.string "드디어\n"
+	.string "마스터랭크에 도전할 수 있어...\p"
+	.string "세상에서 제일 귀여운\n"
+	.string "내 포켓몬의 초상화가\l"
+	.string "여기에 걸릴지도 모른다고 생각하니...\p"
+	.string "우헤헤헤$"
 
 LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere_hns:
-	.string "You can see a whole variety of\n"
-	.string "POKéMON here.\p"
-	.string "That's why I make this place a regular\n"
-	.string "part of my daily stroll.$"
+	.string "여기 오면\n"
+	.string "여러 포켓몬을 많이 볼 수 있어서\l"
+	.string "산책할 때 항상 들르고 있어!$"
 
 LilycoveCity_ContestLobby_Text_ContestFeastForEyes_hns:
-	.string "Wow, coming out to a CONTEST is\n"
-	.string "a feast for these eyes!\p"
-	.string "Would you look at all the POKéMON\n"
-	.string "that just scream to be painted?$"
+	.string "이야 콘테스트회장에 오면\n"
+	.string "그릴 만한 포켓몬이\l"
+	.string "잔뜩 있구만!$"
 
 LilycoveCity_ContestLobby_Text_ToughContestIsExtreme_hns:
-	.string "The TOUGHNESS CONTEST is like\n"
-	.string "extreme, man!\p"
-	.string "Those muscular appeals…\n"
-	.string "Cascading sweat… I swoon!$"
+	.string "강인함콘테스트는\n"
+	.string "정말 최고인 거 같아!\p"
+	.string "강함을 증명하기 위한 어필...\n"
+	.string "온몸에 흐르는 땀... 최고야!$"
 
 LilycoveCity_ContestLobby_Text_LavishedCareOnMon_hns:
-	.string "Day in and day out, I lavished my care\n"
-	.string "on this POKéMON.\p"
-	.string "Its condition is peaking.\n"
-	.string "Today, victory is mine!$"
+	.string "매일같이 애지중지\n"
+	.string "키워 온 내 포켓몬!\p"
+	.string "컨디션도 최상의 상태야!\n"
+	.string "오늘은 꼭 이기자~!$"
 
 LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily_hns:
-	.string "I made {POKEBLOCK}S with Mom, Dad, and\n"
-	.string "Big Sister. They turned out great!\p"
-	.string "I bet you can make smoother, better\n"
-	.string "{POKEBLOCK}S if you have more people.$"
+	.string "엄마하고 아빠하고 누나하고\n"
+	.string "4명이서 포켓몬스낵을 만들었더니\l"
+	.string "엄청 좋게 나왔어!\p"
+	.string "분명 여럿이서 만들면 만들수록\n"
+	.string "부드럽고 좋은 포켓몬스낵이 나오는 걸 거야!$"
 

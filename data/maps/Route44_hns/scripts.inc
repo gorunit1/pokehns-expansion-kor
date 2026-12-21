@@ -106,155 +106,161 @@ Route44_EventScript_Item_Elixir::
 	end
 
 Route44_Text_FisherWilton1Seen:
-    .string "Aack!\p"
-    .string "You made me lose a POLIWAG!\n"
-    .string "What are you going to do about it?$"
+	.string "아아! 너 때문에\n"
+	.string "발챙이가 도망갔잖아!\l"
+	.string "어떻게 할꺼야!$"
 
 Route44_Text_FisherWilton1Beaten:
-    .string "Just forget about it.$"
+	.string "뭐 됐어.$"
 
 Route44_Text_FisherWiltonHugePoliwag:
-    .string "That POLIWAG that got away…\n"
-    .string "it was huge.\p"
-    .string "I swear it must've been\n"
-    .string "16 feet long!$"
+	.string "도망간 발챙이...\n"
+	.string "그 녀석 정말 컸는데.\p"
+	.string "틀림없이 길이가\n"
+	.string "5미터 정도는 됐을 거야!$"
 
 Route44_Text_WiltonRegister:
-    .string "That POLIWAG that got away…\n"
-    .string "it was huge.\p"
-    .string "I swear it must've been\n"
-    .string "16 feet long!$"
+	.string "도망간 발챙이...\n"
+	.string "그 녀석 정말 컸는데.\p"
+	.string "틀림없이 길이가\n"
+	.string "5미터 정도는 됐을 거야!$"
 
 Route44_Text_WiltonRematchIntro:
-    .string "Aack!\p"
-    .string "You made me lose a POLIWAG!\n"
-    .string "What are you going to do about it?$"
+	.string "아아! 너 때문에\n"
+	.string "발챙이가 도망갔잖아!\l"
+	.string "어떻게 할꺼야!$"
 
 Route44_Text_WiltonRematchDefeat:
-    .string "Just forget about it.$"
+	.string "뭐 됐어.$"
 
 Route44_Text_WiltonPostRematch:
-    .string "That POLIWAG that got away…\n"
-    .string "it was huge.\p"
-    .string "I swear it must've been\n"
-    .string "16 feet long!$"
+	.string "도망간 발챙이...\n"
+	.string "그 녀석 정말 컸는데.\p"
+	.string "틀림없이 길이가\n"
+	.string "5미터 정도는 됐을 거야!$"
 
 Route44_Text_WiltonHasItem:
-    .string "Hey! I reeled in something\n"
-    .string "other than a POKéMON!\p"
-    .string "Here, you can have it!$"
+	.string "야! 포켓몬이 아닌 걸\n"
+	.string "낚아 올렸어!\p"
+	.string "자 너한테 줄게!$"
 
 Route44_Text_WiltonGaveItem:
-    .string "I'll let you know if I\n"
-    .string "fish up anything else!$"
+	.string "또 뭔가 낚으면\n"
+	.string "알려줄게!$"
 
 Route44_Text_WiltonNoRoom:
-    .string "Hmm, your BAG is full.\p"
-    .string "Come back when you have room.$"
+	.string "음 가방이 가득하구나.\p"
+	.string "짐을 정리하고 다시 와!$"
 
 Route44_Text_FisherEdgarSeen:
-    .string "I fish until I can't anymore.\p"
-    .string "I also battle until I drop.\p"
-    .string "That's my relationship with my\n"
-    .string "POKéMON.$"
+	.string "낚고 낚고 낚아서\n"
+	.string "이기고 이기고 이긴다!\l"
+	.string "그게 나와 포켓몬의 관계$"
 
 Route44_Text_FisherEdgarBeaten:
-    .string "Hmmmm… This isn't right.$"
+	.string "음- 뭐랄까...$"
 
 Route44_Text_FisherEdgarAfter:
-    .string "That's 100 wins to 101 losses.\p"
-    .string "I won't battle again for a while.$"
+	.string "이걸로 100승 101패\p"
+	.string "패가 많아졌군...\n"
+	.string "잠시 동안 승부는 그만둬야지.$"
 
 Route44_Text_BirdKeeperVance1Seen:
-    .string "Do you know about the legendary\n"
-    .string "bird POKéMON?$"
+	.string "전설의 새포켓몬에 관해서\n"
+	.string "뭔가 알고 있어?$"
 
 Route44_Text_BirdKeeperVance1Beaten:
-    .string "Whew! You're hot stuff.$"
+	.string "휴- 제법 하는데.$"
 
 Route44_Text_BirdKeeperVanceBirds:
-    .string "ARTICUNO, ZAPDOS and MOLTRES are\n"
-    .string "the three legendary bird POKéMON.\p"
-    .string "I heard there are other legendary\n"
-    .string "birds, though.$"
+	.string "전설의 새포켓몬은\n"
+	.string "세 가지 종류로 파이어\l"
+	.string "썬더 프리져라고 한다.\p"
+	.string "하지만 그 밖에도 전설의\n"
+	.string "새포켓몬이 있다는 것 같다.$"
 
 Route44_Text_VanceRegister:
-    .string "ARTICUNO, ZAPDOS and MOLTRES are\n"
-    .string "the three legendary bird POKéMON.\p"
-    .string "I heard there are other legendary\n"
-    .string "birds, though.$"
+	.string "전설의 새포켓몬은\n"
+	.string "세 가지 종류로 파이어\l"
+	.string "썬더 프리져라고 한다.\p"
+	.string "하지만 그 밖에도 전설의\n"
+	.string "새포켓몬이 있다는 것 같다.$"
 
 Route44_Text_VanceRematchIntro:
-    .string "Do you know about the legendary\n"
-    .string "bird POKéMON?$"
+	.string "전설의 새포켓몬에 관해서\n"
+	.string "뭔가 알고 있어?$"
 
 Route44_Text_VanceRematchDefeat:
-    .string "Whew! You're hot stuff.$"
+	.string "휴- 제법 하는데.$"
 
 Route44_Text_VancePostRematch:
-    .string "ARTICUNO, ZAPDOS and MOLTRES are\n"
-    .string "the three legendary bird POKéMON.\p"
-    .string "I heard there are other legendary\n"
-    .string "birds, though.$"
+	.string "전설의 새포켓몬은\n"
+	.string "세 가지 종류로 파이어\l"
+	.string "썬더 프리져라고 한다.\p"
+	.string "하지만 그 밖에도 전설의\n"
+	.string "새포켓몬이 있다는 것 같다.$"
 
 Route44_Text_PsychicPhilSeen:
-    .string "I'm gonna win, for sure!$"
+	.string "이긴다!\n"
+	.string "반드시 이기겠어!$"
 
 Route44_Text_PsychicPhilBeaten:
-    .string "Arrgh… That's a shocking loss…$"
+	.string "...띠-잉\n"
+	.string "쇼크가 너무 커!$"
 
 Route44_Text_PsychicPhilAfter:
-    .string "It's important to have conviction\n"
-    .string "on your side.$"
+	.string "뭔가를 할 때는\n"
+	.string "굳은 의지가 중요하다!$"
 
 Route44_Text_PokemaniacZachSeen:
-    .string "I'll do anything to get my hands\n"
-    .string "on rare POKéMON!$"
+	.string "희귀한 포켓몬은\n"
+	.string "무슨 짓을 해서든 갖고 싶어-!$"
 
 Route44_Text_PokemaniacZachBeaten:
-    .string "Oooh, your POKéMON are so\n"
-    .string "appealing.$"
+	.string "아-\n"
+	.string "네 포켓몬 좋구나!$"
 
 Route44_Text_PokemaniacZachAfter:
-    .string "If a POKéMON has different colors\n"
-    .string "from usual, it's more valuable.\p"
-    .string "What? You mean that's not true?$"
+	.string "같은 포켓몬이라도\n"
+	.string "색이 다르면 가치가 높아지지!\l"
+	.string "엥? 아니라고?$"
 
 Route44_Text_CooltrainermAllenSeen:
-    .string "I can tell you're a good trainer\n"
-    .string "by looking at you.\p"
-    .string "I'm good at POKéMON, and I can\n"
-    .string "see that you are too.$"
+	.string "그 얼굴과 몸놀림\n"
+	.string "제법 할 것 같은 느낌이 든다!\p"
+	.string "나도 포켓몬 배틀에 강하기에\n"
+	.string "보는 것만으로 실력을 알 수 있지!$"
 
 Route44_Text_CooltrainermAllenBeaten:
-    .string "Tch! It's a total loss on my part.$"
+	.string "...!\n"
+	.string "완벽한 나의 패배다!$"
 
 Route44_Text_CooltrainermAllenAfter:
-    .string "Wow. You have a lot of BADGES.\p"
-    .string "No wonder you're so tough.\p"
-    .string "I wonder if ECRUTEAK GYM's MORTY\n"
-    .string "is still in training?\p"
-    .string "He really hammered me.$"
+	.string "배지가 그렇게 많이 있었구나!\n"
+	.string "어쩐지 강한 이유가 있었군!\p"
+	.string "그러고 보니 인주체육관의 유빈은\n"
+	.string "지금도 수행하고 있을까\l"
+	.string "그 녀석한데 좀 당했었어$"
 
 Route44_Text_CooltrainerfCybilSeen:
-    .string "You look strong.\p"
-    .string "Good trainers seek tough\n"
-    .string "opponents instinctively.$"
+	.string "너 강하구나...\p"
+	.string "강한 상대를 원하는 것은\n"
+	.string "트레이너의 본능이야!$"
 
 Route44_Text_CooltrainerfCybilBeaten:
-    .string "Nope! This won't do at all.$"
+	.string "아아 안돼 안돼.$"
 
 Route44_Text_CooltrainerfCybilAfter:
-    .string "We all get better by experiencing\n"
-    .string "many battles.\p"
-    .string "I battled a lot to become what I\n"
-    .string "am today--an elite.$"
+	.string "여러 가지 싸움을 경험하면서\n"
+	.string "모두가 강해지는 거야.\p"
+	.string "엘리트 트레이너가 될 때까지\n"
+	.string "나도 많이 싸워왔단다.$"
 
 Route44_Text_Sign1:
-    .string "ROUTE 44\n"
-    .string "ICE PATH AHEAD$"
+	.string "여기는 44번도로\n"
+	.string "이 앞은 얼음샛길$"
 
 Route44_Text_Sign2:
-    .string "ROUTE 44\p"
-    .string "MAHOGANY TOWN - BLACKTHORN CITY$"
+	.string "여기는 44번도로\n"
+	.string "동쪽 검은먹시티$"
 

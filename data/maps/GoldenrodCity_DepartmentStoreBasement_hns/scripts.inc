@@ -182,17 +182,19 @@ GoldenrodCity_DepartmentStoreBasement_Movement_Boulder3:
 
 
 GoldenrodDeptStore_Text_BlackBeltMove:
-	.string "MACHOKE, help us move that boulder!$"
+	.string "좋-아 알겠지? 근육몬\n"
+	.string "그 바위를 움직여줘!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt1:
-    .string "Hey, kid! You're holding us up!\p"
-    .string "Our policy is to work behind the\n"
-    .string "scenes where no one can see us!$"
+	.string "어이 꼬마!\n"
+	.string "일하는 데 방해되잖아!\p"
+	.string "우리는 남들이 보지 않는 곳에서\n"
+	.string "일하는 걸 원칙으로 삼고 있다고!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt2:
-    .string "I lose my passion for work if\n"
-    .string "someone's watching.\p"
-    .string "Come on, kid, scoot!$"
+	.string "누가 보고 있으면\n"
+	.string "일할 의욕이 사라져.\p"
+	.string "자 꼬마야 저리 가!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt3:
     .string "Oohah! Oohah!\p"
@@ -200,9 +202,9 @@ GoldenrodDeptStore_Text_B1FBlackBelt3:
     .string "I'm working here!$"
 
 GoldenrodDeptStore_Text_B1FBlackBelt3After:
-    .string "Oohah! Oohah!\p"
-    .string "The stuff on the ground's junk.\p"
-    .string "Take it if you want it!$"
+	.string "으랏차! 으랏차!\p"
+	.string "바닥에 있는 건 잡동사니야.\p"
+	.string "갖고 싶으면 가져가!$"
 
 GoldenrodDeptStore_Text_B1FMachoke:
-    .string "MACHOKE: Maaacho!$"
+	.string "근육몬: 근육 우오오!$"

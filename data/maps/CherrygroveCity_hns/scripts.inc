@@ -278,119 +278,123 @@ CherryGroveCity_Silver_AfterBattle::
 	end
 
 CherrygroveCity_Text_GuideGentIntro:
-	.string "You're a rookie trainer,\n"
-	.string "aren't you? I can tell!\p"
-	.string "That's OK! Everyone is a\n"
-	.string "rookie at some point!\p"
-	.string "If you'd like, I can teach\n"
-	.string "you a few things.$"
+	.string "자네 신참 트레이너지?\n"
+	.string "딱 걸렸구먼!\p"
+	.string "괜찮네 괜찮네.\n"
+	.string "누구든지 처음은 있는 법.\p"
+	.string "내가 여러 가지 알려줄 테니\n"
+	.string "걱정하지 않아도 되네.$"
 
 CherrygroveCity_Text_GuideGentTourStart:
-	.string "OK, then!\n"
-	.string "Follow me!$"
+	.string "자 나를 따라오게!$"
 
 CherrygroveCity_Text_GuideGentPokecenter:
-	.string "This is a POKéMON CENTER.\p"
-	.string "They heal your POKéMON in no\n"
-	.string "time at all.\p"
-	.string "You'll be relying on them a lot,\n"
-	.string "so you better learn about them.$"
+	.string "여기는 포켓몬센터!\n"
+	.string "상처를 입은 포켓몬을 맡기면\l"
+	.string "순식간에 치료해 준단다!\p"
+	.string "지금부터 이후에 몇 번이고\n"
+	.string "신세를 지게 되겠지.\l"
+	.string "기억해 두는 것이 좋을 게다!$"
 
 CherrygroveCity_Text_GuideGentMart:
-	.string "This is a POKéMON MART.\p"
-	.string "They sell BALLS for catching wild\n"
-	.string "POKéMON and other useful items.$"
+	.string "여기는 프렌들리숍!\n"
+	.string "포켓몬을 잡는 볼이라든지\l"
+	.string "여러 가지 상품을 팔고 있다네!$"
 
 CherrygroveCity_Text_GuideGentRoute30:
-	.string "ROUTE 30 is out this way.\p"
-	.string "Trainers will be battling\n"
-	.string "their prized POKéMON there.$"
+	.string "이 앞은 30번도로!\p"
+	.string "자랑스런 포켓몬을\n"
+	.string "싸우게 하는 녀석도 있다네.$"
 
 CherrygroveCity_Text_GuideGentSea:
-	.string "This is the sea, as you can see.\p"
-	.string "Some POKéMON are found only in\n"
-	.string "in water.$"
+	.string "여기는 보는 바와 같이 바다!\p"
+	.string "바다 속에만 있는\n"
+	.string "포켓몬도 있다네!$"
 
 CherrygroveCity_Text_GuideGentMap:
-	.string "Here…\p"
-	.string "It's my house! Thanks for\n"
-	.string "your company.\p"
-	.string "Oh, and if you're ever lost, check\n"
-	.string "the MAP on your POKéGEAR!\p"
-	.string "I wish you luck on your journey!$"
+	.string "...그리고\n"
+	.string "여기가 내 집일세!\p"
+	.string "함께 와줘서 고맙구먼.\p"
+	.string "길을 잃으면 포켓기어의\n"
+	.string "맵을 확인해 보게!\p"
+	.string "그러면 열심히 하게!$"
 
 CherrygroveCity_Text_GuideGentDecline:
-	.string "Oh… It's something I enjoy\n"
-	.string "doing…\p"
-	.string "Fine. Come see me whenever\n"
-	.string "you like.$"
+	.string "이런... 내가 좋아서\n"
+	.string "하는 일인데...\p"
+	.string "알겠네. 마음이 내키면\n"
+	.string "언제든 나를 찾아오게.$"
 
 CherrygroveCity_Text_RivalSeen:
-	.string "… … … … … … … …\p"
-	.string "You got a POKéMON at the LAB.\p"
-	.string "What a waste.\n"
-	.string "A wimp like you.\p"
-	.string "… … … … … … … …\p"
-	.string "Don't you get what I'm saying?\n"
-	.string "Well, I too, have a good POKéMON.\p"
-	.string "I'll show you what I mean!$"
+	.string "...... ...... ......\p"
+	.string "너 아까 연구소에서\n"
+	.string "포켓몬을 받고 있었지.\p"
+	.string "너처럼 약한 녀석한테는\n"
+	.string "과분한 포켓몬이다.\p"
+	.string "...... ...... ......\p"
+	.string "뭐야 무슨 말인지\n"
+	.string "모르겠냐?\p"
+	.string "...그렇다면 어쩔 수 없군.\n"
+	.string "나도 좋은 포켓몬을 가지고 있다고.\l"
+	.string "어떤 건지 가르쳐주지.$"
 
 CherrygroveCity_Text_SilverWin:
-	.string "Humph. Are you happy you won?$"
+	.string "...흥!\n"
+	.string "이겨서 기쁘냐?$"
 
 CherrygroveCity_Text_RivalAfter:
-	.string "… … … … … … … …\p"
-	.string "Do you want to know who I am?\p"
-	.string "I'm going to be the world's\n"
-	.string "greatest POKéMON trainer.$"
+	.string "...... ...... ......\p"
+	.string "내가 누군지 알고 싶으냐?\n"
+	.string "바로...\p"
+	.string "세계에서 제일 강한\n"
+	.string "포켓몬 트레이너가 될 남자다.$"
 
 CherrygroveCity_Text_RivalID:
-	.string "Give it back!\n"
-	.string "That's my TRAINER CARD!\p"
-	.string "Oh no!\n"
-	.string "You saw my name...$"
+	.string "내놔! 그건\n"
+	.string "내가 떨어뜨린 트레이너카드\p"
+	.string "흥...\n"
+	.string "내 이름을 본 거냐...$"
 
 CherrygroveCity_Text_TeacherHaveMapCard:
-	.string "When you're with POKéMON,\n"
-	.string "going anywhere is fun.$"
+	.string "포켓몬과 함께라면\n"
+	.string "어디를 가도 즐겁단다.$"
 
 CherrygroveCity_Text_YoungsterNoPokedex:
-	.string "MR. POKéMON's house is still\n"
-	.string "farther up ahead.$"
+	.string "포켓몬 할아버지의 집\n"
+	.string "여기서 꽤 멀어.$"
 
 CherrygroveCity_Text_YoungsterHavePokedex:
-	.string "I battled the trainers on the\n"
-	.string "road.\p"
-	.string "My POKéMON lost. They're a\n"
-	.string "mess! I must take them to a\l"
-	.string "POKéMON CENTER.$"
+	.string "도로에 서있는 트레이너와\n"
+	.string "용감하게 싸웠지만...\p"
+	.string "내 포켓몬\n"
+	.string "져서 엉망진창이 돼버렸어\l"
+	.string "포켓몬센터에 가야 해...$"
 
 CherrygroveCity_Text_MysticWaterGuyBefore:
-	.string "A POKéMON I caught had an\n"
-	.string "item.\p"
-	.string "I think it's MYSTIC WATER.\p"
-	.string "I don't need it, so do you\n"
-	.string "want it?$"
+	.string "지난번에 낚은 포켓몬이\n"
+	.string "도구를 지니고 있었어\p"
+	.string "신비의물방울이라고 하는 것 같은데\n"
+	.string "나는 포켓몬을 잡기만 하니까\l"
+	.string "괜찮으면 네가 가지고 가렴.$"
 
 CherrygroveCity_Text_MysticWaterGuyAfter:
-	.string "Back to fishing for me, then.$"
+	.string "그건 그렇고 낚시를 계속해볼까$"
 
 CherrygroveCity_Text_CitySign:
-	.string "CHERRYGROVE CITY\p"
-	.string "The City of Cute, Fragrant\n"
-	.string "Flowers$"
+	.string "여기는 무궁시티\n"
+	.string "꽃향기 맴도는 마을$"
 
 CherrygroveCity_Text_GuideGentsHouseSign:
 	.string "GUIDE GENT'S HOUSE$"
 
 CherryGroveCity_Text_Staryu:
-	.string "STARYU: Yuuuuuuuu.$"
+	.string "별가사리: 유우우우.$"
 
 CherryGroveCity_Text_Corsola:
-	.string "CORSOLA: Corsola! La!$"
+	.string "코산호: 코산호! 호!$"
 
 CherryGroveCity_Text_Krabby:
-	.string "KRABBY: KOOOOKEEE!$"
+	.string "크랩: 꾸끼이이!$"
 
 CherryGroveCity_Movement_Trigger_Gent:
 	walk_down

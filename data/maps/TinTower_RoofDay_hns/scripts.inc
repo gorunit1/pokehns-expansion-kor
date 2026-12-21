@@ -298,20 +298,23 @@ TinTower_RoofDay_EventScript_KuniAfter::
 	end
 
 TinTower_RoofDay_Text_Kimono_AfterNotCaught:
-	.string "You have not only made HO-OH\n"
-	.string "appear, but you have also defeated\l"
-	.string "it...\p"
-	.string "There is nothing more for us to\n"
-	.string "say. Take care of yourself in your\l"
-	.string "journey...$"
+	.string "칠색조를 이 장소에\n"
+	.string "불러들였을 뿐 아니라\l"
+	.string "쓰러뜨리기까지 하다니...\p"
+	.string "더 이상 우리들이\n"
+	.string "할 말은 없어요.\p"
+	.string "앞으로의 여행에도\n"
+	.string "좋은 일만 가득하길 빌어요...$"
 
 TinTower_RoofDay_Text_Kimono_AfterCaught:
-	.string "You have not only made HO-OH\n"
-	.string "appear, but you have also caught\l"
-	.string "it...\p"
-	.string "There is nothing more for us to\n"
-	.string "say. Take care of yourself in your\l"
-	.string "journey...$"
+	.string "칠색조를 이 장소에\n"
+	.string "불러들였을 뿐 아니라\l"
+	.string "자신의 것으로 만들었다...\p"
+	.string "정말 대단하네요.\n"
+	.string "더 이상 우리들이\l"
+	.string "할 말은 없어요.\p"
+	.string "앞으로의 여행에도\n"
+	.string "좋은 일만 가득하길 빌어요...$"
 
 TinTower_RoofDay_Movement_CameraPanUp:
 	walk_up
@@ -566,39 +569,42 @@ TinTower_RoofDay_Movement_Kimono_Dance_Shift_Right2:
 	step_end
 
 TinTower_RoofDay_Text_Zuki_Before::
-	.string "ZUKI: Go, face HO-OH. $"
+	.string "옥희: 자 칠색조와 마주하세요.$"
 TinTower_RoofDay_Text_Naoko_Before::
-	.string "NAOKO: Go, face HO-OH. $"
+	.string "수정: 자 칠색조와 마주하세요.$"
 TinTower_RoofDay_Text_Miki_Before::
-	.string "MIKI: Go, face HO-OH. $"
+	.string "난주: 자 칠색조와 마주하세요.$"
 TinTower_RoofDay_Text_Sayo_Before::
-	.string "SAYO: Go, face HO-OH. $"
+	.string "예솔: 자 칠색조와 마주하세요.$"
 TinTower_RoofDay_Text_Kuni_Before::
-	.string "KUNI: Go, face HO-OH. $"
+	.string "태희: 자 칠색조와 마주하세요.$"
 
 TinTower_RoofDay_Text_Kimono_Opening::
-	.string "KIMONO GIRL: That's right.\n"
-	.string "This is where we welcome HO-OH.\p"
-	.string "When the dance we practiced many\n"
-	.string "days becomes one with the sound of the\p"
-	.string "CLEAR BELL we entrusted to you, then\n"
-	.string "HO-OH shall come down from the great\l"
-	.string "arch of the sky once again. $"
+	.string "옥희: 그래요 여기가\n"
+	.string "칠색조를 맞이하는 곳\p"
+	.string "우리들이 매일\n"
+	.string "수련을 쌓아온 춤과\l"
+	.string "당신에게 맡긴\l"
+	.string "크리스탈방울이 울릴 때\p"
+	.string "푸른 하늘을 춤추는 칠색조가\n"
+	.string "다시 내려오는 거예요!$"
 
 TinTower_RoofDay_Text_Kimono_Closing1::
-	.string "That is indeed HO-OH...\n"
-	.string "The guardian of the sky from\p"
-	.string "ancient times... \p"
-	.string "So many have tried again and again,\n"
-	.string "only to fail...\p"
-	.string "{PLAYER}, your heart in complete\n"
-	.string "harmony with the CLEAR BELL has finally\p"
-	.string "allowed it to appear...\n"
-	.string "{PLAYER}, don't you see?\p"
-	.string "HO-OH... It must have been waiting for\n"
-	.string "someone like you all this time.\p"
-	.string "Wouldn't you agree? $"
+	.string "저것이 바로 칠색조…\n"
+	.string "이 땅에 오래전부터 전해지는\l"
+	.string "하늘을 지키는 신.\p"
+	.string "지금까지 여러 사람이\n"
+	.string "도전했지만\l"
+	.string "이루지 못했던 일이…\p"
+	.string "{PLAYER}의 마음과\n"
+	.string "크리스탈방울이 울려\l"
+	.string "드디어 나왔다…\p"
+	.string "{PLAYER} 씨 보세요!\p"
+	.string "칠색조는…\n"
+	.string "당신 같은 분이 나타나기를\l"
+	.string "기다리고 있었던 것이 아닐까요…?$"
 
 TinTower_RoofDay_Text_Kimono_After::
-	.string "You have done a great job.\n"
-	.string "Say hello to PROF.ELM for us.$"
+	.string "여러 가지로 수고하셨습니다.\n"
+	.string "공박사님과 만나면\l"
+	.string "안부 전해주세요.$"

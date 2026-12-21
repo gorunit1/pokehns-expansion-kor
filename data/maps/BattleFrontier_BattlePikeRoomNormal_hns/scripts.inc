@@ -634,24 +634,24 @@ BattleFrontier_BattlePikeRoomNormal_Movement_CameraPanDown_hns:
 	step_end
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreToFullHealth_hns:
-	.string "Welcome…\n"
-	.string "You must be commended for your luck…\p"
-	.string "Your POKéMON shall be restored\n"
-	.string "to full health…$"
+	.string "잘 오셨습니다...\n"
+	.string "손님은 운이 좋으시군요...\p"
+	.string "포켓몬을 회복시켜 드리겠습니다...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge_hns:
-	.string "I urge you to enjoy the rest of your\n"
-	.string "Battle Choice challenge…$"
+	.string "그럼 계속해서\n"
+	.string "게임을 즐겨 주십시오...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreOneMon_hns:
-	.string "Ah, you're a lucky one.\n"
-	.string "I'm in somewhat-good spirits now.\p"
-	.string "I will restore one of your POKéMON\n"
-	.string "to full health.$"
+	.string "오오 넌 운이 좋구나.\p"
+	.string "지금 나는 조금\n"
+	.string "기분이 좋으니까\p"
+	.string "네 포켓몬을 1마리만\n"
+	.string "회복시켜 주도록 하지!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell_hns:
-	.string "The best of luck to you.\n"
-	.string "Farewell.$"
+	.string "행운을 빌겠습니다.\n"
+	.string "안녕히 가십시오.$"
 
 @ Seems there was a planned room type where the player could choose to battle and would be healed if they won
 @ Possibly replaced/superseded by the hard battle room, which is the same but the battle isnt optional
@@ -683,141 +683,144 @@ BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell_hns2_hns:
 	.string "Farewell.$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WatchOut_hns:
-	.string "Oh, my!\p"
-	.string "Watch out!$"
+	.string "!!\p"
+	.string "너! 위험해!!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaStop_hns:
-	.string "Now, now!\n"
-	.string "KIRLIA, stop that!$"
+	.string "이봐!\n"
+	.string "킬리아!! 그만해!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsStop_hns:
-	.string "Now, now!\n"
-	.string "DUSCLOPS, stop that!$"
+	.string "이봐!\n"
+	.string "미라몽!! 그만해!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedToxic_hns:
-	.string "KIRLIA used TOXIC!$"
+	.string "킬리아의 맹독 공격!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedHypnosis_hns:
-	.string "KIRLIA used HYPNOSIS!$"
+	.string "킬리아의\n"
+	.string "최면술!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedThunderWave_hns:
-	.string "KIRLIA used THUNDER WAVE!$"
+	.string "킬리아의\n"
+	.string "전기자석파!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedWillOWisp_hns:
-	.string "KIRLIA used WILL-O-WISP!$"
+	.string "킬리아의\n"
+	.string "도깨비불!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedWillOWisp_hns:
-	.string "DUSCLOPS used WILL-O-WISP!$"
+	.string "미라몽의 도깨비불!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedIceBeam_hns:
-	.string "DUSCLOPS used ICE BEAM!$"
+	.string "미라몽의 냉동빔!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ThatsEnough_hns:
-	.string "Look here!\n"
-	.string "That's quite enough!$"
+	.string "에잇! 적당히 하라고!!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForKirlia_hns:
-	.string "I must apologize to you…\p"
-	.string "My KIRLIA has a TIMID nature…$"
+	.string "정말 미안하구나...\p"
+	.string "내 킬리아는 겁쟁이라서...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForDusclops_hns:
-	.string "I must apologize to you…\p"
-	.string "My DUSCLOPS has a TIMID nature…$"
+	.string "정말 미안하구나...\p"
+	.string "내 미라몽은 겁쟁이라서...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_AttacksWhenStartled_hns:
-	.string "It attacks without warning if it is\n"
-	.string "startled by another person…\p"
-	.string "Are you and your POKéMON all right?$"
+	.string "갑자기 사람을 보면 놀라서\n"
+	.string "습격해 버리거든...\p"
+	.string "너와 네 포켓몬은 괜찮니?$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeHopeMonsAreFine_hns:
-	.string "I do apologize for what happened…\n"
-	.string "I do hope your POKéMON are fine.$"
+	.string "미안하구나...\n"
+	.string "네 포켓몬은 괜찮니?$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_Silence_hns:
 	.string "… … … … … …\n"
 	.string "… … … … … …$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_BattleSomewhatToughTrainer_hns:
-	.string "Welcome…\p"
-	.string "Here, we will have you battle\n"
-	.string "a somewhat-tough TRAINER…$"
+	.string "잘 오셨습니다...\p"
+	.string "여기서는 상당히 실력이 좋은\n"
+	.string "트레이너와 싸우셔야 합니다...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_RestoreToFullHealth_hns:
-	.string "How wonderful…\p"
-	.string "To honor your victory, your POKéMON\n"
-	.string "shall be restored to full health…$"
+	.string "...대단하군요...\p"
+	.string "손님의 승리를 기리며\n"
+	.string "포켓몬을 회복시켜 드리겠습니다...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge_hns2_hns:
-	.string "I urge you to enjoy the rest of your\n"
-	.string "Battle Choice challenge…$"
+	.string "남은 배틀튜브의 도전도\n"
+	.string "부디 즐겨주시길 바랍니다...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen_hns:
-	.string "I am LUCY…\n"
-	.string "I am the law here…\l"
-	.string "For I am the PIKE QUEEN…\p"
-	.string "You already know it, but to advance,\n"
-	.string "you must defeat me…\p"
-	.string "…I'm not one for idle chatter.\n"
-	.string "Hurry. Come on…$"
+	.string "나는 다슬...\n"
+	.string "이곳의 주인... 튜브퀸...\p"
+	.string "... 뭐 알겠지만\n"
+	.string "나를 쓰러뜨리지 않으면\l"
+	.string "이 앞으로 갈 수 없어...\p"
+	.string "... 수다 떨기 싫으니까\n"
+	.string "빨리 덤벼...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck_hns:
-	.string "Your luck…\n"
-	.string "I hope you didn't use it all up here…$"
+	.string "네 운...\n"
+	.string "여기서 끝나지 않으면 좋겠지만...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyShowMeFrontierPass_hns:
-	.string "LUCY: … … … … … …\n"
-	.string "Show me your FRONTIER PASS…$"
+	.string "다슬: ...... ...... ......\n"
+	.string "프런티어패스 줘봐...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ReceivedLuckSymbol_hns:
-	.string "The Luck Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+	.string "프런티어패스에\n"
+	.string "럭심볼이 새겨졌다!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_AllThereIsDisappear_hns:
-	.string "…That's all there is…\n"
-	.string "Disappear already…$"
+	.string "... 야... 빨리 나가...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyYouAgain_hns:
-	.string "LUCY: …You again…\p"
-	.string "… … … … … …\p"
-	.string "…I've trampled flowers and braved\n"
-	.string "storms to get to where I am…\p"
-	.string "I don't feel any compulsion to keep\n"
-	.string "losing to the same opponent…\p"
-	.string "… … … … … …\n"
-	.string "Fine… I'll do it…$"
+	.string "다슬: ... 또 너냐...\p"
+	.string "...... ...... ...... ......\p"
+	.string "...... ...... 산전수전 다 겪고\n"
+	.string "살아온 지금의 나... ......\p"
+	.string "그래그래 같은 상대에게.\n"
+	.string "져 줄 필요는 없지...\l"
+	.string "...... ...... ...... ...... 좋아...\l"
+	.string "해주겠어... ...... ...... ......$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_NowComeOn_hns:
-	.string "Now!\n"
-	.string "Come on!$"
+	.string "이봐!! 덤벼!!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyFrontierPass_hns:
-	.string "LUCY: … … … … … …\p"
-	.string "…FRONTIER PASS…$"
+	.string "다슬: ...... ...... ...... ......\p"
+	.string "...... ...... 프런티어패스...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LuckSymbolTookGoldenShine_hns:
-	.string "The Luck Symbol took on\n"
-	.string "a golden shine!$"
+	.string "럭심볼이\n"
+	.string "금색으로 빛났다!$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_IWontForget_hns:
-	.string "…You, I won't forget…\n"
-	.string "…Ever…$"
+	.string "...... ...... 너...\n"
+	.string "평생 잊지 않을 거야...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomNoHeal_hns:
-	.string "I welcome you…\p"
-	.string "Giggle…\n"
-	.string "You seem to be bereft of luck…\p"
-	.string "If only you hadn't chosen this room,\n"
-	.string "your POKéMON could have been healed…$"
+	.string "잘 오셨습니다...\p"
+	.string "우후후...\n"
+	.string "정말 운도 없으시군요...\p"
+	.string "마지막에 선택한 것이\n"
+	.string "이 방만 아니었어도 포켓몬들을\l"
+	.string "회복시킬 수 있었을 텐데...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealOne_hns:
-	.string "I welcome you…\p"
-	.string "Since you have chosen this room, I will\n"
-	.string "restore one POKéMON to full health…$"
+	.string "잘 오셨습니다...\p"
+	.string "마지막에 이 방을 선택한\n"
+	.string "손님께 포켓몬을 1마리만\l"
+	.string "회복시켜 드리겠습니다...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo_hns:
-	.string "I welcome you…\p"
-	.string "Since you have chosen this room, I will\n"
-	.string "restore two POKéMON to full health…$"
+	.string "잘 오셨습니다...\p"
+	.string "마지막에 이 방을 선택한\n"
+	.string "손님께 포켓몬을 2마리\l"
+	.string "회복시켜 드리겠습니다...$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons_hns:
@@ -828,11 +831,12 @@ BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons_hns:
 	.string "all your POKéMON will be restored…$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster_hns:
-	.string "I shall go fetch our master…$"
+	.string "그럼 저희의 주인을\n"
+	.string "불러오도록 하겠습니다...$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreTwoMons_hns:
-	.string "Ah, you're a lucky one!\n"
-	.string "I'm in good spirits now.\p"
-	.string "I will restore two of your POKéMON\n"
-	.string "to full health!$"
+	.string "오오 넌 운이 좋구나!\p"
+	.string "지금 나는 기분이 좋거든!\n"
+	.string "네 포켓몬을 2마리\l"
+	.string "회복시켜 주겠다!!$"
 

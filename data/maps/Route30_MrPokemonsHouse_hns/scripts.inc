@@ -149,116 +149,126 @@ MrPokemonHouse_Movement_MrPokemon_Leave:
 	step_end
 
 MrPokemonHouse_Text_Intro1:
-	.string "Hello, hello! You must be\n"
-	.string "{PLAYER}.\p"
-	.string "PROF.ELM said that you would\n"
-	.string "visit.$"
+	.string "야아- 네가 {PLAYER}{K_I}구나!\p"
+	.string "공박사에게서\n"
+	.string "네가 온다는 이야기를 들었단다.$"
 
 MrPokemonHouse_Text_Intro2:
-	.string "This is what I want PROF.ELM\n"
-	.string "to examine.$"
+	.string "공박사님이\n"
+	.string "조사해 주셨으면 하는 게\l"
+	.string "이거란다-$"
 
 MrPokemonHouse_Text_GotEgg:
 	.string "{PLAYER} received MYSTERY EGG.$"
 
 MrPokemonHouse_Text_Intro3:
-	.string "I know a couple who run a\n"
-	.string "POKéMON DAY-CARE service.\p"
-	.string "They gave me that EGG.\p"
-	.string "I was intrigued, so I sent\n"
-	.string "mail to PROF.ELM.\p"
-	.string "For POKéMON evolution,\n"
-	.string "PROF.ELM is the authority.$"
+	.string "포켓몬키우미집을 하는\n"
+	.string "부부에게서 받은 알이란다.\p"
+	.string "신기해서 공박사에게\n"
+	.string "메일을 보내봤지.\p"
+	.string "포켓몬의 진화에 관해서라면\n"
+	.string "공박사가 최고니까 말이다.$"
 
 
 MrPokemonHouse_Text_Intro4:
-	.string "Even PROF.OAK here recognizes\n"
-	.string "that.$"
+	.string "그 유명한 오박사님도 그렇게\n"
+	.string "말한단다-!$"
 
 MrPokemonHouse_Text_Intro5:
-	.string "If my assumption is correct,\n"
-	.string "PROF.ELM will know it.$"
+	.string "내 생각이 맞는지는\n"
+	.string "공박사라면 알 수 있을 게다.$"
 
 MrPokemonHouse_Text_Heal:
-	.string "You are returning to PROF.ELM?\p"
-	.string "Here. Your POKéMON should have\n"
-	.string "some rest.$"
+	.string "넌 다시 공박사님이\n"
+	.string "있는 곳으로 돌아갈 거지?\p"
+	.string "포켓몬을 잠깐\n"
+	.string "쉬게 하는 것이 좋을 거다-!$"
 
 MrPokemonHouse_Text_DependingOnYou:
-	.string "I'm depending on you!$"
+	.string "잘 부탁한다!$"
 
 MrPokemonHouse_Text_AlwaysNewDiscoveries:
-	.string "Life is delightful!\n"
-	.string "Always, new discoveries to be made.$"
+	.string "세상 참 재미있구나!\n"
+	.string "여러 가지 발견이 있으니까!$"
 
 MrPokemonHouse_Text_OakIntro:
-	.string "OAK: Aha! So you're {PLAYER}!\p"
-	.string "I'm OAK! A POKéMON researcher.\p"
-	.string "I was just visiting my old friend\n"
-	.string "MR. POKéMON.\p"
-	.string "I heard you were running an errand\n"
-	.string "for PROF.ELM, so I waited here.\p"
-	.string "Oh! What's this? A rare POKéMON!\p"
-	.string "Let's see…\n"
-	.string "Hm, I see!\p"
-	.string "I understand why PROF.ELM gave\n"
-	.string "you a POKéMON for this errand.\p"
-	.string "To researchers like PROF.ELM and\n"
-	.string "I, POKéMON are our friends.\p"
-	.string "He saw that you would treat your\n"
-	.string "POKéMON with love and care.\p"
-	.string "…Ah!\p"
-	.string "You seem to be dependable. How\n"
-	.string "would you like to help me out?\p"
-	.string "See? This is the latest version of\n"
-	.string "the POKéDEX.\p"
-	.string "It automatically records data on\n"
-	.string "POKéMON you've seen or caught.\p"
-	.string "It's a hi-tech encyclopedia!\p"
-	.string "It shows their habitats, how\n"
-	.string "they evolve, and their moves.$"
+	.string "오박사: 호오!\n"
+	.string "네가 {PLAYER}{K_I}구나!\p"
+	.string "내가 포켓몬 연구가인\n"
+	.string "오박사다!\p"
+	.string "친구인 포켓몬 할아버지를\n"
+	.string "찾아왔더니 마침 공박사의\l"
+	.string "심부름꾼이 온다고 해서 말이지.\l"
+	.string "여기서 기다리고 있었단다!\p"
+	.string "호오-!\n"
+	.string "굉장히 희귀한 포켓몬을\l"
+	.string "데리고 있는데...\p"
+	.string "어디 보자...\n"
+	.string "음 그렇군!\p"
+	.string "그가 너에게 그 포켓몬을 준\n"
+	.string "이유를 알 것 같다!\p"
+	.string "나나 공박사 같은 연구자에게\n"
+	.string "포켓몬은 소중한 친구란다.\p"
+	.string "너라면 포켓몬을\n"
+	.string "소중하게 여겨줄 테니까!\p"
+	.string "...그렇지!\p"
+	.string "너에게 기대를 걸고 나도\n"
+	.string "한 가지 부탁을 할까!\p"
+	.string "이것! 이 최신형\n"
+	.string "포켓몬 도감!\p"
+	.string "발견하거나 잡은 포켓몬의 데이터가\n"
+	.string "자동으로 기록되는\l"
+	.string "하이테크 도감이란다!\p"
+	.string "사는 곳과 진화하는 방법에\n"
+	.string "어떤 기술을 쓰는지도 알 수 있지.$"
 
 MrPokemonHouse_Text_GetDex:
-	.string "{PLAYER} received POKéDEX!$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "포켓몬 도감을 받았다!$"
 
 MrPokemonHouse_Text_OakParting:
-	.string "Go meet many kinds of POKéMON and\n"
-	.string "complete that POKéDEX!\p"
-	.string "But I've stayed too long.\p"
-	.string "I have to get to GOLDENROD\n"
-	.string "for my usual radio show.\p"
-	.string "{PLAYER}, I'm counting on you!$"
+	.string "많은 포켓몬과 만나서\n"
+	.string "미완성인 이 도감을\l"
+	.string "완벽한 것으로 만들어 주게!\p"
+	.string "이런!\n"
+	.string "너무 지체하고 있었군!\p"
+	.string "이제부터 금빛시티에 가서\n"
+	.string "늘 하던 라디오방송\l"
+	.string "녹음을 해야겠다!\p"
+	.string "{PLAYER}{K_AYA} 잘 부탁한다!$"
 
 MrPokemonHouse_Text_GimmeTheScale:
-	.string "Hm? That SCALE! What's that?\n"
-	.string "A red GYARADOS?\p"
-	.string "That's rare! I, I want it…\p"
-	.string "{PLAYER}, would you care to\n"
-	.string "trade it?\p"
-	.string "I can offer this EXP.SHARE\n"
-	.string "that I got from PROF.OAK.$"
+	.string "응? 그 비늘은?\n"
+	.string "뭐라! 빨간 갸라도스?\p"
+	.string "그 그것 참 희귀하군!\n"
+	.string "가 가지고 싶구나...\p"
+	.string "{PLAYER}{K_AYA}\n"
+	.string "오박사님으로부터 받은\l"
+	.string "이 학습장치와\l"
+	.string "교환하지 않겠느냐-?$"
 
 MrPokemonHouse_Text_Disappointed:
-	.string "That's disappointing.\n"
-	.string "That happens to be very rare.$"
+	.string "그래 그거 참 유감이구나.\n"
+	.string "상당히 희귀한 것인데...$"
 
 MrPokemonHouse_Text_ExpShare:
 	.string "I also have a special item\n"
 	.string "for you.$"
 
 MrPokemonHouse_Text_ForeignMagazines:
-	.string "It's packed with foreign\n"
-	.string "magazines.\p"
-	.string "Can't even read their titles…$"
+	.string "전 세계의 잡지가\n"
+	.string "가득 진열되어 있다!\p"
+	.string "...... ..... .....\n"
+	.string "제목을 읽을 수 없다...$"
 
 MrPokemonHouse_Text_BrokenComputer:
 	.string "It's a big computer.\n"
 	.string "Hmm. It's broken.$"
 
 MrPokemonHouse_Text_StrangeCoins:
-	.string "A whole pile of strange coins!\p"
-	.string "Maybe they're from another\n"
-	.string "country…$"
+	.string "본 적도 없는 동전이\n"
+	.string "가득 흩어져 있다!\l"
+	.string "어느 나라의 돈일까?$"
 
 MrPokemonHouse_Text_GotExpShare:
 	.string "{PLAYER} received EXP. SHARE!$"

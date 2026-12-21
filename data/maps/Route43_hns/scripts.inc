@@ -81,124 +81,129 @@ Route43_EventScript_Item_Max_Ether::
 	end
 
 Route43_Text_PokemaniacBenSeen:
-    .string "I love POKéMON!\p"
-    .string "That's why I started--and why I'll\n"
-    .string "keep on collecting POKéMON!$"
+	.string "나는 포켓몬이 제일 좋다!\p"
+	.string "그래서 언제나 하-앙상\n"
+	.string "포켓몬과 함께 있단다!$"
 
 Route43_Text_PokemaniacBenBeaten:
-    .string "How could you do this to me?$"
+	.string "무슨 짓을!$"
 
 Route43_Text_PokemaniacBenAfter:
-    .string "What else do I like besides\n"
-    .string "POKéMON?\p"
-    .string "MARY on the radio. I bet she's\n"
-    .string "cute!$"
+	.string "포켓몬 말고 좋아하는 것?\p"
+	.string "...라디오에 나오는 호두\n"
+	.string "틀림없이 귀여울 거야$"
 
 Route43_Text_PokemaniacBrentSeen:
-    .string "Hey! Do you have any rare\n"
-    .string "POKéMON?$"
+	.string "너 희귀한 포켓몬\n"
+	.string "뭐 좀 없니?$"
 
 Route43_Text_PokemaniacBrentBeaten:
-    .string "Oh, my poor POKéMON! Darlings!$"
+	.string "내 포켓몬!$"
 
 Route43_Text_PokemaniacBrentAfter:
-    .string "I'd be happy just to own a single\n"
-    .string "rare POKéMON.$"
+	.string "나라면 희귀한 포켓몬을\n"
+	.string "가진 것만으로도 행복할 텐데.$"
 
 Route43_Text_BrentRegister:
-    .string "I'd be happy just to own a single\n"
-    .string "rare POKéMON.$"
+	.string "나라면 희귀한 포켓몬을\n"
+	.string "가진 것만으로도 행복할 텐데.$"
 
 Route43_Text_BrentRematchIntro:
-    .string "Hey! Do you have any rare\n"
-    .string "POKéMON?$"
+	.string "너 희귀한 포켓몬\n"
+	.string "뭐 좀 없니?$"
 
 Route43_Text_BrentRematchDefeat:
-    .string "Oh, my poor POKéMON! Darlings!$"
+	.string "내 포켓몬!$"
 
 Route43_Text_BrentPostRematch:
-    .string "I'd be happy just to own a single\n"
-    .string "rare POKéMON.$"
+	.string "나라면 희귀한 포켓몬을\n"
+	.string "가진 것만으로도 행복할 텐데.$"
 
 Route43_Text_PokemaniacRonSeen:
-    .string "Would you get this?\p"
-    .string "Some {RIVAL} guy made fun of my\n"
-    .string "POKéMON!\p"
-    .string "Darn it! My POKéMON's great!$"
+	.string "내 말 좀 들어줘!\p"
+	.string "{RIVAL}{K_I}라는 녀석이\n"
+	.string "내 소중한 포켓몬을\l"
+	.string "바보 취급했다고!\p"
+	.string "제길-\n"
+	.string "내 포켓몬 대단하다고!$"
 
 Route43_Text_PokemaniacRonBeaten:
-    .string "My NIDOKING did pretty right on!$"
+	.string "내 니드킹은\n"
+	.string "정말 잘 싸웠어!$"
 
 Route43_Text_PokemaniacRonAfter:
-    .string "It's okay for people to like\n"
-    .string "different types of POKéMON.\p"
-    .string "POKéMON isn't just about having the\n"
-    .string "most powerful one.$"
+	.string "어떤 포켓몬을 좋아하는지는\n"
+	.string "사람마다 다른 것이 좋다고 생각해.\p"
+	.string "강한 포켓몬만이\n"
+	.string "포켓몬이라고 할 수 없으니까$"
 
 Route43_Text_FisherMarvinSeen:
-    .string "I'm in a slump.\p"
-    .string "Maybe it's the gear I'm using.\p"
-    .string "Let's battle for a change of pace!$"
+	.string "요즘 슬럼프인 것 같아\n"
+	.string "사용하는 도구가 나쁜 건가\p"
+	.string "뭐 좋아 기분 전환을 위해서\n"
+	.string "포켓몬 승부다!$"
 
 Route43_Text_FisherMarvinBeaten:
-    .string "I lost, but I feel better anyway.$"
+	.string "졌지만\n"
+	.string "기분 전환이 됐단다.$"
 
 Route43_Text_FisherMarvinAfter:
-    .string "KURT's LURE BALL is the best for\n"
-    .string "catching hooked POKéMON.\p"
-    .string "It's much more effective than a\n"
-    .string "ULTRA BALL.$"
+	.string "우리 낚시꾼에게는\n"
+	.string "루어볼이 잘 어울리지!\p"
+	.string "항상 강집 할아버지가\n"
+	.string "만든 것을 받고 있단다!$"
 
 Route43_Text_CamperSpencerSeen:
-    .string "I can do so much with my\n"
-    .string "POKéMON--it's super-fun!$"
+	.string "포켓몬과 함께 있으면\n"
+	.string "여러 가지를 할 수 있어서 즐거워!$"
 
 Route43_Text_CamperSpencerBeaten:
-    .string "Losing isn't fun at all…$"
+	.string "지면 재미없어.$"
 
 Route43_Text_CamperSpencerAfter:
-    .string "What is going on at LAKE OF RAGE?\p"
-    .string "We were planning to camp there.$"
+	.string "분노의 호수에 뭔가 있어?\n"
+	.string "우리 거기서 캠핑하려고 하는데$"
 
 Route43_Text_PicnickerTiffanySeen:
-    .string "Are you going to LAKE OF RAGE too?\p"
-    .string "Let's play for a little while!$"
+	.string "너도 분노의 호수에 가니?\n"
+	.string "그 전에 잠깐 같이 놀자!$"
 
 Route43_Text_PicnickerTiffanyBeaten:
-    .string "I played too much!$"
+	.string "너무 놀아버렸다.$"
 
 Route43_Text_PicnickerTiffanyWantsPicnic:
-    .string "I'm having a picnic with POKéMON.\p"
-    .string "Won't you join us?$"
+	.string "포켓몬과 함께 피크닉\n"
+	.string "너도 함께하는 건 어때?$"
 
 Route43_Text_TiffanyRegister:
-    .string "I'm having a picnic with POKéMON.\p"
-    .string "Won't you join us?$"
+	.string "포켓몬과 함께 피크닉\n"
+	.string "너도 함께하는 건 어때?$"
 
 Route43_Text_TiffanyRematchIntro:
-    .string "Are you going to LAKE OF RAGE too?\p"
-    .string "Let's play for a little while!$"
+	.string "너도 분노의 호수에 가니?\n"
+	.string "그 전에 잠깐 같이 놀자!$"
 
 Route43_Text_TiffanyRematchDefeat:
-    .string "I played too much!$"
+	.string "너무 놀아버렸다.$"
 
 Route43_Text_TiffanyPostRematch:
-    .string "I'm having a picnic with POKéMON.\p"
-    .string "Won't you join us?$"
+	.string "포켓몬과 함께 피크닉\n"
+	.string "너도 함께하는 건 어때?$"
 
 Route43_Sign1:
     .string "ROUTE 43\p"
     .string "LAKE OF RAGE - MAHOGANY TOWN$"
 
 Route43_Sign2:
-    .string "ROUTE 43\p"
-    .string "LAKE OF RAGE - MAHOGANY TOWN$"
+	.string "여기는 43번도로\p"
+	.string "분노의 호수 - 황토마을$"
 
 Route43_TrainerTips:
-    .string "TRAINER TIPS\p"
-    .string "All POKéMON have pros and cons\n"
-    .string "depending on their types.\p"
-    .string "If their types differ, a higher-\n"
-    .string "level POKéMON may lose in battle.\p"
-    .string "Learn which types are strong and\n"
-    .string "weak against your POKéMON's type.$"
+	.string "정보 나눔 게시판!\p"
+	.string "포켓몬에게는 타입의\n"
+	.string "상성이 있습니다\p"
+	.string "레벨이 높은 것만으로는\n"
+	.string "이길 수 없습니다\p"
+	.string "자신의 포켓몬 타입이\n"
+	.string "무엇에 강하고 무엇에 약한지\l"
+	.string "파악해 둡시다$"

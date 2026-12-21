@@ -493,122 +493,132 @@ AkalaIsle_hns_Movement_FacePlayerUpAfterTotemWarp:
 
 
 Alola_Akala_Sign_Text_0:
-	.string "AKALA ISLE$"
+	.string "아칼라섬$"
 
 Alola_Akala_House_Sign_Text_0:
-	.string "AKALA VILLA\p"
-	.string "A place for visitors to stay while\n"
-	.string "on AKALA ISLE.$"
+	.string "아칼라 별장\p"
+	.string "아칼라섬을 찾은 손님들이\n"
+	.string "머물 수 있는 곳$"
 
 Alola_Akala_Natu_Text_0:
-	.string "NATU: TUUUUU!$"
+	.string "네이티: 티이이!$"
 
 Alola_Akala_OldManOnBench_Text_0:
-	.string "Ah the weather is so nice today,\n"
-	.string "isn't it?\p"
-	.string "I was just feeding the NATU and this\n"
-	.string "one decided to join me on my bench!$"
+	.string "아 오늘은 날씨가\n"
+	.string "참 좋지 않니?\p"
+	.string "네이티들에게 먹이를 주고 있었는데\n"
+	.string "이 녀석이 벤치에 올라와\l"
+	.string "내 곁에 앉지 뭐니!$"
 
 Alola_Akala_TotemBattle_Text_0:
-	.string "Mortaar!$"
+	.string "마그마아!$"
 
 Alola_Akala_TotemBattle_Text_1:
-	.string "Totem MAGMORTAR was defeated!\n"
-	.string "It scampered off somewhere…$"
+	.string "주인 마그마번을 쓰러뜨렸다!\n"
+	.string "어디론가 달아나 버렸다...$"
 
 Alola_Akala_TotemBattle_Text_2:
-	.string "Prrrob!$"
+	.string "대코오!$"
 
 Alola_Akala_TotemBattle_Text_3:
-	.string "Totem PROBOPASS was defeated!\n"
-	.string "It scampered off somewhere…$"
+	.string "주인 대코파스를 쓰러뜨렸다!\n"
+	.string "어디론가 달아나 버렸다...$"
 
 Alola_Akala_Totem_sign_Text_0:
-	.string "The totem is emanating a strong\n"
-	.string "energy…\p"
-	.string "Touch the totem to teleport to another\n"
-	.string "Isle?$"
+	.string "기둥에서 강한 힘이\n"
+	.string "뿜어져 나오고 있다...\p"
+	.string "기둥을 만져서\n"
+	.string "다른 섬으로 이동하겠습니까?$"
 
 Alola_Akala_Totem_sign_Text_1:
-	.string "MELEMELE ISLE$"
+	.string "멜레멜레섬$"
 
 Alola_Akala_Totem_sign_Text_2:
-	.string "ULA'ULA ISLE$"
+	.string "울라울라섬$"
 
 Alola_Akala_Totem_sign_Text_3:
-	.string "PONI ISLE$"
+	.string "포니섬$"
 
 Alola_Akala_Totem_sign_Text_4:
-	.string "CANCEL$"
+	.string "취소$"
 
 Alola_Akala_Totem_sign_Text_5:
-	.string "A strange totem stands here,\n"
-	.string "power is emanating from it…$"
+	.string "신비한 기둥이 서 있다.\n"
+	.string "힘이 뿜어져 나오고 있다...$"
 
 Alola_Akala_BattleVsTapuLele_Text_0:
-	.string "Le-Lele!$"
+	.string "나비나비!$"
 
 Alola_Akala_TrainerBattleHiker_Text_0:
-	.string "I came to the ISLES to hike the\nmountains!$"
+	.string "제도의 산을 오르려고\n"
+	.string "여기까지 왔다!$"
 
 Alola_Akala_TrainerBattleHiker_Text_1:
-	.string "And down I tumble…$"
+	.string "데굴데굴 굴러떨어지네...$"
 
 Alola_Akala_TrainerBattleHiker_Text_2:
-	.string "AKALA ISLE has the best hiking!\n"
-	.string "It's got lush forests and rugged trails!$"
+	.string "등산은 역시 아칼라섬이지!\p"
+	.string "울창한 숲에 험한 산길까지\n"
+	.string "모두 갖추고 있거든!$"
 
 Alola_Akala_TrainerBattlePicnicker_Text_0:
-	.string "Ha! Didn't see me, did you?$"
+	.string "짠! 내가 있는 줄 몰랐지?$"
 
 Alola_Akala_TrainerBattlePicnicker_Text_1:
-	.string "I guess the element of surprise isn't\nalways super effective…$"
+	.string "기습한다고 언제나\n"
+	.string "효과가 굉장한 건 아니구나...$"
 
 Alola_Akala_TrainerBattlePicnicker_Text_2:
-	.string "It's so lush on AKALA ISLE,\n"
-	.string "I can easily hide in the trees!$"
+	.string "아칼라섬은 숲이 울창해서\n"
+	.string "나무 사이에 숨기 좋단 말이야!$"
 
 Alola_Akala_TrainerBattleCamper_Text_0:
-	.string "I want to be the first to prove myself\nto the Totem POKéMON!$"
+	.string "주인 포켓몬에게 실력을\n"
+	.string "인정받는 건 내가 처음일 거야!$"
 
 Alola_Akala_TrainerBattleCamper_Text_1:
-	.string "Drat,\nthat's not going to help my case.$"
+	.string "쳇 이런 실력으로는\n"
+	.string "어림도 없겠어.$"
 
 Alola_Akala_TrainerBattleCamper_Text_2:
-	.string "There's a weird Totem further ahead but\n"
-	.string "I haven't seen a Totem POKéMON.$"
+	.string "앞에 이상한 기둥은 있던데\n"
+	.string "주인 포켓몬은 보지 못했어.$"
 
 Alola_Akala_TrainerBattleSwimmerLand_Text_0:
-	.string "Hey! No shoes on the beach!$"
+	.string "어이! 해변에서는 신발을 벗어!$"
 
 Alola_Akala_TrainerBattleSwimmerLand_Text_1:
-	.string "Ouch,\nwhere's a lifeguard when you need one…$"
+	.string "아이코...\n"
+	.string "이럴 때 구조대는 어디 있는 거야...$"
 
 Alola_Akala_TrainerBattleSwimmerLand_Text_2:
-	.string "AKALA ISLE has the best beaches!\n"
-	.string "It's got soft sand and clear waters!$"
+	.string "해변은 역시 아칼라섬이지!\n"
+	.string "모래는 부드럽고 물도 맑거든!$"
 
 Alola_Akala_TrainerBattleSwimmerWater_Text_0:
-	.string "Out of my way!\nI'm swimming laps!$"
+	.string "비켜 비켜!\n"
+	.string "나 지금 왕복 수영 중이야!$"
 
 Alola_Akala_TrainerBattleSwimmerWater_Text_1:
-	.string "Not the break I was looking for…$"
+	.string "내가 바라던 휴식은 아닌데...$"
 
 Alola_Akala_TrainerBattleSwimmerWater_Text_2:
-	.string "ULA'ULA ISLE has the best beaches!\n"
-	.string "Ignore anyone who says otherwise!$"
+	.string "해변은 역시 울라울라섬이지!\n"
+	.string "다른 말은 다 무시해!$"
 
 Alola_Akala_TrainerBattleSwimmerWaterM_Text_0:
-	.string "Hah!\nYou need to ride a POKéMON to surf?$"
+	.string "하하! 넌 포켓몬을 타야\n"
+	.string "파도타기를 할 수 있는 거야?$"
 
 Alola_Akala_TrainerBattleSwimmerWaterM_Text_1:
-	.string "If I hadn't swam myself\nmaybe I would've had the energy to win…$"
+	.string "직접 헤엄치지만 않았어도\n"
+	.string "이길 힘이 남아 있었을 텐데...$"
 
 Alola_Akala_TrainerBattleSwimmerWaterM_Text_2:
-	.string "The current out here is strong!\n"
-	.string "A POKéMON must be really powerful to\l"
-	.string "migrate all the way out to the ISLES!$"
+	.string "이곳의 해류는 거칠어!\p"
+	.string "이 제도까지 건너오는 포켓몬은\n"
+	.string "정말 힘이 세야 할 거야!$"
 
 Alola_Akala_Bench_Heal_Text_0:
-	.string "Would you like to take a rest on this\n"
-	.string "bench?$"
+	.string "이 벤치에서\n"
+	.string "잠시 쉬겠습니까?$"

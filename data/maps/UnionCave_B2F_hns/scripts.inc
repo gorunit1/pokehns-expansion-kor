@@ -50,38 +50,42 @@ UnionCave_B2F_EventScript_Item_MaxRevive::
 	end
 
 UnionCave_B2F_Text_CooltrainermNickSeen:
-	.string "There are two kinds of people.\p"
-	.string "Those who have style, and those\n"
-	.string "who don't.\p"
-	.string "What kind of person are you?$"
+	.string "세상에는 두 종류의\n"
+	.string "인간이 있지\l"
+	.string "센스 있는 쪽과 없는 쪽\p"
+	.string "너는 어느 쪽일까?$"
 
 UnionCave_B2F_Text_CooltrainermNickBeaten:
-	.string "You've got dazzling style!$"
+	.string "반짝 반짝 빛나고 있어!$"
 
 UnionCave_B2F_Text_CooltrainermNickAfter:
-	.string "Your POKéMON style is stunning and\n"
-	.string "colorful, I admit.\p"
-	.string "You'll just keep getting better!$"
+	.string "너의 포켓몬 센스\n"
+	.string "장래가 있어 반짝였어!\l"
+	.string "분명히 강해질 거야!$"
 
 UnionCave_B2F_Text_CooltrainerfGwenSeen:
-	.string "I'm in training. Care for a round?$"
+	.string "지금 여기서 특훈 중이야.\n"
+	.string "너 상대해 주지 않을래?$"
 
 UnionCave_B2F_Text_CooltrainerfGwenBeaten:
-	.string "Aww, no! You're too good for me.$"
+	.string "아앙 정말이지!\n"
+	.string "너무 강하잖아!$"
 
 UnionCave_B2F_Text_CooltrainerfGwenAfter:
-	.string "I'm going to train by myself until I\n"
-	.string "improve.$"
+	.string "강해질 때까지\n"
+	.string "혼자서 특훈할 거야!$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaSeen:
-	.string "If the POKéMON I liked were there,\n"
-	.string "I'd go anywhere.\p"
-	.string "That's what a real trainer does.$"
+	.string "좋아하는 포켓몬이 있다면\n"
+	.string "어떤 곳이든 갈 수 있어\l"
+	.string "그것이 트레이너야!$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaBeaten:
-	.string "I'd rather pet my babies than this!$"
+	.string "나는 승부하는 것보다\n"
+	.string "포켓몬을 귀여워하는 게 좋은 것 같아.$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaAfter:
-	.string "Just once a week, a POKéMON comes to\n"
-	.string "the water's edge.\p"
-	.string "I wanted to see that POKéMON…$"
+	.string "매주 한 번\n"
+	.string "물가에 포켓몬이 찾아와\p"
+	.string "그 포켓몬을 만나고 싶다...\n"
+	.string "라고 생각하고 있어$"

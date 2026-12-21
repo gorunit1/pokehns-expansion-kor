@@ -24,10 +24,11 @@ CeladonCity_Apartments_RoofDay_EventScript_Sign::
 	end
 
 CeladonMansionRoof_Text_Fisher:
-	.string "High places--I do love them so!\p"
-	.string "I'd say the only thing that loves\n"
-	.string "heights as much as me is smoke!$"
+	.string "나 높은 곳 아주 좋아해!\p"
+	.string "이렇게 높은 곳을 좋아하는 건\n"
+	.string "나와 연기 정도일까-$"
 
 CeladonMansionRoof_Text_Graffiti:
-	.string "There's graffiti on the wall…\p"
-	.string "{PLAYER} added a moustache!$"
+	.string "벽에 낙서가 되어 있다...\p"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "콧수염을 그려 넣었다!$"

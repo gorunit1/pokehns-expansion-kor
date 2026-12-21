@@ -33,14 +33,14 @@ CianwoodPokemoncenter_EventScript_FisherGiveTentacool::
 	end
 
 CianwoodPokemoncenter_Text_Fisher1:
-	.string "As far as water POKéMON go,\n"
-	.string "TENTACOOL is the best by a\l"
-	.string "nautical mile!$"
+	.string "물포켓몬이라면\n"
+	.string "왕눈해가 단연 최고지!$"
 
 CianwoodPokemoncenter_Text_Fisher2:
-	.string "You seem like you need a water\n"
-	.string "POKéMON.\p"
-	.string "Here, take this one, I have plenty.$"
+	.string "너에게는 물포켓몬이\n"
+	.string "필요해 보이는구나.\p"
+	.string "자 이 포켓몬을 데려가렴.\n"
+	.string "나는 많이 있거든.$"
 
 CianwoodPokecenter_EventScript_Lass::
 	lock
@@ -51,9 +51,9 @@ CianwoodPokecenter_EventScript_Lass::
 	end
 
 CianwoodCity_Text_PokecenterLass:
-	.string "Did you meet the POKéMANIAC?\p"
-	.string "He's always bragging about his\n"
-	.string "rare POKéMON.$"
+	.string "이 마을 마니아 만났어?\p"
+	.string "희귀한 포켓몬 가지고 있다고\n"
+	.string "항상 자랑하고 있어.$"
 
 
 CianwoodGym_EventScript_GymGuide::
@@ -72,25 +72,27 @@ CianwoodGym_EventScript_GymGuideAfter::
 	end
 
 CianwoodCity_Text_GymGuide:
-	.string "The POKéMON GYM trainers here are\n"
-	.string "macho bullies.\p"
-	.string "If I stick around, they might\n"
-	.string "come after me.\p"
-	.string "Here's some advice: the GYM LEADER\n"
-	.string "uses the FIGHTING-type.\p"
-	.string "So you should confound him with\n"
-	.string "psychic POKéMON.\p"
-	.string "Wipe out his POKéMON before they\n"
-	.string "can use their physical strength.\p"
-	.string "And those boulders in the middle\n"
-	.string "of the GYM?\p"
-	.string "If you don't move them correctly,\n"
-	.string "you won't reach the GYM LEADER.\p"
-	.string "If you get stuck, go outside.$"
+	.string "이 마을의 포켓몬체육관은\n"
+	.string "난폭한 녀석들 투성이야!\p"
+	.string "근처에 있으면 나까지\n"
+	.string "끝장날 것 같아.\p"
+	.string "미안하지만 조언은 여기서 할게.\n"
+	.string "체육관 관장은\l"
+	.string "격투타입 포켓몬을 사용해!\p"
+	.string "그렇다면 이쪽은\n"
+	.string "에스퍼포켓몬으로 상대를!\l"
+	.string "상대방이 힘을 발휘하기 전에\l"
+	.string "쓰러뜨려야 해!\p"
+	.string "그리고 체육관 한가운데의\n"
+	.string "그 바위들 말이야.\p"
+	.string "제대로 밀지 않으면\n"
+	.string "체육관 관장에게 갈 수 없어.\p"
+	.string "꼼짝 못 하게 됐다면\n"
+	.string "한번 밖으로 나와 봐.$"
 
 CianwoodCity_Text_GymGuideWin:
-	.string "{PLAYER}! You won!\n"
-	.string "I could tell by looking at you!$"
+	.string "{PLAYER}! 이겼지?\n"
+	.string "그 표정을 보면 알 수 있지!$"
 
 CianwoodPokecenter_EventScript_Nerd::
 	lock
@@ -101,8 +103,8 @@ CianwoodPokecenter_EventScript_Nerd::
 	end
 
 CianwoodCity_Text_PokecenterSuperNerd:
-	.string "I love showing off the POKéMON\n"
-	.string "that I've raised.\p"
-	.string "Don't you?\p"
-	.string "I'm going to get into a bunch of\n"
-	.string "battles, and show off my POKéMON!$"
+	.string "내가 키운 포켓몬은\n"
+	.string "다른 사람에게 자랑하고 싶어.\p"
+	.string "너도 그렇지?\p"
+	.string "앞으로 시합을 잔뜩 해서\n"
+	.string "내 포켓몬을 자랑해야지!$"

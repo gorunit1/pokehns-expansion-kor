@@ -49,57 +49,57 @@ Route46_EventScript_Item_Revive::
 	end
 
 Route46_Text_HikerBaileySeen:
-	.string "Awright! I'll show you the\n"
-	.string "power of mountain POKéMON!$"
+	.string "좋-아!\n"
+	.string "산에 사는 포켓몬의 강력함을\l"
+	.string "가르쳐주마!$"
 
 Route46_Text_HikerBaileyBeaten:
-	.string "Mercy! You showed me your\n"
-	.string "power!$"
+	.string "졌다!\n"
+	.string "네가 강하다는 것을 알게 됐다!$"
 
 Route46_Text_HikerBaileyAfterBattle:
-	.string "It's over. I don't mind.\n"
-	.string "We HIKERS are like that.$"
+	.string "끝난 일은 마음에 두지 않는다!\n"
+	.string "그것이 등산가의 마음가짐!$"
 
 Route46_Text_CamperTedSeen:
-	.string "I'm raising POKéMON too!\p"
-	.string "Will you battle with me?$"
+	.string "나도 포켓몬을 키우고 있어\n"
+	.string "잠깐 상대해줘!$"
 
 Route46_Text_CamperTedBeaten:
-	.string "Wha…?$"
+	.string "엥?$"
 
 Route46_Text_CamperTedAfterBattle:
-	.string "I did my best but came up\n"
-	.string "short.\p"
-	.string "No excuses--I admit I lost.$"
+	.string "온 힘을 다해도 이기지 못했다면\n"
+	.string "순순히 패배를 인정하겠어!$"
 
 Route46_Text_PicnickerErinSeen:
-	.string "I raise POKéMON too!\p"
-	.string "Will you battle with me?$"
+	.string "나도 포켓몬을 키우고 있어\n"
+	.string "잠깐 상대해줘!$"
 
 Route46_Text_PicnickerErinBeaten:
-	.string "Oh, rats!$"
+	.string "아 분해!$"
 
 Route46_Text_PicnickerErinAfterBattle:
-	.string "I've been to many GYMS, but the\n"
-	.string "GYM in GOLDENROD is my favorite.\p"
-	.string "It's filled with pretty flowers!$"
+	.string "여러 체육관에 가 봤지만\n"
+	.string "금빛시티 체육관이 가장 좋아.\p"
+	.string "예쁜 꽃으로 가득하거든!$"
 
 Route46_Text_ErinRegister:
-	.string "I've been to many GYMS, but the\n"
-	.string "GYM in GOLDENROD is my favorite.\p"
-	.string "It's filled with pretty flowers!$"
+	.string "여러 체육관에 가 봤지만\n"
+	.string "금빛시티 체육관이 가장 좋아.\p"
+	.string "예쁜 꽃으로 가득하거든!$"
 
 Route46_Text_ErinRematchIntro:
-	.string "I raise POKéMON too!\p"
-	.string "Will you battle with me?$"
+	.string "나도 포켓몬을 키우고 있어\n"
+	.string "잠깐 상대해줘!$"
 
 Route46_Text_ErinRematchDefeat:
-	.string "Oh, rats!$"
+	.string "아 분해!$"
 
 Route46_Text_ErinPostRematch:
-	.string "I've been to many GYMS, but the\n"
-	.string "GYM in GOLDENROD is my favorite.\p"
-	.string "It's filled with pretty flowers!$"
+	.string "여러 체육관에 가 봤지만\n"
+	.string "금빛시티 체육관이 가장 좋아.\p"
+	.string "예쁜 꽃으로 가득하거든!$"
 
 Route46_Text_PicnickerErin2Beaten:
 	.string "Aww… I keep losing all the time!\p"
@@ -110,5 +110,5 @@ Route46_Text_PicnickerErin2Beaten:
 	.string "other time.$"
 
 Route46_Text_Sign:
-	.string "ROUTE 46\n"
-	.string "MOUNTAIN RD. AHEAD$"
+	.string "여기는 46번도로\n"
+	.string "이 앞은 마운틴 로드$"

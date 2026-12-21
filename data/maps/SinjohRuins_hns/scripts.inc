@@ -154,21 +154,20 @@ SinjohRuins_StairsScene::
     end
 
 SinjohRuins_Text_StevenGotoStairs1:
-    .string "STEVEN: This could only mean one thing.$"
+	.string "성호: 이것이 뜻하는 건\n"
+	.string "하나뿐이야.$"
 
 SinjohRuins_Text_StevenGotoStairs2:
-    .string "{PLAYER}. We were able to decipher\n"
-    .string "the rest of the glyphs...\p"
-    .string "If the translation is right, \n"
-    .string "the POKéMON at the top of that\l"
-    .string "staircase is the most powerful\l"
-    .string "being in the universe.\p"
-    .string "And it is my duty as former\n"
-    .string "CHAMPION of the HOENN LEAGUE\l"
-    .string "to make sure you are strong\l"
-    .string "enough to face it.\p"
-    .string "Meet me at that landing\n"
-    .string "when you are ready.$"
+	.string "{PLAYER}.\n"
+	.string "남은 문자도 해독했어...\p"
+	.string "해석이 맞는다면 저 계단 위에는\n"
+	.string "우주에서 가장 강력한 존재인\l"
+	.string "포켓몬이 있어.\p"
+	.string "호연리그의 전 챔피언으로서\n"
+	.string "네가 그 포켓몬을 상대할 만큼\l"
+	.string "강한지 확인하는 건 내 의무야.\p"
+	.string "준비가 되면\n"
+	.string "저 계단참으로 와줘.$"
 
 SinjohRuins_Movement_StevenGoesToStairs:
     walk_up
@@ -321,35 +320,36 @@ SinjohRuins_EventScript_StevenBattle::
     return
 
 SinjohRuins_Text_HealParty::
-    .string "STEVEN: Let me heal your POKéMON\n"
-    .string "before you go.$"
+	.string "성호: 가기 전에\n"
+	.string "네 포켓몬을 쉬게 해줄게.$"
 
 SinjohRuins_Text_StevenAfterPlate:
-    .string "STEVEN: Good luck, {PLAYER}\p"
-    .string "Go on, I'm right behind you.$"
+	.string "성호: 행운을 빌어 {PLAYER}.\p"
+	.string "먼저 가. 나도 바로 따라갈게.$"
 
 SinjohRuins_Text_StevenAfterBattle:
-	.string "STEVEN: To think, another trainer \n"
-	.string "would defeat me like this.\p"
-    .string "Incredible.\p"
-	.string "Take this, it's the final plate.$"
+	.string "성호: 다른 트레이너에게\n"
+	.string "이렇게 패배할 줄이야.\p"
+	.string "정말 대단해.\p"
+	.string "받아. 마지막 플레이트야.$"
 
 SinjohRuins_Text_StevenReadytoBattle:
-    .string "STEVEN: {PLAYER}.\p"
-    .string "Ever since I first saw the\n"
-    .string "determination in your eyes,\l"
-    .string "I felt it would lead to this.\p"
-    .string "I will test the bond between you\n"
-    .string "and your POKéMON.\p"
-    .string "Are you ready?$"
+	.string "성호: {PLAYER}.\p"
+	.string "처음 네 눈에서\n"
+	.string "그 결의를 보았을 때부터\l"
+	.string "이렇게 될 것 같았어.\p"
+	.string "너와 포켓몬의 유대감을\n"
+	.string "시험해 보겠어.\p"
+	.string "준비됐니?$"
 
 SinjohRuins_Text_ChallengeSteven:
-	.string "Okay, {PLAYER}{KUN}, if you're going to mount\n"
-	.string "a serious challenge, expect the worst!$"
+	.string "좋아 {PLAYER}{KUN}.\p"
+	.string "진심으로 도전하겠다면\n"
+	.string "단단히 각오하는 게 좋을 거야!$"
 
 SinjohRuins_Text_StevenDefeat:
-	.string "You...\n"
-	.string "You are ready.$"
+	.string "너라면...\n"
+	.string "준비가 됐구나.$"
 
 SinjohRuins_EventScript_Steven::
     msgbox SinjohRuins_Text_StevenAfterPlate, MSGBOX_NPC
@@ -360,5 +360,5 @@ SinjohRuins_EventScript_Sign::
     end
 
 SinjohRuins_Text_Sign:
-    .string "SINJOH RUINS$"
+	.string "신도유적$"
 

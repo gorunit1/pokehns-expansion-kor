@@ -31,6 +31,7 @@
 #include "follower_npc.h"
 #include "gpu_regs.h"
 #include "item.h"
+#include "international_string_util.h"
 #include "lilycove_lady.h"
 #include "main.h"
 #include "map_preview_screen.h"
@@ -1357,11 +1358,11 @@ bool8 ScrCmd_givenamedmon(struct ScriptContext *ctx)
     u8 heldItem[2];
     u8 mailIndex = 0;
 
-    static const u8 sKenyaNickname[] = _("KENYA");
-    static const u8 sKenyaOtName[]   = _("RUDY");
-    static const u8 sShuckieNickname[] = _("SHUCKIE");
-    static const u8 sShuckieOtName[]   = _("KIRK");
-    static const u8 sEeveeOtName[]     = _("BILL");
+    static const u8 sKenyaNickname[POKEMON_NAME_LENGTH + 1] = _("파바리");
+    static const u8 sKenyaOtName[PLAYER_NAME_LENGTH + 1]   = _("유랑");
+    static const u8 sShuckieNickname[POKEMON_NAME_LENGTH + 1] = _("네시");
+    static const u8 sShuckieOtName[PLAYER_NAME_LENGTH + 1]   = _("태훈");
+    static const u8 sEeveeOtName[PLAYER_NAME_LENGTH + 1]     = _("이수재");
 
     static const u16 sKenyaMailWords[MAIL_WORDS_COUNT] = {
         EC_WORD_YUP,
@@ -1452,6 +1453,8 @@ bool8 ScrCmd_givenamedmon(struct ScriptContext *ctx)
                 memset(mailPtr, 0, sizeof(*mailPtr));
                 memcpy(mailPtr->words, sKenyaMailWords, sizeof(sKenyaMailWords));
                 StringCopy(mailPtr->playerName, sKenyaOtName);
+                if (IS_HNS)
+                    PadNameString(mailPtr->playerName, CHAR_SPACE);
                 mailPtr->trainerId[0] = (otId >> 0) & 0xFF;
                 mailPtr->trainerId[1] = (otId >> 8) & 0xFF;
                 mailPtr->trainerId[2] = (otId >> 16) & 0xFF;
@@ -1486,17 +1489,23 @@ bool8 ScrCmd_removenamedmon(struct ScriptContext *ctx)
 {
     u16 giftId = ScriptReadHalfword(ctx);
     const u8 *targetNickname;
+    const u8 *legacyNickname;
 
-    static const u8 sKenyaNickname[]   = _("KENYA");
-    static const u8 sShuckieNickname[] = _("SHUCKIE");
+    static const u8 sKenyaNickname[]   = _("파바리");
+    static const u8 sShuckieNickname[] = _("네시");
+
+    static const u8 sLegacyKenyaNickname[] = _("KENYA");
+    static const u8 sLegacyShuckieNickname[] = _("SHUCKIE");
 
     switch (giftId)
     {
     case 1:
         targetNickname = sKenyaNickname;
+        legacyNickname = sLegacyKenyaNickname;
         break;
     case 2:
         targetNickname = sShuckieNickname;
+        legacyNickname = sLegacyShuckieNickname;
         break;
     default:
         gSpecialVar_Result = MON_CANT_GIVE;
@@ -1523,7 +1532,8 @@ bool8 ScrCmd_removenamedmon(struct ScriptContext *ctx)
             u8 nickname[POKEMON_NAME_LENGTH + 1];
             GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_NICKNAME, nickname);
 
-            if (StringCompare(nickname, targetNickname) == 0)
+            if (StringCompare(nickname, targetNickname) == 0
+             || StringCompare(nickname, legacyNickname) == 0)
             {
                 u16 heldItem = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_HELD_ITEM);
 

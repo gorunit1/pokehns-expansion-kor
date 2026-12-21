@@ -262,106 +262,106 @@ BattleFrontier_BattlePikeThreePathRoom_Movement_HintGiverReturnToPos_hns:
 	step_end
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom1_hns:
-	.string "You are currently in\n"
-	.string "the 1st room…$"
+	.string "현재 손님은\n"
+	.string "1번째 방에 계십니다...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom3_hns:
-	.string "You are currently in\n"
-	.string "the 3rd room…$"
+	.string "현재 손님은\n"
+	.string "3번째 방에 계십니다...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom5_hns:
-	.string "You are currently in\n"
-	.string "the 5th room…$"
+	.string "현재 손님은\n"
+	.string "5번째 방에 계십니다...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom7_hns:
-	.string "You are currently in\n"
-	.string "the 7th room…$"
+	.string "현재 손님은\n"
+	.string "7번째 방에 계십니다...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom9_hns:
-	.string "You are currently in\n"
-	.string "the 9th room…$"
+	.string "현재 손님은\n"
+	.string "9번째 방에 계십니다...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom1_hns1_hns:
-	.string "You are currently in\n"
-	.string "the 11th room…$"
+	.string "현재 11번째 방에\n"
+	.string "계십니다...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom1_hns3_hns:
-	.string "You are currently in\n"
-	.string "the 13th room…$"
+	.string "현재 13번째 방에\n"
+	.string "계십니다...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_ContinueWithChallenge_hns:
-	.string "Will you continue with\n"
-	.string "your challenge?$"
+	.string "이대로 도전을 계속하겠습니까?$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_SaveChallengeAndQuit_hns:
-	.string "Would you like to save your challenge\n"
-	.string "and quit the game for now?$"
+	.string "리포트를 작성하고\n"
+	.string "중단할까요?$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_RetireFromChallenge_hns:
-	.string "Do you wish to retire from your\n"
-	.string "Battle Choice challenge?$"
+	.string "배틀튜브 도전을\n"
+	.string "중지하겠습니까?$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_AwaitingReturnSaveBeforeResume_hns:
-	.string "We've been awaiting your return…\p"
-	.string "Before resuming your Battle Choice\n"
-	.string "challenge, let me save the game…$"
+	.string "돌아오시길 기다리고 있었습니다...\p"
+	.string "도전을 재개하기 전에\n"
+	.string "리포트를 작성하겠습니다...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_PleaseEnjoyChallenge_hns:
-	.string "Please do enjoy your Battle Choice\n"
-	.string "challenge…$"
+	.string "그럼 계속해서\n"
+	.string "게임을 즐겨 주십시오...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_SavingYourData_hns:
-	.string "I am saving your data…\n"
-	.string "A little time, please…$"
+	.string "리포트를 작성하고 있습니다...\n"
+	.string "잠시 기다려 주십시오...$"
 
 BattleFrontier_BattlePike_Text_PathBlockedNoTurningBack_hns:
 	.string "The path is blocked!\n"
 	.string "And there is no turning back…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_FindingItDifficultToChoose_hns:
-	.string "I beg your pardon, but…\p"
-	.string "Are you perhaps finding it difficult\n"
-	.string "to choose your path?$"
+	.string "... 손님...\p"
+	.string "실례지만 어느 길로 갈지\n"
+	.string "고민하고 계신가요...?$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_ApologizeForImpertinence_hns:
-	.string "I see…\n"
-	.string "I apologize for my impertinence…$"
+	.string "그렇습니까...\n"
+	.string "실례했습니다...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutRightPath_hns:
-	.string "Ah, let me see… There is something\n"
-	.string "about the path on the right…$"
+	.string "그렇군요...\n"
+	.string "... 저는 오른쪽 길에서...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutCenterPath_hns:
-	.string "Ah, let me see… There is something\n"
-	.string "about the path in the center…$"
+	.string "그렇군요...\n"
+	.string "... 저는 가운데 길에서...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutLeftPath_hns:
-	.string "Ah, let me see… There is something\n"
-	.string "about the path on the left…$"
+	.string "그렇군요...\n"
+	.string "... 저는 왼쪽 길에서...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_AromaOfPokemon_hns:
-	.string "It seems to have the distinct aroma\n"
-	.string "of POKéMON wafting around it…$"
+	.string "포켓몬의 냄새가\n"
+	.string "나는 듯한\l"
+	.string "기분이 듭니다만...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_PresenceOfPeople_hns:
-	.string "Is it… A TRAINER?\n"
-	.string "I sense the presence of people…$"
+	.string "트레이너... 인가요...?\n"
+	.string "사람의 기척을 느꼈습니다만...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_HeardWhispering_hns:
-	.string "I seem to have heard something…\n"
-	.string "It may have been whispering…$"
+	.string "뭔가가 속삭이는 듯한 소리가\n"
+	.string "들렸습니다만...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_WaveOfNostaliga_hns:
-	.string "For some odd reason, I felt a wave\n"
-	.string "of nostalgia coming from it…$"
+	.string "어째서인지 조금 그리운\n"
+	.string "분위기를 느낍니다만...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_TerrifyingEvent_hns:
-	.string "I am sorry to say…\p"
-	.string "A terrifying event, yes, a horrible one,\n"
-	.string "is about to befall you…\p"
-	.string "I urge you to pay the utmost care\n"
-	.string "and prepare for the worst…$"
+	.string "손님...\p"
+	.string "이 앞에서 매우\n"
+	.string "무서운 일이 손님을\l"
+	.string "기다리고 있을 겁니다...\p"
+	.string "각오해 주세요...$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_DreadfulPresence_hns:
-	.string "From every path I sense a dreadful\n"
-	.string "presence…$"
+	.string "... 어느 길에서나\n"
+	.string "무서운 기척이 느껴집니다...$"

@@ -904,9 +904,9 @@ NewBarkTown_Lab_Text_ElmWaitingEggHatch:
 	.string "태어날 거다!$"
 
 NewBarkTown_Lab_Text_ElmThoughtEggHatched:
-	.string "{PLAYER}? I thought the EGG\n"
-	.string "hatched.\p"
-	.string "Where is the POKéMON?$"
+	.string "공박사: 엥 {PLAYER}{K_AYA}\n"
+	.string "알이 부화했는데\l"
+	.string "포켓몬은 어디 있느냐?$"
 
 NewBarkTown_Lab_Text_ShowTogepi1:
 	.string "공박사: 어이 {PLAYER}{K_AYA}\n"

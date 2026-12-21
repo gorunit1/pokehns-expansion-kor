@@ -89,32 +89,32 @@ CianwoodCity_EventScript_ChucksWifeAlreadyHasFly::
 	end
 
 CianwoodCity_Text_ChucksWifeEasierToFly:
-	.string "You crossed the sea to get here?\p"
-	.string "That must have been hard.\p"
-	.string "It would be much easier if your\n"
-	.string "POKéMON knew how to FLY...$"
+	.string "저 바다를 건너온 거니?\n"
+	.string "그거 큰일이었겠구나.\p"
+	.string "포켓몬이 하늘을 나는 기술을\n"
+	.string "배우고 있다면 편할 텐데 말이지..$"
 
 CianwoodCity_Text_ChucksWifeBeatChuck:
-	.string "But you can't use FLY without this\n"
-	.string "city's GYM BADGE.\p"
-	.string "If you beat the GYM LEADER here,\n"
-	.string "come see me.\p"
-	.string "I'll have a nice gift for you.$"
+	.string "체육관 배지가 없으면 사용할 수 없단다.\n"
+	.string "너 이 마을 체육관 관장에게\l"
+	.string "이기고 다시 들러주렴.\l"
+	.string "좋은 걸 줄게$"
 
 CianwoodCity_Text_ChucksWifeGiveHM:
-	.string "That's CIANWOOD's GYM BADGE!\p"
-	.string "Then you should take this HM.$"
+	.string "그것은 진청시티의 체육관 배지!\p"
+	.string "자 이 비전머신을\n"
+	.string "가지고 가렴.$"
 
 CianwoodCity_Text_ChucksWifeFlySpeech:
-	.string "Teach FLY to your POKéMON.\p"
-	.string "You will be able to FLY instantly\n"
-	.string "to anywhere you have visited.$"
+	.string "공중날기를 배우게 하면\n"
+	.string "지금까지 간 적 있는 장소에\l"
+	.string "한 번에 갈 수 있게 된단다.$"
 
 CianwoodCity_Text_ChucksWifeChubby:
-	.string "My husband lost to you, so he needs\n"
-	.string "to train harder.\p"
-	.string "That's good, since he was getting\n"
-	.string "a little chubby.$"
+	.string "후후후 우리 남편\n"
+	.string "너한테 지고 나서 특훈 중이야.\p"
+	.string "좋은 일이야 요즘\n"
+	.string "배가 나오기 시작했거든.$"
 
 CianwoodCity_EventScript_Youngster::
 	lock
@@ -125,8 +125,8 @@ CianwoodCity_EventScript_Youngster::
 	end
 
 CianwoodCity_Text_Youngster:
-	.string "If you use FLY, you can get back\n"
-	.string "to OLIVINE instantly.$"
+	.string "공중날기 기술을 쓸 수 있으면\n"
+	.string "담청시티에도 한 번에 갈 수 있어!$"
 
 CianwoodCity_EventScript_PokefanM::
 	lock
@@ -137,11 +137,11 @@ CianwoodCity_EventScript_PokefanM::
 	end
 
 CianwoodCity_Text_PokefanM:
-	.string "Boulders to the north of town can\n"
-	.string "be crushed.\p"
-	.string "They may be hiding something.\p"
-	.string "Your POKéMON could use ROCK SMASH\n"
-	.string "to break them.$"
+	.string "마을의 북쪽에 있는 바위를 깨뜨리면\n"
+	.string "여러 가지 것들이 나오지.\p"
+	.string "바위를 부수고 싶으면\n"
+	.string "포켓몬에게 바위깨기를\l"
+	.string "시키면 된단다.$"
 
 CianwoodCity_EventScript_Lass::
 	lock
@@ -152,8 +152,9 @@ CianwoodCity_EventScript_Lass::
 	end
 
 CianwoodCity_Text_Lass:
-	.string "CHUCK, the GYM LEADER, spars with\n"
-	.string "his fighting POKéMON.$"
+	.string "체육관 관장인 사도님은\n"
+	.string "격투포켓몬을 키우는데\l"
+	.string "본인이 포켓몬의 상대를 해$"
 
 CianwoodCity_EventScript_SuicuneTrigger::
 	lock
@@ -271,32 +272,35 @@ CianwoodCity_Movement_Eusine3:
 	step_end
 
 CianwoodCity_Text_EusineSuicune:
-	.string "EUSINE: Yo, {PLAYER}.\p"
-	.string "Wasn't that SUICUNE just now?\p"
-	.string "I only caught a quick glimpse, but\n"
-	.string "I thought I saw SUICUNE running on\l"
-	.string "the waves.\p"
-	.string "SUICUNE is beautiful and grand.\p"
-	.string "And it races through towns and\n"
-	.string "roads at simply awesome speeds.\p"
-	.string "It's wonderful…\p"
-	.string "I want to see SUICUNE up close…\p"
-	.string "I've decided.\p"
-	.string "I'll battle you as a trainer to\n"
-	.string "earn SUICUNE's respect!\p"
-	.string "Come on, {PLAYER}. Let's battle now!$"
+	.string "수호: 여어 {PLAYER}{K_AYA}.\p"
+	.string "지금 그거...\n"
+	.string "스이쿤 아니었어?\p"
+	.string "조금밖에 안 보였지만\n"
+	.string "스이쿤이 바다 위를\l"
+	.string "달리고 있는 것처럼 보였어...\p"
+	.string "스이쿤은 아름답고 늠름해.\p"
+	.string "게다가 엄청난 스피드로\n"
+	.string "마을이나 도로를 뛰어다니지.\p"
+	.string "대단해.\p"
+	.string "나도 좀 더 가까이에서\n"
+	.string "스이쿤을 보고 싶은데...\p"
+	.string "좋아!\p"
+	.string "트레이너인 너와 싸워서\n"
+	.string "나도 스이쿤에게 인정받겠어.\p"
+	.string "바로 승부다!\n"
+	.string "간다 {PLAYER}{K_AYA}!$"
 
 CianwoodCity_Text_EusineBeaten:
-	.string "I hate to admit it, but you win.$"
+	.string "분하지만 나의 패배다!$"
 
 CianwoodCity_Text_EusineAfter:
-	.string "You're amazing, {PLAYER}!\p"
-	.string "No wonder POKéMON gravitate to you.\p"
-	.string "I get it now.\p"
-	.string "I'm going to keep searching for\n"
-	.string "SUICUNE.\p"
-	.string "I'm sure we'll see each other again.\p"
-	.string "See you around!$"
+	.string "굉장하군 {PLAYER}{K_AYA}!\p"
+	.string "포켓몬이 너에게 이끌리는 이유를\n"
+	.string "이제 조금 알 것 같아.\p"
+	.string "어쨌건 나는 이대로\n"
+	.string "스이쿤을 계속 찾아보겠어.\p"
+	.string "너하고는 또 어딘가에서\n"
+	.string "만날지도 모르겠구나. 그럼!$"
 
 CianwoodCity_EventScript_CitySign::
 	lock
@@ -306,8 +310,8 @@ CianwoodCity_EventScript_CitySign::
 	end
 
 CianwoodCity_Text_Sign:
-	.string "CIANWOOD CITY\p"
-	.string "A Port Surrounded by Rough Seas$"
+	.string "여기는 진청시티\p"
+	.string "거친 바다에 둘러싸인 항구$"
 
 CianwoodCity_EventScript_GymSign::
 	lock
@@ -317,9 +321,9 @@ CianwoodCity_EventScript_GymSign::
 	end
 
 CianwoodCity_Text_GymSign:
-	.string "CIANWOOD CITY POKéMON GYM\p"
-	.string "LEADER: CHUCK\p"
-	.string "His Roaring Fists Do the Talking$"
+	.string "진청시티 포켓몬체육관\n"
+	.string "관장 사도\l"
+	.string "꽉 쥔 주먹으로 대화하는 남자$"
 
 CianwoodCity_EventScript_Pharmacy::
 	lock
@@ -329,9 +333,9 @@ CianwoodCity_EventScript_Pharmacy::
 	end
 
 CianwoodCity_Text_PharmacySign:
-	.string "500 Years of Tradition\p"
-	.string "CIANWOOD CITY PHARMACY\p"
-	.string "We Await Your Medicinal Queries$"
+	.string "창업 500년 전통\p"
+	.string "진청 약국\p"
+	.string "약에 대해 물어보세요$"
 
 CianwoodCity_EventScript_CaveSign::
 	lock
@@ -349,10 +353,10 @@ CianwoodCity_EventScript_Engineer::
 	end
 
 CianwoodCity_Text_Safari:
-	.string "CLIFF EDGE CAVE\n"
-	.string "Road to the SAFARI ZONE.$"
+	.string "낭떠러지동굴\n"
+	.string "사파리존으로 가는 길$"
 
 CianwoodCity_Text_Engineer:
-	.string "This path is under construction.\n"
-	.string "We're getting the new SAFARI ZONE\l"
-	.string "up and running!$"
+	.string "이 길은 공사 중이야.\n"
+	.string "새 사파리존을\l"
+	.string "열 준비를 하고 있어!$"

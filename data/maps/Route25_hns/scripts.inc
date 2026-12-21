@@ -26,12 +26,13 @@ Route25_EventScript_MistyRematch::
     end
 
 Route25_Text_Misty:
-    .string "MISTY: I love the sunset here!\n"
-	.string "It gives me the courage to go on,\l"
-	.string "you know?\p"
-	.string "Right!\p"
-	.string "If you're ready for a real splash,\n"
-	.string "meet me at the FIGHTING DOJO!$"
+	.string "이슬: 여기에서 보는 저녁놀을\n"
+	.string "정말 좋아해!\p"
+	.string "내일도 힘내자\n"
+	.string "그런 기분이 들거든!\p"
+	.string "맞아!\p"
+	.string "다시 승부할 준비가 됐다면\n"
+	.string "격투 도장에서 만나!$"
 
 Route25_EventScript_Dudley::
 	trainerbattle_single TRAINER_DUDLEY_HNS, Route25_Text_SchoolboyDudleySeen, Route25_Text_SchoolboyDudleyBeaten
@@ -191,31 +192,32 @@ Route25_Trigger_SuicuneLeftLeft::
 	goto Route25_Trigger_SuicuneLeft
 
 Route25_Text_Eusine1:
-	.string "EUSINE: Puff, puff...\n"
-	.string "I am... no match for you.\p"
-	.string "...As I predicted.\n"
-	.string "..........................\l"
-	.string "... Go ahead.\p"
-	.string "Since I met you in the BURNED TOWER\n"
-	.string "at ECRUTEAK CITY, I've sort of\l"
-	.string "known that SUICUNE would choose\l"
-	.string "you.$"
+	.string "수호: 하아 하아...\n"
+	.string "역시 너한테는\l"
+	.string "이길 수 없었군...\p"
+	.string "...... ...... ......\n"
+	.string "...괜찮아 신경 쓰지 마\p"
+	.string "인주시티의 불탄탑에서\n"
+	.string "처음 만났을 때부터\l"
+	.string "왠지는 모르지만 알고 있었어\p"
+	.string "스이쿤은 분명\n"
+	.string "너를 선택할 거라고$"
 
 Route25_Text_Eusine2:
-	.string "Take a look at it!\p"
-	.string "SUICUNE is waiting for you!\n"
-	.string "It has been waiting for a battle\l"
-	.string "with a worthy trainer to whom it\l"
-	.string "can entrust itself.$"
+	.string "수호: 자 잘 보라고!\n"
+	.string "스이쿤이 기다리잖아!\l"
+	.string "자신의 몸을 맡길 수 있을 만한\l"
+	.string "힘을 가진 트레이너와\l"
+	.string "온 힘을 다해 배틀하기를!$"
 
 Route25_Text_Eusine3:
-	.string "{PLAYER}...\n"
-	.string "You two are truly amazing...\p"
-	.string "I have never seen a battle this\n"
-	.string "intense!\l"
-	.string "I have no regrets...\p"
-	.string "Farewell, SUICUNE!\n"
-	.string "Farewell... {PLAYER}!$"
+	.string "{PLAYER}{K_AYA}...\n"
+	.string "정말 훌륭했어...\p"
+	.string "이런 멋진 배틀을\n"
+	.string "보여줬으니까\l"
+	.string "더 이상 후회는 없어...\p"
+	.string "안녕 스이쿤!\n"
+	.string "안녕... {PLAYER}{K_AYA}!$"
 
 Route25_EventScript_Eusine::
 	msgbox Route25_Text_Eusine2, MSGBOX_NPC
@@ -384,126 +386,130 @@ Route25_Movement_MistyWalkToPlayerLeft:
 	step_end
 
 Route25_Text_MistyDate:
-	.string "MISTY: Aww! Why did you have to\n"
-	.string "show up and bug us now?\p"
-	.string "Do you know what they call\n"
-	.string "people like you?\p"
-	.string "Pests! You heard me right,\n"
-	.string "pest!\p"
-	.string "…\p"
-	.string "…Oh? Those BADGES you have…\n"
-	.string "Are they JOHTO GYM BADGES?\p"
-	.string "If you have eight, you must be\n"
-	.string "good.\p"
-	.string "OK, then. Come to CERULEAN GYM.\p"
-	.string "I'll be happy to take you on.\p"
-	.string "I'm MISTY, the GYM LEADER in\n"
-	.string "CERULEAN.$"
+	.string "이슬: 에잇!\n"
+	.string "뭐야 갑자기 나타나서!\p"
+	.string "너 같은 애를 뭐라고 하는지\n"
+	.string "알고 있니?\l"
+	.string "눈치 없는 촐랑이라고 한단다!\p"
+	.string "...... ...... ......\n"
+	.string "......어라? 네가 가진 배지\l"
+	.string "혹시 성도의 체육관 배지니?\p"
+	.string "8개를 가지고 있다는 것은\n"
+	.string "꽤나 실력 있다는 이야기군...!\p"
+	.string "좋아!\n"
+	.string "블루시티 체육관으로 오시지!\l"
+	.string "상대를 해줄 테니까!\p"
+	.string "나는 이슬!\n"
+	.string "블루시티의 체육관 관장이야!$"
 
 Route25_Text_SchoolboyDudleySeen:
-	.string "Beat the six of us trainers to\n"
-	.string "win a fabulous prize!\p"
-	.string "Think you've got what it takes?$"
+	.string "6명을 쓰러뜨리면\n"
+	.string "호화로운 상품을 받을 수 있다!\p"
+	.string "자!\n"
+	.string "네가 해낼 수 있을까?$"
 
 Route25_Text_SchoolboyDudleyBeaten:
-	.string "Whoo! Good stuff.$"
+	.string "꽤 잘하는데.$"
 
 Route25_Text_SchoolboyDudleyAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "온 힘을 기울였으니까\n"
+	.string "후회는 없어!$"
 
 Route25_Text_LassEllenSeen:
-	.string "I'm second.\n"
-	.string "Now it's serious!$"
+	.string "2번째 상대는 나!\n"
+	.string "지금부터가 진짜 승부라고!$"
 
 Route25_Text_LassEllenBeaten:
-	.string "How could I lose?$"
+	.string "믿을 수 없어.$"
 
 Route25_Text_LassEllenAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "온 힘을 기울였으니까\n"
+	.string "후회는 없어!$"
 
 Route25_Text_SchoolboyJoeSeen:
-	.string "Here's No. 3!\n"
-	.string "I won't be easy.$"
+	.string "3번째 상대 등장!\n"
+	.string "그렇게 쉽게 풀리진 않을 거야!$"
 
 Route25_Text_SchoolboyJoeBeaten:
-	.string "Ow! Stomped flat!$"
+	.string "해롱해롱 더는 안 되겠어.$"
 
 Route25_Text_SchoolboyJoeAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "온 힘을 기울였으니까\n"
+	.string "후회는 없어!$"
 
 Route25_Text_LassLauraSeen:
-	.string "I'm No. 4!\n"
-	.string "Getting tired?$"
+	.string "4번째 상대는 나야!\n"
+	.string "슬슬 지치지 않았니?$"
 
 Route25_Text_LassLauraBeaten:
-	.string "I lost too…$"
+	.string "나도 진 거네.$"
 
 Route25_Text_LassLauraAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "온 힘을 기울였으니까\n"
+	.string "후회는 없어!$"
 
 Route25_Text_CamperLloydSeen:
-	.string "OK! I'm No. 5.\n"
-	.string "I'll stomp you!$"
+	.string "좋아! 5번째는\n"
+	.string "내가 상대해주마!$"
 
 Route25_Text_CamperLloydBeaten:
-	.string "Whoa! Too much.$"
+	.string "대단하군!$"
 
 Route25_Text_CamperLloydAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "온 힘을 기울였으니까\n"
+	.string "후회는 없어!$"
 
 Route25_Text_LassShannonSeen:
-	.string "I'm the last in line, but I tell\n"
-	.string "you, I'm tough!$"
+	.string "6번째는 상대는 나!\n"
+	.string "마지막이지만 상대하기 어려울걸!$"
 
 Route25_Text_LassShannonBeaten:
-	.string "You're kidding.$"
+	.string "이건 거짓말이야!$"
 
 Route25_Text_LassShannonAfter:
-	.string "I did my best.\n"
-	.string "I have no regrets.$"
+	.string "온 힘을 기울였으니까\n"
+	.string "후회는 없어!$"
 
 Route25_Text_SupernerdPatSeen:
-	.string "Mufufufu…\p"
-	.string "I have nothing to do with the\n"
-	.string "six-pack trainers.\p"
-	.string "I waited here to beat you when\n"
-	.string "you were tired out by all the\l"
-	.string "battles.$"
+	.string "훗훗훗...\p"
+	.string "나는 6명 쓰러뜨리기와는\n"
+	.string "아무 관계도 없는 남자\p"
+	.string "싸움을 끝내고 난 후\n"
+	.string "지친 너를 쓰러뜨리기 위해\l"
+	.string "여기에서 기다리고 있었다!$"
 
 Route25_Text_SupernerdPatBeaten:
-	.string "Aren't you tired at all?$"
+	.string "이럴 수가!\n"
+	.string "너는 지칠 줄 모른단 말인가!?$"
 
 Route25_Text_SupernerdPatAfter:
-	.string "I'm sorry… I won't cheat\n"
-	.string "anymore…$"
+	.string "미안합니다...\n"
+	.string "이제 비겁한 행동은 하지 않겠습니다!$"
 
 Route25_Text_CooltrainerKevinNugget:
-	.string "You took on one more battle than\n"
-	.string "you expected, but you won\l"
-	.string "anyway.\p"
-	.string "As promised, you win a prize.$"
+	.string "어쩌다 한 명 더\n"
+	.string "상대하게 되었지만\l"
+	.string "넌 훌륭하게 승리했어!\p"
+	.string "약속대로\n"
+	.string "상품을 줄게!$"
 
 Route25_Text_CooltrainerKevinSeen:
-	.string "But after seeing how you battle,\n"
-	.string "I want to see how I'll fare.\p"
-	.string "How about it? Let me take you\n"
-	.string "on.$"
+	.string "...그런데\n"
+	.string "너의 배틀을 보고 있으려니\l"
+	.string "나도 싸우고 싶어졌어.\p"
+	.string "꼭 나와 승부해줘!\n"
+	.string "간다!$"
 
 Route25_Text_CooltrainerKevinBeaten:
-	.string "I've never had a battle this\n"
-	.string "good!$"
+	.string "이렇게 좋은 승부는\n"
+	.string "처음이다!$"
 
 Route25_Text_CooltrainerKevinAfter:
-	.string "That was a great battle!\p"
-	.string "You and your POKéMON are truly\n"
-	.string "outstanding!$"
+	.string "훌륭한 시합이었어!\p"
+	.string "너와 너의 포켓몬들은\n"
+	.string "정말 강해!$"
 
 Route25_Text_BillsHouseSign:
-	.string "SEA COTTAGE\n"
-	.string "BILL'S HOUSE$"
+	.string "여기는 호수공원의 오두막\n"
+	.string "이수재의 집$"
 

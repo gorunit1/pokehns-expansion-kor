@@ -29,22 +29,20 @@ OlivineCity_EventScript_BaobaCall::
 	end
 
 OlivineCity_Text_BaobaName:
-	.string "BAOBA$"
+	.string "바오바$"
 
 OlivineCity_Text_Baoba:
-	.string "{PLAYER}!\p"
-	.string "This is WARDEN BAOBA.\p"
-	.string "Sorry to have kept you waiting.\n"
-	.string "We've finally opened the\l"
-	.string "SAFARI ZONE!\p"
-	.string "Do you know where it is?\p"
-	.string "You know the GATE inside the cavern\n"
-	.string "in CIANWOOD CITY?\p"
-	.string "If you go through there and walk for\n"
-	.string "a short while, you should soon see\l"
-	.string "the SAFARI ZONE!\p"
-	.string "We're a little out of the way, but\n"
-	.string "please come visit!$"
+	.string "{PLAYER}{K_AYA}!\n"
+	.string "바오바원장이다.\p"
+	.string "이야- 오래 기다리게 했구나!\n"
+	.string "드디어 오픈했단다 사파리가.\p"
+	.string "장소는 알고 있느냐?\p"
+	.string "진청시티의 바위굴을\n"
+	.string "이용한 게이트가 있잖느냐?\p"
+	.string "그곳을 빠져나와 조금 걸으면\n"
+	.string "바로 도착할 것이다 사파리에!\p"
+	.string "꽤 외진 곳에 있지만\n"
+	.string "꼭 놀러 오너라!$"
 
 OlivineCity_EventScript_CityTrigger:: @FLAGHEAP
 	setflag FLAG_HIDE_OLIVINE_CITY_GYM_JASMINE
@@ -156,23 +154,24 @@ OlivineCity_Movement_SilverLeave:
 	step_end
 
 OlivineCity_Text_SilverEncounter:
-	.string "You again?\n"
-	.string "There's no need to be alert.\p"
-	.string "I don't bother with wimps\n"
-	.string "like you.\p"
-	.string "Speaking of weaklings, the\n"
-	.string "city's GYM LEADER isn't here,\l"
-	.string "and is supposedly taking care\l"
-	.string "of a sick POKéMON at the\l"
-	.string "LIGHTHOUSE.\p"
-	.string "Humph! Boo-hoo!\n"
-	.string "Just let sick POKéMON go!\p"
-	.string "A POKéMON that can't battle\n"
-	.string "is worthless!\p"
-	.string "Why don't you go train at the\n"
-	.string "LIGHTHOUSE?\p"
-	.string "Who knows? It may make you a\n"
-	.string "bit of a better Trainer!$"
+	.string "...또 너냐.\p"
+	.string "뭘 또 싸울 준비를 하고 있어?\n"
+	.string "나는 너처럼\l"
+	.string "약한 녀석과 상대하지 않아.\p"
+	.string "...약한 얘길 하니 생각나는 건데\n"
+	.string "이곳의 체육관 관장은 지금 없다.\p"
+	.string "등대에서 약해진\n"
+	.string "포켓몬을 돌보고 있다고.\p"
+	.string "...흥! 바보 같으니.\n"
+	.string "약해진 포켓몬 따위\l"
+	.string "내버려 두면 되는 거야.\p"
+	.string "싸우지 못하는 포켓몬은\n"
+	.string "아무 가치도 없으니까.\p"
+	.string "너 등대에서\n"
+	.string "수행을 해보는 게 어때?\p"
+	.string "조금은 자기 몫을 하는\n"
+	.string "트레이너처럼\l"
+	.string "될지도 모르지.$"
 
 OlivineCity_EventScript_Sailor1::
 	lock
@@ -261,74 +260,67 @@ OlivineCity_EventScript_EonTicketWomanAfter::
 	end
 
 OlivineCity_Text_CafeSign:
-	.string "OLIVINE CAFE\n"
-	.string "WHERE STRONG SAILORS ENJOY\l"
-	.string "HEARTY MEALS OF STRENGTH$"
+	.string "담청식당\n"
+	.string "힘센 뱃사람들이 즐기는\l"
+	.string "힘이 솟는 든든한 식사$"
 
 OlivineCity_Text_EonTicketWoman1:
-	.string "My name is MARY!\p"
-	.string "Just kidding, but I love MARY's\n"
-	.string "radio show!$"
+	.string "내 이름은 호두!\p"
+	.string "...농담이야. 호두의 라디오 방송을\n"
+	.string "정말 좋아하거든!$"
 
 OlivineCity_Text_EonTicketWoman2:
-	.string "You must be {PLAYER}!!!\p"
-	.string "Oh my goodness! The champion!\p"
-	.string "I heard about you on MARY's\n"
-	.string "radio show!\p"
-	.string "Here, take this!$"
+	.string "네가 바로 {PLAYER}{K_I}구나!!!\p"
+	.string "세상에! 챔피언이라니!\p"
+	.string "호두의 라디오 방송에서\n"
+	.string "네 얘기를 들었어!\p"
+	.string "자 이걸 받아!$"
 
 OlivineCity_Text_EonTicketWoman3:
-	.string "I can't believe I met the\n"
-	.string "champion!!!$"
+	.string "챔피언을 만나다니\n"
+	.string "믿을 수가 없어!!!$"
 
 OlivineCity_Text_Sailor1:
-	.string "Dark roads are dangerous\n"
-	.string "at night.\p"
-	.string "But in the pitch-black of\n"
-	.string "night, the sea is even more\l"
-	.string "treacherous!\p"
-	.string "Without the beacon of the\n"
-	.string "LIGHTHOUSE to guide it,\l"
-	.string "no ship can sail.$"
+	.string "어두운 밤길은 위험!\n"
+	.string "어두운 바다도 위험이 잔뜩!\p"
+	.string "등대의 불빛이 없으면\n"
+	.string "배가 움직일 수 없단다.$"
 
 OlivineCity_Text_YoungsterPokegear:
-	.string "That thing you have--\n"
-	.string "it's a POKéGEAR, right?\l"
-	.string "Wow, that's cool.$"
+	.string "네가 가진 그거\n"
+	.string "포켓기어이지?\l"
+	.string "좋겠다 멋진데.$"
 
 OlivineCity_Text_YoungsterPokedex:
 	.string "Wow, you have a POKéDEX!\p"
 	.string "That is just so awesome.$"
 
 OlivineCity_Text_Sailor2:
-	.string "The league has JASMINE\n"
-	.string "pegged as the sixth\l"
-	.string "strongest GYM LEADER!\p"
-	.string "Hah! That's a load of crud.\p"
-	.string "There's no way PRYCE could\n"
-	.string "hurt JASMINE's STEEL-type\l"
-	.string "POKéMON!\p"
-	.string "Bureaucracy if you ask me.\p"
-	.string "She's something to be feared,\n"
-	.string "that's for sure!$"
+	.string "리그에서는 규리를 여섯 번째로\n"
+	.string "강한 관장이라고 평가했대!\p"
+	.string "하! 말도 안 되는 소리야.\p"
+	.string "류옹이 규리의 강철타입\n"
+	.string "포켓몬을 이길 수 있을 리 없잖아!\p"
+	.string "내 생각엔 그저 행정상 평가일 뿐이야.\p"
+	.string "어쨌든 두려운 상대인 건 확실해!$"
 
 OlivineCity_Text_Sign:
-	.string "OLIVINE CITY\p"
-	.string "The Port Closest to Foreign Lands$"
+	.string "여기는 담청시티\p"
+	.string "외국과 가장 가까운 항구$"
 
 OlivineCity_Text_PortSign:
-	.string "OLIVINE PORT\n"
-	.string "FAST SHIP PIER$"
+	.string "여기는 담청시티의 항구\n"
+	.string "쾌속선 타는 곳$"
 
 OlivineCity_Text_GymSign:
-	.string "OLIVINE CITY POKéMON GYM\n"
-	.string "LEADER: JASMINE\p"
-	.string "The Steel-Clad Defense Girl$"
+	.string "담청시티 포켓몬체육관\n"
+	.string "관장 규리\l"
+	.string "철벽 방어의 여자아이$"
 
 OlivineCity_Text_LighthouseSign:
-	.string "OLIVINE LIGHTHOUSE\n"
-	.string "Also known as the GLITTER\l"
-	.string "LIGHTHOUSE$"
+	.string "여기는 담청시티의 등대\p"
+	.string "다른 이름으로 빛남의 등대\n"
+	.string "라고 불리고 있습니다$"
 
 OlivineCity_Text_BattleTowerSign:
 	.string "TRAINER HILL and\n"
@@ -336,4 +328,4 @@ OlivineCity_Text_BattleTowerSign:
 	.string "Opening Now!$"
 
 OlivineCity_Text_Machoke:
-	.string "MACHOKE: CHO!$"
+	.string "근육몬: 근육 우오오!$"

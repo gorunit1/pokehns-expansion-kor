@@ -97,29 +97,30 @@ EcruteakCity_PokemonCenter_Movement_BillBot:
 
 
 EcruteakCity_PokemonCenter1F_Text_Bill1:
-	.string "Hi, I'm BILL. And who are you?\p"
-	.string "Hmm, {PLAYER}, huh?\n"
-	.string "You've come at the right time.$"
+	.string "이수재: 나는 이수재.\n"
+	.string "너는...?\p"
+	.string "흐음 {PLAYER}{K_I}라고 하는군.\n"
+	.string "때맞춰 잘 왔어.$"
 
 EcruteakCity_PokemonCenter1F_Text_Bill2:
-	.string "I just finished adjustments on my\n"
-	.string "POKéMON STORAGE SYSTEM.\p"
-	.string "You know that PC you use to store\n"
-	.string "all your POKéMON?\p"
-	.string "I developed that myself!\p"
-	.string "Now that I've installed this one,\n"
-	.string "my PC is running at all\l"
-	.string "POKéMON CENTERS in JOHTO and KANTO.\p"
-	.string "I have to hurry on back to\n"
-	.string "GOLDENROD and see my folks. Feel\l"
-	.string "free to visit anytime!\p"
-	.string "Buh-bye!$"
+	.string "지금 막 포켓몬 보관 시스템의\n"
+	.string "조정을 마쳤어.\p"
+	.string "너도 포켓몬을 맡겨둘 때\n"
+	.string "쓰는 그 PC 알지?\p"
+	.string "내가 직접 개발한 거야!\p"
+	.string "이걸 설치하고 나니\n"
+	.string "성도와 관동의 모든 포켓몬센터에서\l"
+	.string "내 PC를 쓸 수 있게 됐어.\p"
+	.string "얼른 금빛시티로 돌아가서\n"
+	.string "부모님을 뵈어야겠네.\l"
+	.string "언제든 놀러 와!\p"
+	.string "그럼 바이바이!$"
 
 EcruteakCity_PokemonCenter1F_Text_PokefanM:
-	.string "The way the KIMONO GIRLS dance is\n"
-	.string "marvelous.\p"
-	.string "Just like the way they use their\n"
-	.string "POKéMON.$"
+	.string "전통무용수는 아름답군.\p"
+	.string "포켓몬을 다루는 모습도\n"
+	.string "춤을 추는 모습도\l"
+	.string "정말이지 아름다워...$"
 
 EcruteakCity_PokemonCenter1F_Text_PokefanM_Mobile:
 	.string "You must be hoping to battle more\n"
@@ -130,13 +131,14 @@ EcruteakCity_PokemonCenter1F_Text_PokefanM_Mobile:
 	.string "It's a little past OLIVINE CITY.$"
 
 EcruteakCity_PokemonCenter1F_Text_CooltrainerF:
-	.string "MORTY, the GYM LEADER, is soooo\n"
-	.string "cool.\p"
-	.string "His POKéMON are really tough too.$"
+	.string "체육관 관장인 유빈님\n"
+	.string "정말 멋져\l"
+	.string "쿨한 점이 좋아\p"
+	.string "게다가 포켓몬도\n"
+	.string "정말 강하니까$"
 
 EcruteakCity_PokemonCenter1F_Text_GymGuide:
-	.string "LAKE OF RAGE…\p"
-	.string "The appearance of a GYARADOS\n"
-	.string "swarm…\p"
-	.string "I smell a conspiracy. I know it!$"
+	.string "분노의 호수...\n"
+	.string "빨간 갸라도스의 출현...\l"
+	.string "뭔가 사건 냄새가 나는데$"
 

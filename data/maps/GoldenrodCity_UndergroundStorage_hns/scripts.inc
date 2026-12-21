@@ -48,64 +48,69 @@ GoldenrodCity_UndergroundStorage_EventScript_Item_MaxEther::
     end
 
 RadioTowerBasement_Text_GruntM24Seen:
-    .string "How did you get this far?\p"
-    .string "I guess it can't be helped. I'll\n"
-    .string "dispose of you.$"
+	.string "설마 여기까지 올 줄이야...\p"
+	.string "어쩔 수 없지.\n"
+	.string "내가 끝장내주겠어!$"
 
 RadioTowerBasement_Text_GruntM24Beaten:
-    .string "I got disposed of…$"
+	.string "끝장나 버렸다!$"
 
 RadioTowerBasement_Text_GruntM24After:
-    .string "TEAM ROCKET will keep going, waiting\n"
-    .string "for the return of GIOVANNI.\p"
-    .string "We'll do whatever it takes.$"
+	.string "우리는 비주기님이\n"
+	.string "돌아오실 때까지\l"
+	.string "로켓단을 지킬 거다.\p"
+	.string "그 어떤 짓을 해서라도 말이다.$"
 
 RadioTowerBasement_Text_GruntM14Seen:
-    .string "You're not going any farther!\p"
-    .string "I don't show mercy to my enemies,\n"
-    .string "not even brats!$"
+	.string "제길!\n"
+	.string "이 이상 보낼 것 같아?\p"
+	.string "나는 상대가 어린아이라도\n"
+	.string "봐주지 않는 남자라고!$"
 
 RadioTowerBasement_Text_GruntM14Beaten:
-    .string "Blast it!$"
+	.string "콰-쾅!!$"
 
 RadioTowerBasement_Text_GruntM14After:
-    .string "I lost…\p"
-    .string "Please forgive me, GIOVANNI!$"
+	.string "져버렸다...\n"
+	.string "비주기님 죄송합니다...$"
 
 RadioTowerBasement_Text_GruntM15Seen:
-    .string "Hyuck-hyuck-hyuck! Look who it is!\p"
-    .string "Ready? I'm really tough now!$"
+	.string "흐흐흐! 이게 누구야!\p"
+	.string "각오해라!\n"
+	.string "난 정말 강해졌다고!$"
 
 RadioTowerBasement_Text_GruntM15Beaten:
-    .string "Hyuck-hyuck-hyuck! You're so good!\p"
-    .string "This TEAM ROCKET thing is just\n"
-    .string "a job, but I can see it hurts others.\p"
-    .string "That's it, I'm leaving.\p"
-    .string "Thank you so much. Sorry GIOVANNI!$"
+	.string "흐흐흐! 정말 잘하는구나!\p"
+	.string "로켓단은 그저 일일 뿐이었는데\n"
+	.string "다른 사람들을 괴롭히는 일이었군.\p"
+	.string "좋아 그만두겠어.\p"
+	.string "정말 고맙다.\n"
+	.string "죄송합니다 비주기님!$"
 
 RadioTowerBasement_Text_GruntM15After:
-    .string "Hyuck-hyuck-hyuck! That was a blast!\n"
-    .string "I'll remember you!$"
+	.string "핫핫핫! 재미있었다.\n"
+	.string "네 녀석을 기억해두마!$"
 
 RadioTowerBasement_Text_DirectorIntro:
-    .string "DIRECTOR: Who? What? You came to\n"
-    .string "rescue me?\p"
-    .string "Thank you!\p"
-    .string "The RADIO TOWER!\p"
-    .string "What's happening there?\p"
-    .string "Taken over by TEAM ROCKET?\p"
-    .string "Here. Take this CARD KEY.$"
+	.string "국장: ...너 너는?\n"
+	.string "그렇군 구하러 와주었구나.\l"
+	.string "고마워 감사의 뜻을 전하지.\p"
+	.string "그 그렇지!\n"
+	.string "라디오타워는 어떻게 되었는가?\p"
+	.string "뭐야 로켓단으로 가득하다고!?\n"
+	.string "알았다!\l"
+	.string "이 카드키를 건네주마.$"
 
 RadioTowerBasement_Text_DirectorCardKey:
-    .string "DIRECTOR: Use that to open the\n"
-    .string "shutters on 3F.$"
+	.string "국장: 그것만 있으면\n"
+	.string "3층의 셔터가 열린다네.$"
 
 RadioTowerBasement_Text_DirectorAfter:
-    .string "I'm begging you to help.\p"
-    .string "There's no telling what they'll do if\n"
-    .string "they control the transmitter.\p"
-    .string "They may even be able to control\n"
-    .string "POKéMON using a special signal!\p"
-    .string "You're the only one I can call on.\p"
-    .string "Please save the RADIO TOWER…\p"
-    .string "And all the POKéMON nationwide!$"
+	.string "부탁해 라디오를 뺏기면\n"
+	.string "무슨 짓을 당할지 모르네.\p"
+	.string "이상한 전파를 내보내서\n"
+	.string "포켓몬을 조종할 수\l"
+	.string "있을지도 몰라\p"
+	.string "부탁할 사람이 자네뿐이야.\n"
+	.string "라디오타워를...\l"
+	.string "전국의 포켓몬을 구해주게.$"

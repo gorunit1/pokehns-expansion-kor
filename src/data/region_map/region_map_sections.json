@@ -1936,7 +1936,7 @@
     {
       "height": 2,
       "id": "MAPSEC_ROUTE_1",
-      "name": "1번 도로",
+      "name": "1번도로",
       "width": 1,
       "x": 4,
       "y": 9
@@ -1944,7 +1944,7 @@
     {
       "height": 3,
       "id": "MAPSEC_ROUTE_2",
-      "name": "2번 도로",
+      "name": "2번도로",
       "width": 1,
       "x": 4,
       "y": 5
@@ -1952,7 +1952,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_3",
-      "name": "3번 도로",
+      "name": "3번도로",
       "width": 4,
       "x": 5,
       "y": 4
@@ -1960,7 +1960,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_4",
-      "name": "4번 도로",
+      "name": "4번도로",
       "width": 6,
       "x": 8,
       "y": 3
@@ -1968,7 +1968,7 @@
     {
       "height": 2,
       "id": "MAPSEC_ROUTE_5",
-      "name": "5번 도로",
+      "name": "5번도로",
       "width": 1,
       "x": 14,
       "y": 4
@@ -1976,7 +1976,7 @@
     {
       "height": 2,
       "id": "MAPSEC_ROUTE_6",
-      "name": "6번 도로",
+      "name": "6번도로",
       "width": 1,
       "x": 14,
       "y": 7
@@ -1984,7 +1984,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_7",
-      "name": "7번 도로",
+      "name": "7번도로",
       "width": 2,
       "x": 12,
       "y": 6
@@ -1992,7 +1992,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_8",
-      "name": "8번 도로",
+      "name": "8번도로",
       "width": 3,
       "x": 15,
       "y": 6
@@ -2000,7 +2000,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_9",
-      "name": "9번 도로",
+      "name": "9번도로",
       "width": 3,
       "x": 15,
       "y": 3
@@ -2008,7 +2008,7 @@
     {
       "height": 3,
       "id": "MAPSEC_ROUTE_10",
-      "name": "10번 도로",
+      "name": "10번도로",
       "width": 1,
       "x": 18,
       "y": 3
@@ -2016,7 +2016,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_11",
-      "name": "11번 도로",
+      "name": "11번도로",
       "width": 3,
       "x": 15,
       "y": 9
@@ -2024,7 +2024,7 @@
     {
       "height": 5,
       "id": "MAPSEC_ROUTE_12",
-      "name": "12번 도로",
+      "name": "12번도로",
       "width": 1,
       "x": 18,
       "y": 7
@@ -2032,7 +2032,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_13",
-      "name": "13번 도로",
+      "name": "13번도로",
       "width": 2,
       "x": 16,
       "y": 11
@@ -2040,7 +2040,7 @@
     {
       "height": 2,
       "id": "MAPSEC_ROUTE_14",
-      "name": "14번 도로",
+      "name": "14번도로",
       "width": 1,
       "x": 15,
       "y": 11
@@ -2048,7 +2048,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_15",
-      "name": "15번 도로",
+      "name": "15번도로",
       "width": 2,
       "x": 13,
       "y": 12
@@ -2056,7 +2056,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_16",
-      "name": "16번 도로",
+      "name": "16번도로",
       "width": 4,
       "x": 7,
       "y": 6
@@ -2064,7 +2064,7 @@
     {
       "height": 5,
       "id": "MAPSEC_ROUTE_17",
-      "name": "17번 도로",
+      "name": "17번도로",
       "width": 1,
       "x": 7,
       "y": 7
@@ -2072,7 +2072,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_18",
-      "name": "18번 도로",
+      "name": "18번도로",
       "width": 5,
       "x": 7,
       "y": 12
@@ -2080,7 +2080,7 @@
     {
       "height": 2,
       "id": "MAPSEC_ROUTE_19",
-      "name": "19번 수로",
+      "name": "19번수로",
       "width": 1,
       "x": 12,
       "y": 13
@@ -2088,7 +2088,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_20",
-      "name": "20번 수로",
+      "name": "20번수로",
       "width": 7,
       "x": 5,
       "y": 14
@@ -2096,7 +2096,7 @@
     {
       "height": 2,
       "id": "MAPSEC_ROUTE_21",
-      "name": "21번 수로",
+      "name": "21번수로",
       "width": 1,
       "x": 4,
       "y": 12
@@ -2104,7 +2104,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_22",
-      "name": "22번 도로",
+      "name": "22번도로",
       "width": 2,
       "x": 2,
       "y": 8
@@ -2112,7 +2112,7 @@
     {
       "height": 2,
       "id": "MAPSEC_ROUTE_24",
-      "name": "24번 도로",
+      "name": "24번도로",
       "width": 1,
       "x": 14,
       "y": 1
@@ -2120,7 +2120,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_25",
-      "name": "25번 도로",
+      "name": "25번도로",
       "width": 2,
       "x": 15,
       "y": 1
@@ -2184,7 +2184,7 @@
     {
       "height": 1,
       "id": "MAPSEC_POWER_PLANT",
-      "name": "무인발전소",
+      "name": "발전소",
       "width": 1,
       "x": 18,
       "y": 4
@@ -2272,7 +2272,7 @@
     {
       "height": 5,
       "id": "MAPSEC_ROUTE_26",
-      "name": "26번 도로",
+      "name": "26번도로",
       "width": 1,
       "x": 24,
       "y": 6
@@ -2280,7 +2280,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_27",
-      "name": "27번 도로",
+      "name": "27번도로",
       "width": 4,
       "x": 20,
       "y": 10
@@ -2288,7 +2288,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_28",
-      "name": "28번 도로",
+      "name": "28번도로",
       "width": 3,
       "x": 21,
       "y": 5
@@ -2296,7 +2296,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_29",
-      "name": "29번 도로",
+      "name": "29번도로",
       "width": 4,
       "x": 15,
       "y": 10
@@ -2304,7 +2304,7 @@
     {
       "height": 5,
       "id": "MAPSEC_ROUTE_30",
-      "name": "30번 도로",
+      "name": "30번도로",
       "width": 1,
       "x": 14,
       "y": 5
@@ -2312,7 +2312,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_31",
-      "name": "31번 도로",
+      "name": "31번도로",
       "width": 2,
       "x": 13,
       "y": 4
@@ -2320,7 +2320,7 @@
     {
       "height": 6,
       "id": "MAPSEC_ROUTE_32",
-      "name": "32번 도로",
+      "name": "32번도로",
       "width": 1,
       "x": 12,
       "y": 5
@@ -2328,7 +2328,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_33",
-      "name": "33번 도로",
+      "name": "33번도로",
       "width": 2,
       "x": 11,
       "y": 13
@@ -2336,7 +2336,7 @@
     {
       "height": 2,
       "id": "MAPSEC_ROUTE_34",
-      "name": "34번 도로",
+      "name": "34번도로",
       "width": 1,
       "x": 8,
       "y": 10
@@ -2344,7 +2344,7 @@
     {
       "height": 3,
       "id": "MAPSEC_ROUTE_35",
-      "name": "35번 도로",
+      "name": "35번도로",
       "width": 1,
       "x": 8,
       "y": 5
@@ -2352,7 +2352,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_36",
-      "name": "36번 도로",
+      "name": "36번도로",
       "width": 3,
       "x": 9,
       "y": 4
@@ -2360,7 +2360,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_37",
-      "name": "37번 도로",
+      "name": "37번도로",
       "width": 1,
       "x": 10,
       "y": 3
@@ -2368,7 +2368,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_38",
-      "name": "38번 도로",
+      "name": "38번도로",
       "width": 3,
       "x": 7,
       "y": 2
@@ -2376,7 +2376,7 @@
     {
       "height": 2,
       "id": "MAPSEC_ROUTE_39",
-      "name": "39번 도로",
+      "name": "39번도로",
       "width": 1,
       "x": 6,
       "y": 2
@@ -2384,7 +2384,7 @@
     {
       "height": 5,
       "id": "MAPSEC_ROUTE_40",
-      "name": "40번 도로",
+      "name": "40번수로",
       "width": 1,
       "x": 5,
       "y": 4
@@ -2392,7 +2392,7 @@
     {
       "height": 3,
       "id": "MAPSEC_ROUTE_41",
-      "name": "41번 도로",
+      "name": "41번수로",
       "width": 1,
       "x": 5,
       "y": 9
@@ -2400,7 +2400,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_42",
-      "name": "42번 도로",
+      "name": "42번도로",
       "width": 4,
       "x": 11,
       "y": 2
@@ -2408,7 +2408,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_43",
-      "name": "43번 도로",
+      "name": "43번도로",
       "width": 1,
       "x": 15,
       "y": 1
@@ -2416,7 +2416,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_44",
-      "name": "44번 도로",
+      "name": "44번도로",
       "width": 2,
       "x": 16,
       "y": 2
@@ -2424,7 +2424,7 @@
     {
       "height": 4,
       "id": "MAPSEC_ROUTE_45",
-      "name": "45번 도로",
+      "name": "45번도로",
       "width": 1,
       "x": 18,
       "y": 3
@@ -2432,7 +2432,7 @@
     {
       "height": 4,
       "id": "MAPSEC_ROUTE_46",
-      "name": "46번 도로",
+      "name": "46번도로",
       "width": 1,
       "x": 17,
       "y": 6
@@ -2440,7 +2440,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_47",
-      "name": "47번 도로",
+      "name": "47번도로",
       "width": 1,
       "x": 2,
       "y": 11
@@ -2448,7 +2448,7 @@
     {
       "height": 1,
       "id": "MAPSEC_ROUTE_48",
-      "name": "48번 도로",
+      "name": "48번도로",
       "width": 1,
       "x": 2,
       "y": 10

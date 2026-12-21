@@ -290,21 +290,24 @@ SaffronStation_Movement_SlideLeft:
 	step_end
 
 SaffronMagnetTrainStation_Text_OfficerTrainHasntComeIn:
-    .string "The train hasn't come in…\p"
-    .string "I know! I'll carry the passengers\n"
-    .string "on my back!\p"
-    .string "That won't work.$"
+	.string "기차가 오질 않아!\p"
+	.string "이렇게 되면 대신 내가\n"
+	.string "손님을 업고...\p"
+	.string "그건 무리인가$"
 
 SaffronMagnetTrainStation_Text_OfficerComingAboard:
     .string "We'll soon depart for GOLDENROD.\p"
     .string "Are you coming aboard?$"
 
 SaffronMagnetTrainStation_Text_OfficerRightThisWay:
-    .string "May I see your rail PASS, please?\p"
-    .string "OK. Right this way, please.$"
+	.string "리니어패스를\n"
+	.string "보여주시겠습니까?\p"
+	.string "확인됐습니다.\n"
+	.string "이쪽으로 오십시오.$"
 
 SaffronMagnetTrainStation_Text_OfficerNoRailPass:
-    .string "Sorry. You don't have a rail PASS.$"
+	.string "저 손님\n"
+	.string "리니어패스를 가지고 있지 않는군요.$"
 
 SaffronMagnetTrainStation_Text_OfficerHopeToSeeYouAgain:
     .string "We hope to see you again!$"
@@ -316,30 +319,30 @@ SaffronMagnetTrainStation_Text_OfficerArrivedInSaffron:
 @=============================================================================================================================
 
 SaffronMagnetTrainStation_Text_Officer_TrainNotOperating:
-	.string "I'm sorry, but the MAGNET TRAIN\n"
-	.string "isn't operating now.$"
+	.string "죄송합니다.\n"
+	.string "리니어 기차는\l"
+	.string "현재 운행하고 있지 않습니다.$"
 
 SaffronMagnetTrainStation_Text_GymGuide:
-	.string "The MAGNET TRAIN is a super-modern\n"
-	.string "rail liner that uses electricity\p"
-	.string "and magnets to attain incredible\n"
-	.string "speed.\p"
-	.string "However, if there isn't any\n"
-	.string "electricity…$"
+	.string "리니어 기차는\n"
+	.string "전기와 자석의 힘으로\l"
+	.string "달리는 꿈의 초특급 기차!\p"
+	.string "그래도 전기가 없으면\n"
+	.string "단순히 철로 만든 상자일 뿐이지.$"
 
 SaffronMagnetTrainStation_Text_GymGuide_ReturnedPart:
-	.string "Whew…\p"
-	.string "How many times have I gone back\n"
-	.string "and forth between KANTO and JOHTO?$"
+	.string "흐음...\p"
+	.string "관동과 성도를\n"
+	.string "몇 번 왕복했을까?$"
 
 SaffronMagnetTrainStation_Text_Teacher:
-	.string "Before the MAGNET TRAIN STATION\n"
-	.string "was built, there was a house there.\p"
-	.string "A little girl named COPYCAT used\n"
-	.string "to live there.$"
+	.string "리니어 기차역이 생기기 전에\n"
+	.string "여기에는 흉내내기 아가씨라는\l"
+	.string "여자아이의 집이 있었어.$"
 
 SaffronMagnetTrainStation_Text_Lass:
-	.string "Hi. Do you have a rail PASS?\n"
-	.string "I have one.\p"
-	.string "All the people in SAFFRON who ride\n"
-	.string "the MAGNET TRAIN have PASSES.$"
+	.string "리니어패스 갖고 있니?\p"
+	.string "나 갖고 있어-!\p"
+	.string "노랑시티의 사람은 모두\n"
+	.string "리니어패스로\l"
+	.string "리니어 기차에 탄다-고!$"

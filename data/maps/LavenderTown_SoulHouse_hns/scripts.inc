@@ -15,29 +15,27 @@ LavenderTownSoulHouse_EventScript_Granny::
 	end
 
 MrFuji_Text_Main:
-	.string "MR.FUJI: Welcome.\p"
-	.string "Hmm… You appear to be raising\n"
-	.string "your POKéMON in a kind and\l"
-	.string "loving manner.\p"
-	.string "POKéMON lovers come here to pay\n"
-	.string "their respects to departed\l"
-	.string "POKéMON.\p"
-	.string "Please offer condolences for the\n"
-	.string "souls of the departed POKéMON.\p"
-	.string "I'm sure that will make them\n"
-	.string "happy.$"
+	.string "등나무노인: 어이 잘 왔구먼.\p"
+	.string "흠흠... 자네는 포켓몬을\n"
+	.string "소중하게 키우고 있는 듯하구먼.\p"
+	.string "여기는 포켓몬을 사랑하는 사람이\n"
+	.string "모이는 장소\p"
+	.string "어떤가 자네도 기도해 주겠는가\n"
+	.string "포켓몬들이\l"
+	.string "틀림없이 기뻐할 것이네.$"
 
 SoulHouse_Text_Teacher:
-	.string "There are other graves of POKéMON\n"
-	.string "here, I think.\p"
-	.string "There are many chambers that only\n"
-	.string "MR.FUJI may enter.$"
+	.string "포켓몬의 묘지는\n"
+	.string "이것만이 아닌 것 같아\p"
+	.string "등나무노인만 들어갈 수 있는\n"
+	.string "방이 많이 있다고 하던데$"
 
 SoulHouse_Text_Lass:
-	.string "I came with my mom to visit\n"
-	.string "POKéMON graves…$"
+	.string "엄마랑 같이\n"
+	.string "포켓몬을 추모하러 왔어...$"
 
 SoulHouse_Text_Granny:
-	.string "The POKéMON that lived with me…\p"
-	.string "I loved them like my\n"
-	.string "grandchildren…$"
+	.string "긴 시간\n"
+	.string "함께 지냈던 포켓몬은\l"
+	.string "이미 포켓몬이 아닐세!\p"
+	.string "내 손자 같은 것이지...$"

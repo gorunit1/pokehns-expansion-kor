@@ -27,15 +27,16 @@ GoldenrodDeptStore3_EventScript_Rocker::
 	end
 
 GoldenrodDeptStore_Text_3FSuperNerd:
-    .string "I, I, I'm really impatient!\p"
-    .string "I use X SPEED in battle to speed up\n"
-    .string "my POKéMON.$"
+	.string "나 나는 성격이 급해서\n"
+	.string "포 포켓몬 승부할 때도\l"
+	.string "스피드업을 써서\l"
+	.string "포켓몬의 스피드를 올린다!$"
 
 GoldenrodDeptStore_Text_3FRocker:
-    .string "Hey! When you battle, do you use X\n"
-    .string "SPECIAL?\p"
-    .string "It's awesome. It really jacks up\n"
-    .string "SPECIAL ATTACK!$"
+	.string "오우 싸울 때 포켓몬에게\n"
+	.string "스페셜업은 쓰고 있는가?\p"
+	.string "특수공격이 올라가서\n"
+	.string "확실히 좋은 느낌이지!$"
 
 GoldenrodDeptStore3_EventScript_Clerk::
 	lock
@@ -59,5 +60,5 @@ GoldenrodDeptStore3_Pokemart:
 	pokemartlistend
 
 GoldenrodDeptStore_Text_3FDirectory:
-    .string "For Victory Seekers\p"
-    .string "3F BATTLE COLLECTION$"
+	.string "승부에서 이기기 위해\n"
+	.string "3층: 배틀 컬렉션$"

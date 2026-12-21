@@ -34,7 +34,8 @@ Route29_Trigger_Monview::
 	end
 
 Route29_Text_PressAorB:
-	.string "Press A or B to stop viewing.$"
+	.string "A 또는 B 버튼을 누르면\n"
+	.string "그만 볼 수 있습니다.$"
 
 Route29_EventScript_OldMan::
 	lock
@@ -158,89 +159,92 @@ Route29_EventScript_ItemPotion::
 	end
 
 Route29_Text_OldMan1:
-	.string "POKéMON hide in the grass.\n"
-	.string "Who knows when they'll pop out…$"
+	.string "포켓몬은 풀숲에 숨어 있지.\n"
+	.string "언제 튀어나올지 모른단다...$"
 
 Route29_Text_OldMan2:
-	.string "I've seen you a couple times.\n"
-	.string "How many POKéMON have you caught?\p"
-	.string "Would you like me to tell you\n"
-	.string "how to catch POKéMON?$"
+	.string "몇 번 마주쳤던 아이로구나.\n"
+	.string "포켓몬은 얼마나 잡았니?\p"
+	.string "포켓몬 잡는 방법을\n"
+	.string "알려주랴?$"
 
 Route29_Text_OldManExplanation:
-	.string "If you weaken them first,\n"
-	.string "POKéMON are easier to catch.\p"
-	.string "Then, throw a ball at them from\n"
-	.string "your bag! Any ball will do.\p"
-	.string "If you want to learn more,\n"
-	.string "go to the ACADEMY in VIOLET CITY!\p"
-	.string "The students there know a lot\n"
-	.string "about POKéMON.$"
+	.string "먼저 포켓몬을 약하게 하면\n"
+	.string "잡기가 쉬워진단다.\p"
+	.string "그런 다음 가방에서\n"
+	.string "볼을 꺼내 던지는 거야!\l"
+	.string "어떤 볼이든 괜찮단다.\p"
+	.string "더 알고 싶으면\n"
+	.string "도라지시티의 학원에 가보렴!\p"
+	.string "그곳 학생들은\n"
+	.string "포켓몬에 대해 잘 알고 있지.$"
 
 Route29_Text_OldManDeclined:
-	.string "Oh. Fine, then.\p"
-	.string "Check every route to find\n"
-	.string "different types of POKéMON.\p"
-	.string "Your POKéDEX shows where you can\n"
-	.string "find them too!\p"
-	.string "If you want to learn more,\n"
-	.string "go to the ACADEMY in VIOLET CITY!\p"
-	.string "The students know a lot about\n"
-	.string "POKéMON.$"
+	.string "그래 알겠다.\p"
+	.string "도로마다 다른 포켓몬이 있으니\n"
+	.string "여기저기 찾아보렴.\p"
+	.string "포켓몬 도감으로도\n"
+	.string "어디에 사는지 알 수 있단다!\p"
+	.string "더 알고 싶으면\n"
+	.string "도라지시티의 학원에 가보렴!\p"
+	.string "그곳 학생들은\n"
+	.string "포켓몬에 대해 잘 알고 있지.$"
 
 Route29_Text_Youngster:
-	.string "Yo. How are your POKéMON?\p"
-	.string "If they're weak and not ready\n"
-	.string "for battle, keep out of the grass.$"
+	.string "어이\n"
+	.string "네 포켓몬 건강하냐?\p"
+	.string "포켓몬이 약해져서\n"
+	.string "싸우게 하고 싶지 않을 때는\l"
+	.string "될 수 있는 한 풀숲을 피해서\l"
+	.string "걷는 게 좋아.$"
 
 Route29_Text_Lass:
-	.string "See those ledges?\n"
-	.string "It's scary to jump off them.\p"
-	.string "But you can go to NEW BARK\n"
-	.string "without walking through the grass.$"
+	.string "거기에 턱이 있지?\p"
+	.string "뛰어내리는 것은 무섭지만\n"
+	.string "풀숲을 걷지 않고\l"
+	.string "연두마을까지 갈 수 있지!$"
 
 Route29_Text_Girl:
-	.string "I wanted to take a break,\n"
-	.string "so I saved to record my progress.$"
+	.string "조금 쉬고 싶어서\n"
+	.string "리포트를 쓰고 있었어.$"
 
 Route29_Text_Boy_WaitingForDay:
-	.string "I'm waiting for POKéMON that\n"
-	.string "appear only later in the day.$"
+	.string "낮에만 출현하는 포켓몬을\n"
+	.string "잡기 위해서 여기서 기다린단다.$"
 
 Route29_Text_Boy_WaitingForNight:
-	.string "I'm waiting for POKéMON that\n"
-	.string "appear only at night.$"
+	.string "밤에만 출현하는 포켓몬을\n"
+	.string "잡기 위해서 여기서 기다린단다.$"
 
 Route29_Text_MeetTuscany:
-	.string "TUSCANY: I do believe that this\n"
-	.string "is the first time we've met?\p"
-	.string "I'm TUSCANY of the WEEKDAY FAMILY.\p"
-	.string "If you can guess my favorite day,\n"
-	.string "I'll give you a reward.$"
+	.string "화홍: 처음 뵙는 분이지요?\p"
+	.string "저는 요일 남매의\n"
+	.string "화홍이라 합니다.\p"
+	.string "제가 가장 좋아하는 요일을 맞히면\n"
+	.string "선물을 드리겠어요.$"
 
 Route29_Text_TuscanyNope:
-	.string "Not quite!$"
+	.string "아쉽지만 아니에요!$"
 
 Route29_Text_TuscanyGivesGift:
-	.string "Yes! By way of introduction,\n"
-	.string "please accept this gift, a SILK\l"
-	.string "SCARF.$"
+	.string "정답이에요!\n"
+	.string "인사 대신 이것을 받아주세요.\l"
+	.string "실크스카프랍니다.$"
 
 Route29_Text_TuscanyGaveGift:
-	.string "TUSCANY: Wouldn't you agree\n"
-	.string "that it is most adorable?\p"
-	.string "It strengthens NORMAL-type\n"
-	.string "moves.\p"
-	.string "I am certain it will be of use.$"
+	.string "화홍: 정말 귀엽지 않나요?\p"
+	.string "그것은 노말타입의 기술을\n"
+	.string "강하게 만들어 주는 도구입니다.\l"
+	.string "틀림없이 도움이 될 것으로 생각해요.$"
 
 Route29_Text_TuscanyTuesday:
-	.string "TUSCANY: Have you met MONICA,\n"
-	.string "my older sister?\p"
-	.string "Or my younger brother, WESLEY?\p"
-	.string "I am the third of seven\n"
-	.string "children.$"
+	.string "화홍: 월희 언니는\n"
+	.string "이미 만났나요?\l"
+	.string "남동생 수방과는요?\p"
+	.string "저는 일곱 남매 중\n"
+	.string "셋째랍니다.$"
 
 Route29_Text_Sign1:
-	.string "ROUTE 29\p"
-	.string "CHERRYGROVE CITY - NEW BARK TOWN$"
+	.string "여기는 29번도로\n"
+	.string "무궁시티 - 연두마을$"
 

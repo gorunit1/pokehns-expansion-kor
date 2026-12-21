@@ -16,13 +16,13 @@ BlackthornCity_PokemonCenter_EventScript_Twin::
 	end
 
 BlackthornCity_PokemonCenter1FGentlemanText:
-	.string "Deep inside far-off INDIGO\n"
-	.string "PLATEAU is the POKéMON LEAGUE.\p"
-	.string "I hear the best trainers gather\n"
-	.string "there from around the country.$"
+	.string "멀리 떨어진 석영고원의\n"
+	.string "저편에 있다는 포켓몬리그에는\p"
+	.string "전국에서 실력이 있는\n"
+	.string "트레이너가 모여든다고 한다.$"
 
 BlackthornCity_PokemonCenter1FTwinText:
-	.string "There was this move I just had\n"
-	.string "to teach my POKéMON.\p"
-	.string "So I got the MOVE DELETER to make\n"
-	.string "it forget an HM move.$"
+	.string "어떻게든 배우게 하고 싶은 \n"
+	.string "기술이 있어서\l"
+	.string "깜빡아저씨한테 부탁해서\l"
+	.string "비전기술을 잊어버리게 했어!$"

@@ -86,33 +86,36 @@ FuchsiaCity_Gym_EventScript_Janine_Defeated::
 	end
 
 FuchsiaCity_Gym_Text_Janine_DisappointYou:
-	.string "Fufufufu…\p"
-	.string "I'm sorry to disappoint you…\p"
-	.string "I'm only joking!\p"
-	.string "I'm the real deal!\p"
-	.string "JANINE of FUCHSIA GYM, that's me!$"
+	.string "후후후...\n"
+	.string "아하하!\p"
+	.string "속았지롱-!\p"
+	.string "내가 바로 진짜!\n"
+	.string "연분홍시티 체육관의 도희야!$"
 
 FuchsiaCity_Gym_Text_Janine_ToughOne:
-	.string "JANINE: You're a tough one. You\n"
-	.string "definitely won…\p"
-	.string "Here's SOULBADGE. Take it.$"
+	.string "도희: 아하하! 너 강하구나.\n"
+	.string "완전히 졌어…\p"
+	.string "자 이거 가져가!\n"
+	.string "핑크배지야!$"
 
 FuchsiaCity_Gym_Text_ReceivedSoulBadge:
-	.string "{PLAYER} received SOULBADGE.$"
+	.string "{PLAYER}{K_EUNNEUN} 도희에게\n"
+	.string "핑크배지를 받았다!$"
 
 FuchsiaCity_Gym_Text_Janine_GiveTM:
-	.string "JANINE: You're so tough! I have a\n"
-	.string "special gift!$"
+	.string "도희: 너 강하구나!\n"
+	.string "특별히 이걸 줄게!$"
 
 FuchsiaCity_Gym_Text_Janine_ExplainTM:
-	.string "It's POISON JAB, a powerful Poison-type\n"
-	.string "move that may poison its victim.$"
+	.string "가끔 상대를\n"
+	.string "독 상태로 만드는\l"
+	.string "독찌르기라는 기술이야!$"
 
 FuchsiaCity_Gym_Text_Janine_ApplyMyself:
-	.string "JANINE: I'm going to really apply\n"
-	.string "myself and improve my skills.\p"
-	.string "I want to become better than both\n"
-	.string "Father and you!$"
+	.string "도희: 좀 더 수행해서\n"
+	.string "더욱더 강해질 거야!\p"
+	.string "내 아버님께도 너한테도\n"
+	.string "두 번 다시 지지 않도록!$"
 
 FuchsiaCity_Gym_EventScript_Alice_J::
 	lock
@@ -212,47 +215,54 @@ FuchsiaCity_Gym_EventScript_Barry::
 	end
 
 FuchsiaCity_Gym_Text_LassAlice_Before:
-	.string "Fufufu!\p"
-	.string "I'm JANINE, the GYM LEADER!\p"
-	.string "No, I'm not! Gotcha, sucker!$"
+	.string "후훗!\n"
+	.string "내가 관장 도희...\l"
+	.string "메-롱!\l"
+	.string "걸렸구나!$"
 
 FuchsiaCity_Gym_Text_LassAlice_Beaten:
-	.string "I had you fooled…$"
+	.string "멋지게 속였는데...!$"
 
 FuchsiaCity_Gym_Text_LassAlice_After:
-	.string "How will you distinguish our real\n"
-	.string "LEADER?$"
+	.string "누가 진짜 관장인가\n"
+	.string "보고 알 수 있을까?$"
 
 FuchsiaCity_Gym_Text_LassLinda_Before:
-	.string "Fooled you! Hahaha!$"
+	.string "아하하하하\n"
+	.string "재밌-다$"
 
 FuchsiaCity_Gym_Text_LassLinda_Beaten:
-	.string "Ooh… I lost… You're not weak…$"
+	.string "졌어...!\n"
+	.string "강하네 이 사람!$"
 
 FuchsiaCity_Gym_Text_LassLinda_After:
-	.string "Well? Wasn't my disguise perfect?$"
+	.string "내 변장 어때?\n"
+	.string "꽤 닮았다는 평판이 자자해$"
 
 FuchsiaCity_Gym_Text_PicnickerCindy_Before:
-	.string "I'm JANINE!\p"
-	.string "How did you know I was real?\p"
-	.string "Let's battle!$"
+	.string "내가 도희야!\n"
+	.string "잘 알겠지!\l"
+	.string "승부하자!$"
 
 FuchsiaCity_Gym_Text_PicnickerCindy_Beaten:
-	.string "Darn it! I wanted to win!$"
+	.string "...분해!\n"
+	.string "이기고 싶었어!$"
 
 FuchsiaCity_Gym_Text_PicnickerCindy_After:
-	.string "You must be getting tired.$"
+	.string "이제 좀 지쳤겠는걸.$"
 
 FuchsiaCity_Gym_Text_CamperBarry_Before:
-	.string "Wahahaha!\p"
-	.string "You betcha! I'm JANINE!$"
+	.string "와하하!\p"
+	.string "그래!\n"
+	.string "내가 도희야!$"
 
 FuchsiaCity_Gym_Text_CamperBarry_Beaten:
-	.string "My disguise was right on! Dang!$"
+	.string "완벽한 변장이었는데!\n"
+	.string "분해!$"
 
 FuchsiaCity_Gym_Text_CamperBarry_After:
-	.string "Hey, you. Was my disguise cute or\n"
-	.string "what, huh?$"
+	.string "어때?\n"
+	.string "꽤 귀여운 변장을 했었지!$"
 
 FuchsiaCity_Gym_EventScript_GymGuy::
 	goto_if_set FLAG_DEFEATED_FUCHSIA_GYM, FuchsiaCity_Gym_EventScript_GymGuyAfter
@@ -276,25 +286,27 @@ FuchsiaCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 FuchsiaCity_Gym_Text_GymStatue::
-    .string "FUCHSIA POKéMON GYM\n"
-    .string "LEADER: JANINE\p"
-	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+	.string "연분홍시티 포켓몬체육관\p"
+	.string "체육관 관장 도희\n"
+	.string "인정 트레이너!\l"
+	.string "그린 레드$"
 
 FuchsiaCity_Gym_Text_GymStatuePlayerWon::
-    .string "FUCHSIA POKéMON GYM\n"
-    .string "LEADER: JANINE\p"
-    .string "WINNING TRAINERS:\n"
-    .string "BLUE, RED, {PLAYER}$"
+	.string "연분홍시티 포켓몬체육관\n"
+	.string "체육관 관장 도희\p"
+	.string "인정 트레이너!\n"
+	.string "그린, 레드, {PLAYER}$"
 
 FuchsiaCity_Gym_Text_Guide:
-	.string "Yo, CHAMP in making!\p"
-	.string "Whoops! Take a good look around you.\p"
-	.string "The trainers all look like the\n"
-	.string "LEADER, JANINE.\p"
-	.string "Which of them is the real JANINE?$"
+	.string "어-이!\n"
+	.string "미래의 레전드!\p"
+	.string "...아니 이런!\n"
+	.string "잘 둘러봐!\l"
+	.string "관장 도희가\l"
+	.string "잔뜩 있어!\p"
+	.string "누가 진짜인지 알겠어!?$"
 
 FuchsiaCity_Gym_Text_GuideWin:
-	.string "That was a great battle, trainer\n"
-	.string "from JOHTO!$"
+	.string "훌륭한 싸움이었어\n"
+	.string "성도에서 온 트레이너!$"
 

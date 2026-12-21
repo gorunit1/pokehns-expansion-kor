@@ -309,79 +309,87 @@ VermilionCity_Movement_EusineLeave:
 	step_end
 
 VermilionCity_Text_Eusine:
-	.string "EUSINE: That was so close!\n"
-	.string "I though I could corner it by\l"
-	.string "ambushing it here.\p"
-	.string "But running on the water is beyond\n"
-	.string "me.\p"
-	.string "Still, I am starting to see\n"
-	.string "a pattern.\p"
-	.string "SUICUNE prefers water!\p"
-	.string "That means...$"
+	.string "수호: 아쉽구나!\n"
+	.string "여기 숨어서 기다리고 있으면\l"
+	.string "스이쿤을 협공할 수\l"
+	.string "있을 거라 생각했는데...\p"
+	.string "물 위로 달려가 버리면\n"
+	.string "어떻게 할 수가 없잖아...\p"
+	.string "하지만 이렇게 스이쿤을\n"
+	.string "계속 쫓아다닌 덕분에\l"
+	.string "꽤 스이쿤의 행동을\l"
+	.string "읽을 수 있게 되었어!\p"
+	.string "스이쿤은\n"
+	.string "물이 있는 곳에 나타난다!\l"
+	.string "그렇다면 아마...$"
 
 VermilionCity_Text_Eusine2:
-	.string "Sorry {PLAYER}, I've got to go!$"
+	.string "미안 {PLAYER}!\n"
+	.string "먼저 간다!$"
 
 VermilionCity_Text_Teacher:
-	.string "VERMILION PORT is KANTO's seaside\n"
-	.string "gateway.\p"
-	.string "Luxury liners from around the\n"
-	.string "world dock here.$"
+	.string "이 갈색시티의 항구는\n"
+	.string "관동 바다의 입구야\p"
+	.string "외국에서\n"
+	.string "호화여객선도 왔었지.$"
 
 VermilionCity_Text_MachopOwner:
-	.string "My POKéMON is preparing the land\n"
-	.string "for construction.\p"
-	.string "But I have no money to start the\n"
-	.string "project…$"
+	.string "포켓몬에게 땅을 다지게 하고 있지만\n"
+	.string "빌딩을 세울 돈이 없다네.$"
 
 VermilionCity_Text_Machop1:
-	.string "MACHOP: Guooh gogogoh!$"
+	.string "알통몬: 알통 알통-$"
 
 VermilionCity_Text_Machop2:
-	.string "A MACHOP is growling while\n"
-	.string "stomping the ground flat.$"
+	.string "알통몬은 끙끙거리며\n"
+	.string "지면을 다지고 있다!$"
 
 VermilionCity_Text_SuperNerd:
-	.string "There are eight GYMS in KANTO.\p"
-	.string "That big building is VERMILION's\n"
-	.string "POKéMON GYM.$"
+	.string "관동에도\n"
+	.string "8개의 체육관이 있단다.\p"
+	.string "자 저기 커다란 건물이\n"
+	.string "갈색시티의 마티스체육관이야!$"
 
 VermilionCity_Text_SnorlaxSleeping:
-	.string "SNORLAX is snoring peacefully…$"
+	.string "잠만보는 기분 좋게\n"
+	.string "코를 골고 있다...$"
 
 VermilionCity_Text_RadioNearSnorlax:
-	.string "The POKéGEAR was placed near \n"
-	.string "the sleeping SNORLAX…\p"
-	.string "…\p"
-	.string "SNORLAX woke up!$"
+	.string "잠만보에게\n"
+	.string "포켓기어를 들려주었다...\p"
+	.string "...... ...... ......\n"
+	.string "...... ...... ......\p"
+	.string "잠만보가 눈을 떴다!$"
 
 VermilionCity_Text_BadgeGuy_Trainer:
-	.string "Skilled trainers gather in KANTO.\p"
-	.string "GYM LEADERS are especially strong.\p"
-	.string "They won't be easy to defeat.$"
+	.string "관동의 체육관에는\n"
+	.string "강한 트레이너들이 모여 있어\p"
+	.string "특히 체육관 관장은 강적이지.\n"
+	.string "간단하게는 이길 수 없을 거야$"
 
 VermilionCity_Text_BadgeGuy_SomeBadges:
-	.string "You've started to collect KANTO\n"
-	.string "GYM BADGES?\p"
-	.string "Don't you agree that the trainers\n"
-	.string "here are tough?$"
+	.string "관동의 체육관 배지를\n"
+	.string "모으기 시작했구나!\p"
+	.string "버거운 트레이너가\n"
+	.string "많이 있을 거야!$"
 
 VermilionCity_Text_BadgeGuy_MostBadges:
-	.string "I guess you'll be finished with\n"
-	.string "your conquest of KANTO GYMS soon.\p"
-	.string "Let me know if you get all eight\n"
-	.string "BADGES.$"
+	.string "조금만 더 노력하면\n"
+	.string "관동의 체육관 제패로구나!\p"
+	.string "8개 전부 모으면\n"
+	.string "나에게 가르쳐 줘!$"
 
 VermilionCity_Text_BadgeGuy_AllBadges:
-	.string "Congratulations!\p"
-	.string "You got all the KANTO GYM BADGES.\p"
-	.string "I've got a reward for your efforts.$"
+	.string "축하해! 관동의 배지를\n"
+	.string "전부 모았구나!\p"
+	.string "열심히 한 너에게\n"
+	.string "이것을 줄게!$"
 
 VermilionCity_Text_BadgeGuy_BattleEdge:
-	.string "Having a variety of POKéMON types\n"
-	.string "should give you an edge in battle.\p"
-	.string "I'm sure the KANTO GYM BADGES will\n"
-	.string "help you.$"
+	.string "여러 타입의 포켓몬이 있으면\n"
+	.string "배틀에서 유리하지.\p"
+	.string "관동의 체육관 배지도\n"
+	.string "너에게 도움이 될 거야.$"
 
 VermilionCity_EventScript_CitySign::
 	msgbox VermilionCity_Text_Sign, MSGBOX_SIGN
@@ -397,21 +405,20 @@ VermilionCity_EventScript_DiglettsCaveSign::
 	end
 
 VermilionCity_Text_Sign:
-	.string "VERMILION CITY\p"
-	.string "The Port of Exquisite Sunsets$"
+	.string "여기는 갈색시티\n"
+	.string "저녁노을빛의 항구마을$"
 
 VermilionCity_Text_GymSign:
-	.string "VERMILION CITY\n"
-	.string "POKéMON GYM\p"
-	.string "LEADER: LT.SURGE\p"
-	.string "The Lightning American$"
+	.string "갈색시티 포켓몬체육관\n"
+	.string "관장 마티스\l"
+	.string "번개 아메리칸!$"
 
 VermilionCity_Text_FanClubSign:
-	.string "POKéMON FAN CLUB\p"
-	.string "All POKéMON Fans Welcome!$"
+	.string "여기는 포켓몬 애호가클럽\n"
+	.string "포켓몬을 좋아하는 누구라도 환영!$"
 
 VermilionCity_Text_DiglettsCaveSign:
-	.string "DIGLETT'S CAVE$"
+	.string "이 구멍은 디그다의 굴$"
 
 VermilionCity_Text_PortSign:
 	.string "VERMILION PORT\n"
@@ -501,34 +508,32 @@ VermilionCity_Movement_StevenWalkToPlayer:
 	step_end
 
 VermilionCity_Text_StevenIntro:
-	.string "Hi!\n"
-	.string "My name is Steven.\l"
-	.string "The Champion from the HOENN region.\p"
-	.string "Have we met...before?\p"
-	.string "That's not possible. \n"
-	.string "All the trainers I have battled\l"
-	.string "seem to have the same look, anyway.\p"
-	.string "Especially the ones who gave me\n"
-	.string "tough battles.\p"
-	.string "I'm in KANTO for business.\n"
-	.string "Recently many HOENN POKéMON have\l"
-	.string "migrated to this region.\l"
-	.string "This influx risks disrupting the\l"
-	.string "natural ecosystem here.\p"
-	.string "So with the help of my company,\n"
-	.string "I'm creating a special habitat\l"
-	.string "to attract and contain the most\l"
-	.string "invasive species.\p"
-	.string "Make sure you keep an eye out\n"
-	.string "and catch any HOENN POKéMON you see.\p"
-	.string "Some trainers have even reported\n"
-	.string "one that soars through the sky like\l"
-	.string "a jet... What color was it again?$"
+	.string "여어.\n"
+	.string "난 성호.\l"
+	.string "호연리그의 챔피언이야.\p"
+	.string "너와는 어디선가…?\p"
+	.string "아니 내가 예민한 탓이겠지.\n"
+	.string "내가 싸웠던 트레이너들은\l"
+	.string "모두 같은 눈을 하고 있거든.\p"
+	.string "그래 이런 나를 괴롭힌\n"
+	.string "트레이너들은 모두… 말이야.\p"
+	.string "나는 볼일이 있어서 관동에 왔어.\p"
+	.string "최근 호연의 포켓몬들이\n"
+	.string "이 지방으로 많이 건너왔거든.\p"
+	.string "이대로라면 이곳의\n"
+	.string "자연 생태계가 흐트러질 수 있어.\p"
+	.string "그래서 우리 회사의 도움을 받아\n"
+	.string "특히 많이 퍼지는 포켓몬들을 모아\l"
+	.string "보호할 특별한 서식지를 만들고 있지.\p"
+	.string "여행 중에 호연의 포켓몬을 보면\n"
+	.string "주의 깊게 살피고 잡아보렴.\p"
+	.string "제트기처럼 하늘을 나는 포켓몬을\n"
+	.string "봤다는 트레이너도 있더군…\p"
+	.string "무슨 색이라고 했더라?$"
 
 VermilionCity_Text_StevenOutro:
-	.string "Ah, that's right.\p"
-	.string "I must go.\n"
-	.string "May our journeys cross again.$"
+	.string "성호: 자 나는 이만\n"
+	.string "또 어디선가 만날지도 모르겠네.$"
 
 VermilionCity_EventScript_TriggerSamson::
 	lock
@@ -577,16 +582,17 @@ VermilionCity_Movement_SamsonLeave:
 	step_end
 
 VermilionCity_Text_Samson:
-	.string "Whoah!\p"
-	.string "Sorry kiddo, I'm in a hurry!\p"
-	.string "The ferry on ROUTE 13 will be\n"
-	.string "leaving for the ISLES soon, and\l"
-	.string "I've got to be on it!\p"
-	.string "Phew... Phew...\p"
-	.string "I ran all the way here from\n"
-	.string "MT. MOON.\p"
-	.string "See this tchotchke here?\p"
-	.string "I picked up this STRANGE SOUVENIR\n"
-	.string "at the GIFT SHOP.\p"
-	.string "It's my ticket onto the ISLES.\p"
-	.string "Well, see-ya!$"
+	.string "우와!\p"
+	.string "미안하구나. 지금 바빠서!\p"
+	.string "곧 13번도로에서 섬으로 가는\n"
+	.string "배가 출발하거든.\l"
+	.string "꼭 타야 해!\p"
+	.string "헉… 헉…\p"
+	.string "달맞이산에서 여기까지\n"
+	.string "계속 달려왔어.\p"
+	.string "이 작은 장식품 보이니?\p"
+	.string "기념품가게에서\n"
+	.string "이 이상한기념품을 샀지.\p"
+	.string "이게 바로 섬에 들어갈 수 있는\n"
+	.string "입장권이란다.\p"
+	.string "그럼 또 보자!$"

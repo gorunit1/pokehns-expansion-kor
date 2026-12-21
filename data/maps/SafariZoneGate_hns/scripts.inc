@@ -63,32 +63,39 @@ SafariZoneGate_EventScript_SlowpokeLady::
 
 
 SafariZone_Text_ForeignFeeling:
-	.string "SAFARI ZONE...\n"
-	.string "It makes me feel like I am in a\l"
-	.string "foreign country.\p"
-	.string "It brings up a strange feeling.$"
+	.string "사파리존 말이지...\p"
+	.string "여기에 오면\n"
+	.string "뭔가 먼 외국의\l"
+	.string "축제에 와있는 것 같은\l"
+	.string "이상한 기분이 들어$"
 
 SafariZone_Text_SilentNPC:
-	.string "..................\p"
-	.string "(I am not a talker.)$"
+	.string "...... ...... ......\n"
+	.string "(난 원래 과묵해)$"
 
 SafariZone_Text_Kangaskhan:
-	.string "KANGASKHAN: ..................$"
+	.string "캥카: ...... ...... ......$"
 
 SafariZone_Text_JigglypuffTrainer:
-	.string "This SAFARI ZONE is great!\n"
-	.string "I just kept going after POKéMON!\p"
-	.string "That made my JIGGLYPUFF upset though.$"
+	.string "이야 여기 사파리존은\n"
+	.string "즐거운 곳이군요!\p"
+	.string "저도 열중해서 포켓몬을\n"
+	.string "쫓아다니고 말았어요!\p"
+	.string "그 탓으로\n"
+	.string "언제나 데리고 있는 푸린이\l"
+	.string "기분이 나빠져 버렸어요.$"
 
 SafariZone_Text_FirstCatch:
-	.string "I have always wanted to catch my first\n"
-	.string "POKéMON at the SAFARI ZONE.$"
+	.string "내 첫 포켓몬은\n"
+	.string "사파리존에서 잡는다\l"
+	.string "고 정했었어!$"
 
 SafariZone_Text_SlowpokeFan:
-	.string "There are many POKéMON to choose from,\n"
-	.string "but nothing beats the cuteness of\l"
-	.string "SLOWPOKE.\p"
-	.string "People often say that I look like one!$"
+	.string "여러 포켓몬이 있지만\n"
+	.string "야돈이 제일이야!\l"
+	.string "왜냐면 제일 귀엽잖아.\p"
+	.string "나도 자주\n"
+	.string "“야돈과 닮았다”라는 소리를 듣거든!$"
 
 SafariZone_Text_CustomSystem:
 	.string "You may be under the impression there\n"
@@ -167,6 +174,6 @@ SafariZoneGate_Pokemart_VitaminGuru:
 
 
 SafariZoneGate_Text_VitaminGuruSellWhatYouNeed:
-	.string "I'm the ENERGY GURU! I'll go for it and\n"
-	.string "sell you what you need!$"
+	.string "나는 노력가!\n"
+	.string "열심히 노력해서 여러 가지를 팔지요!$"
 

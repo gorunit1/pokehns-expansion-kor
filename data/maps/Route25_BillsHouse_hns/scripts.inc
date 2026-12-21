@@ -36,10 +36,10 @@ Route25_BillsHouse_hns_EventScript_TeleporterTest::
 	end
 
 Route25_BillsHouse_Text_Teleporter:
-	.string "THIS MACHINE WILL TRANSFORM\n"
-	.string "A POKéMON INTO ITS GALARIAN FORM\l"
-	.string "THIS PROCESS IS PERMANENT.\l"
-	.string "WOULD YOU LIKE TO PROCEED?$"
+	.string "포켓몬을 가라르지방의 모습으로\n"
+	.string "바꾸는 기계입니다.\p"
+	.string "한번 바꾸면 되돌릴 수 없습니다.\n"
+	.string "계속하시겠습니까?$"
 
 Route25_BillsHouse_hns_PickMeowth::
 	setvar VAR_0x8004, SPECIES_MEOWTH
@@ -316,55 +316,55 @@ Route25_BillsHouse_Movement_ShowPlayer:
 	step_end
 
 Route25_BillsHouse_hns_Text_Meowth:
-	.string "MEOWTH$"
+	.string "나옹$"
 
 Route25_BillsHouse_hns_Text_Ponyta:
-	.string "PONYTA$"
+	.string "포니타$"
 
 Route25_BillsHouse_hns_Text_Rapidash:
-	.string "RAPIDASH$"
+	.string "날쌩마$"
 
 Route25_BillsHouse_hns_Text_Slowpoke:
-	.string "SLOWPOKE$"
+	.string "야돈$"
 
 Route25_BillsHouse_hns_Text_Slowbro:
-	.string "SLOWBRO$"
+	.string "야도란$"
 
 Route25_BillsHouse_hns_Text_Slowking:
-	.string "SLOWKING$"
+	.string "야도킹$"
 
 Route25_BillsHouse_hns_Text_Farfetchd:
-	.string "FARFETCH'D$"
+	.string "파오리$"
 
 Route25_BillsHouse_hns_Text_Weezing:
-	.string "WEEZING$"
+	.string "또도가스$"
 
 Route25_BillsHouse_hns_Text_MrMime:
-	.string "MR. MIME$"
+	.string "마임맨$"
 
 Route25_BillsHouse_hns_Text_Articuno:
-	.string "ARTICUNO$"
+	.string "프리져$"
 
 Route25_BillsHouse_hns_Text_Zapdos:
-	.string "ZAPDOS$"
+	.string "썬더$"
 
 Route25_BillsHouse_hns_Text_Moltres:
-	.string "MOLTRES$"
+	.string "파이어$"
 
 Route25_BillsHouse_hns_Text_Corsola:
-	.string "CORSOLA$"
+	.string "코산호$"
 
 Route25_BillsHouse_hns_Text_Zigzagoon:
-	.string "ZIGZAGOON$"
+	.string "지그제구리$"
 
 Route25_BillsHouse_hns_Text_Linoone:
-	.string "LINOONE$"
+	.string "직구리$"
 
 Route25_BillsHouse_hns_Text_Cancel:
-	.string "CANCEL$"
+	.string "취소$"
 
 Route25_BillsHouse_hns_Text_NotInParty:
-	.string "POKéMON NOT DETECTED.$"
+	.string "포켓몬이 감지되지 않았습니다.$"
 
 @VAR_BILLS_GRANDPA
 
@@ -531,90 +531,89 @@ Route25_BillsHouse_Movement_MonCelebration:
 	step_end
 
 Route25_BillsHouse_Text_GrandpaIntro:
-	.string "Hm? You know BILL? He's my\n"
-	.string "grandson.\p"
-	.string "He's in JOHTO. He does\n"
-	.string "something with PCs, so I'm\l"
-	.string "housesitting.$"
+	.string "응?\n"
+	.string "너 손자를 만나러 온 거냐?\p"
+	.string "내 손자는 이수재라고 하는데\n"
+	.string "성도에서 컴퓨터... 뭔가의\l"
+	.string "일을 하고 있단다.\p"
+	.string "그래서 여기에서 내가\n"
+	.string "집을 지키고 있지-$"
 
 Route25_BillsHouse_Text_GrampsMeowth:
-	.string "My grandson BILL told me about\n"
-	.string "a POKéMON that has sharp claws,\l"
-	.string "a charm on its head, and is\p"
-	.string "said to bring good fortune.$"
+	.string "손자인 이수재가 말하기를\n"
+	.string "날카로운 발톱에 머리에는\l"
+	.string "부적이 있는 포켓몬이 있다더구나.\p"
+	.string "행운을 부른다고 하던데.$"
 
 Route25_BillsHouse_Text_GrampsZigzagoon:
-	.string "BILL mentioned a POKéMON that\n"
-	.string "runs around in a zigzag\l"
-	.string "pattern.\p"
-	.string "It's quite the little\n"
-	.string "scavenger, I hear.$"
+	.string "이수재가 말하기를\n"
+	.string "지그재그로 뛰어다니는\l"
+	.string "포켓몬이 있다더구나.\p"
+	.string "이것저것 주워 모으는\n"
+	.string "작은 녀석이라고 하던데.$"
 
 Route25_BillsHouse_Text_GrampsPonyta:
-	.string "Do you know of a POKéMON with\n"
-	.string "a fiery mane?\p"
-	.string "I hear it can run faster than\n"
-	.string "most trains.$"
+	.string "불꽃 갈기를 가진\n"
+	.string "포켓몬을 알고 있니?\p"
+	.string "웬만한 기차보다\n"
+	.string "빠르게 달린다고 들었단다.$"
 
 Route25_BillsHouse_Text_GrampsFarfetchd:
-	.string "BILL told me about a POKéMON\n"
-	.string "that always carries a stalk\l"
-	.string "of leek with it.\p"
-	.string "Quite the peculiar creature.$"
+	.string "이수재가 말하기를\n"
+	.string "늘 파 줄기를 지니고 다니는\l"
+	.string "포켓몬이 있다더구나.\p"
+	.string "참 별난 녀석이지.$"
 
 Route25_BillsHouse_Text_GrampsSlowpoke:
-	.string "Do you know the POKéMON that\n"
-	.string "is always staring blankly?\p"
-	.string "Its tail is often sold on the\n"
-	.string "black market.$"
+	.string "언제나 멍하니 있는\n"
+	.string "포켓몬을 알고 있니?\p"
+	.string "그 꼬리는 암시장에서\n"
+	.string "팔리기도 한다더구나.$"
 
 Route25_BillsHouse_Text_TeleporterUnlocked:
-	.string "Oh, one more thing!\p"
-	.string "BILL's TELEPORTER.\n"
-	.string "That's the big machine over there.\p"
-	.string "He never quite got it working.\p"
-	.string "But it does curious things to\n"
-	.string "POKéMON.\p"
-	.string "You're welcome to try it, if\n"
-	.string "you'd like!\p"
-	.string "Just use that computer over there.$"
+	.string "아 한 가지 더!\p"
+	.string "저기 커다란 기계가\n"
+	.string "이수재의 전송 장치란다.\p"
+	.string "끝내 제대로 작동시키지는 못했지.\p"
+	.string "그런데 포켓몬에게는\n"
+	.string "이상한 일이 일어나더구나.\p"
+	.string "원한다면 네가 써봐도 좋단다!\p"
+	.string "저쪽 컴퓨터를 사용하면 돼.$"
 
 Route25_BillsHouse_Text_AskToSeeMon:
-	.string "If you have that POKéMON, may I\n"
-	.string "see it, please?$"
+	.string "그 포켓몬을 가지고 있다면\n"
+	.string "나한테 보여줬으면 좋겠는데...$"
 
 Route25_BillsHouse_Text_ExcitedToSee:
-	.string "You will show me? How good of\n"
-	.string "you!$"
+	.string "오오 보여주려구!\n"
+	.string "고맙구나!$"
 
 Route25_BillsHouse_Text_YouDontHaveIt:
-	.string "You don't have it?\n"
-	.string "That's too bad…$"
+	.string "그거 유감이구나...$"
 
 Route25_BillsHouse_Text_ShownPokemon:
-	.string "Ah, so that is {STR_VAR_1}?\p"
-	.string "Isn't it cute! That's so kind\n"
-	.string "of you.$"
+	.string "오오 그게 {STR_VAR_1}{K_I}구나!\p"
+	.string "정말 귀엽구나!\n"
+	.string "보여줘서 고맙다.$"
 
 Route25_BillsHouse_Text_Appreciation:
-	.string "Thanks!\p"
-	.string "This is a token of my\n"
-	.string "appreciation.$"
+	.string "고맙구나!\p"
+	.string "이건 내 감사의 선물이란다.$"
 
 Route25_BillsHouse_Text_ComeAgain:
-	.string "Come visit again sometime.$"
+	.string "또 놀러 오너라.$"
 
 Route25_BillsHouse_Text_ShownAll:
-	.string "Thanks for showing me so many\n"
-	.string "cute POKéMON.\p"
-	.string "I really enjoyed myself. I'm\n"
-	.string "glad I've lived such a long life.\p"
-	.string "Feel free to use the TELEPORTER\n"
-	.string "whenever you like.$"
+	.string "귀여운 포켓몬을 많이\n"
+	.string "보여줘서 고맙다.\l"
+	.string "정말 즐거웠단다.\p"
+	.string "이야- 역시 오래 살고 볼 일이야-\p"
+	.string "전송장치는 언제든\n"
+	.string "마음껏 사용하렴.$"
 
 Route25_BillsHouse_Text_WrongPokemon:
-	.string "Hm?\p"
-	.string "That's not the POKéMON that I\n"
-	.string "was told about.$"
+	.string "우-움..\p"
+	.string "소문으로 들은 포켓몬은\n"
+	.string "그렇게 생기지 않은 것 같은데...$"
 
 

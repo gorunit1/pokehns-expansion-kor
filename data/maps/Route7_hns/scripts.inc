@@ -16,15 +16,15 @@ Route7_EventScript_Door::
 	end
 
 Route7_Text_UndergroundPathSign:
-	.string "What's this flyer?\p"
-	.string "… Uncouth trainers have been\n"
-	.string "holding battles in the\l"
-	.string "UNDERGROUND PATH.\p"
-	.string "Because of rising complaints by\n"
-	.string "local residents, the UNDERGROUND\l"
-	.string "PATH has been sealed indefinitely.\p"
-	.string "CELADON POLICE$"
+	.string "전단이 붙어 있다!\p"
+	.string "최근 지하통로에서\n"
+	.string "매너가 나쁜 트레이너들이\l"
+	.string "포켓몬 승부를 하고 있습니다\p"
+	.string "이웃 주민들로부터\n"
+	.string "불만이 있어서\l"
+	.string "지하통로를 폐쇄했습니다!\l"
+	.string "    ...무지개시티 경찰 알림$"
 
 Route7_Text_LockedDoor:
-	.string "It's locked…$"
+	.string "...잠겨 있다!$"
 

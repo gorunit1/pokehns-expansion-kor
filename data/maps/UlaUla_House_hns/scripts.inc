@@ -158,8 +158,8 @@ Alola_Ulaula_House_Phant_Movement_5:
 	step_end
 
 Alola_Ulaula_House_Phant_Text_0:
-	.string "Welcome, {PLAYER}.\p"
-	.string "Thanks again for playing!$"
+	.string "어서 와 {PLAYER}.\p"
+	.string "플레이해 줘서 다시 한번 고마워!$"
 
 Alola_Ulaula_House_Phant_Text_1:
 	.string "I hope you're prepared…\n"
@@ -169,26 +169,28 @@ Alola_Ulaula_House_Phant_Text_2:
 	.string "Congratulations, {PLAYER}!$"
 
 Alola_Ulaula_House_Phant_Text_3:
-	.string "I think you've earned this.$"
+	.string "이걸 받을 자격이 충분하겠어.$"
 
 Alola_Ulaula_House_Phant_Text_4:
-	.string "You received an EGG from PHANTONOMY!$"
+	.string "팬토노미에게서 알을 받았다!$"
 
 Alola_Ulaula_House_Phant_Text_5:
-	.string "That EGG contains my favorite POKéMON.\p"
-	.string "Please, take good care of it…$"
+	.string "그 알에는 내가 가장 좋아하는\n"
+	.string "포켓몬이 들어 있어.\p"
+	.string "소중하게 키워줘...$"
 
 Alola_Ulaula_House_Phant_Text_6:
 	.string "No worries, {PLAYER}.\n"
 	.string "Come back when you're ready…$"
 
 Alola_Ulaula_House_Phant_Text_7:
-	.string "I hope you enjoyed this taste of ALOLA.\p"
-	.string "I'm working on a full demake of the\n"
-	.string "region called ULTRA ECLIPSE.$"
+	.string "알로라의 분위기를 조금이나마\n"
+	.string "즐겼으면 좋겠네.\p"
+	.string "지금은 알로라지방 전체를 디메이크한\n"
+	.string "울트라 이클립스를 만들고 있어.$"
 
 Alola_Ulaula_House_Noivern_Text_0:
-	.string "Scree!$"
+	.string "키이이!$"
 
 Alola_Ulaula_House_Typholosion_Text_0:
-	.string "Graa!$"
+	.string "블레에!$"

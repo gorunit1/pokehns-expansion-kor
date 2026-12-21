@@ -92,98 +92,105 @@ Route15_EventScript_PPup::
 	end
 
 Route15_Text_TeacherColetteSeen:
-	.string "Have you forgotten anything?$"
+	.string "잃어버린 물건은 없나?$"
 
 Route15_Text_TeacherColetteBeaten:
-	.string "Kyaaah!$"
+	.string "꺄아-!$"
 
 Route15_Text_TeacherColetteAfterBattle:
-	.string "Before I became a teacher, I used\n"
-	.string "to forget a lot of things.$"
+	.string "선생님도 어렸을 때\n"
+	.string "자주 잃어버리곤 했단다.$"
 
 Route15_Text_TeacherHillarySeen:
-	.string "On sunny days, I think that the\n"
-	.string "kids would rather be playing in the\l"
-	.string "schoolyard than studying in class.$"
+	.string "날씨가 좋은 날은\n"
+	.string "교실에서 공부하는 것보다\l"
+	.string "운동장에서 운동하고 싶지!$"
 
 Route15_Text_TeacherHillaryBeaten:
-	.string "I didn't want to lose…$"
+	.string "졌다...$"
 
 Route15_Text_TeacherHillaryAfterBattle:
-	.string "Studying is important, but\n"
-	.string "exercise is just as vital.$"
+	.string "공부는 중요하지만\n"
+	.string "운동도 중요하단다!$"
 
 Route15_Text_HillaryRegister:
-	.string "You've taught me a lesson!\n"
-	.string "May I have your number?$"
+	.string "네가 나에게 한 수 가르쳐 줬구나!\n"
+	.string "전화번호를 알려주겠니?$"
 
 Route15_Text_HillaryRematchIntro:
-	.string "I'll school you this time!$"
+	.string "이번에는 내가 가르쳐 주겠어!$"
 
 Route15_Text_HillaryRematchDefeat:
-	.string "Back to the drawing board…$"
+	.string "처음부터 다시 시작해야겠네...$"
 
 Route15_Text_HillaryPostRematch:
-	.string "Teaching POKéMON is just like\n"
-	.string "teaching children. Patience!$"
+	.string "포켓몬을 가르치는 것도\n"
+	.string "아이들을 가르치는 것과 같아.\p"
+	.string "인내심이 필요하지!$"
 
 Route15_Text_SchoolboyKippSeen:
-	.string "Hang on. I have to phone my mom.$"
+	.string "잠깐 기다려\n"
+	.string "엄마한테 전화할 테니까$"
 
 Route15_Text_SchoolboyKippBeaten:
-	.string "Sorry, Mom! I was beaten!$"
+	.string "미안해요 엄마!\n"
+	.string "나 졌어!$"
 
 Route15_Text_SchoolboyKippAfterBattle:
-	.string "My mom worries so much about me, I\n"
-	.string "have to phone her all the time.$"
+	.string "굉장히 걱정하셔서\n"
+	.string "자주 엄마한테 전화하고 있어.$"
 
 Route15_Text_SchoolboyTommySeen:
-	.string "Let's battle. I won't lose!$"
+	.string "대전하자!\n"
+	.string "나 지지 않을 거야!$"
 
 Route15_Text_SchoolboyTommyBeaten:
-	.string "I forgot to do my homework!$"
+	.string "학원 숙제\n"
+	.string "잊고 있었어-!$"
 
 Route15_Text_SchoolboyTommyAfterBattle:
-	.string "Sayonara! I just learned that in\n"
-	.string "my Japanese class.$"
+	.string "하우 두 유 두!\n"
+	.string "바로 어제 배웠어!$"
 
 Route15_Text_SchoolboyJohnnySeen:
-	.string "We're on a field trip to LAVENDER\n"
-	.string "RADIO TOWER for social studies.$"
+	.string "보라타운 라디오타워에\n"
+	.string "견학 간다!$"
 
 Route15_Text_SchoolboyJohnnyBeaten:
-	.string "You're wickedly tough!$"
+	.string "굉장히 강하구나!$"
 
 Route15_Text_SchoolboyJohnnyAfterBattle:
-	.string "I'm tired of walking. I need to\n"
-	.string "take a break.$"
+	.string "걷는 데 지쳐버렸어...\n"
+	.string "쉬고 싶어.$"
 
 Route15_Text_SchoolboyBillySeen:
-	.string "My favorite class is Gym!$"
+	.string "내가 제일 좋아하는 수업은\n"
+	.string "체육이야!$"
 
 Route15_Text_SchoolboyBillyBeaten:
-	.string "Oh, no! How could I lose?$"
+	.string "어떡해-!\n"
+	.string "졌다-!$"
 
 Route15_Text_SchoolboyBillyAfterBattle:
-	.string "If POKéMON were a subject at\n"
-	.string "school, I'd be the best!$"
+	.string "포켓몬 수업이라는 게 있으면\n"
+	.string "내가 제일 잘 할 텐데!$"
 
 Route15_Text_BillyRegister:
-	.string "I should've paid more attention in class.\n"
-	.string "Can I have your number?$"
+	.string "수업을 더 열심히 들을걸 그랬어.\n"
+	.string "전화번호를 알려줄래?$"
 
 Route15_Text_BillyRematchIntro:
-	.string "I've been studying hard!\n"
-	.string "Let me show you what I learned!$"
+	.string "열심히 공부했어!\n"
+	.string "배운 걸 보여줄게!$"
 
 Route15_Text_BillyRematchDefeat:
-	.string "I need to study more…$"
+	.string "공부를 더 해야겠어...$"
 
 Route15_Text_BillyPostRematch:
-	.string "Book smarts aren't everything.\n"
-	.string "I need battle experience too!$"
+	.string "책에서 배운 지식이 전부는 아니야.\n"
+	.string "승부 경험도 필요해!$"
 
 Route15_Text_Sign:
-	.string "ROUTE 15\p"
-	.string "FUCHSIA CITY - LAVENDER TOWN$"
+	.string "여기는 15번도로\p"
+	.string "연분홍시티 - 보라타운$"
 

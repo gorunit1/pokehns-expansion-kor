@@ -648,117 +648,133 @@ IlexForest_Movement_Kurt2:
 	step_end
 
 IlexForest_Text_ApprenticeIntro:
-	.string "Oh, man… My boss is going to be\n"
-	.string "steaming…\p"
-	.string "The FARFETCH'D that CUTS trees\n"
-	.string "for charcoal took off on me.\p"
-	.string "I can't go looking for it here\n"
-	.string "in the ILEX FOREST.\p"
-	.string "It's too big, dark and scary\n"
-	.string "for me…$"
+	.string "아아 어떡해...\n"
+	.string "스승님께 혼나-!\p"
+	.string "숯의 재료가 될\n"
+	.string "나무를 베는 파오리가\l"
+	.string "숲으로 도망쳤어!\p"
+	.string "너도밤나무숲에서\n"
+	.string "찾으러 다닐 수도 없는데...\p"
+	.string "나한테는 너무 넓고\n"
+	.string "어둡고 무서워...$"
 
 IlexForest_Text_ApprenticeAfter:
-	.string "Wow! Thanks a whole bunch!\p"
-	.string "My boss' POKéMON won't obey me\n"
-	.string "because I don't have a BADGE.$"
+	.string "우와! 정말 고마워!\p"
+	.string "난 체육관 배지가 없어서\n"
+	.string "스승님의 포켓몬이\l"
+	.string "내 말을 안 들어.$"
 
 IlexForest_Text_ItsTheMissingPokemon:
 	.string "It's the missing POKéMON!$"
 
 IlexForest_Text_Kwaaaa:
-	.string "FARFETCH'D: Kwaa!$"
+	.string "파오리: 파오-리$"
 
 IlexForest_Text_CharcoalMasterIntro:
-	.string "Ah! My FARFETCH'D!\p"
-	.string "You found it for us, kid?\p"
-	.string "Without it, we wouldn't be able\n"
-	.string "to CUT trees for charcoal.\p"
-	.string "Thanks, kid!\p"
-	.string "Now, how can I thank you…\p"
-	.string "I know! Here, take this.$"
+	.string "오오!\n"
+	.string "내 파오리!\p"
+	.string "혹시...\n"
+	.string "자네가 이 녀석을\l"
+	.string "찾아 주었는가!?\p"
+	.string "나무를 베는 이 녀석이 없으면\n"
+	.string "우리는 숯을 만들 수 없어!\p"
+	.string "고맙구먼!\n"
+	.string "사례를 해야겠군...\p"
+	.string "그렇지!\n"
+	.string "이것을 가져가게나!$"
 
 IlexForest_Text_CharcoalMasterOutro:
-	.string "That's the CUT HM.\n"
-	.string "Teach that to a POKéMON to clear\l"
-	.string "small trees.\p"
-	.string "Of course, you have to have the\n"
-	.string "GYM BADGE from AZALEA to use it.$"
+	.string "그것은 비전 풀베기!!\n"
+	.string "고동체육관의 배지가 있으면\l"
+	.string "그것을 배우게 한 포켓몬이\l"
+	.string "가느다란 나무를 잘라줘!\p"
+	.string "다-만!\p"
+	.string "이런 비전기술은\n"
+	.string "한번 포켓몬에게 배우게 하면\l"
+	.string "좀처럼 잊게 할 수 없으니까\p"
+	.string "어떤 포켓몬에게 배우게 할지\n"
+	.string "잘- 생각하는 게 좋을 거야!$"
 
 IlexForest_Text_CharcoalMasterTalkAfter:
-	.string "Do you want to apprentice as a\n"
-	.string "charcoal maker with me?\p"
-	.string "You'll be first-rate in ten years!$"
+	.string "내 밑에서 수행하겠나?\n"
+	.string "10년이면 자기 몫을 할 수 있어!$"
 
 IlexForest_Text_Lass:
-	.string "Did something happen to the\n"
-	.string "forest's guardian?$"
+	.string "숲의 신에게\n"
+	.string "무슨 일이라도 생겼을까?$"
 
 IlexForest_Text_Signpost:
-	.string "ILEX FOREST is so overgrown with\n"
-	.string "trees that you can't see the sky.\p"
-	.string "Please watch out for items that may\n"
-	.string "have been dropped.$"
+	.string "정보 나눔 게시판!\p"
+	.string "너도밤나무숲에서는\n"
+	.string "나무가 울창하고 무성해서\l"
+	.string "하늘이 보이지 않을 정도로\l"
+	.string "어슴푸레합니다\p"
+	.string "발밑의 분실물에\n"
+	.string "주의해 주십시오$"
 
 IlexForest_Text_Shrine:
-	.string "ILEX FOREST SHRINE…\p"
-	.string "It's in honor of the forest's\n"
-	.string "protector…$"
+	.string "너도밤나무숲의 사당...\n"
+	.string "숲의 신을 기리고 있다.$"
 
 IlexForest_Text_ShrineCelebiEvent:
-	.string "ILEX FOREST SHRINE…\p"
-	.string "It's in honor of the forest's\n"
-	.string "protector…\p"
-	.string "Oh? What is this?\p"
-	.string "It's a hole.\n"
-	.string "It looks like the GS BALL would fit\l"
-	.string "inside it.\p"
-	.string "Want to put the GS BALL here?$"
+	.string "너도밤나무숲의 사당...\p"
+	.string "숲의 신을 기리고 있다...\p"
+	.string "어라? 이게 뭐지?\p"
+	.string "구멍이 있다.\n"
+	.string "GS볼을 안에 넣으면\l"
+	.string "꼭 맞을 것 같다.\p"
+	.string "GS볼을 넣겠습니까?$"
 
 IlexForest_Text_InsertGSBall:
-	.string "{PLAYER} put in the GS BALL.$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "GS볼을 넣었다!$"
 
 IlexForest_Text_KurtCaughtCelebi:
-	.string "Whew, wasn't that something!\p"
-	.string "{PLAYER}, that was fantastic. Thanks!\p"
-	.string "The legends about that SHRINE were\n"
-	.string "real after all.\p"
-	.string "I feel inspired by what I just saw.\p"
-	.string "It motivates me to make better BALLS!\p"
-	.string "I'm going!$"
+	.string "후우 정말 대단한 광경이었군!\p"
+	.string "{PLAYER}{K_AYA}\n"
+	.string "정말 훌륭했다. 고맙다!\p"
+	.string "사당에 전해오는 전설은\n"
+	.string "진짜였구나.\p"
+	.string "방금 본 광경에\n"
+	.string "영감이 떠오르는군.\p"
+	.string "더 좋은 볼을 만들고 싶어졌어!\p"
+	.string "그럼 가보마!$"
 
 IlexForest_Text_BugCatcherWayneSeen:
-	.string "Don't sneak up on me like that!\p"
-	.string "You frightened a POKéMON away!$"
+	.string "그렇게 몰래 다가오지 마!\p"
+	.string "너 때문에 포켓몬이\n"
+	.string "놀라서 도망갔잖아!$"
 
 IlexForest_Text_BugCatcherWayneBeaten:
-	.string "I hadn't seen that POKéMON before…$"
+	.string "처음 보는 포켓몬이었는데...$"
 
 IlexForest_Text_BugCatcherWayneAfter:
-	.string "A POKéMON I've never seen before\n"
-	.string "fell out of the tree when I used\l"
-	.string "HEADBUTT.\p"
-	.string "I ought to use HEADBUTT in other\n"
-	.string "places too.$"
+	.string "박치기를 했더니 처음 보는\n"
+	.string "포켓몬이 나무에서 떨어졌어.\p"
+	.string "다른 곳에서도\n"
+	.string "박치기를 해봐야겠어.$"
 
 IlexForest_Text_Kimono_Girl1:
-	.string "KIMONO GIRL, KIMONO GIRL, lost and\n"
-	.string "all alone. Poor girl lost in the\l"
-	.string "dark ILEX FOREST.$"
+	.string "미아 미아 전통무용수\n"
+	.string "숲에서 길을 잃어 큰일이구나-$"
 
 IlexForest_Text_Kimono_Girl2:
-	.string "You remember me from VIOLET CITY?\n"
-	.string "You must be imagining.\p"
-	.string "Anyway, will you show me how to\n"
-	.string "get out of this forest?$"
+	.string "뭐지요?\n"
+	.string "나를 본 적이 있다고요?\l"
+	.string "도라지시티에서?\l"
+	.string "뭔가 착각한 거 아니에요?\p"
+	.string "그런데 당신\n"
+	.string "숲의 출구가 어딘지\l"
+	.string "알려주시겠어요?$"
 
 IlexForest_Text_Kimono_Girl3:
-	.string "Me oh my... You are lost yourself,\n"
-	.string "aren't you?$"
+	.string "어머나 당신도\n"
+	.string "출구를 모르는 건가요?$"
 
 IlexForest_Text_Kimono_Girl4:
-	.string "Wow! Are you going to show me how\n"
-	.string "to get out?\p"
-	.string "You are such a smart POKéMON!$"
+	.string "어머! 나한테 출구를\n"
+	.string "알려주는 거예요?\l"
+	.string "똑똑한 포켓몬이네요...$"
 
 IlexForest_Text_Kimono_Girl5:
-	.string "See you.$"
+	.string "그럼 먼저 실례-$"

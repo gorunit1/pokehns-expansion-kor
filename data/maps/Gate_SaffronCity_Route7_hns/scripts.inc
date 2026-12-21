@@ -11,12 +11,12 @@ Gate_SaffronCity_Route7_EventScript_GuardReturnedPart::
 	end
 
 Route7_Text_SaffronGuard_PowerPlant:
-	.string "Did you hear about the accident\n"
-	.string "at the POWER PLANT?\p"
-	.string "It's located in the East, close\n"
-	.string "to LAVENDER TOWN.$"
+	.string "발전소에서\n"
+	.string "사고가 있었던 것 같다.\p"
+	.string "발전소는 반대편\n"
+	.string "보라타운 쪽에 있단다.$"
 
 Route7_Text_SaffronGuard_Serious:
-	.string "I take my GUARD job seriously.\p"
-	.string "Hey! You have a POKéDEX.\p"
-	.string "OK. You can go through.$"
+	.string "나는 성실한 경비원\n"
+	.string "그건 포켓몬 도감이군!\l"
+	.string "통과해도 좋다!$"

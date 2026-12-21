@@ -1,8 +1,7 @@
 CableClub_Text_WelcomeWhichCableClubService:
-	.string "Welcome to the POKéMON CABLE\n"
-	.string "CLUB.\p"
-	.string "Which of our services do you wish\n"
-	.string "to use?$"
+	.string "통신케이블 클럽에\n"
+	.string "잘 오셨습니다!\p"
+	.string "어느 쪽을 이용하겠습니까?$"
 
 CableClub_Text_WhichService:
 	.string "Which of our services do you wish\n"
@@ -25,20 +24,20 @@ CableClub_Text_CloseThisMenu:
 	.string "Close this menu.$"
 
 CableClub_Text_NeedTwoMonsForDoubleBattle:
-	.string "For a DOUBLE BATTLE, you must\n"
-	.string "have at least two POKéMON.$"
+	.string "더블배틀에서는 2마리 이상의\n"
+	.string "포켓몬이 필요합니다.$"
 
 CableClub_Text_NeedTwoMonsToTrade:
-	.string "For trading, you must have at\n"
-	.string "least two POKéMON with you.$"
+	.string "교환을 하기 위해서는 2마리 이상의\n"
+	.string "포켓몬을 지니고 있어야 합니다.$"
 
 CableClub_Text_CantTradeEnigmaBerry:
-	.string "A POKéMON holding the {STR_VAR_1}\n"
-	.string "BERRY can't be traded.$"
+	.string "{STR_VAR_1}열매를 지닌 포켓몬은\n"
+	.string "교환할 수 없습니다!$"
 
 gText_PleaseWaitForLink::
-	.string "Please wait.\n"
-	.string "… … B Button: Cancel$"
+	.string "그대로 기다려 주십시오\n"
+	.string "B 버튼...그만둔다.$"
 
 gText_ConfirmLinkWhenPlayersReady::
 	.string "When all players are ready…\n"
@@ -60,46 +59,48 @@ CableClub_Text_OkayToSaveProgress::
 	.string "linking. Is it okay to save?$"
 
 CableClub_Text_PleaseEnter:
-	.string "Please enter.$"
+	.string "그럼 방으로 들어가십시오$"
 
 CableClub_Text_DirectYouToYourRoom:
-	.string "I'll direct you to your room now.$"
+	.string "그럼\n"
+	.string "방으로 안내하겠습니다.$"
 
 Text_SomeoneIsNotReadyToLink:
-	.string "Someone is not ready to link.\p"
-	.string "Please come back after everyone\n"
-	.string "has made preparations.$"
+	.string "친구의 준비가\n"
+	.string "되지 않은 것 같습니다.\p"
+	.string "준비를 마치면\n"
+	.string "다시 와주십시오$"
 
 Text_LinkErrorPleaseReset:
-	.string "Sorry, we have a link error…\n"
-	.string "Please reset and try again.$"
+	.string "통신 에러입니다.\n"
+	.string "리셋한 후 다시 해주십시오$"
 
 Text_PlayersMadeDifferentSelections:
-	.string "The link partners appear to have\n"
-	.string "made different selections.$"
+	.string "서로 선택한 것이\n"
+	.string "다른 것 같습니다.$"
 
 CableClub_Text_PleaseVisitAgain:
-	.string "Please do visit again.$"
+	.string "그럼 또 방문해 주십시오$"
 
 CableClub_Text_IncorrectNumberOfParticipants:
-	.string "The number of participants is\n"
-	.string "incorrect.$"
+	.string "참가한 인원수가\n"
+	.string "맞지 않습니다.$"
 
 CableClub_Text_CantSingleBattleWithXPlayers:
-	.string "The SINGLE BATTLE Mode can't be\n"
-	.string "played by {STR_VAR_1} players.$"
+	.string "싱글배틀은 {STR_VAR_1}명이서\n"
+	.string "즐길 수 없습니다!$"
 
 CableClub_Text_CantDoubleBattleWithXPlayers:
-	.string "The DOUBLE BATTLE Mode can't be\n"
-	.string "played by {STR_VAR_1} players.$"
+	.string "더블배틀은 {STR_VAR_1}명이서\n"
+	.string "즐길 수 없습니다!$"
 
 CableClub_Text_NeedFourPlayers:
-	.string "There must be four players to play\n"
-	.string "this Battle Mode.$"
+	.string "참가 인원수가 4명이 아니면\n"
+	.string "대전할 수 없습니다!$"
 
 CableClub_Text_PleaseConfirmNumberAndRestart:
-	.string "Please confirm the number of\n"
-	.string "players and start again.$"
+	.string "다시 한 번 인원수를 확인하고\n"
+	.string "처음부터 다시 해주십시오$"
 
 Text_TerminateLinkConfirmation:
 	.string "The link will be terminated if you\n"
@@ -124,35 +125,37 @@ CableClub_Text_GotToLookAtColoredTrainerCard:
 	.string "It's a {STR_VAR_2} card!$"
 
 BattleColosseum_2P_Text_TakePlaceStartBattle:
-	.string "Please take your place and start\n"
-	.string "your battle.$"
+	.string "정해진 자리에 서서\n"
+	.string "대전을 시작해 주십시오$"
 
 TradeCenter_Text_TakeSeatStartTrade:
-	.string "Please take your seat and start\n"
-	.string "your trade.$"
+	.string "정해진 자리에 서서\n"
+	.string "교환을 시작해 주십시오$"
 
 RecordCorner_Text_ThanksForComing:
 	.string "Thanks for coming.$"
 
 CableClub_Text_TrainerCardDataOverwritten:
-	.string "The TRAINER CARD data will\n"
-	.string "be overwritten.$"
+	.string "트레이너카드의\n"
+	.string "기록을 다시 씁니다!$"
 
 CableClub_Text_HopeToSeeYouAgain:
-	.string "I hope to see you again!$"
+	.string "또 이용해 주세요!$"
 
 CableClub_Text_NotSetUpForFarAwayRegion:
-	.string "I'm awfully sorry.\p"
-	.string "We're not set up to conduct trades\n"
-	.string "with TRAINERS far away in another\l"
-	.string "region yet…$"
+	.string "손님\n"
+	.string "죄송합니다.\p"
+	.string "먼 지방의 분과\n"
+	.string "포켓몬을 교환하는 건\l"
+	.string "아직 할 수 없습니다...$"
 
 CableClub_Text_OtherTrainerNotReady:
-	.string "The other TRAINER is not ready.$"
+	.string "상대의 준비가\n"
+	.string "되지 않은 것 같습니다.$"
 
 CableClub_Text_YouHaveAMonThatCantBeTaken:
-	.string "You have at least one POKéMON\n"
-	.string "that can't be taken.$"
+	.string "데려갈 수 없는\n"
+	.string "포켓몬이 있습니다.$"
 
 RecordCorner_Text_TakeSeatAndWait:
 	.string "Please take your seat and wait.$"
@@ -162,20 +165,21 @@ RecordCorner_Text_PlayerSentOverOneX:
 	.string "{STR_VAR_2}.$"
 
 CableClub_Text_CantMixWithJapaneseGame:
-	.string "Sorry, there is a transmission error.\p"
-	.string "You may not mix records with  \n"
-	.string "Japanese Ruby or Sapphire games.\p"
-	.string "Also, you can't mix records with\n"
-	.string "Japanese Emerald and overseas Ruby\l"
-	.string "or Sapphire games at the same time.$"
+	.string "손님 죄송합니다.\n"
+	.string "전송 에러가 발생했습니다.\p"
+	.string "일어판 루비나 사파이어와는\n"
+	.string "레코드를 섞을 수 없습니다.\p"
+	.string "또한 일어판 에메랄드나\n"
+	.string "해외의 루비나 사파이어와도\l"
+	.string "레코드를 섞을 수 없습니다.$"
 
 CableClub_Text_AdapterNotConnected:
-	.string "The Wireless Adapter is not\n"
-	.string "connected properly.$"
+	.string "무선어댑터가\n"
+	.string "연결되어 있지 않습니다.$"
 
 CableClub_Text_ParticipantsStepUpToCounter:
-	.string "Participants are asked to step up\n"
-	.string "to the reception counter.$"
+	.string "참가하고 싶은 사람은\n"
+	.string "카운터에 들어오십시오.$"
 
 @ Unused
 CableClub_Text_Hello:
@@ -218,23 +222,26 @@ CableClub_Text_ReturnsToPreviousStep:
 	.string "Returns to the previous step.$"
 
 CableClub_Text_NeedBerryForBerryCrush:
-	.string "To use the BERRY CRUSH service,\n"
-	.string "you must have at least one BERRY.$"
+	.string "나무열매를 지니고 있지 않으면\n"
+	.string "나무열매크러시는 할 수 없습니다.$"
 
 CableClub_Text_NeedTwoMonsForUnionRoom:
-	.string "To enter the UNION ROOM, you must\n"
-	.string "have at least two POKéMON.$"
+	.string "유니언 룸에 들어가려면\n"
+	.string "2마리 이상의 포켓몬을\l"
+	.string "지니고 와주십시오$"
 
 CableClub_Text_NoEnigmaBerryInUnionRoom:
-	.string "No POKéMON holding the {STR_VAR_1}\n"
-	.string "BERRY may enter the UNION ROOM.$"
+	.string "{STR_VAR_1}열매를 지닌\n"
+	.string "포켓몬을 데리고 계신 분은\l"
+	.string "유니언 룸에 들어갈 수 없습니다...$"
 
 CableClub_Text_UnionRoomAdapterNotConnected:
-	.string "This is the POKéMON WIRELESS CLUB\n"
-	.string "UNION ROOM.\p"
-	.string "Unfortunately, your Wireless\n"
-	.string "Adapter is not connected properly.\p"
-	.string "Please do come again.$"
+	.string "여기는\n"
+	.string "포켓몬 무선 클럽\l"
+	.string "유니언 룸입니다.\p"
+	.string "무선어댑터가\n"
+	.string "연결되어 있지 않습니다.\p"
+	.string "다음에 와주십시오$"
 
 @ Unused
 CableClub_Text_OhExcuseMe:
@@ -332,156 +339,152 @@ MossdeepCity_GameCorner_1F_Text_RetryPlease:
 	.string "again, please?$"
 
 CableClub_Text_WelcomeWhichDirectCornerRoom:
-	.string "Welcome to the POKéMON WIRELESS\n"
-	.string "CLUB DIRECT CORNER.\p"
-	.string "You may interact directly with\n"
-	.string "your friends here.\p"
-	.string "Which room would you like to\n"
-	.string "enter?$"
+	.string "포켓몬 무선 클럽\n"
+	.string "다이렉트 코너에 잘 오셨습니다!\p"
+	.string "이쪽에서는 친구와 직접\n"
+	.string "교류할 수 있습니다.\p"
+	.string "어느 방에 들어가겠습니까?$"
 
 CableClub_Text_TradePokemon:
-	.string "Would you like to trade POKéMON?$"
+	.string "교환을 하겠습니까?$"
 
 CableClub_Text_PlayWhichBattleMode:
-	.string "Which Battle Mode would you like\n"
-	.string "to play?$"
+	.string "어느 대전을 하겠습니까?$"
 
 CableClub_Text_AccessRecordCorner:
-	.string "Would you like to access\n"
-	.string "the RECORD CORNER?$"
+	.string "레코드코너를 하겠습니까?$"
 
 CableClub_Text_UseBerryCrush:
-	.string "Would you like to use the\n"
-	.string "BERRY CRUSH System?$"
+	.string "나무열매크러시를 하겠습니까?$"
 
 CableClub_Text_ExplainBattleModes:
-	.string "There are three Battle Modes.\p"
-	.string "SINGLE BATTLE is for two TRAINERS\n"
-	.string "with one or more POKéMON each.\p"
-	.string "Each TRAINER can have one POKéMON\n"
-	.string "in battle at a time.\p"
-	.string "DOUBLE BATTLE is for two TRAINERS\n"
-	.string "with two or more POKéMON each.\p"
-	.string "Each TRAINER will send out two\n"
-	.string "POKéMON in battle at a time.\p"
-	.string "MULTI BATTLE is for four TRAINERS\n"
-	.string "with one or more POKéMON each.\p"
-	.string "Each TRAINER can have one POKéMON\n"
-	.string "in battle at a time.$"
+	.string "대전에는 3종류의\n"
+	.string "모드가 있습니다.\p"
+	.string "싱글배틀은 배틀하는 곳에\n"
+	.string "포켓몬을 1마리 내보내서\l"
+	.string "두 명이서 대전합니다.\p"
+	.string "더블배틀은 배틀하는 곳에\n"
+	.string "포켓몬을 2마리씩 내보내서\l"
+	.string "두 명이서 대전합니다.\p"
+	.string "멀티배틀은 배틀하는 곳에\n"
+	.string "4명이서 포켓몬을 1마리씩\l"
+	.string "내보내서 2대2로 대전합니다.$"
 
 CableClub_Text_ChooseGroupLeaderOfTwo:
-	.string "Please decide which of you two\n"
-	.string "will become the LEADER.\p"
-	.string "The other player must then choose\n"
-	.string "“JOIN GROUP.”$"
+	.string "두 명 중 한 명이\n"
+	.string "“리더가 된다”를 선택하고\p"
+	.string "다른 한 명은 “그룹에 들어간다”를\n"
+	.string "선택해 주십시오$"
 
 CableClub_Text_ChooseGroupLeaderOfFour:
-	.string "Please decide which of you four\n"
-	.string "will become the GROUP LEADER.\p"
-	.string "The other players must then choose\n"
-	.string "“JOIN GROUP.”$"
+	.string "4명이 의논해서\n"
+	.string "한 명이 그룹의\l"
+	.string "리더가 되어 주십시오\p"
+	.string "다른 사람은 “그룹에 들어간다”를\n"
+	.string "선택해 주십시오$"
 
 CableClub_Text_ChooseGroupLeader:
-	.string "Please decide which of you will\n"
-	.string "become the GROUP LEADER.\p"
-	.string "The other players must then choose\n"
-	.string "“JOIN GROUP.”$"
+	.string "모두 의논해서 한 명이\n"
+	.string "그룹의 리더가 되어 주십시오\p"
+	.string "다른 사람은 그룹에 들어간다를\n"
+	.string "선택해 주십시오$"
 
 CableClub_Text_WelcomeUnionRoomEnter:
-	.string "Welcome to the POKéMON WIRELESS\n"
-	.string "CLUB UNION ROOM.\p"
-	.string "You may interact directly with\n"
-	.string "other TRAINERS here, some of\l"
-	.string "whom you may not even know.\p"
-	.string "Would you like to enter the ROOM?$"
+	.string "포켓몬 무선 클럽\n"
+	.string "유니언 룸에 잘 오셨습니다!\p"
+	.string "여기에서는 전혀 모르는 친구들과\n"
+	.string "교류할 수 있습니다.\p"
+	.string "방에 들어가겠습니까?$"
 
 CableClub_Text_UnionRoomInfo:
-	.string "The TRAINERS in the UNION ROOM\n"
-	.string "will be those players around you\l"
-	.string "who have also entered the ROOM.\p"
-	.string "You may do all sorts of things\n"
-	.string "here, such as exchanging greetings.\p"
-	.string "You may enter two POKéMON up to\n"
-	.string "Lv. 30 for a one-on-one battle.\p"
-	.string "You may take part in a chat with\n"
-	.string "two to five people.\p"
-	.string "Or, you may register a POKéMON for\n"
-	.string "trade.\p"
-	.string "Would you like to enter the ROOM?$"
+	.string "유니언 룸으로 들어가면\n"
+	.string "근처에서 유니언 룸에\l"
+	.string "입장한 사람이 나타납니다.\p"
+	.string "간단한 인사를 하거나\p"
+	.string "레벨 30까지의 포켓몬 2마리로\n"
+	.string "1대1 대전\p"
+	.string "2명부터 5명까지 동시에\n"
+	.string "대화할 수 있는 채팅\p"
+	.string "그리고 등록시킨\n"
+	.string "포켓몬 교환을 할 수 있습니다.\p"
+	.string "방에 들어가겠습니까?$"
 
 CableClub_Text_EnjoyUnionRoom:
-	.string "I hope you enjoy your time in\n"
-	.string "the UNION ROOM.$"
+	.string "그럼 유니언 룸에서\n"
+	.string "즐거운 시간을 보내십시오$"
 
 CableClub_Text_FirstTimeRightThisWay:
-	.string "Hello!\n"
-	.string "My name is TEALA.\p"
-	.string "This must be your first time\n"
-	.string "up here.\p"
-	.string "I'll show you how the Wireless\n"
-	.string "Communication System works.\p"
-	.string "First, I need to show you this\n"
-	.string "floor of our POKéMON CENTER.\p"
-	.string "Right this way, please.$"
+	.string "안녕하세요!\p"
+	.string "무선 통신이\n"
+	.string "처음이신 분이군요?\p"
+	.string "저는 안내원인\n"
+	.string "청채라고 합니다.\p"
+	.string "포켓몬센터 2층의\n"
+	.string "안내를 맡고 있으니\l"
+	.string "이쪽으로 와주세요!$"
 
 CableClub_Text_ExplainWirelessClubFirstTime:
-	.string "On the top floor, there are two\n"
-	.string "rooms.\p"
-	.string "First, the room on the left.\n"
-	.string "It's the UNION ROOM.\p"
-	.string "You may link up with TRAINERS\n"
-	.string "around you who have also entered\l"
-	.string "the UNION ROOM.\p"
-	.string "With them, you may do things like\n"
-	.string "chat, battle, and trade.\p"
-	.string "Second, the room on the right is\n"
-	.string "the DIRECT CORNER.\p"
-	.string "You may trade or battle POKéMON\n"
-	.string "with your friends in this room.\p"
-	.string "If the Wireless Adapter isn't\n"
-	.string "connected, you may still link up\l"
-	.string "using a GBA Game Link cable.\p"
-	.string "If that is the case, you must go\n"
-	.string "to the DIRECT CORNER.\p"
-	.string "I hope you enjoy the Wireless \n"
-	.string "Communication System.$"
+	.string "이쪽 2층에는\n"
+	.string "두 개의 방이 있습니다.\p"
+	.string "첫 번째는 왼쪽 방\n"
+	.string "유니언 룸!\p"
+	.string "근처에서\n"
+	.string "유니언 룸에 입장한\l"
+	.string "전혀 모르는 친구와\l"
+	.string "여러 대화를\l"
+	.string "나눌 수 있습니다.\p"
+	.string "두 번째는 오른쪽 방\n"
+	.string "다이렉트 코너!\p"
+	.string "당신이 알고 있는 친구와\n"
+	.string "포켓몬 교환이나\l"
+	.string "대전 등 즐거운 일들을\l"
+	.string "할 수 있습니다!\p"
+	.string "만약 무선어댑터가\n"
+	.string "연결되어 있지 않더라도\p"
+	.string "오른쪽 방에서\n"
+	.string "케이블 통신을 즐길 수 있습니다.\p"
+	.string "그럼\p"
+	.string "무선 통신을\n"
+	.string "즐겨 주십시오!$"
 
 CableClub_Text_AskAboutLinking:
-	.string "Hello, {PLAYER}!\p"
-	.string "It's me, TEALA, the POKéMON\n"
-	.string "CENTER 2F attendant.\p"
-	.string "Is there something you needed to\n"
-	.string "ask me about linking?$"
+	.string "안녕하세요! {PLAYER}님!\p"
+	.string "포켓몬센터 2층의 안내를\n"
+	.string "맡고 있는 청채라고 합니다.\p"
+	.string "통신에 대해\n"
+	.string "뭔가 궁금하신 점이 있으십니까?$"
 
 CableClub_Text_ExplainWirelessClub:
-	.string "Let me explain how the POKéMON\n"
-	.string "WIRELESS CLUB works.\p"
-	.string "On this, the top floor, there are\n"
-	.string "two rooms.\p"
-	.string "First, the room on the left.\n"
-	.string "It's the UNION ROOM.\p"
-	.string "You may link up with TRAINERS\n"
-	.string "around you who have also entered\l"
-	.string "the UNION ROOM.\p"
-	.string "With them, you may do things like\n"
-	.string "chat, battle, and trade.\p"
-	.string "Second, the room on the right is\n"
-	.string "the DIRECT CORNER.\p"
-	.string "You may trade or battle POKéMON\n"
-	.string "with your friends in this room.\p"
-	.string "Sometimes, you may not be able to\n"
-	.string "find your friends in the UNION ROOM\l"
-	.string "or the DIRECT CORNER.\p"
-	.string "In that case, please move closer\n"
-	.string "to your friends.\p"
-	.string "If the Wireless Adapter isn't\n"
-	.string "connected, you may still link up\l"
-	.string "using a GBA Game Link cable.\p"
-	.string "If that is the case, you must go\n"
-	.string "to the DIRECT CORNER.\p"
-	.string "I hope you enjoy the Wireless \n"
-	.string "Communication System.$"
+	.string "포켓몬 무선 클럽의\n"
+	.string "이용 방법을 설명합니다!\p"
+	.string "이쪽 2층에는\n"
+	.string "두 개의 방이 있습니다.\p"
+	.string "첫 번째는 왼쪽 방\n"
+	.string "유니언 룸!\p"
+	.string "근처에서\n"
+	.string "유니언 룸에 입장한\l"
+	.string "전혀 모르는 친구와\l"
+	.string "여러 대화를\l"
+	.string "나눌 수 있습니다.\p"
+	.string "두 번째는 오른쪽 방\n"
+	.string "다이렉트 코너!\p"
+	.string "당신이 알고 있는 친구와\n"
+	.string "포켓몬 교환이나\l"
+	.string "대전 등 즐거운 일들을\l"
+	.string "할 수 있습니다!\p"
+	.string "만약 유니언 룸이나\n"
+	.string "다이렉트 코너에서\l"
+	.string "친구를 찾지 못했을 때는\p"
+	.string "조금 더 친구에게\n"
+	.string "다가가 주세요.\p"
+	.string "또 무선어댑터가\n"
+	.string "연결되어 있지 않더라도\p"
+	.string "오른쪽 방에서\n"
+	.string "케이블 통신을 즐길 수 있습니다.\p"
+	.string "그럼\p"
+	.string "무선 통신을\n"
+	.string "즐겨 주십시오!$"
 
 CableClub_Text_HopeYouEnjoyWirelessSystem:
-	.string "I hope you enjoy the Wireless\n"
-	.string "Communication System.$"
+	.string "포켓몬 무선 클럽에서\n"
+	.string "즐거운 시간을 보내십시오$"

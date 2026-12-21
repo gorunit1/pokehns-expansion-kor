@@ -23,14 +23,13 @@ OlivineCity_EventScript_Teacher::
 	end
 
 OlivineCity_Text_PokecenterFisher:
-	.string "The SAILOR in the OLIVINE CAFE\n"
-	.string "next door is really generous.\p"
-	.string "He taught my POKéMON STRENGTH.\p"
-	.string "Now it can move big boulders\n"
-	.string "without breaking a sweat.$"
+	.string "옆에 있는 담청식당의\n"
+	.string "뱃사람은 정말 인심이 좋아.\p"
+	.string "내 포켓몬에게 괴력을 가르쳐줬지.\p"
+	.string "이제 큰 바위도\n"
+	.string "가뿐하게 밀어낼 수 있어.$"
 
 OlivineCity_Text_PokecenterTeacher:
-	.string "There's a person in CIANWOOD\n"
-	.string "CITY across the sea.\p"
-	.string "I heard him bragging about his\n"
-	.string "rare POKéMON all the time.$"
+	.string "바다 저편 진청시티에는\n"
+	.string "희귀한 포켓몬을 가지고 있다며\l"
+	.string "자랑하는 사람이 있어$"

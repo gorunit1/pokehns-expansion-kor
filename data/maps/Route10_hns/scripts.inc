@@ -21,11 +21,11 @@ Route10_EventScript_Surge::
     end
 
 Route10_Text_Surge:
-    .string "Hey, kid!\p"
-	.string "Keep your guard up out here,\n"
-	.string "this place is cracklin' with power!\p"
-	.string "If you want a rematch, report to\n"
-	.string "the FIGHTING DOJO!$"
+	.string "마티스: 어이 꼬마!\p"
+	.string "이곳은 강한 전기가 흐르니까\n"
+	.string "방심하지 마라!\p"
+	.string "다시 승부하고 싶으면\n"
+	.string "격투 도장으로 와라!$"
 
 Route10_EventScript_Item_Rock_Polish::
     finditem ITEM_TM_ROCK_POLISH
@@ -73,29 +73,32 @@ Route10_EventScript_ZapdosRan::
 
 
 Route10_Text_HikerJimSeen:
-	.string "Hahahah!$"
+	.string "하-앗 하하하핫!$"
 
 Route10_Text_HikerJimBeaten:
-	.string "Hahaha-hachoo!$"
+	.string "하-앗 하하핫!\n"
+	.string "히-잇 히히힛!\l"
+	.string "웃음버섯을 먹었다!$"
 
 Route10_Text_HikerJimAfter:
-	.string "Hay fever is making me sneeze!\n"
-	.string "Ahahah-CHOO!$"
+	.string "히-잇 히히히힛!\n"
+	.string "하아... 하아아...$"
 
 Route10_Text_PokefanmRobertSeen:
-	.string "You like POKéMON, don't you?\p"
-	.string "Me too!$"
+	.string "너도 포켓몬 좋아하지?\n"
+	.string "나도 아주 좋아해!$"
 
 Route10_Text_PokefanmRobertBeaten:
-	.string "I'd have to say that's my loss.$"
+	.string "이건 그야말로\n"
+	.string "나의 패배같군-!$"
 
 Route10_Text_PokefanmRobertAfter:
-	.string "Look what you did to my POKéMON…\p"
-	.string "I won't forget this…$"
+	.string "소중한 포켓몬을...\n"
+	.string "너를 잊지 않을 거다...$"
 
 Route10_Text_PowerPlant:
-	.string "POWER PLANT$"
+	.string "발전소$"
 
 Route10_Text_Sign:
-	.string "ROUTE 10\p"
-	.string "CERULEAN CITY - LAVENDER TOWN$"
+	.string "여기는 10번도로\p"
+	.string "블루시티 - 보라타운$"

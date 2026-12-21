@@ -6,6 +6,7 @@ IndigoPlateau_Sign::
 	end
 
 IndigoPlateau_Text_Sign:
-	.string "INDIGO PLATEAU\p"
-	.string "The Ultimate Goal for Trainers!\p"
-	.string "POKéMON LEAGUE HQ$"
+	.string "여기는 석영고원\p"
+	.string "포켓몬 트레이너의 정상!\n"
+	.string "포켓몬의 최고 기관\l"
+	.string "포켓몬리그 본부$"

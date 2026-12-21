@@ -307,82 +307,89 @@ Alola_Ulaula_BattlePalossand_Text_0:
 	.string "Shuck!$"
 
 Alola_Ulaula_MtLanikalaSign_Text_0:
-	.string "This mountain is affectionately\n"
-	.string "referred to as MT. LANIKALA by the\l"
-	.string "locals, as it is the tallest mountain\l"
-	.string "on the ALOLA ISLES.\p"
-	.string "The real name of this mountain has been\n"
-	.string "lost to time.$"
+	.string "알로라제도에서 가장 높은 이 산은\n"
+	.string "주민들 사이에서 친근하게\l"
+	.string "라나키라마운틴으로 불립니다\p"
+	.string "본래 이름은 오랜 세월 속에\n"
+	.string "잊혀졌습니다$"
 
 Alola_Ulaula_UlaulaSign_Text_0:
-	.string "ULA'ULA ISLE$"
+	.string "울라울라섬$"
 
 Alola_Ulaula_Phant_outside_Text_0:
-	.string "Hello there, {PLAYER}!\p"
-	.string "I'm the developer who built this\n"
-	.string "section of the game!\p"
-	.string "I hope you enjoyed this taste of ALOLA.\p"
-	.string "I'm working on a full demake of the\n"
-	.string "region called ULTRA ECLIPSE.$"
+	.string "안녕 {PLAYER}!\p"
+	.string "나는 이 구역을 만든\n"
+	.string "게임 개발자야!\p"
+	.string "알로라의 분위기를 조금이나마\n"
+	.string "즐겼으면 좋겠네.\p"
+	.string "지금은 알로라지방 전체를 디메이크한\n"
+	.string "울트라 이클립스를 만들고 있어.$"
 
 Alola_Ulaula_Phant_outside_Text_1:
-	.string "Please come visit me at my house at\n"
-	.string "the top of this isle.\l"
-	.string "I'll make it worth your while!$"
+	.string "이 섬 꼭대기에 있는\n"
+	.string "내 집에도 놀러 와.\l"
+	.string "후회하지 않을 거야!$"
 
 Alola_Ulaula_TrainerBattlePicnicker_Text_0:
-	.string "Surprise!\nI was in the trees!$"
+	.string "깜짝 놀랐지?\n"
+	.string "나무 사이에 숨어 있었어!$"
 
 Alola_Ulaula_TrainerBattlePicnicker_Text_1:
-	.string "Back into hiding I go…$"
+	.string "다시 숨으러 가야지...$"
 
 Alola_Ulaula_TrainerBattlePicnicker_Text_2:
-	.string "I thought I saw something red flying\n"
-	.string "through the sky.\p"
-	.string "Could it have been a POKéMON?$"
+	.string "하늘을 날아가는 빨간 무언가를\n"
+	.string "본 것 같아.\p"
+	.string "포켓몬이었을까?$"
 
 Alola_Ulaula_TrainerBattleYoungster_Text_0:
-	.string "Hey, I'm going to be the first to climb\nMT. LANIKALA!$"
+	.string "라나키라마운틴에 제일 먼저\n"
+	.string "오르는 건 나야!$"
 
 Alola_Ulaula_TrainerBattleYoungster_Text_1:
-	.string "It's not even the real MT. LANIKALA…$"
+	.string "진짜 라나키라마운틴도\n"
+	.string "아닌데...$"
 
 Alola_Ulaula_TrainerBattleYoungster_Text_2:
-	.string "My dad never told me the real name of\n"
-	.string "this mountain.\p"
-	.string "We've always just called it MT. LANIKALA.$"
+	.string "아빠도 이 산의 본래 이름은\n"
+	.string "알려주지 않으셨어.\p"
+	.string "우리는 늘 라나키라마운틴이라고\n"
+	.string "불렀거든.$"
 
 Alola_Ulaula_TrainerBattleHiker_Text_0:
-	.string "You must be tough to handle this\nrough terrain!$"
+	.string "이 험한 곳을 다니다니\n"
+	.string "너도 제법 튼튼하구나!$"
 
 Alola_Ulaula_TrainerBattleHiker_Text_1:
-	.string "Oof,\nI should've trained harder…$"
+	.string "어이쿠...\n"
+	.string "훈련을 더 해야겠어...$"
 
 Alola_Ulaula_TrainerBattleHiker_Text_2:
-	.string "ULA'ULA ISLE has the best hiking!\p"
-	.string "The locals refer to this mountain as\n"
-	.string "MT. LANIKALA, as it is the tallest on\l"
-	.string "the ALOLA ISLES!$"
+	.string "등산은 역시 울라울라섬이지!\p"
+	.string "알로라제도에서 가장 높은 산이라\n"
+	.string "주민들이 라나키라마운틴이라고\l"
+	.string "부르거든!$"
 
 Alola_Ulaula_TrainerBattleCooltrainer_Text_0:
-	.string "This cave smells terrible!\nLet's battle to get my mind off of it!$"
+	.string "이 동굴은 냄새가 지독해!\n"
+	.string "승부로 기분을 전환하자!$"
 
 Alola_Ulaula_TrainerBattleCooltrainer_Text_1:
-	.string "Should've brought some air freshener…$"
+	.string "방향제를 가져올 걸 그랬어...$"
 
 Alola_Ulaula_TrainerBattleCooltrainer_Text_2:
-	.string "You should plug your nose if you plan\n"
-	.string "on going in that cave.$"
+	.string "저 동굴에 들어가려면\n"
+	.string "코를 막는 게 좋을 거야.$"
 
 Alola_Ulaula_LassNPC_Text_0:
-	.string "The sea by the ISLES is truly\n"
-	.string "breathtaking.\p"
-	.string "I could sit here all day and just\n"
-	.string "watch the waves.$"
+	.string "제도의 바다는 정말\n"
+	.string "숨이 멎을 만큼 아름다워.\p"
+	.string "하루 종일 앉아서\n"
+	.string "파도만 바라봐도 좋겠어.$"
 
 Alola_Ulaula_Bench_Heal_Text_0:
-	.string "Would you like to take a rest on this\n"
-	.string "bench?$"
+	.string "이 벤치에서\n"
+	.string "잠시 쉬겠습니까?$"
 
 Alola_Ulaula_EventScript_MoveTutor::
 	lock
@@ -590,126 +597,128 @@ Alola_Ulaula_EventScript_MoveTutorNoScales::
 	end
 
 Alola_Ulaula_Text_MoveTutorIntro:
-	.string "URGH!\n"
-	.string "AGH!\p"
-	.string "YOU!\p"
-	.string "Did the others send you here?\n"
-	.string "Did they tell you that I am the\l"
-	.string "master of POKéMON moves?\p"
-	.string "........................\p"
-	.string "I can train your POKéMON in the\n"
-	.string "ways of the ISLES, but first, a\l"
-	.string "small fee.\p"
-	.string "The price is 5 HEART SCALES.\p"
-	.string "Do you have them?$"
+	.string "으으!\n"
+	.string "으아!\p"
+	.string "너!\p"
+	.string "다른 녀석들이 보냈나?\n"
+	.string "내가 포켓몬 기술의 달인이라고\l"
+	.string "알려주던가?\p"
+	.string "...... ...... ......\p"
+	.string "네 포켓몬에게 제도의 기술을\n"
+	.string "가르쳐줄 수 있다.\p"
+	.string "하지만 먼저 약간의 사례가 필요해.\p"
+	.string "하트비늘 5개다.\p"
+	.string "가지고 있나?$"
 
 Alola_Ulaula_Text_MoveTutorPaid:
-	.string "My wife loves these things.\p"
-	.string "From now on, my services are\n"
-	.string "granted to you.$"
+	.string "우리 아내가 이걸 좋아하거든.\p"
+	.string "이제부터는 언제든\n"
+	.string "기술을 가르쳐주지.$"
 
 Alola_Ulaula_Text_MoveTutorNoScales:
-	.string "Five HEART SCALES.\n"
-	.string "Not four.\p"
-	.string "Try smashing rocks.\n"
-	.string "With your POKéMON, or your fists!$"
+	.string "하트비늘 5개다.\n"
+	.string "4개가 아니라.\p"
+	.string "바위를 부숴봐.\n"
+	.string "포켓몬으로든 네 주먹으로든!$"
 
 Alola_Ulaula_Text_MoveTutorChoose:
-	.string "Which move would you like?$"
+	.string "자신이 써보고 싶은\n"
+	.string "기술은?$"
 
 Alola_Ulaula_Text_MoveTutorConfirm:
-	.string "You'd like to learn {STR_VAR_1}?$"
+	.string "{STR_VAR_1}{K_EULREUL}\n"
+	.string "배우고 싶은 건가?$"
 
 Alola_Ulaula_Text_MoveTutorWhichMon:
-	.string "Which POKéMON should learn it?$"
+	.string "어떤 포켓몬에게 배우게 할 거야?$"
 
 Alola_Ulaula_Text_MoveTutorDone:
-	.string "EXCELLENT!\p"
-	.string "Your POKéMON holds the knowledge\n"
-	.string "of the ISLES.$"
+	.string "훌륭하군!\p"
+	.string "네 포켓몬이 제도의 지식을\n"
+	.string "터득했구나.$"
 
 Alola_Ulaula_Text_MoveTutorComeBack:
-	.string "The ISLES aren't going anywhere.\n"
-	.string "Come back anytime.$"
+	.string "제도가 어디 가는 것도 아니니\n"
+	.string "언제든 다시 와라.$"
 
 Alola_Ulaula_Text_TutorMove_Acrobatics:
-	.string "ACROBATICS$"
+	.string "애크러뱃$"
 
 Alola_Ulaula_Text_TutorMove_AuroraVeil:
-	.string "AURORA VEIL$"
+	.string "오로라베일$"
 
 Alola_Ulaula_Text_TutorMove_BrutalSwing:
-	.string "BRUTAL SWING$"
+	.string "세차게휘두르기$"
 
 Alola_Ulaula_Text_TutorMove_Bulldoze:
-	.string "BULLDOZE$"
+	.string "땅고르기$"
 
 Alola_Ulaula_Text_TutorMove_Confide:
-	.string "CONFIDE$"
+	.string "비밀이야기$"
 
 Alola_Ulaula_Text_TutorMove_DazzlingGleam:
-	.string "DAZZLING GLEAM$"
+	.string "매지컬샤인$"
 
 Alola_Ulaula_Text_TutorMove_DragonTail:
-	.string "DRAGON TAIL$"
+	.string "드래곤테일$"
 
 Alola_Ulaula_Text_TutorMove_EchoedVoice:
-	.string "ECHOED VOICE$"
+	.string "에코보이스$"
 
 Alola_Ulaula_Text_TutorMove_FlameCharge:
-	.string "FLAME CHARGE$"
+	.string "니트로차지$"
 
 Alola_Ulaula_Text_TutorMove_FrostBreath:
-	.string "FROST BREATH$"
+	.string "얼음숨결$"
 
 Alola_Ulaula_Text_TutorMove_Infestation:
-	.string "INFESTATION$"
+	.string "엉겨붙기$"
 
 Alola_Ulaula_Text_TutorMove_LeechLife:
-	.string "LEECH LIFE$"
+	.string "흡혈$"
 
 Alola_Ulaula_Text_TutorMove_LowSweep:
-	.string "LOW SWEEP$"
+	.string "로킥$"
 
 Alola_Ulaula_Text_TutorMove_Psyshock:
-	.string "PSYSHOCK$"
+	.string "사이코쇼크$"
 
 Alola_Ulaula_Text_TutorMove_Quash:
-	.string "QUASH$"
+	.string "순서미루기$"
 
 Alola_Ulaula_Text_TutorMove_Round:
-	.string "ROUND$"
+	.string "돌림노래$"
 
 Alola_Ulaula_Text_TutorMove_Scald:
-	.string "SCALD$"
+	.string "열탕$"
 
 Alola_Ulaula_Text_TutorMove_SkyDrop:
-	.string "SKY DROP$"
+	.string "프리폴$"
 
 Alola_Ulaula_Text_TutorMove_SludgeWave:
-	.string "SLUDGE WAVE$"
+	.string "오물웨이브$"
 
 Alola_Ulaula_Text_TutorMove_SmackDown:
-	.string "SMACK DOWN$"
+	.string "떨어뜨리기$"
 
 Alola_Ulaula_Text_TutorMove_SmartStrike:
-	.string "SMART STRIKE$"
+	.string "스마트혼$"
 
 Alola_Ulaula_Text_TutorMove_Snarl:
-	.string "SNARL$"
+	.string "바크아웃$"
 
 Alola_Ulaula_Text_TutorMove_Venoshock:
-	.string "VENOSHOCK$"
+	.string "베놈쇼크$"
 
 Alola_Ulaula_Text_TutorMove_VoltSwitch:
-	.string "VOLT SWITCH$"
+	.string "볼트체인지$"
 
 Alola_Ulaula_Text_TutorMove_WildCharge:
-	.string "WILD CHARGE$"
+	.string "와일드볼트$"
 
 Alola_Ulaula_Text_TutorMove_WorkUp:
-	.string "WORK UP$"
+	.string "분발$"
 
 Alola_Ulaula_Text_TutorMove_Cancel:
-	.string "CANCEL$"
+	.string "취소$"
 

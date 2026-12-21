@@ -43,9 +43,9 @@ ViridianCity_Gym_EventScript_BlueGotoDojo::
 	end
 
 ViridianCity_Gym_Text_BlueGotoDojo:
-	.string "BLUE: Back for more already?\p"
-	.string "If you want another shot at me,\n"
-	.string "come to the FIGHTING DOJO!$"
+	.string "그린: 벌써 또 온 거야?\p"
+	.string "나와 다시 승부하고 싶다면\n"
+	.string "격투도장으로 와!$"
 
 ViridianCity_Gym_EventScript_BlueAtDojo::
 	msgbox ViridianCity_Gym_Text_LeaderBlue_Epilogue, MSGBOX_DEFAULT
@@ -54,49 +54,60 @@ ViridianCity_Gym_EventScript_BlueAtDojo::
 	end
 
 ViridianCity_Gym_Text_LeaderBlue_Before:
-	.string "BLUE: Yo! Finally got here, huh?\p"
-	.string "I wasn't in the mood at CINNABAR,\p"
-	.string "but now I'm ready to battle you.\p"
-	.string "…\p"
-	.string "You're telling me you conquered all\n"
-	.string "the GYMS in JOHTO?\p"
-	.string "Heh! JOHTO's GYMS must be pretty\n"
-	.string "pathetic then.\p"
-	.string "Hey, don't worry about it.\p"
-	.string "I'll know if you are good or not by\n"
-	.string "battling you right now.\p"
-	.string "Ready, JOHTO CHAMP?$"
+	.string "그린: 여어 왔구나.\p"
+	.string "홍련에서는 조금\n"
+	.string "신경이 예민해져 있었지만\l"
+	.string "지금은 한없이\l"
+	.string "싸우고 싶은 기분인걸!\p"
+	.string "...... ...... ......\p"
+	.string "네가 성도의 체육관을\n"
+	.string "전부 제패했다고?\p"
+	.string "하하하 성도의 레벨은\n"
+	.string "그 정도밖에 안 되나!\p"
+	.string "뭐 좋아\n"
+	.string "싸우면 알게 되는 거야.\l"
+	.string "네 실력인지\l"
+	.string "포켓몬의 실력인지 말이야!\p"
+	.string "준비됐나 성도 챔피언?$"
 
 ViridianCity_Gym_Text_LeaderBlue_Win:
-	.string "BLUE: What?\p"
-	.string "How the heck did I lose to you?\p"
-	.string "…\p"
-	.string "Tch, all right… Here, take this--it's\n"
-	.string "EARTHBADGE.$"
+	.string "그린: 뭐야!\p"
+	.string "내가 이런 녀석에게\n"
+	.string "지다니!!\p"
+	.string "...... ...... ......\n"
+	.string "...쳇 할 수 없군\l"
+	.string "자 그린배지다\l"
+	.string "네게 주겠어!$"
 
 ViridianCity_Gym_Text_ReceivedEarthBadge:
-	.string "{PLAYER} received EARTHBADGE.$"
+	.string "{PLAYER}{K_EUNNEUN} 그린에게\n"
+	.string "그린배지를 받았다!$"
 
 ViridianCity_Gym_Text_LeaderBlue_After:
-	.string "BLUE: …\p"
-	.string "All right, I was wrong. You're the\n"
-	.string "real deal. You are a good trainer.\p"
-	.string "But I'm going to beat you someday.\p"
-	.string "Don't you forget it!$"
+	.string "그린: ...... ...... ......\p"
+	.string "내가 틀렸었어\n"
+	.string "넌 진짜야\l"
+	.string "강한 트레이너야!\l"
+	.string "정직하게 인정할게!\p"
+	.string "하지만!\n"
+	.string "잊지 마!\p"
+	.string "언젠가 내가 너를\n"
+	.string "쓰러뜨릴 거니까!$"
 
 ViridianCity_Gym_Text_LeaderBlue_GiveTM:
-	.string "Take this with you.$"
+	.string "이것도 가져가.$"
 
 ViridianCity_Gym_Text_LeaderBlue_ExplainTM:
-	.string "That's TRICK ROOM.\p"
-	.string "All POKEMON in battle will change speed.\n"
-	.string "Slow goes first. Fast goes last.\p"
-	.string "Use it to turn a battle on its head.$"
+	.string "그린: 내용물은 트릭룸.\p"
+	.string "잠시 동안 스피드가\n"
+	.string "느린 녀석부터 먼저\l"
+	.string "공격할 수 있게 돼.\p"
+	.string "이 기술로 승부를 뒤집어 봐.$"
 
 ViridianCity_Gym_Text_LeaderBlue_Epilogue:
-	.string "BLUE: Listen, you.\p"
-	.string "You'd better not lose until I beat\n"
-	.string "you. Got it?$"
+	.string "그린: 알아들었느냐!\p"
+	.string "내가 쓰러뜨릴 때까지\n"
+	.string "지지는 않겠지!$"
 
 
 ViridianCity_Gym_EventScript_GymGuy::
@@ -109,18 +120,21 @@ ViridianCity_Gym_EventScript_GymGuyAfter::
 	end
 
 ViridianCity_Gym_Text_Guide:
-	.string "Yo, CHAMP in making!\p"
-	.string "How's it going? Looks like you're on\n"
-	.string "a roll.\p"
-	.string "The GYM LEADER is a guy who battled\n"
-	.string "the CHAMPION three years ago.\p"
-	.string "He's no pushover.\p"
-	.string "Give it everything you've got!$"
+	.string "어-이!\n"
+	.string "미래의 레전드!\p"
+	.string "어떻게 지내?\n"
+	.string "아주 순조롭게 해내고 있구나.\p"
+	.string "3년 전 챔피언과\n"
+	.string "싸운 남자가\l"
+	.string "이 체육관 관장이다.\p"
+	.string "만만치 않아!\n"
+	.string "좌절하지 말고 열심히 해!$"
 
 ViridianCity_Gym_Text_Guide_Win:
-	.string "Man, you are truly tough…\p"
-	.string "That was a heck of an inspirational\n"
-	.string "battle. It brought tears to my eyes.$"
+	.string "역시 강하군!\p"
+	.string "너무나 감동적인\n"
+	.string "승부를 보여줘서\l"
+	.string "나 눈물이 나왔어!$"
 
 
 ViridianCity_Gym_EventScript_GymStatue::
@@ -136,14 +150,14 @@ ViridianCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 ViridianCity_Gym_Text_GymStatue::
-    .string "VIRIDIAN POKéMON GYM\n"
-    .string "LEADER: BLUE\p"
-	.string "WINNING TRAINERS:\n"
-	.string "BLUE, RED$"
+	.string "상록시티 포켓몬체육관\p"
+	.string "체육관 관장 그린\n"
+	.string "인정 트레이너!\l"
+	.string "그린 레드$"
 
 ViridianCity_Gym_Text_GymStatuePlayerWon::
-    .string "VIRIDIAN POKéMON GYM\n"
-    .string "LEADER: BLUE\p"
-    .string "WINNING TRAINERS:\n"
-	.string "BLUE, RED, {PLAYER}$"
+	.string "상록시티 포켓몬체육관\n"
+	.string "체육관 관장 그린\p"
+	.string "인정 트레이너!\n"
+	.string "그린, 레드, {PLAYER}$"
 

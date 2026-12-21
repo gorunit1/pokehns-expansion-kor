@@ -63,36 +63,38 @@ GoldenrodDeptStore5_EventScript_Receptionist_Already::
 	end
 
 GoldenrodDeptStore_Text_5FReceptionistOhYourMon:
-    .string "Hello. Oh, your POKéMON…$"
+	.string "어서오세요!\p"
+	.string "어머 네 포켓몬...$"
 
 GoldenrodDeptStore_Text_5FReceptionistWait:
-    .string "Wait, I already gave you that TM!$"
+	.string "잠깐 그 기술머신은\n"
+	.string "이미 줬잖아!$"
 
 GoldenrodDeptStore_Text_5FReceptionistPutInSomeMoreEffort:
-	.string "Hmm…\n"
-	.string "It's not bad, but it's also not good.\p"
-	.string "You, as the TRAINER, need to put in\n"
-	.string "some more effort.$"
+	.string "흐음...\n"
+	.string "나쁘지는 않지만 좋지도 않군요...\p"
+	.string "어버이 트레이너인 당신의\n"
+	.string "노력이 필요하겠습니다!$"
 
 GoldenrodDeptStore_Text_5FReceptionistThisMoveShouldBePerfect:
-    .string "It's very attached to you.\p"
-    .string "This move should be perfect for a\n"
-    .string "pair like you.$"
+	.string "정말 잘 따르는구나.\n"
+	.string "너희 콤비네이션이라면\l"
+	.string "이 기술 다룰 수 있을 것 같아$"
 
 GoldenrodDeptStore_Text_5FLass:
-    .string "During the day, a lady comes to check\n"
-    .string "out POKéMON.\p"
-    .string "She even gives away TMs!$"
+	.string "낮에 오는 언니는\n"
+	.string "포켓몬 상태를 보고\l"
+	.string "기술머신을 주기도 한단다.$"
 
 GoldenrodDeptStore_Text_5FPokefanM:
-    .string "You can't rename a POKéMON you get\n"
-    .string "in a trade.\p"
-    .string "The name is a reflection of the\n"
-    .string "original trainer's feelings for it.$"
+	.string "다른 사람에게 받은 포켓몬은\n"
+	.string "이름을 바꿀 수 없단다.\p"
+	.string "이름 지어준 사람의\n"
+	.string "마음이 담겨 있는 것이니까$"
 
 GoldenrodDeptStore_Text_Girl:
-	.string "The lady gave me RETURN!\n"
-    .string "My POKéMON must really like me!$"
+	.string "아가씨가 은혜갚기를 줬어!\n"
+	.string "내 포켓몬이 날 정말 좋아하나 봐!$"
 
 GoldenrodDeptStore5_EventScript_Clerk::
 	lock
@@ -120,5 +122,5 @@ GoldenrodDeptStore5_Pokemart:
 
 
 GoldenrodDeptStore_Text_5FDirectory:
-    .string "Customize Your POKéMON\p"
-    .string "5F TM CORNER$"
+	.string "당신 취향의 포켓몬으로\n"
+	.string "5층: 기술머신 코너$"

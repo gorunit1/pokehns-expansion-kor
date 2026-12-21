@@ -45,9 +45,12 @@ FarawayIsland_Entrance_hns_EventScript_Sign::
 	end
 
 FarawayIsland_Entrance_hns_Text_Sign:
-	.string "The writing is fading as if it\n"
-	.string "was written a long time ago..\p"
-	.string "..ber, 6th day If any human..\n"
-	.string "sets foot here.. again..et it\l"
-	.string "be a kindhearted pers.. ..ith\l"
-	.string "that hope, I depar..$"
+	.string "몇 년도 전에 적힌 듯한\n"
+	.string "오래된 글이 있다...\p"
+	.string "...월 6일\n"
+	.string "여기에 들어서는 인...이\l"
+	.string "다시 ...난다면\l"
+	.string "마음이 상냥한 ...이기를\p"
+	.string "...기에 그 소원을 새겨\n"
+	.string "이 ...을 뒤로한다\p"
+	.string "...무$"

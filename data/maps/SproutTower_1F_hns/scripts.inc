@@ -43,36 +43,41 @@ SproutTower_1F_EventScript_ItemParalyzeHeal::
 	end
 
 SproutTower_Text_SageChow_Seen:
-	.string "We stand guard in this tower.\p"
-	.string "Here, we express our gratitude\n"
-	.string "to honor all POKéMON.$"
+	.string "우리가 이 탑을\n"
+	.string "지키고 있는 것은\p"
+	.string "포켓몬에 대한 감사의 마음을\n"
+	.string "항상 잊지 않기 위함이오!$"
 
 SproutTower_Text_SageChow_Beaten:
-	.string "Th-Thank you!$"
+	.string "고 고맙소-!$"
 
 SproutTower_Text_SageChow_AfterBattle:
-	.string "All living beings coexist\n"
-	.string "through cooperation.\p"
-	.string "We must always be thankful\n"
-	.string "for this.$"
+	.string "세상의 모든 생명\n"
+	.string "서로 돕고 살지...\p"
+	.string "감사의 마음을\n"
+	.string "잊어서는 아니 될 것이오$"
 
 SproutTower_Text_1F_Sage1:
-	.string "Only if you reach the top will\n"
-	.string "you obtain an HM.$"
+	.string "이 탑의 정상까지\n"
+	.string "올라가는 자만이\l"
+	.string "비전머신을 받을 수 있다오.$"
 
 SproutTower_Text_1F_Sage2:
-	.string "SPROUT TOWER was built long ago\n"
-	.string "as a place for POKéMON training.$"
+	.string "여기 모다피의 탑은\n"
+	.string "포켓몬 수행을 위해\l"
+	.string "옛날에 지어진 것이오.$"
 
 SproutTower_Text_1F_Granny:
-	.string "A BELLSPROUT over 100 feet\n"
-	.string "tall…\p"
-	.string "People say that it became the\n"
-	.string "center pillar here.$"
+	.string "30미터에 달하는\n"
+	.string "거대한 모다피\p"
+	.string "그 몸집이\n"
+	.string "탑의 중심이 되는\l"
+	.string "기둥이 되었다고 하는구먼.$"
 
 SproutTower_Text_1F_Teacher:
-	.string "See the pillar shaking?\p"
-	.string "People are training upstairs.$"
+	.string "기둥이 미묘하게 흔들리지?\n"
+	.string "위에서 수행자들이\l"
+	.string "수행하고 있거든.$"
 
 SproutTower_Text_1F_Statue:
 	.string "A POKéMON statue…\p"

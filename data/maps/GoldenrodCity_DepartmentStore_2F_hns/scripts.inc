@@ -35,20 +35,21 @@ GoldenrodDeptStore2_EventScript_Sign::
 	end
 
 GoldenrodDeptStore_Text_2FYoungster:
-    .string "POKéGEAR can store up to 100 phone\n"
-    .string "numbers.\p"
-    .string "It's hard to decide which numbers\n"
-    .string "to keep.$"
+	.string "포켓기어에는 전화번호를\n"
+	.string "등록할 수 있어.\p"
+	.string "어떤 번호를 남길지\n"
+	.string "고르기가 어렵다니까.$"
 
 GoldenrodDeptStore_Text_2FCooltrainerF:
-    .string "I got my ABRA at the GAME CORNER.\p"
-    .string "Now it's my best partner.$"
+	.string "내 캐이시\n"
+	.string "게임코너에서 손에 넣은 것\l"
+	.string "지금은 소중한 파트너야.$"
 
 GoldenrodDeptStore_Text_2FGentleman:
-    .string "This DEPT.STORE makes me realize\n"
-    .string "that GOLDENROD is a big city.\p"
-    .string "The selection here is unmatched\n"
-    .string "anywhere else.$"
+	.string "백화점에 오면\n"
+	.string "금빛시티는 대도시구나 라고 느끼게 돼\p"
+	.string "이 훌륭한 상품 구색\n"
+	.string "다른 곳과는 비교가 안 돼$"
 
 GoldenrodDeptStore2_EventScript_Clerk::
 	lock
@@ -206,24 +207,24 @@ GoldenrodDeptStore_EventScript_ExitVendingMachine::
 	end
 
 GoldenrodDeptStore_Text_WhichDrinkWouldYouLike:
-	.string "It's a VENDING MACHINE.\n"
-	.string "Which drink would you like?$"
+	.string "자동판매기가 있다!\n"
+	.string "사고 싶은 음료수는...$"
 
 GoldenrodDeptStore_Text_DrinkClankedDown:
-	.string "Clang!\p"
-	.string "A can of {STR_VAR_1} dropped down.$"
+	.string "덜컹!\p"
+	.string "{STR_VAR_1}{K_IGA} 나왔다!$"
 
 GoldenrodDeptStore_Text_ExtraDrinkClankedDown:
-	.string "Clang!\p"
-	.string "Score! An extra can of {STR_VAR_1}\n"
-	.string "dropped down!$"
+	.string "덜컹!\p"
+	.string "야호! {STR_VAR_1}{K_IGA}\n"
+	.string "1개 더 나왔다!$"
 
 GoldenrodDeptStore_Text_NotEnoughMoney:
-	.string "Not enough money…$"
+	.string "돈이 부족하다!$"
 
 GoldenrodDeptStore_Text_DecidedAgainstBuyingDrink:
-	.string "Decided against buying a drink.$"
+	.string "...역시 그만뒀다!$"
 
 GoldenrodDeptStore_Text_2FDirectory:
-    .string "Your Travel Companion\p"
-    .string "2F TRAINER'S MARKET$"
+	.string "여행의 준비물\n"
+	.string "2층: 트레이너즈 마켓$"

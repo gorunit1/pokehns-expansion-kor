@@ -118,59 +118,68 @@ Route24_Movement_GruntLeave:
 	step_end
 
 Route24_Text_RocketSeen:
-	.string "Hey, kid! Me am a TEAM ROCKET\n"
-	.string "member kind of guy!\p"
-	.string "Come from another country, a\n"
-	.string "trainer number one, me!\p"
-	.string "Think I did, if stop the energy,\n"
-	.string "be big panic for here people!\p"
-	.string "Secret it is my mission, so tell\n"
-	.string "you I not!\p"
-	.string "But! If win you do versus me, a\n"
-	.string "man I be and mine secret to you\l"
-	.string "I tell.\p"
-	.string "Hey, kid! Battle begin we do!$"
+	.string "헤이 키드!\n"
+	.string "나 로켓단 멤버 같은 가이!\p"
+	.string "다른 나라에서 온\n"
+	.string "넘버원 트레이너입니-다!\p"
+	.string "나 혼자서 생각한\n"
+	.string "스톱 더 에너지로\l"
+	.string "마을 피플은 놀라서 바둥바둥!\p"
+	.string "마이 비밀의 오퍼레이션\n"
+	.string "당신한테 알려줄 수 없-어!\p"
+	.string "그러나 벗!\n"
+	.string "당신이 윈 한다면\l"
+	.string "나 남자답게\l"
+	.string "시크릿을 가르쳐주겠어!\p"
+	.string "헤이 키드!\n"
+	.string "렛츠 배틀 비긴이다!$"
 
 Route24_Text_RocketBeaten:
-	.string "Ayieeeh! No, no, no, believe it\n"
-	.string "I can't!\p"
-	.string "Strong very much be you! Match\n"
-	.string "I am not to you!$"
+	.string "오우 노-!\n"
+	.string "아이 캔트 빌리브!\p"
+	.string "유-는 블루베리 스트로베리!\n"
+	.string "...쏘리 마이미스테이크!\l"
+	.string "유-는 베리 스트롱!\l"
+	.string "아이 캔트 윈!\l"
+	.string "이길 수가 없-어!$"
 
 Route24_Text_RocketAfter:
-	.string "OK. Tell you mine secret will I?\n"
-	.string "MACHINE PART steal by me, hide it\l"
-	.string "I did in GYM of the CERULEAN.\p"
-	.string "Inside water put it I did. Look\n"
-	.string "for in water center of GYM at.\p"
-	.string "But you forget me not!\p"
-	.string "Beat you for sure will TEAM\n"
-	.string "ROCKET.\p"
-	.string "Come from JOHTO will they, mine\n"
-	.string "friends, yes. Will revenge they\l"
-	.string "are.$"
+	.string "알겠습니다...\n"
+	.string "마이 시크릿 가르쳐주겠어-요.\p"
+	.string "머신부품 훔쳐서 숨겨놓은 곳은\n"
+	.string "인 더 짐 오브 블루시티.\p"
+	.string "체육관 가운데 물속을 체크하면\n"
+	.string "유-는 분명 찾아낼 거야.\p"
+	.string "그러-나!\n"
+	.string "돈 포겟!\p"
+	.string "로켓단은 유-를 반드시\n"
+	.string "찾아내 쓰러뜨릴 겁니-다!\l"
+	.string "성도의 동료가\l"
+	.string "모두 이곳으로 올 겁니-다!$"
 
 Route24_Text_RocketDisappears:
-	.string "…\p"
-	.string "You say what? TEAM ROCKET bye-\n"
-	.string "bye a go-go? Broken it is says\l"
-	.string "you?\p"
-	.string "Oh, no! Should I do what now on\n"
-	.string "from, me?$"
+	.string "...... ...... ......\n"
+	.string "...... ...... ......\l"
+	.string "왓?\l"
+	.string "로켓단 브로큰?\l"
+	.string "사라져 버렸나요-?\p"
+	.string "오우! 노-!\n"
+	.string "나 이제부터\l"
+	.string "어-떡하면 좋-을까요!?$"
 
 
 
 Route24_Text_Woman:
-	.string "Isn't it a lovely view?$"
+	.string "정말 멋진 경치지?$"
 Route24_Text_Man:
-	.string "I could stay here all day.$"
+	.string "하루 종일 여기 있을 수도 있겠어.$"
 
 Route24_Text_WomanRocket:
-	.string "Nobody pushes me!$"
+	.string "누가 감히 날 밀어!$"
 Route24_Text_ManRocket:
-	.string "Nobody pushes my girlfriend!$"
+	.string "누가 감히 내 여자친구를 밀어!$"
 
 Route24_Text_WomanAfterRocket:
-	.string "What was that all about?$"
+	.string "방금 그건 뭐였지?$"
 Route24_Text_ManAfterRocket:
-	.string "Was that a ROCKET?$"
+	.string "로켓단이었나?$"

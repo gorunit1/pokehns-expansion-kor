@@ -272,92 +272,94 @@ BattleFrontier_BattlePike_EventScript_CloseCurtain_hns::
 	return
 
 BattleFrontier_BattlePikeLobby_Text_WelcomeToBattlePike_hns:
-	.string "Where the luck of TRAINERS\n"
-	.string "is put to the test…\p"
-	.string "Welcome to the BATTLE PIKE…\p"
-	.string "I am your guide to the BATTLE PIKE…$"
+	.string "트레이너의 운을 시험하는 장소...\n"
+	.string "배틀튜브에 어서 오세요...\p"
+	.string "배틀게임의 안내는\n"
+	.string "이쪽에서 하고 있습니다...$"
 
 BattleFrontier_BattlePikeLobby_Text_TakeChallenge_hns:
-	.string "Would you like to take the Battle\n"
-	.string "Choice challenge?$"
+	.string "배틀튜브 도전을\n"
+	.string "시작하시겠습니까?$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainBattlePike_hns:
-	.string "Here we conduct an event we call\n"
-	.string "the Battle Choice.\p"
-	.string "The Battle Choice rules are very\n"
-	.string "simple…\p"
-	.string "Choose one of three paths and make\n"
-	.string "your way to the goal room at the end\l"
-	.string "of the BATTLE PIKE. It's that simple.\p"
-	.string "However, what happens on the chosen\n"
-	.string "path depends entirely on the luck\l"
-	.string "of the challenger…\p"
-	.string "If you reach the goal, you will be\n"
-	.string "rewarded with Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please have a word with\l"
-	.string "our staff in the big rooms on the way.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "이곳에서는 배틀게임이라고 하는\n"
+	.string "행사를 개최하고 있습니다.\p"
+	.string "배틀게임의 규칙은 간단...\p"
+	.string "3개의 길을 선택하면서\n"
+	.string "배틀튜브의 가장 안쪽에 있는\l"
+	.string "목표인 방을 향해\l"
+	.string "나아가기만 하면 됩니다.\p"
+	.string "... 단 선택한 길 앞에\n"
+	.string "뭐가 일어날지는 손님의\l"
+	.string "운에 달렸습니다...\p"
+	.string "만약 목표에 도달하게 된다면\n"
+	.string "배틀포인트를 드리겠습니다.\p"
+	.string "또한 게임의 도전을\n"
+	.string "중단하고 싶을 경우에는\l"
+	.string "큰 방에 있는 스태프에게\l"
+	.string "말씀해 주세요...\p"
+	.string "리포트를 작성하지 않으면\n"
+	.string "게임을 재개할 수 없습니다.\p"
+	.string "아무쪼록 주의해 주십시오...$"
 
 BattleFrontier_BattlePikeLobby_Text_LookForwardToSeeingYou_hns:
-	.string "We look forward to seeing you\n"
-	.string "on another occasion…$"
+	.string "그럼 다음 기회를\n"
+	.string "기다리고 있겠습니다...$"
 
 BattleFrontier_BattlePikeLobby_Text_WhichChallengeMode_hns:
-	.string "You have the choice of two courses,\n"
-	.string "Level 50 and Open Level.\l"
-	.string "Which will you challenge?$"
+	.string "레벨 50과 오픈 레벨\n"
+	.string "어느 쪽에 도전하시겠습니까?$"
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLv50_hns:
-	.string "I beg your pardon, but…\p"
-	.string "You do not have three eligible\n"
-	.string "POKéMON for the Battle Choice event.\p"
-	.string "You must have three different POKéMON\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "... 손님\p"
+	.string "배틀게임에 참가할 수 있는\n"
+	.string "포켓몬 3마리가 없습니다...\p"
+	.string "참가하려면 레벨100 이하의\n"
+	.string "종류가 다른 포켓몬을\l"
+	.string "3마리 준비해 주십시오.\p"
+	.string "또한 지니게 할 도구도\n"
+	.string "모두 다르게 해주십시오...\p"
+	.string "그리고 알{STR_VAR_1}$"
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsEnd_hns:
-	.string "Please come see me when\n"
-	.string "you are ready…$"
+	.string "준비되면\n"
+	.string "다시 방문해 주십시오.$"
 
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen_hns:
-	.string "I beg your pardon, but…\p"
-	.string "You do not have three eligible\n"
-	.string "POKéMON for the Battle Choice event.\p"
-	.string "You must have three different\n"
-	.string "POKéMON to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+	.string "... 손님\p"
+	.string "배틀게임에 참가할 수 있는\n"
+	.string "포켓몬 3마리가 없습니다...\p"
+	.string "참가하려면 종류가 다른\n"
+	.string "포켓몬을 3마리 준비해 주십시오.\p"
+	.string "또한 지니게 할 도구도\n"
+	.string "모두 다르게 해주십시오...\p"
+	.string "그리고 알{STR_VAR_1}$"
 
 BattleFrontier_BattlePikeLobby_Text_PleaseChooseThreeMons_hns:
-	.string "Please choose the three POKéMON\n"
-	.string "you wish to enter in the challenge…$"
+	.string "그럼 참가할 포켓몬을\n"
+	.string "3마리 선택해 주십시오...$"
 
 BattleFrontier_BattlePikeLobby_Text_SaveBeforeChallenge_hns:
-	.string "Before starting your Battle Choice\n"
-	.string "challenge, I must save the game.\l"
-	.string "Is that acceptable?$"
+	.string "도전을 시작하기 전에\n"
+	.string "리포트를 작성해야 합니다.\l"
+	.string "괜찮으시겠습니까?$"
 
 BattleFrontier_BattlePikeLobby_Text_StepThisWay_hns:
-	.string "Please step this way…$"
+	.string "그럼 이쪽으로 오세요...$"
 
 BattleFrontier_BattlePikeLobby_Text_ChallengeEndedRecordResults_hns:
-	.string "Your challenge has ended…\p"
-	.string "I shall record your results.\n"
-	.string "Please wait…$"
+	.string "게임 종료네요...\p"
+	.string "성적을 리포트에 작성합시다...\n"
+	.string "잠시 기다려 주십시오...$"
 
 BattleFrontier_BattlePikeLobby_Text_PossessLuckInAbundance_hns:
-	.string "You have completed the challenge…\p"
-	.string "I must say… You seem to possess luck\n"
-	.string "in abundance…$"
+	.string "게임 클리어네요...\p"
+	.string "손님... 꽤 괜찮은 운을\n"
+	.string "지니신 것 같군요...$"
 
 BattleFrontier_BattlePikeLobby_Text_ShallRecordResults_hns:
-	.string "I shall record your results.\n"
-	.string "Please wait…$"
+	.string "성적을 리포트에 작성합시다...\n"
+	.string "잠시 기다려 주십시오...$"
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints_hns2_hns:
@@ -373,37 +375,36 @@ BattleFrontier_BattlePikeLobby_Text_ReachedBattlePointLimit_hns:
 	.string "for prizes, then return…$"
 
 BattleFrontier_BattlePikeLobby_Text_FailedToSaveBeforeQuitting_hns:
-	.string "I beg your pardon, but…\p"
-	.string "You failed to save before you quit\n"
-	.string "your challenge the last time.\p"
-	.string "Because of that, your challenge so far\n"
-	.string "has been disqualified. I am sorry…$"
+	.string "죄송합니다만...\p"
+	.string "지난 도전을 끝내기 전에\n"
+	.string "리포트를 작성하지 않으셨군요.\p"
+	.string "그로 인해 지금까지의 도전은\n"
+	.string "무효가 되었습니다. 죄송합니다...$"
 
 BattleFrontier_BattlePikeLobby_Text_SnatchedVictoryFromQueen_hns:
-	.string "Congratulations…\p"
-	.string "You have snatched victory from the\n"
-	.string "PIKE QUEEN and cleared the event…$"
+	.string "... 축하드립니다...\n"
+	.string "튜브퀸에게 승리하고\l"
+	.string "게임을 클리어하셨군요...$"
 
 BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints_hns:
-	.string "In recognition of your amazing luck,\n"
-	.string "we award you these Battle Point(s)…$"
+	.string "손님의 강한 운을 기리며\n"
+	.string "배틀포인트를 드리겠습니다...$"
 
 BattleFrontier_BattlePikeLobby_Text_OneRoomAwayFromGoal_hns:
-	.string "Arrgh! I blew my chance!\n"
-	.string "I was one room away from the goal!\p"
-	.string "In this place, you'd better watch out\n"
-	.string "for poison, freezing, and so on.$"
+	.string "으으-! 젠장-!!\n"
+	.string "앞으로 목표까지 방 1개였는데-!\p"
+	.string "너! 여기서는 독이나 얼음에\n"
+	.string "조심하는 게 좋다고!$"
 
 BattleFrontier_BattlePikeLobby_Text_NeverHadToBattleTrainer_hns:
-	.string "I've completed the challenge 10 times\n"
-	.string "now, but I've never had to battle\l"
-	.string "a TRAINER once.$"
+	.string "나 10번은 클리어했는데\n"
+	.string "한 번도 트레이너와\l"
+	.string "대결한 적이 없어!$"
 
 BattleFrontier_BattlePikeLobby_Text_ThinkAbilitiesUsefulHere_hns:
-	.string "Listen! Listen!\p"
-	.string "Don't you think that the special\n"
-	.string "abilities of POKéMON will be useful\l"
-	.string "here?$"
+	.string "저기! 저기!\p"
+	.string "여기라면 포켓몬의 특성이\n"
+	.string "활약할 수 있을 것 같지 않아?$"
 
 @ Unused
 BattleFrontier_BattlePikeLobby_Text_TrainersWhicheverPathIChoose_hns:
@@ -414,24 +415,25 @@ BattleFrontier_BattlePikeLobby_Text_TrainersWhicheverPathIChoose_hns:
 	.string "TRAINERS whichever path I choose.$"
 
 BattleFrontier_BattlePikeLobby_Text_RulesAreListed_hns:
-	.string "The Battle Choice's rules are listed.$"
+	.string "배틀게임의 규칙이 적혀 있다!$"
 
 BattleFrontier_BattlePikeLobby_Text_ReadWhichHeading_hns:
-	.string "Which heading do you want to read?$"
+	.string "어느 항목을\n"
+	.string "읽으시겠습니까?$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainPokenavBagRules_hns:
-	.string "The BAG and POKéNAV may not be used\n"
-	.string "during a Battle Choice challenge.$"
+	.string "배틀게임을 하는 동안에는\n"
+	.string "가방과 포켓내비를\l"
+	.string "사용할 수 없습니다.$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainHeldItemRules_hns:
-	.string "During a Battle Choice challenge,\n"
-	.string "any BERRY or HERB held by POKéMON\l"
-	.string "will be effective only once.$"
+	.string "배틀게임에서\n"
+	.string "포켓몬이 지닌 나무열매나 허브는\l"
+	.string "한 번만 사용할 수 있습니다.$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainMonOrderRules_hns:
-	.string "During a Battle Choice challenge,\n"
-	.string "the sequence of POKéMON cannot be\l"
-	.string "changed.\p"
-	.string "The sequence must be set before\n"
-	.string "starting your challenge.$"
+	.string "배틀게임을 하는 동안에는\n"
+	.string "도전할 때 정했던\l"
+	.string "포켓몬의 순서를\l"
+	.string "바꿀 수 없습니다.$"
 
