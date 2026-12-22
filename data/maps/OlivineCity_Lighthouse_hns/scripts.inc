@@ -242,7 +242,7 @@ OlivineLighthouse_Text_SailorErnestBeaten:
 	.string "어쩜 이리도 강한가!$"
 
 OlivineLighthouse_Text_SailorErnestAfter:
-	.string "체육관 관장은 강함이 전부가 아니다\n"
+	.string "체육관 관장은 강함이 전부가 아니다.\n"
 	.string "부드러움도 필요하단 거지.$"
 
 OlivineLighthouse_Text_BirdKeeperDenisSeen:
@@ -408,7 +408,7 @@ OlivineLighthouse_Text_PlayerHandedSecretpotion:
 
 OlivineLighthouse_Text_JasmineDontBeOffended:
 	.string "규리: ...저 저어\n"
-	.string "기분 나빠하지 마세요\p"
+	.string "기분 나빠하지 마세요.\p"
 	.string "빛나리는\n"
 	.string "나 이외의 사람으로부터\l"
 	.string "물건을 받지 않으니까요...$"

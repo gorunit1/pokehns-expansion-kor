@@ -79,7 +79,7 @@ PewterCity_Text_Gramps:
 
 PewterCity_Text_Gramps_GotSilverWing:
 	.string "여러 곳에 가서\n"
-	.string "많은 발견을 한다\l"
+	.string "많은 발견을 한다.\l"
 	.string "그것이 여행의 묘미란다.$"
 
 PewterCity_EventScript_CitySign::

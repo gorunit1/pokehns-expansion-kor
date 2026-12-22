@@ -166,7 +166,7 @@ MahoganyTown_Gym_Text_CherishPokemon:
 	.string "류옹: 얼음과 눈이 녹으면\n"
 	.string "봄이 온다...\p"
 	.string "자네는 이제부터 오랫동안\n"
-	.string "포켓몬과 함께 있게 된다\l"
+	.string "포켓몬과 함께 있게 된다.\l"
 	.string "그 점을 소중히 여겨라$"
 
 MahoganyTown_Gym_Text_PryceRematch:

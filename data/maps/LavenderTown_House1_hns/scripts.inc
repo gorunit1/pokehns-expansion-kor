@@ -32,9 +32,9 @@ LavenderTown_House1_Text_Girl:
 LavenderTown_House1_Text_Guy:
 	.string "등나무노인의 집은\n"
 	.string "확실히 여기지만...\l"
-	.string "지금은 안 계세요\p"
+	.string "지금은 안 계세요.\p"
 	.string "영혼의 집에\n"
-	.string "가 보세요$"
+	.string "가 보세요.$"
 LavenderTown_House1_Text_Marowak:
 	.string ".............................$"
 

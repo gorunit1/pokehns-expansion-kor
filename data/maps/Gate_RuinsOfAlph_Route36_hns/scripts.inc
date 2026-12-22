@@ -29,7 +29,7 @@ Gate_RuinsOfAlph_Route36_Text_Officer:
 	.string "보고 만질 수 있는\n"
 	.string "알프의 유적 관광!\p"
 	.string "움직일 수 있는 석판을\n"
-	.string "꼭 손으로 만져봐 주세요$"
+	.string "꼭 손으로 만져봐 주세요.$"
 
 Gate_RuinsOfAlph_Route36_Text_PokefanM:
 	.string "옷 유적 공부하러 왔니?\n"

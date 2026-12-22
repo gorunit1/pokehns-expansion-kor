@@ -632,11 +632,11 @@ static const u8 *const sChoices_BstEqual[] = {
 
 static const u8 *const sDesc_RtcType[] = {
     COMPOUND_STRING("실제 시각에 맞추어\n게임의 시간이 흐릅니다."),
-    COMPOUND_STRING("가상 시계를 사용합니다\n현실의 1시간이 게임의 하루가 됩니다."),
+    COMPOUND_STRING("가상 시계를 사용합니다.\n현실의 1시간이 게임의 하루가 됩니다."),
 };
 static const u8 *const sDesc_ShinyChance[] = {
-    COMPOUND_STRING("색이 다른 포켓몬이 매우 드물게 나옵니다\n3세대의 기본 확률입니다."),
-    COMPOUND_STRING("색이 다른 포켓몬이 드물게 나옵니다\n6세대 이후의 기본 확률입니다."),
+    COMPOUND_STRING("색이 다른 포켓몬이 매우 드물게 나옵니다.\n3세대의 기본 확률입니다."),
+    COMPOUND_STRING("색이 다른 포켓몬이 드물게 나옵니다.\n6세대 이후의 기본 확률입니다."),
     COMPOUND_STRING("색이 다른 포켓몬이\n비교적 자주 나옵니다."),
     COMPOUND_STRING("색이 다른 포켓몬이\n자주 나옵니다."),
     COMPOUND_STRING("색이 다른 포켓몬이\n매우 자주 나옵니다."),
@@ -702,7 +702,7 @@ static const struct ChallengeMenuItem sTabItems_Features[] = {
 
 static const u8 *const sDesc_RandomOffOn[] = {
     COMPOUND_STRING("랜더마이저를 활성화하지 않습니다."),
-    COMPOUND_STRING("랜더마이저를 활성화합니다\n아래 항목에서 규칙을 설정합니다."),
+    COMPOUND_STRING("랜더마이저를 활성화합니다.\n아래 항목에서 규칙을 설정합니다."),
 };
 static const u8 *const sDesc_RandomStarter[] = {
     COMPOUND_STRING("스타팅 포켓몬이\n기존과 동일합니다."),
@@ -710,18 +710,18 @@ static const u8 *const sDesc_RandomStarter[] = {
 };
 static const u8 *const sDesc_RandomWild[] = {
     COMPOUND_STRING("야생 포켓몬이\n기존과 동일합니다."),
-    COMPOUND_STRING("야생 포켓몬을\n랜덤으로 변경합니다"),
+    COMPOUND_STRING("야생 포켓몬을\n랜덤으로 변경합니다."),
 };
 static const u8 *const sDesc_RandomMapBased[] = {
     COMPOUND_STRING("야생 포켓몬이\n매번 랜덤으로 정해집니다."),
-    COMPOUND_STRING("야생 포켓몬이 구역별로 정해집니다\n같은 구역에서는 같은 포켓몬이 나옵니다."),
+    COMPOUND_STRING("야생 포켓몬이 구역별로 정해집니다.\n같은 구역에서는 같은 포켓몬이 나옵니다."),
 };
 static const u8 *const sDesc_RandomTrainer[] = {
     COMPOUND_STRING("트레이너의 포켓몬이\n기존과 동일합니다."),
     COMPOUND_STRING("상대 트레이너의\n포켓몬을 랜덤으로 변경합니다."),
 };
 static const u8 *const sDesc_RandomStatic[] = {
-    COMPOUND_STRING("고정된 장소에서\n만나는 포켓몬을 유지합니다"),
+    COMPOUND_STRING("고정된 장소에서\n만나는 포켓몬을 유지합니다."),
     COMPOUND_STRING("고정·선물 포켓몬을 바꿉니다.\n첫 포켓몬은 별도 설정을 따릅니다."),
 };
 static const u8 *const sDesc_RandomSimilar[] = {
@@ -890,7 +890,7 @@ static const struct ChallengeMenuItem sTabItems_Randomizer[] = {
 static const u8 *const sDesc_Nuzlocke[] = {
     COMPOUND_STRING("너즐록 룰을 활성화하지 않습니다."),
     COMPOUND_STRING("쓰러진 포켓몬을 다시 사용할 수 없습니다.\n그 외의 규칙은 적용하지 않습니다."),
-    COMPOUND_STRING("구역마다 한 마리만 잡을 수 있습니다\n쓰러진 포켓몬을 다시 사용할 수 없습니다."),
+    COMPOUND_STRING("구역마다 한 마리만 잡을 수 있습니다.\n쓰러진 포켓몬을 다시 사용할 수 없습니다."),
     COMPOUND_STRING("노말 모드와 같은 규칙을 적용하지만\n배틀에서 지면 저장 데이터도 삭제됩니다."),
 };
 static const u8 *const sDesc_SpeciesClause[] = {
@@ -1003,7 +1003,7 @@ static const u8 *const sDesc_ScalingEVs[] = {
     COMPOUND_STRING("상대 포켓몬에게\n노력치를 주지 않습니다."),
     COMPOUND_STRING("배지가 늘어날수록\n상대 포켓몬의 노력치가 높아집니다."),
     COMPOUND_STRING("상대 포켓몬에게\n높은 노력치를 줍니다."),
-    COMPOUND_STRING("상대 포켓몬의 모든 노력치를 252로 합니다\n매우 어렵습니다!"),
+    COMPOUND_STRING("상대 포켓몬의 모든 노력치를 252로 합니다.\n매우 어렵습니다!"),
 };
 static const u8 *const sDesc_MaxPartyIVs[] = {
     COMPOUND_STRING("플레이어 포켓몬의 개체값을\n기존과 같이 0-31로 정합니다."),
@@ -1012,7 +1012,7 @@ static const u8 *const sDesc_MaxPartyIVs[] = {
 };
 static const u8 *const sDesc_LessEscapes[] = {
     COMPOUND_STRING("기존과 동일하게\n야생 포켓몬에게서 쉽게 도망칠 수 있습니다."),
-    COMPOUND_STRING("야생 포켓몬에게서 도망치기 어려워집니다\n벌레회피스프레이를 활용하세요."),
+    COMPOUND_STRING("야생 포켓몬에게서 도망치기 어려워집니다.\n벌레회피스프레이를 활용하세요."),
 };
 static const u8 *const sDesc_EscapeRopeDig[] = {
     COMPOUND_STRING("동굴탈출로프와 구멍파기로\n동굴 등에서 빠져나올 수 있습니다."),

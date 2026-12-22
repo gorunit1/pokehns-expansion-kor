@@ -298,7 +298,7 @@ static const u8 *const sDesc_LargeFollower[] = {
 };
 static const u8 *const sDesc_Autorun[] = {
     COMPOUND_STRING("B버튼을 누르지 않아도\n자동으로 대시합니다."),
-    COMPOUND_STRING("B버튼을 누른 상태로 대시합니다"),
+    COMPOUND_STRING("B버튼을 누른 상태로 대시합니다."),
 };
 static const u8 *const sDesc_AutorunSurf[] = {
     COMPOUND_STRING("B버튼을 누르지 않아도\n자동으로 파도타기로 빠르게 대시합니다."),
@@ -306,7 +306,7 @@ static const u8 *const sDesc_AutorunSurf[] = {
 };
 static const u8 *const sDesc_Fishing[] = {
     COMPOUND_STRING("낚시를 할 때 자동으로 낚아챕니다."),
-    COMPOUND_STRING("낚시를 할 때 직접 낚아챕니다\n원래 방식대로 낚시를 즐기세요!"),
+    COMPOUND_STRING("낚시를 할 때 직접 낚아챕니다.\n원래 방식대로 낚시를 즐기세요!"),
 };
 static const u8 *const sDesc_FasterJoy[] = {
     COMPOUND_STRING("간호순이 포켓몬을\n빠르게 회복시킵니다."),
@@ -351,15 +351,15 @@ static const u8 *const sDesc_RunType[] = {
 };
 static const u8 *const sDesc_LRRun[] = {
     COMPOUND_STRING("빠른 도망가기 프롬프트를 활성화합니다."),
-    COMPOUND_STRING("해당 프롬프트를 비활성화합니다\n버튼 커맨드는 그대로 작동합니다."),
+    COMPOUND_STRING("해당 프롬프트를 비활성화합니다.\n버튼 커맨드는 그대로 작동합니다."),
 };
 static const u8 *const sDesc_Sound[] = {
-    COMPOUND_STRING("좌우 스피커에서 동일한 소리가 나옵니다\n실기 플레이 시 권장합니다."),
-    COMPOUND_STRING("좌우 스피커에서 각각 다른 소리가 나옵니다\n이어폰 사용 시 권장합니다."),
+    COMPOUND_STRING("좌우 스피커에서 동일한 소리가 나옵니다.\n실기 플레이 시 권장합니다."),
+    COMPOUND_STRING("좌우 스피커에서 각각 다른 소리가 나옵니다.\n이어폰 사용 시 권장합니다."),
 };
 static const u8 *const sDesc_Music[] = {
-    COMPOUND_STRING("배경음악을 켭니다\n맵 이동 시 설정이 적용됩니다."),
-    COMPOUND_STRING("배경음악을 끕니다\n맵 이동 시 설정이 적용됩니다."),
+    COMPOUND_STRING("배경음악을 켭니다.\n맵 이동 시 설정이 적용됩니다."),
+    COMPOUND_STRING("배경음악을 끕니다.\n맵 이동 시 설정이 적용됩니다."),
 };
 static const u8 *const sDesc_BikeMusic[] = {
     COMPOUND_STRING("자전거 배경음악을 켭니다."),

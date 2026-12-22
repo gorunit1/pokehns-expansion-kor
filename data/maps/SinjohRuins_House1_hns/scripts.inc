@@ -430,7 +430,7 @@ SinjohRuins_Lab_Text_LinguistDuring:
 	.string "정말로 포켓몬의 신이라니!\p"
 	.string "믿을 수가 없어요.$"
 SinjohRuins_Lab_Text_LinguistAfter:
-	.string "이번 탐사는 정말 즐거웠어요\n"
+	.string "이번 탐사는 정말 즐거웠어요.\n"
 	.string "{PLAYER}.\p"
 	.string "현장 조사를 모두 맡아줘서\n"
 	.string "고마워요.$"

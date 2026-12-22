@@ -12300,9 +12300,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신01"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Powerful, but fails\n"
-            "if the user is\n"
-            "hit by the foe."),
+            "집중해 공격한다. 공격 전에\n"
+            "데미지를 받으면 실패한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12314,9 +12313,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신02"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Hooks and slashes\n"
-            "the foe with long,\n"
-            "sharp claws."),
+            "날카롭고 거대한 발톱으로\n"
+            "상대를 베어 공격한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12328,9 +12326,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신03"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Generates an\n"
-            "ultrasonic wave\n"
-            "that may confuse."),
+            "20% 확률로 상대를\n"
+            "혼란 상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12342,9 +12339,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신04"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Raises Sp. Atk and\n"
-            "Sp. Def by focusing\n"
-            "the mind."),
+            "자신의 특수공격,\n"
+            "특수방어를 1단계 올린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12356,9 +12352,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신05"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A roar that makes\n"
-            "the foe switch or\n"
-            "ends the battle."),
+            "상대를 무작위로\n"
+            "교체시킨다. 야생\n"
+            "포켓몬은 도망간다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12370,9 +12366,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신06"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Poisons the foe\n"
-            "with a toxin that\n"
-            "gradually worsens."),
+            "상대를 맹독 상태로\n"
+            "만든다. 독타입이\n"
+            "쓰면 반드시 명중한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12389,9 +12385,9 @@ const struct ItemInfo gItemsInfo[] =
             "Defense of Ice-\n"
             "types for 5 turns."),
         #else
-            "Damages all\n"
-            "types except Ice\n"
-            "for 5 turns."),
+            "5턴 동안 싸라기눈을\n"
+            "내려 얼음타입 이외에\n"
+            "데미지를 준다."),
         #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -12404,9 +12400,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신08"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Bulks up the body\n"
-            "to raise both\n"
-            "Attack & Defense."),
+            "자신의 공격, 방어를\n"
+            "1단계 올린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12418,9 +12413,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신09"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Shoots 2 to 5 seeds\n"
-            "in a row to strike\n"
-            "the foe."),
+            "2~5회 연속으로 공격한다."
+            ""),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12432,9 +12426,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신10"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "The type\n"
-            "varies among\n"
-            "different Pokémon."),
+            "기술을 쓴 포켓몬에 따라\n"
+            "기술의 타입이 바뀐다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12446,9 +12439,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신11"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of Fire-type moves\n"
-            "for 5 turns."),
+            "5턴 동안 쾌청\n"
+            "상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12460,10 +12452,10 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신12"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "The foe can only\n"
-            "use attack moves\n"
+            "상대를 도발 상태로 만든다."
+            ""
         #if B_TAUNT_TURNS >= GEN_5
-            "for 3 turns."),
+            ""),
         #elif B_TAUNT_TURNS == GEN_4
             "for 2 to 4 turns."),
         #else
@@ -12480,12 +12472,12 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신13"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Fires an icy cold\n"
-            "beam that may\n"
+            "10% 확률로 상대를\n"
+            "얼음 상태로 만든다."
         #if B_USE_FROSTBITE
             "cause frostbite."),
         #else
-            "freeze the foe."),
+            ""),
         #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -12503,9 +12495,9 @@ const struct ItemInfo gItemsInfo[] =
             "attack that may\n"
             "cause frostbite."),
         #else
-            "A brutal snow-and-\n"
-            "wind attack that\n"
-            "may freeze the foe."),
+            "10% 확률로 얼음\n"
+            "상태로 만든다. 눈이\n"
+            "내리면 반드시 명중한다."),
         #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -12519,9 +12511,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 10000,
         .description = COMPOUND_STRING(
         #if B_SKIP_RECHARGE != GEN_1
-            "Powerful, but needs\n"
-            "recharging the\n"
-            "next turn."),
+            "사용한 다음 턴에 자신은\n"
+            "반동 상태가 된다."),
         #else
             "Needs recharging if\n"
             "it doesn't knock\n"
@@ -12538,9 +12529,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신16"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Creates a wall of\n"
-            "light that reduces\n"
-            "special damage."),
+            "5턴 동안 같은 편이\n"
+            "받는 특수공격의\n"
+            "데미지를 줄인다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12552,9 +12543,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신17"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Negates all damage,\n"
-            "but may fail if used\n"
-            "in succession."),
+            "한 턴 동안 상대의\n"
+            "기술을 막는다. 연속\n"
+            "사용하면 실패하기 쉽다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12566,9 +12557,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신18"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "Boosts the power\n"
-            "of Water-type\n"
-            "moves for 5 turns."),
+            "5턴 동안 비 상태로 만든다."
+            ""),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12580,9 +12570,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신19"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Recovers half the\n"
-            "HP of the damage \n"
-            "this move inflicts."),
+            "준 데미지의 절반만큼\n"
+            "HP를 회복한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12594,9 +12583,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신20"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Guards allies from\n"
-            "status problems\n"
-            "for 5 turns."),
+            "5턴 동안 같은 편 필드를\n"
+            "신비의부적 상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12608,9 +12596,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신21"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "The less the user\n"
-            "likes you, the more\n"
-            "powerful this move."),
+            "친밀하지 않을수록\n"
+            "위력이 올라간다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12622,9 +12609,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신22"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Absorbs sunlight in\n"
-            "the 1st turn, then\n"
-            "attacks next turn."),
+            "1턴 모아 공격한다.\n"
+            "쾌청이면 즉시, 다른\n"
+            "날씨엔 위력 반감."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12636,9 +12623,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신23"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Slams the foe with\n"
-            "a hard tail. It may\n"
-            "lower Defense."),
+            "30% 확률로 상대의\n"
+            "방어를 1단계 떨어뜨린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12650,9 +12636,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신24"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A powerful electric\n"
-            "attack that may\n"
-            "cause paralysis."),
+            "10% 확률로 상대를\n"
+            "마비 상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12664,9 +12649,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신25"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Strikes the foe\n"
-            "with a thunderbolt.\n"
-            "It may paralyze."),
+            "30% 확률로 마비시킨다.\n"
+            "비엔 필중, 공중에도 맞는다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12678,9 +12662,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신26"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Causes a quake\n"
-            "that hits all\n"
-            "other Pokémon."),
+            "주위 모두를 공격한다.\n"
+            "지중에 2배,\n"
+            "그래스필드에 반감."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12692,9 +12676,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신27"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "The more the user\n"
-            "likes you, the more\n"
-            "powerful this move."),
+            "친밀할수록\n"
+            "위력이 올라간다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12706,9 +12689,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신28"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "Digs underground\n"
-            "the 1st turn, then\n"
-            "strikes next turn."),
+            "사용한 턴에 지중 상태가\n"
+            "되어 다음 턴에 공격한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12720,9 +12702,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신29"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "A powerful psychic\n"
-            "attack that may\n"
-            "lower Sp. Def."),
+            "10% 확률로\n"
+            "상대의 특수방어를\n"
+            "1단계 떨어뜨린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12734,9 +12716,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신30"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Hurls a dark lump\n"
-            "at the foe. It may\n"
-            "lower Sp. Def."),
+            "20% 확률로\n"
+            "상대의 특수방어를\n"
+            "1단계 떨어뜨린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12748,9 +12730,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신31"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Destroys barriers\n"
-            "like Light Screen\n"
-            "and causes damage."),
+            "빛의장막·리플렉터·\n"
+            "오로라베일을\n"
+            "부수고 공격한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12762,9 +12744,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신32"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "Creates illusory\n"
-            "copies to raise\n"
-            "evasiveness."),
+            "자신의 회피율을\n"
+            "1단계 올린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12776,9 +12757,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신33"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Creates a wall of\n"
-            "light that weakens\n"
-            "physical attacks."),
+            "5턴 동안 같은 편이\n"
+            "받는 물리공격의\n"
+            "데미지를 줄인다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12790,9 +12771,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신34"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Zaps the foe with a\n"
-            "jolt of electricity\n"
-            "that never misses."),
+            "전격을 재빠르게\n"
+            "상대에게 날린다.\n"
+            "공격은 반드시 명중한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12804,9 +12785,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신35"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Looses a stream of\n"
-            "fire that may burn\n"
-            "the foe."),
+            "10% 확률로 상대를\n"
+            "화상 상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12818,9 +12798,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신36"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "Hurls sludge at the\n"
-            "foe. It may poison\n"
-            "the foe."),
+            "30% 확률로 상대를\n"
+            "독 상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12832,9 +12811,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신37"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "Causes a sandstorm\n"
-            "that hits\n"
-            "over 5 turns."),
+            "5턴 동안 모래바람\n"
+            "상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12846,9 +12824,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신38"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "A powerful fire\n"
-            "attack that may\n"
-            "burn the foe."),
+            "10% 확률로 상대를\n"
+            "화상 상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12860,9 +12837,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신39"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Stops the foe from\n"
-            "moving with rocks.\n"
-            "May lower Speed."),
+            "상대의 스피드를\n"
+            "1단계 떨어뜨린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12874,9 +12850,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신40"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "An extremely fast\n"
-            "attack that can't\n"
-            "be avoided."),
+            "상대에게 반드시 명중한다."
+            ""),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12888,9 +12863,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신41"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Prevents the foe\n"
-            "from using the same\n"
-            "move in a row."),
+            "상대를 연속 불가\n"
+            "상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12902,9 +12876,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신42"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Boosts power when\n"
-            "poisoned, burned,\n"
-            "or paralyzed."),
+            "독·마비·화상이면\n"
+            "위력 2배. 화상의\n"
+            "위력 감소는 무시한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12916,9 +12890,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신43"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Adds an effect to\n"
-            "attack depending\n"
-            "on the location."),
+            "사용하는 장소에 따라 추가\n"
+            "효과가 변화하는 공격이다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12930,9 +12903,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신44"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "The user sleeps for\n"
-            "2 turns to restore\n"
-            "health and status."),
+            "HP와 상태 이상을 회복한다.\n"
+            "2턴 동안 잠듦 상태가 된다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12944,9 +12916,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신45"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Makes it tough for\n"
-            "the opposite\n"
-            "gender to attack."),
+            "이성인 상대를\n"
+            "헤롱헤롱 상태로 만들어\n"
+            "공격을 어렵게 한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12958,9 +12930,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신46"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "While attacking,\n"
-            "it steals the\n"
-            "foe's held item."),
+            "자신이 도구를 지니고\n"
+            "있지 않은 경우 상대의\n"
+            "도구를 빼앗는다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12972,9 +12944,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신47"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Slams into the\n"
-            "foe. This may\n"
-            "raise Defense."),
+            "10% 확률로 자신의\n"
+            "방어를 1단계 올린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12986,9 +12957,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신48"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Switches Abilities\n"
-            "with the foe on the\n"
-            "turn this is used."),
+            "자신과 상대의\n"
+            "특성을 바꾼다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13000,9 +12970,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신49"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Steals the next\n"
-            "healing or stat-\n"
-            "changing move."),
+            "상대가 쓰는 회복이나\n"
+            "능력 변화 기술을\n"
+            "가로채 자신에게 쓴다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13014,9 +12984,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신50"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Enables full-power\n"
-            "attack, but harshly\n"
-            "lowers Sp. Atk."),
+            "자신의 특수공격을\n"
+            "2단계 떨어뜨린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13028,9 +12997,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신51"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Restores the user's\n"
-            "HP by half of its\n"
-            "max HP."),
+            "최대 HP의 절반을\n"
+            "회복한다. 그 턴은\n"
+            "비행타입이 없어진다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13042,9 +13011,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신52"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "Attacks at full\n"
-            "power. May lower\n"
-            "the foe's Sp. Def."),
+            "10% 확률로\n"
+            "상대의 특수방어를\n"
+            "1단계 떨어뜨린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13056,9 +13025,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신53"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Draws power from\n"
-            "nature to attack.\n"
-            "May lower Sp. Def."),
+            "10% 확률로\n"
+            "상대의 특수방어를\n"
+            "1단계 떨어뜨린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13070,9 +13039,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신54"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Attack that leaves\n"
-            "the foe with at\n"
-            "least 1 HP."),
+            "상대의 HP가 반드시 1만\n"
+            "남도록 조절하여 공격한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13084,9 +13052,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신55"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Does double damage\n"
-            "to foes with half\n"
-            "HP or less."),
+            "상대의 남은 HP가 절반\n"
+            "이하면 위력이 2배가 된다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13098,9 +13065,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신56"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "The effectiveness\n"
-            "varies with the\n"
-            "held item."),
+            "지닌 도구를 던진다.\n"
+            "도구에 따라 위력과\n"
+            "효과가 달라진다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13112,9 +13079,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신57"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Fires a beam of\n"
-            "electricity. May\n"
-            "raise Sp. Atk."),
+            "70% 확률로 자신의\n"
+            "특수공격을 1단계 올린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13126,9 +13092,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신58"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Endures any attack\n"
-            "for 1 turn, leaving\n"
-            "at least 1 HP."),
+            "한 턴 동안 HP를 1\n"
+            "남겨 버틴다. 연속\n"
+            "사용하면 실패하기 쉽다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13140,9 +13106,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신59"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Generates a shock\n"
-            "wave to damage\n"
-            "the foe."),
+            "큰 입으로 충격파를\n"
+            "일으켜서 상대를 공격한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13154,9 +13119,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신60"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Attack that\n"
-            "absorbs half the\n"
-            "damage inflicted."),
+            "준 데미지의 절반만큼\n"
+            "HP를 회복한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13168,9 +13132,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신61"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Inflicts a burn on\n"
-            "the foe with\n"
-            "intense fire."),
+            "상대를 화상 상태로 만든다."
+            ""),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13182,9 +13145,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신62"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A powdery attack\n"
-            "that may raise\n"
-            "all abilities."),
+            "10% 확률로 공격·방어·\n"
+            "특공·특방·스피드를\n"
+            "1단계 올린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13196,9 +13159,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신63"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Prevents the foe\n"
-            "from using any\n"
-            "items."),
+            "5턴 동안 상대의 지닌\n"
+            "도구와 트레이너의\n"
+            "도구 사용을 막는다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13210,9 +13173,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신64"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Inflicts severe\n"
-            "damage but makes\n"
-            "the user faint."),
+            "사용하면 자신은\n"
+            "기절하게 된다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13224,9 +13186,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신65"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Strikes with a\n"
-            "shadow claw. High\n"
-            "critical-hit ratio."),
+            "급소업+1로 공격한다."
+            ""),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13238,9 +13199,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신66"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Attack that gains\n"
-            "power if the user\n"
-            "moves last."),
+            "상대보다 나중에 공격하면\n"
+            "위력이 2배가 된다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13252,8 +13212,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신67"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Recycles a used item\n"
-            "for one more use."),
+            "자신이 마지막으로 소비한\n"
+            "도구를 복구해 다시 지닌다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13265,9 +13225,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신68"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Powerful, but leaves\n"
-            "the user immobile\n"
-            "the next turn."),
+            "사용한 다음 턴에 자신은\n"
+            "반동 상태가 된다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13279,9 +13238,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신69"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Polishes the body\n"
-            "to sharply raise\n"
-            "Speed."),
+            "자신의 스피드를\n"
+            "2단계 올린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13294,9 +13252,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신70"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "An all-out charge\n"
-            "attack that may\n"
-            "confuse the foe."),
+            "상대를 혼란시킬 때가 있다."
+            ""),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13323,9 +13280,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신71"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Stabs the foe with\n"
-            "stones. High\n"
-            "critical-hit ratio."),
+            "급소업+1로 공격한다."
+            ""),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13337,9 +13293,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신72"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Attack that moves\n"
-            "last and gains\n"
-            "power if hit."),
+            "같은 턴에 그 상대에게\n"
+            "맞으면 위력이 2배가 된다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13351,9 +13306,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신73"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A weak jolt of\n"
-            "electricity that\n"
-            "paralyzes the foe."),
+            "상대를 마비 상태로\n"
+            "만든다. 땅타입\n"
+            "포켓몬에게는 효과가 없다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13365,9 +13320,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신74"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A rapid spin that\n"
-            "does more damage\n"
-            "to faster foes."),
+            "상대보다 스피드가 느릴수록\n"
+            "위력이 올라가는 공격이다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13379,9 +13333,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신75"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A fighting dance\n"
-            "that sharply raises\n"
-            "Attack."),
+            "자신의 공격을\n"
+            "2단계 올린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13393,9 +13346,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신76"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Floating stones\n"
-            "that hurt a foe\n"
-            "switching in."),
+            "상대 필드를 스텔스록\n"
+            "상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13407,9 +13359,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신77"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Copies the foe's\n"
-            "stat changes and\n"
-            "gives to the user."),
+            "상대의 능력 변화를\n"
+            "자신도 똑같이 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13421,9 +13372,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신78"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Makes the opposite\n"
-            "gender sharply cut\n"
-            "its Sp. Atk."),
+            "이성인 상대를\n"
+            "유혹해 특수공격을\n"
+            "2단계 떨어뜨린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13435,9 +13386,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신79"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Attacks with a\n"
-            "horrible aura. May\n"
-            "cause flinching."),
+            "20% 확률로 상대를\n"
+            "풀죽게 한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13449,9 +13399,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신80"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Large boulders are\n"
-            "hurled. May cause\n"
-            "flinching."),
+            "30% 확률로 상대를\n"
+            "풀죽게 한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13463,9 +13412,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신81"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Slashes the foe with\n"
-            "crossed scythes,\n"
-            "claws, etc."),
+            "낫이나 발톱을\n"
+            "가위처럼 교차시키면서\n"
+            "상대를 베어 가른다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13477,9 +13426,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신82"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Uses an available\n"
-            "move randomly while\n"
-            "asleep."),
+            "잠들었을 때 자신이\n"
+            "배운 다른 기술\n"
+            "하나를 무작위로 쓴다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13491,9 +13440,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신83"),
         .price = 10000,
         .description = COMPOUND_STRING(
-            "The effectiveness\n"
-            "varies with the\n"
-            "held Berry."),
+            "지니게 한 나무열매에\n"
+            "따라 기술의 타입과\n"
+            "위력이 바뀐다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13505,9 +13454,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신84"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A stabbing attack\n"
-            "that may poison\n"
-            "the foe."),
+            "30% 확률로 상대를\n"
+            "독 상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13519,9 +13467,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신85"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Takes one half the\n"
-            "damage inflicted on\n"
-            "a sleeping foe."),
+            "잠든 상대의 꿈을\n"
+            "먹는다. 준 데미지의\n"
+            "절반만큼 회복한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13533,9 +13481,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신86"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "A snare attack that\n"
-            "does more damage to\n"
-            "heavier foes."),
+            "상대가 무거울수록\n"
+            "위력이 올라간다.\n"
+            "(위력은 20~120)"),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13547,9 +13495,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신87"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Confuses the foe,\n"
-            "but also sharply\n"
-            "raises its Attack."),
+            "상대의 공격을 2단계\n"
+            "올리고 혼란 상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13561,9 +13508,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신88"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Eats the foe's held\n"
-            "Berry, gaining its\n"
-            "effect."),
+            "상대가 지닌 나무열매를\n"
+            "먹고 자신이 그\n"
+            "효과를 받는다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13575,9 +13522,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신89"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Does damage then\n"
-            "switches out the\n"
-            "user."),
+            "공격한 다음 다른 지닌\n"
+            "포켓몬과 교체한다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13589,9 +13535,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신90"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Creates a decoy\n"
-            "using 1/4 of the\n"
-            "user's maximum HP."),
+            "최대 HP의 1/4을 써서\n"
+            "자신 대신 공격받는\n"
+            "대타를 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13603,9 +13549,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신91"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Releases a blast of\n"
-            "light that may lower\n"
-            "Sp. Def."),
+            "10% 확률로\n"
+            "상대의 특수방어를\n"
+            "1단계 떨어뜨린다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13617,9 +13563,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("기술머신92"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Slower Pokémon get\n"
-            "to move first for\n"
-            "5 turns."),
+            "5턴 동안 전체 필드를\n"
+            "트릭룸 상태로 만든다."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13719,9 +13664,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("비전머신01"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Attacks the foe\n"
-            "with sharp blades\n"
-            "or claws."),
+            "낫이나 발톱 등으로\n"
+            "상대를 베어 공격한다."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13733,9 +13677,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("비전머신02"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Flies up on the\n"
-            "first turn, then\n"
-            "attacks next turn."),
+            "사용한 턴에 공중 상태가\n"
+            "되어 다음 턴에 공격한다."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13747,10 +13690,10 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("비전머신03"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Creates a huge\n"
-            "wave, then crashes\n"
+            "수중 상태인 상대에게는\n"
+            "위력이 2배가 된다."
         #if B_UPDATED_MOVE_DATA >= GEN_4
-            "it on all others."),
+            ""),
         #else
             "it down on foes."),
         #endif
@@ -13765,9 +13708,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("비전머신04"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Builds enormous\n"
-            "power, then slams\n"
-            "the foe."),
+            "혼신의 힘으로 상대를\n"
+            "세게 때려서 공격한다."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13779,9 +13721,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("비전머신05"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Looses a powerful\n"
-            "blast of light that\n"
-            "lowers accuracy."),
+            "눈이 부신 빛으로 상대의\n"
+            "명중률을 떨어뜨린다."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13793,9 +13734,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("비전머신06"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A rock-crushingly\n"
-            "tough attack that\n"
-            "may lower Defense."),
+            "펀치로 공격한다. 상대의\n"
+            "방어를 떨어뜨릴 때가 있다."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13808,9 +13748,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .description = COMPOUND_STRING(
         #if B_UPDATED_MOVE_DATA >= GEN_4
-            "Attacks with power\n"
-            "to climb waterfalls.\n"
-            "May flinch."),
+            "20% 확률로 상대를\n"
+            "풀죽게 한다."),
         #else
             "Attacks the foe\n"
             "with enough power\n"
@@ -13828,9 +13767,8 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("비전머신08"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Traps the foe in a\n"
-            "violent swirling\n"
-            "whirlpool."),
+            "4~5턴 동안 상대를\n"
+            "바인드 상태로 만든다."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,

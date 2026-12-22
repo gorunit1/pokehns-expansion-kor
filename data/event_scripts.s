@@ -1427,11 +1427,12 @@ Common_EventScript_PartyIsFull::
 	end
 
 Common_Text_ReceivedMon:
-	.string "{PLAYER} received {STR_VAR_1}!$"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "{STR_VAR_1}{K_EULREUL} 받았다!$"
 
 Common_Text_PartyIsFull:
-	.string "Whoa, wait. You can't carry any\n"
-	.string "more POKéMON.$"	
+	.string "어 이런\n"
+	.string "더 이상 포켓몬을 지닐 수 없잖아.$"
 
 Common_EventScript_PlayerHandedOverTheItem::
 	bufferitemname STR_VAR_1, VAR_0x8004
@@ -1475,12 +1476,12 @@ gText_SandstormIsVicious::
 	.string "It's impossible to keep going.$"
 
 gText_SelectWithoutRegisteredItem::
-	.string "An item in the BAG can be\n"
-	.string "registered to SELECT for easy use.$"
+	.string "가방의 도구를 SELECT 버튼에\n"
+	.string "등록하면 편리하게 쓸 수 있습니다.$"
 
 gText_SelectWithoutRegisteredHoldItem::
-	.string "A KEY ITEM can be registered\n"
-	.string "to holding SELECT for easy use.$"
+	.string "중요한 물건을 등록하면\n"
+	.string "SELECT 버튼을 길게 눌러 쓸 수 있습니다.$"
 
 gText_PokemonTrainerSchoolEmail::
 	.string "There's an e-mail from POKéMON TRAINER\n"
@@ -1503,8 +1504,10 @@ gText_UnusedNicknameReceivedPokemon::
 	.string "the {STR_VAR_2} you received?$"
 
 gText_PlayerWhitedOut::
-	.string "{PLAYER} is out of usable\n"
-	.string "POKéMON!\p{PLAYER} whited out!$"
+	.string "{PLAYER}에게는 이제\n"
+	.string "싸울 수 있는 포켓몬이 없다!\p"
+	.string "{PLAYER}{K_EUNNEUN}\n"
+	.string "눈앞이 하얘졌다!$"
 
 gText_FirstShouldRestoreMonsHealth::
 	.string "First, you should restore your\n"
@@ -1568,13 +1571,14 @@ gText_ComeBackWithSecretPower::
 	.string "you good stuff in secrecy.$"
 
 gText_PokerusExplanation::
-	.string "Your POKéMON may be infected with\n"
-	.string "POKéRUS.\p"
-	.string "Little is known about the POKéRUS\n"
-	.string "except that they are microscopic life-\l"
-	.string "forms that attach to POKéMON.\p"
-	.string "While infected, POKéMON are said to\n"
-	.string "grow exceptionally well.$"
+	.string "맡겨 주신 포켓몬에\n"
+	.string "포켓러스가 붙어 있는 것 같습니다.\p"
+	.string "자세한 것은 알 수 없지만\n"
+	.string "포켓러스라고 하는 것은\l"
+	.string "포켓몬에 붙는\l"
+	.string "작은 생명체라고 합니다.\p"
+	.string "이것이 붙어 있는 동안\n"
+	.string "포켓몬이 잘 큰다고 합니다.$"
 
 	.include "data/text/surf.inc"
 
@@ -1613,12 +1617,12 @@ gText_ThankYouForAccessingMysteryGift::
 	.string "MYSTERY GIFT System.$"
 
 gText_PlayerFoundOneTMHM::
-	.string "{PLAYER} found one {STR_VAR_1}\n"
-	.string "{STR_VAR_2}!$"
+	.string "{PLAYER}{K_EUNNEUN} {STR_VAR_1}\n"
+	.string "{STR_VAR_2}{K_EULREUL} 발견했다!$"
 
 gText_PlayerFoundTMHMs::
-	.string "{PLAYER} found {STR_VAR_3} {STR_VAR_1}\n"
-	.string "{STR_VAR_2}!$"
+	.string "{PLAYER}{K_EUNNEUN} {STR_VAR_1} {STR_VAR_3}개\n"
+	.string "{STR_VAR_2}{K_EULREUL} 발견했다!$"
 
 gText_Sudowoodo_Attacked::
 	.string "The weird tree doesn't like the\n"
@@ -1626,7 +1630,8 @@ gText_Sudowoodo_Attacked::
 	.string "The weird tree attacked!$"
 
 gText_LegendaryFlewAway::
-	.string "The {STR_VAR_1} flew away!$"
+	.string "{STR_VAR_1}{K_EUNNEUN}\n"
+	.string "어딘가로 날아가 버렸다!$"
 
 gText_WantWhichFloor::
 	.string "Which floor do you want?$"

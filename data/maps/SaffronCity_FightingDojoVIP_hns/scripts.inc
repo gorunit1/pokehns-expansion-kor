@@ -23,7 +23,7 @@ SaffronCity_FightingDojoVIP_Text_Nurse1:
 	.string "포켓몬을 회복시켜 드리겠습니다!$"
 
 SaffronCity_FightingDojoVIP_Text_Nurse2:
-	.string "그럼 다음에 또 이용해 주세요\n"
+	.string "그럼 다음에 또 이용해 주세요.\n"
 	.string "기다리고 있겠습니다!$"
 
 

@@ -392,101 +392,88 @@ BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful:
 	.string "Time is so cruel…$"
 
 BattleFrontier_Lounge7_Text_SoftboiledDesc::
-	.string "Recovers up to\n"
-	.string "half the user's\n"
-	.string "maximum HP.$"
+	.string "자신의 최대 HP의\n"
+	.string "1/2만큼 회복한다.$"
 
 BattleFrontier_Lounge7_Text_SeismicTossDesc::
-	.string "Inflicts damage\n"
-	.string "identical to the\n"
-	.string "user's level.$"
+	.string "자신의 레벨만큼\n"
+	.string "상대에게 데미지를 준다.$"
 
 BattleFrontier_Lounge7_Text_DreamEaterDesc::
-	.string "Recovers half the\n"
-	.string "damage inflicted\n"
-	.string "on a sleeping foe.$"
+	.string "잠든 상대의 꿈을\n"
+	.string "먹는다. 준 데미지의\n"
+	.string "절반만큼 회복한다.$"
 
 BattleFrontier_Lounge7_Text_MegaPunchDesc::
-	.string "A strong punch\n"
-	.string "thrown with\n"
-	.string "incredible power.$"
+	.string "힘을 담은 펀치로\n"
+	.string "상대를 공격한다.$"
 
 BattleFrontier_Lounge7_Text_MegaKickDesc::
-	.string "An extremely\n"
-	.string "powerful kick with\n"
-	.string "intense force.$"
+	.string "굉장한 힘을 담은\n"
+	.string "킥으로 상대를\n"
+	.string "걷어차서 공격한다.$"
 
 BattleFrontier_Lounge7_Text_BodySlamDesc::
-	.string "A full-body slam\n"
-	.string "that may cause\n"
-	.string "paralysis.$"
+	.string "30% 확률로\n"
+	.string "마비시킨다. 작아지기에\n"
+	.string "필중·위력 2배.$"
 
 BattleFrontier_Lounge7_Text_RockSlideDesc::
-	.string "Large boulders\n"
-	.string "are hurled. May\n"
-	.string "cause flinching.$"
+	.string "30% 확률로 상대를\n"
+	.string "풀죽게 한다.$"
 
 BattleFrontier_Lounge7_Text_CounterDesc::
-	.string "Retaliates any\n"
-	.string "physical hit with\n"
-	.string "double the power.$"
+	.string "사용한 턴에 상대의 물리\n"
+	.string "기술로 입은 데미지를\n"
+	.string "2배로 돌려준다.$"
 
 BattleFrontier_Lounge7_Text_ThunderWaveDesc::
-	.string "A weak jolt of\n"
-	.string "electricity that\n"
-	.string "paralyzes the foe.$"
+	.string "상대를 마비시킨다.\n"
+	.string "땅타입 포켓몬에게는\n"
+	.string "효과가 없다.$"
 
 BattleFrontier_Lounge7_Text_SwordsDanceDesc::
-	.string "A fighting dance\n"
-	.string "that sharply\n"
-	.string "raises ATTACK.$"
+	.string "자신의 공격을\n"
+	.string "2단계 올린다.$"
 
 BattleFrontier_Lounge7_Text_DefenseCurlDesc::
-	.string "Curls up to con-\n"
-	.string "ceal weak spots\n"
-	.string "and raise DEFENSE.$"
+	.string "몸을 둥글게 웅크려서\n"
+	.string "자신의 방어를 올린다.$"
 
 BattleFrontier_Lounge7_Text_SnoreDesc::
-	.string "A loud attack\n"
-	.string "that can be used\n"
-	.string "only while asleep.$"
+	.string "잠들었을 때만 쓸 수 있다.\n"
+	.string "30% 확률로 풀죽게 한다.$"
 
 BattleFrontier_Lounge7_Text_MudSlapDesc::
-	.string "Hurls mud in the\n"
-	.string "foe's face to re-\n"
-	.string "duce its accuracy.$"
+	.string "상대의 명중률을\n"
+	.string "1단계 떨어뜨린다.$"
 
 BattleFrontier_Lounge7_Text_SwiftDesc::
-	.string "Sprays star-\n"
-	.string "shaped rays\n"
-	.string "that never miss.$"
+	.string "별 모양의 빛으로\n"
+	.string "공격한다. 상대에게\n"
+	.string "반드시 명중한다.$"
 
 BattleFrontier_Lounge7_Text_IcyWindDesc::
-	.string "A chilling attack\n"
-	.string "that lowers the\n"
-	.string "foe's SPEED.$"
+	.string "상대의 스피드를\n"
+	.string "1단계 떨어뜨린다.$"
 
 BattleFrontier_Lounge7_Text_EndureDesc::
-	.string "Endures any at-\n"
-	.string "tack for 1 turn,\n"
-	.string "leaving 1HP.$"
+	.string "한 턴 동안 HP를 1\n"
+	.string "남겨 버틴다. 연속\n"
+	.string "사용하면 실패하기 쉽다.$"
 
 BattleFrontier_Lounge7_Text_PsychUpDesc::
-	.string "Copies the foe's\n"
-	.string "effect(s) and\n"
-	.string "gives to the user.$"
+	.string "상대의 능력 변화를\n"
+	.string "자신도 똑같이 만든다.$"
 
 BattleFrontier_Lounge7_Text_IcePunchDesc::
-	.string "An icy punch\n"
-	.string "that may\n"
-	.string "freeze the foe.$"
+	.string "10% 확률로 상대를\n"
+	.string "얼음 상태로 만든다.$"
 
 BattleFrontier_Lounge7_Text_ThunderPunchDesc::
-	.string "An electrified\n"
-	.string "punch that may\n"
-	.string "paralyze the foe.$"
+	.string "10% 확률로 상대를\n"
+	.string "마비 상태로 만든다.$"
 
 BattleFrontier_Lounge7_Text_FirePunchDesc::
-	.string "A fiery punch\n"
-	.string "that may burn\n"
-	.string "the foe.$"
+	.string "10% 확률로 상대를\n"
+	.string "화상 상태로 만든다.$"

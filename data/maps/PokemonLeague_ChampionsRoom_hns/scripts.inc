@@ -415,7 +415,7 @@ PokemonLeague_ChampionsRoom_Text_RematchOakCongratulations:
 	.string "하지만 잊지 말거라.\n"
 	.string "트레이너의 여행은\l"
 	.string "결코 끝나는 법이 없단다.\p"
-	.string "승리를 축하한다\n"
+	.string "승리를 축하한다.\n"
 	.string "{PLAYER}!$"
 
 PokemonLeague_ChampionsRoom_Text_MaryInterview:

@@ -162,7 +162,7 @@ SageJeffreySeenText:
 	.string "여름부터 가을 그리고 겨울\l"
 	.string "그러고 나면 다시 봄이 오고...\p"
 	.string "그렇게 우리는 계속\n"
-	.string "포켓몬과 지내왔어요$"
+	.string "포켓몬과 지내왔어요.$"
 
 SageJeffreyBeatenText:
 	.string "승리도 패배도\n"

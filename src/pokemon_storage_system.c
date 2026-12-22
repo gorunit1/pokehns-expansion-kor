@@ -872,11 +872,11 @@ struct {
     const u8 *desc;
 } static const sMainMenuTexts[OPTIONS_COUNT] =
 {
-    [OPTION_WITHDRAW]   = {COMPOUND_STRING("포켓몬을 데리고 간다"), COMPOUND_STRING("박스에 맡긴 포켓몬을\n지닐 수 있습니다")},
-    [OPTION_DEPOSIT]    = {COMPOUND_STRING("포켓몬을 맡긴다"),  COMPOUND_STRING("지닌 포켓몬을\n박스에 맡길 수 있습니다")},
-    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("박스를 정리한다"),     COMPOUND_STRING("박스에 맡긴 포켓몬이나\n지닌 포켓몬을 정리할 수 있습니다")},
-    [OPTION_MOVE_ITEMS] = {COMPOUND_STRING("지닌물건을 정리한다"),       COMPOUND_STRING("포켓몬이 지니고 있는 도구를\n정리할 수 있습니다")},
-    [OPTION_EXIT]       = {COMPOUND_STRING("종료"),          COMPOUND_STRING("한 단계 전의 메뉴로 돌아갑니다")}
+    [OPTION_WITHDRAW]   = {COMPOUND_STRING("포켓몬을 데리고 간다"), COMPOUND_STRING("박스에 맡긴 포켓몬을\n지닐 수 있습니다.")},
+    [OPTION_DEPOSIT]    = {COMPOUND_STRING("포켓몬을 맡긴다"),  COMPOUND_STRING("지닌 포켓몬을\n박스에 맡길 수 있습니다.")},
+    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("박스를 정리한다"),     COMPOUND_STRING("박스에 맡긴 포켓몬이나\n지닌 포켓몬을 정리할 수 있습니다.")},
+    [OPTION_MOVE_ITEMS] = {COMPOUND_STRING("지닌물건을 정리한다"),       COMPOUND_STRING("포켓몬이 지니고 있는 도구를\n정리할 수 있습니다.")},
+    [OPTION_EXIT]       = {COMPOUND_STRING("종료"),          COMPOUND_STRING("한 단계 전의 메뉴로 돌아갑니다.")}
 };
 
 static const struct WindowTemplate sWindowTemplate_MainMenu =

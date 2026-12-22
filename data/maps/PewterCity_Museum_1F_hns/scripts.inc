@@ -39,7 +39,7 @@ PewterCity_Museum_1F_EventScript_Bones::
 	end
 
 PewterCity_Museum_1F_Text_Recptionist:
-	.string "어서 오세요\p"
+	.string "어서 오세요.\p"
 	.string "현재 큰 표본은\n"
 	.string "다른 박물관에\l"
 	.string "대여 중입니다.\p"

@@ -67,7 +67,7 @@ Route3_Text_YoungsterJimmy_AfterBattle:
 	.string "이게 나의 신조야!$"
 
 Route3_Text_FirebreatherBurt_Seen:
-	.string "들러보세요\n"
+	.string "들러보세요.\n"
 	.string "보러오세요!$"
 
 Route3_Text_FirebreatherBurt_Beaten:

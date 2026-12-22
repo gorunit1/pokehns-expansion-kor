@@ -15,7 +15,7 @@ OlivineCity_Cafe_EventScript_Jasmine::
 	end
 
 OlivineCity_Cafe_Text_Jasmine:
-	.string "규리: 아... 안녕하세요\n"
+	.string "규리: 아... 안녕하세요.\n"
 	.string "{PLAYER}님.\p"
 	.string "아 아니 이 접시는\n"
 	.string "내가 전부\l"

@@ -8,7 +8,7 @@ gText_AlreadySavedFile::
 	.string "덮어써도 괜찮습니까?$"
 
 gText_SavingDontTurnOff::
-	.string "리포트를 작성하고 있습니다\n"
+	.string "리포트를 작성하고 있습니다.\n"
 	.string "전원을 끄지 않도록 해주십시오...$"
 
 gText_PlayerSavedGame::
@@ -28,10 +28,10 @@ gText_DifferentSaveFile::
 
 gText_SaveError::
 	.string "리포트를\n"
-	.string "기록하지 못했습니다\p"
+	.string "기록하지 못했습니다.\p"
 	.string "백업 메모리를\n"
 	.string "교환해 주십시오!$"
 
 gText_SavingDontTurnOffPower::
-	.string "리포트를 작성하고 있습니다\n"
+	.string "리포트를 작성하고 있습니다.\n"
 	.string "전원을 끄지 않도록 해주십시오...$"

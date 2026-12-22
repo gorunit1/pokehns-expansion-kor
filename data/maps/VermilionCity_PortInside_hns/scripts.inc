@@ -199,7 +199,7 @@ VermilionPort_Text_AskTicket:
     .string "May I see your S.S.TICKET?$"
 
 VermilionPort_Text_ComeAgain:
-	.string "그럼 다음에 또 이용해 주세요\n"
+	.string "그럼 다음에 또 이용해 주세요.\n"
 	.string "기다리고 있겠습니다!$"
 
 VermilionPort_Text_FlashTicket:

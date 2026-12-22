@@ -1014,14 +1014,14 @@ EcruteakCity_Theater_Text_ZukiNo:
 EcruteakCity_Theater_Text_NaokoSeen:
 	.string "꽤 강하네요.\p"
 	.string "당신한테는\n"
-	.string "너도밤나무숲에서 도움을 받았어요\p"
+	.string "너도밤나무숲에서 도움을 받았어요.\p"
 	.string "제가 방향치\n"
 	.string "전통무용수 수정이랍니다.\p"
 	.string "당신이 야돈우물에서\n"
 	.string "로켓단을 물리쳐서\p"
 	.string "곤란에 빠졌던 강집 할아버지를\n"
 	.string "도와줬던 것을\l"
-	.string "제가 이 눈으로 똑똑히 보았어요\p"
+	.string "제가 이 눈으로 똑똑히 보았어요.\p"
 	.string "다음은 포켓몬으로\n"
 	.string "승부해 주세요!$"
 
@@ -1029,7 +1029,7 @@ EcruteakCity_Theater_Text_MikiSeen:
 	.string "대단하네요\p"
 	.string "당신이 이 장소에서\n"
 	.string "로켓단을 쫓아내\l"
-	.string "주셨어요\l"
+	.string "주셨어요.\l"
 	.string "그때는 감사했습니다.\p"
 	.string "하지만 사실 전 강하답니다!\n"
 	.string "능력있는 여자는 손톱을 감추는 법이죠\l"
@@ -1038,7 +1038,7 @@ EcruteakCity_Theater_Text_MikiSeen:
 	.string "승부해 주세요!$"
 
 EcruteakCity_Theater_Text_SayoSeen:
-	.string "훌륭한 포켓몬 승부였어요\p"
+	.string "훌륭한 포켓몬 승부였어요.\p"
 	.string "당신이 얼음 위에서\n"
 	.string "등을 밀어주셨지요\p"
 	.string "제가 가락신으로 스케이트 타는\n"
@@ -1047,14 +1047,14 @@ EcruteakCity_Theater_Text_SayoSeen:
 	.string "장로의 시험에\l"
 	.string "멋지게 합격한 것도\l"
 	.string "사당 밖에서\l"
-	.string "확실히 들었어요\p"
+	.string "확실히 들었어요.\p"
 	.string "그럼 포켓몬으로\n"
 	.string "승부해 주세요!$"
 
 EcruteakCity_Theater_Text_KuniSeen:
 	.string "자 제가 마지막이에요\p"
 	.string "금빛시티 지하에서 봤던 당신\n"
-	.string "굉장히 믿음직했어요\p"
+	.string "굉장히 믿음직했어요.\p"
 	.string "지하에서도 빙글빙글 춤을 추는\n"
 	.string "제가 전통무용수 태희랍니다.\p"
 	.string "라디오타워를 빼앗으려 했던\n"
@@ -1062,7 +1062,7 @@ EcruteakCity_Theater_Text_KuniSeen:
 	.string "당신의 대활약은\l"
 	.string "정말 완전히 반할 정도였지요\p"
 	.string "그 강함 이번에는\n"
-	.string "저에게 보여주세요\p"
+	.string "저에게 보여주세요.\p"
 	.string "자 포켓몬으로\n"
 	.string "승부해 주세요!$"
 

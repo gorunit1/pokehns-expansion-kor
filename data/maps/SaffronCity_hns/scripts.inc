@@ -141,7 +141,7 @@ SaffronCity_Text_Fisher:
 
 SaffronCity_Text_Fisher_ReturnedPart:
 	.string "쩝 쩝...\p"
-	.string "발전소에 큰일이 났었다\n"
+	.string "발전소에 큰일이 났었다.\n"
 	.string "는 것 같아 우걱우걱...\l"
 	.string "배가 빵빵해졌다...!$"
 

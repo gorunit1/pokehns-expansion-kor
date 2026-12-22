@@ -174,15 +174,15 @@ static const u8 sText_TossItem[] = _("도구를 버린다");
 static const u8 sText_Mailbox[] = _("메일박스");
 
 static const u8 sText_WithdrawHowManyItems[] = _("{STR_VAR_1}{K_EULREUL}\n몇 개 꺼내겠습니까?");
-static const u8 sText_WithdrawXItems[] = _("{STR_VAR_1}{K_EULREUL}\n{STR_VAR_2}개 꺼냈습니다");
+static const u8 sText_WithdrawXItems[] = _("{STR_VAR_1}{K_EULREUL}\n{STR_VAR_2}개 꺼냈습니다.");
 static const u8 sText_NoRoomInBag[] = _("가방이 가득 차서\n도구를 받을 수 없습니다!");
 static const u8 sText_TooImportantToToss[] = _("이것은 중요한 물건이므로\n버릴 수 없습니다!");
 
 static const u8 *const sItemStorage_OptionDescriptions[] =
 {
-    [MENU_WITHDRAW] = COMPOUND_STRING("PC에 맡긴 도구를\n꺼낼 수 있습니다"),
-    [MENU_DEPOSIT]  = COMPOUND_STRING("PC에 도구를\n맡길 수 있습니다"),
-    [MENU_TOSS]     = COMPOUND_STRING("PC에 있는 도구를\n버릴 수 있습니다"),
+    [MENU_WITHDRAW] = COMPOUND_STRING("PC에 맡긴 도구를\n꺼낼 수 있습니다."),
+    [MENU_DEPOSIT]  = COMPOUND_STRING("PC에 도구를\n맡길 수 있습니다."),
+    [MENU_TOSS]     = COMPOUND_STRING("PC에 있는 도구를\n버릴 수 있습니다."),
     [MENU_EXIT]     = gText_GoBackPrevMenu,
 };
 

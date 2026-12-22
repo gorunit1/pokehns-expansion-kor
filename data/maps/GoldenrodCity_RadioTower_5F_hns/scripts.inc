@@ -369,9 +369,9 @@ GoldenrodCity_RadioTower_5F_Text_RocketBossBeaten:
 GoldenrodCity_RadioTower_5F_Text_RocketBossAfter:
 	.string "아폴로: ...이럴수가\p"
 	.string "모든 꿈이\n"
-	.string "지금 끝나버렸어요\l"
+	.string "지금 끝나버렸어요.\l"
 	.string "역시 나로서는 무리였나요\p"
-	.string "알았습니다\n"
+	.string "알았습니다.\n"
 	.string "비주기님이 그러셨듯이\l"
 	.string "우리 로켓단은\l"
 	.string "여기서 해산하지요.\p"

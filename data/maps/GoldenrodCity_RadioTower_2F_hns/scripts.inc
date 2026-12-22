@@ -213,7 +213,7 @@ GoldenrodCity_RadioTower_2F_Text_GruntM6Beaten:
 
 GoldenrodCity_RadioTower_2F_Text_GruntM6After:
 	.string "간부들은 이곳을 점령해서\n"
-	.string "큰일을 할 거라 한다\l"
+	.string "큰일을 할 거라 한다.\l"
 	.string "과-연 무엇을 할까?$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntF2Seen:

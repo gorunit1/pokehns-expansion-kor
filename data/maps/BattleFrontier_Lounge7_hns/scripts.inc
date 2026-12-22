@@ -593,7 +593,6 @@ BattleFrontier_Lounge7_Text_TeachWhichMoveElemental::
 	.string "어떤 기술이 어울릴 것 같으냐?$"
 
 BattleFrontier_Lounge7_Text_StrongElementalMoveDesc::
-	.string "Powerful, but\n"
-	.string "leaves the user\n"
-	.string "immobile one turn.$"
+	.string "강력한 공격이지만\n"
+	.string "다음 턴은 움직일 수 없다.$"
 

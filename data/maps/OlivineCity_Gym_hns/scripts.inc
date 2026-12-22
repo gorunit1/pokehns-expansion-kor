@@ -315,7 +315,7 @@ OlivineCity_Gym_Text_JasmineIronTailSpeech:
 OlivineCity_Gym_Text_JasmineGoodLuck:
 	.string "규리: 저 저기...\n"
 	.string "딱히 말론 잘 못하겠지만\p"
-	.string "...힘내세요$"
+	.string "...힘내세요.$"
 
 OlivineCity_Gym_Text_JasmineRematchText:
 	.string "…Congratulations, JOHTO CHAMPION.\p"
