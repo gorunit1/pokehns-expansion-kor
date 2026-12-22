@@ -1,0 +1,3 @@
+src/battle_interface.c	562	B_SIDE_OPPONENT	callback	sEmptyWhiteText_GrayHighlight	'{COLOR WHITE}{BACKGROUND DARK_GRAY}{ACCENT DARK_GRAY}              '
+src/battle_interface.c	563	B_SIDE_OPPONENT	callback	sEmptyWhiteText_TransparentHighlight	'{COLOR WHITE}{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}              '
+src/battle_interface.c	2817	i		data	'의'

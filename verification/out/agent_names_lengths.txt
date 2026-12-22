@@ -1,0 +1,66 @@
+## species names (speciesName[POKEMON_NAME_LENGTH+1])
+- checked: 1405, max bytes: 12 (일레도리자드), limit: 13, over: 0, encode errors: 0 
+## species names vs nickname storage (BoxPokemon 10+2 bytes)
+- checked: 1405, max bytes: 12 (일레도리자드), limit: 12, over: 0, encode errors: 0 — names >12 bytes are truncated when stored as nickname
+## species names vs VANILLA_POKEMON_NAME_LENGTH (10) fields
+- checked: 1405, max bytes: 12 (일레도리자드), limit: 10, over: 6, encode errors: 0 — informational: contest/TV/daycare-mail/frontier fields
+  - OVER src/data/pokemon/species_info/gen_6_families.h:4512 "일레도리자드" = 12 bytes
+  - OVER src/data/pokemon/species_info/gen_9_families.h:2372 "파라블레이즈" = 12 bytes
+  - OVER src/data/pokemon/species_info/gen_9_families.h:3684 "클레스퍼트라" = 12 bytes
+  - OVER src/data/pokemon/species_info/gen_9_families.h:5832 "날개치는머리" = 12 bytes
+  - OVER src/data/pokemon/species_info/gen_9_families.h:5900 "땅을기는날개" = 12 bytes
+  - OVER src/data/pokemon/species_info/gen_9_families.h:7421 "굽이치는물결" = 12 bytes
+## category names (categoryName[13])
+- checked: 1345, max bytes: 12 (고양이족제비), limit: 12, over: 0, encode errors: 0 
+## move names (MOVE_NAME_LENGTH)
+- checked: 935, max bytes: 22 (섀도애로우즈스트라이크), limit: 22, over: 0, encode errors: 0 
+## move names vs old English limit 16
+- checked: 935, max bytes: 22 (섀도애로우즈스트라이크), limit: 16, over: 9, encode errors: 0 — informational
+  - OVER src/data/moves_info.h:22161 "파이널다이브클래시" = 18 bytes
+  - OVER src/data/moves_info.h:22177 "애시드포이즌딜리트" = 18 bytes
+  - OVER src/data/moves_info.h:22290 "슈퍼아쿠아토네이도" = 18 bytes
+  - OVER src/data/moves_info.h:22338 "맥시멈사이브레이커" = 18 bytes
+  - OVER src/data/moves_info.h:22370 "얼티메이트드래곤번" = 18 bytes
+  - OVER src/data/moves_info.h:22451 "라이트닝서프라이드" = 18 bytes
+  - OVER src/data/moves_info.h:22534 "섀도애로우즈스트라이크" = 22 bytes
+  - OVER src/data/moves_info.h:22599 "투닥투닥프렌드타임" = 18 bytes
+  - OVER src/data/moves_info.h:22694 "하늘을태우는멸망의빛" = 20 bytes
+## ability names (name[ABILITY_NAME_LENGTH+1])
+- checked: 320, max bytes: 16 (그대로꿀꺽미사일), limit: 16, over: 0, encode errors: 0 
+## item names (ITEM_NAME: sizeof<=ITEM_NAME_LENGTH)
+- checked: 902, max bytes: 17 (한카리아스나이트Z), limit: 19, over: 0, encode errors: 0 
+## item plural names
+- checked: 183, max bytes: 14 (일렉트릭메모리), limit: 21, over: 0, encode errors: 0 
+## trainer class names
+- checked: 179, max bytes: 17 (불난집 전문털이범), limit: 18, over: 0, encode errors: 0 
+## trainer names generated trainers.h
+- checked: 854, max bytes: 10 (GABBY & TY), limit: 10, over: 0, encode errors: 0 
+## trainer names generated trainers_hns.h
+- checked: 651, max bytes: 10 (마나와카나), limit: 10, over: 0, encode errors: 0 
+## trainer names generated trainers_frlg.h
+- checked: 624, max bytes: 10 (ELI & ANNE), limit: 10, over: 0, encode errors: 0 
+## trainer names generated battle_partners.h
+- checked: 5, max bytes: 6 (STEVEN), limit: 10, over: 0, encode errors: 0 
+## trainer names .party trainers.party
+- checked: 855, max bytes: 10 (GABBY & TY), limit: 10, over: 0, encode errors: 0 
+## trainer names .party trainers_hns.party
+- checked: 651, max bytes: 10 (마나와카나), limit: 10, over: 0, encode errors: 0 
+## trainer names .party trainers_frlg.party
+- checked: 624, max bytes: 10 (ELI & ANNE), limit: 10, over: 0, encode errors: 0 
+## trainer names .party battle_partners.party
+- checked: 6, max bytes: 6 (STEVEN), limit: 10, over: 0, encode errors: 0 
+## trainer names .party debug_trainers.party
+- checked: 2, max bytes: 8 (Debugger), limit: 10, over: 0, encode errors: 0 
+## type names
+- checked: 21, max bytes: 6 (고스트), limit: 8, over: 0, encode errors: 0 
+## frontier trainer names (trainerName[PLAYER_NAME_LENGTH+1])
+- checked: 320, max bytes: 7 (LTSURGE), limit: 7, over: 0, encode errors: 0 
+## battle tent trainer names
+- checked: 90, max bytes: 6 (말라키), limit: 7, over: 0, encode errors: 0 
+## apprentice names
+- checked: 16, max bytes: 5 (ローウェン), limit: 7, over: 0, encode errors: 0 
+## region map section names vs MAP_NAME_LENGTH (GetMapName padding/buffers)
+- checked: 218, max bytes: 17 (돌아올 수 없는 굴), limit: 16, over: 1, encode errors: 0 
+  - OVER MAPSEC_LOST_CAVE "돌아올 수 없는 굴" = 17 bytes
+## region map section names vs mapSecName[20]
+- checked: 218, max bytes: 17 (돌아올 수 없는 굴), limit: 19, over: 0, encode errors: 0 

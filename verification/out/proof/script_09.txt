@@ -1,0 +1,2146 @@
+## VermilionPort_Text_AskBoard | data/maps/VermilionCity_PortInside_hns/scripts.inc:193 | px=71
+KO: 어서 오세요!\n쾌속선 아쿠아호에!\l승선하겠습니까?$
+EN: Welcome to FAST SHIP S.S.AQUA.\pWill you be boarding today?$
+
+## VermilionPort_Text_ComeAgain | data/maps/VermilionCity_PortInside_hns/scripts.inc:201 | px=111
+KO: 그럼 다음에 또 이용해 주세요.\n기다리고 있겠습니다!$
+EN: We hope to see you again!$
+
+## VermilionPort_Text_FlashTicket | data/maps/VermilionCity_PortInside_hns/scripts.inc:205 | px=98
+KO: {PLAYER}{K_EUNNEUN} 관계자에게\n승선티켓을 보여줬다!\p확인됐습니다. 감사합니다!$
+EN: {PLAYER} flashed the S.S.TICKET.\pThat's it. Thank you!$
+
+## VermilionPort_Text_NoTicket | data/maps/VermilionCity_PortInside_hns/scripts.inc:210 | px=124
+KO: {PLAYER}{K_EUNNEUN} 선원에게\n승선티켓을 보여주려고 했다...\l티켓이... 없어...!\p...대단히 죄송합니다!\p들어가는 것은\n승선티켓이 있는 분만 가능합니다.$
+EN: {PLAYER} tried to show the\nS.S.TICKET…\p…But no TICKET!\pSorry!\nYou may board only\lif you have an S.S.TICKET.$
+
+## VermilionCity_PortOutside_Text_Fisher | data/maps/VermilionCity_PortOutside_hns/scripts.inc:8 | px=123
+KO: 방금 성도에서 왔니?\n그쪽은 낚시가 좀 잘돼…\p성도에 빨간 갸라도스가 있다고?!$
+EN: You just came from JOHTO?\nHow's the fishin' over there\l...\pJOHTO has RED GYARADOS?!$
+
+## VermilionCity_Text_Eusine | data/maps/VermilionCity_hns/scripts.inc:311 | px=105
+KO: 수호: 아쉽구나!\n여기 숨어서 기다리고 있으면\l스이쿤을 협공할 수\l있을 거라 생각했는데...\p물 위로 달려가 버리면\n어떻게 할 수가 없잖아...\p하지만 이렇게 스이쿤을\n계속 쫓아다닌 덕분에\l꽤 스이쿤의 행동을\l읽을 수 있게 되었어!\p스이쿤은\n물이 있는 곳에 나타난다!\l그렇다면 아마...$
+EN: EUSINE: That was so close!\nI though I could corner it by\lambushing it here.\pBut running on the water is beyond\nme.\pStill, I am starting to see\na pattern.\pSUICUNE prefers water!\pThat means...$
+
+## VermilionCity_Text_Eusine2 | data/maps/VermilionCity_hns/scripts.inc:326 | px=65
+KO: 미안 {PLAYER}!\n먼저 간다!$
+EN: Sorry {PLAYER}, I've got to go!$
+
+## VermilionCity_Text_Teacher | data/maps/VermilionCity_hns/scripts.inc:330 | px=78
+KO: 이 갈색시티의 항구는\n관동 바다의 입구야\p외국에서\n호화여객선도 왔었지.$
+EN: VERMILION PORT is KANTO's seaside\ngateway.\pLuxury liners from around the\nworld dock here.$
+
+## VermilionCity_Text_MachopOwner | data/maps/VermilionCity_hns/scripts.inc:336 | px=132
+KO: 포켓몬에게 땅을 다지게 하고 있지만\n빌딩을 세울 돈이 없다네.$
+EN: My POKéMON is preparing the land\nfor construction.\pBut I have no money to start the\nproject…$
+
+## VermilionCity_Text_Machop1 | data/maps/VermilionCity_hns/scripts.inc:340 | px=71
+KO: 알통몬: 알통 알통-$
+EN: MACHOP: Guooh gogogoh!$
+
+## VermilionCity_Text_Machop2 | data/maps/VermilionCity_hns/scripts.inc:343 | px=75
+KO: 알통몬은 끙끙거리며\n지면을 다지고 있다!$
+EN: A MACHOP is growling while\nstomping the ground flat.$
+
+## VermilionCity_Text_SuperNerd | data/maps/VermilionCity_hns/scripts.inc:347 | px=111
+KO: 관동에도\n8개의 체육관이 있단다.\p자 저기 커다란 건물이\n갈색시티의 마티스체육관이야!$
+EN: There are eight GYMS in KANTO.\pThat big building is VERMILION's\nPOKéMON GYM.$
+
+## VermilionCity_Text_SnorlaxSleeping | data/maps/VermilionCity_hns/scripts.inc:353 | px=70
+KO: 잠만보는 기분 좋게\n코를 골고 있다...$
+EN: SNORLAX is snoring peacefully…$
+
+## VermilionCity_Text_RadioNearSnorlax | data/maps/VermilionCity_hns/scripts.inc:357 | px=92
+KO: 잠만보에게\n포켓기어를 들려주었다...\p...... ...... ......\n...... ...... ......\p잠만보가 눈을 떴다!$
+EN: The POKéGEAR was placed near \nthe sleeping SNORLAX…\p…\pSNORLAX woke up!$
+
+## VermilionCity_Text_BadgeGuy_Trainer | data/maps/VermilionCity_hns/scripts.inc:364 | px=108
+KO: 관동의 체육관에는\n강한 트레이너들이 모여 있어\p특히 체육관 관장은 강적이지.\n간단하게는 이길 수 없을 거야$
+EN: Skilled trainers gather in KANTO.\pGYM LEADERS are especially strong.\pThey won't be easy to defeat.$
+
+## VermilionCity_Text_BadgeGuy_SomeBadges | data/maps/VermilionCity_hns/scripts.inc:370 | px=78
+KO: 관동의 체육관 배지를\n모으기 시작했구나!\p버거운 트레이너가\n많이 있을 거야!$
+EN: You've started to collect KANTO\nGYM BADGES?\pDon't you agree that the trainers\nhere are tough?$
+
+## VermilionCity_Text_BadgeGuy_MostBadges | data/maps/VermilionCity_hns/scripts.inc:376 | px=98
+KO: 조금만 더 노력하면\n관동의 체육관 제패로구나!\p8개 전부 모으면\n나에게 가르쳐 줘!$
+EN: I guess you'll be finished with\nyour conquest of KANTO GYMS soon.\pLet me know if you get all eight\nBADGES.$
+
+## VermilionCity_Text_BadgeGuy_AllBadges | data/maps/VermilionCity_hns/scripts.inc:382 | px=82
+KO: 축하해! 관동의 배지를\n전부 모았구나!\p열심히 한 너에게\n이것을 줄게!$
+EN: Congratulations!\pYou got all the KANTO GYM BADGES.\pI've got a reward for your efforts.$
+
+## VermilionCity_Text_BadgeGuy_BattleEdge | data/maps/VermilionCity_hns/scripts.inc:388 | px=105
+KO: 여러 타입의 포켓몬이 있으면\n배틀에서 유리하지.\p관동의 체육관 배지도\n너에게 도움이 될 거야.$
+EN: Having a variety of POKéMON types\nshould give you an edge in battle.\pI'm sure the KANTO GYM BADGES will\nhelp you.$
+
+## VermilionCity_Text_Sign | data/maps/VermilionCity_hns/scripts.inc:407 | px=83
+KO: 여기는 갈색시티\n저녁노을빛의 항구마을$
+EN: VERMILION CITY\pThe Port of Exquisite Sunsets$
+
+## VermilionCity_Text_GymSign | data/maps/VermilionCity_hns/scripts.inc:411 | px=83
+KO: 갈색시티 포켓몬체육관\n관장 마티스\l번개 아메리칸!$
+EN: VERMILION CITY POKéMON GYM\nLEADER: LT. SURGE\lThe Lightning American!$VERMILION CITY\nPOKéMON GYM\pLEADER: LT.SURGE\pThe Lightning American$
+
+## VermilionCity_Text_FanClubSign | data/maps/VermilionCity_hns/scripts.inc:416 | px=125
+KO: 여기는 포켓몬 애호가클럽\n포켓몬을 좋아하는 누구라도 환영!$
+EN: POKéMON FAN CLUB\pAll POKéMON Fans Welcome!$
+
+## VermilionCity_Text_DiglettsCaveSign | data/maps/VermilionCity_hns/scripts.inc:420 | px=81
+KO: 이 구멍은 디그다의 굴$
+EN: DIGLETT'S CAVE$
+
+## VermilionCity_Text_StevenIntro | data/maps/VermilionCity_hns/scripts.inc:510 | px=135
+KO: 여어.\n난 성호.\l호연리그의 챔피언이야.\p너와는 어디선가…?\p아니 내가 예민한 탓이겠지.\n내가 싸웠던 트레이너들은\l모두 같은 눈을 하고 있거든.\p그래 이런 나를 괴롭힌\n트레이너들은 모두… 말이야.\p나는 볼일이 있어서 관동에 왔어.\p최근 호연의 포켓몬들이\n이 지방으로 많이 건너왔거든.\p이대로라면 이곳의\n자연 생태계가 흐트러질 수 있어.\p그래서 우리 회사의 도움을 받아\n특히 많이 퍼지는 포켓몬들을 모아\l보호할 특별한 서식지를 만들고 있지.\p여행 중에 호연의 포켓몬을 보면\n주의 깊게 살피고 잡아보렴.\p제트기처럼 하늘을 나는 포켓몬을\n봤다는 트레이너도 있더군…\p무슨 색이라고 했더라?$
+EN: Hi!\nMy name is Steven.\lThe Champion from the HOENN region.\pHave we met...before?\pThat's not possible. \nAll the trainers I have battled\lseem to have the same look, anyway.\pEspecially the ones who gave me\ntough battles.\pI'm in KANTO for business.\nRecently many HOENN POKéMON have\lmigrated to this region.\lThis influx risks disrupting the\lnatural ecosystem here.\pSo with the help of my company,\nI'm creating a special habitat\lto attract and contain the most\linvasive species.\pMake sure you keep an eye out\nand catch any HOENN POKéMON you see.\pSome trainers have even reported\none that soars through the sky like\la jet... What color was it again?$
+
+## VermilionCity_Text_StevenOutro | data/maps/VermilionCity_hns/scripts.inc:534 | px=116
+KO: 성호: 자 나는 이만\n또 어디선가 만날지도 모르겠네.$
+EN: Ah, that's right.\pI must go.\nMay our journeys cross again.$
+
+## VermilionCity_Text_Samson | data/maps/VermilionCity_hns/scripts.inc:584 | px=111
+KO: 우와!\p미안하구나. 지금 바빠서!\p곧 13번도로에서 섬으로 가는\n배가 출발하거든.\l꼭 타야 해!\p헉… 헉…\p달맞이산에서 여기까지\n계속 달려왔어.\p이 작은 장식품 보이니?\p기념품가게에서\n이 이상한기념품을 샀지.\p이게 바로 섬에 들어갈 수 있는\n입장권이란다.\p그럼 또 보자!$
+
+## VictoryRoad_Text_RivalBefore | data/maps/VictoryRoadKanto_1F_hns/scripts.inc:129 | px=117
+KO: 기다려.\p...지금부터 포켓몬리그에\n도전할 건가?\p...장난치지 마.\n나보다도 약한 주제에.\p지금까지의 나라고 생각하지 마!\p이제 내게는 최고이자 최강의\n포켓몬이 있다.\p나에게는 누구도 이길 수 없어!\p{PLAYER}!\n나하고 승부를 내자!$
+EN: Hold it.\p…Are you going to take the POKéMON\nLEAGUE challenge?\p…Don't make me laugh.\pYou're so much weaker than I am.\pI'm not like I was before.\pI now have the best and strongest\nPOKéMON with me.\pI'm invincible!\p{PLAYER}!\nI challenge you!$
+
+## VictoryRoad_Text_RivalDefeat | data/maps/VictoryRoadKanto_1F_hns/scripts.inc:142 | px=108
+KO: ...이길 수 없었어\p전력을 다해 싸웠는데...\p너는 가졌지만\n나한테는 없는 것...\p그 드래곤 조련사가 말했던 것\n어렴풋이 알 것 같아...$
+EN: …I couldn't win…\pI gave it every-thing I had…\pWhat you possess, and what I lack…\pI'm beginning to understand what\nthat dragon master said to me…$
+
+## VictoryRoad_Text_RivalAfter | data/maps/VictoryRoadKanto_1F_hns/scripts.inc:150 | px=124
+KO: ...... ...... ......\p내가 최강의 트레이너를\n포기한 건 아니야\p지금의 내가 이기지 못하는 이유를\n반드시 발견해서 강해질 거야\l그리고 너와 싸우겠어.\p그때는 있는 힘을\n전부 다해서 꺾어주지.\p...흥!\n잘 해보라고$
+EN: …I haven't given up on becoming the\ngreatest trainer…\pI'm going to find out why I can't\nwin and become stronger…\pWhen I do, I will challenge you.\pAnd I'll beat you down with all my\npower.\p…Humph! You keep at it until then.$
+
+## VioletGym_Text_Falkner_Intro | data/maps/VioletCity_Gym_hns/scripts.inc:57 | px=132
+KO: 비상: 내가 도라지시티 포켓몬체육관\n관장인 비상이다!\p세상은\n비행타입의 포켓몬 따위\l전기타입의 공격에 한 방이라고...\p그렇게 바보 취급하지.\p나는 그걸 참을 수가 없어!\p파란 하늘을 화려하게 나는\n새포켓몬의 진정한 강함을\l알게 해주겠다!$
+EN: I'm FALKNER, the VIOLET POKéMON\nGYM leader!\pPeople say you can clip\nFLYING-type POKéMON's wings\pwith a jolt of electricity…\nI won't allow such insults to bird\lPOKéMON!\pI'll show you the real power\nof the magnificent bird POKéMON!$
+
+## VioletGym_Text_Falkner_WinLoss | data/maps/VioletCity_Gym_hns/scripts.inc:69 | px=99
+KO: ...제길! 아버지가 소중하게\n여기던 새포켓몬이...\p좋아. 이걸 가져가라.\p포켓몬리그 공인의\n윙배지다!$
+EN: …Darn! My dad's cherished bird\nPOKéMON…\pAll right. Take this.\pIt's the official POKéMON LEAGUE\nZEPHYRBADGE.$
+
+## VioletGym_Text_ReceivedZephyrBadge | data/maps/VioletCity_Gym_hns/scripts.inc:76 | px=85
+KO: {PLAYER}{K_EUNNEUN} 비상에게\n윙배지를 받았다!$
+EN: {PLAYER} received ZEPHYRBADGE.$
+
+## VioletGym_Text_Falkner_BadgeExplain | data/maps/VioletCity_Gym_hns/scripts.inc:80 | px=96
+KO: 윙배지가 있으면\n플래시를 배운 포켓몬으로\l어두운 곳을 밝힐 수 있어!\p자 이것도 받아!$
+EN: ZEPHYRBADGE raises the ATTACK\npower of POKéMON.\pIt also enables POKéMON to use\nFLASH, if they can learn it,\lanytime.\pHere--take this too.$
+
+## VioletGym_Text_Falkner_TMExplain | data/maps/VioletCity_Gym_hns/scripts.inc:86 | px=122
+KO: 기술머신을 사용하면 포켓몬이\n즉시 새로운 기술을 배울 수 있어.\p그 기술머신에는\n날개쉬기가 들어 있어.\p포켓몬 최대 HP의\n절반만큼 회복시켜 주지.\p다시 말해 포켓몬의\n상처를 치료하는 기술이야.$
+EN: By using a TM, a POKéMON will\ninstantly learn a new move.\pThat TM contains ROOST.\pIt restores HP up to half of your\nPOKéMON's maximum.\pIn other words, it heals your\nPOKéMON.$
+
+## VioletGym_Text_Falkner_AfterFight | data/maps/VioletCity_Gym_hns/scripts.inc:96 | px=105
+KO: 비상: 이 앞의 여러 마을에\n포켓몬체육관이 있으니\l그곳에서 실력을 시험해봐라.\p나는 최강의\n새 조련사가 되기 위해\l포켓몬과 더욱 단련하겠다!$
+EN: There are POKéMON GYMS in cities\nand towns ahead.\pYou should test your skills at\nthese GYMS.\pI'm going to train harder to\nbecome the greatest bird master!$
+
+## VioletGym_Text_BirdKeeperRod_Seen | data/maps/VioletCity_Gym_hns/scripts.inc:117 | px=117
+KO: 기합이 중요하다!\p우리는 여기에서 새포켓몬\n최강을 목표로\l아침저녁으로 특훈을 하고 있지!\p자 덤비거랏!$
+EN: The keyword is guts!\pThose here are training night and\nday to become bird POKéMON masters.\pCome on!$
+
+## VioletGym_Text_BirdKeeperRod_Beaten | data/maps/VioletCity_Gym_hns/scripts.inc:124 | px=30
+KO: 띠-잉!!$
+EN: Gaaah!$
+
+## VioletGym_Text_BirdKeeperRod_After | data/maps/VioletCity_Gym_hns/scripts.inc:127 | px=55
+KO: 비상님의\n실력은 진짜다!\p나를 이겼다고\n우쭐대지 마!$
+EN: FALKNER's skills are for real!\pDon't get cocky just because\nyou beat me!$
+
+## VioletGym_Text_BirdKeeperAbe_Seen | data/maps/VioletCity_Gym_hns/scripts.inc:133 | px=113
+KO: 비상에게 도전할 실력이 있는지\n내가 시험해 주지!$
+EN: Let me see if you are good\nenough to face FALKNER!$
+
+## VioletGym_Text_BirdKeeperAbe_Beaten | data/maps/VioletCity_Gym_hns/scripts.inc:137 | px=51
+KO: 이럴 수가-!?$
+EN: This can't be true!$
+
+## VioletGym_Text_BirdKeeperAbe_After | data/maps/VioletCity_Gym_hns/scripts.inc:140 | px=94
+KO: 초보 트레이너한테 지다니\n한심하구나...$
+EN: This is pathetic, losing to some\nrookie trainer…$
+
+## VioletGym_Text_GymGuide_Intro | data/maps/VioletCity_Gym_hns/scripts.inc:144 | px=114
+KO: 여어! 잘 지내?\n난 트레이너는 아니지만\l조언 정도는 해줄 수 있지!\p내 말을 믿어 봐!\n믿고 노력하면 챔피언의 꿈도\l이룰 수 있다고!\p믿는다면 잘 들어 봐.\p비상의 비장의 포켓몬은\n나무열매를 좋아하는\l맷집 좋은 부엉이포켓몬이야.\p공격이 아주 강하지는 않아도\n공격을 몇 번이고 버틸 수 있지.\p전기타입이나 바위타입 기술로\n약점을 찌르면 돼.\l단, 진흙뿌리기를 조심해!\p더 도움이 필요하면\n포켓몬스쿨에 가 봐.\p그곳 학생들은\n아는 게 정말 많거든!$
+EN: Hey! What's up? I'm no trainer,\nbut I can give some advice!\pBelieve me! If you believe, a\nchampionship dream can come true.\pYou believe? Then listen.\pFALKNER's ace is a bulky owl\nthat loves to eat BERRIES.\pWhile it's not the strongest,\nit can take a lot of hits.\pYou can hurt it with ELECTRIC \nand ROCK-type moves, but watch out\lfor MUD-SLAP!\pIf you want more help, go visit the\nPOKéMON ACADEMY.\pThe students there really know\ntheir stuff!$
+
+## VioletGym_Text_GymGuide_Win | data/maps/VioletCity_Gym_hns/scripts.inc:165 | px=86
+KO: 나이스 파이트!\n지금처럼만 하면 단숨에\l포켓몬 챔피언이야!$
+EN: Nice battle! Keep it up,\nand you'll be the CHAMP in no\ltime at all!$
+
+## VioletCity_Gym_Text_GymStatue | data/maps/VioletCity_Gym_hns/scripts.inc:184 | px=91
+KO: 도라지시티 포켓몬체육관$
+EN: VIOLET CITY POKéMON GYM$
+
+## VioletCity_Gym_Text_GymStatueCertified | data/maps/VioletCity_Gym_hns/scripts.inc:187 | px=91
+KO: 도라지시티 포켓몬체육관\p체육관 관장 비상\n인정 트레이너!\l{PLAYER}$
+EN: VIOLET CITY POKéMON GYM\pFALKNER'S CERTIFIED TRAINERS:\n{PLAYER}$
+
+## VioletCity_House1_Text_YouWillTradeWontYou | data/maps/VioletCity_House1_hns/scripts.inc:37 | px=84
+KO: 나 포켓몬 모으고 있어.\n너 {STR_VAR_1} 가지고 있어?\p내 {STR_VAR_2}{K_WAGWA}\n교환할래?$
+EN: I collect POKéMON!\nDo you have a {STR_VAR_1}?\pWant to trade it for my\n{STR_VAR_2}?$
+
+## VioletCity_House1_Text_MonYouTakeCare | data/maps/VioletCity_House1_hns/scripts.inc:43 | px=62
+KO: 야호! {STR_VAR_1}{K_EULREUL} 받았다!\p롱스톤 잘 가!$
+EN: Yay! I got myself {STR_VAR_1}!\p{STR_VAR_2}, you take care!$
+
+## VioletCity_House1_Text_ThisIsntAMon | data/maps/VioletCity_House1_hns/scripts.inc:47 | px=46
+KO: 아니 그거\n{STR_VAR_1}{K_IGA} 아니잖아.$
+EN: Uh, no, I don't think so.\nThat isn't a {STR_VAR_1}.$
+
+## VioletCity_House1_Text_YouWontTradeMe | data/maps/VioletCity_House1_hns/scripts.inc:51 | px=76
+KO: 바꿔주지 않을 거니?\n쳇 실망이다...$
+EN: You don't want to trade? Aww...$
+
+## VioletCity_House1_Text_After | data/maps/VioletCity_House1_hns/scripts.inc:55 | px=62
+KO: 야아!\n나랑 바꾼 롱스톤\l잘 지내?$
+EN: Hi, how's my old ONIX doing?$
+
+## VioletCity_House1_Text_PokefanM | data/maps/VioletCity_House1_hns/scripts.inc:60 | px=114
+KO: 다른 사람과 교환한 포켓몬은\n성장 속도가 빠르다!\p...하지만 체육관 배지가 없으면\n말을 듣지 않게 된단다.$
+EN: A POKéMON you get in a trade\ngrows quickly.\pBut if you don't have the right\nGYM BADGE, they may disobey you.$
+
+## VioletCity_NicknameHouse_Text_Teacher | data/maps/VioletCity_House2_hns/scripts.inc:30 | px=89
+KO: 좋아하는 음식의 이름을\n붙이고 있단다.\p우리 딸이 붙이고 있는\n포켓몬의 닉네임 말이다.$
+EN: She uses the names of her\nfavorite things to eat.\pFor the nicknames she gives to\nher POKéMON, I mean.$
+
+## VioletCity_NicknameHouse_Text_Lass | data/maps/VioletCity_House2_hns/scripts.inc:36 | px=71
+KO: 내 구구\n딸기라는 이름이야!$
+EN: I call my PIDGEY STRAWBERRY!$
+
+## VioletCity_NicknameHouse_Text_Bird | data/maps/VioletCity_House2_hns/scripts.inc:40 | px=48
+KO: 딸기: 구구-!$
+EN: STRAWBERRY: Pijji!$
+
+## VioletCity_Mart_Text_Granny | data/maps/VioletCity_Mart_hns/scripts.inc:30 | px=97
+KO: 갓 잡은 포켓몬이나\n약한 포켓몬이라도 키우면\l언젠가는 강해진다네.\p중요한 것은 포켓몬에 대한\n애정이라고 생각하네.$
+EN: When you first catch a POKéMON,\nit may be weak.\pBut it will eventually grow to\nbe strong.\pIt's important to treat POKéMON\nwith love.$
+
+## VioletCity_Mart_Text_CooltrainerM | data/maps/VioletCity_Mart_hns/scripts.inc:37 | px=116
+KO: 포켓몬도 도구를 지닐 수 있지만\n상처약이나 해독제 같은\l사람이 만든 도구는\l사용 방법을 모르는 것 같구나.$
+EN: POKéMON can hold items like\nPOTION and ANTIDOTE.\pBut they don't appear to know\nhow to use man-made items.$
+
+## VioletCity_PokeCenter_Text_ElmsAideFavor | data/maps/VioletCity_PokemonCenter_hns/scripts.inc:112 | px=105
+KO: {PLAYER}님 오랜만입니다.\n공박사님께 부탁을 받아서\l당신을 기다리고 있었답니다.\p사실은...\p이 포켓몬알을\n키워줬으면 합니다!$
+EN: {PLAYER}, long time, no see.\pPROF.ELM asked me to find you.\pHe has another favor to ask.\pWould you take the POKéMON EGG?$
+
+## VioletCity_PokeCenter_Text_ElmsAideNoRoom | data/maps/VioletCity_PokemonCenter_hns/scripts.inc:120 | px=104
+KO: {PLAYER}님 오랜만입니다.\n공박사님께 부탁을 받아서\l당신을 찾고 있었답니다.\p사실은...\p이 포켓몬알을\n키워줬으면 합니다!\p아 이런... 먼저 포켓몬을\n지닐 공간을 비워야겠군요.$
+EN: {PLAYER}, long time, no see.\pPROF.ELM asked me to find you.\pHe has another favor to ask.\pWould you take the POKéMON EGG?\pOh, wait... You need to make room\nin your party first.$
+
+## VioletCity_PokeCenter_Text_ElmsAideGiveEgg | data/maps/VioletCity_PokemonCenter_hns/scripts.inc:130 | px=108
+KO: 알 속에서 포켓몬이 자라야\n부화한다는 걸 알아냈답니다.\p또 건강한 포켓몬과\n함께 있어야 부화한다고 해요.\p{PLAYER}님만 믿겠습니다.$
+EN: We discovered that a POKéMON won't\nhatch until it grows in the EGG.\pIt also has to be with other\nactive POKéMON to hatch.\p{PLAYER}, you're the only person\nwe can rely on.$
+
+## VioletCity_PokeCenter_Text_ElmsAideGiveItem | data/maps/VioletCity_PokemonCenter_hns/scripts.inc:137 | px=92
+KO: 아 그리고 부화하면\n이것이 도움이 될 거예요.$
+EN: Oh, and this might help when it hatches.$
+
+## VioletCity_PokeCenter_Text_ElmsAideFullParty | data/maps/VioletCity_PokemonCenter_hns/scripts.inc:141 | px=108
+KO: 아 이런. 포켓몬을 더 이상\n지닐 수 없군요.\p알을 지닐 공간을 비울 때까지\n여기서 기다리겠습니다.$
+EN: Oh, no. You can't carry any more\nPOKéMON with you.\pI'll wait here while you make\nroom for the EGG.$
+
+## VioletCity_PokeCenter_Text_ElmsAideEggToPC | data/maps/VioletCity_PokemonCenter_hns/scripts.inc:147 | px=117
+KO: 아 포켓몬을 더 이상\n지닐 수 없군요.\p걱정 마세요. 알은\n이수재의 PC로 보내두었습니다.$
+
+## VioletCity_PokeCenter_Text_ElmsAideRefuse | data/maps/VioletCity_PokemonCenter_hns/scripts.inc:153 | px=95
+KO: 하 하지만... 공박사님께서\n당신에게 부탁하셨는데...$
+EN: B-but… PROF.ELM asked for you…$
+
+## VioletCity_PokeCenter_Text_BooksAreGreat | data/maps/VioletCity_PokemonCenter_hns/scripts.inc:157 | px=95
+KO: 포켓몬이 회복하는 동안\n좋은 책을 읽는 걸 좋아해.$
+EN: While my POKéMON are recovering\nI love to read a good book.$
+
+## VioletCity_PokeCenter_Text_GameboyKid | data/maps/VioletCity_PokemonCenter_hns/scripts.inc:168 | px=82
+KO: 이수재라는 사람이\nPC에 포켓몬을 맡기는\l시스템을 만들었대!$
+EN: A guy named BILL made the\nPOKéMON PC storage system.$
+
+## VioletCity_PokeCenter_Text_Gentleman | data/maps/VioletCity_PokemonCenter_hns/scripts.inc:173 | px=94
+KO: 3년쯤 전의 일이었지.\p로켓단이 포켓몬을 이용해\n나쁜 짓을 하고 있었단다.\p하지만 정의는 이기는 법!\n어린 소년이 해산시켰지.$
+EN: It was around three years ago.\pTEAM ROCKET was up to no good\nwith POKéMON.\pBut justice prevailed--a young\nkid broke 'em up.$
+
+## VioletCity_PokeCenter_Text_Youngster | data/maps/VioletCity_PokemonCenter_hns/scripts.inc:180 | px=105
+KO: 포켓몬은 영리해.\n인정하지 않는 트레이너의\l말은 듣지 않거든.\p알맞은 체육관 배지가 없으면\n자기 마음대로 행동하지.$
+EN: POKéMON are smart. They won't\nobey a trainer they don't respect.\pWithout the right GYM BADGES,\nthey will just do as they please.$
+
+## VioletCity_TrainerSchool_Text_Twin | data/maps/VioletCity_TrainerSchool_hns/scripts.inc:63 | px=140
+KO: 난 게임보이 어드밴스 세대는 아니지만\n포켓몬 게임은 정말 좋아해!\p옛날 게임에서는 야생 포켓몬과\n많이 싸워야 경험치를\l충분히 모을 수 있었지.\p하지만 요즘 게임에서는 학습장치로\n포켓몬 레벨이 너무 빨리 올라.\p이 게임의 학습장치는\n포켓몬이 알맞은 레벨이 되도록\l조정되어 있단다.\p물론 배틀을 얼마나 하느냐에 따라\n조금 더 높아질 수도 있겠지.\p1~4세대처럼 즐기고 싶다면\n학습장치를 끄면 돼.\p요즘 방식이 좋다면\n학습장치를 켜고!\p어떻게 즐길지는 네가 정하는 거야!$
+EN: I'm not a GBA kid, but I love\nplaying POKéMON games!\pIn the old games, you had to battle\na lot of wild POKéMON to get enough\lEXP.\pBut in newer games, the EXP. SHARE\nmakes your POKéMON level up too fast.\pIn this game, the EXP. SHARE is\nbalanced to put your POKéMON at just\lthe right level. Or slightly higher,\ldepending on how many battles you do.\pIf you want a traditional GEN 1-4\nexperience, turn EXP. SHARE off.\lIf you want a modern experience,\lturn EXP. SHARE ON.\pYou choose how you want to play!$
+
+## VioletCity_TrainerSchool_Text_EarlIntro | data/maps/VioletCity_TrainerSchool_hns/scripts.inc:82 | px=96
+KO: 다배워입니-다!\p포켓몬은 대단-하네요!\p나는 강해지기 위해\n여러 가지를 가르치지-요!$
+EN: EARL, I am!\pWonderful are POKéMON, yes!\pTeach you I will to be a better\ntrainer!$
+
+## VioletCity_TrainerSchool_Text_Teacher | data/maps/VioletCity_TrainerSchool_hns/scripts.inc:88 | px=124
+KO: 처음에는 약하고 강해지려면\n다른 포켓몬보다 훨씬 많은\l경험치가 필요한 포켓몬도 있단다.\p예를 들면 애버라스는\n처음에는 꽤 약하지만\l많은 경험치를 쌓으면\l강력한 마기라스가 되지.\p이런 포켓몬을 키우려면\n누구보다 큰 정성이 필요하단다.$
+EN: Certain POKéMON start off weak and\nrequire much more EXP to become\lstrong than others do.\pFor example, LARVITAR is quite weak\nbut will eventually become a\lmighty TYRANITAR, at the cost of\lmuch EXP.\pOnly the most dedicated trainers\nshould attempt to train such a\lPOKéMON.$
+
+## VioletCity_TrainerSchool_Text_Youngster1 | data/maps/VioletCity_TrainerSchool_hns/scripts.inc:127 | px=135
+KO: 교환해야만 진화한다고 알려졌던\n포켓몬도 레벨업으로 진화할 수 있어.\p근육몬과 데구리는 레벨38에\n윤겔라와 고우스트는\l레벨42에 진화하지.\p금속코트처럼 지니게 한 채로\n레벨업하면 특정 포켓몬을\l진화시키는 도구도 있대.$
+EN: POKéMON previously thought to\nonly evolve through trade can\pevolve through leveling.\nMACHOKE and GRAVELER evolve\pat LVL 38, while KADABRA and\nHAUNTER evolve at LVL 42.\pSome items, like the METAL\nCOAT, have also been found to\pevolve certain POKéMON\nwhile holding and leveling up.$
+
+## VioletCity_TrainerSchool_Text_GameboyKid1 | data/maps/VioletCity_TrainerSchool_hns/scripts.inc:137 | px=96
+KO: 그 지역에서 만날 수 있는\n주목할 만한 포켓몬은\l필드에서 직접 볼 수 있어!\p하지만 낮과 밤에\n모두 둘러보는 걸 잊지 마!$
+EN: Notable POKéMON available in an\narea can be seen in the overworld!\pBut make sure to check routes\nat DAY and NIGHT!$
+
+## VioletCity_TrainerSchool_Text_GameboyKid2 | data/maps/VioletCity_TrainerSchool_hns/scripts.inc:144 | px=119
+KO: 성도에서는 회복용 나무열매와\n볼의 재료가 되는 규토리가 자라.\p관동의 나무열매 중에는\n포켓몬의 기초포인트를\l낮추는 것도 있어.\p관동의 도장에서는\n원하는 능력치를\l집중해서 단련할 수 있어.$
+EN: BERRIES in the JOHTO region are\ngood for healing and making BALLS.\pBERRIES in KANTO are good for\nreducing a POKéMON's stats.\pThe DOJO in KANTO helps POKéMON\nperfect individual stats.$
+
+## VioletCity_TrainerSchool_Text_Youngster2 | data/maps/VioletCity_TrainerSchool_hns/scripts.inc:154 | px=121
+KO: 상대 트레이너들은 타입의 약점을\n더 잘 보완하는 팀을 사용해.\p전보다 훨씬 힘든 모험이 될 테니\n각오하라고!$
+EN: Be aware that your opponents\nnow use teams with better type\lcoverage, so expect a much\lmore challenging journey ahead.$
+
+## VioletCity_TrainerSchool_Text_Blackboard | data/maps/VioletCity_TrainerSchool_hns/scripts.inc:160 | px=116
+KO: 칠판에는 포켓몬의\n비전기술에 대해 쓰여 있다.\p비전기술은 사용할 수 있게 되면\n포켓몬에게 가르치지 않아도\l사용할 수 있다.$
+EN: The blackboard describes\nPOKéMON HM moves.\pHMs, once unlocked, don't need to\nbe taught to be used.$
+
+## VioletCity_Text_LiquidJustice | data/maps/VioletCity_hns/scripts.inc:393 | px=105
+KO: 주위를 둘러봐!\p풀숲을 온종일 헤매지 않아도\n이 근처에서 잡을 수 있는\l포켓몬을 쉽게 알 수 있지!$
+EN: Look around!\pIt's easy to see what POKéMON\nyou can catch in an area without\lhaving to run around in tall\lgrass all day!$
+
+## VioletCity_Text_EarlAsksIfYouBeatFalkner | data/maps/VioletCity_hns/scripts.inc:399 | px=116
+KO: 하-이 당신 트레이너로군요\n체육관 관장에게는 이겼습니까?$
+EN: Hello!\nYou are trainer?\pBattle GYM LEADER,\nwin you did?$
+
+## VioletCity_Text_VeryNiceIndeed | data/maps/VioletCity_hns/scripts.inc:403 | px=75
+KO: 그거 대-단하네요-!$
+EN: Ooh, la la!\nVery indeed nice!$
+
+## VioletCity_Text_FollowEarl | data/maps/VioletCity_hns/scripts.inc:406 | px=92
+KO: 그-렇습니까?\n그렇다면 공부-해야지요.\l그럼 따라오시지요-$
+EN: Is that so? Then study shall\nyou! Follow me!$
+
+## VioletCity_Text_HereTeacherIAm | data/maps/VioletCity_hns/scripts.inc:411 | px=96
+KO: 저는 여기 선생님입니다-!\p당신이 여기서\n공부-하면 좋겠네요-$
+EN: Here, teacher I am.\nGood it is you study here!$
+
+## VioletCity_Text_Lass | data/maps/VioletCity_hns/scripts.inc:416 | px=110
+KO: 모다피탑에 유령이 나온다는\n소문이 있어.\p고스트타입 기술은 롱스톤이나\n꼬마돌처럼 튼튼한 포켓몬의\l방어도 뚫는다더라.$
+EN: Ghosts are rumored to appear\nin SPROUT TOWER.\pThey say that GHOST-type\nmoves can bypass the defenses\pof tough POKéMON like ONIX\nand GEODUDE.$
+
+## VioletCity_Text_Boy | data/maps/VioletCity_hns/scripts.inc:423 | px=107
+KO: 오옷 포켓몬 트레이너니?\p학원에 가면\n새로운 걸 배울 수 있을 거야!$
+EN: Hey, you're a POKéMON trainer?\pIf you head to the ACADEMY,\nyou might learn something new!$
+
+## VioletCity_Text_Gramps | data/maps/VioletCity_hns/scripts.inc:428 | px=117
+KO: 도라지시티 포켓몬체육관의\n비상은 뛰어난 솜씨의 트레이너!\p아버지의 뒤를 이어서\n훌륭히 체육관을 지키고 있다네!$
+EN: FALKNER, from the VIOLET\nPOKéMON GYM, is a fine trainer!\pHe inherited his father's gym\nand has done a great job with\lit.$
+
+## VioletCity_Text_Youngster | data/maps/VioletCity_hns/scripts.inc:434 | px=109
+KO: 앞에서 움직이는 나무를 봤어!\p건드리면 꿈틀거리면서\n춤을 추더라! 멋져!$
+EN: I saw a wiggly tree up ahead!\pIf you touch it, it squirms\nand dances! Cool!$
+
+## VioletCity_Text_GymSign | data/maps/VioletCity_hns/scripts.inc:443 | px=98
+KO: 도라지시티 포켓몬체육관\n관장 비상\l화려한 비행포켓몬 조련사!$
+EN: VIOLET CITY POKéMON GYM\pLEADER: FALKNER, The Elegant\nMaster of Flying POKéMON$
+
+## VioletCity_Text_Pichu | data/maps/VioletCity_hns/scripts.inc:455 | px=50
+KO: 피츄: 츄우우!$
+EN: PICHU: Chuuuu!$
+
+## VioletCity_Text_Bellsprout | data/maps/VioletCity_hns/scripts.inc:458 | px=57
+KO: 모다피: 모다아.$
+EN: BELLSPROUT: Sprouuuut.$
+
+## VioletCity_Text_Rattata | data/maps/VioletCity_hns/scripts.inc:461 | px=44
+KO: 꼬렛: 꼬-렛$
+EN: RATTATA: RATTATARATTA!$
+
+## VioletCity_Text_ElmName | data/maps/VioletCity_hns/scripts.inc:464 | px=24
+KO: 공박사$
+EN: PROF.ELM$
+
+## VioletCity_Text_Elm_Call | data/maps/VioletCity_hns/scripts.inc:467 | px=119
+KO: 공박사: 여보세요 {PLAYER}{K_AYA}!\n포켓몬의 알에 대해\l알게 된 것이 있다!\p도라지시티의 포켓몬센터에\n내 조수가 있을 테니\l얘기를 들어 보아라!$
+EN: PROF.ELM: Hello, {PLAYER}? We\ndiscovered something about the EGG!\pMy assistant is at the POKéMON\nCENTER in VIOLET CITY.\pCould you talk to him?$
+
+## VioletCity_Text_Kimono_Girl1 | data/maps/VioletCity_hns/scripts.inc:475 | px=59
+KO: 어머 그 알은...!$
+EN: Me oh my...\nThat EGG must be...!$
+
+## VioletCity_Text_Kimono_Girl2 | data/maps/VioletCity_hns/scripts.inc:478 | px=91
+KO: 흐으음 역시...\n포켓몬 할아버지로부터\l공박사님에게\p그리고 공박사님으로부터\n당신에게\p그렇군요...$
+EN: I see...\pSo it was handed from MR. POKéMON\nto PROF.ELM, then from \lPROF.ELM to you.\pNow I get it...$
+
+## VioletCity_Text_Kimono_Girl3 | data/maps/VioletCity_hns/scripts.inc:486 | px=89
+KO: 그건 정말 소중한 알이니\n확실히 키워주세요.\p알겠지요?$
+EN: That EGG is truly an important EGG.\pPlease do take good care of it\nfor me. Is that understood?$
+
+## VioletCity_Text_Kimono_Girl4 | data/maps/VioletCity_hns/scripts.inc:491 | px=57
+KO: 그럼 부탁해요-$
+EN: I am counting on you.$
+
+## ViridianCity_Gym_Text_BlueGotoDojo | data/maps/ViridianCity_Gym_hns/scripts.inc:45 | px=97
+KO: 그린: 벌써 또 온 거야?\p나와 다시 승부하고 싶다면\n격투도장으로 와!$
+EN: BLUE: Back for more already?\pIf you want another shot at me,\ncome to the FIGHTING DOJO!$
+
+## ViridianCity_Gym_Text_LeaderBlue_Before | data/maps/ViridianCity_Gym_hns/scripts.inc:56 | px=98
+KO: 그린: 여어 왔구나.\p홍련에서는 조금\n신경이 예민해져 있었지만\l지금은 한없이\l싸우고 싶은 기분인걸!\p...... ...... ......\p네가 성도의 체육관을\n전부 제패했다고?\p하하하 성도의 레벨은\n그 정도밖에 안 되나!\p뭐 좋아\n싸우면 알게 되는 거야.\l네 실력인지\l포켓몬의 실력인지 말이야!\p준비됐나 성도 챔피언?$
+EN: BLUE: Yo! Finally got here, huh?\pI wasn't in the mood at CINNABAR,\pbut now I'm ready to battle you.\p…\pYou're telling me you conquered all\nthe GYMS in JOHTO?\pHeh! JOHTO's GYMS must be pretty\npathetic then.\pHey, don't worry about it.\pI'll know if you are good or not by\nbattling you right now.\pReady, JOHTO CHAMP?$
+
+## ViridianCity_Gym_Text_LeaderBlue_Win | data/maps/ViridianCity_Gym_hns/scripts.inc:73 | px=70
+KO: 그린: 뭐야!\p내가 이런 녀석에게\n지다니!!\p...... ...... ......\n...쳇 할 수 없군\l자 그린배지다\l네게 주겠어!$
+EN: BLUE: What?\pHow the heck did I lose to you?\p…\pTch, all right… Here, take this--it's\nEARTHBADGE.$
+
+## ViridianCity_Gym_Text_ReceivedEarthBadge | data/maps/ViridianCity_Gym_hns/scripts.inc:82 | px=85
+KO: {PLAYER}{K_EUNNEUN} 그린에게\n그린배지를 받았다!$
+EN: {PLAYER} received EARTHBADGE.$
+
+## ViridianCity_Gym_Text_LeaderBlue_After | data/maps/ViridianCity_Gym_hns/scripts.inc:86 | px=82
+KO: 그린: ...... ...... ......\p내가 틀렸었어\n넌 진짜야\l강한 트레이너야!\l정직하게 인정할게!\p하지만!\n잊지 마!\p언젠가 내가 너를\n쓰러뜨릴 거니까!$
+EN: BLUE: …\pAll right, I was wrong. You're the\nreal deal. You are a good trainer.\pBut I'm going to beat you someday.\pDon't you forget it!$
+
+## ViridianCity_Gym_Text_LeaderBlue_GiveTM | data/maps/ViridianCity_Gym_hns/scripts.inc:97 | px=54
+KO: 이것도 가져가.$
+EN: Take this with you.$
+
+## ViridianCity_Gym_Text_LeaderBlue_ExplainTM | data/maps/ViridianCity_Gym_hns/scripts.inc:100 | px=103
+KO: 그린: 내용물은 트릭룸.\p잠시 동안 스피드가\n느린 녀석부터 먼저\l공격할 수 있게 돼.\p이 기술로 승부를 뒤집어 봐.$
+EN: That's TRICK ROOM.\pAll POKEMON in battle will change speed.\nSlow goes first. Fast goes last.\pUse it to turn a battle on its head.$
+
+## ViridianCity_Gym_Text_LeaderBlue_Epilogue | data/maps/ViridianCity_Gym_hns/scripts.inc:107 | px=78
+KO: 그린: 알아들었느냐!\p내가 쓰러뜨릴 때까지\n지지는 않겠지!$
+EN: BLUE: Listen, you.\pYou'd better not lose until I beat\nyou. Got it?$
+
+## ViridianCity_Gym_Text_Guide | data/maps/ViridianCity_Gym_hns/scripts.inc:122 | px=108
+KO: 어-이!\n미래의 레전드!\p어떻게 지내?\n아주 순조롭게 해내고 있구나.\p3년 전 챔피언과\n싸운 남자가\l이 체육관 관장이다.\p만만치 않아!\n좌절하지 말고 열심히 해!$
+EN: Yo, CHAMP in making!\pHow's it going? Looks like you're on\na roll.\pThe GYM LEADER is a guy who battled\nthe CHAMPION three years ago.\pHe's no pushover.\pGive it everything you've got!$
+
+## ViridianCity_Gym_Text_Guide_Win | data/maps/ViridianCity_Gym_hns/scripts.inc:133 | px=66
+KO: 역시 강하군!\p너무나 감동적인\n승부를 보여줘서\l나 눈물이 나왔어!$
+EN: Man, you are truly tough…\pThat was a heck of an inspirational\nbattle. It brought tears to my eyes.$
+
+## ViridianCity_Gym_Text_GymStatue | data/maps/ViridianCity_Gym_hns/scripts.inc:152 | px=83
+KO: 상록시티 포켓몬체육관\p체육관 관장 그린\n인정 트레이너!\l그린 레드$
+EN: VIRIDIAN POKéMON GYM\nLEADER: ?\pWINNING TRAINERS:\n{RIVAL}$VIRIDIAN POKéMON GYM\nLEADER: BLUE\pWINNING TRAINERS:\nBLUE, RED$
+
+## ViridianCity_Gym_Text_GymStatuePlayerWon | data/maps/ViridianCity_Gym_hns/scripts.inc:158 | px=86
+KO: 상록시티 포켓몬체육관\n체육관 관장 그린\p인정 트레이너!\n그린, 레드, {PLAYER}$
+EN: VIRIDIAN POKéMON GYM\nLEADER: GIOVANNI\pWINNING TRAINERS:\n{RIVAL}, {PLAYER}$VIRIDIAN POKéMON GYM\nLEADER: BLUE\pWINNING TRAINERS:\nBLUE, RED, {PLAYER}$
+
+## ViridianCity_House1_Text_PokefanM | data/maps/ViridianCity_House1_hns/scripts.inc:33 | px=92
+KO: 포켓몬의 닉네임\n제대로 생각해서 지었니?\p좋은 닉네임을 지어두면\n다른 사람과 교환할 때\l즐거움이 플러스되지!$
+EN: Do you put a lot of thought into\nnaming your POKéMON?\pGiving them good nicknames adds to\nthe fun of trading with others.$
+
+## ViridianCity_House1_Text_Lass | data/maps/ViridianCity_House1_hns/scripts.inc:40 | px=67
+KO: 깨비참인 깨비꼬와\n꼬렛인 꼬지다!$
+EN: They're SPEARY--a SPEAROW--and\nRATTEY--a RATTATA.$
+
+## ViridianCity_House1_Text_Speary | data/maps/ViridianCity_House1_hns/scripts.inc:44 | px=61
+KO: 깨비꼬: 참 참참!$
+EN: SPEARY: Ch-chun!$
+
+## ViridianCity_House1_Text_Rattey | data/maps/ViridianCity_House1_hns/scripts.inc:47 | px=48
+KO: 꼬지: 꼬-렛!$
+EN: RATTEY: Kikiii!$
+
+## ViridianMart_Text_Lass | data/maps/ViridianCity_Mart_hns/scripts.inc:12 | px=82
+KO: 이 마을의 체육관 관장\n굉장히 쿨하고 멋있어!$
+EN: The GYM LEADER here is totally cool.$
+
+## ViridianMart_Text_CooltrainerM | data/maps/ViridianCity_Mart_hns/scripts.inc:16 | px=100
+KO: 홍련마을에는 갔다 왔어?\p여기서 먼 남쪽에 있는 섬이\n홍련마을이야!$
+EN: Have you been to CINNABAR?\pIt's an island way south of here.$
+
+## ViridianCity_PokemonCenter_Text_1FCooltrainerM | data/maps/ViridianCity_PokemonCenter_hns/scripts.inc:26 | px=86
+KO: 상록시티의 체육관 관장\n어디로 갔지?\l도전해보고 싶었는데...$
+EN: Where in the world is VIRIDIAN's GYM\nLEADER? I wanted to challenge him.$
+
+## ViridianCity_PokemonCenter_Text_1FCooltrainerF | data/maps/ViridianCity_PokemonCenter_hns/scripts.inc:37 | px=98
+KO: 홍련마을의 체육관이\n없어진 것 같아\p관장 강연님은\n어디서 뭘 하고 있는 걸까?$
+EN: I heard that the GYM in CINNABAR is\ngone.\pI wonder what became of BLAINE, the\nGYM LEADER.$
+
+## ViridianCity_PokemonCenter_Text_1FBugCatcher | data/maps/ViridianCity_PokemonCenter_hns/scripts.inc:43 | px=81
+KO: 체육관 관장이 되는 게\n내 꿈이야!$
+EN: My dream is to become a GYM LEADER.$
+
+## ViridianCity_Text_OakName | data/maps/ViridianCity_hns/scripts.inc:24 | px=24
+KO: 오박사$
+EN: OAK$
+
+## ViridianCity_Text_OakCall | data/maps/ViridianCity_hns/scripts.inc:27 | px=105
+KO: 오박사: 아, {PLAYER}!\p시간이 나면 태초마을에 있는\n내 연구소로 찾아오너라.$
+EN: OAK: Ah, {PLAYER}!\pCome and see my at my\nLAB in PALLET TOWN\lwhen you get the chance.$
+
+## ViridianCity_Text_CoffeeGramps_Question | data/maps/ViridianCity_hns/scripts.inc:84 | px=139
+KO: 어이, 꼬마야! 에스프레소를 두 잔이나\n마셨더니 기운이 넘치는구나!\p누군가에게 얘기하고 싶으니\n네가 좀 들어주거라!\p이렇게 보여도 옛날에는\n포켓몬을 잡는 걸\l잘했었다고!\p믿어주겠는가?$
+EN: Hey, kid! I just had a double shot\nof espresso, and I am wired!\pI need to talk to someone, so you'll\nhave to do!\pI might not look like much now, but\nI was an expert at catching POKéMON.\pDo you believe me?$
+
+## ViridianCity_Text_CoffeeGramps_Believed | data/maps/ViridianCity_hns/scripts.inc:94 | px=62
+KO: 그렇지 그렇단다.\n그래그래.$
+EN: Good, good. Yes, I was something\nout of the ordinary, let me tell\lyou!$
+
+## ViridianCity_Text_CoffeeGramps_Doubted | data/maps/ViridianCity_hns/scripts.inc:98 | px=81
+KO: 뭐라고 이 애송이가!\p내가 조금 더 젊었으면\n실력을 보여줬을 텐데$
+EN: What? You little whelp!\pIf I were just a bit younger, I'd\nshow you a thing or two. Humph!$
+
+## ViridianCity_Text_GrampsNearGym | data/maps/ViridianCity_hns/scripts.inc:103 | px=94
+KO: 이 체육관에는 관장이\n없었는데...\p최근 태초마을의 젊은이가\n관장이 된 듯하네\p...그런데?\n지금은 아무도 없구먼?$
+EN: This GYM didn't have a LEADER\nuntil recently.\pA young man from PALLET became\nthe LEADER, but he's often away.$
+
+## ViridianCity_Text_GrampsNearGym_BlueReturned | data/maps/ViridianCity_hns/scripts.inc:111 | px=76
+KO: 관장이랑 싸울 텐가?\n힘내거라.$
+EN: Are you going to battle the\nLEADER?\pGood luck to you. You'll need it.$
+
+## ViridianCity_Text_DreamEaterFisher_GotTM | data/maps/ViridianCity_hns/scripts.inc:123 | px=34
+KO: ...쿨쿨...$
+EN: …Zzzzz…$
+
+## ViridianCity_Text_DreamEaterFisher | data/maps/ViridianCity_hns/scripts.inc:126 | px=101
+KO: 후아-!\n햇볕 쬐고 있다가\l잠들어버렸어!\p...이상한 꿈을 꿨는데\n슬리프가 꿈을 먹고 있었어!\l...오잉? 나 어느샌가\l기술머신을 가지고 있는데?\p으-음\n뭔가 불길해!\l이거 너 줄게!$
+EN: Yawn!\pI must have dozed off in the sun.\p…I had this dream about a DROWZEE\neating my dream. Weird, huh?\pHuh? What's this?\pWhere did this TM come from?\pThis is spooky! Here, you can have\nthis TM.$
+
+## ViridianCity_Text_Youngster | data/maps/ViridianCity_hns/scripts.inc:142 | px=101
+KO: 상록숲에는\n보이지 않는 도구가 잔뜩\l떨어져 있다는 얘기가 있어!$
+EN: I heard that there are many items\non the ground in VIRIDIAN FOREST.$
+
+## ViridianCity_Text_Sign | data/maps/ViridianCity_hns/scripts.inc:147 | px=89
+KO: 이곳은 상록시티\n상록은 녹색 영원한 색깔$
+EN: VIRIDIAN CITY\pThe Eternally Green Paradise$
+
+## ViridianCity_Text_GymSign | data/maps/ViridianCity_hns/scripts.inc:151 | px=115
+KO: 상록시티 포켓몬체육관\n관장...\l그 다음은 글자를 읽을 수 없다!$
+EN: VIRIDIAN CITY POKéMON GYM$VIRIDIAN CITY POKéMON GYM\nLEADER: …\pThe rest of the text is illegible…$
+
+## ViridianCity_Text_WelcomeSign | data/maps/ViridianCity_hns/scripts.inc:156 | px=98
+KO: 석영고원 입구의 마을\n상록시티에 잘 오셨습니다!$
+EN: WELCOME TO VIRIDIAN CITY,\pTHE GATEWAY TO INDIGO PLATEAU$
+
+## ViridianForest_Text_Bugsy | data/maps/ViridianForest_hns/scripts.inc:70 | px=125
+KO: 호일: 더 강한 벌레포켓몬\n트레이너가 되려고\l관동에 벌레포켓몬을 찾으러 왔어!\p다시 승부할 준비가 되면\n노랑시티의 도장으로 와!$
+EN: BUGSY: I came to KANTO to look for\nBUG-TYPE POKéMON, so I can become\la stronger BUG-TYPE POKéMON\lTRAINER!\pIf you're ready for another match,\nI'll be at the DOJO in SAFFRON!$
+
+## WhirlIslands_LugiaChamber_Text_Kimono_AfterNotCaught | data/maps/WhirlIslands_LugiaChamber_hns/scripts.inc:289 | px=106
+KO: 루기아를 이 장소에\n불러들였을 뿐 아니라\l쓰러뜨리기까지 하다니...\p더 이상 우리들이\n할 말은 없어요.\p앞으로의 여행에도\n좋은 일만 가득하길 빌어요...$
+EN: You have not only made LUGIA\nappear, but you have also defeated\lit...\pThere is nothing more for us to\nsay. Take care of yourself in your\ljourney...$
+
+## WhirlIslands_LugiaChamber_Text_Kimono_AfterCaught | data/maps/WhirlIslands_LugiaChamber_hns/scripts.inc:298 | px=106
+KO: 루기아를 이 장소에\n불러들였을 뿐 아니라\l자신의 것으로 만들었다...\p정말 대단하네요.\n더 이상 우리들이\l할 말은 없어요.\p앞으로의 여행에도\n좋은 일만 가득하길 빌어요...$
+EN: You have not only made LUGIA\nappear, but you have also caught\lit...\pThere is nothing more for us to\nsay. Take care of yourself in your\ljourney...$
+
+## WhirlIslands_LugiaChamber_Text_Zuki_Before | data/maps/WhirlIslands_LugiaChamber_hns/scripts.inc:563 | px=111
+KO: 옥희: 자 루기아와 마주하세요.$
+EN: ZUKI: Go, face LUGIA. $
+
+## WhirlIslands_LugiaChamber_Text_Naoko_Before | data/maps/WhirlIslands_LugiaChamber_hns/scripts.inc:565 | px=111
+KO: 수정: 자 루기아와 마주하세요.$
+EN: NAOKO: Go, face LUGIA. $
+
+## WhirlIslands_LugiaChamber_Text_Miki_Before | data/maps/WhirlIslands_LugiaChamber_hns/scripts.inc:567 | px=111
+KO: 난주: 자 루기아와 마주하세요.$
+EN: MIKI: Go, face LUGIA. $
+
+## WhirlIslands_LugiaChamber_Text_Sayo_Before | data/maps/WhirlIslands_LugiaChamber_hns/scripts.inc:569 | px=111
+KO: 예솔: 자 루기아와 마주하세요.$
+EN: SAYO: Go, face LUGIA. $
+
+## WhirlIslands_LugiaChamber_Text_Kuni_Before | data/maps/WhirlIslands_LugiaChamber_hns/scripts.inc:571 | px=111
+KO: 태희: 자 루기아와 마주하세요.$
+EN: KUNI: Go, face LUGIA. $
+
+## WhirlIslands_LugiaChamber_Text_Kimono_Opening | data/maps/WhirlIslands_LugiaChamber_hns/scripts.inc:574 | px=124
+KO: 옥희: 그래요 여기가\n루기아를 맞이하는 곳\p우리들이 매일\n수련을 쌓아온 춤과\l당신에게 맡긴\l해명의방울이 울릴 때\p폭포 안쪽에 잠들어 있는 루기아가\n다시 모습을 나타내는 거예요!$
+EN: KIMONO GIRL: That's right.\nThis is where we welcome LUGIA.\pWhen the dance we practiced many\ndays becomes one with the sound of the\lTidal Bell we entrusted to you, then\lLUGIA shall come out from deep within\lthe waterfall basin once again. $
+
+## WhirlIslands_LugiaChamber_Text_Kimono_Closing1 | data/maps/WhirlIslands_LugiaChamber_hns/scripts.inc:584 | px=126
+KO: 저것이 바로 루기아...\n이 땅에 오래전부터 전해지는\l바다를 지키는 신...\p지금까지 여러 사람이\n도전했지만\l이루지 못했던 일이...\p{PLAYER}의 마음과\n해명의방울이 울려\l드디어 나왔다...\p{PLAYER}님도 알고 계시겠지요?\p루기아는... 줄곧\n당신 같은 사람을\l기다리고 있었을 거예요.\p그렇지 않나요?$
+EN: That is indeed LUGIA...\nThe guardian of these islands from\lancient times... \pSo many have tried again and again,\nonly to fail...\p{PLAYER}, your heart in complete\nharmony with the Tidal Bell has finally\lallowed it to appear...\n{PLAYER}, don't you see?\pLUGIA... It must have been waiting for\nsomeone like you all this time.\pWouldn't you agree? $
+
+## WhirlIslands_LugiaChamber_Text_Kimono_After | data/maps/WhirlIslands_LugiaChamber_hns/scripts.inc:600 | px=124
+KO: 전통무용수: {PLAYER} 씨\n오늘 당신의 실력을 증명하셨네요.$
+EN: KIMONO GIRL: You've proven yourself\ntoday, {PLAYER}.$
+
+## BattleFrontier_DoYouWantToSeeTheListOfCaughtBannedSpecies | data/scripts/battle_frontier.inc:11 | px=89
+KO: 참가할 수 없는 포켓몬의\n목록을 보시겠습니까?$
+EN: Do you want to see the list of\nPOKéMON species you can't bring?$
+
+## BerryBlender_Text_WantToMakePokeblocks | data/scripts/berry_blender.inc:3 | px=119
+KO: 오! 할아버지랑 같이\n포켓몬스낵을 만들고 싶은 거니?$
+EN: Oh? Did you want to make some {POKEBLOCK}S\nwith this old-timer?$
+
+## BerryBlender_Text_Excellent | data/scripts/berry_blender.inc:7 | px=36
+KO: 그렇구나!$
+EN: Excellent!$
+
+## BerryBlender_Text_MadeOldTimerSad | data/scripts/berry_blender.inc:10 | px=68
+KO: 그렇구나...\n할아버지 외로워...$
+EN: Oh…\nYou've made this old-timer sad…$
+
+## BerryBlender_Text_KnowHowToMakePokeblocks | data/scripts/berry_blender.inc:14 | px=121
+KO: 그럼 포켓몬스낵을 만드는 방법은\n이미 알고 있니?$
+EN: Do you know how to make a {POKEBLOCK}?$
+
+## BerryBlender_Text_LetsBerryBlender | data/scripts/berry_blender.inc:18 | px=83
+KO: 그럼 시작한다!\p렛츠 나무열매블렌더!!$
+EN: Let's get started, then!\pLet's BERRY BLENDER!$
+
+## BerryBlender_Text_ExplainBerryBlending | data/scripts/berry_blender.inc:22 | px=105
+KO: 좋아 설명할게!\p뭐 간단해!\p나무열매블렌더의 마크가\n자기 쪽으로 올 때\l버튼을 누르기만 하면 되거든\p뭐 실제로 해보면\n금방 알게 될 거야!$
+EN: Okay, a little explanation, then.\pOh, don't worry, it's quite simple.\pWhen the BLENDER's arrow comes to\nyour marker, just press the A Button.\pThat's all you have to do.\nYou'll see how easy it is when you try.$
+
+## BerryBlender_Text_DontHaveAnyBerries | data/scripts/berry_blender.inc:31 | px=130
+KO: 어라?\n근데 나무열매를 안 갖고 있나 보네.\p나무열매가 없으면 포켓몬스낵은\n만들 수 없어.$
+EN: Oh?\nYou don't have any BERRIES?\pIf you don't have any BERRIES,\nyou can't make any {POKEBLOCK}S.$
+
+## BerryBlender_Text_CanHaveOneOfMyBerries | data/scripts/berry_blender.inc:37 | px=110
+KO: 뭐 어쩔 수 없지.\p할아버지의 남은 나무열매라도\n괜찮다면 주마!\p이걸로 같이 나무열매블렌더로\n포켓몬스낵을 만들자꾸나$
+EN: Well, that won't do at all now, will it?\pIf you don't mind leftovers, you can\nhave one of my BERRIES.\pThat way, we could make some {POKEBLOCK}S\ntogether using the BERRY BLENDER.$
+
+## BerryBlender_Text_DontHaveAnyBerriesToSpare | data/scripts/berry_blender.inc:44 | px=137
+KO: 할아버지한테 남은 나무열매가 있으면\n줄 수 있을 텐데...\p오늘은 더 이상 남아있지 않구먼\n다음에 같이 하자꾸나$
+EN: If I had some BERRIES left over,\nI'd gladly give you one…\pBut, I don't have any to spare today.\nWe'll have to do this another time.$
+
+## BerryBlender_Text_PokeblockCaseIsFull | data/scripts/berry_blender.inc:50 | px=99
+KO: 하지만 포켓몬스낵케이스가\n가득 찬 것 같구먼\p포켓몬스낵을 줄이고 나서\n다시 오게나$
+EN: But your {POKEBLOCK} CASE is full.\pYou should use some {POKEBLOCK}S before\nyou come see me again.$
+
+## BerryBlender_Text_DontHavePokeblockCase | data/scripts/berry_blender.inc:56 | px=103
+KO: 하지만 포켓몬스낵케이스를\n아직 갖고 있지 않나 보구나.\p포켓몬스낵케이스를\n받고 나서 다시 오렴$
+EN: But you don't have a {POKEBLOCK} CASE.\pYou should get a {POKEBLOCK} CASE and then\ncome see me.$
+
+## BerryBlender_Text_LetsGetBlendingAlready | data/scripts/berry_blender.inc:62 | px=62
+KO: 빨리 섞어 보자!!$
+EN: Let's get blending already!$
+
+## BerryBlender_Text_WhatKindOfPokeblockWillIGet | data/scripts/berry_blender.inc:65 | px=108
+KO: 어떤 포켓몬스낵이 완성될까?\n두근거리네!$
+EN: I wonder what kind of {POKEBLOCK} I'll get?\nThis is so exciting!$
+
+## BerryBlender_Text_WantToBlendPokeblocksWithUs | data/scripts/berry_blender.inc:69 | px=125
+KO: 좋았어! 우리랑 같이\n포켓몬스낵을 만들고 싶은 거구나!$
+EN: Hi, there! Did you want to blend some\n{POKEBLOCK}S with us?$
+
+## BerryBlender_Text_Okay | data/scripts/berry_blender.inc:73 | px=28
+KO: 좋았어!$
+EN: Okay!$
+
+## BerryBlender_Text_ThatsTooBad | data/scripts/berry_blender.inc:76 | px=109
+KO: 아쉽네...\p하지만 우리는\n언제나 너를 기다리고 있단다!$
+EN: That's too bad…\pBut we'll always be around whenever\nyou get the urge to blend!$
+
+## BerryBlender_Text_KnowHowToMakePokeblocks2 | data/scripts/berry_blender.inc:81 | px=121
+KO: 물론 포켓몬스낵을 만드는 방법은\n알고 있겠지?$
+EN: Of course, you do know how to\nblend {POKEBLOCK}S, don't you?$
+
+## BerryBlender_Text_LetsBerryBlender2 | data/scripts/berry_blender.inc:85 | px=86
+KO: 좋았어! 그럼 시작할게!\p렛츠 나무열매블렌더!!$
+EN: Let's get started, then!\pLet's BERRY BLENDER!$
+
+## BerryBlender_Text_ExplainBerryBlending2 | data/scripts/berry_blender.inc:89 | px=91
+KO: 좋았어!\n형이 설명해 줄게!\p나무열매블렌더의 마크가\n자기가 있는 곳에 오면\l버튼을 누르면 돼!\p엄청\n간단하지?$
+EN: Okay!\nLet me explain it to you!\pWhen the spinning BLENDER's arrow\nreaches your marker, just press\lthe A Button.\pThat's all it takes.\nPretty easy, don't you think?$
+
+## BerryBlender_Text_DontHaveAnyBerries2 | data/scripts/berry_blender.inc:98 | px=118
+KO: ...라고 생각했는데\n넌 나무열매가 없는 모양이구나.\p나무열매가 없으면 포켓몬스낵은\n만들 수 없어...\p형네는\n언제나 여기에 있을 테니까\l나무열매를 찾으면 다시 하자!$
+EN: Oh, but wait a second here…\nYou don't have any BERRIES.\pYou can't make any {POKEBLOCK}S without\nBERRIES…\pWe'll always be around whenever you\nget hold of some BERRIES to blend.$
+
+## BerryBlender_Text_PokeblockCaseIsFull2 | data/scripts/berry_blender.inc:107 | px=145
+KO: ...라고 생각했는데\n포켓몬스낵케이스가 가득한 모양이구나.\p포켓몬스낵을 줄이고 나서\n다시 오렴$
+EN: Oh, but wait a second here…\nYour {POKEBLOCK} CASE is full.\pYou should use some {POKEBLOCK}S and\nthen come back.$
+
+## BerryBlender_Text_DontHavePokeblockCase2 | data/scripts/berry_blender.inc:113 | px=100
+KO: ...라고 생각했는데\n넌 포켓몬스낵케이스를\l갖고 있지 않은 모양이구나.\p포켓몬스낵케이스를\n받고 나서 다시 오렴$
+EN: Oh, but wait a second here…\nYou don't have a {POKEBLOCK} CASE.\pYou should get a {POKEBLOCK} CASE and\nthen come back.$
+
+## BerryBlender_Text_OhDear | data/scripts/berry_blender.inc:125 | px=8
+KO: 뭐$
+EN: Oh, dear!$
+
+## BerryBlender_Text_LeftUsInShock | data/scripts/berry_blender.inc:128 | px=98
+KO: 어머어머...\p아주머니네는 엄청 쇼크야!$
+EN: Oh, dear me…\pYou've left us in shock!$
+
+## BerryBlender_Text_KnowHowToMakePokeblocks3 | data/scripts/berry_blender.inc:132 | px=140
+KO: 그럼 물론 포켓몬스낵을 만드는 방법은\n알고 있겠지?$
+EN: Naturally, you know how to make\n{POKEBLOCK}S, don't you?$
+
+## BerryBlender_Text_LetsBerryBlender3 | data/scripts/berry_blender.inc:136 | px=83
+KO: 어머어머!\n그럼 시작할게!\p렛츠 나무열매블렌더!!$
+EN: Okay, dear!\nLet's get started!\pLet's BERRY BLENDER!$
+
+## BerryBlender_Text_ExplainBerryBlending3 | data/scripts/berry_blender.inc:141 | px=91
+KO: 어머어머!\p그럼 아주머니가\n친절하게 설명해 줄게!\p나무열매블렌더의 마크가\n자기가 있는 곳에 오면\l버튼을 파박 누르면 돼!\l간단하지-!$
+EN: Oh, dear!\pThen, I'll explain it to you nicely.\pWhen the BLENDER's arrow spins to\nyour marker, press the A Button.\pThat's all it takes.\nIsn't it simple?$
+
+## BerryBlender_Text_DontHaveAnyBerries3 | data/scripts/berry_blender.inc:150 | px=121
+KO: 너 나무열매가 없구나.\p나무열매가 없으면 포켓몬스낵은\n만들 수 없어...\p아주머니네는 언제나 여기서\n포켓몬스낵을 만들고 있을 테니까\l나무열매를 찾으면 다시 하자!$
+EN: You don't have any BERRIES,\ndo you?\pIf you don't have any BERRIES,\nyou can't make any {POKEBLOCK}S.\pWe'll always be making {POKEBLOCK}S here,\nso let's make some together when\lyou get a BERRY or two.$
+
+## BerryBlender_Text_PokeblockCaseIsFull3 | data/scripts/berry_blender.inc:158 | px=94
+KO: 포켓몬스낵케이스가\n가득한 모양이구나.\p포켓몬스낵을 줄이고 나서\n다시 오렴$
+EN: Your {POKEBLOCK} CASE is full,\nit looks like.\pYou should use some {POKEBLOCK}S up\nand then come back.$
+
+## BerryBlender_Text_DontHavePokeblockCase3 | data/scripts/berry_blender.inc:164 | px=103
+KO: 포켓몬스낵케이스를\n아직 갖고 있지 않나 보구나.\p포켓몬스낵케이스를\n받고 나서 다시 오렴$
+EN: You haven't gotten a {POKEBLOCK} CASE\nyet, it looks like.\pYou need to get a {POKEBLOCK} CASE before\nyou come back.$
+
+## BerryBlender_Text_SetNewBlenderRecord | data/scripts/berry_blender.inc:170 | px=112
+KO: 좋았어! 오늘이야말로\n블렌더의 최고 속도를 낼 거야!$
+EN: Okay! Today's going to be the day that\nI set a new BLENDER speed record!$
+
+## BerryBlender_Text_LookGoodAtBlendingJoinUs | data/scripts/berry_blender.inc:174 | px=68
+KO: 어머어머!\n너 잘 섞는구나!\l같이 하지 않을래?$
+EN: Oh, dear!\nYou look as if you're good at blending.\lWould you like to join us?$
+
+## BerryBlender_Text_MakeDeliciousPokeblocks | data/scripts/berry_blender.inc:179 | px=110
+KO: 맛있는 포켓몬스낵을 만들어서\n내 포켓몬을\l더 더 귀엽게 만들 거야-$
+EN: I'm going to make delicious {POKEBLOCK}S\nand make my POKéMON cuter.$
+
+## BerryBlender_Text_LoveMakingPokeblocks | data/scripts/berry_blender.inc:216 | px=81
+KO: 나는 포켓몬스낵을\n만드는 게 너무 좋아서\p언제나 나무열매를\n갖고 오지.$
+EN: I love making {POKEBLOCK}S.\pI always have some BERRIES with me.$
+
+## BerryBlender_Text_MakePokeblocksUsingBerryBlender | data/scripts/berry_blender.inc:222 | px=83
+KO: 만약 괜찮다면\n같이 나무열매블렌더로\l포켓몬스낵을 만들자고$
+EN: If you'd like, we could make some\n{POKEBLOCK}S together using the\lBERRY BLENDER.$
+
+## BerryBlender_Text_DontHaveAnyBerriesHaveOne | data/scripts/berry_blender.inc:227 | px=103
+KO: 어라?\n나무열매를 안 가지고 있니?\p뭐 어쩔 수 없지.\p아저씨의 남은 나무열매라도\n괜찮다면 줄게!$
+EN: Oh?\nYou don't have any BERRIES?\pWell, that won't do at all now, will it?\pIf you don't mind leftovers, you can\nhave one of my BERRIES.$
+
+## BerryBlender_Text_UseItToMakePokeblocksTogether | data/scripts/berry_blender.inc:234 | px=102
+KO: 이제 같이 나무열매블렌더로\n포켓몬스낵을 만들자!$
+EN: We'll use it to make {POKEBLOCK}S together\nusing the BERRY BLENDER.$
+
+## BerryBlender_Text_DontHaveAnyBerriesNoneToSpare | data/scripts/berry_blender.inc:238 | px=103
+KO: 어라?\n나무열매를 안 가지고 있니?\p아저씨한테 남은 게 있다면\n줄 수 있을 텐데...\p오늘 건 이제 다 썼어\n미안해$
+EN: Oh?\nYou don't have any BERRIES?\pIf I had some left over, I'd gladly\ngive you one…\pBut, I don't have any to spare today.\nSorry about that.$
+
+## BerryBlender_Text_TooWeakToBlend | data/scripts/berry_blender.inc:269 | px=130
+KO: 블렌드명인: 흐음! 나의 솜씨를\n직접 보고 싶다는 건가?\p미안하지만 자네 같은 초보에게는\n내 블렌드 솜씨가 너무 어려울 걸세.\p훌륭한 실력을 갖춘 다음에\n다시 찾아오게나.$
+
+## BerryTree_Text_Hns_NotRipe | data/scripts/berry_tree.inc:65 | px=103
+KO: 나무열매가 열린 나무다!\n열매는 아직 안 익은 듯하다.$
+EN: It's a BERRY tree!\nThese BERRIES aren't ripe yet.$
+
+## BerryTree_Text_Hns_Picked | data/scripts/berry_tree.inc:69 | px=50
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_1}{K_EULREUL} {STR_VAR_2}개 땄다!$
+EN: {PLAYER} picked the {STR_VAR_2} {STR_VAR_1}.$
+
+## BerryTree_Text_Hns_BagFull | data/scripts/berry_tree.inc:73 | px=65
+KO: 가방이 가득 찼다.\p{STR_VAR_1}{K_EULREUL} 포기했다.$
+EN: The BAG's BERRIES POCKET is full.\pThe {STR_VAR_1} couldn't be taken.$
+
+## BugContest_Text_Judging0 | data/scripts/bug_contest.inc:125 | px=116
+KO: 대회가 끝났습니다.\p데려갈 포켓몬을 선택해 주세요.\n선택한 포켓몬으로 심사합니다.$
+EN: The contest has now concluded.\nPlease pick the POKéMON you would\llike to keep and have judged.$
+
+## BugContest_Text_Judging1 | data/scripts/bug_contest.inc:130 | px=86
+KO: 여러분이 잡은 포켓몬의\n심사를 하겠습니다!\p...... ...... ......\n...... ...... ......\p결과 발표-!!\n짜자잔-!!$
+EN: We will now judge the POKéMON\nyou've caught.\p...................\n...................\pWe have chosen the winners! Are\nready for this?$
+
+## BugContest_Text_WrongChoiceMon | data/scripts/bug_contest.inc:138 | px=89
+KO: 심사를 받고 데려갈\n포켓몬을 골라 주십시오.$
+EN: Please pick the POKéMON you would\nlike to keep and have judged.$
+
+## BugContest_Text_DidntCatch | data/scripts/bug_contest.inc:142 | px=120
+KO: 이런! 포켓몬을 잡지 못하셨군요.\n대회 참가를 포기하신 것으로\l처리하겠습니다.\p맡아 두었던 포켓몬을\n돌려드리겠습니다.$
+EN: Oh no! You didn't catch a POKéMON.\nYou've forfeited the competition.\pYour party will now be returned.$
+
+## BugContest_Text_TimesUp | data/scripts/bug_contest.inc:149 | px=94
+KO: 딩동! 시간이 되었습니다!$
+EN: Ding-dong! Time's up!$
+
+## BugContest_Text_First1 | data/scripts/bug_contest.inc:156 | px=122
+KO: 3등은 건강한 버터플을 잡은\n엘리트 트레이너 벨린다님입니다!$
+EN: Placing third is the COOLTRAINER\nBELINDA, who caught a wriggling\lBUTTERFREE!$
+
+## BugContest_Text_First2 | data/scripts/bug_contest.inc:159 | px=111
+KO: 2등은 기운찬 쁘사이저를 잡은\n곤충채집소년 숀님입니다!$
+EN: Placing second is the BUGCATCHER\nSHAUN, who caught a writhing\lPINSIR!$
+
+## BugContest_Text_First3 | data/scripts/bug_contest.inc:162 | px=78
+KO: 그리고! 이번 대회\n1등인 우승자는...\p{STR_VAR_1}{K_EULREUL} 잡은\n{PLAYER}님입니다!$
+EN: This Bug-Catching Contest Winner\nis...\p{PLAYER}, who caught a whopping\n{STR_VAR_1}!$
+
+## BugContest_Text_Second1 | data/scripts/bug_contest.inc:168 | px=122
+KO: 3등은 건강한 버터플을 잡은\n엘리트 트레이너 벨린다님입니다!$
+EN: Placing second is the COOLTRAINER\nBELINDA, who caught a wriggling\lBUTTERFREE!$
+
+## BugContest_Text_Second2 | data/scripts/bug_contest.inc:171 | px=79
+KO: 2등은 기운찬 {STR_VAR_1}{K_EULREUL} 잡은\n{PLAYER}님입니다!$
+EN: Placing second is {PLAYER}, who\ncaught a writhing {STR_VAR_1}!$
+
+## BugContest_Text_Second3 | data/scripts/bug_contest.inc:174 | px=122
+KO: 이번 곤충채집 대회의 우승자는...\p커다란 쁘사이저를 잡은\n곤충채집소년 숀님입니다!$
+EN: This Bug-Catching Contest Winner\nis...\pBUGCATCHER SHAUN, who caught a\nwhopping PINSIR!$
+
+## BugContest_Text_Third1 | data/scripts/bug_contest.inc:179 | px=79
+KO: 3등은 건강한 {STR_VAR_1}{K_EULREUL} 잡은\n{PLAYER}님입니다!$
+EN: Placing third is {PLAYER}, who\ncaught a wriggling {STR_VAR_1}!$
+
+## BugContest_Text_Third2 | data/scripts/bug_contest.inc:182 | px=122
+KO: 2등은 기운찬 버터플을 잡은\n엘리트 트레이너 벨린다님입니다!$
+EN: Placing second is the COOLTRAINER\nBELINDA, who caught a writhing\lBUTTERFREE!$
+
+## BugContest_Text_Third3 | data/scripts/bug_contest.inc:185 | px=122
+KO: 이번 곤충채집 대회의 우승자는...\p커다란 쁘사이저를 잡은\n곤충채집소년 숀님입니다!$
+EN: This Bug-Catching Contest Winner\nis...\pBUGCATCHER SHAUN, who caught a\nwhopping PINSIR!$
+
+## BugContest_Text_TakePartInFuture | data/scripts/bug_contest.inc:190 | px=101
+KO: 참가해 주셔서 감사합니다!\n다음에도 꼭 참가해 주세요!$
+EN: Thank you for participating!\nWe hope you'll take part in the\lfuture.$
+
+## BugContest_Text_TransferAndReturn | data/scripts/bug_contest.inc:194 | px=93
+KO: 선택한 벌레포켓몬은\nPC로 보내 드리겠습니다.\p맡아 두었던 포켓몬도\n돌려드리겠습니다.$
+EN: Your chosen BUG POKéMON will now\nbe sent to the PC and your party\lwill be returned to you.$
+
+## LilycoveCity_ContestLobby_Text_ReceptionDontHavePokeblockCase | data/scripts/contest_hall.inc:1380 | px=118
+KO: 안녕하세요!\p여기에서는 포켓몬 콘테스트의\n접수를 받고...\p어라?\p손님은 아직 포켓몬스낵케이스를\n가지고 있지 않으시군요.\p그럼 이걸 드리겠습니다!$
+EN: Hello!\pThis is the reception counter for\nPOKéMON CONTESTS.\pOh? It appears that you don't have\na {POKEBLOCK} CASE yet.\pIn that case, we need to provide you\nwith this!$
+
+## LilycoveCity_ContestLobby_Text_NowThatWeveClearedThatUp | data/scripts/contest_hall.inc:1389 | px=110
+KO: 그러면 다시 한번...\p안녕하세요!\p여기에서는 포켓몬 콘테스트의\n접수를 받고 있습니다!$
+EN: Okay, now that we've cleared that\nup…\pHello!\pThis is the reception counter for\nPOKéMON CONTESTS.$
+
+## LilycoveCity_ContestLobby_Text_ContestReception | data/scripts/contest_hall.inc:1395 | px=110
+KO: 안녕하세요!\p여기에서는 포켓몬 콘테스트의\n접수를 받고 있습니다!$
+EN: Hello!\pThis is the reception counter for\nPOKéMON CONTESTS.$
+
+## LilycoveCity_ContestLobby_Text_EnterContest1 | data/scripts/contest_hall.inc:1406 | px=81
+KO: 당신의 포켓몬도\n참가시켜 보겠습니까?$
+EN: Would you like to enter your POKéMON\nin our CONTESTS?$
+
+## LilycoveCity_ContestLobby_Text_WhichTopic1 | data/scripts/contest_hall.inc:1410 | px=92
+KO: 어느 설명을 듣겠습니까?$
+EN: Which topic would you like?$
+
+## LilycoveCity_ContestLobby_Text_ExplainContests | data/scripts/contest_hall.inc:1413 | px=135
+KO: 포켓몬 콘테스트는 4명의 트레이너가\n1마리씩 포켓몬을 데리고 와서\l총 4마리로 진행됩니다!\p콘테스트에는 1차 심사와\n2차 심사가 있습니다!\p1차 심사에서는 회장의\n관객이 맘에 드는 포켓몬에게\l투표를 합니다!\p2차 심사에서는 포켓몬이 순서대로\n특기인 기술로 어필을 합니다!\l심사위원의 주목을 받거나\l관객을 기술로 열광시키거나...\l어쨌든 마구 눈에 띄면 됩니다!\p1차 심사와 2차 심사의 결과로\n종합 포인트를 합산하여\l가장 평가가 높은 포켓몬이\l우승하게 됩니다!$
+EN: A POKéMON CONTEST involves four\nTRAINERS entering one POKéMON each\lin competitive judging.\pA CONTEST has two stages of judging,\nprimary and secondary.\pPrimary judging is a popularity poll\ninvolving the audience.\pSecondary judging features appeals\nby the POKéMON using their moves.\pPlan appeals carefully to earn the\nmost attention of the JUDGE and\lexcite the audience.\lDo your best to stand out.\pThe primary and secondary scores are\nadded at the end.\pThe POKéMON garnering the highest\nscore is declared the winner.$
+
+## LilycoveCity_ContestLobby_Text_ExplainContestTypes | data/scripts/contest_hall.inc:1432 | px=114
+KO: 콘테스트는 총 5종류!\n근사함 아름다움 귀여움\l슬기로움 그리고 강인함입니다!\p참가할 포켓몬에게\n어울리는 콘테스트를\l선택해 주세요!$
+EN: There are five kinds of CONTESTS.\pCOOL, BEAUTY, CUTE, SMART, and\nTOUGH are the five categories.\pChoose the CONTEST that is right for\nthe POKéMON you plan to enter.$
+
+## LilycoveCity_ContestLobby_Text_ExplainContestRanks | data/scripts/contest_hall.inc:1440 | px=154
+KO: 포켓몬 콘테스트에는\n노말랭크 슈퍼랭크\l하이퍼랭크 마스터랭크라고 하는\l4개의 랭크가 있습니다.\p노말랭크에는 모든\n포켓몬이 나갈 수 있습니다.\p노말랭크에서 우승한\n포켓몬은 같은 종류의\l슈퍼랭크 콘테스트에 나갈 수 있게 됩니다.\p마찬가지로 슈퍼에서 우승하면\n하이퍼에 하이퍼에서 우승하면\l마스터랭크에 나갈 수 있습니다.\p마스터랭크에서 우승한\n포켓몬은 몇 번이고 마스터랭크의\l콘테스트에 나갈 수 있습니다.$
+EN: There are four ranks of POKéMON\nCONTESTS.\pNORMAL, SUPER, HYPER, and MASTER\nare the four ranks.\pIn the NORMAL Rank, any POKéMON may\nenter.\pAny POKéMON that won a NORMAL Rank\nCONTEST may move up to the SUPER Rank\lin the same category.\pIn the same way, a SUPER Rank winner\ncan move up to the HYPER Rank, and\la HYPER Rank winner can advance to\lthe MASTER Rank in the same category.\pA POKéMON that won in the MASTER Rank\nmay compete in the MASTER Rank as\loften as its TRAINER wants.$
+
+## LilycoveCity_ContestLobby_Text_EnterWhichRank | data/scripts/contest_hall.inc:1457 | px=108
+KO: 어느 랭크에 참가하겠습니까?$
+EN: Which Rank would you like to enter?$
+
+## LilycoveCity_ContestLobby_Text_EnterWhichContest1 | data/scripts/contest_hall.inc:1460 | px=124
+KO: 어느 콘테스트에 참가하겠습니까?$
+EN: Which CONTEST would you like to enter?$
+
+## LilycoveCity_ContestLobby_Text_EnterWhichPokemon1 | data/scripts/contest_hall.inc:1463 | px=70
+KO: 어느 포켓몬을\n참가시키겠습니까?$
+EN: Which POKéMON would you like to enter?$
+
+## LilycoveCity_ContestLobby_Text_MonNotQualifiedForRank | data/scripts/contest_hall.inc:1467 | px=98
+KO: 죄송합니다만\n손님의 포켓몬으로는\l이 랭크에는 아직\l참가할 수 없는 듯합니다...$
+EN: I'm terribly sorry, but your POKéMON\nis not qualified to compete at this\lRank yet…$
+
+## LilycoveCity_ContestLobby_Text_EggCannotTakePart | data/scripts/contest_hall.inc:1473 | px=98
+KO: 죄송합니다!\n알은 참가할 수 없습니다...$
+EN: I'm sorry, but an EGG cannot take part\nin a POKéMON CONTEST.$
+
+## LilycoveCity_ContestLobby_Text_MonInNoConditionForContest | data/scripts/contest_hall.inc:1477 | px=108
+KO: 그 포켓몬은 건강하지 않은 것\n같으니 참가할 수 없습니다...$
+EN: Your POKéMON appears to be in no\ncondition to take part in a CONTEST…$
+
+## LilycoveCity_ContestLobby_Text_AlreadyWonEnterAnyway | data/scripts/contest_hall.inc:1481 | px=125
+KO: 어라 그 리본은...\p손님의 포켓몬은 이미\n이 콘테스트에서 우승한 적이\l있습니다... 그래도 괜찮겠습니까?$
+EN: Oh, but that RIBBON…\pYour POKéMON has won this CONTEST\nbefore, hasn't it?\pWould you like to enter it in this\nCONTEST anyway?$
+
+## LilycoveCity_ContestLobby_Text_YourMonIsEntryNum4 | data/scripts/contest_hall.inc:1490 | px=98
+KO: 그럼 손님의 포켓몬을\n참가시킵니다!\l손님의 참가 번호는\l4번입니다!\l콘테스트가 곧 시작됩니다!$
+EN: Okay, your POKéMON will be entered\nin this CONTEST.\pYour POKéMON is Entry No. 4.\nThe CONTEST will begin shortly.$
+
+## LilycoveCity_ContestLobby_Text_ComeThroughHere | data/scripts/contest_hall.inc:1497 | px=82
+KO: 그럼 이쪽으로 오세요!\n힘내세요!$
+EN: Please come in through here.\nGood luck!$
+
+## LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize | data/scripts/contest_hall.inc:1501 | px=86
+KO: 콘테스트 우승\n축하합니다!\p상품은 이쪽에\n있습니다! 자 받으세요!$
+EN: Congratulations! Your POKéMON is the\nCONTEST winner!\pWe have your prize right here.\nPlease, right this way!$
+
+## LilycoveCity_ContestLobby_Text_ComeBackForPrizeLater | data/scripts/contest_hall.inc:1507 | px=63
+KO: 그럼 다음에\n가지러 와주세요!$
+EN: Please come back for your prize\nlater on.$
+
+## ContestHall_Text_GettingStartedParticipantsAsFollows | data/scripts/contest_hall.inc:1511 | px=82
+KO: 사회자: 네! 이제부터\n{STR_VAR_3}랭크\l포켓몬 {STR_VAR_2}를\l시작하겠습니다!\p참가한 트레이너와\n포켓몬들은 모두 이쪽!$
+EN: MC: Hello! We're just getting started\nwith a {STR_VAR_3} Rank POKéMON\l{STR_VAR_2}!\pThe participating TRAINERS and their\nPOKéMON are as follows:$
+
+## ContestHall_Text_GettingStartedParticipantsAsFollowsLink | data/scripts/contest_hall.inc:1519 | px=82
+KO: 사회자: 네! 이제부터\n친구 4인 통신\l포켓몬 {STR_VAR_2}를\l시작하겠습니다!\p참가한 트레이너와\n포켓몬들은 모두 이쪽!$
+EN: MC: Hello! We're just getting started\nwith a 4-player linked POKéMON\l{STR_VAR_2}!\pThe participating TRAINERS and their\nPOKéMON are as follows:$
+
+## ContestHall_Text_EntryXTrainersMon | data/scripts/contest_hall.inc:1527 | px=80
+KO: 사회자: 참가 번호 {STR_VAR_2}번!\n{STR_VAR_1}님의 {STR_VAR_3}입니다!$
+EN: MC: Entry No. {STR_VAR_2}!\n{STR_VAR_1}'s {STR_VAR_3}!$
+
+## ContestHall_Text_SeenContestantsAudienceWillVote | data/scripts/contest_hall.inc:1531 | px=122
+KO: 사회자: 자\n포켓몬의 소개가 끝났습니다.\l1차 심사를 시작합니다!\p회장의 관객은\n포켓몬의 인기투표를 해주십시오!\p그럼 바로 시작합시다!\n투표 부탁드립니다!$
+EN: MC: We've just seen the four POKéMON\ncontestants.\pNow it's time for primary judging!\pThe audience will vote on their\nfavorite POKéMON contestants.\pWithout any further ado, let the\nvoting begin!$
+
+## ContestHall_Text_VotingUnderWay | data/scripts/contest_hall.inc:1540 | px=102
+KO:                       투표 중...$
+EN: Voting under way…$
+
+## ContestHall_Text_VotingCompleteLetsAppeal | data/scripts/contest_hall.inc:1543 | px=104
+KO: 자!\n투표가 끝났습니다!\l집계하는 동안에\l2차 심사를 시작하겠습니다!\p2차 심사는 드디어\n기다리시던 어필타임!\l기술로 마구 어필합시다-!\p그럼 힘내서 갑시다!\n렛츠! 어필!$
+EN: Voting is now complete!\pWhile the votes are being tallied,\nlet's move on to secondary judging!\pThe second stage of judging is the\nmuch anticipated appeal time!\pMay the contestants amaze us with\nsuperb appeals of dazzling moves!\pLet's see a little enthusiasm!\nLet's appeal!$
+
+## ContestHall_Text_ThatsItForJudging | data/scripts/contest_hall.inc:1554 | px=97
+KO: 사회자: 네에 거기까지--!$
+EN: MC: That's it for judging!$
+
+## ContestHall_Text_ThankYouForAppeals | data/scripts/contest_hall.inc:1557 | px=122
+KO: 여러분들 대단한 어필이었습니다!\n이것으로 모두 종료입니다!\l수고하셨습니다!$
+EN: Thank you all for a most wonderful\ndisplay of quality appeals!\pThis concludes all judging!\nThank you for your fine efforts!$
+
+## ContestHall_Text_JudgeLooksReady | data/scripts/contest_hall.inc:1562 | px=98
+KO: 자 그럼 남은 것은\n두근거리는 결과 발표군요!\l발표는 심사위원 쪽에서\l이루어집니다!$
+EN: Now, all that remains is the pulse-\npounding proclamation of the winner.\pThe JUDGE looks ready to make\nthe announcement!$
+
+## ContestHall_Text_WeWillNowDeclareWinner | data/scripts/contest_hall.inc:1568 | px=126
+KO: 심사위원: 그럼... 발표하겠습니다!$
+EN: JUDGE: We will now declare the winner!$
+
+## ContestHall_Text_CongratsTrainerXandMon | data/scripts/contest_hall.inc:1571 | px=76
+KO: 사회자: 참가 번호 {STR_VAR_2}번\n{STR_VAR_3}님! 그리고 {STR_VAR_1}!\l축하합니다!$
+EN: MC: Entry No. {STR_VAR_2}!\p{STR_VAR_3} and {STR_VAR_1},\ncongratulations!$
+
+## ContestHall_Text_CongratsPleaseCompeteAgain | data/scripts/contest_hall.inc:1576 | px=74
+KO: 사회자: 축하합니다!\n또 참가해 주세요!$
+EN: MC: Congratulations!\nPlease do compete again!$
+
+## ContestHall_Text_AcceptYourPrize | data/scripts/contest_hall.inc:1580 | px=74
+KO: 사회자: 자!\n상품을 받아 주세요!$
+EN: MC: Here you are!\nPlease accept your prize!$
+
+## ContestHall_Text_ConferRibbonAsPrize | data/scripts/contest_hall.inc:1584 | px=85
+KO: 상품으로\n이 리본을 받아 주세요!$
+EN: We confer on you this RIBBON\nas your prize!$
+
+## ContestHall_Text_ReceivedRibbon | data/scripts/contest_hall.inc:1588 | px=108
+KO: {PLAYER}{K_EUNNEUN} 리본을 받았다!$
+EN: {PLAYER} received a RIBBON.$
+
+## ContestHall_Text_PutRibbonOnMon | data/scripts/contest_hall.inc:1591 | px=77
+KO: {PLAYER}{K_EUNNEUN} 리본을\n{STR_VAR_1}에게 달아 줬다!$
+EN: {PLAYER} put the RIBBON on\n{STR_VAR_1}.$
+
+## ContestHall_Text_PickUpPrizeAtCounterLater | data/scripts/contest_hall.inc:1595 | px=133
+KO: 그럼 상품은 나중에\n접수처에서 받아 주세요!\l다음번 참가를 기다리고 있겠습니다!$
+EN: Please pick up your prize at\nthe reception counter later.\lPlease do compete again!$
+
+## LilycoveCity_ContestLobby_Text_ProgressWillBeSaved | data/scripts/contest_hall.inc:1608 | px=94
+KO: 콘테스트에 참가하기 전에\n리포트를 작성하겠습니다.$
+EN: Before entering a CONTEST, your\nprogress will be saved.$
+
+## LilycoveCity_ContestLobby_Text_ParticipateAnotherTime | data/scripts/contest_hall.inc:1612 | px=133
+KO: 다음번 참가를 기다리고 있겠습니다!$
+EN: We hope you will participate another\ntime.$
+
+## LilycoveCity_ContestLobby_Text_Transmitting | data/scripts/contest_hall.inc:1639 | px=76
+KO: 통신하고 있습니다...$
+EN: Transmitting…$
+
+## LilycoveCity_ContestLobby_Text_TransmissionError | data/scripts/contest_hall.inc:1642 | px=78
+KO: 통신에 실패했습니다.$
+EN: Transmission error…$
+
+## LilycoveCity_ContestLobby_Text_PlayersChoseDifferentContest | data/scripts/contest_hall.inc:1645 | px=101
+KO: 선택한 콘테스트가\n친구들과 다른 것 같습니다!$
+EN: You may have chosen a different\nCONTEST than another player.$
+
+## LilycoveCity_ContestLobby_Text_PlayersMadeDifferentChoice | data/scripts/contest_hall.inc:1649 | px=65
+KO: 서로의 선택이\n다른 것 같습니다.$
+EN: You may have made a different\nchoice than another player.$
+
+## LilycoveCity_ContestLobby_Text_PleaseWaitBButtonCancel | data/scripts/contest_hall.inc:1653 | px=86
+KO: 그대로 기다려 주십시오\nB 버튼...그만둔다.$
+EN: Please wait.\n… … B Button: Cancel$
+
+## LilycoveCity_ContestLobby_Text_YourMonIsEntryNumX | data/scripts/contest_hall.inc:1667 | px=78
+KO: 그럼 손님의 포켓몬을\n참가시킵니다!\p손님의 참가 번호는\n{STR_VAR_2}번입니다!$
+EN: Your POKéMON will be entered in\nthe CONTEST.\pYour POKéMON is Entry No. {STR_VAR_2}.$
+
+## LilycoveCity_ContestLobby_Text_ContestBeginShortly | data/scripts/contest_hall.inc:1673 | px=98
+KO: 콘테스트가 곧 시작됩니다!$
+EN: The CONTEST will begin shortly.$
+
+## LilycoveCity_ContestLobby_Text_LinkContestReception | data/scripts/contest_hall.inc:1676 | px=127
+KO: 포켓몬 콘테스트\n통신 접수처에 어서 오세요!\p여기에서는 친구들과\n같은 콘테스트에 나갈 수 있습니다.$
+EN: Welcome! This is the POKéMON CONTEST\nlink reception counter.\pYou may enter CONTESTS together with\none or more friends.$
+
+## LilycoveCity_ContestLobby_Text_WhichTopic2 | data/scripts/contest_hall.inc:1682 | px=92
+KO: 어느 설명을 듣겠습니까?$
+EN: Which topic would you like?$
+
+## LilycoveCity_ContestLobby_Text_EnterContest3 | data/scripts/contest_hall.inc:1685 | px=62
+KO: 콘테스트에\n참가하겠습니까?$
+EN: Would you like to enter a CONTEST?$
+
+## LilycoveCity_ContestLobby_Text_EnterWhichContest3 | data/scripts/contest_hall.inc:1689 | px=124
+KO: 어느 콘테스트에 참가하겠습니까?$
+EN: Which CONTEST would you like to enter?$
+
+## LilycoveCity_ContestLobby_Text_MonInNoCondition2 | data/scripts/contest_hall.inc:1692 | px=108
+KO: 그 포켓몬은 건강하지 않은 것\n같으니 참가할 수 없습니다...$
+EN: Your POKéMON appears to be in no\ncondition to take part in a CONTEST…$
+
+## LilycoveCity_ContestLobby_Text_EggCannotTakePart2 | data/scripts/contest_hall.inc:1696 | px=98
+KO: 죄송합니다!\n알은 참가할 수 없습니다...$
+EN: I'm sorry, but an EGG cannot take part\nin a POKéMON CONTEST.$
+
+## LilycoveCity_ContestLobby_Text_EnterWhichPokemon3 | data/scripts/contest_hall.inc:1700 | px=70
+KO: 어느 포켓몬을\n참가시키겠습니까?$
+EN: Which POKéMON would you like to enter?$
+
+## LilycoveCity_ContestLobby_Text_PleaseDecideLinkLeader | data/scripts/contest_hall.inc:1704 | px=113
+KO: 모두와 의논해서 한 명이\n그룹의 리더가 되어 주십시오\p다른 사람은 그룹에 들어간다를\n선택해 주십시오$
+EN: Please decide which of you will\nbecome the GROUP LEADER.\pThe other players must then choose\n“JOIN GROUP.”$
+
+## LilycoveCity_ContestLobby_Text_PlayerAt4PCounterUseGMode | data/scripts/contest_hall.inc:1710 | px=102
+KO: 친구 중에서\n4인 전용의 접수처에서\l참가하신 분이 있습니다.\p통신케이블을 연결한 친구를\n4명 모아서\l글로벌 모드를 선택한 뒤\l다시 등록해 주십시오$
+EN: At least one player has entered using\nthe 4-player reception counter.\pThere must be four players connected\nusing a GBA Game Link cable.\pWhen the four players are ready,\nselect G-MODE (GLOBAL MODE),\lthen register to enter again, please.$
+
+## LilycoveCity_ContestLobby_Text_ExplainLinkContest | data/scripts/contest_hall.inc:1719 | px=116
+KO: 무선어댑터나 통신케이블을\n연결한 친구가 2인 이상\l있으면 할 수 있습니다!\p참가하실 분은\n먼저 참가할 모드를\p선택해 주십시오!\p2인부터 4인까지 자유롭게\n등록할 수 있는 에메랄드 모드와\p4인 전용 접수처에서 참가하는\n친구들과도 함께 등록할 수 있는\l글로벌 모드의\p2종류의 모드가 있으므로\n친구들과 상담해서\l같은 모드를 선택해 주십시오!\p친구들과 같은 모드로\n같은 콘테스트를 선택하면\l참가가 완료됩니다!\p그러면 언제나처럼 콘테스트가\n시작되니 힘내주세요!$
+EN: This is a CONTEST for two to four\nplayers linked using a Wireless\lAdapter or a GBA Game Link cable.\pParticipants are first asked to choose\nthe mode they wish to enter.\pThere are two different modes.\pE-MODE (EMERALD MODE) is for\ntwo to four players, each with a\lPOKéMON Emerald Game Pak.\pG-MODE (GLOBAL MODE) is only for\nfour players, each with a POKéMON\lEmerald, Ruby, or Sapphire Game Pak.\pThe players should discuss which mode\nthey want, then choose the same mode.\pOnce all the players have chosen\nthe same CONTEST in the same mode,\lthe entry registration is complete.\pAfter that, a CONTEST will start in\nthe usual manner.$
+
+## LilycoveCity_ContestLobby_Text_ExplainEMode | data/scripts/contest_hall.inc:1740 | px=120
+KO: 에메랄드 모드에서는\n통신케이블이나 무선어댑터를\l연결한 친구가\l2인 이상 모이면\l통신 콘테스트를 할 수 있습니다!\p4명이 아닐 때는\n회장에 있는 트레이너가\l콘테스트에 참가해 옵니다!\p단 모드를 선택할 수 없는\n4인 전용 접수처에서\l참가하는 친구가 있는 경우엔\l이쪽의 모드로는 할 수 없으니\l주의해 주십시오!$
+EN: In E-MODE (EMERALD MODE),\na LINK CONTEST can be held with\ltwo to four players. Each player must\lhave a POKéMON Emerald Game Pak.\pThe players must be linked with each\nother using Wireless Adapters or\lGBA Game Link cables.\pIf there are fewer than four players,\nTRAINERS in the hall will join to fill\lthe 4-player CONTEST lineup.\pPlease be aware that E-MODE is not\navailable in POKéMON Ruby or Sapphire.$
+
+## LilycoveCity_ContestLobby_Text_ExplainGMode | data/scripts/contest_hall.inc:1755 | px=120
+KO: 글로벌 모드에서는\n모드를 선택할 수 없는\l4인 전용 접수처에서\l참가하는 친구와도\l통신 콘테스트를 할 수 있습니다!\p이 모드에서는\n통신케이블을 연결한\l친구가 4인 모이지 않으면\l콘테스트를 할 수 없습니다!$
+EN: G-MODE (GLOBAL MODE) is specifically\nfor four players who are linked using\lGBA Game Link cables.\pEach player must have a POKéMON\nEmerald, Ruby, or Sapphire Game Pak.\pThe CONTEST starts after all players\nchoose G-MODE (POKéMON Emerald) or\lenter through the 4-player reception\lcounter (POKéMON Ruby or Sapphire).$
+
+## LilycoveCity_ContestLobby_Text_NoWirelessAdapterInGMode | data/scripts/contest_hall.inc:1766 | px=128
+KO: 죄송합니다!\p무선어댑터로는\n글로벌 모드를 실행할 수 없습니다!\p에메랄드 모드를 선택하거나\n통신케이블을 연결해서\l다시 시도해 주십시오!$
+EN: I'm terribly sorry.\pG-MODE does not function\nwith Wireless Adapters.\pPlease select E-MODE or try\nagain using a GBA Game Link cable.$
+
+## LilycoveCity_ContestLobby_Text_WhichContestMode | data/scripts/contest_hall.inc:1774 | px=105
+KO: 어느 모드로\n콘테스트에 참가하겠습니까?$
+EN: Which CONTEST MODE would you like\nto enter?$
+
+## ContestHall_Text_GettingStartedWireless | data/scripts/contest_hall.inc:1778 | px=77
+KO: 사회자: 네! 이제부터\n친구 4인 통신\l포켓몬 {STR_VAR_2}를\l시작하겠습니다!$
+EN: MC: Hello! We're just getting started\nwith a 4-player linked POKéMON\l{STR_VAR_2}!$
+
+## ContestHall_Text_ParticipantsAsFollows | data/scripts/contest_hall.inc:1784 | px=82
+KO: 참가한 트레이너와\n포켓몬들은 모두 이쪽!$
+EN: The participating TRAINERS and their\nPOKéMON are as follows:$
+
+## ContestHall_Text_WeveSeenContestants | data/scripts/contest_hall.inc:1788 | px=105
+KO: 사회자: 자\n포켓몬의 소개가 끝났습니다.\l1차 심사를 시작합니다!$
+EN: MC: We've just seen the four POKéMON\ncontestants.\pNow it's time for primary judging!$
+
+## ContestHall_Text_AudienceWillVote | data/scripts/contest_hall.inc:1793 | px=122
+KO: 회장의 관객은\n포켓몬의 인기투표를 해주십시오!$
+EN: The audience will vote on their\nfavorite POKéMON contestants.$
+
+## ContestHall_Text_LetVotingBegin | data/scripts/contest_hall.inc:1797 | px=82
+KO: 그럼 바로 시작합시다!\n투표 부탁드립니다!$
+EN: Without any further ado,\nlet the voting begin!$
+
+## ContestHall_Text_VotingComplete | data/scripts/contest_hall.inc:1801 | px=104
+KO: 자!\n투표가 끝났습니다!\l포인트를 집계하는 동안에\l2차 심사를 시작하겠습니다!$
+EN: Voting is now complete!\pWhile the votes are being tallied,\nlet's move on to secondary judging!$
+
+## ContestHall_Text_SecondStageOfJudging | data/scripts/contest_hall.inc:1807 | px=96
+KO: 2차 심사는 드디어\n기다리시던 어필타임!\l기술로 마구 어필합시다-!$
+EN: The second stage of judging is\nthe much-anticipated appeal time!\pMay the contestants amaze us with\nsuperb appeals of dazzling moves!$
+
+## ContestHall_Text_LetsAppeal | data/scripts/contest_hall.inc:1812 | px=74
+KO: 그럼 힘내서 갑시다!\n렛츠! 어필!$
+EN: Let's see a little enthusiasm!\nLet's appeal!$
+
+## Text_EggHatchHuh | data/scripts/day_care.inc:400 | px=31
+KO: 어라...?$
+EN: Huh?$
+
+## Debug_Text_ArianaDefeat | data/scripts/debug.inc:280 | px=109
+KO: 이걸로 끝이라고 생각하지 마!$
+EN: You haven't seen the last of me!$
+
+## Debug_Text_Grunt23Defeat | data/scripts/debug.inc:283 | px=58
+KO: 인정할 수 없어!$
+EN: I won't accept this!$
+
+## Text_MonUsedFieldMove | data/scripts/field_move_scripts_hns.inc:54 | px=31
+KO: {STR_VAR_1}{K_EUNNEUN}\n{STR_VAR_2}{K_EULREUL} 썼다!$
+EN: {STR_VAR_1} used {STR_VAR_2}!${STR_VAR_1} used {STR_VAR_2}!$
+
+## Text_CantCut | data/scripts/field_move_scripts_hns.inc:58 | px=80
+KO: 이 나무는 왠지\n자를 수 있을 것 같다!$
+EN: This tree looks like it can be\nCUT down!$This tree looks like it can be\nCUT down!$
+
+## Text_MonUsedHeadbutt | data/scripts/field_move_scripts_hns.inc:154 | px=55
+KO: {STR_VAR_1}{K_EUNNEUN}\n박치기를 썼다!$
+EN: {STR_VAR_1} used HEADBUTT!$
+
+## Text_CantSmash | data/scripts/field_move_scripts_hns.inc:314 | px=114
+KO: 단단해 보이는 바위지만...\n포켓몬 기술로 깰 수 있을지도?$
+EN: It's a rugged rock, but a POKéMON\nmay be able to smash it.$It's a rugged rock, but a POKéMON\nmay be able to smash it.$
+
+## Text_CantHeadbutt | data/scripts/field_move_scripts_hns.inc:322 | px=105
+KO: 작은 나무지만 야생 포켓몬이\n살고 있을지도 모른다.$
+EN: It's a small tree, but a wild\nPOKéMON may be living within.$
+
+## Text_MonUsedStrength | data/scripts/field_move_scripts_hns.inc:377 | px=47
+KO: {STR_VAR_1}{K_EUNNEUN}\n괴력을 썼다!$
+EN: {STR_VAR_1} used STRENGTH!${STR_VAR_1} used STRENGTH!\p{STR_VAR_1}'s STRENGTH made it\npossible to move boulders around!$
+
+## Text_CantStrength | data/scripts/field_move_scripts_hns.inc:381 | px=114
+KO: 큰 바위이지만...\n포켓몬 기술로 밀 수 있을지도?$
+EN: It's a big boulder, but a POKéMON\nmay be able to push it aside.$It's a big boulder, but a POKéMON\nmay be able to push it aside.$
+
+## Text_StrengthActivated | data/scripts/field_move_scripts_hns.inc:385 | px=104
+KO: 괴력 덕분에\n바위를 밀어 움직일 수 있다!$
+EN: STRENGTH made it possible to move\nboulders around.$STRENGTH made it possible to move\nboulders around.$
+
+## Text_CantWaterfall | data/scripts/field_move_scripts_hns.inc:412 | px=74
+KO: 큰 소리를 내며\n물이 흘러 떨어진다!$
+EN: A wall of water is crashing down with\na mighty roar.$A wall of water is crashing down with\na mighty roar.$
+
+## Text_MonUsedWaterfall | data/scripts/field_move_scripts_hns.inc:420 | px=71
+KO: {STR_VAR_1}{K_EUNNEUN}\n폭포오르기를 썼다!$
+EN: {STR_VAR_1} used WATERFALL.${STR_VAR_1} used WATERFALL.$
+
+## Text_CantWhirlpool | data/scripts/field_move_scripts_hns.inc:539 | px=90
+KO: 큰 소리를 내며\n물이 소용돌이치고 있다!$
+EN: The water is swirling and spinning\naround with a mighty roar.$
+
+## Text_FailSweetScent | data/scripts/field_move_scripts_hns.inc:566 | px=90
+KO: 여기에는\n아무것도 없는 것 같다...$
+EN: Looks like there's nothing here…$Looks like there's nothing here…$
+
+## gText_HowMayIServeYou | data/scripts/mart_clerk.inc:1 | px=81
+KO: 어서 오세요!\p무엇을 도와드릴까요?$
+EN: Welcome!\pHow may I serve you?$
+
+## gText_PleaseComeAgain | data/scripts/mart_clerk.inc:5 | px=66
+KO: 또 이용해 주세요!$
+EN: Please come again!$
+
+## Mom_Text_GiftCall_Item | data/scripts/mom_savings.inc:28 | px=101
+KO: 엄마: 잘 지내니?\p네가 저금한 돈으로\n좋아 보이는 도구를 샀단다!\p네 PC로 보내 두었어.\n몸조심하렴!$
+EN: MOM: Hi, sweetie!\pI bought something nice\nfor you with your savings!\pI sent it to your PC.\nTake care!$
+
+## Mom_Text_GiftCall_Berry | data/scripts/mom_savings.inc:35 | px=117
+KO: 엄마: 잘 지내니?\p가게에서 널 위해\n좋아 보이는 나무열매를 샀단다!\p네 PC로 보내 두었어.\n몸조심하렴!$
+EN: MOM: Hi, sweetie!\pI found some nice BERRIES\nat the store for you!\pI sent them to your PC.\nTake care!$
+
+## Mom_Text_GiftCall_Decoration | data/scripts/mom_savings.inc:42 | px=106
+KO: 엄마: 잘 지내니?\p네 방에 놓을\n귀여운 포켓몬인형을 샀단다!\p집에 오면 장식품을\n확인해 보렴. 몸조심하렴!$
+EN: MOM: Hi, sweetie!\pI bought a cute POKé DOLL\nfor your room!\pCheck your DECORATIONS when you\ncome home. Take care!$
+
+## PlayersHouse_2F_Text_ClockChange | data/scripts/players_house.inc:59 | px=114
+KO: 시계 화면에서 R 버튼을 누르면\n시간을 다시 맞출 수 있다.$
+EN: Press the R Button to set the\nclock when looking at the time.$
+
+## PlayersHouse_1F_Text_YouShouldRestABit_PokecenterChallenge | data/scripts/players_house.inc:366 | px=133
+KO: 엄마: 미안하구나. 지금은\n포켓몬센터 챌린지에 도전 중이잖니!$
+EN: MOM: Sorry honey, you are playing\nwith the POKéCENTER challenge!$
+
+## Text_SprayWoreOff | data/scripts/repel.inc:139 | px=73
+KO: {STR_VAR_1}의 효과가 사라졌다.$
+EN: {STR_VAR_1}'s effect wore off…$
+
+## Text_SprayWoreOffAskUseAnother | data/scripts/repel.inc:142 | px=81
+KO: {STR_VAR_1}의 효과가 사라졌다!\n계속해서 쓰겠습니까?$
+EN: {STR_VAR_1}'s effect wore off!\nUse another?$
+
+## Text_SprayWoreOffAskUseX | data/scripts/repel.inc:146 | px=74
+KO: {STR_VAR_1}의 효과가 사라졌다!\n{STR_VAR_2}{K_EULREUL} 쓰겠습니까?$
+EN: {STR_VAR_1}'s effect wore off…\nUse a {STR_VAR_2}?$
+
+## Text_SprayWoreOffUseX | data/scripts/repel.inc:150 | px=50
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_2}{K_EULREUL} 썼다!$
+EN: {PLAYER} used the\n{STR_VAR_2}.$
+
+## SafariZone_Text_PokeblockGone | data/scripts/safari_zone.inc:119 | px=74
+KO: {STR_VAR_1}{K_EUNNEUN}\n모두 먹히고 말았다!$
+
+## SafariZone_Text_WouldYouLikeToExit | data/scripts/safari_zone.inc:123 | px=97
+KO: 사파리존을\n이대로 종료하시겠습니까?$
+EN: Would you like to exit the SAFARI\nZONE right now?$
+
+## SafariZone_Text_TimesUp | data/scripts/safari_zone.inc:127 | px=106
+KO: 딩동! 시간이 초과되었으므로\n사파리게임을 종료합니다.$
+EN: Ding-dong! Time's up!\nYour SAFARI Game is over.$
+
+## SafariZone_Text_OutOfBalls | data/scripts/safari_zone.inc:131 | px=94
+KO: 딩동! 볼을 다 썼으므로\n사파리게임을 종료합니다.$
+EN: You've run out of SAFARI BALLS.\nYour SAFARI Game is over.$
+
+## SafariZone_Text_PlacePokeblockOnFeeder | data/scripts/safari_zone.inc:135 | px=97
+KO: 포켓몬스낵먹이통에\n포켓몬스낵을 놓겠습니까?$
+EN: Would you like to place a {POKEBLOCK}\non the {POKEBLOCK} FEEDER?$
+
+## SafariZone_Text_PokeblockStillHere | data/scripts/safari_zone.inc:139 | px=84
+KO: 아직 {STR_VAR_1}{K_IGA} 남아 있습니다.$
+EN: The {STR_VAR_1} you left\nbefore is still here.$
+
+## SafariZone_Text_PokeblockWasPlaced | data/scripts/safari_zone.inc:142 | px=44
+KO: {STR_VAR_1}{K_EULREUL}\n놓았습니다!$
+EN: The {STR_VAR_1} was placed\non the {POKEBLOCK} FEEDER.$
+
+## Route121_SafariZoneEntrance_Text_WelcomeToSafariZone | data/scripts/safari_zone.inc:146 | px=128
+KO: 사파리존에 오신 것을 환영합니다!\p이곳에서는 이 지방에서 보기 힘든\n여러 포켓몬을 만날 수 있습니다.\p자연 속에서 살아가는\n야생 그대로의 모습을 볼 수 있죠.\p포켓몬 트레이너 여러분을 위해\n사파리존의 문을 열었습니다!\p마음에 드는 포켓몬을 잡아 보세요!\n사파리존에서 즐겁게 지내세요!$
+EN: Welcome to the SAFARI ZONE!\pHere, you may witness many kinds of\nPOKéMON rarely seen in this region.\pAnd, you'll see them in their wild,\nuntamed state in natural habitats.\pWhat's more, we've thrown open the\ngates to POKéMON TRAINERS.\pYou're encouraged to catch POKéMON\nfor keeps!\pCome in and enjoy the SAFARI ZONE!$
+
+## Route121_SafariZoneEntrance_Text_WelcomeFirstTime | data/scripts/safari_zone.inc:157 | px=90
+KO: 사파리존에 어서 오세요!\n사파리존은 처음입니까?$
+EN: Welcome to the SAFARI ZONE!\nIs it your first time here?$
+
+## Route121_SafariZoneEntrance_Text_ComeInAndEnjoy | data/scripts/safari_zone.inc:161 | px=90
+KO: 사파리존을 즐겨 주세요!$
+EN: Come in and enjoy the SAFARI ZONE!$
+
+## Route121_SafariZoneEntrance_Text_FirstTimeInfo | data/scripts/safari_zone.inc:164 | px=106
+KO: 사파리존에서는\n30개의 사파리볼을 사용해서\l포켓몬을 잡을 수 있습니다.\p사파리볼을 다 쓰거나\n500걸음 걸으면\p게임은 종료됩니다.\p사파리존을 즐겨 주세요!$
+EN: When you enter the SAFARI ZONE, you\nstart with 30 SAFARI BALLS for\lcatching POKéMON.\pThe SAFARI Game is over when you run\nout of SAFARI BALLS, or when you've\lwalked 500 steps.\pCome in and enjoy the SAFARI ZONE!$
+
+## Route121_SafariZoneEntrance_Text_WouldYouLikeToPlay | data/scripts/safari_zone.inc:173 | px=121
+KO: 사파리존에 어서 오세요!\p500원으로 포켓몬 무제한 잡기!\n사파리게임에 참가하시겠습니까?$
+EN: Welcome to the SAFARI ZONE!\pAll you can catch for just ¥500!\nWould you like to play a SAFARI Game?$
+
+## Route121_SafariZoneEntrance_Text_PlayAnotherTime | data/scripts/safari_zone.inc:178 | px=117
+KO: 그렇군요\n다음번에는 꼭 참가해 주십시오!$
+EN: Okay.\nPlease play another time!$
+
+## Route121_SafariZoneEntrance_Text_NotEnoughMoney | data/scripts/safari_zone.inc:182 | px=92
+KO: 죄송합니다.\n돈이 부족한 것 같습니다.$
+EN: You don't have enough money.\nSorry.$
+
+## Route121_SafariZoneEntrance_Text_ThatWillBe500Please | data/scripts/safari_zone.inc:186 | px=91
+KO: 그럼 500원 받겠습니다.$
+EN: That will be ¥500, please.$
+
+## Route121_SafariZoneEntrance_Text_HereAreYourSafariBalls | data/scripts/safari_zone.inc:189 | px=79
+KO: 여기 사파리볼입니다!$
+EN: Here are your SAFARI BALLS.$
+
+## Route121_SafariZoneEntrance_Text_Received30SafariBalls | data/scripts/safari_zone.inc:192 | px=93
+KO: {PLAYER}{K_EUNNEUN} 사파리볼을\n30개 받았다!$
+EN: {PLAYER} received 30 SAFARI BALLS.$
+
+## Route121_SafariZoneEntrance_Text_PleaseEnjoyYourself | data/scripts/safari_zone.inc:196 | px=83
+KO: 시간이 다 되면\n이쪽에서 알려드리므로\p충분히 즐겨 주십시오!\n그럼 다녀오세요!$
+EN: We'll let you know when your game\nis over.\pSo, until then, enjoy yourself, please!\nOff you go on your wild excursion!$
+
+## Route121_SafariZoneEntrance_Text_PCIsFull | data/scripts/safari_zone.inc:202 | px=71
+KO: 손님!\n박스가 가득합니다!$
+EN: Excuse me!\nYour PC BOX is full.$
+
+## Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase | data/scripts/safari_zone.inc:206 | px=130
+KO: 실례합니다!\n포켓몬스낵케이스가 없으시군요.\p포켓몬스낵이 있으면\n사파리게임을 더 즐길 수 있어요.\p포켓몬스낵케이스를 가지고\n다시 찾아와 주세요.\p포켓몬스낵케이스는\n저기 있는 소년에게 받을 수 있어요.$
+EN: Excuse me!\nYou seem to be without a {POKEBLOCK} CASE.\pYour SAFARI Game will be much more\nfruitful if you use {POKEBLOCK}S.\pPlease come back with a {POKEBLOCK} CASE.\pYou may obtain a {POKEBLOCK} CASE from\nthe LILYCOVE CONTEST HALL.$
+
+## SafariZone_South_Text_ExitEarlyThankYouForPlaying | data/scripts/safari_zone.inc:228 | px=78
+KO: 알겠습니다.\p그럼 남은 사파리볼은\n이쪽으로 주세요.\p수고하셨습니다.\n또 이용해 주세요.$
+EN: Okay.\pI'll take back your remaining SAFARI\nBALLS.\pThank you for playing.\nWe hope to see you again.$
+
+## gText_AbnormalWeatherEnded_Rain | data/text/abnormal_weather.inc:1 | px=87
+KO: 폭우가 그친 모양이다...$
+EN: The massive downpour appears to\nhave stopped…$
+
+## gText_AbnormalWeatherEnded_Sun | data/text/abnormal_weather.inc:4 | px=87
+KO: 가뭄이 그친 모양이다...$
+EN: The intense sunshine appears to\nhave subsided…$
+
+## FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent | data/text/battle_tent.inc:3 | px=98
+KO: 배틀텐트에 어서 오십시오!\p여기서는 연승팀배틀의\n안내를 하고 있습니다!$
+EN: I welcome you to the BATTLE TENT!\pI am your guide to the Set KO Tourney!$I welcome you to the BATTLE TENT\nFALLARBOR SITE!\pI am your guide to the Set KO Tourney!$
+
+## FallarborTown_BattleTentLobby_Text_TakeChallenge | data/text/battle_tent.inc:14 | px=62
+KO: 연승팀배틀에\n도전하겠습니까?$
+EN: Now, do you wish to take the challenge\nof a Set KO Tourney?$
+
+## FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge | data/text/battle_tent.inc:18 | px=92
+KO: 다음에 또 도전해 주세요.\n기다리고 있겠습니다!$
+EN: We await your challenge on\nanother occasion!$
+
+## FallarborTown_BattleTentLobby_Text_ExplainFallarborTent | data/text/battle_tent.inc:22 | px=119
+KO: 아레나 배틀텐트에서는\n연승팀배틀에\l참가하실 수 있습니다!\p참가하는 분께서는\n3마리의 포켓몬과 배틀에 내보낼\l순서를 정해 주십시오!\p배틀하는 동안은\n이 순서대로\l포켓몬을 내보내게 됩니다!\p배틀에 한 번 내보낸 포켓몬은\n결착이 날 때까지\l교체할 수 없습니다!\p게다가 3턴 이내에\n배틀의 결착이 나지 않는다면\l판정이 나게 됩니다!\p또한 도중에 도전을\n중단하고 싶을 경우에는\l리포트를 작성하지 않으면\l계속해서 도전을 할 수 없으므로\l주의해 주십시오!\p멋지게 3명을 돌파하시면\n근사한 상품을 선물합니다!$
+EN: In the ARENA BATTLE TENT,\nIn the FALLARBOR BATTLE TENT,\nwe undertake the Set KO Tourney.\pAll participants enter with a team of\nthree POKéMON.\pThe three POKéMON must be lined up\nin the order that they are to appear in.\pDuring battle, the POKéMON will appear\none at a time in the preset order.\pOnce a POKéMON enters battle, it must\nremain out until the match is decided.\pIf a match remains undecided in\nthree turns, it goes to judging.\pIf you wish to interrupt your challenge,\nplease save the game.\pIf you don't save, you will not be able\nto continue with your challenge.\pIf you pull off the feat of beating\nthree TRAINERS in succession,\lwe will present you with a fine prize.$
+
+## FallarborTown_BattleTentLobby_Text_SaveBeforeChallenge | data/text/battle_tent.inc:50 | px=140
+KO: 배틀텐트에 입장하기 전에\n리포트를 작성합니다만 괜찮겠습니까?$
+EN: Before showing you to the BATTLE\nTENT, I must save. Is that okay?$
+
+## FallarborTown_BattleTentLobby_Text_SelectThreeMons | data/text/battle_tent.inc:60 | px=87
+KO: 그럼 참가할 포켓몬을\n3마리 선택해 주십시오.$
+EN: Very well, now select your\nthree POKéMON, please.$
+
+## FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLv50 | data/text/battle_tent.inc:64 | px=109
+KO: 손님!!\p참가할 수 있는 포켓몬이\n3마리는 필요합니다!\p또한 지니게 할 도구도\n모두 다른 도구로 해주십시오!\p알{STR_VAR_1}\p준비되면\n다시 방문해 주십시오!$
+EN: My dear challenger!\pYou do not have the three POKéMON\nrequired for entry.\pThey also must not hold the same\nkinds of items.\pEGGS{STR_VAR_1} ineligible.\pWhen you have made your preparations,\nplease do return.$
+
+## FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen | data/text/battle_tent.inc:74 | px=109
+KO: 손님!!\p참가할 수 있는 포켓몬이\n3마리는 필요합니다!\p참가하려면\n종류가 다른 포켓몬을\l3마리 준비해 주십시오!\p또한 지니게 할 도구도\n모두 다른 도구로 해주십시오!\p알{STR_VAR_1}\p준비되면\n다시 방문해 주십시오!$
+EN: My dear challenger!\pYou do not have the three POKéMON\nrequired for entry.\pTo qualify, you must bring three\ndifferent kinds of POKéMON.\pThey also must not hold the same\nkinds of items.\pEGGS{STR_VAR_1} ineligible.\pWhen you have made your preparations,\nplease do return.$
+
+## FallarborTown_BattleTentLobby_Text_GuideYouToBattleTent | data/text/battle_tent.inc:87 | px=60
+KO: 그럼 배틀텐트로\n안내하겠습니다!$
+EN: I shall now guide you to\nthe BATTLE TENT.$
+
+## FallarborTown_BattleTentLobby_Text_DidntSaveBeforeQuitting | data/text/battle_tent.inc:91 | px=135
+KO: 손님!\p지난번 종료하기 전에\n리포트를 제대로 작성하지 않으셨죠?\p유감이지만 이런 경우에는\n도전이 무효가 됩니다!\p다시 처음부터\n도전해 주십시오!!$
+EN: My dear challenger!\pYou did not save the game before\nshutting down, did you?\pIt is unfortunate, but that has\nresulted in your disqualification\lfrom your challenge.\pYou may, of course, start with a fresh\nchallenge.$
+
+## FallarborTown_BattleTentLobby_Text_BeatThreeTrainers | data/text/battle_tent.inc:100 | px=92
+KO: 3명 돌파를 달성하셨군요\n정말로 멋졌습니다!$
+EN: How splendid! You have beaten\nthree TRAINERS in succession!$
+
+## FallarborTown_BattleTentLobby_Text_WaitWhileSaveGame | data/text/battle_tent.inc:104 | px=102
+KO: 성적을 리포트에 작성하므로\n기다려 주십시오!$
+EN: Please wait while I save the game.$
+
+## FallarborTown_BattleTentLobby_Text_PresentYouWithPrize | data/text/battle_tent.inc:108 | px=124
+KO: 3명을 돌파하기를 달성하였으므로\n이 상품을 드리겠습니다!$
+EN: In commemoration of your 3-win streak,\nwe present you with this prize.$
+
+## FallarborTown_BattleTentLobby_Text_ReceivedPrize | data/text/battle_tent.inc:112 | px=50
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_1}{K_EULREUL} 받았다!$
+EN: {PLAYER} received the prize\n{STR_VAR_1}.$
+
+## FallarborTown_BattleTentLobby_Text_BagFullReturnForPrize | data/text/battle_tent.inc:116 | px=79
+KO: ...오옷!\n도구가 가득하시군요!\p도구를 정리하고 나서\n다시 와주십시오!$
+EN: Oh?\nYour BAG seems to be full.\pI urge you to clear space and\nreturn for your prize.$
+
+## FallarborTown_BattleTentLobby_Text_ThankYouWaitWhileSaving | data/text/battle_tent.inc:122 | px=102
+KO: 수고하셨습니다!\p성적을 리포트에 작성하므로\n기다려 주십시오$
+EN: Thank you so much for participating!\pPlease wait while I save the game.$
+
+## FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge2 | data/text/battle_tent.inc:127 | px=79
+KO: 다음에 도전해 주세요\n기다리고 있겠습니다!$
+EN: We await your challenge on\nanother occasion!$
+
+## FallarborTown_BattleTentLobby_Text_LookingForwardToArrival | data/text/battle_tent.inc:131 | px=94
+KO: 기다리고 있었습니다!\p배틀텐트에 안내하기 전에\n리포트를 작성하겠습니다.\p잠시 기다려 주십시오.$
+EN: We have been looking forward to\nyour arrival.\pBefore I show you to the BATTLE TENT,\nI must save the game. Please wait.$
+
+## VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent | data/text/battle_tent.inc:138 | px=116
+KO: 배틀텐트에 어서 오게.\p여기서는 트레이너의\n신뢰하는 마음을 시험하고 있지.$
+EN: I welcome you to the BATTLE TENT!\pHere, the TRAINER's trust toward\nPOKéMON is tested.$I welcome you to the BATTLE TENT\nVERDANTURF SITE!\pHere, the TRAINER's trust toward\nPOKéMON is tested.$
+
+## VerdanturfTown_BattleTentLobby_Text_TakeChallenge | data/text/battle_tent.inc:149 | px=67
+KO: 팰리스 배틀텐트에\n도전할 텐가?$
+EN: Do you wish to take the PALACE\nDo you wish to take the VERDANTURF\nBATTLE TENT challenge?$
+
+## VerdanturfTown_BattleTentLobby_Text_ExplainVerdanturfTent | data/text/battle_tent.inc:157 | px=121
+KO: 팰리스 배틀텐트에서의\n배틀은 반드시 지켜야만 하는\l하나의 규칙이 있지.\p여기서는 포켓몬에게\n교체만 명령할 수 있고\p그 외의 명령은\n일체 금지되어 있다네!\p포켓몬이 성격대로\n생각하고 행동해야 하지!\p자네는 자신의\n포켓몬들을 믿고\l배틀을 지켜보면 된다네.\p훌륭히 3명의 트레이너를\n돌파하게 된다면\l상품을 주도록 하지.\p또한 도중에 도전을\n중단하고 싶을 경우에는\l제대로 리포트를 작성하지 않으면\l계속해서 도전할 수 없게 되니\l주의를 부탁하네...$
+EN: In the PALACE BATTLE TENT,\nIn the VERDANTURF BATTLE TENT,\nthere is one crucial rule that must\lbe obeyed.\pTRAINERS are permitted only to switch\ntheir POKéMON in and out.\pTRAINERS are otherwise forbidden to\ncommand their POKéMON.\pThe POKéMON are to behave according\nto their nature and battle on their own.\pYou must put your trust in your\nPOKéMON and watch over them.\pIf you achieve the honor of beating\nthree TRAINERS in succession,\lwe will present you with a prize.\pIf you want to interrupt your\nchallenge, please save the game.\pIf you don't save before interrupting,\nyou will be disqualified.$
+
+## VerdanturfTown_BattleTentLobby_Text_ReturnFortified | data/text/battle_tent.inc:183 | px=140
+KO: 자신의 마음과 포켓몬을 단련하고 나서\n다시 오도록 하게나...$
+EN: When you have fortified your heart\nand POKéMON, you must return.$
+
+## VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLv50 | data/text/battle_tent.inc:193 | px=92
+KO: 자네...\p도전할 수 있는 포켓몬이\n3마리는 필요하다네!\p도전하려면\n종류가 다른 포켓몬을\l3마리 준비해 주게.\p또한 지니게 할 도구도\n모두 다른 도구여야 하네.\p알{STR_VAR_1}\p준비되면 다시 와 주게나.$
+EN: Sigh…\pYou do not have the three POKéMON\nrequired for the challenge.\pTo enter, you must provide three\ndifferent kinds of POKéMON.\pThey also must not be holding\nthe same kinds of items.\pEGGS{STR_VAR_1} ineligible.\pCome back when you have made\nyour preparations.$
+
+## VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen | data/text/battle_tent.inc:205 | px=92
+KO: 자네...\p도전할 수 있는 포켓몬이\n3마리는 필요하다네!\p도전하려면\n종류가 다른 포켓몬을\l3마리 준비해 주게.\p또한 지니게 할 도구도\n모두 다른 도구여야 하네.\p알{STR_VAR_1}\p준비되면 다시 와 주게나.$
+EN: Sigh…\pYou do not have the three POKéMON\nrequired for the challenge.\pTo enter, you must provide three\ndifferent kinds of POKéMON.\pThey also must not be holding\nthe same kinds of items.\pEGGS{STR_VAR_1} ineligible.\pCome back when you have made\nyour preparations.$
+
+## VerdanturfTown_BattleTentLobby_Text_SelectThreeMons | data/text/battle_tent.inc:217 | px=78
+KO: 그럼 도전할 포켓몬을\n3마리 고르게나.$
+EN: Good. Now, you must select your\nthree POKéMON.$
+
+## VerdanturfTown_BattleTentLobby_Text_SaveBeforeChallenge | data/text/battle_tent.inc:221 | px=127
+KO: 배틀텐트로 가기 전에\n리포트를 작성할 건데 괜찮겠는가?$
+EN: I must save before I show you to\nthe BATTLE TENT. Is that okay?$
+
+## VerdanturfTown_BattleTentLobby_Text_NowFollowMe | data/text/battle_tent.inc:225 | px=60
+KO: 그럼\n나를 따라오게...$
+EN: Good.\nNow, follow me.$
+
+## VerdanturfTown_BattleTentLobby_Text_ResultsWillBeRecorded | data/text/battle_tent.inc:229 | px=130
+KO: 좋은 구경을 했구먼\p그럼 성적을 리포트에 작성하겠네...\n잠시 기다려 주게...$
+EN: I feel privileged for having seen\nyour POKéMON's exploits.\pThe results will be recorded.\nI must ask you to briefly wait.$
+
+## VerdanturfTown_BattleTentLobby_Text_AchievedThreeWinStreak | data/text/battle_tent.inc:234 | px=121
+KO: 3연승 달성이라니...\p자네와 포켓몬의 마음속 유대감은\n진짜로구먼...$
+EN: To achieve a 3-win streak…\pThe bonds that bind your heart with\nyour POKéMON seem firm and true.$
+
+## VerdanturfTown_BattleTentLobby_Text_FeatWillBeRecorded | data/text/battle_tent.inc:239 | px=105
+KO: 성적을 리포트에 작성할 테니\n잠시 기다려 주게...$
+EN: Your feat will be recorded.\nI must ask you to briefly wait.$
+
+## VerdanturfTown_BattleTentLobby_Text_PresentYouWithPrize | data/text/battle_tent.inc:243 | px=84
+KO: 3연승을 거둔 기념으로\n이 상을 주겠네.$
+EN: For the feat of your 3-win streak,\nwe present you with this prize.$
+
+## SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent | data/text/battle_tent.inc:249 | px=90
+KO: 배틀텐트에 어서 오세요!\p배틀트레이드의\n안내를 하고 있습니다!$
+EN: Welcome to the BATTLE TENT!\pI am your guide to the Battle Swap\nTournament.$Welcome to the BATTLE TENT\nSLATEPORT SITE!\pI am your guide to the Battle Swap\nTournament.$
+
+## Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers | data/text/berries.inc:188 | px=92
+KO: 언니들을 본받아서\n열심히 꽃을 키우고 있어.\p\n자! 이거 줄게!$
+EN: I'm trying to be like my big sisters.\nI'm growing flowers, too!\pHere you go!\nIt's for you!$
+
+## Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries | data/text/berries.inc:194 | px=148
+KO: 나무열매는 심어서 자라게 하거나\n포켓몬한테 지니게 할 수 있어.\p그런데 최근에는 여러 나무열매를 섞으면\n포켓몬의 과자를 만들어주는 기계가\l있다고 하더라고\p나도 과자 먹고 싶어-$
+EN: You can plant a BERRY and grow it big,\nor you can make a POKéMON hold it.\pBut now they have a machine that mixes\nup different BERRIES and makes candies\lfor POKéMON.\pI want some candy, too.$
+
+## BerryBlender_Text_BlendWithTheBlendMaster | data/text/blend_master.inc:1 | px=130
+KO: 명인: 그래 내가 바로!\n블렌드 명인일세!\p함께 돌려서\n내 훌륭한 기술을 보는 게 좋을 걸세$
+EN: BLEND MASTER: Indeed I am!\nThe BLEND MASTER am I!\pBlend with me, and you shall witness\nthe mastery I bring to blending!$
+
+## BerryBlender_Text_SeeMyMasteryInAction | data/text/blend_master.inc:7 | px=125
+KO: 명인: 흐으으음! 그대\n내 훌륭한 기술을 보고 싶은 겐가?$
+EN: BLEND MASTER: Hmmm! So, you wish to\nsee my mastery in action?$
+
+## BerryBlender_Text_TooBusyNowIsee | data/text/blend_master.inc:11 | px=95
+KO: 흐으으음!\p지금은 바쁜 듯하구먼!\p안심하는 좋다네!\n나는 오늘 쭉 여기 있겠네.\l볼일이 있다면 바로 오게!$
+EN: Hmmm!\pSo, you are too busy now, I see!\pBut fear not!\nI shall be here all day!\lHurry back from your errand!$
+
+## BerryBlender_Text_BlendMasterNoBerries | data/text/blend_master.inc:18 | px=117
+KO: 흐으으음! 그대\p나무열매를 지니고 있지 않구먼!\p나는 오늘 쭉 여기 있을 테니\n빨리 나무열매를 찾아서 오게나!$
+EN: Hmmm!\pYou haven't got a single BERRY!\pI shall be here all day!\nHurry back with some BERRIES!$
+
+## BerryBlender_Text_BlendMasterKnowHowToMakePokeblocks | data/text/blend_master.inc:24 | px=102
+KO: 그렇지!\n그렇지!\p그나저나 자네...\n당연히 포켓몬스낵을 만드는\l방법은 알고 있겠지?$
+EN: Of course!\nOf course!\pIncidentally…\nYou do know how to blend {POKEBLOCK}S\lfrom BERRIES?$
+
+## BerryBlender_Text_BlendMasterExplainBerryBlending | data/text/blend_master.inc:31 | px=93
+KO: 흐으으음!\p뭐어 간단한 걸세!\p나무열매블렌더의 마크가\n자신이 있는 쪽으로 오면\l버튼을 누르는 게 다라네!\p내 완벽한 손짓을 본다면\n바로 알 수 있을 걸세!$
+EN: Hmmm!\pAh, but it is a simple process!\pWhen the BLENDER's arrow comes to\nyour marker, just press the A Button.\pThat's all you have to do.\pWhen you see how precisely I press\nthe A Button, you will understand.$
+
+## BerryBlender_Text_BlendMasterLetsBerryBlender | data/text/blend_master.inc:40 | px=79
+KO: 좋네!\p그럼 시작해 봅세!\p명인과 함께\n렛츠 나무열매블렌더!$
+EN: Fine!\pLet's get started, then!\pAll together with the BLEND MASTER,\nlet's BERRY BLENDER!$
+
+## BerryBlender_Text_BlendMasterNoPokeblockCase | data/text/blend_master.inc:46 | px=110
+KO: 흐으으음!\p그대 포켓몬스낵케이스를\n아직 가지고 있지 않구먼!\p나는 오늘 쭉 여기 있을 테니\n포켓몬스낵케이스를 얻고 나서\l다시 오게나!$
+EN: Hmmm!\pYou don't appear to have gotten\nthe {POKEBLOCK} CASE!\pI shall be here all day!\nObtain the {POKEBLOCK} CASE and hurry back!$
+
+## BerryBlender_Text_BlendMasterPokeblockCaseFull | data/text/blend_master.inc:54 | px=103
+KO: 흐으으음!\p그대 포켓몬스낵케이스가\n가득 찬 모양이구먼!\p나는 오늘 쭉 여기 있을 테니\n포켓몬스낵을 줄이고 나서\l다시 오게나!$
+EN: Hmmm!\pYour {POKEBLOCK} CASE appears to be full!\pI shall be here all day!\nUse some {POKEBLOCK}S and hurry back!$
+
+## CableClub_Text_WelcomeWhichCableClubService | data/text/cable_club.inc:1 | px=100
+KO: 통신케이블 클럽에\n잘 오셨습니다!\p어느 쪽을 이용하겠습니까?$
+EN: Welcome to the POKéMON CABLE\nCLUB.\pWhich of our services do you wish\nto use?$
+
+## CableClub_Text_NeedTwoMonsForDoubleBattle | data/text/cable_club.inc:26 | px=108
+KO: 더블배틀에서는 2마리 이상의\n포켓몬이 필요합니다.$
+EN: For a DOUBLE BATTLE, you must\nhave at least two POKéMON.$
+
+## CableClub_Text_NeedTwoMonsToTrade | data/text/cable_club.inc:30 | px=130
+KO: 교환을 하기 위해서는 2마리 이상의\n포켓몬을 지니고 있어야 합니다.$
+EN: For trading, you must have at\nleast two POKéMON with you.$
+
+## CableClub_Text_CantTradeEnigmaBerry | data/text/cable_club.inc:34 | px=78
+KO: {STR_VAR_1}열매를 지닌 포켓몬은\n교환할 수 없습니다!$
+EN: A POKéMON holding the {STR_VAR_1}\nBERRY can't be traded.$
+
+## gText_PleaseWaitForLink | data/text/cable_club.inc:38 | px=86
+KO: 그대로 기다려 주십시오\nB 버튼...그만둔다.$
+EN: Please wait.\n… … B Button: Cancel$
+
+## CableClub_Text_PleaseEnter | data/text/cable_club.inc:61 | px=94
+KO: 그럼 방으로 들어가십시오$
+EN: Please enter.$
+
+## CableClub_Text_DirectYouToYourRoom | data/text/cable_club.inc:64 | px=86
+KO: 그럼\n방으로 안내하겠습니다.$
+EN: I'll direct you to your room now.$
+
+## Text_SomeoneIsNotReadyToLink | data/text/cable_club.inc:68 | px=84
+KO: 친구의 준비가\n되지 않은 것 같습니다.\p준비를 마치면\n다시 와주십시오$
+EN: Someone is not ready to link.\pPlease come back after everyone\nhas made preparations.$
+
+## Text_LinkErrorPleaseReset | data/text/cable_club.inc:74 | px=97
+KO: 통신 에러입니다.\n리셋한 후 다시 해주십시오$
+EN: Sorry, we have a link error…\nPlease reset and try again.$
+
+## Text_PlayersMadeDifferentSelections | data/text/cable_club.inc:78 | px=65
+KO: 서로 선택한 것이\n다른 것 같습니다.$
+EN: The link partners appear to have\nmade different selections.$
+
+## CableClub_Text_PleaseVisitAgain | data/text/cable_club.inc:82 | px=89
+KO: 그럼 또 방문해 주십시오$
+EN: Please do visit again.$
+
+## CableClub_Text_IncorrectNumberOfParticipants | data/text/cable_club.inc:85 | px=59
+KO: 참가한 인원수가\n맞지 않습니다.$
+EN: The number of participants is\nincorrect.$
+
+## CableClub_Text_CantSingleBattleWithXPlayers | data/text/cable_club.inc:89 | px=67
+KO: 싱글배틀은 {STR_VAR_1}명이서\n즐길 수 없습니다!$
+EN: The SINGLE BATTLE Mode can't be\nplayed by {STR_VAR_1} players.$
+
+## CableClub_Text_CantDoubleBattleWithXPlayers | data/text/cable_club.inc:93 | px=67
+KO: 더블배틀은 {STR_VAR_1}명이서\n즐길 수 없습니다!$
+EN: The DOUBLE BATTLE Mode can't be\nplayed by {STR_VAR_1} players.$
+
+## CableClub_Text_NeedFourPlayers | data/text/cable_club.inc:97 | px=103
+KO: 참가 인원수가 4명이 아니면\n대전할 수 없습니다!$
+EN: There must be four players to play\nthis Battle Mode.$
+
+## CableClub_Text_PleaseConfirmNumberAndRestart | data/text/cable_club.inc:101 | px=108
+KO: 다시 한 번 인원수를 확인하고\n처음부터 다시 해주십시오$
+EN: Please confirm the number of\nplayers and start again.$
+
+## BattleColosseum_2P_Text_TakePlaceStartBattle | data/text/cable_club.inc:127 | px=86
+KO: 정해진 자리에 서서\n대전을 시작해 주십시오$
+EN: Please take your place and start\nyour battle.$
+
+## TradeCenter_Text_TakeSeatStartTrade | data/text/cable_club.inc:131 | px=86
+KO: 정해진 자리에 서서\n교환을 시작해 주십시오$
+EN: Please take your seat and start\nyour trade.$
+
+## CableClub_Text_TrainerCardDataOverwritten | data/text/cable_club.inc:138 | px=74
+KO: 트레이너카드의\n기록을 다시 씁니다!$
+EN: The TRAINER CARD data will\nbe overwritten.$
+
+## CableClub_Text_HopeToSeeYouAgain | data/text/cable_club.inc:142 | px=66
+KO: 또 이용해 주세요!$
+EN: I hope to see you again!$
+
+## CableClub_Text_NotSetUpForFarAwayRegion | data/text/cable_club.inc:145 | px=82
+KO: 손님\n죄송합니다.\p먼 지방의 분과\n포켓몬을 교환하는 건\l아직 할 수 없습니다...$
+EN: I'm awfully sorry.\pWe're not set up to conduct trades\nwith TRAINERS far away in another\lregion yet…$
+
+## CableClub_Text_OtherTrainerNotReady | data/text/cable_club.inc:152 | px=84
+KO: 상대의 준비가\n되지 않은 것 같습니다.$
+EN: The other TRAINER is not ready.$
+
+## CableClub_Text_YouHaveAMonThatCantBeTaken | data/text/cable_club.inc:156 | px=70
+KO: 데려갈 수 없는\n포켓몬이 있습니다.$
+EN: You have at least one POKéMON\nthat can't be taken.$
+
+## CableClub_Text_CantMixWithJapaneseGame | data/text/cable_club.inc:167 | px=102
+KO: 손님 죄송합니다.\n전송 에러가 발생했습니다.\p일어판 루비나 사파이어와는\n레코드를 섞을 수 없습니다.\p또한 일어판 에메랄드나\n해외의 루비나 사파이어와도\l레코드를 섞을 수 없습니다.$
+EN: Sorry, there is a transmission error.\pYou may not mix records with  \nJapanese Ruby or Sapphire games.\pAlso, you can't mix records with\nJapanese Emerald and overseas Ruby\lor Sapphire games at the same time.$
+
+## CableClub_Text_AdapterNotConnected | data/text/cable_club.inc:176 | px=89
+KO: 무선어댑터가\n연결되어 있지 않습니다.$
+EN: The Wireless Adapter is not\nconnected properly.$
+
+## CableClub_Text_ParticipantsStepUpToCounter | data/text/cable_club.inc:180 | px=86
+KO: 참가하고 싶은 사람은\n카운터에 들어오십시오.$
+EN: Participants are asked to step up\nto the reception counter.$
+
+## CableClub_Text_NeedBerryForBerryCrush | data/text/cable_club.inc:224 | px=124
+KO: 나무열매를 지니고 있지 않으면\n나무열매크러시는 할 수 없습니다.$
+EN: To use the BERRY CRUSH service,\nyou must have at least one BERRY.$
+
+## CableClub_Text_NeedTwoMonsForUnionRoom | data/text/cable_club.inc:228 | px=86
+KO: 유니언 룸에 들어가려면\n2마리 이상의 포켓몬을\l지니고 와주십시오$
+EN: To enter the UNION ROOM, you must\nhave at least two POKéMON.$
+
+## CableClub_Text_NoEnigmaBerryInUnionRoom | data/text/cable_club.inc:233 | px=125
+KO: {STR_VAR_1}열매를 지닌\n포켓몬을 데리고 계신 분은\l유니언 룸에 들어갈 수 없습니다...$
+EN: No POKéMON holding the {STR_VAR_1}\nBERRY may enter the UNION ROOM.$
+
+## CableClub_Text_UnionRoomAdapterNotConnected | data/text/cable_club.inc:238 | px=89
+KO: 여기는\n포켓몬 무선 클럽\l유니언 룸입니다.\p무선어댑터가\n연결되어 있지 않습니다.\p다음에 와주십시오$
+EN: This is the POKéMON WIRELESS CLUB\nUNION ROOM.\pUnfortunately, your Wireless\nAdapter is not connected properly.\pPlease do come again.$
+
+## CableClub_Text_WelcomeWhichDirectCornerRoom | data/text/cable_club.inc:341 | px=117
+KO: 포켓몬 무선 클럽\n다이렉트 코너에 잘 오셨습니다!\p이쪽에서는 친구와 직접\n교류할 수 있습니다.\p어느 방에 들어가겠습니까?$
+EN: Welcome to the POKéMON WIRELESS\nCLUB DIRECT CORNER.\pYou may interact directly with\nyour friends here.\pWhich room would you like to\nenter?$
+
+## CableClub_Text_TradePokemon | data/text/cable_club.inc:348 | px=73
+KO: 교환을 하겠습니까?$
+EN: Would you like to trade POKéMON?$
+
+## CableClub_Text_PlayWhichBattleMode | data/text/cable_club.inc:351 | px=92
+KO: 어느 대전을 하겠습니까?$
+EN: Which Battle Mode would you like\nto play?$
+
+## CableClub_Text_AccessRecordCorner | data/text/cable_club.inc:354 | px=97
+KO: 레코드코너를 하겠습니까?$
+EN: Would you like to access\nthe RECORD CORNER?$
+
+## CableClub_Text_UseBerryCrush | data/text/cable_club.inc:357 | px=113
+KO: 나무열매크러시를 하겠습니까?$
+EN: Would you like to use the\nBERRY CRUSH System?$
+
+## CableClub_Text_ExplainBattleModes | data/text/cable_club.inc:360 | px=109
+KO: 대전에는 3종류의\n모드가 있습니다.\p싱글배틀은 배틀하는 곳에\n포켓몬을 1마리 내보내서\l두 명이서 대전합니다.\p더블배틀은 배틀하는 곳에\n포켓몬을 2마리씩 내보내서\l두 명이서 대전합니다.\p멀티배틀은 배틀하는 곳에\n4명이서 포켓몬을 1마리씩\l내보내서 2대2로 대전합니다.$
+EN: There are three Battle Modes.\pSINGLE BATTLE is for two TRAINERS\nwith one or more POKéMON each.\pEach TRAINER can have one POKéMON\nin battle at a time.\pDOUBLE BATTLE is for two TRAINERS\nwith two or more POKéMON each.\pEach TRAINER will send out two\nPOKéMON in battle at a time.\pMULTI BATTLE is for four TRAINERS\nwith one or more POKéMON each.\pEach TRAINER can have one POKéMON\nin battle at a time.$
+
+## CableClub_Text_ChooseGroupLeaderOfTwo | data/text/cable_club.inc:373 | px=128
+KO: 두 명 중 한 명이\n“리더가 된다”를 선택하고\p다른 한 명은 “그룹에 들어간다”를\n선택해 주십시오$
+EN: Please decide which of you two\nwill become the LEADER.\pThe other player must then choose\n“JOIN GROUP.”$
+
+## CableClub_Text_ChooseGroupLeaderOfFour | data/text/cable_club.inc:379 | px=125
+KO: 4명이 의논해서\n한 명이 그룹의\l리더가 되어 주십시오\p다른 사람은 “그룹에 들어간다”를\n선택해 주십시오$
+EN: Please decide which of you four\nwill become the GROUP LEADER.\pThe other players must then choose\n“JOIN GROUP.”$
+
+## CableClub_Text_ChooseGroupLeader | data/text/cable_club.inc:386 | px=113
+KO: 모두 의논해서 한 명이\n그룹의 리더가 되어 주십시오\p다른 사람은 그룹에 들어간다를\n선택해 주십시오$
+EN: Please decide which of you will\nbecome the GROUP LEADER.\pThe other players must then choose\n“JOIN GROUP.”$
+
+## CableClub_Text_WelcomeUnionRoomEnter | data/text/cable_club.inc:392 | px=121
+KO: 포켓몬 무선 클럽\n유니언 룸에 잘 오셨습니다!\p여기에서는 전혀 모르는 친구들과\n교류할 수 있습니다.\p방에 들어가겠습니까?$
+EN: Welcome to the POKéMON WIRELESS\nCLUB UNION ROOM.\pYou may interact directly with\nother TRAINERS here, some of\lwhom you may not even know.\pWould you like to enter the ROOM?$
+
+## CableClub_Text_UnionRoomInfo | data/text/cable_club.inc:399 | px=115
+KO: 유니언 룸으로 들어가면\n근처에서 유니언 룸에\l입장한 사람이 나타납니다.\p간단한 인사를 하거나\p레벨 30까지의 포켓몬 2마리로\n1대1 대전\p2명부터 5명까지 동시에\n대화할 수 있는 채팅\p그리고 등록시킨\n포켓몬 교환을 할 수 있습니다.\p방에 들어가겠습니까?$
+EN: The TRAINERS in the UNION ROOM\nwill be those players around you\lwho have also entered the ROOM.\pYou may do all sorts of things\nhere, such as exchanging greetings.\pYou may enter two POKéMON up to\nLv. 30 for a one-on-one battle.\pYou may take part in a chat with\ntwo to five people.\pOr, you may register a POKéMON for\ntrade.\pWould you like to enter the ROOM?$
+
+## CableClub_Text_EnjoyUnionRoom | data/text/cable_club.inc:412 | px=94
+KO: 그럼 유니언 룸에서\n즐거운 시간을 보내십시오$
+EN: I hope you enjoy your time in\nthe UNION ROOM.$
+
+## CableClub_Text_FirstTimeRightThisWay | data/text/cable_club.inc:416 | px=73
+KO: 안녕하세요!\p무선 통신이\n처음이신 분이군요?\p저는 안내원인\n청채라고 합니다.\p포켓몬센터 2층의\n안내를 맡고 있으니\l이쪽으로 와주세요!$
+EN: Hello!\nMy name is TEALA.\pThis must be your first time\nup here.\pI'll show you how the Wireless\nCommunication System works.\pFirst, I need to show you this\nfloor of our POKéMON CENTER.\pRight this way, please.$
+
+## CableClub_Text_ExplainWirelessClubFirstTime | data/text/cable_club.inc:426 | px=119
+KO: 이쪽 2층에는\n두 개의 방이 있습니다.\p첫 번째는 왼쪽 방\n유니언 룸!\p근처에서\n유니언 룸에 입장한\l전혀 모르는 친구와\l여러 대화를\l나눌 수 있습니다.\p두 번째는 오른쪽 방\n다이렉트 코너!\p당신이 알고 있는 친구와\n포켓몬 교환이나\l대전 등 즐거운 일들을\l할 수 있습니다!\p만약 무선어댑터가\n연결되어 있지 않더라도\p오른쪽 방에서\n케이블 통신을 즐길 수 있습니다.\p그럼\p무선 통신을\n즐겨 주십시오!$
+EN: On the top floor, there are two\nrooms.\pFirst, the room on the left.\nIt's the UNION ROOM.\pYou may link up with TRAINERS\naround you who have also entered\lthe UNION ROOM.\pWith them, you may do things like\nchat, battle, and trade.\pSecond, the room on the right is\nthe DIRECT CORNER.\pYou may trade or battle POKéMON\nwith your friends in this room.\pIf the Wireless Adapter isn't\nconnected, you may still link up\lusing a GBA Game Link cable.\pIf that is the case, you must go\nto the DIRECT CORNER.\pI hope you enjoy the Wireless \nCommunication System.$
+
+## CableClub_Text_AskAboutLinking | data/text/cable_club.inc:450 | px=119
+KO: 안녕하세요! {PLAYER}님!\p포켓몬센터 2층의 안내를\n맡고 있는 청채라고 합니다.\p통신에 대해\n뭔가 궁금하신 점이 있으십니까?$
+EN: Hello, {PLAYER}!\pIt's me, TEALA, the POKéMON\nCENTER 2F attendant.\pIs there something you needed to\nask me about linking?$
+
+## CableClub_Text_ExplainWirelessClub | data/text/cable_club.inc:457 | px=119
+KO: 포켓몬 무선 클럽의\n이용 방법을 설명합니다!\p이쪽 2층에는\n두 개의 방이 있습니다.\p첫 번째는 왼쪽 방\n유니언 룸!\p근처에서\n유니언 룸에 입장한\l전혀 모르는 친구와\l여러 대화를\l나눌 수 있습니다.\p두 번째는 오른쪽 방\n다이렉트 코너!\p당신이 알고 있는 친구와\n포켓몬 교환이나\l대전 등 즐거운 일들을\l할 수 있습니다!\p만약 유니언 룸이나\n다이렉트 코너에서\l친구를 찾지 못했을 때는\p조금 더 친구에게\n다가가 주세요.\p또 무선어댑터가\n연결되어 있지 않더라도\p오른쪽 방에서\n케이블 통신을 즐길 수 있습니다.\p그럼\p무선 통신을\n즐겨 주십시오!$
+EN: Let me explain how the POKéMON\nWIRELESS CLUB works.\pOn this, the top floor, there are\ntwo rooms.\pFirst, the room on the left.\nIt's the UNION ROOM.\pYou may link up with TRAINERS\naround you who have also entered\lthe UNION ROOM.\pWith them, you may do things like\nchat, battle, and trade.\pSecond, the room on the right is\nthe DIRECT CORNER.\pYou may trade or battle POKéMON\nwith your friends in this room.\pSometimes, you may not be able to\nfind your friends in the UNION ROOM\lor the DIRECT CORNER.\pIn that case, please move closer\nto your friends.\pIf the Wireless Adapter isn't\nconnected, you may still link up\lusing a GBA Game Link cable.\pIf that is the case, you must go\nto the D
+
+## CableClub_Text_HopeYouEnjoyWirelessSystem | data/text/cable_club.inc:488 | px=94
+KO: 포켓몬 무선 클럽에서\n즐거운 시간을 보내십시오$
+EN: I hope you enjoy the Wireless\nCommunication System.$
+
+## Text_PictureBookShelf | data/text/check_furniture.inc:1 | px=132
+KO: 포켓몬 그림책이 죽 진열되어 있다!!$
+EN: There's a set of POKéMON picture books.$
+
+## Text_BookShelf | data/text/check_furniture.inc:4 | px=85
+KO: 다양한 책이 가득 있다!$
+EN: It's filled with all sorts of books.$
+
+## Text_PokemonCenterBookShelf | data/text/check_furniture.inc:7 | px=109
+KO: 포켓몬 잡지가 진열되어 있다!\p...“포켓몬의 친구”\n...“포켓몬수첩”\l...“귀여운 포켓몬”$
+EN: POKéMON magazines!\nPOKéMON PAL…\pPOKéMON HANDBOOK…\nADORABLE POKéMON…$
+
+## Text_Vase | data/text/check_furniture.inc:13 | px=101
+KO: 비싸 보이는 항아리가 있다!\n들여다보니...\p안은 텅 비었다!$
+EN: This vase looks expensive…\nPeered inside…\pBut, it was empty.$
+
+## Text_EmptyTrashCan | data/text/check_furniture.inc:18 | px=93
+KO: 쓰레기통 안은 텅 비었다!$
+EN: It's empty.$
+
+## Text_ShopShelf | data/text/check_furniture.inc:21 | px=94
+KO: 가지각색의 포켓몬 상품이\n빽빽하게 진열되어 있다!$
+EN: The shelves brim with all sorts of\nPOKéMON merchandise.$
+
+## Text_Blueprint | data/text/check_furniture.inc:25 | px=93
+KO: 무언가의 설계도...?\n봐도 뭐가 뭔지 모르겠다!$
+EN: A blueprint of some sort?\nIt's too complicated!$
+
+## EventTicket_Text_SouthernIslandSailBack | data/text/event_ticket_1.inc:24 | px=122
+KO: 아무것도 없는 시시한 섬이구만...\p담청시티로 돌아갈래?$
+EN: Aye, mate, there's nothing here to\nsee or do on this forgettable island.\pWhat say we sail back to OLIVINE?$Aye, mate, there's nothing here to\nsee or do on this forgettable island.\pWhat say we sail back to LILYCOVE?$
+
+## FarawayIsland_Entrance_Text_SailorReturn | data/text/event_ticket_2.inc:34 | px=92
+KO: 하선박사님은 정말\n변덕스러운 분이라니까...\p담청시티로 돌아갈래?$
+EN: CAPT. BRINEY can be so maddeningly\nfickle…\pDo you want to return to LILYCOVE?$
+
+## BirthIsland_Harbor_Text_SailorReturn | data/text/event_ticket_2.inc:43 | px=109
+KO: 정말 이상한 모양의 섬이구나!\n담청시티로 돌아갈래?$
+EN: What an oddly shaped island, eh?\nDo you want to return to LILYCOVE?$
+
+## FarawayIsland_Interior_Text_Mew | data/text/event_ticket_2.inc:78 | px=17
+KO: 뮤...$
+EN: Myuu…$
+
+## MatchCall_Text_Mom3 | data/text/match_call.inc:2035 | px=100
+KO: 엄마: {PLAYER}{K_AYA}...\n집이나 엄마는 걱정하지 마.\p러닝슈즈가 다 닳도록\n마음껏 돌아다니렴!$
+EN: MOM: {PLAYER}…\nDon't worry about me or the house.\pWear those RUNNING SHOES until\nthey fall apart, honey!$
+
+## MatchCall_Text_Baoba1 | data/text/match_call.inc:2041 | px=109
+KO: 바오바: {PLAYER}{K_AYA}!\n사파리존이 거의 다 되었단다!\p완성되면 제일 먼저\n연락하마!$
+EN: BAOBA: {PLAYER}!\nThe SAFARI ZONE is nearly ready!\pI'll call you first thing when\nit's finished!$
+
+## MatchCall_Text_Baoba2 | data/text/match_call.inc:2047 | px=98
+KO: 바오바: {PLAYER}{K_AYA}!\p사파리존이 문을 열었단다!\n언제든 놀러오게나!$
+EN: BAOBA: {PLAYER}!\nThe SAFARI ZONE is open! Come\panytime!$
+
+## MoveTutor_Text_SwaggerTeach | data/text/move_tutors.inc:5 | px=105
+KO: 흐흐-음\n내 포켓몬은 굉장하다구!\l어떤 포켓몬보다도 멋져!\p...라고 뽐냈는데\n회장님이 화냈어\p이제 뽐내지 않기로 했으니까\n대신 네 포켓몬에게\l뽐내기 기술을 알려줄게$
+EN: Heh! My POKéMON totally rules!\nIt's cooler than any POKéMON!\pI was lipping off with a swagger in\nmy step like that when the CHAIRMAN\lchewed me out.\pThat took the swagger out of my step.\pIf you'd like, I'll teach the move\nSWAGGER to a POKéMON of yours.$
+
+## MoveTutor_Text_SwaggerDeclined | data/text/move_tutors.inc:15 | px=65
+KO: 에-\n뭐야 붙임성 없네.$
+EN: What, no? Can't you get into\nthe spirit of things?$
+
+## MoveTutor_Text_SwaggerWhichMon | data/text/move_tutors.inc:19 | px=103
+KO: 오우!\n어느 포켓몬이 뽐내고 싶대?$
+EN: All right, which POKéMON wants to\nlearn how to SWAGGER?$
+
+## MoveTutor_Text_SwaggerTaught | data/text/move_tutors.inc:23 | px=103
+KO: 다음부턴 뽐내지 말고\n자랑하는 걸로 끝내야겠다...$
+EN: I'll just praise my POKéMON from now\non without the swagger.$
+
+## MoveTutor_Text_RolloutTeach | data/text/move_tutors.inc:27 | px=111
+KO: 있지 여기서 저쪽을 향해서\n한 번도 방향을 바꾸지 않고 쭉\l걸어갈 수 있단 거 알았어?\l나라면 굴러갈 수 있을지도...!\p네 포켓몬도 굴러 볼래?\n구르기를 알려줄게$
+EN: Did you know that you can go from\nhere a long way in that direction\lwithout changing direction?\pI might even be able to roll\nthat way.\pDo you think your POKéMON will\nwant to roll, too?\pI can teach one the move ROLLOUT\nif you'd like.$
+
+## MoveTutor_Text_RolloutDeclined | data/text/move_tutors.inc:35 | px=90
+KO: 사양하지 않아도 되는데!\n데굴 데굴$
+EN: You don't need to be shy about it.\nLet's roll!$
+
+## MoveTutor_Text_RolloutWhichMon | data/text/move_tutors.inc:39 | px=127
+KO: 에헤헤 좋아!\n나하고 똑 닮은 포켓몬이면 좋겠다.$
+EN: Ehehe, sure thing! It'd be great if\nthe POKéMON looked like me.$
+
+## MoveTutor_Text_RolloutTaught | data/text/move_tutors.inc:43 | px=92
+KO: 풀밭에서 구르면 행복해-\n데굴 데굴$
+EN: Rolling around in the grass makes me\nhappy. Come on, let's roll!$
+
+## MoveTutor_Text_FuryCutterTeach | data/text/move_tutors.inc:47 | px=114
+KO: 같은 기술을 말이야\n계속해서 몇 번이고 쓰면\l점점 강해지는 기술이 있어!\l게다가 벌레타입이라 멋있다구!\p연속자르기라고 하는데\n배우게 해 볼래?$
+EN: There's a move that gets stronger\nwhen you keep using it in a row.\pIt's a BUG-type move, and it is\nwickedly cool.\pIt's called FURY CUTTER.\nWant me to teach it to a POKéMON?$
+
+## MoveTutor_Text_FuryCutterDeclined | data/text/move_tutors.inc:55 | px=65
+KO: 마음이 안 맞았네.$
+EN: We're not on the same wavelength.$
+
+## MoveTutor_Text_FuryCutterWhichMon | data/text/move_tutors.inc:58 | px=116
+KO: 와-아!\n그럼 배우게 할 포켓몬을 알려줘$
+EN: Yay!\nShow me which POKéMON I should teach.$
+
+## MoveTutor_Text_FuryCutterTaught | data/text/move_tutors.inc:62 | px=108
+KO: 연속으로 맞힐지 못할지\n스릴이 있어서 즐겁단 말이지.$
+EN: I get a thrill watching to see if\nthe move keeps hitting in succession!$
+
+## MoveTutor_MimicTeach | data/text/move_tutors.inc:66 | px=113
+KO: 오오 젊은이!\n나도 꼬맹이지만\l이 마을의 할아버지와 할머니의\l말투를 흉내내고 있다네.\p어떤가? 젊은\n자네의 포켓몬에게 내가\l흉내내기를 가르쳐줄까?$
+EN: Ah, young one!\pI am also a young one, but I mimic\nthe styles and speech of the elderly\lfolks of this town.\pWhat do you say, young one?\nWould you agree to it if I were to\loffer to teach the move MIMIC?$
+
+## MoveTutor_MimicDeclined | data/text/move_tutors.inc:75 | px=117
+KO: 쳇 뭐야-!\n난 흉내내기를 가르치고 싶은데!$
+EN: Oh, boo! I wanted to teach MIMIC\nto your POKéMON!$
+
+## MoveTutor_Text_MimicWhichMon | data/text/move_tutors.inc:79 | px=113
+KO: 허허! 알겠네!\n배우게 할 포켓몬을 보여주게나$
+EN: Fwofwo! And so I shall!\nLet me see the POKéMON\lyou wish me to teach.$
+
+## MoveTutor_Text_MimicTaught | data/text/move_tutors.inc:83 | px=117
+KO: 흉내내기는 내 비장의 기술이지!\n너... 아니 자네가 나처럼\l잘 쓸 수 있을까?$
+EN: MIMIC is a move of great depth.\pCould you execute it to perfection\nas well as me…?$
+
+## MoveTutor_Text_MetronomeTeach | data/text/move_tutors.inc:88 | px=113
+KO: 아-앙 갖고 싶은 게 너무 많아!\n하지만 용돈을 다 써버렸어...\p손가락을 흔들어서 마법으로\n용돈이 나오면 좋을 텐데-!\l농담이야 에헤헤...\p어쩔 수 없지\n네 포켓몬에게\l손가락흔들기라도 가르쳐줄까?$
+EN: I want all sorts of things!\nBut I used up my allowance…\pWouldn't it be nice if there were\na spell that made money appear when\lyou waggle a finger?\pIf you want, I can teach your POKéMON\nthe move METRONOME.\pMoney won't appear, but your POKéMON\nwill waggle a finger. Yes?$
+
+## MoveTutor_Text_MetronomeDeclined | data/text/move_tutors.inc:98 | px=73
+KO: 그래\n하고 싶다면 다시 와$
+EN: Okay. I'll be here if you change\nyour mind.$
+
+## MoveTutor_Text_MetronomeWhichMon | data/text/move_tutors.inc:102 | px=74
+KO: 응! 그럼 가르쳐줄게\n어느 애가 좋을까?$
+EN: Okay! I'll teach it!\nWhich POKéMON should I teach?$
+
+## MoveTutor_Text_MetronomeTaught | data/text/move_tutors.inc:106 | px=121
+KO: 손가락흔들기를 쓰면 근사한 일이\n잔뜩 일어나-!\p우리도 쓸 수 있다면 좋을 텐데!$
+EN: When a POKéMON waggles its finger\nlike a METRONOME, all sorts of nice\lthings happen.\pWouldn't it be nice if we could\nuse it, too?$
+
+## MoveTutor_Text_SleepTalkTeach | data/text/move_tutors.inc:111 | px=124
+KO: 흥... 할멈도 참\n잠재파워 따위에\l의지하기는...\p나하고 같이 낮잠을 자고\n잠꼬대라도 하는 편이 즐거울 텐데\p이젠 네 포켓몬이라도 상관없다.\n잠꼬대를 배우게 해보지 않겠나?$
+EN: Humph! My wife relies on HIDDEN\nPOWER to stay awake.\pShe should just take a nap like I do,\nand SLEEP TALK.\pI can teach your POKéMON how to\nSLEEP TALK instead. Interested?$
+
+## MoveTutor_Text_SleepTalkDeclined | data/text/move_tutors.inc:120 | px=105
+KO: 그런가 그런가...\n다들 잠재파워가 좋은 거구먼$
+EN: Oh, fine, fine. You want to stay awake\nwith HIDDEN POWER, too…$
+
+## MoveTutor_Text_SleepTalkWhichMon | data/text/move_tutors.inc:124 | px=122
+KO: 오오! 뭘 좀 아는 꼬마구나!\n자 어느 포켓몬에게 가르칠 겐가?$
+EN: Ah, an appreciative child!\nWhich POKéMON should I teach?$
+
+## MoveTutor_Text_SleepTalkTaught | data/text/move_tutors.inc:128 | px=129
+KO: 난 할멈의 동전을\n한 번도 맞춘 적이 없다네...\l잠꼬대라도 좋으니 맞추면 좋겠구먼$
+EN: I've never once gotten my wife's\ncoin trick right.\pI would be happy if I got it right\neven as I SLEEP TALK…$
+
+## MoveTutor_Text_SubstituteTeach | data/text/move_tutors.inc:133 | px=137
+KO: 후우\n이렇게 옥상에서\l넓은 세계를 보고 있자니...\p내가 몇 명 더 있으면\n다양한 인생을 살아볼 수 있을 텐데-!\l라는 생각이 드네!\l말도 안 되는 얘기지만 우후후\p맞다 네 포켓몬!\n대타출동 배워보지 않을래?$
+EN: When I see the wide world from up\nhere on the roof…\pI think about how nice it would be\nif there were more than just one me\lso I could enjoy all sorts of lives.\pOf course it's not possible.\nGiggle…\pI know! Would you be interested in\nhaving a POKéMON learn SUBSTITUTE?$
+
+## MoveTutor_Text_SubstituteDeclined | data/text/move_tutors.inc:144 | px=102
+KO: 어머 그래?\n포켓몬이라면 자신의 분신을\l만들 수 있는데$
+EN: Oh, no?\pA POKéMON can make a copy of\nitself using it, you know.$
+
+## MoveTutor_Text_SubstituteWhichMon | data/text/move_tutors.inc:149 | px=84
+KO: 우후후\n어느 포켓몬으로 할래?$
+EN: Giggle…\nWhich POKéMON do you want me to\lteach SUBSTITUTE?$
+
+## MoveTutor_Text_SubstituteTaught | data/text/move_tutors.inc:153 | px=88
+KO: 우리 인간은\n자신의 인생을\l마음껏 즐겨야 돼!\l너도 그럴 수 있길 빌게!$
+EN: We human beings should enjoy our\nown lives to the utmost!\pI hope you'll get that way, too!$
+
+## MoveTutor_Text_DynamicPunchTeach | data/text/move_tutors.inc:159 | px=112
+KO: 더는 못하겠어!\n도무지 가망이 없잖아!\p나는 격투타입 트레이너라\n아무리 노력해도\l체육관에서 이길 수가 없어!\p으아! 펀치! 펀치! 펀치!\n펀치! 펀치! 펀치!\p뭐야! 그런 눈으로 보지 마!\n그냥 땅을 때리고 있을 뿐이야!\p아니면 네 포켓몬에게\n폭발펀치를 가르쳐 줄까?$
+EN: I can't do this anymore!\pIt's utterly hopeless!\pI'm a FIGHTING-type TRAINER,\nso I can't win at the GYM\lno matter how hard I try!\pArgh! Punch! Punch! Punch!\nPunch! Punch! Punch!\pWhat, don't look at me that way!\nI'm only hitting the ground!\pOr do you want me to teach your\nPOKéMON DYNAMICPUNCH?$
+
+## MoveTutor_Text_DynamicPunchDeclined | data/text/move_tutors.inc:172 | px=91
+KO: 젠장- 너까지\n날 바보 취급하는 거냐!?\l퍽퍽!$
+EN: Darn! You're even making fun of me?\nPunch! Punch! Punch!$
+
+## MoveTutor_Text_DynamicPunchWhichMon | data/text/move_tutors.inc:177 | px=142
+KO: 우오-! 정말이냐! 너 좋은 녀석이구나!\n어느 포켓몬에게 가르치면 돼?$
+EN: What? You do? You're a good person!\nWhich POKéMON should I teach?$
+
+## MoveTutor_Text_DynamicPunchTaught | data/text/move_tutors.inc:181 | px=106
+KO: 그 폭발펀치를 써서\n블루시티체육관에서 이겨 줘!$
+EN: I want you to win at the MOSSDEEP GYM\nusing that DYNAMICPUNCH!$
+
+## MoveTutor_Text_DoubleEdgeTeach | data/text/move_tutors.inc:185 | px=117
+KO: 하아...\p관장님은 정말\n사랑스럽고 멋진 분이야.\p하지만 그만큼 관장님의 관심을\n얻으려는 경쟁자도 많지.\p관장님은 이판사판태클처럼\n위험할 만큼 매력적이거든.\p나는 눈길조차 받지 못했어...\p부탁이야! 네 포켓몬에게\n이판사판태클을 가르치게 해 줘!$
+EN: Sigh…\pThe GYM LEADER is really\nlovably admirable.\pBut that also means I have many\nrivals for his attention.\pHe's got appeal with a DOUBLE-EDGE.\nI couldn't even catch his eye.\pPlease, let me teach your POKéMON\nthe move DOUBLE-EDGE!$
+
+## MoveTutor_Text_DoubleEdgeDeclined | data/text/move_tutors.inc:197 | px=95
+KO: 아 진짜!\n너한테도 차이는 거야 난?$
+EN: Oh…\nEven you rejected me…$
+
+## MoveTutor_Text_DoubleEdgeWhichMon | data/text/move_tutors.inc:201 | px=105
+KO: 응 그럼\n어느 포켓몬으로 할지 정해줘$
+EN: Okay, which POKéMON should I teach\nDOUBLE-EDGE?$
+
+## MoveTutor_Text_DoubleEdgeTaught | data/text/move_tutors.inc:205 | px=77
+KO: 이제 됐어!\n난 사랑을 버리고\l강한 여자가 될 거야!$
+EN: I won't live for love anymore!\nI'll become tough!$
+
+## MoveTutor_Text_ExplosionTeach | data/text/move_tutors.inc:210 | px=112
+KO: 난 이런 시골에서\n언제까지고 살 생각은\l전혀 없어-!\p두고 봐 언젠가 도시로 나가서\n콰광 하고 크게 터뜨릴 테니까!\p이봐! 너 들었다면\n활기차게 대폭발을 알려줄게!$
+EN: I don't intend to be going nowhere\nfast in the sticks like this forever.\pYou watch me, I'll get out to the city\nand become a huge hit.\pSeriously, I'm going to cause\na huge EXPLOSION of popularity!\pIf you overheard that, I'll happily\nteach EXPLOSION to your POKéMON!$
+
+## MoveTutor_Text_ExplosionDeclined | data/text/move_tutors.inc:219 | px=98
+KO: 야-!\n시골뜨기라고 거절하지 마!$
+EN: Gaah! You're turning me down because\nI live in the country?$
+
+## MoveTutor_Text_ExplosionWhichMon | data/text/move_tutors.inc:223 | px=101
+KO: 좋았어 콰광 하고 알려주지!\n어느 포켓몬한테 해줄까?$
+EN: Fine! An EXPLOSION it is!\nWhich POKéMON wants to blow up?$
+
+## MoveTutor_Text_ExplosionTaught | data/text/move_tutors.inc:227 | px=108
+KO: 언제나 포켓몬에게\n대폭발을 알려주지만\l정작 난 계속\l폭발하지 못하고 있지...\p이 마을에 계속 있고 싶으니까\n그런 걸지도 몰라...$
+EN: For a long time, I've taught POKéMON\nhow to use EXPLOSION, but I've yet\lto ignite my own EXPLOSION…\pMaybe it's because deep down,\nI would rather stay here…$
+
+## MoveTutor_Text_HeadbuttTeach | data/text/move_tutors.inc:235 | px=108
+KO: 뭐 하고 있냐고?\p박치기로 나무를 흔들고 있어.\n너도 포켓몬에게\l시켜볼 거면 가르쳐줄까?$
+EN: What am I doing?\pI'm shaking trees using HEADBUTT.\pDo you think your POKéMON will\nwant to HEADBUTT, too?\pI can teach one the move HEADBUTT\nif you'd like. It's fun!$
+
+## MoveTutor_Text_HeadbuttWhichMon | data/text/move_tutors.inc:241 | px=90
+KO: 헤헤, 좋아! 네 포켓몬이\n나와 닮았으면 좋겠는걸!$
+EN: Ehehe, sure thing! It'd be great if\nthe POKéMON looked like me.$
+
+## MoveTutor_Text_HeadbuttDeclined | data/text/move_tutors.inc:245 | px=93
+KO: 부끄러워하지 않아도 돼.\n우리 함께 박치기해 보자!$
+EN: You don't need to be shy about it.\nLet's butt heads!$
+
+## MoveTutor_Text_HeadbuttTaught | data/text/move_tutors.inc:249 | px=105
+KO: 박치기로 나무를 흔들면 가끔\n포켓몬이 떨어진단다!$
+EN: Rattle trees with HEADBUTT.\nSometimes, sleeping POKéMON fall out.$
+
+## gText_Oak_LateNight | data/text/oak_speech_hns.inc:1 | px=69
+KO: ..... ..... .....\n..... ..... .....\p으-음 음냐 음냐...\n..... ..... .....\p오잉? 이런 시간에\n손님이 왔는가...\p$
+
+## gText_Oak_Morning | data/text/oak_speech_hns.inc:10 | px=74
+KO: ..... ..... .....\n..... ..... .....\p으-음 음냐 음냐...\n..... ..... .....\p오잉? 밖은 완전히\n밝아져 있지 않은가!\p$
+
+## gText_Oak_Day | data/text/oak_speech_hns.inc:19 | px=116
+KO: ..... ..... .....\n..... ..... .....\p으-음 음냐 음냐...\n..... ..... .....\p뭐야! 벌써 시간이 이렇게 됐나!\n이런! 마냥 잠만 잔 것 같군!\p$
+
+## gText_Oak_Evening | data/text/oak_speech_hns.inc:28 | px=93
+KO: ..... ..... .....\n..... ..... .....\p흐음 슬슬\n해가 질 시간이 왔구나...\p...라며 넋 놓고 있을 때가\n아니구나!\p$
+
+## gText_Oak_Night | data/text/oak_speech_hns.inc:37 | px=94
+KO: ..... ..... .....\n..... ..... .....\p흐음 흐음 흠흠...\n..... ..... .....\p음? 어허 이런 미안 미안!\p지금 책을 읽고 있었단다.\p$
+
+## gText_Oak_Welcome | data/text/oak_speech_hns.inc:46 | px=120
+KO: 이야- 오래 기다리게 했구나!\p포켓몬스터의 세계에\n잘 왔다!\p내 이름은 오박사\p모두에게는 포켓몬 박사라고\n알려져 있단다.\p그건 그렇고 너는\n모험이 처음인 게냐?\p우선 내가\n이 세계에 대한 것을 가르쳐주마!\p$
+EN: Hi! Sorry to keep you waiting!\pWelcome to the world of POKéMON!\pMy name is OAK.\pPeople call me the POKéMON\nPROFESSOR.\p$
+
+## gText_Oak_MainSpeech | data/text/oak_speech_hns.inc:67 | px=122
+KO: 우리 인간은\n포켓몬과 사이좋게 살고 있지.\p함께 놀기도 하고\n힘을 합쳐 일하기도 하고\p그리고 포켓몬끼리 싸우게 하여\n유대감을 돈독히 다지기도 하고...\p나는 그런 포켓몬들을\n자세히 알기 위해\p매일 연구를\n계속하고 있는 것이란다!\p$
+EN: This world is widely inhabited by\ncreatures known as POKéMON.\pPeople and POKéMON live together,\nby supporting each other.\pSome people play with POKéMON,\nsome battle with them. \pBut we don't know everything about\nPOKéMON yet. \pThere are still many mysteries\nto solve. That's why I study\lPOKéMON every day.\p$
+
+## gText_Oak_AndYouAre | data/text/oak_speech_hns.inc:80 | px=109
+KO: 그건 그렇고...이제 슬슬\n자네에 대해 알아보도록 하지!$
+EN: And you are?$
+
+## gText_Oak_BoyOrGirl | data/text/oak_speech_hns.inc:84 | px=97
+KO: 자네는 남자인가?\n아니면 여자인가?\l어느 쪽인가를 알려주게나.$
+EN: Are you a boy?\nOr are you a girl?$
+
+## gText_Oak_WhatChallenge | data/text/oak_speech_hns.inc:89 | px=86
+KO: 어느 정도의 도전을\n원하는지도 알려주게나.$
+EN: What challenge are you\nexpecting?$
+
+## gText_Oak_ChallengeSelected | data/text/oak_speech_hns.inc:93 | px=114
+KO: 챌린지 설정이 완료되었습니다!\n$
+EN: That sounds like the right\nlevel of challenge to me!$
+
+## gText_Oak_WhatsYourName | data/text/oak_speech_hns.inc:96 | px=90
+KO: 그럼 이름을 알려주게나!$
+EN: And what's your name?$
+
+## gText_Oak_SoItsPlayer | data/text/oak_speech_hns.inc:99 | px=80
+KO: {PLAYER}{K_I}로구나?$
+EN: Oh! So you're {PLAYER}{KUN}?$
+
+## gText_Oak_YourePlayer | data/text/oak_speech_hns.inc:102 | px=98
+KO: {PLAYER}!!\n준비는 되었는가?\p드디어 이제부터\n너만의 이야기가 시작된다!\p$
+EN: {PLAYER}{KUN}, are you ready?\pYour very own adventure is about\nto unfold.\p$
+
+## gText_Oak_AreYouReady | data/text/oak_speech_hns.inc:109 | px=109
+KO: 즐거운 일도 괴로운 일도\n한가득 너를 기다리고 있겠지!\p꿈과 모험과!\n포켓몬스터의 세계로!\l레츠 고-!\p그럼 다음에 다시 만나자!\p$
+EN: You'll face fun times and tough\nchallenges.\pA world of dreams and adventures\nwith POKéMON awaits! Let's go!\pI'll be seeing you later!\p$
+
+## gText_ObtainedTheItem | data/text/obtain_item.inc:1 | px=58
+KO: {STR_VAR_2}{K_EULREUL} 손에 넣었다!$
+EN: Obtained the {STR_VAR_2}!$
+
+## gText_TheBagIsFull | data/text/obtain_item.inc:4 | px=82
+KO: 가방이 가득 차 있다...$
+EN: The BAG is full…$
+
+## gText_PutItemInPocket | data/text/obtain_item.inc:7 | px=61
+KO: {PLAYER}{K_EUNNEUN} {STR_VAR_2}{K_EULREUL}\n{STR_VAR_3} 포켓에 넣었다.$
+EN: {PLAYER} put away the {STR_VAR_2}\nin the {STR_VAR_3} POCKET.$
+
+## gText_PlayerFoundOneItem | data/text/obtain_item.inc:11 | px=50
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_2}{K_EULREUL} 발견했다!$
+EN: {PLAYER} found one {STR_VAR_2}!$
+
+## gText_TooBadBagIsFull | data/text/obtain_item.inc:15 | px=82
+KO: 아쉽다!\n가방이 가득 차 있다...$
+EN: Too bad!\nThe BAG is full…$
+
+## gText_PlayerPutItemInBag | data/text/obtain_item.inc:19 | px=61
+KO: {PLAYER}{K_EUNNEUN} {STR_VAR_2}{K_EULREUL}\n가방에 넣었다!$
+EN: {PLAYER} put away the {STR_VAR_2}\nin the BAG.$
+
+## gText_ObtainedTheDecor | data/text/obtain_item.inc:23 | px=58
+KO: {STR_VAR_2}{K_EULREUL} 손에 넣었다!$
+EN: Obtained the {STR_VAR_2}!$
+
+## gText_TheDecorWasTransferredToThePC | data/text/obtain_item.inc:30 | px=67
+KO: {STR_VAR_2}{K_EUNNEUN}\nPC로 전송되었다!$
+EN: The {STR_VAR_2} was transferred\nto the PC.$
+
+## gText_ObtainedTheItems | data/text/obtain_item.inc:34 | px=58
+KO: {STR_VAR_2}{K_EULREUL}\n{STR_VAR_1}개 손에 넣었다!$
+EN: Obtained {STR_VAR_1} {STR_VAR_2}!$
+
+## gText_PlayerFoundItems | data/text/obtain_item.inc:38 | px=58
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_2}{K_EULREUL} {STR_VAR_1}개 발견했다!$
+EN: {PLAYER} found {STR_VAR_1} {STR_VAR_2}!$
+
+## gText_PutCoinsAwayInCoinCase | data/text/obtain_item.inc:42 | px=79
+KO: {PLAYER}{K_EUNNEUN} 동전을\n동전케이스에 넣었다!$
+EN: {PLAYER} put the COINS away in\nthe COIN CASE.$
+
+## gText_FoundXCoins | data/text/obtain_item.inc:46 | px=50
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_1} {STR_VAR_2}{K_EULREUL} 발견했다!$
+EN: {PLAYER} found\n{STR_VAR_1} {STR_VAR_2}!$
+
+## gText_FoundXItems | data/text/obtain_item.inc:50 | px=66
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_1}개의 {STR_VAR_2}{K_EULREUL} 발견했다!$
+EN: {PLAYER} found\n{STR_VAR_1} {STR_VAR_2}(s)!$
+
+## gText_CoinCaseIsFull | data/text/obtain_item.inc:54 | px=95
+KO: 아쉽다!\n동전케이스가 가득 찼다...$
+EN: Too bad!\nThe COIN CASE is full…$
+
+## gText_NothingToPutThemIn | data/text/obtain_item.inc:58 | px=90
+KO: 아쉽다!\n동전을 넣을 곳이 없다...$
+EN: Too bad!\nThere's nothing to put them in…$
+
+## Text_BootUpPC | data/text/pc.inc:1 | px=62
+KO: {PLAYER}{K_EUNNEUN}\nPC 전원을 켰다!$
+EN: {PLAYER} booted up the PC.$
+
+## gText_WhichPCShouldBeAccessed | data/text/pc.inc:5 | px=88
+KO: 어느 PC에 접속할까요?$
+EN: Which PC should be accessed?$
+
+## gText_AccessedSomeonesPC | data/text/pc.inc:8 | px=94
+KO: 누군가의 PC에 접속했다!$
+EN: Accessed SOMEONE'S PC.$
+
+## gText_StorageSystemOpened | data/text/pc.inc:11 | px=78
+KO: 포켓몬 보관 시스템을\n불러왔습니다!$
+EN: POKéMON Storage System opened.$
+
+## gText_AccessedPlayersPC | data/text/pc.inc:15 | px=112
+KO: {PLAYER}의 PC에 접속했다!$
+EN: Accessed {PLAYER}'s PC.$
+
+## gText_AccessedBillsPC | data/text/pc.inc:21 | px=94
+KO: 이수재의 PC에 접속했다!$
+EN: Accessed BILL's PC.$
+
+## gText_PkmnTransferredSomeonesPC | data/text/pc_transfer.inc:1 | px=58
+KO: {STR_VAR_2}{K_EUNNEUN} 누군가의 PC\n박스 “{STR_VAR_1}”에\l전송되었다!$
+EN: {STR_VAR_2} was transferred to\nSOMEONE'S PC.\pIt was placed in \nBOX “{STR_VAR_1}.”$
+
+## gText_PkmnTransferredLanettesPC | data/text/pc_transfer.inc:6 | px=47
+KO: {STR_VAR_2}{K_EUNNEUN}\n이수재의 PC\n박스 “{STR_VAR_1}”에\l전송되었다!$
+EN: {STR_VAR_2} was transferred to\nBILL'S PC.\pLANETTE'S PC.\pIt was placed in \nBOX “{STR_VAR_1}.”$
+
+## gText_PkmnTransferredSomeonesPCBoxFull | data/text/pc_transfer.inc:16 | px=47
+KO: 누군가의 PC\n박스 “{STR_VAR_3}”{K_EUNNEUN}\l가득 찼다!\p{STR_VAR_2}{K_EUNNEUN}\n박스 “{STR_VAR_1}”에\l전송되었다!$
+EN: BOX “{STR_VAR_3}” on\nSOMEONE'S PC was full.\p{STR_VAR_2} was transferred to\nBOX “{STR_VAR_1}.”$
+
+## gText_PkmnTransferredLanettesPCBoxFull | data/text/pc_transfer.inc:24 | px=47
+KO: 이수재의 PC\n박스 “{STR_VAR_3}”{K_EUNNEUN}\l가득 찼다!\p{STR_VAR_2}{K_EUNNEUN}\n박스 “{STR_VAR_1}”에\l전송되었다!$
+EN: BOX “{STR_VAR_3}” on\nBILL'S PC was full.\pLANETTE'S PC was full.\p{STR_VAR_2} was transferred to\nBOX “{STR_VAR_1}.”$
+
+## gText_PkmnSentToPCAfterCatch | data/text/pc_transfer.inc:36 | px=78
+KO: {STR_VAR_2}{K_EUNNEUN}\n{B_PC_CREATOR_NAME} PC로 전송되었다!\p박스 “{STR_VAR_1}”에 들어갔다!$
+EN: {STR_VAR_2} was sent to\n{B_PC_CREATOR_NAME} PC.\pIt was placed in \nBOX “{STR_VAR_1}”.$
+
+## gText_NoMoreRoomForPokemon | data/text/pc_transfer.inc:45 | px=101
+KO: 포켓몬을 잡을 수 없습니다!\p박스가 가득 차서\n전송할 수 없습니다!$
+EN: There's no more room for POKéMON!\pThe POKéMON BOXES are full and\ncan't accept any more!$
+
+## gText_NicknameThisPokemon | data/text/pc_transfer.inc:50 | px=89
+KO: 잡은 {STR_VAR_1}에게\n닉네임을 붙이겠습니까?$
+EN: Do you want to give a nickname to\nthis {STR_VAR_1}?$
+
+## gText_WouldYouLikeToRestYourPkmn | data/text/pkmn_center_nurse.inc:1 | px=93
+KO: 안녕하세요!\n포켓몬센터입니다.\p여기에서는 포켓몬의\nHP를 회복시켜 드립니다.\p당신의 포켓몬을\n쉬게 해 주겠습니까?$
+EN: Hello, and welcome to\nthe POKéMON CENTER.\pWe restore your tired POKéMON\nto full health.\pWould you like to rest your POKéMON?$
+
+## gText_IllTakeYourPkmn | data/text/pkmn_center_nurse.inc:9 | px=71
+KO: 그럼\n맡아 드리겠습니다!$
+EN: Okay, I'll take your POKéMON\nfor a few seconds.$
+
+## gText_RestoredPkmnToFullHealth | data/text/pkmn_center_nurse.inc:13 | px=79
+KO: 오래 기다리셨습니다!\p맡겨 두신 포켓몬이\n모두 건강해졌습니다!$
+EN: Thank you for waiting.\pWe've restored your POKéMON\nto full health.$
+
+## gText_WeHopeToSeeYouAgain | data/text/pkmn_center_nurse.inc:18 | px=66
+KO: 또 이용해 주세요!$
+EN: We hope to see you again!$
+
+## gText_WelcomeCutShort | data/text/pkmn_center_nurse.inc:21 | px=93
+KO: 안녕하세요!\n포켓몬센터입니다.\p여기에서는 포켓몬의\nHP를 회복시켜 드립니다.\p당신의 포켓몬을...$
+EN: Hello, and welcome to\nthe POKéMON CENTER.\pWe restore your tired POKéMON\nto full health.\pWould you like to…$
+
+## gText_NoticesGoldCard | data/text/pkmn_center_nurse.inc:28 | px=113
+KO: 그 그 카드는!?\p그 색!!\n그 광채!!\p저도 지금까지\n실버카드의 트레이너라면\l몇 명은 만나봤지만\p그것보다 대단한\n트레이너카드를 갖고 있는 분은\l{PLAYER}님이 처음입니다!\p자 {PLAYER}님의\n포켓몬을 쉬게 해줍시다!$
+EN: Th-that card…\nCould it be… The GOLD CARD?!\pOh, the gold color is brilliant!\nThe four stars seem to sparkle!\pI've seen several TRAINERS with\na SILVER CARD before, but, {PLAYER},\lyou're the first TRAINER I've ever\lseen with a GOLD CARD!\pOkay, {PLAYER}, please allow me\nthe honor of resting your POKéMON!$
+
+## gText_YouWantTheUsual | data/text/pkmn_center_nurse.inc:41 | px=127
+KO: {PLAYER}님 안녕하세요!\n오늘도 포켓몬을 회복시키실 거죠?$
+EN: I'm delighted to see you, {PLAYER}!\nYou want the usual, am I right?$
+
+## gText_IllTakeYourPkmn2 | data/text/pkmn_center_nurse.inc:45 | px=71
+KO: 그럼\n맡아 드리겠습니다!$
+EN: Okay, I'll take your POKéMON\nfor a few seconds.$
+
+## gText_ThankYouForWaiting | data/text/pkmn_center_nurse.inc:49 | px=79
+KO: 오래 기다리셨습니다!$
+EN: Thank you for waiting.$
+
+## gText_WeHopeToSeeYouAgain2 | data/text/pkmn_center_nurse.inc:52 | px=66
+KO: 또 이용해 주세요!$
+EN: We hope to see you again!$Sorry, but you are playing with\nthe POKéCENTER challenge!\pGood luck!{PAUSE_UNTIL_PRESS}$
+
+## gText_PkmnCenterChallenge_NoVisitsLeft | data/text/pkmn_center_nurse.inc:55 | px=106
+KO: 죄송하지만\n포켓몬센터 챌린지 중입니다!\p힘내세요!{PAUSE_UNTIL_PRESS}$
+
+## Questionnaire_Text_FillOut | data/text/questionnaire.inc:1 | px=119
+KO: 설문용 메모 용지가 있다.\n설문 용지에 뭔가를 적겠습니까?$
+EN: There is a questionnaire.\nWould you like to fill it out?$
+
+## Questionnaire_Text_ThankYou | data/text/questionnaire.inc:5 | px=87
+KO: 설문에 협력해 주셔서\n감사합니다!\p이 답변은 앞으로\n참고하도록 하겠습니다!$
+EN: Thank you for taking the time to\nfill out our questionnaire.\pYour feedback will be used for\nfuture reference.$
+
+## Questionnaire_Text_YouKnowThoseWordsGift | data/text/questionnaire.inc:11 | px=104
+KO: ...손님!\n그 말을 알고 계시는 건가요!\p그렇다면 이상한 소포를\n알고 계신 거군요!\p앞으로 당신에게도\n이상한 소포가\l오게 될 겁니다!$
+EN: Oh, hello!\nYou know those words?\pThat means you must know about\nthe MYSTERY GIFT.\pFrom now on, you should be\nreceiving MYSTERY GIFTS!$
+
+## Questionnaire_Text_YouCanAccessMysteryGift | data/text/questionnaire.inc:20 | px=121
+KO: 리포트를 작성하면 이상한 소포를\n사용할 수 있게 됩니다.$
+EN: Once you save your game, you can\naccess the MYSTERY GIFT.$
+
+## MysteryGift_Text_TheresATicketForYou | data/text/questionnaire.inc:34 | px=108
+KO: 이상한 소포를 이용해 주셔서\n감사합니다.\p{PLAYER}님이시죠?\n여기 맡겨진 티켓이 있습니다.$
+EN: Thank you for using the MYSTERY\nEVENT System.\pYou must be {PLAYER}.\nThere is a ticket here for you.$
+
+## MysteryGift_Text_TryUsingItAtLilycovePort | data/text/questionnaire.inc:40 | px=116
+KO: 담청시티의 항구에서\n사용하는 티켓인 것 같네요.\p한번 사용해서\n어떤 티켓인지 알아보시겠어요?$
+EN: It appears to be for use at\nthe LILYCOVE CITY port.\pWhy not give it a try and see what\nit is about?$
+
+## gText_ConfirmSave | data/text/save.inc:2 | px=97
+KO: 여기까지의 모험을\n리포트에 기록하겠습니까?$
+EN: Would you like to save the game?$
+
+## gText_AlreadySavedFile | data/text/save.inc:6 | px=81
+KO: 전에 작성한 리포트에\n덮어써도 괜찮습니까?$
+EN: There is already a saved file.\nIs it okay to overwrite it?$
+
+## gText_SavingDontTurnOff | data/text/save.inc:10 | px=122
+KO: 리포트를 작성하고 있습니다.\n전원을 끄지 않도록 해주십시오...$
+EN: SAVING…\nDON'T TURN OFF THE POWER.$
+
+## gText_PlayerSavedGame | data/text/save.inc:14 | px=98
+KO: {PLAYER}{K_EUNNEUN}\n리포트를 꼼꼼히 기록했다!$
+EN: {PLAYER} saved the game.$
+
+## gText_DifferentSaveFile | data/text/save.inc:18 | px=92
+KO: 주의!!\p“모험을 계속한다”로\n모험을 한 리포트가\l작성되어 있습니다!\p저장된 모험과\n모든 포켓몬 및 도구 등이\l사라집니다...\p정말로\n덮어쓰기를 하겠습니까?$
+EN: WARNING!\pThere is a different game file that\nis already saved.\pIf you save now, the other file's\nadventure, including items and\lPOKéMON, will be entirely lost.\pAre you sure you want to save now\nand overwrite the other save file?$
+
+## gText_SaveError | data/text/save.inc:29 | px=78
+KO: 리포트를\n기록하지 못했습니다.\p백업 메모리를\n교환해 주십시오!$
+EN: Save error.\pPlease exchange the\nbackup memory.$
+
+## gText_SavingDontTurnOffPower | data/text/save.inc:35 | px=122
+KO: 리포트를 작성하고 있습니다.\n전원을 끄지 않도록 해주십시오...$
+EN: SAVING…\nDON'T TURN OFF THE POWER.$
+
+## gText_WantToUseSurf | data/text/surf.inc:1 | px=89
+KO: 물은 깊고 푸른색이다...\n파도타기를 쓰겠습니까?$
+EN: The water is dyed a deep blue…\nWould you like to SURF?$
+
+## gText_PlayerUsedSurf | data/text/surf.inc:5 | px=63
+KO: {STR_VAR_1}{K_EUNNEUN}\n파도타기를 썼다!$
+EN: {STR_VAR_1} used SURF!$
+
+## Text_CurrentTooFast | data/text/surf.inc:9 | px=125
+KO: 물살이 너무 거세다!\n여기서는 파도타기를 쓸 수 없다...$
+EN: The current is much too fast!\nSURF can't be used here…$
+
+## Route104_Text_GinaNotEnoughMons | data/text/trainers.inc:259 | px=159
+KO: 치선: 어라? 포켓몬이 한 마리뿐이잖아요!?\n그럼 우리랑 배틀할 수 없어요!\p그야 한 마리뿐이면\n포켓몬이 외로워보여서 불쌍하니까요!$
+EN: GINA: Oh? Only one POKéMON?\nThen, we don't battle with you.\pIf there's only one POKéMON, it will\nbe lonesome. That's not nice.$
+
+## LilycoveCity_ContestLobby_Text_InterviewRequest | data/text/tv.inc:1 | px=111
+KO: 으음? 당신 포켓몬 콘테스트에\n참가했었군요!\l그 포켓몬을 보면 안다구요!\p전 포켓몬 콘테스트에 대해\n기사를 쓰고 있는데\p괜찮다면 잠깐 감상을\n들려주실 수 있을까요?$
+EN: Oh, hello! You were in a POKéMON\nCONTEST, weren't you?\lIt's easy to tell from your POKéMON.\pI'm a reporter. I'm working on a story\non POKéMON CONTESTS.\pIf I may, would you be willing to answer\na few questions?$
+
+## LilycoveCity_ContestLobby_Text_DescribeContest | data/text/tv.inc:10 | px=143
+KO: 정말요!?\n감사합니다.\p그럼 지금 했던 콘테스트에 대한 감상을\n한마디로 부탁할게요!$
+EN: Oh, you will?\nThank you.\pBriefly, how would you describe the\nCONTEST you just entered?$
+
+## LilycoveCity_ContestLobby_Text_WhatImageWhenYouHearX | data/text/tv.inc:16 | px=112
+KO: 으-음 그렇군요!\p어떤 콘테스트였는지\n잘 알 수 있는 한마디였습니다!\p...마지막으로\n살짝 물어보고 싶습니다만\p당신이 상상하는 {STR_VAR_2}{K_I}란\n대체 어떤 것인가요?$
+EN: Ah, I see.\nThat's a very edifying comment.\pYou get a good feel for what\nthe CONTEST was like.\pI've got one last question.\pWhen you hear the word “{STR_VAR_2},”\nwhat image do you get?$
+
+## LilycoveCity_ContestLobby_Text_ThatsAllForInterview | data/text/tv.inc:25 | px=125
+KO: 그렇군요!\p그게 당신이 상상하는\n{STR_VAR_2}인 거군요!\p여러모로 참고가 됐습니다!\p콘테스트에 대한\n좋은 기사를 쓸 수 있을 것 같네요.\p어쩌면 TV에서 이 내용을\n방송할지도 모르니까\l기대하고 있어주세요!$
+EN: I see!\pSo that's how you imagine the concept\nof “{STR_VAR_2}” to be.\pThank you!\nYou've given me some good ideas.\pI think I can write a good story on\nPOKéMON CONTESTS now.\pMaybe, just maybe, this story will even\nmake it to television.\lI hope you'll look forward to it!$
+
+## LilycoveCity_ContestLobby_Text_PleaseDoShareStoryWithMe | data/text/tv.inc:36 | px=105
+KO: 그렇습니까...\p다음에 재미있는 일이 생기면\n들려주세요.$
+EN: Oh, too bad…\pWell, if you come across a good story,\nplease do share it with me.$
+
+## LilycoveCity_ContestLobby_Text_LookingForwardToNextContest | data/text/tv.inc:41 | px=86
+KO: 다음 포켓몬 콘테스트도\n기대하고 있겠습니다!$
+EN: I'll be looking forward to your next\nPOKéMON CONTEST.$
+

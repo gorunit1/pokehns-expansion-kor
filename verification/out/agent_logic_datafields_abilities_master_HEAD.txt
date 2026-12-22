@@ -1,0 +1,10 @@
+abilities: entries A=311 B=320 onlyA=[] onlyB=['ABILITY_314', 'ABILITY_317', 'ABILITY_AURA_GUARD', 'ABILITY_DRAGONIZE', 'ABILITY_EELEVATE', 'ABILITY_FIRE_MANE', 'ABILITY_MEGA_SOL', 'ABILITY_PIERCING_DRILL', 'ABILITY_SPICY_SPRAY']
+DIFF ABILITY_COMMANDER.cantBeSuppressed: ['TRUE']  ->  None
+DIFF ABILITY_COMMANDER.cantBeOverwritten: ['TRUE']  ->  None
+DIFF ABILITY_ORICHALCUM_PULSE.cantBeCopied: ['TRUE']  ->  None
+DIFF ABILITY_ORICHALCUM_PULSE.cantBeSwapped: ['TRUE']  ->  None
+DIFF ABILITY_ORICHALCUM_PULSE.cantBeOverwritten: ['TRUE']  ->  None
+DIFF ABILITY_HADRON_ENGINE.cantBeCopied: ['TRUE']  ->  None
+DIFF ABILITY_HADRON_ENGINE.cantBeSwapped: ['TRUE']  ->  None
+DIFF ABILITY_HADRON_ENGINE.cantBeOverwritten: ['TRUE']  ->  None
+TOTAL field diffs 8 {'cantBeSuppressed': 1, 'cantBeOverwritten': 3, 'cantBeCopied': 2, 'cantBeSwapped': 2}

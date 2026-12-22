@@ -1,0 +1,5 @@
+src/fishing.c	64			sText_OhABite	'오! 걸렸다! 걸렸다!'
+src/fishing.c	65			sText_PokemonOnHook	'포켓몬을 낚았다!{PAUSE_UNTIL_PRESS}'
+src/fishing.c	66			sText_NotEvenANibble	'잡히지 않네...{PAUSE_UNTIL_PRESS}'
+src/fishing.c	67			sText_ItGotAway	'도망가버렸다...{PAUSE_UNTIL_PRESS}'
+src/fishing.c	219	SUPER_ROD		dot	'·'

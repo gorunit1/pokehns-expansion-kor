@@ -1,0 +1,2176 @@
+## Route36_Text_SudowoodoAttacked | data/maps/Route36_hns/scripts.inc:243 | px=122
+KO: 이상한 나무는\n꼬부기물뿌리개를 싫어하고 있다!\p이상한 나무가 덤벼들었다!$
+EN: The weird tree doesn't like the\nSQUIRTBOTTLE!\pThe weird tree attacked!$
+
+## Route36_Text_RockSmashGuy1 | data/maps/Route36_hns/scripts.inc:248 | px=75
+KO: 으랏차!\p저 나무를 주먹으로\n꺾어버리려고 했는데\l안 되더군!\p난 틀렸어!$
+EN: Wa-hey!\pI was going to snap that tree\nwith my straight-arm punch.\pBut I couldn't! I'm a failure!$
+
+## Route36_Text_RockSmashGuy2 | data/maps/Route36_hns/scripts.inc:255 | px=97
+KO: 자네가 그 방해되는 나무를\n해결해 주셨는가 부셔?\p고맙다네 부셔!\n이것을 드리겠네 부셔!$
+EN: Did you clear that wretched tree?\pI'm impressed!\nI want you to have this.$
+
+## Route36_Text_RockSmashGuy3 | data/maps/Route36_hns/scripts.inc:261 | px=104
+KO: 그것은 바위깨기라네 부셔!\p정확한 한 방으로\n바위를 산산조각 낼 수 있지!\p바위가 길을 막고 있다면\n시원하게 부숴버리게!$
+EN: That happens to be ROCK SMASH.\pYou can shatter rocks with just a\nsingle well-aimed smack.\pIf any rocks are in your way,\njust smash 'em up!$
+
+## Route36_Text_OddTree | data/maps/Route36_hns/scripts.inc:268 | px=57
+KO: 이상한 나무가\n길을 막고 있다.$
+EN: A weird tree is blocking the way.$
+
+## Route36_Text_Lass1 | data/maps/Route36_hns/scripts.inc:272 | px=96
+KO: 이 길은 밤에 조심해야 해!\p가디처럼 생겼는데\n무서운 기운을 풍기는\l포켓몬을 봤거든.$
+EN: Be careful at night on this route!\pI saw a POKéMON that looked like\nGROWLITHE, but it had a scary aura\lto it.$
+
+## Route36_Text_Lass2_ClearedSudowoodo | data/maps/Route36_hns/scripts.inc:278 | px=114
+KO: 마치 없어져 버린 것 같이\n이상한 나무가 사라져 버렸어...\p엥? 포켓몬이었다고?$
+EN: That odd tree disappeared without\na trace.\pOh! That tree was really a\nPOKéMON?$
+
+## Route36_Text_PsychicMarkSeen | data/maps/Route36_hns/scripts.inc:283 | px=93
+KO: 너의 생각을 맞혀 보겠다!$
+EN: I'm going to read your thoughts!$
+
+## Route36_Text_PsychicMarkBeaten | data/maps/Route36_hns/scripts.inc:286 | px=54
+KO: 맞히지 못했다.$
+EN: I misread you!$
+
+## Route36_Text_PsychicMarkAfter | data/maps/Route36_hns/scripts.inc:289 | px=103
+KO: 상대의 생각을 읽고\n공격할 수 있다면 강할 텐데.$
+EN: I'd be strong if only I could tell\nwhat my opponent was thinking.$
+
+## Route36_Text_SchoolboyAlan1Seen | data/maps/Route36_hns/scripts.inc:293 | px=82
+KO: 어떤 포켓몬 상대라도\n확실하게 예습해 뒀어!$
+EN: Thanks to my studies, I'm ready\nfor any POKéMON!$
+
+## Route36_Text_SchoolboyAlan1Beaten | data/maps/Route36_hns/scripts.inc:297 | px=68
+KO: 얼라리...?\n계산이 틀린 거야?$
+EN: Oops! Computation error?$
+
+## Route36_Text_SchoolboyAlanAfter | data/maps/Route36_hns/scripts.inc:301 | px=92
+KO: 으으으으으 매일 5시간씩\n공부하고 있는데...\p교과서만으로는\n알 수 없는 게 잔뜩 있네.$
+EN: Darn. I study five hours a day too.\pThere's more to learning than just\nreading books.$
+
+## Route36_Text_MeetArthur | data/maps/Route36_hns/scripts.inc:307 | px=105
+KO: 목인: 넌 누구냐?\n나는 요일남매의 목인이다.\p내가 좋아하는 요일을 맞히면\n선물을 주지.$
+EN: ARTHUR: Who are you?\nI'm ARTHUR of the WEEKDAY FAMILY.\pIf you can guess my favorite day,\nI'll give you a reward.$
+
+## Route36_Text_ArthurNope | data/maps/Route36_hns/scripts.inc:313 | px=28
+KO: 틀렸어!$
+EN: Not quite!$
+
+## Route36_Text_ArthurGivesGift | data/maps/Route36_hns/scripts.inc:316 | px=50
+KO: 자 이걸 줄게!$
+EN: Here. You can have this.$
+
+## Route36_Text_ArthurGaveGift | data/maps/Route36_hns/scripts.inc:319 | px=108
+KO: 목인: 바위타입의 기술을 쓰는\n포켓몬에게 지니게 해봐.\p바위타입 기술의\n공격력이 올라갈 테니까.$
+EN: ARTHUR: A POKéMON that uses ROCK-\ntype moves should hold on to that.\pIt pumps up ROCK-type attacks.$
+
+## Route36_Text_ArthurThursday | data/maps/Route36_hns/scripts.inc:325 | px=85
+KO: 목인: 나는\n목요일의 목인이다.\l일곱 남매 중 다섯째야!$
+EN: ARTHUR: I'm ARTHUR of Thursday.\nI'm the fifth son out of seven.$
+
+## Route36_Text_Sign_RuinsNorth | data/maps/Route36_hns/scripts.inc:333 | px=43
+KO: 알프의 유적\n북쪽 입구$
+EN: RUINS OF ALPH\nNORTH ENTRANCE$
+
+## Route36_Text_Tips1 | data/maps/Route36_hns/scripts.inc:337 | px=102
+KO: 정보 나눔 게시판!\p같은 종류의 포켓몬이라도\n능력치는 다양합니다\p처음에는 거의 비슷하더라도\n키우다 보면 크게 변합니다$
+EN: TRAINER TIPS\nPOKéMON stats vary--even within\lthe same species.\pTheir stats may be similar at first.\pHowever, differences will become\npronounced as the POKéMON grow.$
+
+## Route36_Text_AlanRegister | data/maps/Route36_hns/scripts.inc:351 | px=92
+KO: 으으으으으 매일 5시간씩\n공부하고 있는데...\p교과서만으로는\n알 수 없는 게 잔뜩 있네.$
+EN: Darn. I study five hours a day too.\pThere's more to learning than just\nreading books.$
+
+## Route36_Text_AlanRematchIntro | data/maps/Route36_hns/scripts.inc:357 | px=82
+KO: 어떤 포켓몬 상대라도\n확실하게 예습해 뒀어!$
+EN: Thanks to my studies, I'm ready\nfor any POKéMON!$
+
+## Route36_Text_AlanRematchDefeat | data/maps/Route36_hns/scripts.inc:361 | px=68
+KO: 얼라리...?\n계산이 틀린 거야?$
+EN: Oops! Computation error?$
+
+## Route36_Text_AlanPostRematch | data/maps/Route36_hns/scripts.inc:365 | px=92
+KO: 으으으으으 매일 5시간씩\n공부하고 있는데...\p교과서만으로는\n알 수 없는 게 잔뜩 있네.$
+EN: Darn. I study five hours a day too.\pThere's more to learning than just\nreading books.$
+
+## Route36_Text_AlanHasItem | data/maps/Route36_hns/scripts.inc:371 | px=58
+KO: 야! 공부하다가\n뭔가 발견했어!\p자 너한테 줄게!$
+EN: Hey! I found something\nwhile studying!\pHere, you can have it!$
+
+## Route36_Text_AlanGaveItem | data/maps/Route36_hns/scripts.inc:376 | px=62
+KO: 또 뭔가 발견하면\n알려줄게!$
+EN: I'll let you know if I find\nanything else!$
+
+## Route36_Text_AlanNoRoom | data/maps/Route36_hns/scripts.inc:380 | px=85
+KO: 음 가방이 가득하구나.\p짐을 정리하고 다시 와!$
+EN: Hmm, your BAG is full.\pCome back when you have room.$
+
+## Route37_Text_TwinsAnnAndAnne1_Seen | data/maps/Route37_hns/scripts.inc:83 | px=93
+KO: 마나: 카나랑 둘이서\n힘을 합쳐 열심히 합니다!$
+EN: ANN: ANNE and I are in this\ntogether!$
+
+## Route37_Text_TwinsAnnAndAnne1_Beaten | data/maps/Route37_hns/scripts.inc:87 | px=68
+KO: 마나와카나: 으응…\n너무 강해요.$
+EN: ANN & ANNE: Nnn… A little too\nstrong.$
+
+## Route37_Text_TwinsAnnAndAnne1_After | data/maps/Route37_hns/scripts.inc:91 | px=108
+KO: 마나: 언니랑 포켓몬이\n생각하고 있는 것을 안다고요.$
+EN: ANN: I can tell what my sister and\nmy POKéMON are thinking.$
+
+## Route37_Text_TwinsAnnAndAnne2_Seen | data/maps/Route37_hns/scripts.inc:95 | px=101
+KO: 카나: 마나랑 둘이서\n힘을 합쳐서 열심히 합니다!$
+EN: ANNE: ANN and I are in this\ntogether!$
+
+## Route37_Text_TwinsAnnAndAnne2_Beaten | data/maps/Route37_hns/scripts.inc:99 | px=68
+KO: 마나와카나: 으응…\n너무 강해요.$
+EN: ANN & ANNE: Nnn… A little too\nstrong.$
+
+## Route37_Text_TwinsAnnAndAnne2_After | data/maps/Route37_hns/scripts.inc:103 | px=97
+KO: 카나: 우리 둘이랑\n포켓몬은 같은 감정이에요.$
+EN: ANNE: We share the same feelings as\nour POKéMON.$
+
+## Route37_Text_PsychicGreg_Seen | data/maps/Route37_hns/scripts.inc:107 | px=98
+KO: 포켓몬이 잠들게 되면\n아무것도 할 수 없게 되지.\l그 무서움을 가르쳐주겠어!$
+EN: POKéMON can't do a thing if they are\nasleep.\pI'll show you how scary that is!$
+
+## Route37_Text_PsychicGreg_Beaten | data/maps/Route37_hns/scripts.inc:112 | px=62
+KO: 졌다...\n굉장히 슬프구나.$
+EN: I lost. That's pretty sad…$
+
+## Route37_Text_PsychicGreg_After | data/maps/Route37_hns/scripts.inc:116 | px=121
+KO: 잠들게 하거나 마비시키거나 해서\n상대의 자유를 빼앗는 것은\l중요한 테크닉이지.$
+EN: Putting POKéMON to sleep or paralyz-\ning them are good battle techniques.$
+
+## Route37_Text_Sunny_Meet | data/maps/Route37_hns/scripts.inc:121 | px=105
+KO: 일식: 안녕!\p난 요일남매의 일식이야!\p내가 좋아하는 요일을 맞히면\n선물을 줄게!$
+EN: SUNNY: Hi!\pI'm SUNNY of the WEEKDAY family!\pIf you can guess my favorite day,\nI'll give you a reward.$
+
+## Route37_Text_Sunny_GiveGift2 | data/maps/Route37_hns/scripts.inc:131 | px=109
+KO: 너랑 만나면\n이걸 건네주라는 말을 들었어!$
+EN: I was told to give you this if I saw\nyou!$
+
+## Route37_Text_Sunny_GaveGift | data/maps/Route37_hns/scripts.inc:135 | px=109
+KO: 일식: 그건 말이지-\p그러니까-\p...뭐였지?\p... ... ...\p아!\n생각났다!\p전기타입 기술을 배운\n포켓몬에게 지니게 하면\l기술의 위력이 강해진다나 봐!\l월희 누나가 그렇게 말했어!$
+EN: SUNNY: That thing…\pUm…\p… What was it now…\p…\pOh! I remember now!\pA POKéMON that knows electric\nmoves should hold it.\pMy sis MONICA said it powers up\nelectric moves!$
+
+## Route37_Text_Sunny_Sunday | data/maps/Route37_hns/scripts.inc:147 | px=71
+KO: 일식: 월희 누나랑-\n화홍 누나랑-\l수방 형이랑-\l목인 형이랑-\l금순 누나랑-\l토영 형!\p내가 막내야!$
+EN: SUNNY: My sisters and brothers are\nMONICA, TUSCANY, WESLEY, ARTHUR,\lFRIEDA and SANTOS.\pThey're all older than me!$
+
+## Route37_Text_Sign | data/maps/Route37_hns/scripts.inc:160 | px=63
+KO: 여기는 37번도로\n이 앞은 인주시티$
+EN: ROUTE 37\nECRUTEAK CITY AHEAD$
+
+## Route38_Text_BirdKeeperTobySeen | data/maps/Route38_hns/scripts.inc:101 | px=59
+KO: 크게 날갯짓해라\n나의 새포켓몬!$
+EN: Fly high into the sky,\nmy beloved bird POKéMON!$
+
+## Route38_Text_BirdKeeperTobyBeaten | data/maps/Route38_hns/scripts.inc:105 | px=108
+KO: 이대로 새포켓몬을 타고\n어디론가 가고 싶은 기분이야.$
+EN: I feel like just flying\naway now.$
+
+## Route38_Text_BirdKeeperTobyAfter | data/maps/Route38_hns/scripts.inc:109 | px=113
+KO: 포켓몬에게 공중날기 기술을\n배우게 하기 위해서 진청시티로\l수행하러 갈 생각이야!$
+EN: I plan to train in CIANWOOD CITY\nto teach my POKéMON how to FLY.$
+
+## Route38_Text_SchoolboyChad1Seen | data/maps/Route38_hns/scripts.inc:114 | px=100
+KO: 지금 바로 오늘 공부한 것을\n확인해볼까$
+EN: Let me try something\nI learned today.$
+
+## Route38_Text_SchoolboyChad1Beaten | data/maps/Route38_hns/scripts.inc:118 | px=103
+KO: 엥? 이상하네\n아직도 공부가 부족한 건가?$
+EN: I didn't study enough,\nI guess.$
+
+## Route38_Text_SchoolboyChadAfter | data/maps/Route38_hns/scripts.inc:122 | px=146
+KO: 늘 시험만 봐서\n그다지 포켓몬 배틀을 하지 못했어.\p그러니까 포켓몬 배틀을 할 수 있을 때는\n엄청나게 집중한다고!$
+EN: I have to take so many\ntests, I don't have much\ltime for POKéMON.\pSo when I do get to play,\nI really concentrate.$
+
+## Route38_Text_ChadRegister | data/maps/Route38_hns/scripts.inc:128 | px=146
+KO: 늘 시험만 봐서\n그다지 포켓몬 배틀을 하지 못했어.\p그러니까 포켓몬 배틀을 할 수 있을 때는\n엄청나게 집중한다고!$
+EN: I have to take so many\ntests, I don't have much\ltime for POKéMON.\pSo when I do get to play,\nI really concentrate.$
+
+## Route38_Text_ChadRematchIntro | data/maps/Route38_hns/scripts.inc:134 | px=100
+KO: 지금 바로 오늘 공부한 것을\n확인해볼까$
+EN: Let me try something\nI learned today.$
+
+## Route38_Text_ChadRematchDefeat | data/maps/Route38_hns/scripts.inc:138 | px=103
+KO: 엥? 이상하네\n아직도 공부가 부족한 건가?$
+EN: I didn't study enough,\nI guess.$
+
+## Route38_Text_ChadPostRematch | data/maps/Route38_hns/scripts.inc:142 | px=146
+KO: 늘 시험만 봐서\n그다지 포켓몬 배틀을 하지 못했어.\p그러니까 포켓몬 배틀을 할 수 있을 때는\n엄청나게 집중한다고!$
+EN: I have to take so many\ntests, I don't have much\ltime for POKéMON.\pSo when I do get to play,\nI really concentrate.$
+
+## Route38_Text_LassDana1Seen | data/maps/Route38_hns/scripts.inc:148 | px=130
+KO: 너 말이야 포켓몬 강해?\p강하다면\n여러 가지 요령을 가르쳐 줬으면 해.$
+EN: You seem to be good at\nPOKéMON.\pIf you are, how about\ngiving me some advice?$
+
+## Route38_Text_LassDana1Beaten | data/maps/Route38_hns/scripts.inc:153 | px=108
+KO: 그렇구나-\n그렇게 싸우는 방법이 있구나.$
+EN: I see. So you can battle\nthat way.$
+
+## Route38_Text_LassDanaAfter | data/maps/Route38_hns/scripts.inc:157 | px=89
+KO: 나도 좋은 걸 알려줄게.\p튼튼목장의 우유\n맛있다고 소문이 자자해.$
+EN: I know something good!\pMOOMOO FARM's milk is\nfamous for its flavor.$
+
+## Route38_Text_BeautyValerieSeen | data/maps/Route38_hns/scripts.inc:162 | px=86
+KO: 아항-\n귀여운 트레이너씨\p어떤 포켓몬을 가졌는지\n보여주지 않겠어?$
+EN: Hi! Aren't you a cute\ntrainer!\pMay I see your POKéMON?$
+
+## Route38_Text_BeautyValerieBeaten | data/maps/Route38_hns/scripts.inc:168 | px=68
+KO: 여러 포켓몬을\n보게 돼서 행복해-$
+EN: I'm glad I got to see\nyour POKéMON!$
+
+## Route38_Text_BeautyValerieAfter | data/maps/Route38_hns/scripts.inc:172 | px=78
+KO: 포켓몬을 보고 있으면\n온화해진다고 할까\l마음이 진정돼.$
+EN: When I see POKéMON, it\nseems to soothe my nerves.$
+
+## Route38_Text_SailorHarrySeen | data/maps/Route38_hns/scripts.inc:177 | px=101
+KO: 나는 외국을 돌아다녀서\n다양한 포켓몬을 알고 있지!$
+EN: I've been overseas, so I\nknow about all sorts of\lPOKéMON!$
+
+## Route38_Text_SailorHarryBeaten | data/maps/Route38_hns/scripts.inc:181 | px=90
+KO: 그 강함\n틀림없이 세계적인 수준!$
+EN: Your skill is world class!$
+
+## Route38_Text_SailorHarryAfter | data/maps/Route38_hns/scripts.inc:185 | px=105
+KO: 여러 나라에서\n여러 사람이\l포켓몬과 사이좋게 지낸단다.$
+EN: All kinds of people around\nthe world live happily with\lPOKéMON.$
+
+## Route38_Text_BeautyOliviaSeen | data/maps/Route38_hns/scripts.inc:190 | px=79
+KO: 어때? 나와 내 포켓몬\n정말 아름답지?$
+EN: Don't you think my POKéMON\nand I are beautiful?$
+
+## Route38_Text_BeautyOliviaBeaten | data/maps/Route38_hns/scripts.inc:194 | px=62
+KO: 우리는 매일\n튼튼밀크를 마셔.$
+EN: We drink MOOMOO MILK every\nday.$
+
+## Route38_Text_BeautyOliviaAfter | data/maps/Route38_hns/scripts.inc:198 | px=119
+KO: 튼튼밀크는\n미용과 건강에 좋아.\p하지만 한 번에 한 병씩만 팔아서\n좀 불편하지.$
+EN: MOOMOO MILK is good for\nbeauty and health,\pbut inconveniently, they\nonly sell one bottle at a time.$
+
+## Route38_Text_Sign | data/maps/Route38_hns/scripts.inc:204 | px=76
+KO: 여기는 38번도로\p담청시티 - 인주시티$
+EN: ROUTE 38\pOLIVINE CITY - ECRUTEAK CITY$
+
+## Route38_Text_WaterSign | data/maps/Route38_hns/scripts.inc:218 | px=65
+KO: 수영 및 낚시 금지\n농업용수 전용\p-인주시티 의회$
+EN: NO SWIMMING OR FISHING.\nWATER FOR FARMING ONLY.\p-ECRUTEAK COUNCIL$
+
+## Route38_Text_DanaRegister | data/maps/Route38_hns/scripts.inc:223 | px=89
+KO: 나도 좋은 걸 알려줄게.\p튼튼목장의 우유\n맛있다고 소문이 자자해.$
+EN: I know something good!\pMOOMOO FARM's milk is\nfamous for its flavor.$
+
+## Route38_Text_DanaRematchIntro | data/maps/Route38_hns/scripts.inc:228 | px=130
+KO: 너 말이야 포켓몬 강해?\p강하다면\n여러 가지 요령을 가르쳐 줬으면 해.$
+EN: You seem to be good at\nPOKéMON.\pIf you are, how about\ngiving me some advice?$
+
+## Route38_Text_DanaRematchDefeat | data/maps/Route38_hns/scripts.inc:233 | px=108
+KO: 그렇구나-\n그렇게 싸우는 방법이 있구나.$
+EN: I see. So you can battle\nthat way.$
+
+## Route38_Text_DanaPostRematch | data/maps/Route38_hns/scripts.inc:237 | px=89
+KO: 나도 좋은 걸 알려줄게.\p튼튼목장의 우유\n맛있다고 소문이 자자해.$
+EN: I know something good!\pMOOMOO FARM's milk is\nfamous for its flavor.$
+
+## Route38_Text_DanaHasItem | data/maps/Route38_hns/scripts.inc:242 | px=66
+KO: 저기! 재미있는 걸\n발견했어!\p자 너한테 줄게!$
+EN: Hey! I found something\ninteresting!\pHere, you can have it!$
+
+## Route38_Text_DanaGaveItem | data/maps/Route38_hns/scripts.inc:247 | px=62
+KO: 또 뭔가 발견하면\n알려줄게!$
+EN: I'll let you know if I find\nanything else!$
+
+## Route38_Text_DanaNoRoom | data/maps/Route38_hns/scripts.inc:251 | px=85
+KO: 음 가방이 가득하구나.\p짐을 정리하고 다시 와!$
+EN: Hmm, your BAG is full.\pCome back when you have room.$
+
+## Route39_Text_BarnTwinMoomooIsSick | data/maps/Route39_Barn_hns/scripts.inc:142 | px=94
+KO: 튼튼이가 기운이 없어...\n제일 좋아하는 오랭열매를\l많이 먹여야 하는데...$
+EN: MOOMOO is sick…\pShe needs lots of ORAN BERRIES.$
+
+## Route39_Text_BarnTwinFeedingMoomoo | data/maps/Route39_Barn_hns/scripts.inc:147 | px=74
+KO: 밀탱크가 다 나았어!\n고마워!$
+EN: MOOMOO is all better!\nThank you!$
+
+## Route39_Text_MoomooWeakMoo | data/maps/Route39_Barn_hns/scripts.inc:151 | px=55
+KO: 밀탱크: ...밀탱$
+EN: MILTANK: …Moo…$
+
+## Route39_Text_BarnCryIsWeak | data/maps/Route39_Barn_hns/scripts.inc:154 | px=132
+KO: 울음소리에 힘이 없다...\n밀탱크에게 오랭열매를 주겠습니까?$
+EN: Its cry is weak…\nGive an ORAN BERRY to MILTANK?$
+
+## Route39_Text_MoomooHappyMoo | data/maps/Route39_Barn_hns/scripts.inc:158 | px=56
+KO: 밀탱크: 밀탱-!$
+EN: MILTANK: Mooo!$
+
+## Route39_Text_BarnGaveBerry | data/maps/Route39_Barn_hns/scripts.inc:161 | px=71
+KO: {PLAYER}{K_EUNNEUN}\n오랭열매를 먹였다!$
+EN: {PLAYER} gave an ORAN BERRY to\nMILTANK.$
+
+## Route39_Text_BarnLittleHealthier | data/maps/Route39_Barn_hns/scripts.inc:165 | px=74
+KO: 밀탱크는\n조금 기운을 차렸다!$
+EN: MILTANK became a little\nhealthier!$
+
+## Route39_Text_BarnQuiteHealthy | data/maps/Route39_Barn_hns/scripts.inc:169 | px=74
+KO: 밀탱크가\n제법 기운을 차렸다!$
+EN: MILTANK became quite\nhealthy!$
+
+## Route39_Text_BarnTotallyHealthy | data/maps/Route39_Barn_hns/scripts.inc:173 | px=82
+KO: 밀탱크는\n완전히 기운을 차렸다!$
+EN: MILTANK became totally\nhealthy!$
+
+## Route39_Text_BarnNoBerries | data/maps/Route39_Barn_hns/scripts.inc:177 | px=108
+KO: {PLAYER}{K_EUNNEUN}\n오랭열매를 가지고 있지 않다.$
+EN: {PLAYER} has no ORAN BERRIES…$
+
+## Route39_Text_BarnRefusedBerry | data/maps/Route39_Barn_hns/scripts.inc:181 | px=95
+KO: {PLAYER}{K_EUNNEUN}\n오랭열매를 주지 않았다...\p밀탱크는\n슬픈 눈빛을 하고 있다...$
+EN: {PLAYER} wouldn't give an\nORAN BERRY.\pMILTANK looks sad.$
+
+## Route39_Text_FarmerMSickCow | data/maps/Route39_FarmHouse_hns/scripts.inc:82 | px=119
+KO: 나의 밀탱크\n우유가 나오지 않게 되었어-\p우리 집 우유는 유명해\n다들 마시고 싶다고 이야기하지-\p오랭열매를 잔뜩 먹이면\n건강해져서\l맛있는 우유를 많이\l만들어 줄 텐데 말이야.$
+EN: My MILTANK ain't givin' me\nmilk no more.\pThis here FARM's got famous milk.\pMost everyone wants a drink.\pIt'll give me lots o' milk if'n\nI feed it lots o' BERRIES,\lI reckon.$
+
+## Route39_Text_FarmerMBuyMilk | data/maps/Route39_FarmHouse_hns/scripts.inc:92 | px=125
+KO: 목장의 자랑인\n튼튼밀크는 필요 없나-?\p포켓몬이 마시면\n체력이 회복되지!\p지금이라면 한 병에 500원이다-!$
+EN: How'd you like my MOOMOO MILK?\pIt's my pride and joy, there.\pGive it to POKéMON to restore HP!\pI'll give it to ya fer just\n¥500.$
+
+## Route39_Text_FarmerMGotMilk | data/maps/Route39_FarmHouse_hns/scripts.inc:99 | px=61
+KO: 많이 마시거라-!$
+EN: Here ya go!\nDrink up'n enjoy!$
+
+## Route39_Text_FarmerMNoMoney | data/maps/Route39_FarmHouse_hns/scripts.inc:102 | px=104
+KO: 이런이런 돈이 부족하구나-!$
+EN: Sorry, there.\nNo cash, no sale!$
+
+## Route39_Text_FarmerMNoRoom | data/maps/Route39_FarmHouse_hns/scripts.inc:105 | px=79
+KO: 어잉? 짐이 가득하군.$
+EN: I reckon yer PACK's full.$
+
+## Route39_Text_FarmerMNoSale | data/maps/Route39_FarmHouse_hns/scripts.inc:108 | px=60
+KO: 필요 없나-?\n그럼 또 오너라-$
+EN: You don't want it?\nCome again, hear?$
+
+## Route39FarmHouse_Text_WouldYouLikeAnother | data/maps/Route39_FarmHouse_hns/scripts.inc:112 | px=60
+KO: 하나 더 사겠니?$
+EN: How bout another?$
+
+## Route39_Text_GotMilk | data/maps/Route39_FarmHouse_hns/scripts.inc:115 | px=71
+KO: {PLAYER}{K_EUNNEUN}\n튼튼밀크를 받았다!$
+EN: {PLAYER} got MOOMOO MILK.$
+
+## Route39_Text_FarmerFInTrouble | data/maps/Route39_FarmHouse_hns/scripts.inc:122 | px=105
+KO: 우리 우유는\n관동지방에도 출하하고 있지.\p그래서 밀탱크한테서\n맛있는 우유가 나오지 않으면\l우리도 곤란하다고-$
+EN: Our milk even goes out to\nKANTO.\pSo if our own MILTANK won't\ngive us any milk, we're in trouble.$
+
+## Route39_Text_FarmerFHealedMiltank | data/maps/Route39_FarmHouse_hns/scripts.inc:129 | px=124
+KO: 밀탱크한테서\n맛있는 밀크가 나오기 시작한 것은\l네 덕이다-\p이것을 너에게 주마\n받아두거라-$
+EN: You fixed our MILTANK, hon.\nNow it gives MOOMOO MILK again.\pHere's somethin' fer your trouble.$
+
+## Route39_Text_FarmerFSnatchSpeech | data/maps/Route39_FarmHouse_hns/scripts.inc:136 | px=116
+KO: 그건 가로챔이란다.\p상대의 일부 변화 기술을\n쓰기 직전에 가로채는\l교묘한 기술이지.\p같은 턴에 여러 포켓몬이\n가로챔을 쓰면 먼저 행동한 쪽이\l기술을 가로챈단다.\p영리하게 쓰렴.\n타이밍이 무엇보다 중요하니까.$
+EN: That there's SNATCH.\pIt's a tricky move that lets\na POKéMON steal a foe's move\lright before it's used.\pIf more than one POKéMON use\nSNATCH, only the slowest one\lwill end up stealing the move.\pUse it smart, hon. Timing is\neverything.$
+
+## Route39_Text_ChooseLegend | data/maps/Route39_hns/scripts.inc:135 | px=123
+KO: 바오바: 세상에! 방금 그 그림자는\n포켓몬이었던 건가?\p자네는 자세히 봤나?\n무슨 색이었는지 모르겠군...$
+EN: BAOBA: GOOD HEAVENS! Did that\nshadow belong to a POKéMON?\pDid you get a good look at it?\nI can't tell what color it was...$
+
+## Route39_Text_BaobaIntro | data/maps/Route39_hns/scripts.inc:141 | px=105
+KO: 바오바: ...우우우?\n네가 가지고 있는 것은\l그거지? 포켓몬 도감?\p오랜만에 보는구나-\p나의 이름은 바오바!\p예전엔 연분홍시티에서\n사파리를 운영하고 있었지만\l세상 참 새로운 놀이가\l계속해서 등장하는 탓에\p시대에 뒤떨어져 버리게 됐어\n나의 사파리가 말이야!\p그래서! 나는!\n외국에서 기술을 배워\l최신형 사파리를\l진청시티에 오픈하려고\l하고 있지!\p여기에서 너를 만난 것도\n하나의 인연\p서로의 전화번호를\n등록하지 않겠어\l포켓기어에!\p사파리존이 완성되면\n바로 알려주지!$
+EN: How strange...\p...Ohh!\nWhat you are holding is...\lwhat they call... a POKéDEX!\pHaven't seen one of those in ages.\pMy name is BAOBA!\nI used to run a SAFARI ZONE in\lFUCHSIA CITY, but it was becoming\lout of date with new entertainment\loptions coming out.\pI decided to go overseas to learn\nthe newest technology and open a\lstate-of-the-art SAFARI ZONE\lin CIANWOOD.\pIt may be more than a coincidence\nthat we are chatting.\pWhy don't we register each other's\nnumbers in the POKéGEAR?\pI can give you a call once the\nSAFARI ZONE is open before I call\lanyone else!$
+
+## Route39_Text_Registered | data/maps/Route39_hns/scripts.inc:166 | px=85
+KO: {PLAYER}{K_EUNNEUN} 바오바를\n포켓기어에 등록했다!$
+EN: {PLAYER} registered BAOBA\nin the POKéGEAR!$
+
+## Route39_Text_WillCall | data/maps/Route39_hns/scripts.inc:171 | px=81
+KO: 바오바: 그럼 완성되면\n포켓기어로 연락하지!$
+EN: BAOBA: I'll let you know\non the POKéGEAR soon!$
+
+## Route39_Text_Woman | data/maps/Route39_hns/scripts.inc:222 | px=92
+KO: 방금 그 그림자...\n엄청나게 큰 구구였을까?$
+EN: That shadow... Maybe it was a giant\nPIDGEY?$
+
+## Route39_Text_Miltank | data/maps/Route39_hns/scripts.inc:236 | px=56
+KO: 밀탱크: 밀탱-!$
+EN: MILTANK: Mooo!$
+
+## Route39_Text_SailorEugeneSeen | data/maps/Route39_hns/scripts.inc:244 | px=112
+KO: 오랜만에 담청시티에 돌아왔군\n어디 포켓몬을 싸우게 해 볼까!$
+EN: I just got back to OLIVINE.\pSo how about a POKéMON battle?$
+
+## Route39_Text_SailorEugeneBeaten | data/maps/Route39_hns/scripts.inc:248 | px=26
+KO: 띠-잉!$
+EN: Awaaargh!$
+
+## Route39_Text_SailorEugeneAfter | data/maps/Route39_hns/scripts.inc:251 | px=94
+KO: 내 포켓몬\n외국에서 잡아서 키웠단다\l오랜 배 여행의 파트너지!$
+EN: My POKéMON were caught and\nraised overseas.\pThey're my companions on\nthose long voyages.$
+
+## Route39_Text_PokefanMDerekSeen | data/maps/Route39_hns/scripts.inc:289 | px=86
+KO: 내 피카츄를 자랑하기에\n딱 좋은 때로군!$
+EN: This is a good time to brag\nabout my PIKACHU!$
+
+## Route39_Text_PokefanMDerekBeaten | data/maps/Route39_hns/scripts.inc:293 | px=59
+KO: 피카츄를 자랑할\n틈도 없었어...$
+EN: I had no time to show off\nPIKACHU…$
+
+## Route39_Text_PokefanMDerekAfter | data/maps/Route39_hns/scripts.inc:297 | px=139
+KO: 다른 사람의 자기 자랑은 듣지 않겠어!\n왜냐면 그것이\l애호가클럽의 규칙!$
+EN: I'm not listening to your\nbragging!\pWe POKé FANS have a policy\nof not listening to bragging!$
+
+## Route39_Text_PokefanFRuthSeen | data/maps/Route39_hns/scripts.inc:307 | px=97
+KO: 당신 나랑 귀여운 포켓몬을\n서로 보여주지 않겠어요?$
+EN: Such darling POKéMON.\pLet's show our POKéMON\ntogether at the same time.$
+
+## Route39_Text_PokefanFRuthBeaten | data/maps/Route39_hns/scripts.inc:311 | px=54
+KO: 져도 괜찮아요.$
+EN: I don't mind losing.$
+
+## Route39_Text_PokefanFRuthAfter | data/maps/Route39_hns/scripts.inc:314 | px=100
+KO: 당신 포켓몬의\n아기를 알고 있나요?\l분명 정말 귀여울 거랍니다.$
+EN: Do you know about baby\nPOKéMON?\pI bet they're just adorable!$
+
+## Route39_Text_PsychicNormanSeen | data/maps/Route39_hns/scripts.inc:324 | px=115
+KO: 너의 포켓몬\n어떤 것을 할 수 있는지 보여줘!$
+EN: Let me see what your\nPOKéMON are capable of.$
+
+## Route39_Text_PsychicNormanBeaten | data/maps/Route39_hns/scripts.inc:328 | px=100
+KO: 좋은데 네 포켓몬\n좋은 가능성을 가지고 있어.$
+EN: Ooh, your POKéMON have\npotential.$
+
+## Route39_Text_PsychicNormanAfter | data/maps/Route39_hns/scripts.inc:332 | px=127
+KO: 포켓몬은 여러 가지\n능력을 가지고 있지.\p마찬가지로 사람도 \n여러 가지 가능성을 가지고 있단다.$
+EN: You know how POKéMON have\ndifferent abilities?\pPeople are like that too.\nEveryone has different\lpotential.$
+
+## Route39_Text_PokefanFJaimeSeen | data/maps/Route39_hns/scripts.inc:343 | px=49
+KO: 마침 잘 왔어.\p승부하자!$
+EN: You came at just the right\ntime.\pLet's battle.$
+
+## Route39_Text_PokefanFJaimeBeaten | data/maps/Route39_hns/scripts.inc:347 | px=51
+KO: 어머 아쉬워라$
+EN: Oh, how disappointing…$
+
+## Route39_Text_PokefanFJaimeAfter | data/maps/Route39_hns/scripts.inc:350 | px=90
+KO: 나는 여기 39번도로에서\n밤에 블래키를 만났어.\p왜 그런지는 모르겠지만\n여기서 단련하는 걸\l좋아하는 것 같아.\p다른 곳에서보다\n여기서 단련하면\l더 친해지는 것 같거든.$
+EN: I met UMBREON at night right\nhere on ROUTE 39.\pI'm not sure why, but it\nseems to like it when I\ltrain here.\pIt seems to become friendlier\nby training here than\lanywhere else.$
+
+## Route39_Text_Sign | data/maps/Route39_hns/scripts.inc:367 | px=76
+KO: 여기는 39번도로\p담청시티 - 인주시티$
+EN: ROUTE 39\pOLIVINE CITY - ECRUTEAK CITY$
+
+## Route39_Text_MoomooFarmSign | data/maps/Route39_hns/scripts.inc:378 | px=112
+KO: 여기는 튼튼목장\n정말 맛있는\l막 짜낸 우유를 드시고 가세요!$
+EN: MOOMOO FARM\pEnjoy Our Fresh and Tasty Milk$
+
+## Route39_Text_TrainerTips | data/maps/Route39_hns/scripts.inc:390 | px=109
+KO: 정보 나눔 게시판!\p박치기로 나무를 흔들었을 때\n떨어지는 포켓몬은\l나무에 따라 다릅니다\p여러 나무에 박치기를 합시다!$
+EN: TRAINER TIPS\pUse HEADBUTT on trees to shake\nPOKéMON out.\pDifferent kinds of POKéMON\ndrop out of trees.\pUse HEADBUTT on any tree\nyou see!$
+
+## Route39_Text_DerekRegister | data/maps/Route39_hns/scripts.inc:397 | px=139
+KO: 다른 사람의 자기 자랑은 듣지 않겠어!\n왜냐면 그것이\l애호가클럽의 규칙!$
+EN: I'm not listening to your\nbragging!\pWe POKé FANS have a policy\nof not listening to bragging!$
+
+## Route39_Text_DerekHasItem | data/maps/Route39_hns/scripts.inc:402 | px=75
+KO: 피카츄를 자랑하다가\n좋은 걸 주웠어!\p자 이거 줄게!$
+EN: Hey! I was showing off my\nPIKACHU and found something.\pHere, you can have it!$
+
+## Route39_Text_DerekGaveItem | data/maps/Route39_hns/scripts.inc:407 | px=84
+KO: 역시 피카츄가 최고야!\n너도 그렇게 생각하지?$
+EN: PIKACHU is it!\nDon't you agree?$
+
+## Route39_Text_DerekNoRoom | data/maps/Route39_hns/scripts.inc:411 | px=85
+KO: 음 가방이 가득하군.\p짐을 정리하고 다시 와!$
+EN: Hmm, your BAG is full.\pCome back when you have room.$
+
+## Route3_Text_FirebreatherOtis_Seen | data/maps/Route3_hns/scripts.inc:34 | px=80
+KO: 아-!\n오늘도 좋은 날씨다-!$
+EN: Ah! The weather's as fine as ever.$
+
+## Route3_Text_FirebreatherOtis_Beaten | data/maps/Route3_hns/scripts.inc:38 | px=55
+KO: 날씨는 맑아도\n내 마음은 비...$
+EN: It's sunny, but I'm all wet…$
+
+## Route3_Text_FirebreatherOtis_AfterBattle | data/maps/Route3_hns/scripts.inc:42 | px=62
+KO: 비가 오면\n불이 붙기 힘들지\l홋!$
+EN: When it rains, it's hard to get\nignition…$
+
+## Route3_Text_YoungsterWarren_Seen | data/maps/Route3_hns/scripts.inc:47 | px=52
+KO: 으-음...\n어떻게 할까...$
+EN: Hmmm… I don't know what to do…$
+
+## Route3_Text_YoungsterWarren_Beaten | data/maps/Route3_hns/scripts.inc:51 | px=44
+KO: 역시 졌다...$
+EN: I knew I'd lose…$
+
+## Route3_Text_YoungsterWarren_AfterBattle | data/maps/Route3_hns/scripts.inc:54 | px=87
+KO: 너 강한 것 같아서\n싸우기가 무서웠어 나...$
+EN: You looked strong.\pI was afraid to take you on…$
+
+## Route3_Text_YoungsterJimmy_Seen | data/maps/Route3_hns/scripts.inc:58 | px=62
+KO: 나는 바람의 아들\n활기찬 아이!$
+EN: I can run like the wind!$
+
+## Route3_Text_YoungsterJimmy_Beaten | data/maps/Route3_hns/scripts.inc:62 | px=26
+KO: 퓨우-!$
+EN: Blown away!$
+
+## Route3_Text_YoungsterJimmy_AfterBattle | data/maps/Route3_hns/scripts.inc:65 | px=69
+KO: 일 년 내내 반바지!\n이게 나의 신조야!$
+EN: I wear shorts the whole year round.\pThat's my fashion policy.$
+
+## Route3_Text_FirebreatherBurt_Seen | data/maps/Route3_hns/scripts.inc:69 | px=44
+KO: 들러보세요.\n보러오세요!$
+EN: Step right up and take a look!$
+
+## Route3_Text_FirebreatherBurt_Beaten | data/maps/Route3_hns/scripts.inc:73 | px=26
+KO: 아뜨-!$
+EN: Yow! That's hot!$
+
+## Route3_Text_FirebreatherBurt_AfterBattle | data/maps/Route3_hns/scripts.inc:76 | px=131
+KO: 관동 최고의\n불뿜는 연예인은 나를 두고 하는 말!\l...포켓몬 승부는 졌지만$
+EN: The greatest fire-breather in KANTO,\nthat's me.\pBut not the best trainer…$
+
+## Route3_Text_MtMoonSquareSign | data/maps/Route3_hns/scripts.inc:81 | px=67
+KO: 달맞이산 광장\p계단을 올라가세요$
+EN: MT.MOON SQUARE\pJust go up the stairs.$
+
+## Route40_Text_SwimmermSimonSeen | data/maps/Route40_hns/scripts.inc:19 | px=78
+KO: 물에 들어가기 전에는\n준비 운동!\p이게 기본이라고!$
+EN: You have to warm up before\ngoing into the water.\pThat's basic.$
+
+## Route40_Text_SwimmermSimonBeaten | data/maps/Route40_hns/scripts.inc:24 | px=53
+KO: 우- 곤란하군!$
+EN: OK! Uncle! I give!$
+
+## Route40_Text_SwimmermSimonAfter | data/maps/Route40_hns/scripts.inc:27 | px=83
+KO: 여기에서 진청시티까지\n상당히 거리가 멀지!$
+EN: CIANWOOD CITY is a good\ndistance away from here.$
+
+## Route40_Text_SwimmermRandallSeen | data/maps/Route40_hns/scripts.inc:36 | px=120
+KO: 소년\n포켓몬에 타지 말고 헤엄을 쳐라!$
+EN: Hey, you're young and fit!\pDon't ride your POKéMON!\nSwim!$
+
+## Route40_Text_SwimmermRandallBeaten | data/maps/Route40_hns/scripts.inc:40 | px=19
+KO: 졌다.$
+EN: Uh-oh. I lost…$
+
+## Route40_Text_SwimmermRandallAfter | data/maps/Route40_hns/scripts.inc:43 | px=140
+KO: 헤엄치는 것은 전신을 움직이기 때문에\n건강에 좋단다!$
+EN: Swimming exercises your\nentire body. It's healthy.$
+
+## Route40_Text_SwimmerfElaineSeen | data/maps/Route40_hns/scripts.inc:52 | px=116
+KO: 진청시티까지 헤엄칠 생각이야?\p그 전에 잠깐\n승부하지 않을래?$
+EN: Are you going to CIANWOOD?\pHow about a quick battle\nfirst?$
+
+## Route40_Text_SwimmerfElaineBeaten | data/maps/Route40_hns/scripts.inc:57 | px=46
+KO: 나의 패배야.$
+EN: I lost that one!$
+
+## Route40_Text_SwimmerfElaineAfter | data/maps/Route40_hns/scripts.inc:60 | px=89
+KO: 헤엄치는 거라면 내 쪽이\n위라고 생각하는데$
+EN: I'd say I'm a better swimmer\nthan you. Yeah!$
+
+## Route40_Text_SwimmerfPaulaSeen | data/maps/Route40_hns/scripts.inc:69 | px=100
+KO: 튜브 대신\n바다의 포켓몬을 잡고 있어.$
+EN: No inner tube for me.\pI'm hanging on to a sea\nPOKéMON!$
+
+## Route40_Text_SwimmerfPaulaBeaten | data/maps/Route40_hns/scripts.inc:73 | px=38
+KO: 으-음\n빙빙 돈다.$
+EN: Ooh, I'm feeling dizzy!$
+
+## Route40_Text_SwimmerfPaulaAfter | data/maps/Route40_hns/scripts.inc:77 | px=97
+KO: 이렇게 둥둥 떠 있으면\n파도에 떠내려 가버린다고.$
+EN: While I float like this,\nthe waves carry me along.$
+
+## Route40_Text_Lass1 | data/maps/Route40_hns/scripts.inc:89 | px=97
+KO: 여기에서는 보이지 않지만\n커다란 바다를 건너가면\l진청시티라는 마을이 있어.$
+EN: Although you can't see it from here,\nCIANWOOD is across the sea.$
+
+## Route40_Text_StandingYoungster | data/maps/Route40_hns/scripts.inc:117 | px=105
+KO: 트레이너힐에 가 봤니?\p벌써 강한 트레이너들이\n잔뜩 모인 것 같더라.\p하지만 배지가 그렇게 많으니\n너도 꽤 잘할 수 있을 거야.$
+EN: Have you gone to the TRAINER\nHILL?\pI think a lot of tough trainers\nhave gathered there already.\pBut since you have so many BADGES\nyou shouldn't do badly at all.$
+
+## Route40_Text_Monica | data/maps/Route40_hns/scripts.inc:124 | px=105
+KO: 월희: 만나서 반갑습니다.\n저는 요일남매의 월희입니다.\p제가 좋아하는 요일을\n맞히실 수 있겠어요?$
+EN: MONICA: Glad to meet you.\nI'm MONICA of the WEEKDAY FAMILY.\pI bet you can't guess my favorite\nday of the week!$
+
+## Route40_Text_MonicaGivesGift | data/maps/Route40_hns/scripts.inc:130 | px=81
+KO: 맞았어요!\p당신과 알게 된 증표로\n선물을 드릴게요!$
+EN: That's right!\pAs a token of our friendship,\nI have a gift for you!$
+
+## Route40_Text_MonicaGaveGift | data/maps/Route40_hns/scripts.inc:135 | px=105
+KO: 월희: 그것은 비행타입의\n공격력을 올리는 도구입니다.\p당신의 새포켓몬에게\n지니게 하면 좋아요!$
+EN: MONICA: It's an item that raises\nthe power of FLYING-type moves.\pYou should equip a bird\nPOKéMON with that item.$
+
+## Route40_Text_MonicaMonday | data/maps/Route40_hns/scripts.inc:141 | px=73
+KO: 월희: 제 남동생이나\n여동생들이\l여러 장소에 있어요.\p찾아보세요!$
+EN: MONICA: My brothers and\nsisters are all over the place.\pSee if you could find\nthem all!$
+
+## Route40_Text_MonicaNope | data/maps/Route40_hns/scripts.inc:151 | px=54
+KO: 그건 아니에요.$
+EN: Not that one.$
+
+## Route41_Text_SwimmermCharlieSeen | data/maps/Route41_hns/scripts.inc:18 | px=100
+KO: 이 주변의 바다는 따뜻하지.\n몸도 풀리고 기분 좋아\l잠깐 상대해 주겠다!$
+EN: The water's warm here.\nI'm loose and limber.\pSure, I'll take you on!$
+
+## Route41_Text_SwimmermCharlieBeaten | data/maps/Route41_hns/scripts.inc:23 | px=79
+KO: 무 물에 불어 버렸다…$
+EN: Yikes! I've got prune skin!$
+
+## Route41_Text_SwimmermCharlieAfter | data/maps/Route41_hns/scripts.inc:26 | px=62
+KO: 이렇게 떠 있으면\n기분이 좋지.$
+EN: Isn't it relaxing just floating\nlike this?$
+
+## Route41_Text_SwimmermGeorgeSeen | data/maps/Route41_hns/scripts.inc:35 | px=119
+KO: 조금 피곤해졌군\n내가 이기면\l너의 포켓몬을 빌려주지 않겠어?$
+EN: I'm a bit tired.\nIf I win, lend me your POKéMON.$
+
+## Route41_Text_SwimmermGeorgeBeaten | data/maps/Route41_hns/scripts.inc:40 | px=35
+KO: 하아 하아$
+EN: Pant, pant…$
+
+## Route41_Text_SwimmermGeorgeAfter | data/maps/Route41_hns/scripts.inc:43 | px=132
+KO: 진청시티까지는 멀구나\n담청시티로 돌아가기엔 힘들 것 같고\l어떻게 할까?$
+EN: It's so far to CIANWOOD.\pBut it's no easy return trip\nto OLIVINE either.\pWhat should I do?$
+
+## Route41_Text_SwimmermBerkeSeen | data/maps/Route41_hns/scripts.inc:53 | px=111
+KO: 소용돌이에 둘러싸인 섬\n비밀이 있다고 생각하지 않니?$
+EN: See those islands that are\nblocked by whirlpools?\pThere just has to be a secret!$
+
+## Route41_Text_SwimmermBerkeBeaten | data/maps/Route41_hns/scripts.inc:57 | px=68
+KO: 네가 강한 데에는\n분명 비밀이 있어-$
+EN: What's the secret to your\nstrength?$
+
+## Route41_Text_SwimmermBerkeAfter | data/maps/Route41_hns/scripts.inc:61 | px=103
+KO: 폭풍이 불던 밤의 이야기야\p소용돌이섬에서\n커다란 포켓몬이\l은빛날개를 흩날리며\l날아가는 것을 본 적이 있어.$
+EN: It was a dark and stormy night…\pI saw this giant POKéMON flying\nfrom the islands.\pIt was scattering feathers\nfrom its silver wings.$
+
+## Route41_Text_SwimmermKirkSeen | data/maps/Route41_hns/scripts.inc:73 | px=97
+KO: 이 바다는 파도가 거칠어서\n헤엄치면 지쳐 버리지!$
+EN: The waves are wild here.\pThey tire you out while\nyou swim.$
+
+## Route41_Text_SwimmermKirkBeaten | data/maps/Route41_hns/scripts.inc:77 | px=38
+KO: 지 지쳤다.$
+EN: I'm beat!$
+
+## Route41_Text_SwimmermKirkAfter | data/maps/Route41_hns/scripts.inc:80 | px=105
+KO: 바닷물의 흐름에 방해 받아서\n저 섬에 올라갈 수가 없단다.$
+EN: The currents keep me from\nreaching that island.$
+
+## Route41_Text_SwimmermMathewSeen | data/maps/Route41_hns/scripts.inc:89 | px=94
+KO: 너도 소용돌이섬의 비밀을\n알아보려고 왔는가?$
+EN: Are you seeking the secrets\nof WHIRL ISLANDS?$
+
+## Route41_Text_SwimmermMathewBeaten | data/maps/Route41_hns/scripts.inc:93 | px=46
+KO: 으으 버겁다.$
+EN: Ooh, you've got great endurance!$
+
+## Route41_Text_SwimmermMathewAfter | data/maps/Route41_hns/scripts.inc:96 | px=112
+KO: 소용돌이섬의 비밀...\n어찌 됐든 간에 안은 깜깜하다!$
+EN: A secret about WHIRL ISLANDS…\pIt's pitch-black inside!$
+
+## Route41_Text_SwimmerfKayleeSeen | data/maps/Route41_hns/scripts.inc:105 | px=98
+KO: 친구와 함께\n소용돌이섬을 탐험할 거야!$
+EN: I'm on my way to WHIRL ISLANDS.\pI'm going exploring with friends.$
+
+## Route41_Text_SwimmerfKayleeBeaten | data/maps/Route41_hns/scripts.inc:109 | px=60
+KO: 흐-음 그렇구나.$
+EN: Is that how you do it?$
+
+## Route41_Text_SwimmerfKayleeAfter | data/maps/Route41_hns/scripts.inc:112 | px=113
+KO: 소용돌이섬 지하에는\n커다란 포켓몬이 있다고 하는데\l어떤 포켓몬일까?$
+EN: There's supposed to be a big\nPOKéMON deep beneath WHIRL ISLANDS.\pI wonder what it could be?$
+
+## Route41_Text_SwimmerfSusieSeen | data/maps/Route41_hns/scripts.inc:122 | px=103
+KO: 어머? 포켓몬을 타고 있어서\n왠지 우아하게 보이네요.$
+EN: You look so elegant,\nriding your POKéMON.$
+
+## Route41_Text_SwimmerfSusieBeaten | data/maps/Route41_hns/scripts.inc:126 | px=43
+KO: 실망이에요.$
+EN: I'm crushed…$
+
+## Route41_Text_SwimmerfSusieAfter | data/maps/Route41_hns/scripts.inc:129 | px=76
+KO: 라프라스를 탄 소년\n그런 노래 없었던가?$
+EN: Wasn't there a hit song about\na boy riding a LAPRAS?$
+
+## Route41_Text_SwimmerfDeniseSeen | data/maps/Route41_hns/scripts.inc:138 | px=52
+KO: 좋은 날씨네...\n넋을 잃겠어.$
+EN: The weather is so beautiful,\nI'm in a daze!$
+
+## Route41_Text_SwimmerfDeniseBeaten | data/maps/Route41_hns/scripts.inc:142 | px=22
+KO: 아-앙$
+EN: Ohhh!$
+
+## Route41_Text_SwimmerfDeniseAfter | data/maps/Route41_hns/scripts.inc:145 | px=116
+KO: 뜨거운 햇볕은 피부의 천적\p그래도 선크림은 바르지 않겠어.\n바다가 오염되잖아.$
+EN: A sunburn is the worst for skin.\pBut I don't use a sunblock.\pI won't pollute the water.$
+
+## Route41_Text_SwimmerfKaraSeen | data/maps/Route41_hns/scripts.inc:155 | px=109
+KO: 헤엄치면서 쉴 때는\n서서 헤엄치면 돼\l피로도 풀리고 기분도 좋아져!$
+EN: If you need to rest,\njust tread water.\pYou'll get your wind back,\nso you can keep on going strong.$
+
+## Route41_Text_SwimmerfKaraBeaten | data/maps/Route41_hns/scripts.inc:160 | px=77
+KO: 어쩜! 네 쪽이 오히려\n기운이 넘치는구나!$
+EN: Oh! You have more energy than I do.$
+
+## Route41_Text_SwimmerfKaraAfter | data/maps/Route41_hns/scripts.inc:164 | px=121
+KO: 그러고 보니 섬의 안쪽에서\n무언가의 울음소리가 들려왔었어.$
+EN: I heard roars from deep inside\nthe ISLANDS.$
+
+## Route41_Text_SwimmerfWendySeen | data/maps/Route41_hns/scripts.inc:173 | px=79
+KO: 담청시티의 물가에는\n밤이 되면\l별가사리가 모인단다!$
+EN: At night, STARYU gather near\nthe water's surface.$
+
+## Route41_Text_SwimmerfWendyBeaten | data/maps/Route41_hns/scripts.inc:178 | px=41
+KO: ...어머어머$
+EN: Oh, dear…$
+
+## Route41_Text_SwimmerfWendyAfter | data/maps/Route41_hns/scripts.inc:181 | px=98
+KO: 모인 별가사리가\n일제히 빛을 내잖아!\l무서울 정도로 아름다웠어!$
+EN: The clusters of STARYU light up\nat the same time.\pIt's so beautiful, it's scary.$
+
+## Route41_Text_Tentacruel | data/maps/Route41_hns/scripts.inc:286 | px=63
+KO: 독파리: 쿠오오...$
+EN: TENTACRUEL: Cruooo...$
+
+## Route41_Text_TentacruelAttack | data/maps/Route41_hns/scripts.inc:289 | px=74
+KO: 독파리: 쿠오오오오!$
+EN: TENTACRUEL: CRUOOOOOO!$
+
+## Route41_Text_TentacruelHeal | data/maps/Route41_hns/scripts.inc:292 | px=94
+KO: 독파리는 HP회복을 썼다!\n체력이 모두 회복되었다!$
+EN: The TENTACRUEL used RECOVER!\nIt is fully healed!$
+
+## Route42_Text_EusineAdmireSuicune | data/maps/Route42_hns/scripts.inc:134 | px=82
+KO: 수호: 스이쿤...\n어쩜 그렇게 용감하고\l어쩜 그렇게 윤기나고\l어쩜 그렇게 아름답고\l어쩜 그렇게 민첩한가!$
+EN: EUSINE: SUICUNE...\nHow brave it is!\pHow refreshing it is!\nHow beautiful it is!\pAnd how quickly it moves!$
+
+## Route42_Text_EusineJealous | data/maps/Route42_hns/scripts.inc:141 | px=97
+KO: {PLAYER}{K_AYA}!\n너는 항상 스이쿤이\l나타나는 장소에 있구나.\p뭐 좋아.\n스이쿤을 쫓는 마음은\l내 쪽이 위야.\p나의 조부는...\n전설을 많이 아는 사람이라\l특히 스이쿤에 대해서는\l어릴 때부터\l몇 번이나 들었었지.$
+EN: {PLAYER}!\pYou seem to be around where\nSUICUNE would appear.\pWell, that's OK.\lMy desire to search for\nSUICUNE is far beyond yours...\pMy grandpa was... quite into\nmyths.\pI've heard so many stories\nabout SUICUNE from him.$
+
+## Route42_Text_EusineWontGiveUp | data/maps/Route42_hns/scripts.inc:154 | px=97
+KO: 스이쿤...\p네가 어디로 향하고 있는지\n그것을 알 때까지\l난 쫓아갈 것이다...\p알았지!$
+EN: SUICUNE...\nI won't stop following you\luntil I've found out what\lyou're after...\pYou hear me!$
+
+## Route42_Text_FisherTullySeen | data/maps/Route42_hns/scripts.inc:229 | px=98
+KO: 내가 낚아 올린 포켓몬\n얼마나 강한지 보여주겠다!$
+EN: Let me demonstrate the power\nof the POKéMON I caught!$
+
+## Route42_Text_FisherTullyBeaten | data/maps/Route42_hns/scripts.inc:233 | px=68
+KO: 얼씨구? 이상하네.\n믿을 수가 없군!$
+EN: What? That's not right.\nI can't believe this!$
+
+## Route42_Text_FisherTullyAfter | data/maps/Route42_hns/scripts.inc:237 | px=125
+KO: 홋홋호 낚아 올린 포켓몬으로\n최강의 트레이너를 목표로 삼겠어!\l이것이야말로 낚시꾼의 묘미$
+EN: I want to become the trainer\nCHAMP using the POKéMON I\lcaught myself.\pThat's the best part of fishing!$
+
+## Route42_Text_HikerBenjaminSeen | data/maps/Route42_hns/scripts.inc:242 | px=93
+KO: 아 바깥에 나오니 좋구나!\n자유로운 기분이야!$
+EN: Ah, it's good to be outside!\nI feel so free!$
+
+## Route42_Text_HikerBenjaminBeaten | data/maps/Route42_hns/scripts.inc:246 | px=55
+KO: 가하하!\n좋은 승부였어!$
+EN: Gahahah! That was a good\nbattle!$
+
+## Route42_Text_HikerBenjaminAfter | data/maps/Route42_hns/scripts.inc:250 | px=104
+KO: 커다란 하늘을 올려다보면\n진 것 따위는 사소해 보이지!$
+EN: Losing feels insignificant\nif you look up at the big sky!$
+
+## Route42_Text_PokemaniacShaneSeen | data/maps/Route42_hns/scripts.inc:254 | px=108
+KO: 어이!\p이 주변은 비밀의 낚시터란다.\n이방인은 소란피우지 말아줘!$
+EN: HEY!\pThis is my secret place!\nGet lost, you outsider!$
+
+## Route42_Text_PokemaniacShaneBeaten | data/maps/Route42_hns/scripts.inc:259 | px=86
+KO: 아아 달의돌을\n사용하는 게 좋았으려나$
+EN: I should have used my\nMOON STONE…$
+
+## Route42_Text_PokemaniacShaneAfter | data/maps/Route42_hns/scripts.inc:263 | px=122
+KO: 호오 포켓몬 도감을 만들고 있어?\n그럼 진귀한 포켓몬이라든가\l여러 가지를 알고 있겠구나?\p저기 나한테도 도감 보여줘.$
+EN: You're working on a POKéDEX?\pWow, you must know some\npretty rare POKéMON!\pMay I please see it?\nPlease?$
+
+## Route42_Text_Sign1 | data/maps/Route42_hns/scripts.inc:269 | px=63
+KO: 여기는 42번도로\n동쪽 황토마을$
+EN: ROUTE 42\pECRUTEAK CITY - MAHOGANY TOWN$
+
+## Route42_Text_MtMortarSign1 | data/maps/Route42_hns/scripts.inc:273 | px=73
+KO: 절구산\n안은 큰 폭포의 동굴$
+EN: MT.MORTAR\pWATERFALL CAVE INSIDE$
+
+## Route42_Text_TullyRegister | data/maps/Route42_hns/scripts.inc:277 | px=125
+KO: 홋홋호 낚아 올린 포켓몬으로\n최강의 트레이너를 목표로 삼겠어!\l이것이야말로 낚시꾼의 묘미$
+EN: I want to become the trainer\nCHAMP using the POKéMON I\lcaught myself.\pThat's the best part of fishing!$
+
+## Route42_Text_TullyRematchIntro | data/maps/Route42_hns/scripts.inc:282 | px=98
+KO: 내가 낚아 올린 포켓몬\n얼마나 강한지 보여주겠다!$
+EN: Let me demonstrate the power\nof the POKéMON I caught!$
+
+## Route42_Text_TullyRematchDefeat | data/maps/Route42_hns/scripts.inc:286 | px=68
+KO: 얼씨구? 이상하네.\n믿을 수가 없군!$
+EN: What? That's not right.\nI can't believe this!$
+
+## Route42_Text_TullyPostRematch | data/maps/Route42_hns/scripts.inc:290 | px=125
+KO: 홋홋호 낚아 올린 포켓몬으로\n최강의 트레이너를 목표로 삼겠어!\l이것이야말로 낚시꾼의 묘미$
+EN: I want to become the trainer\nCHAMP using the POKéMON I\lcaught myself.\pThat's the best part of fishing!$
+
+## Route42_Text_TullyHasItem | data/maps/Route42_hns/scripts.inc:295 | px=74
+KO: 이봐! 낚시를 하다가\n뭔가 낚아 올렸어!\p자 네가 가져가게!$
+EN: Hey! I found something\nwhile I was fishing!\pHere, you can have it!$
+
+## Route42_Text_TullyGaveItem | data/maps/Route42_hns/scripts.inc:300 | px=73
+KO: 또 뭔가 낚아 올리면\n알려주겠네!$
+EN: I'll let you know if I\nreel in anything else!$
+
+## Route42_Text_TullyNoRoom | data/maps/Route42_hns/scripts.inc:304 | px=93
+KO: 음 가방이 가득하구먼.\p짐을 정리하고 다시 오게!$
+EN: Hmm, your BAG is full.\pCome back when you have room.$
+
+## Route43_Text_PokemaniacBenSeen | data/maps/Route43_hns/scripts.inc:83 | px=93
+KO: 나는 포켓몬이 제일 좋다!\p그래서 언제나 하-앙상\n포켓몬과 함께 있단다!$
+EN: I love POKéMON!\pThat's why I started--and why I'll\nkeep on collecting POKéMON!$
+
+## Route43_Text_PokemaniacBenBeaten | data/maps/Route43_hns/scripts.inc:88 | px=39
+KO: 무슨 짓을!$
+EN: How could you do this to me?$
+
+## Route43_Text_PokemaniacBenAfter | data/maps/Route43_hns/scripts.inc:91 | px=95
+KO: 포켓몬 말고 좋아하는 것?\p...라디오에 나오는 호두\n틀림없이 귀여울 거야$
+EN: What else do I like besides\nPOKéMON?\pMARY on the radio. I bet she's\ncute!$
+
+## Route43_Text_PokemaniacBrentSeen | data/maps/Route43_hns/scripts.inc:96 | px=62
+KO: 너 희귀한 포켓몬\n뭐 좀 없니?$
+EN: Hey! Do you have any rare\nPOKéMON?$
+
+## Route43_Text_PokemaniacBrentBeaten | data/maps/Route43_hns/scripts.inc:100 | px=39
+KO: 내 포켓몬!$
+EN: Oh, my poor POKéMON! Darlings!$
+
+## Route43_Text_PokemaniacBrentAfter | data/maps/Route43_hns/scripts.inc:103 | px=108
+KO: 나라면 희귀한 포켓몬을\n가진 것만으로도 행복할 텐데.$
+EN: I'd be happy just to own a single\nrare POKéMON.$
+
+## Route43_Text_BrentRegister | data/maps/Route43_hns/scripts.inc:107 | px=108
+KO: 나라면 희귀한 포켓몬을\n가진 것만으로도 행복할 텐데.$
+EN: I'd be happy just to own a single\nrare POKéMON.$
+
+## Route43_Text_BrentRematchIntro | data/maps/Route43_hns/scripts.inc:111 | px=62
+KO: 너 희귀한 포켓몬\n뭐 좀 없니?$
+EN: Hey! Do you have any rare\nPOKéMON?$
+
+## Route43_Text_BrentRematchDefeat | data/maps/Route43_hns/scripts.inc:115 | px=39
+KO: 내 포켓몬!$
+EN: Oh, my poor POKéMON! Darlings!$
+
+## Route43_Text_BrentPostRematch | data/maps/Route43_hns/scripts.inc:118 | px=108
+KO: 나라면 희귀한 포켓몬을\n가진 것만으로도 행복할 텐데.$
+EN: I'd be happy just to own a single\nrare POKéMON.$
+
+## Route43_Text_PokemaniacRonSeen | data/maps/Route43_hns/scripts.inc:122 | px=93
+KO: 내 말 좀 들어줘!\p{RIVAL}{K_I}라는 녀석이\n내 소중한 포켓몬을\l바보 취급했다고!\p제길-\n내 포켓몬 대단하다고!$
+EN: Would you get this?\pSome {RIVAL} guy made fun of my\nPOKéMON!\pDarn it! My POKéMON's great!$
+
+## Route43_Text_PokemaniacRonBeaten | data/maps/Route43_hns/scripts.inc:130 | px=58
+KO: 내 니드킹은\n정말 잘 싸웠어!$
+EN: My NIDOKING did pretty right on!$
+
+## Route43_Text_PokemaniacRonAfter | data/maps/Route43_hns/scripts.inc:134 | px=127
+KO: 어떤 포켓몬을 좋아하는지는\n사람마다 다른 것이 좋다고 생각해.\p강한 포켓몬만이\n포켓몬이라고 할 수 없으니까$
+EN: It's okay for people to like\ndifferent types of POKéMON.\pPOKéMON isn't just about having the\nmost powerful one.$
+
+## Route43_Text_FisherMarvinSeen | data/maps/Route43_hns/scripts.inc:140 | px=100
+KO: 요즘 슬럼프인 것 같아\n사용하는 도구가 나쁜 건가\p뭐 좋아 기분 전환을 위해서\n포켓몬 승부다!$
+EN: I'm in a slump.\pMaybe it's the gear I'm using.\pLet's battle for a change of pace!$
+
+## Route43_Text_FisherMarvinBeaten | data/maps/Route43_hns/scripts.inc:146 | px=73
+KO: 졌지만\n기분 전환이 됐단다.$
+EN: I lost, but I feel better anyway.$
+
+## Route43_Text_FisherMarvinAfter | data/maps/Route43_hns/scripts.inc:150 | px=85
+KO: 우리 낚시꾼에게는\n루어볼이 잘 어울리지!\p항상 강집 할아버지가\n만든 것을 받고 있단다!$
+EN: KURT's LURE BALL is the best for\ncatching hooked POKéMON.\pIt's much more effective than a\nULTRA BALL.$
+
+## Route43_Text_CamperSpencerSeen | data/maps/Route43_hns/scripts.inc:156 | px=123
+KO: 포켓몬과 함께 있으면\n여러 가지를 할 수 있어서 즐거워!$
+EN: I can do so much with my\nPOKéMON--it's super-fun!$
+
+## Route43_Text_CamperSpencerBeaten | data/maps/Route43_hns/scripts.inc:160 | px=54
+KO: 지면 재미없어.$
+EN: Losing isn't fun at all…$
+
+## Route43_Text_CamperSpencerAfter | data/maps/Route43_hns/scripts.inc:163 | px=113
+KO: 분노의 호수에 뭔가 있어?\n우리 거기서 캠핑하려고 하는데$
+EN: What is going on at LAKE OF RAGE?\pWe were planning to camp there.$
+
+## Route43_Text_PicnickerTiffanySeen | data/maps/Route43_hns/scripts.inc:167 | px=95
+KO: 너도 분노의 호수에 가니?\n그 전에 잠깐 같이 놀자!$
+EN: Are you going to LAKE OF RAGE too?\pLet's play for a little while!$
+
+## Route43_Text_PicnickerTiffanyBeaten | data/maps/Route43_hns/scripts.inc:171 | px=62
+KO: 너무 놀아버렸다.$
+EN: I played too much!$
+
+## Route43_Text_PicnickerTiffanyWantsPicnic | data/maps/Route43_hns/scripts.inc:174 | px=87
+KO: 포켓몬과 함께 피크닉\n너도 함께하는 건 어때?$
+EN: I'm having a picnic with POKéMON.\pWon't you join us?$
+
+## Route43_Text_TiffanyRegister | data/maps/Route43_hns/scripts.inc:178 | px=87
+KO: 포켓몬과 함께 피크닉\n너도 함께하는 건 어때?$
+EN: I'm having a picnic with POKéMON.\pWon't you join us?$
+
+## Route43_Text_TiffanyRematchIntro | data/maps/Route43_hns/scripts.inc:182 | px=95
+KO: 너도 분노의 호수에 가니?\n그 전에 잠깐 같이 놀자!$
+EN: Are you going to LAKE OF RAGE too?\pLet's play for a little while!$
+
+## Route43_Text_TiffanyRematchDefeat | data/maps/Route43_hns/scripts.inc:186 | px=62
+KO: 너무 놀아버렸다.$
+EN: I played too much!$
+
+## Route43_Text_TiffanyPostRematch | data/maps/Route43_hns/scripts.inc:189 | px=87
+KO: 포켓몬과 함께 피크닉\n너도 함께하는 건 어때?$
+EN: I'm having a picnic with POKéMON.\pWon't you join us?$
+
+## Route43_Sign2 | data/maps/Route43_hns/scripts.inc:197 | px=87
+KO: 여기는 43번도로\p분노의 호수 - 황토마을$
+EN: ROUTE 43\pLAKE OF RAGE - MAHOGANY TOWN$
+
+## Route43_TrainerTips | data/maps/Route43_hns/scripts.inc:201 | px=105
+KO: 정보 나눔 게시판!\p포켓몬에게는 타입의\n상성이 있습니다\p레벨이 높은 것만으로는\n이길 수 없습니다\p자신의 포켓몬 타입이\n무엇에 강하고 무엇에 약한지\l파악해 둡시다$
+EN: TRAINER TIPS\pAll POKéMON have pros and cons\ndepending on their types.\pIf their types differ, a higher-\nlevel POKéMON may lose in battle.\pLearn which types are strong and\nweak against your POKéMON's type.$
+
+## Route44_Text_FisherWilton1Seen | data/maps/Route44_hns/scripts.inc:108 | px=79
+KO: 아아! 너 때문에\n발챙이가 도망갔잖아!\l어떻게 할꺼야!$
+EN: Aack!\pYou made me lose a POLIWAG!\nWhat are you going to do about it?$
+
+## Route44_Text_FisherWilton1Beaten | data/maps/Route44_hns/scripts.inc:113 | px=30
+KO: 뭐 됐어.$
+EN: Just forget about it.$
+
+## Route44_Text_FisherWiltonHugePoliwag | data/maps/Route44_hns/scripts.inc:116 | px=91
+KO: 도망간 발챙이...\n그 녀석 정말 컸는데.\p틀림없이 길이가\n5미터 정도는 됐을 거야!$
+EN: That POLIWAG that got away…\nit was huge.\pI swear it must've been\n16 feet long!$
+
+## Route44_Text_WiltonRegister | data/maps/Route44_hns/scripts.inc:122 | px=91
+KO: 도망간 발챙이...\n그 녀석 정말 컸는데.\p틀림없이 길이가\n5미터 정도는 됐을 거야!$
+EN: That POLIWAG that got away…\nit was huge.\pI swear it must've been\n16 feet long!$
+
+## Route44_Text_WiltonRematchIntro | data/maps/Route44_hns/scripts.inc:128 | px=79
+KO: 아아! 너 때문에\n발챙이가 도망갔잖아!\l어떻게 할꺼야!$
+EN: Aack!\pYou made me lose a POLIWAG!\nWhat are you going to do about it?$
+
+## Route44_Text_WiltonRematchDefeat | data/maps/Route44_hns/scripts.inc:133 | px=30
+KO: 뭐 됐어.$
+EN: Just forget about it.$
+
+## Route44_Text_WiltonPostRematch | data/maps/Route44_hns/scripts.inc:136 | px=91
+KO: 도망간 발챙이...\n그 녀석 정말 컸는데.\p틀림없이 길이가\n5미터 정도는 됐을 거야!$
+EN: That POLIWAG that got away…\nit was huge.\pI swear it must've been\n16 feet long!$
+
+## Route44_Text_WiltonHasItem | data/maps/Route44_hns/scripts.inc:142 | px=77
+KO: 야! 포켓몬이 아닌 걸\n낚아 올렸어!\p자 너한테 줄게!$
+EN: Hey! I reeled in something\nother than a POKéMON!\pHere, you can have it!$
+
+## Route44_Text_WiltonGaveItem | data/maps/Route44_hns/scripts.inc:147 | px=54
+KO: 또 뭔가 낚으면\n알려줄게!$
+EN: I'll let you know if I\nfish up anything else!$
+
+## Route44_Text_WiltonNoRoom | data/maps/Route44_hns/scripts.inc:151 | px=85
+KO: 음 가방이 가득하구나.\p짐을 정리하고 다시 와!$
+EN: Hmm, your BAG is full.\pCome back when you have room.$
+
+## Route44_Text_FisherEdgarSeen | data/maps/Route44_hns/scripts.inc:155 | px=89
+KO: 낚고 낚고 낚아서\n이기고 이기고 이긴다!\l그게 나와 포켓몬의 관계$
+EN: I fish until I can't anymore.\pI also battle until I drop.\pThat's my relationship with my\nPOKéMON.$
+
+## Route44_Text_FisherEdgarBeaten | data/maps/Route44_hns/scripts.inc:160 | px=50
+KO: 음- 뭐랄까...$
+EN: Hmmmm… This isn't right.$
+
+## Route44_Text_FisherEdgarAfter | data/maps/Route44_hns/scripts.inc:163 | px=108
+KO: 이걸로 100승 101패\p패가 많아졌군...\n잠시 동안 승부는 그만둬야지.$
+EN: That's 100 wins to 101 losses.\pI won't battle again for a while.$
+
+## Route44_Text_BirdKeeperVance1Seen | data/maps/Route44_hns/scripts.inc:168 | px=94
+KO: 전설의 새포켓몬에 관해서\n뭔가 알고 있어?$
+EN: Do you know about the legendary\nbird POKéMON?$
+
+## Route44_Text_BirdKeeperVance1Beaten | data/maps/Route44_hns/scripts.inc:172 | px=63
+KO: 휴- 제법 하는데.$
+EN: Whew! You're hot stuff.$
+
+## Route44_Text_BirdKeeperVanceBirds | data/maps/Route44_hns/scripts.inc:175 | px=100
+KO: 전설의 새포켓몬은\n세 가지 종류로 파이어\l썬더 프리져라고 한다.\p하지만 그 밖에도 전설의\n새포켓몬이 있다는 것 같다.$
+EN: ARTICUNO, ZAPDOS and MOLTRES are\nthe three legendary bird POKéMON.\pI heard there are other legendary\nbirds, though.$
+
+## Route44_Text_VanceRegister | data/maps/Route44_hns/scripts.inc:182 | px=100
+KO: 전설의 새포켓몬은\n세 가지 종류로 파이어\l썬더 프리져라고 한다.\p하지만 그 밖에도 전설의\n새포켓몬이 있다는 것 같다.$
+EN: ARTICUNO, ZAPDOS and MOLTRES are\nthe three legendary bird POKéMON.\pI heard there are other legendary\nbirds, though.$
+
+## Route44_Text_VanceRematchIntro | data/maps/Route44_hns/scripts.inc:189 | px=94
+KO: 전설의 새포켓몬에 관해서\n뭔가 알고 있어?$
+EN: Do you know about the legendary\nbird POKéMON?$
+
+## Route44_Text_VanceRematchDefeat | data/maps/Route44_hns/scripts.inc:193 | px=63
+KO: 휴- 제법 하는데.$
+EN: Whew! You're hot stuff.$
+
+## Route44_Text_VancePostRematch | data/maps/Route44_hns/scripts.inc:196 | px=100
+KO: 전설의 새포켓몬은\n세 가지 종류로 파이어\l썬더 프리져라고 한다.\p하지만 그 밖에도 전설의\n새포켓몬이 있다는 것 같다.$
+EN: ARTICUNO, ZAPDOS and MOLTRES are\nthe three legendary bird POKéMON.\pI heard there are other legendary\nbirds, though.$
+
+## Route44_Text_PsychicPhilSeen | data/maps/Route44_hns/scripts.inc:203 | px=63
+KO: 이긴다!\n반드시 이기겠어!$
+EN: I'm gonna win, for sure!$
+
+## Route44_Text_PsychicPhilBeaten | data/maps/Route44_hns/scripts.inc:207 | px=58
+KO: ...띠-잉\n쇼크가 너무 커!$
+EN: Arrgh… That's a shocking loss…$
+
+## Route44_Text_PsychicPhilAfter | data/maps/Route44_hns/scripts.inc:211 | px=82
+KO: 뭔가를 할 때는\n굳은 의지가 중요하다!$
+EN: It's important to have conviction\non your side.$
+
+## Route44_Text_PokemaniacZachSeen | data/maps/Route44_hns/scripts.inc:215 | px=110
+KO: 희귀한 포켓몬은\n무슨 짓을 해서든 갖고 싶어-!$
+EN: I'll do anything to get my hands\non rare POKéMON!$
+
+## Route44_Text_PokemaniacZachBeaten | data/maps/Route44_hns/scripts.inc:219 | px=66
+KO: 아-\n네 포켓몬 좋구나!$
+EN: Oooh, your POKéMON are so\nappealing.$
+
+## Route44_Text_PokemaniacZachAfter | data/maps/Route44_hns/scripts.inc:223 | px=109
+KO: 같은 포켓몬이라도\n색이 다르면 가치가 높아지지!\l엥? 아니라고?$
+EN: If a POKéMON has different colors\nfrom usual, it's more valuable.\pWhat? You mean that's not true?$
+
+## Route44_Text_CooltrainermAllenSeen | data/maps/Route44_hns/scripts.inc:228 | px=123
+KO: 그 얼굴과 몸놀림\n제법 할 것 같은 느낌이 든다!\p나도 포켓몬 배틀에 강하기에\n보는 것만으로 실력을 알 수 있지!$
+EN: I can tell you're a good trainer\nby looking at you.\pI'm good at POKéMON, and I can\nsee that you are too.$
+
+## Route44_Text_CooltrainermAllenBeaten | data/maps/Route44_hns/scripts.inc:234 | px=74
+KO: ...!\n완벽한 나의 패배다!$
+EN: Tch! It's a total loss on my part.$
+
+## Route44_Text_CooltrainermAllenAfter | data/maps/Route44_hns/scripts.inc:238 | px=121
+KO: 배지가 그렇게 많이 있었구나!\n어쩐지 강한 이유가 있었군!\p그러고 보니 인주체육관의 유빈은\n지금도 수행하고 있을까\l그 녀석한데 좀 당했었어$
+EN: Wow. You have a lot of BADGES.\pNo wonder you're so tough.\pI wonder if ECRUTEAK GYM's MORTY\nis still in training?\pHe really hammered me.$
+
+## Route44_Text_CooltrainerfCybilSeen | data/maps/Route44_hns/scripts.inc:245 | px=89
+KO: 너 강하구나...\p강한 상대를 원하는 것은\n트레이너의 본능이야!$
+EN: You look strong.\pGood trainers seek tough\nopponents instinctively.$
+
+## Route44_Text_CooltrainerfCybilBeaten | data/maps/Route44_hns/scripts.inc:250 | px=57
+KO: 아아 안돼 안돼.$
+EN: Nope! This won't do at all.$
+
+## Route44_Text_CooltrainerfCybilAfter | data/maps/Route44_hns/scripts.inc:253 | px=105
+KO: 여러 가지 싸움을 경험하면서\n모두가 강해지는 거야.\p엘리트 트레이너가 될 때까지\n나도 많이 싸워왔단다.$
+EN: We all get better by experiencing\nmany battles.\pI battled a lot to become what I\nam today--an elite.$
+
+## Route44_Text_Sign1 | data/maps/Route44_hns/scripts.inc:259 | px=63
+KO: 여기는 44번도로\n이 앞은 얼음샛길$
+EN: ROUTE 44\nICE PATH AHEAD$
+
+## Route44_Text_Sign2 | data/maps/Route44_hns/scripts.inc:263 | px=63
+KO: 여기는 44번도로\n동쪽 검은먹시티$
+EN: ROUTE 44\pMAHOGANY TOWN - BLACKTHORN CITY$
+
+## Route45_Text_HikerErikSeen | data/maps/Route45_hns/scripts.inc:107 | px=133
+KO: 유비무환!\n포켓몬을 단련시키고 있는지 보겠다!$
+EN: Be prepared for anything!\pLet me see if your POKéMON have\nbeen raised properly!$
+
+## Route45_Text_HikerErikBeaten | data/maps/Route45_hns/scripts.inc:111 | px=38
+KO: 우옷 졌다.$
+EN: Oh, I lost that!$
+
+## Route45_Text_HikerErikAfter | data/maps/Route45_hns/scripts.inc:114 | px=94
+KO: 검은먹시티의 얼음샛길로\n돌아가서 다시 단련시킬까$
+EN: I'll head back to BLACKTHORN's\nICE PATH and train some more.$
+
+## Route45_Text_HikerMichaelSeen | data/maps/Route45_hns/scripts.inc:118 | px=104
+KO: 오우! 기운이 넘쳐 보이는군.\n하지만 기운이라면\l아저씨도 지지 않는다!$
+EN: Yo! You're spunky! But you know\nwhat?\pWhen it comes to sheer\nspunkiness, I'm the man!$
+
+## Route45_Text_HikerMichaelBeaten | data/maps/Route45_hns/scripts.inc:123 | px=89
+KO: 아저씨는 지지 않았지만\n포켓몬이 기운이 없었다.$
+EN: My POKéMON weren't spunky enough!$
+
+## Route45_Text_HikerMichaelAfter | data/maps/Route45_hns/scripts.inc:127 | px=105
+KO: 아저씨가 제일 좋아하는 것은\n맥스업!\p맛있어서 나도 모르게\n포켓몬 것까지 마셔버린단다.$
+EN: Boy, do I love HP UP! Mmmm, yum!\pI keep drinking my POKéMON's!\pI can't help it!$
+
+## Route45_Text_HikerParrySeen | data/maps/Route45_hns/scripts.inc:133 | px=55
+KO: 나의 포켓몬은\n힘이 자랑이지!$
+EN: My POKéMON are power packed!$
+
+## Route45_Text_HikerParryBeaten | data/maps/Route45_hns/scripts.inc:137 | px=55
+KO: 와하핫\n아저씨가 졌다!$
+EN: Wahahah! I'm the big loser!$
+
+## Route45_Text_HikerParryAfter | data/maps/Route45_hns/scripts.inc:141 | px=116
+KO: 생각하는 것에 소질이 없다 보니\n어떻게든 계속 밀어붙인단다.$
+EN: I'm not much good at thinking,\nsee?\pSo, I just plow ahead with power!$
+
+## Route45_Text_ParryRegister | data/maps/Route45_hns/scripts.inc:145 | px=116
+KO: 생각하는 것에 소질이 없다 보니\n어떻게든 계속 밀어붙인단다.$
+EN: I'm not much good at thinking,\nsee?\pSo, I just plow ahead with power!$
+
+## Route45_Text_ParryRematchIntro | data/maps/Route45_hns/scripts.inc:149 | px=55
+KO: 나의 포켓몬은\n힘이 자랑이지!$
+EN: My POKéMON are power packed!$
+
+## Route45_Text_ParryRematchDefeat | data/maps/Route45_hns/scripts.inc:153 | px=55
+KO: 와하핫\n아저씨가 졌다!$
+EN: Wahahah! I'm the big loser!$
+
+## Route45_Text_ParryPostRematch | data/maps/Route45_hns/scripts.inc:157 | px=116
+KO: 생각하는 것에 소질이 없다 보니\n어떻게든 계속 밀어붙인단다.$
+EN: I'm not much good at thinking,\nsee?\pSo, I just plow ahead with power!$
+
+## Route45_Text_HikerTimothySeen | data/maps/Route45_hns/scripts.inc:161 | px=109
+KO: 어째서 산에 오르는가\n...거기에 산이 있기 때문이다.\p어째서 포켓몬 승부를 하는가\n그건 포켓몬이 있기 때문이다!$
+EN: Why do I climb mountains?\pBecause they're there.\pWhy do I train POKéMON?\pBecause they're there!$
+
+## Route45_Text_HikerTimothyBeaten | data/maps/Route45_hns/scripts.inc:167 | px=88
+KO: 거기에 패배가 있었다-!$
+EN: Losses… They're there too!$
+
+## Route45_Text_HikerTimothyAfter | data/maps/Route45_hns/scripts.inc:170 | px=101
+KO: 인생 최고의 기쁨\n그건 포켓몬과 만난 것이다!$
+EN: The best thing to ever happen to\nme was discovering POKéMON.$
+
+## Route45_Text_BlackbeltKenjiSeen | data/maps/Route45_hns/scripts.inc:181 | px=79
+KO: 여기서 혼자\n수행을 하고 있었다...\p그 성과를 보여주지!$
+EN: I was training here alone.\pBehold the fruits of my labor!$
+
+## Route45_Text_BlackbeltKenjiBeaten | data/maps/Route45_hns/scripts.inc:186 | px=26
+KO: 커헉-!$
+EN: Waaaargh!$
+
+## Route45_Text_BlackbeltKenjiAfter | data/maps/Route45_hns/scripts.inc:189 | px=98
+KO: 눈썹을 깎고\n산에 들어가야 하는 건가...$
+EN: This calls for extreme measures.\pI must take to the hills and train\nin solitude.$
+
+## Route45_Text_KenjiRegister | data/maps/Route45_hns/scripts.inc:193 | px=98
+KO: 눈썹을 깎고\n산에 들어가야 하는 건가...$
+EN: This calls for extreme measures.\pI must take to the hills and train\nin solitude.$
+
+## Route45_Text_KenjiRematchIntro | data/maps/Route45_hns/scripts.inc:197 | px=79
+KO: 여기서 혼자\n수행을 하고 있었다...\p그 성과를 보여주지!$
+EN: I was training here alone.\pBehold the fruits of my labor!$
+
+## Route45_Text_KenjiRematchDefeat | data/maps/Route45_hns/scripts.inc:202 | px=26
+KO: 커헉-!$
+EN: Waaaargh!$
+
+## Route45_Text_KenjiPostRematch | data/maps/Route45_hns/scripts.inc:205 | px=98
+KO: 눈썹을 깎고\n산에 들어가야 하는 건가...$
+EN: This calls for extreme measures.\pI must take to the hills and train\nin solitude.$
+
+## Route45_Text_KenjiHasItem | data/maps/Route45_hns/scripts.inc:209 | px=92
+KO: 여어! 지금은\n수행을 잠깐 쉬는 중이야.\p밖에서 좋은 것을 주웠지.\n자 받아!$
+EN: Hey! I'm taking a break from\ntraining.\pI found something good while I\nwas out. Here, take it!$
+
+## Route45_Text_KenjiGaveItem | data/maps/Route45_hns/scripts.inc:215 | px=70
+KO: 잘 써라!\p나는 다시\n수행하러 가야겠군.\l으랏차-!!$
+EN: Use it well!\pI need to get back to my\ntraining. Oooooaaarrrgh!$
+
+## Route45_Text_KenjiNoRoom | data/maps/Route45_hns/scripts.inc:221 | px=93
+KO: 음 가방이 가득하군.\p짐을 정리하고 다시 오게!$
+EN: Hmm, your BAG is full.\pCome back when you have room.$
+
+## Route45_Text_CooltrainermRyanSeen | data/maps/Route45_hns/scripts.inc:234 | px=84
+KO: 너는 어떤 생각으로\n포켓몬을 키우고 있지?$
+EN: What are your thoughts on\nraising POKéMON?$
+
+## Route45_Text_CooltrainermRyanBeaten | data/maps/Route45_hns/scripts.inc:238 | px=54
+KO: 역시 대단하군.$
+EN: You've won my respect.$
+
+## Route45_Text_CooltrainermRyanAfter | data/maps/Route45_hns/scripts.inc:241 | px=128
+KO: 소중히 포켓몬을 키우고 있구나.\p그런 인연이\n여차할 때에 소중하게 느껴질 거다!$
+EN: I see you're raising your POKéMON\nwith care.\pThe bond you build will save you\nin tough situations.$
+
+## Route45_Text_CooltrainerfKellySeen | data/maps/Route45_hns/scripts.inc:246 | px=111
+KO: 포켓몬으로 싸울 때\n너 생각하고 하니?\p앞뒤 생각 안 하고 강한 기술을\n명령하면 안 된단다.$
+EN: What is your battle strategy?\pIt is foolish to use strong moves\nindiscriminately.$
+
+## Route45_Text_CooltrainerfKellyBeaten | data/maps/Route45_hns/scripts.inc:252 | px=55
+KO: ...나의 패배네.$
+EN: Fine. I lost.$
+
+## Route45_Text_CooltrainerfKellyAfter | data/maps/Route45_hns/scripts.inc:255 | px=89
+KO: 그래 그다지 강한\n기술은 내 취향이 아니야\p승부는 이기고 싶지만\n딱히 포켓몬에게 상처를\l입히고 싶진 않으니까$
+EN: I'm not in favor of overly\npowerful moves.\pI want to win, but I also don't\nwant to harm POKéMON.$
+
+## Route45_Text_CamperQuentinSeen | data/maps/Route45_hns/scripts.inc:262 | px=85
+KO: 난 정말 정말 강하다고!$
+EN: I'm really, really tough!$
+
+## Route45_Text_CamperQuentinBeaten | data/maps/Route45_hns/scripts.inc:265 | px=105
+KO: 트레이너힐에서는 강했는데…$
+EN: I was tough at the TRAINER HILL…$
+
+## Route45_Text_CamperQuentinAfter | data/maps/Route45_hns/scripts.inc:268 | px=111
+KO: 트레이너힐에 가 봤니?\n거기서는 절대로 지지 않는데…$
+EN: Have you been to the TRAINER HILL?\pI never, ever lose there, but…$
+
+## Route45_Text_Sign | data/maps/Route45_hns/scripts.inc:272 | px=73
+KO: 여기는 45번도로\n이 앞은 마운틴 로드$
+EN: ROUTE 45\nMOUNTAIN RD. AHEAD$
+
+## Route46_Text_HikerBaileySeen | data/maps/Route46_hns/scripts.inc:51 | px=105
+KO: 좋-아!\n산에 사는 포켓몬의 강력함을\l가르쳐주마!$
+EN: Awright! I'll show you the\npower of mountain POKéMON!$
+
+## Route46_Text_HikerBaileyBeaten | data/maps/Route46_hns/scripts.inc:56 | px=112
+KO: 졌다!\n네가 강하다는 것을 알게 됐다!$
+EN: Mercy! You showed me your\npower!$
+
+## Route46_Text_HikerBaileyAfterBattle | data/maps/Route46_hns/scripts.inc:60 | px=112
+KO: 끝난 일은 마음에 두지 않는다!\n그것이 등산가의 마음가짐!$
+EN: It's over. I don't mind.\nWe HIKERS are like that.$
+
+## Route46_Text_CamperTedSeen | data/maps/Route46_hns/scripts.inc:64 | px=97
+KO: 나도 포켓몬을 키우고 있어\n잠깐 상대해줘!$
+EN: I'm raising POKéMON too!\pWill you battle with me?$
+
+## Route46_Text_CamperTedBeaten | data/maps/Route46_hns/scripts.inc:68 | px=14
+KO: 엥?$
+EN: Wha…?$
+
+## Route46_Text_CamperTedAfterBattle | data/maps/Route46_hns/scripts.inc:71 | px=116
+KO: 온 힘을 다해도 이기지 못했다면\n순순히 패배를 인정하겠어!$
+EN: I did my best but came up\nshort.\pNo excuses--I admit I lost.$
+
+## Route46_Text_PicnickerErinSeen | data/maps/Route46_hns/scripts.inc:75 | px=97
+KO: 나도 포켓몬을 키우고 있어\n잠깐 상대해줘!$
+EN: I raise POKéMON too!\pWill you battle with me?$
+
+## Route46_Text_PicnickerErinBeaten | data/maps/Route46_hns/scripts.inc:79 | px=31
+KO: 아 분해!$
+EN: Oh, rats!$
+
+## Route46_Text_PicnickerErinAfterBattle | data/maps/Route46_hns/scripts.inc:82 | px=108
+KO: 여러 체육관에 가 봤지만\n금빛시티 체육관이 가장 좋아.\p예쁜 꽃으로 가득하거든!$
+EN: I've been to many GYMS, but the\nGYM in GOLDENROD is my favorite.\pIt's filled with pretty flowers!$
+
+## Route46_Text_ErinRegister | data/maps/Route46_hns/scripts.inc:87 | px=108
+KO: 여러 체육관에 가 봤지만\n금빛시티 체육관이 가장 좋아.\p예쁜 꽃으로 가득하거든!$
+EN: I've been to many GYMS, but the\nGYM in GOLDENROD is my favorite.\pIt's filled with pretty flowers!$
+
+## Route46_Text_ErinRematchIntro | data/maps/Route46_hns/scripts.inc:92 | px=97
+KO: 나도 포켓몬을 키우고 있어\n잠깐 상대해줘!$
+EN: I raise POKéMON too!\pWill you battle with me?$
+
+## Route46_Text_ErinRematchDefeat | data/maps/Route46_hns/scripts.inc:96 | px=31
+KO: 아 분해!$
+EN: Oh, rats!$
+
+## Route46_Text_ErinPostRematch | data/maps/Route46_hns/scripts.inc:99 | px=108
+KO: 여러 체육관에 가 봤지만\n금빛시티 체육관이 가장 좋아.\p예쁜 꽃으로 가득하거든!$
+EN: I've been to many GYMS, but the\nGYM in GOLDENROD is my favorite.\pIt's filled with pretty flowers!$
+
+## Route46_Text_Sign | data/maps/Route46_hns/scripts.inc:112 | px=73
+KO: 여기는 46번도로\n이 앞은 마운틴 로드$
+EN: ROUTE 46\nMOUNTAIN RD. AHEAD$
+
+## Route47_Text_HikerSeen | data/maps/Route47_hns/scripts.inc:10 | px=86
+KO: 너무 사람이 그리워지고\n있던 참이었지만... \p승부는 승부지 간다!$
+EN: Longing for others is...\nwhat it is. \pBut battles are battles,\nso let's go!$
+
+## Route47_Text_HikerBeaten | data/maps/Route47_hns/scripts.inc:15 | px=32
+KO: 와하하하$
+EN: Wahaha!$
+
+## Route47_Text_HikerAfter | data/maps/Route47_hns/scripts.inc:18 | px=85
+KO: 승부 후에는\n웃으면서 헤어지자고-!$
+EN: After a battle you should always leave\nwith a parting laugh!$
+
+## Route47_Text_CamperSeen | data/maps/Route47_hns/scripts.inc:27 | px=117
+KO: 우리 붐비는 곳이 싫어서\n여기에서 포켓몬과 캠프 중이야!$
+EN: I'm not good with large crowds, so\nI'm camping out here with my\lPOKéMON!$
+
+## Route47_Text_CamperBeaten | data/maps/Route47_hns/scripts.inc:31 | px=90
+KO: 더 산속 깊이 들어갈까...$
+EN: I should be headed deeper into the\nmountain I guess...$
+
+## Route47_Text_CamperAfter | data/maps/Route47_hns/scripts.inc:34 | px=32
+KO: 안-녕-!$
+EN: See ya!$
+
+## Route47_Text_Couple1Seen | data/maps/Route47_hns/scripts.inc:49 | px=93
+KO: 톰: 1 더하기 1은 2지만\n우리 둘은\l그것보다 더 강하다고!\p앤: 우리 둘은\n평범한 두 사람이 아니야!$
+EN: THOM: One plus one is two. But the\ntwo of us together is much\lstronger!\pKAE: The two of us aren't just some\nboring pair!$
+
+## Route47_Text_Couple1Beaten | data/maps/Route47_hns/scripts.inc:56 | px=88
+KO: 톰: 계산 밖이었어...\l앤: 너 보통이 아니구나!$
+EN: THOM: That wasn't what I expected.\lKAE: You're unusual too!$
+
+## Route47_Text_Couple1After1 | data/maps/Route47_hns/scripts.inc:60 | px=92
+KO: 톰: 너에겐 예측 불가능한\n힘이 있는 것 같다!$
+EN: THOM: It seems your power is\nimpossible to predict!$
+
+## Route47_Text_Couple1After2 | data/maps/Route47_hns/scripts.inc:64 | px=114
+KO: 앤: 평범한 트레이너 한 명\n정도로 생각했는데 아니었구나!$
+EN: KAE: I figured you were an ordinary\nlone trainer. Boy was I wrong!$
+
+## Route47_Text_Couple2Seen | data/maps/Route47_hns/scripts.inc:79 | px=98
+KO: 산이: 하늘에도 닿을\n고귀한 마음으로\l항상 그녀를\l지켜보고 있는 나라고!\p바다: 넓고 깊은\n커다란 마음으로\l항상 그이를\l감싸주고 싶은 저 랍 니 다.$
+EN: DUFF: Watching over my girlfriend\nmakes my heart soar!\pEDA: My heart's feelings for my\nboyfriend are as wide and deep\lthe ocean!$
+
+## Route47_Text_Couple2Beaten | data/maps/Route47_hns/scripts.inc:89 | px=114
+KO: 산이: 너한테는 이길 수 없구나.\l바다: 너 대단하구나.$
+EN: DUFF: I was no match for you...\lEDA: You are really something...$
+
+## Route47_Text_Couple2After1 | data/maps/Route47_hns/scripts.inc:93 | px=81
+KO: 산이: 좋은 승부해줘서\n정말 고마워.\l조심해 다녀!$
+EN: DUFF: Thank you for the awe-\ninspiring battle! Bye!$
+
+## Route47_Text_Couple2After2 | data/maps/Route47_hns/scripts.inc:98 | px=89
+KO: 바다: 너도 멋진\n파트너를 찾으면 좋겠어.$
+EN: EDA: You should really find a\nwonderful partner, too!$
+
+## EmbeddedTower_Text_OldManIntro | data/maps/Route47_hns/scripts.inc:110 | px=112
+KO: 이야- 안-녕!\p이 구멍 저편에\n하늘을 꿰뚫는 거대한 탑이\l있었다고들 하지요-\p조금 특이한 형태의\n탑이었다고 하는데-\p반은 이 절벽 안에\n만들어져 있었다고 하더군요-\p하늘로만 뻗어 있는 게 아니라\n지하로도 기-인 탑이었다네요!\p게다가 바닷속까지\n이어져 있었다고 말들 합니다!\p즉 하늘과 땅과 바다를\n연결하고 있던...\l그런 유적 말입니다-\p지금은 거의 부서져서\n탑에 들어가기 위한 입구와\l이상한 문양이 그려져 있는\l탑의 중앙부만이\l남아 있는 정도지만 말입니다-$
+EN: Well, hello!\pIt's said that past this hole used to\nbe a huge tower reaching far into\lthe sky.\pThey say that it was a rather strange\ntower with half of it embedded\lin the cliff.\pIt was not just a tall tower reaching\nup to the sky, but also reaching deep\ldown underground!\pIt is rumored that it even reached\nthe bottom of the ocean!\pIn short, the ruins used to connect\nthe sky, the land, and the sea to\leach other...\pMost of the tower is now crumbled,\nand the only things that remain are\lthe entrance and its interior, where\lyou'll see strange patterns.$
+
+## Route47_Text_Chinchou | data/maps/Route47_hns/scripts.inc:162 | px=50
+KO: 초라기: 초오!$
+EN: CHINCHOU: Chou!$
+
+## Route49_Text_SkylarDefeat | data/maps/Route49_hns/scripts.inc:36 | px=108
+KO: 알았어 플레이트는 네가 가져.$
+EN: OKAY, you can have the PLATE.$
+
+## Route49_Text_SkylarAfter | data/maps/Route49_hns/scripts.inc:39 | px=105
+KO: 멋진 플레이트이기는 하지만\n네가 정정당당하게 얻었잖아.\p난 기념품 가게에서\n다른 걸 사면 되지 뭐.$
+EN: As cool as that PLATE is,\nyou earned it fair and square.\pI'll just buy something at the gift\nshop instead.$
+
+## Route49_Text_SkylarBeforeBattle | data/maps/Route49_hns/scripts.inc:45 | px=108
+KO: 뭐라고?\p이 플레이트를 원한다고?\p옛 힘이 깃들어 있는 유물이고\n전설의 포켓몬과도\l관련이 있다는 거야?!\p그럼 더더욱 내가 가져야겠어.\p좋아.\p갖고 싶다면\n승부해서 가져가!$
+EN: What?\pYou want the PLATE?\nIt's an artifact imbued with an\lancient power with a connection\lto the legendary POKéMON?!\pWell now I'm definitely keeping it.\pFine.\pYou'll just have to battle me for it.$
+
+## Route49_Text_SkylarBefore | data/maps/Route49_hns/scripts.inc:56 | px=116
+KO: 슬로프를 내려오다가\n스키가 무언가에 걸렸어.\p이 이상한 하늘색 플레이트였지.\p기념품으로 간직해야겠어!$
+EN: When I was hitting the slopes, my\nskis snagged on something.\pIt was this strange SKY-blue PLATE.\pI think I'll hold onto it as a\nsouvenir!$
+
+## Route49_Text_SkierM | data/maps/Route49_hns/scripts.inc:66 | px=85
+KO: 어이 내 보드 조심해!\p뭐? 승부하자고?\p싫어! 슬로프를 타는 게\n훨씬 신나거든!$
+EN: Hey, watch out for my board!\pWhat? You want to battle?\nNo way, these slopes are too wicked!$
+
+## Route49_Text_KimonoGirl | data/maps/Route49_hns/scripts.inc:117 | px=138
+KO: 당신은...\p{PLAYER}님 맞으시죠?\p인주시티에 있는 사촌들에게\n당신의 활약을 전해 들었습니다.\p저희 자매들이 만나 뵙고 싶어 합니다.\p시간이 나신다면 이 앞의 마을에서\n저희를 찾아주십시오.$
+EN: You....\pYou must be {PLAYER}, correct?\nI've heard all about you and\lyour deeds from my cousins\lin Ecruteak City.\pMy sisters wish to meet with you.\lIf you find the time, please\nseek us out in the town up ahead.$
+
+## Route4_Text_BirdKeeperHank_Seen | data/maps/Route4_hns/scripts.inc:37 | px=97
+KO: 지금 포켓몬을 키우고 있어\n승부 상대가 되어줘!$
+EN: I'm raising my POKéMON. Want to battle\nwith me?$
+
+## Route4_Text_BirdKeeperHank_Beaten | data/maps/Route4_hns/scripts.inc:41 | px=46
+KO: 나의 패배야.$
+EN: Ack! I lost that one…$
+
+## Route4_Text_BirdKeeperHank_AfterBattle | data/maps/Route4_hns/scripts.inc:44 | px=132
+KO: 키우고 싶은 포켓몬이 있을 때는\n처음에 내보낸 다음 바로 넣어버리기\p이게 요령이야.$
+EN: If you have a specific POKéMON that you\nwant to raise, put it out first, then\lswitch it right away.\pThat's how to do it.$
+
+## Route4_Text_PicnickerHope_Seen | data/maps/Route4_hns/scripts.inc:49 | px=96
+KO: 어쩐지 이길 것 같은 느낌!\n나와 대전하자!$
+EN: I have a feeling that I can win.\pLet's see if I'm right!$
+
+## Route4_Text_PicnickerHope_Beaten | data/maps/Route4_hns/scripts.inc:53 | px=64
+KO: 강하구나 역시...!$
+EN: Aww, you are too strong.$
+
+## Route4_Text_PicnickerHope_AfterBattle | data/maps/Route4_hns/scripts.inc:56 | px=102
+KO: 달맞이산에 삐삐가\n모습을 나타낸다고 들었는데\l어디에 있을까?$
+EN: I heard CLEFAIRY appear at MT.MOON.\pBut where could they be?$
+
+## Route4_Text_PicnickerSharon_Seen | data/maps/Route4_hns/scripts.inc:61 | px=25
+KO: 저기...\n나...$
+EN: Um…\nI…$
+
+## Route4_Text_PicnickerSharon_AfterBattle | data/maps/Route4_hns/scripts.inc:68 | px=65
+KO: ...... ...... ......\p...조금 더\n수행하겠습니다...$
+EN: ……I'll go train some more…$
+
+## Route4_Text_MtMoonSquareSign | data/maps/Route4_hns/scripts.inc:73 | px=62
+KO: 낙반으로 인한\n달맞이산 새 입구\p발밑 주의$
+EN: MT.MOON NEW ENTRANCE\nDUE TO CAVE-IN\pWATCH YOUR STEP$
+
+## Route50_Text_BlackBelt1 | data/maps/Route50_hns/scripts.inc:8 | px=109
+KO: 가장 혹독한 환경 속에서\n육체를 단련하고\l정신을 강하게 만들어야 한다!$
+EN: The body must be hardened\nand the mind strengthened\lin the harshest of conditions!$
+
+## Route50_Text_BlackBelt2 | data/maps/Route50_hns/scripts.inc:17 | px=111
+KO: 후우!\n난 저 녀석만큼 독하지는 않아.\p하지만 여기서는\n수련 말고 딱히 할 일이 없지.$
+EN: Phew!\pI'm not as hardcore as he is.\pThere's really not much else\nto do here but train.$
+
+## Route50_Text_WesselBefore | data/maps/Route50_hns/scripts.inc:51 | px=108
+KO: 놀라워! 찌리리공이잖아!\p그런데 몸이…\n나무로 된 것 같군?\p이 도로에 강철타입 포켓몬이\n많을 거라는 내 가설은\l또다시 틀렸어.\p그렇다면 어째서 이곳에서\n강철플레이트를 발견한 걸까?\p자료를 더 모아야겠어!$
+EN: Incredible, A VOLTORB!\pBut it appears to be made\nof... Wood?\pMy hypothesis that this route\nwould contain many steel types\lis disproven yet again.\pBut why else would I have found\nthis STEEL PLATE here?\pI must collect more data!$
+
+## Route50_Text_WesselBeforeBattle | data/maps/Route50_hns/scripts.inc:62 | px=85
+KO: 이 플레이트를 달라고?\n아직 분석도 못 했는데!\p좋아. 대결로 정하자!$
+EN: You want this PLATE?\nBut I haven't analyzed it yet!\pFine, we will battle for it.$
+
+## Route50_Text_WesselDefeat | data/maps/Route50_hns/scripts.inc:67 | px=68
+KO: 내 가설이 틀렸어…$
+EN: My hypothesis was wrong...$
+
+## Route50_Text_WesselAfter | data/maps/Route50_hns/scripts.inc:70 | px=92
+KO: 플레이트는 가져가.\n더는 얘기하고 싶지 않아.$
+EN: Take the PLATE. I don't want to\ntalk about it.$
+
+## Route50_Text_FinleyBefore | data/maps/Route50_hns/scripts.inc:101 | px=124
+KO: 마을 사람들은 잘 대해 주던가?\p낯선 사람에게\n쌀쌀맞게 굴 때도 있지.\p하지만 새로운 사람을 만나는 것은\n인생의 큰 기쁨 중 하나야.\p언젠가는 챔피언 목호를\n만나 보고 싶어.\p나처럼 드래곤을 다루는\n전설적인 트레이너지.\p내가 누구냐고?\p나는 용의플레이트를 지키는\n승도라고 해.$
+EN: How are the villagers treating\nyou?\pThey can be very unwelcoming to\nstrangers.\pBut meeting new people is one\nof life's greatest joys.\pOne day, I hope to meet CHAMPION\nLANCE.\pHe is a legendary dragon tamer,\nmuch like myself.\lWho am I?\pWell, I am FINLEY, keeper of the\nDRACO PLATE.$
+
+## Route50_Text_FinleyBeforeBattle | data/maps/Route50_hns/scripts.inc:115 | px=133
+KO: 전통무용수들이 플레이트를\n모으라며 너를 보낸 건 알고 있어.\p네게 그럴 자격이 있다고 하더군…\n과연 내 드래곤들을 이길 수 있을까?$
+EN: I know the KIMONO's have sent you\nto collect these PLATES.\pThey say you are worthy...\nBut can you conquer my dragons?$
+
+## Route50_Text_FinleyDefeat | data/maps/Route50_hns/scripts.inc:121 | px=111
+KO: 내 드래곤들은 잘 싸워 주었어.$
+EN: My dragons fought well.$
+
+## Route50_Text_FinleyAfter | data/maps/Route50_hns/scripts.inc:124 | px=87
+KO: 어쩌면 너라면\n목호도 이길 수 있겠군…$
+EN: Perhaps you are even strong enough\nto beat LANCE...$
+
+## Route5_House_Text_Granny1 | data/maps/Route5_House_hns/scripts.inc:21 | px=123
+KO: 히이익!\p그대에게 불길한 그림자가\n붙어 있도다!\l이것을 지니고 가는 것이 좋을 터!$
+EN: Eeyaaaah!\pI sense a sinister shadow\nhovering over you.\lTake this to ward it off!$
+
+## Route5_House_Text_Granny2 | data/maps/Route5_House_hns/scripts.inc:27 | px=79
+KO: 큰일 날 뻔했구나!\n이것으로 안심이란다!$
+EN: You were in mortal danger, but\nyou're protected now.$
+
+## Route5_House_Text_Woman | data/maps/Route5_House_hns/scripts.inc:31 | px=78
+KO: 우리 할머니\n요즘 액땜에 빠지셨어\l미안해 놀라게 해서.$
+EN: My grandma is into warding off what\nshe believes to be evil spirits.\pI'm sorry that she startled you.$
+
+## Route5_Text_UndergroundPathSign | data/maps/Route5_hns/scripts.inc:14 | px=76
+KO: 지하통로\p블루시티 - 갈색시티$
+EN: UNDERGROUND PATH\nCERULEAN CITY - VERMILION CITY$UNDERGROUND PATH\pCERULEAN CITY - VERMILION CITY$
+
+## Route6_Text_PokefanM | data/maps/Route6_hns/scripts.inc:32 | px=79
+KO: 발전소의 사고가\n해결될 때까지\l통행금지라고 하더군!$
+EN: The road is closed until the\nproblem at the POWER PLANT is\lsolved.$
+
+## Route6_Text_UndergroundPathSign | data/maps/Route6_hns/scripts.inc:37 | px=76
+KO: 지하통로\p블루시티 - 갈색시티$
+EN: UNDERGROUND PATH\nCERULEAN CITY - VERMILION CITY$UNDERGROUND PATH\pCERULEAN CITY - VERMILION CITY$
+
+## PokefanM_Text_RexSeen | data/maps/Route6_hns/scripts.inc:41 | px=90
+KO: 그러니까 내 노라키가\n세상에서 제일 귀여워요!$
+EN: My STANTLER is the cutest in the\nworld.$
+
+## PokefanM_Text_RexBeaten | data/maps/Route6_hns/scripts.inc:45 | px=39
+KO: 내 노라키!$
+EN: My STANTLER!$
+
+## PokefanM_Text_RexAfter | data/maps/Route6_hns/scripts.inc:48 | px=89
+KO: 내 노라키의\n귀여운 모습을 봐!\p마음이 사르르 녹을 만큼\n귀엽지 않아?$
+EN: Look how adorable my STANTLER\nacts!\pIsn't it cute enough to make\nyour heart melt?$
+
+## PokefanM_Text_AllanSeen | data/maps/Route6_hns/scripts.inc:54 | px=90
+KO: 그러니까 내 그랑블루가\n세상에서 제일 귀여워요!$
+EN: My GRANBULL is the cutest in the\nworld.$
+
+## PokefanM_Text_AllanBeaten | data/maps/Route6_hns/scripts.inc:58 | px=47
+KO: 내 그랑블루!$
+EN: My GRANBULL!$
+
+## PokefanM_Text_AllanAfter | data/maps/Route6_hns/scripts.inc:61 | px=89
+KO: 내 그랑블루의\n귀여운 모습을 봐!\p마음이 사르르 녹을 만큼\n귀엽지 않아?$
+EN: Look how adorable my GRANBULL\nacts!\pIsn't it cute enough to make\nyour heart melt?$
+
+## Route7_Text_UndergroundPathSign | data/maps/Route7_hns/scripts.inc:18 | px=105
+KO: 전단이 붙어 있다!\p최근 지하통로에서\n매너가 나쁜 트레이너들이\l포켓몬 승부를 하고 있습니다\p이웃 주민들로부터\n불만이 있어서\l지하통로를 폐쇄했습니다!\l    ...무지개시티 경찰 알림$
+EN: UNDERGROUND PATH\nCELADON CITY - LAVENDER TOWN$What's this flyer?\p… Uncouth trainers have been\nholding battles in the\lUNDERGROUND PATH.\pBecause of rising complaints by\nlocal residents, the UNDERGROUND\lPATH has been sealed indefinitely.\pCELADON POLICE$
+
+## Route7_Text_LockedDoor | data/maps/Route7_hns/scripts.inc:28 | px=48
+KO: ...잠겨 있다!$
+EN: It's locked…$
+
+## Route8_Text_BikerDwayneSeen | data/maps/Route8_hns/scripts.inc:35 | px=85
+KO: 우리는 트레이너 그룹\n“관동 포켓몬 연합”!\l너 따윈 이렇게 해주지!$
+EN: We're the KANTO POKéMON FEDERATION\ntrainer group.\pWe'll drive you under our wheels!$
+
+## Route8_Text_BikerDwayneBeaten | data/maps/Route8_hns/scripts.inc:40 | px=53
+KO: 미 미안해-요!$
+EN: S-sorry!$
+
+## Route8_Text_BikerDwayneAfter | data/maps/Route8_hns/scripts.inc:43 | px=82
+KO: “관동 포켓몬 연합”은\n영원불멸이다!$
+EN: The KANTO POKéMON FEDERATION will\nnever fall!$
+
+## Route8_Text_BikerHarrisSeen | data/maps/Route8_hns/scripts.inc:47 | px=87
+KO: 우리의 세력권인\n지하통로를 폐쇄했겠다!\l화가 치미네-!$
+EN: The cops shut down our\nUNDERGROUND PATH!\pThat really fries me!$
+
+## Route8_Text_BikerHarrisBeaten | data/maps/Route8_hns/scripts.inc:52 | px=69
+KO: 요 용서해주세-요!$
+EN: F-forgive me!$
+
+## Route8_Text_BikerHarrisAfter | data/maps/Route8_hns/scripts.inc:55 | px=51
+KO: 성도 녀석한테\n져버렸다...!$
+EN: Wiped out by some punk from\nJOHTO…$
+
+## Route8_Text_BikerZekeSeen | data/maps/Route8_hns/scripts.inc:59 | px=74
+KO: “관동 포켓몬 연합”\n잘 부탁한다!$
+EN: We're the KANTO POKéMON FEDERA-\nTION!\nRight on!$
+
+## Route8_Text_BikerZekeBeaten | data/maps/Route8_hns/scripts.inc:63 | px=53
+KO: 죄 죄송해-요!$
+EN: Yikes! Sorry!$
+
+## Route8_Text_BikerZekeAfter | data/maps/Route8_hns/scripts.inc:66 | px=109
+KO: 이제부터는 \n사람들에게 민폐를\l끼치지 않도록 하겠어요 ...네.$
+EN: We'll try not to disturb anyone\nfrom now on…$
+
+## Route8_Text_SupernerdSamSeen | data/maps/Route8_hns/scripts.inc:71 | px=94
+KO: 리니어 기차의 메커니즘은\n어떻게 되어 있는 걸까-?$
+EN: How does the MAGNET TRAIN work?$
+
+## Route8_Text_SupernerdSamBeaten | data/maps/Route8_hns/scripts.inc:75 | px=97
+KO: 리니어 기차를 한 번이라도\n보고 싶었다....$
+EN: I just want to see the MAGNET\nTRAIN…$
+
+## Route8_Text_SupernerdSamAfter | data/maps/Route8_hns/scripts.inc:79 | px=51
+KO: 자석의 힘이란\n대단해-!$
+EN: The power of magnets is awesome!$
+
+## Route8_Text_SupernerdTomSeen | data/maps/Route8_hns/scripts.inc:83 | px=100
+KO: 호오... 너는 체육관 배지를\n많이 가지고 있는 듯하구나.$
+EN: Hm… You've got many GYM BADGES.$
+
+## Route8_Text_SupernerdTomBeaten | data/maps/Route8_hns/scripts.inc:87 | px=91
+KO: 생각했던 대로다... 강해!$
+EN: Just as I thought… You're tough!$
+
+## Route8_Text_SupernerdTomAfter | data/maps/Route8_hns/scripts.inc:90 | px=78
+KO: 체육관 배지가 있으면\n배틀에서 유리해지지.$
+EN: GYM BADGES give you advantages in\nbattles.$
+
+## Route9_PokemonCenter_Text_Engineer1 | data/maps/Route9_PokemonCenter_hns/scripts.inc:19 | px=95
+KO: 우리 기술자들은 가끔\n여기서 쉬곤 하지.\p소장님을 피해서\n오는 경우도 있지만.\p그 양반 정말 못 말리겠어.$
+EN: Sometimes us engineers come here\nfor our break. Or just to get away\lfrom our MANAGER.\pThat guy is crazy.$
+
+## Route9_PokemonCenter_Text_Engineer2 | data/maps/Route9_PokemonCenter_hns/scripts.inc:26 | px=116
+KO: 발전소는 아주 외진 곳에 있어서\n출근하려면 한참을 가야 해.$
+EN: The POWER PLANT is very remote, so\nI travel far for work.$
+
+## Route9_Text_CamperDeanSeen | data/maps/Route9_hns/scripts.inc:48 | px=63
+KO: 돌산터널을\n탐험하러 왔단다!$
+EN: I came to explore ROCK TUNNEL.$
+
+## Route9_Text_CamperDeanBeaten | data/maps/Route9_hns/scripts.inc:52 | px=47
+KO: 크 큰일이다!$
+EN: Whoa! Danger, man.$
+
+## Route9_Text_CamperDeanAfter | data/maps/Route9_hns/scripts.inc:55 | px=79
+KO: 터널에 들어가기 전에\n포켓몬이 상처입었다.\l포켓몬센터에 가야지!$
+EN: My POKéMON were hurt before even\nentering ROCK TUNNEL.\pI'd better take them to a POKéMON\nCENTER right away.$
+
+## Route9_Text_PicnickerHeidiSeen | data/maps/Route9_hns/scripts.inc:60 | px=90
+KO: 너 피크닉 해본 적 있니?\n굉장히 재미있어!$
+EN: Have you ever been to a picnic?\pThey're so much fun!$
+
+## Route9_Text_PicnickerHeidiBeaten | data/maps/Route9_hns/scripts.inc:64 | px=34
+KO: 아아앙-!$
+EN: Ohhhh!$
+
+## Route9_Text_PicnickerHeidiAfter | data/maps/Route9_hns/scripts.inc:67 | px=78
+KO: 잔뜩 과자를 만들어서\n모두 함께 먹는 거야!\l맛있단다!$
+EN: We bake lots of goodies and share\nthem all around.\pThey're delicious!$
+
+## Route9_Text_CamperSidSeen | data/maps/Route9_hns/scripts.inc:72 | px=128
+KO: 어이 너!\n담배를 함부로 버리는 것은 금지야!$
+EN: Hey, you! Don't litter!$
+
+## Route9_Text_CamperSidBeaten | data/maps/Route9_hns/scripts.inc:76 | px=68
+KO: 주의 줬을 뿐인데..$
+EN: I was just pointing out…$
+
+## Route9_Text_CamperSidAfter | data/maps/Route9_hns/scripts.inc:79 | px=95
+KO: 담배 같은 건 피지 않는군.\n내가 잘못 봤다.$
+EN: Sorry. You weren't littering. It\nwas my mistake.$
+
+## Route9_Text_PicnickerEdnaSeen | data/maps/Route9_hns/scripts.inc:83 | px=101
+KO: 쓰레기는 반드시 자기가\n가지고 돌아가야 하는 거야!$
+EN: People shouldn't leave any litter\nbehind.$
+
+## Route9_Text_PicnickerEdnaBeaten | data/maps/Route9_hns/scripts.inc:87 | px=25
+KO: 아아...\n졌다...$
+EN: Ohh… I lost…$
+
+## Route9_Text_PicnickerEdnaAfter | data/maps/Route9_hns/scripts.inc:91 | px=73
+KO: 전기도 소중하지만\n자연도 소중히 해줘.$
+EN: Conserving energy is important,\nbut the environment is even more\lvital.$
+
+## Route9_Text_HikerTimSeen | data/maps/Route9_hns/scripts.inc:95 | px=62
+KO: 산-은 은-빛-...\p은빛이라는 산이\n성도에 있지?$
+EN: She'll be coming 'round MT.SILVER\nwhen she comes…\pMT.SILVER is in JOHTO, right?$
+
+## Route9_Text_HikerTimBeaten | data/maps/Route9_hns/scripts.inc:100 | px=87
+KO: 노래에 너무 열중했어...$
+EN: I was too busy singing…$
+
+## Route9_Text_HikerTimAfter | data/maps/Route9_hns/scripts.inc:103 | px=55
+KO: 싸움은 집중력!$
+EN: Battles are about concentration.$
+
+## Route9_Text_HikerSidneySeen | data/maps/Route9_hns/scripts.inc:106 | px=101
+KO: 비밀을 가르쳐 줄께!\n하지만 그 전에 포켓몬이다!$
+EN: I'll tell you a secret.\pBut first, we battle!$
+
+## Route9_Text_HikerSidneyBeaten | data/maps/Route9_hns/scripts.inc:110 | px=38
+KO: 우옷 졌다.$
+EN: Oh, dang! I lost that…$
+
+## Route9_Text_HikerSidneyAfter | data/maps/Route9_hns/scripts.inc:113 | px=81
+KO: 좁은 강을 건너면\n커다란 발전소가 있다.$
+EN: The POWER PLANT is across a small\nriver.$
+
+## RuinsOfAlph_B1F_Text_Presence | data/maps/RuinsOfAlph_B1F_hns/scripts.inc:55 | px=95
+KO: 뭔가의 기미가 느껴진다...$
+EN: There is a strange presence here.$
+
+## RuinsOfAlph_B1F_Text_Hiker | data/maps/RuinsOfAlph_B1F_hns/scripts.inc:58 | px=62
+KO: 넓고 큰 방이지만\n아무것도 없어.$
+EN: This is a big room, but there's\nnothing here.$
+
+## RuinsOfAlph_B1F_Text_Teacher | data/maps/RuinsOfAlph_B1F_hns/scripts.inc:62 | px=108
+KO: 장엄하다고들 말하던 곳인가?\n신비한 장소네.$
+EN: This place has a mystical\nquality to it.\pIt feels sort of ethereal\neven.$
+
+## RuinsOfAlph_B1F_Text_Gramps | data/maps/RuinsOfAlph_B1F_hns/scripts.inc:66 | px=129
+KO: 아주 오래전의 건물이라고 말하니까\n임금님의 무덤을 연상해.\l피라미드라든가 고분이라든가...$
+EN: Ancient buildings are often\ntombs of kings.\pLike the pyramids, for\ninstance.$
+
+## RuinsOfAlph_Lab_Text_Scientist1 | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:28 | px=105
+KO: 약 1500년 전에\n이 유적이 만들어진 것은\l알고 있지만...\p누가 무엇을 위해 만들었는지\n그것은 아직 모릅니다.$
+EN: The RUINS are about 1500 years old.\pBut it's not known why they were\nbuilt--or by whom.$
+
+## RuinsOfAlph_Lab_Text_Scientist2 | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:35 | px=109
+KO: 벽에 그려진 모양이\n유적의 수수께끼를 푸는 열쇠!\p...라고 생각하는데 말이지.$
+EN: There are odd patterns drawn on\non the walls of the RUINS.\pThey must be the keys for\nunraveling the RUINS' mystery.$
+
+## RuinsOfAlph_Lab_Text_Fossils | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:40 | px=125
+KO: 유적에서 발견된 화석이다.\n다른 곳에도 더 있을지도 모른다...$
+EN: Fossils found within the RUINS.\nMaybe there are more somewhere...$
+
+## RuinsOfAlph_Lab_Text_DevelopDeviceToResurrectFossils | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:659 | px=103
+KO: 화석에서 포켓몬을 복원하는\n장치를 개발하고 있었는데...\p드디어 성공했어!$
+EN: I've been trying to develop a device\nthat resurrects POKéMON from fossils…\pAnd, it's working!$
+
+## RuinsOfAlph_Lab_Text_WantToBringFossilBackToLife | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:664 | px=115
+KO: 잠깐! 네가 가지고 있는 그것...\n포켓몬의 화석 아니니?\p그 포켓몬을\n복원해 보고 싶지 않니?\p내가 새로 개발한\n화석 복원 장치라면 할 수 있어!$
+EN: Wait! That thing you have there…\nIs that a POKéMON fossil?\pWould you like to bring that POKéMON\nback to life?\pI can with my newly developed\nFOSSIL REGENERATOR.$
+
+## RuinsOfAlph_Lab_Text_OhIsThatSo | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:672 | px=108
+KO: 아 그래?\p내 기술은 정말 뛰어나다니까.$
+EN: Oh, is that so?\pMy technological expertise\nis outstanding, I tell you.$
+
+## RuinsOfAlph_Lab_Text_OhIsThatSo2 | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:676 | px=89
+KO: 아 그 화석은 없구나.\n발견하면 다시 찾아오렴.$
+EN: Oh, you don't have this fossil.\nCome back if you manage to find it.$
+
+## RuinsOfAlph_Lab_Text_TwoFossilsPickOne | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:680 | px=120
+KO: 오 이거 놀라운데!\n화석을 여러 개 가지고 있구나?\p안타깝지만 내 장치는\n한 번에 1마리만 복원할 수 있어.\p어느 화석을 복원하고 싶니?$
+EN: Oh, now that's a surprise!\nYou have more than one fossil?\pUnfortunately, my machine can only\nregenerate one POKéMON at a time.\pWhich fossil would you like to\nregenerate?$
+
+## RuinsOfAlph_Lab_Text_HandedFossilToResearcher | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:687 | px=112
+KO: 좋아!\n당장 시작하겠네.\p{PLAYER}{K_EUNNEUN} 유적 연구원에게\n{STR_VAR_1}{K_EULREUL} 건네주었다!$
+EN: Excellent!\nLet's do this right away.\p{PLAYER} handed the {STR_VAR_1} to\nthe RUINS RESEARCHER.$
+
+## RuinsOfAlph_Lab_Text_FossilRegeneratorTakesTime | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:693 | px=125
+KO: 제가 만든\n화석 재생 머신은 굉장하지만\l시간이 조금 걸리는 게 단점이죠...\p잠깐 다른 곳을\n견학하시는 게 어떨까요?$
+EN: The FOSSIL REGENERATOR, which I made,\nis incredible.\pBut it has one drawback--it takes\na long time to work.\pSo, uh… How about you go for a stroll\nand look around for a while?$
+
+## RuinsOfAlph_Lab_Text_FossilizedMonBroughtBackToLife | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:700 | px=78
+KO: 기다리던 화석이\n완벽하게 복원됐어!\p옛날에 살았던 포켓몬\n{STR_VAR_2}였구나!$
+EN: Thanks for waiting!\pYour fossilized POKéMON has been\nbrought back to life!\pThe fossil was an ancient POKéMON.\n{STR_VAR_2}, it was!$
+
+## RuinsOfAlph_Lab_Text_ReceivedMonFromResearcher | data/maps/RuinsOfAlph_Lab_hns/scripts.inc:706 | px=50
+KO: {PLAYER}{K_EUNNEUN}\n연구원에게서\l{STR_VAR_2}{K_EULREUL} 받았다!$
+EN: {PLAYER} received {STR_VAR_2} from\nthe RESEARCHER.$
+
+## RuinsOfAlph_Outside_Text_Quagsire | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:20 | px=57
+KO: 누오: 누오 누오$
+EN: QUAGSIRE: Quag Quag$
+
+## RuinsOfAlph_Outside_Text_SuperNerdStan_Seen | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:102 | px=117
+KO: 뭐야 너는?\n연구에 방해되는 일은 곤란하지!$
+EN: What do you want? I'm studying--\ndon't disturb me!$
+
+## RuinsOfAlph_Outside_Text_SuperNerdStan_Beaten | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:106 | px=106
+KO: 미안...\p알 수 없는 것이 많아서\n화가 치밀어 못 견디겠어서...$
+EN: Sorry…\nI'm frustrated by our lack of\preal understanding…$
+
+## RuinsOfAlph_Outside_Text_SuperNerdStan_After | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:111 | px=124
+KO: 이 유적이 만들어진 것은\n지금으로부터 1500년쯤 전이다.\p하지만 누가 만들었나 하는 것과\n포켓몬 동상에 의미가 있는가 같은\l모르는 것만 있어서 말야...$
+EN: The RUINS are from about 1500\nyears ago.\pNobody knows who built them.\pIt's also not known if the POKéMON\nstatues have any meaning.\pIt's all one big mystery…$
+
+## RuinsOfAlph_Outside_Text_PsychicNathan_Seen | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:118 | px=89
+KO: ...으-음\n여기는 이상한 곳이구나.$
+EN: Hmmm… This is a strange place.$
+
+## RuinsOfAlph_Outside_Text_PsychicNathan_After | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:125 | px=86
+KO: 유적에서 생각하는 것을\n제일 좋아한다고.$
+EN: I like thinking here.$
+
+## RuinsOfAlph_Outside_Text_MysteryChamberSign | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:129 | px=70
+KO: 수수께끼 석판의 방$
+EN: MYSTERY STONE PANEL CHAMBER$
+
+## RuinsOfAlph_Outside_Text_MainSign | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:132 | px=51
+KO: 알프의 유적\n견학 중입니다$
+EN: RUINS OF ALPH\nVISITORS WELCOME$
+
+## RuinsOfAlph_Outside_Text_ResearchSign | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:136 | px=77
+KO: 알프의 유적 연구소\n유적의 질문 접수 중!$
+EN: RUINS OF ALPH RESEARCH CENTER\pTHE AUTHORITY ON THE\nRUINS OF ALPH$
+
+## RuinsOfAlph_Outside_Text_Fisher1 | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:140 | px=119
+KO: 유적을 탐험하다가 갑자기\n이상한 기척을 느꼈어.\p우리는 모두 겁이 나서 도망쳤지.\n너도 조심하는 게 좋을 거야.$
+EN: While exploring the RUINS, we\nsuddenly noticed an odd presence.\pWe all got scared and ran away.\nYou should be careful too.$
+
+## RuinsOfAlph_Outside_Text_Fisher2 | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:146 | px=97
+KO: 이 유적에는 엄청난 비밀이\n숨겨져 있어!\p...아마도...$
+EN: The RUINS hide a huge secret!\p…I think…$
+
+## RuinsOfAlph_Outside_Text_Youngster1 | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:151 | px=100
+KO: 안농은 종류가 많아서\n우리끼리 암호로 쓰고 있어.$
+EN: There are many kinds of UNOWN, so\nwe use them for our secret codes.$
+
+## RuinsOfAlph_Outside_Text_Youngster2 | data/maps/RuinsOfAlph_Outside_hns/scripts.inc:155 | px=139
+KO: A... H... E... A... D... 흐음...\p뭐야?\p지금 이 문자를 해독하고 있단 말이야!$
+EN: A… H… E… A… D… Hmm…\pWhat?\pI'm decoding this message!$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_Reward | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:364 | px=93
+KO: 방 안의 장치가 반응했다!\n길이 열렸다.$
+EN: The chamber reacts!\nThe way is open.$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_Mon | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:368 | px=106
+KO: 오래된 감지 장치인 듯하다...\n무엇을 찾고 있는 걸까?$
+EN: Some kind of ancient sensor.\nWhat is it looking for?$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_Solved | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:372 | px=46
+KO: 길이 열렸다.$
+EN: The way is open.$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist1 | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:375 | px=135
+KO: 이 방에 오신 것을 환영합니다.\p옛사람들이 그린 포켓몬의 모습을\n나누어 놓은 패널이 있습니다.\p패널을 움직여서\n그림을 완성해 보세요.\p왼쪽에는 그 포켓몬에 대한\n설명이 있습니다.\p연구소에서는 과학자들이\n새로 발견한 문양을 조사하고 있어요.$
+EN: Welcome to this chamber.\pThere are sliding panels that depict\na POKéMON drawn by the ancients.\pSlide the panels around to form\nthe picture.\pTo the left is a description of\nthe POKéMON.\pScientists in the lab are examin-\n-ing some newly found patterns.$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist2 | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:386 | px=97
+KO: 바닥에 구멍이 생겼어요!\n다른 분들께 알려야겠어요.$
+EN: A hole just opened up in the floor!\nI'd better tell the others.$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist3 | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:390 | px=96
+KO: 이번에는 벽에도 구멍이?!\n점점 으스스해지네요.$
+EN: Now a hole in the wall too?!\nThis is getting spooky.$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_Kabuto | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:395 | px=119
+KO: 바다 밑에 숨어서 등 뒤의 눈으로\n주변을 보던 포켓몬$
+EN: A POKéMON that hid on the sea floor.\nEyes on its back scanned the area.$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_UnownText | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:399 | px=55
+KO: 안농의 문자다!$
+EN: It's UNOWN text!$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_Statue | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:402 | px=65
+KO: 옛날의 포켓몬을\n흉내 내서 만든 것$
+EN: It's a replica of an ancient\nPOKéMON.$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_Aerodactyl | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:406 | px=113
+KO: 톱같이 생긴 이빨로\n사냥감을 덮치던 하늘의 포켓몬$
+EN: This flying POKéMON attacked its\nprey with saw-like fangs.$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_Omanyte | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:410 | px=101
+KO: 10개의 다리를 휘어 굽혀서\n바다를 떠다녔던 포켓몬$
+EN: This POKéMON drifted in the sea\nby twisting its ten tentacles.$
+
+## RuinsOfAlph_PuzzleAndRewardChambers_Text_Hooh | data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc:414 | px=124
+KO: 무지개 빛으로 빛나는 날개로\n넓은 하늘을 우아하게 나는 포켓몬$
+EN: A POKéMON that flew gracefully on\nrainbow-colored wings.$
+
+## SSAqua_1F_Text_Sailor1_ToVermilion | data/maps/SSAqua_1F_hns/scripts.inc:252 | px=105
+KO: 쾌속선 아쿠아호는\n갈색시티로 향하고 있습니다.\p갈색시티의 항구에 도착하면\n방송으로 알려 드리겠습니다.$
+EN: FAST SHIP S.S.AQUA is en route to\nVERMILION CITY.\pWe will make an announcement when\nwe arrive.$
+
+## SSAqua_1F_Text_Sailor2_FirstTime | data/maps/SSAqua_1F_hns/scripts.inc:264 | px=102
+KO: 네 방은 여기야\p포켓몬들이 상처를 입었다면\n침대에서 쉬는 게 좋아\l모두 건강해질 테니까$
+EN: Here's your cabin.\pIf your POKéMON are hurt, take a\nnap in the bed.\pThat will heal them.$
+
+## SSAqua_1F_Text_Sailor3 | data/maps/SSAqua_1F_hns/scripts.inc:270 | px=70
+KO: 배에 탄 손님들은\n모두 트레이너란다.\p방에서 대전 상대를\n기다리고 있지.$
+EN: The passengers are all trainers.\pThey're all itching to battle in\ntheir cabins.$
+
+## SSAqua_1F_Text_Grandpa | data/maps/SSAqua_1F_hns/scripts.inc:276 | px=126
+KO: 미안하구나 얘야!\n할아버지가 너무 당황해서 그만...!\p우리 손녀가 없어져서\n찾고 있단다!\l어린 여자아이란다!\l발견하면 알려줬으면 좋겠구나!$
+EN: Whoa! Excuse me. I was in a hurry!\pMy granddaughter is missing!\pShe's just a wee girl. If you see\nher, please let me know!$
+
+## SSAqua_1F_Text_Sailor1_InVermilion | data/maps/SSAqua_1F_hns/scripts.inc:288 | px=87
+KO: 쾌속선 아쿠아호는\n갈색항에 도착했습니다!$
+EN: FAST SHIP S.S.AQUA has arrived in\nVERMILION CITY.$
+
+## SSAqua_1F_Text_SailorDoorArrived | data/maps/SSAqua_1F_hns/scripts.inc:293 | px=94
+KO: 갈색시티에 도착했습니다.\n배에서 내리시겠습니까?$
+EN: We have arrived in VERMILION CITY.\nWould you like to disembark?$
+
+## SSAqua_B1F_Text_BarfCan | data/maps/SSAqua_B1F_hns/scripts.inc:45 | px=69
+KO: 우웩!\n보지 말 걸 그랬다!$
+EN: Yuck!\nShouldn't have looked!$
+
+## SSAqua_B1F_Text_FastShipOnDutySailor | data/maps/SSAqua_B1F_hns/scripts.inc:49 | px=105
+KO: 어이 어이 이봐 너\n친구를 찾아주지 않겠나?\p일을 땡땡이치고 어딜 갔는지\n나 원 참...!\p난 이곳을 떠날 수 없으니까\n네게 부탁한다.$
+EN: Hey, kid. Could I get you to\nlook for my buddy?\pHe's goofing off somewhere,\nthat lazy bum!\pI want to go find him, but I'm\non duty right now.$
+
+## SSAqua_B1F_Text_FastShipOnDutySailorThanks | data/maps/SSAqua_B1F_hns/scripts.inc:61 | px=97
+KO: 고맙다!\n더 이상 땡땡이치지 않도록\l확실히 못을 박아놨어!$
+EN: Thanks, kid! I chewed him out\ngood so he'll quit slacking off!$
+
+## SSAqua_B1F_Text_FastShipOnDutySailorSawGirl | data/maps/SSAqua_B1F_hns/scripts.inc:66 | px=85
+KO: 뭐 여자아이?\p그러고 보니까\n이곳을 지나간 것 같아!$
+EN: A little girl?\pI may have seen her go by here.$
+
+## SSAqua_B1F_Text_FastShipOnDutySailorDirections | data/maps/SSAqua_B1F_hns/scripts.inc:71 | px=86
+KO: 이 다음은 식당이야.\p안쪽의 계단은 선장실에\n연결되어 있어.$
+EN: The dining room is up ahead.\pThe stairs at the end lead to\nthe CAPTAIN's cabin.$
+
+## SSAqua_B1F_Text_SailorJeffSeen | data/maps/SSAqua_B1F_hns/scripts.inc:81 | px=81
+KO: 일 중간 중간의 휴식은\n포켓몬 승부가 제일!$
+EN: Nothing beats a battle when\nI'm on my break.$
+
+## SSAqua_B1F_Text_SailorJeffBeaten | data/maps/SSAqua_B1F_hns/scripts.inc:85 | px=45
+KO: 이기든 지든\n휴식 종료-!$
+EN: Win or lose, my break's over!$
+
+## SSAqua_B1F_Text_SailorJeffAfter | data/maps/SSAqua_B1F_hns/scripts.inc:89 | px=97
+KO: 온 힘을 다하지 않으면\n강해지지 못하는 건가...!?$
+EN: I guess I can't win if I don't\nget serious.$
+
+## SSAqua_B1F_Text_PicnickerDebraSeen | data/maps/SSAqua_B1F_hns/scripts.inc:98 | px=63
+KO: 조금 심심하네!\n나하고 승부하자!$
+EN: I'm so bored. Want to battle?$
+
+## SSAqua_B1F_Text_PicnickerDebraBeaten | data/maps/SSAqua_B1F_hns/scripts.inc:102 | px=55
+KO: 아앙 강하구나!$
+EN: Yow! You're too strong!$
+
+## SSAqua_B1F_Text_PicnickerDebraAfter | data/maps/SSAqua_B1F_hns/scripts.inc:105 | px=86
+KO: 노랑시티...\n무지개시티...\l관동에도 커다란 마을이\l많이 있다는 얘기야!$
+EN: SAFFRON, CELADON… I hear there\nare many big cities in KANTO.$
+
+## SSAqua_B1F_Text_JugglerFritzSeen | data/maps/SSAqua_B1F_hns/scripts.inc:116 | px=63
+KO: 우읍!\n뱃멀미 해버렸다!$
+EN: Urrf… I'm seasick!$
+
+## SSAqua_B1F_Text_JugglerFritzBeaten | data/maps/SSAqua_B1F_hns/scripts.inc:120 | px=98
+KO: 더는 움직일 수 없습니다...$
+EN: I can't move anymore…$
+
+## SSAqua_B1F_Text_JugglerFritzAfter | data/maps/SSAqua_B1F_hns/scripts.inc:123 | px=106
+KO: 배는 안 되겠어...\n다음엔 리니어 기차를 타자...$
+EN: No more ships for me.\nNext time,\pI'm taking the MAGNET TRAIN.$
+
+## SSAqua_B1F_Text_SailorGarrettSeen | data/maps/SSAqua_B1F_hns/scripts.inc:132 | px=70
+KO: 여기는 우리 선원의\n신성한 일터라고!$
+EN: This is where we sailors work!$
+
+## SSAqua_B1F_Text_SailorGarrettBeaten | data/maps/SSAqua_B1F_hns/scripts.inc:136 | px=56
+KO: 홈그라운드에서\n졌다!$
+EN: I lost on my home field…$
+
+## SSAqua_B1F_Text_SailorGarrettAfter | data/maps/SSAqua_B1F_hns/scripts.inc:140 | px=121
+KO: 갈색시티에서 담청시티로 갈 때는\n손님들이 바뀌어 있단다!$
+EN: We get different passengers\nfrom VERMILION CITY to\pOLIVINE CITY.$
+
+## SSAqua_B1F_Text_FisherJonahSeen | data/maps/SSAqua_B1F_hns/scripts.inc:149 | px=111
+KO: 배를 타니 낚시를 할 수 없어서\n따분하군 승부하자!$
+EN: Even though we're out on the\nsea, I can't fish!\pThis is boring! Let's battle!$
+
+## SSAqua_B1F_Text_FisherJonahBeaten | data/maps/SSAqua_B1F_hns/scripts.inc:153 | px=79
+KO: 시\n심심한 건 없어졌군...$
+EN: I… I'm not bored anymore…$
+
+## SSAqua_B1F_Text_FisherJonahAfter | data/maps/SSAqua_B1F_hns/scripts.inc:157 | px=98
+KO: 갈색시티의 항구에서\n낚시를 즐기려고 생각한다!$
+EN: I plan to fish off\nVERMILION's pier.$
+
+## SSAqua_B1F_Text_BlackbeltWaiSeen | data/maps/SSAqua_B1F_hns/scripts.inc:166 | px=97
+KO: 우오-옷!\n배의 흔들림을 견뎌 내면서\l하반신을 단련합니다!$
+EN: I'm building up my legs by\nbracing\pagainst the ship's rocking!$
+
+## SSAqua_B1F_Text_BlackbeltWaiBeaten | data/maps/SSAqua_B1F_hns/scripts.inc:171 | px=42
+KO: 우오-옷!\n데굴데굴-!$
+EN: Rocked and rolled over!$
+
+## SSAqua_B1F_Text_BlackbeltWaiAfter | data/maps/SSAqua_B1F_hns/scripts.inc:175 | px=133
+KO: 성도에서 수행하는\n태권도 대왕하고 만나지 못했습니다!\p어딘가 동굴에서\n수행하고 있을 텐데...$
+EN: I couldn't find the KARATE KING\nin JOHTO.\pHe's supposed to be training in\na cave somewhere.$
+
+## SSAqua_B1F_Text_SailorKennethSeen | data/maps/SSAqua_B1F_hns/scripts.inc:186 | px=86
+KO: 나는 선원!\p하지만 챔피언을 목표로\n포켓몬 특훈 중!$
+EN: I'm a sailor man!\pBut I'm training POKéMON, so I\ncan become the CHAMP!$
+
+## SSAqua_B1F_Text_SailorKennethBeaten | data/maps/SSAqua_B1F_hns/scripts.inc:191 | px=93
+KO: 연습부족은 숨길 수 없다!$
+EN: My lack of training is obvious…$
+
+## SSAqua_B1F_Text_SailorKennethAfter | data/maps/SSAqua_B1F_hns/scripts.inc:194 | px=103
+KO: ...혹시 8개의 배지는\n체육관 관장에게 이긴 증거?\p과연 강하군!$
+EN: Eight BADGES! They must prove\nthat you've beaten\pGYM LEADERS.\pNo wonder you're so good!$
+
+## SSAqua_B1F_Text_TeacherShirleySeen | data/maps/SSAqua_B1F_hns/scripts.inc:204 | px=43
+KO: 내 학생들을\n손대지 마!$
+EN: Don't lay a finger on my\nstudents!$
+
+## SSAqua_B1F_Text_TeacherShirleyBeaten | data/maps/SSAqua_B1F_hns/scripts.inc:208 | px=20
+KO: 꺄앗!$
+EN: Aaack!$
+
+## SSAqua_B1F_Text_TeacherShirleyAfter | data/maps/SSAqua_B1F_hns/scripts.inc:211 | px=92
+KO: 도라지시티의\n유적으로 견학 가는 거야.$
+EN: We're on a field trip to the\nRUINS outside VIOLET.$
+
+## SSAqua_B1F_Text_SchoolboyNateSeen | data/maps/SSAqua_B1F_hns/scripts.inc:220 | px=92
+KO: 있잖아\n알프의 유적이라고 알아?$
+EN: Do you know the RUINS OF ALPH?$
+
+## SSAqua_B1F_Text_SchoolboyNateBeaten | data/maps/SSAqua_B1F_hns/scripts.inc:224 | px=34
+KO: 우와-앗!$
+EN: Yaargh!$
+
+## SSAqua_B1F_Text_SchoolboyNateAfter | data/maps/SSAqua_B1F_hns/scripts.inc:227 | px=105
+KO: 유적 안에서 라디오를 들으면\n이상한 소리가 들린다고 해.$
+EN: Radios pick up strange signals\ninside the RUINS.$
+
+## SSAqua_B1F_Text_SchoolboyRickySeen | data/maps/SSAqua_B1F_hns/scripts.inc:236 | px=82
+KO: 알프의 유적에\n이상한 석판이 있는데!$
+EN: There are some odd stone panels\nin the RUINS OF ALPH.$
+
+## SSAqua_B1F_Text_SchoolboyRickyBeaten | data/maps/SSAqua_B1F_hns/scripts.inc:240 | px=28
+KO: 당했다!$
+EN: I was done in!$
+
+## SSAqua_B1F_Text_SchoolboyRickyAfter | data/maps/SSAqua_B1F_hns/scripts.inc:243 | px=99
+KO: 책에서 읽었는데\n석판은 4개가 있다고 한다!$
+EN: I read that there are four of\nthose stone panels.$
+
+## SSAqua_CaptainsRoom_Text_GranddaughterCaptainPlayWithMe | data/maps/SSAqua_CaptainsRoom_hns/scripts.inc:42 | px=56
+KO: 선장님\n나랑 놀자-!\p지루해-!\n더 놀고 싶어-!$
+EN: CAPTAIN, play with me, please?\pI'm bored! I want to play more!$
+
+## SSAqua_CaptainsRoom_Text_GranddaughterHasToFindGrandpa | data/maps/SSAqua_CaptainsRoom_hns/scripts.inc:48 | px=125
+KO: 안녕! 나랑 놀래?\p...아!\p할아버지가 나를 걱정하고 계셔?\p그럼 돌아가야겠다!\p할아버지가 있는 곳으로 가야겠어!$
+EN: Hi! Will you play with me?\p…Oh!\pGrandpa's worried about me?\pI have to go!\pI have to go find Grandpa!$
+
+## SSAqua_CaptainsRoom_Text_CaptainExhausting | data/maps/SSAqua_CaptainsRoom_hns/scripts.inc:55 | px=97
+KO: 이야- 살았어!\p저 여자아이\n놀이 상대하기엔 지쳐서\l곤란해하고 있던 중이란다.$
+EN: Whew! Thanks for coming along.\pKeeping that little girl amused\nwas exhausting.$
+
+## SSAqua_CaptainsRoom_Text_CaptainHowDoYouLike | data/maps/SSAqua_CaptainsRoom_hns/scripts.inc:61 | px=78
+KO: 우리 아쿠아호에\n탄 기분은 어떤가!?\p바다 위를 미끄러지듯\n달리고 있지!$
+EN: How do you like S.S.AQUA's ride?\pShe practically skates across\nthe waves.$
+
+## SSAquaRooms_Text_TakeRestOnBed_PokecenterChallenge | data/maps/SSAqua_PlayersRoom_hns/scripts.inc:21 | px=121
+KO: 죄송합니다. 포켓몬센터 챌린지로\n플레이 중이라 쉴 수 없습니다!$
+EN: Sorry, you are playing with\nthe POKéCENTER challenge!$
+
+## SSAquaRooms_Text_TakeRestOnBed | data/maps/SSAqua_PlayersRoom_hns/scripts.inc:25 | px=57
+KO: 침대가 있다...\n좀 쉬었다 가자.$
+EN: There's a bed…\nLet's take a rest.$
+
+## SSAqua_RoomNE_Text_HikerNolandSeen | data/maps/SSAqua_RoomNE_hns/scripts.inc:14 | px=74
+KO: 너 혼자니!?\n그럼 포켓몬 승부다!$
+EN: Are you alone?\nThen let's battle!$
+
+## SSAqua_RoomNE_Text_HikerNolandBeaten | data/maps/SSAqua_RoomNE_hns/scripts.inc:18 | px=45
+KO: 너무 강해-!$
+EN: That's too much to handle!$
+
+## SSAqua_RoomNE_Text_HikerNolandAfterBattle | data/maps/SSAqua_RoomNE_hns/scripts.inc:21 | px=70
+KO: 나를 만족시킬 만한\n험난한 산이\l관동에도 있을까?$
+EN: I wonder if there are any\nmountains worth climbing in KANTO?$
+
+## SSAqua_RoomNE_Text_PokemaniacEthanSeen | data/maps/SSAqua_RoomNE_hns/scripts.inc:26 | px=96
+KO: 릴리를 알고 있어?\n관동에서 인기 있는 DJ야.$
+EN: Do you know LILY?\nShe's a hot DJ in KANTO.$
+
+## SSAqua_RoomNE_Text_PokemaniacEthanBeaten | data/maps/SSAqua_RoomNE_hns/scripts.inc:30 | px=34
+KO: 우허-억!$
+EN: Gyaaaah!$
+
+## SSAqua_RoomNE_Text_PokemaniacEthanAfterBattle | data/maps/SSAqua_RoomNE_hns/scripts.inc:33 | px=101
+KO: 리리스도 좋지만\n호두가 최고야!\p성도의 라디오를 듣고 싶어!$
+EN: LILY's nice, but\nMARY's the best!\nI want to check\nout JOHTO's radio\nprograms!$
+
+## SSAqua_RoomNNE_Text_CooltrainermSeanSeen | data/maps/SSAqua_RoomNNE_hns/scripts.inc:14 | px=66
+KO: 관동에 가서\n실력을 겨룰 거야!$
+EN: I'm going to KANTO\nto test my skills.$
+
+## SSAqua_RoomNNE_Text_CooltrainermSeanBeaten | data/maps/SSAqua_RoomNNE_hns/scripts.inc:18 | px=72
+KO: 이기고 싶었는데...!$
+EN: I wanted to win!$
+
+## SSAqua_RoomNNE_Text_CooltrainermSeanAfterBattle | data/maps/SSAqua_RoomNNE_hns/scripts.inc:21 | px=78
+KO: 성도의 트레이너도\n관동의 체육관 관장과\l싸울 수 있단다!$
+EN: Trainers from JOHTO\ncan battle with KANTO\lGYM LEADERS.$
+
+## SSAqua_RoomNNE_Text_CooltrainerfCarolSeen | data/maps/SSAqua_RoomNNE_hns/scripts.inc:26 | px=93
+KO: 나도 챔피언을\n목표로 열심히 하고 있어!$
+EN: I'm training to\nbecome the CHAMP!$
+
+## SSAqua_RoomNNE_Text_CooltrainerfCarolBeaten | data/maps/SSAqua_RoomNNE_hns/scripts.inc:30 | px=70
+KO: 나와 너\n무엇이 다를까...!?$
+EN: What's so different\nbetween us?$
+
+## SSAqua_RoomNNE_Text_CooltrainerfCarolAfterBattle | data/maps/SSAqua_RoomNNE_hns/scripts.inc:34 | px=74
+KO: 언젠가 꼭\n너를 이기고 말겠어!$
+EN: I'm going to beat\nyou someday!$
+
+## SSAqua_RoomNW_Text_SailorStanlySeen | data/maps/SSAqua_RoomNW_hns/scripts.inc:40 | px=120
+KO: 어떻든 나는 선원이다!\n그러나 게으름 피우는 건 아니야!\l아무도 없는 방이라서\l잠시 낮잠을 자고 있었어...!\p에이!\n포켓몬 승부다!$
+EN: Yeah, I'm a sailor, all right.\pI wasn't goofing off!\pThis cabin was vacant, so I\njust took a quick nap!\pAh, forget it! Let's battle!$
+
+## SSAqua_RoomNW_Text_SailorStanlyBeaten | data/maps/SSAqua_RoomNW_hns/scripts.inc:48 | px=55
+KO: 미안!\n내가 잘못했다!$
+EN: Sorry! It's all my fault!$
+
+## SSAqua_RoomNW_Text_SailorStanlyAfterBattle | data/maps/SSAqua_RoomNW_hns/scripts.inc:52 | px=111
+KO: 선원이란 직업은 힘을 쓰는 일.\n정말 지친단다...$
+EN: Being a sailor, I have to do\nphysical labor. It's exhausting!$
+
+## SSAqua_RoomNW_Text_GentlemanEdwardSeen | data/maps/SSAqua_RoomNW_hns/scripts.inc:56 | px=89
+KO: 으-음 곤란하군\n소중한 것을 잃어버렸다.$
+EN: Oh, no. I've lost something\nthat's very important.$
+
+## SSAqua_RoomNW_Text_GentlemanEdwardBeaten | data/maps/SSAqua_RoomNW_hns/scripts.inc:60 | px=67
+KO: 차...\n찾을 수가 없어...!$
+EN: I… I can't find it…$
+
+## SSAqua_RoomNW_Text_GentlemanEdwardAfterBattle | data/maps/SSAqua_RoomNW_hns/scripts.inc:64 | px=100
+KO: 어쩔 수 없지 포기해야겠군.\n아- 너 너!\l찾지 않아도 괜찮으니까\l잊어줘!$
+EN: I give up. You don't have to\nlook.\pJust forget about it!$
+
+## SSAqua_RoomNW_Text_BurglarCoreySeen | data/maps/SSAqua_RoomNW_hns/scripts.inc:70 | px=26
+KO: 아-싸!\n럭키-!$
+EN: Yeehaw! Lucky!$
+
+## SSAqua_RoomNW_Text_BurglarCoreyBeaten | data/maps/SSAqua_RoomNW_hns/scripts.inc:74 | px=34
+KO: 진 것은\n언럭키-!$
+EN: How unlucky! I lost!$
+
+## SSAqua_RoomNW_Text_BurglarCoreyAfterBattle | data/maps/SSAqua_RoomNW_hns/scripts.inc:78 | px=93
+KO: 예쁜 동전을\n방에서 주웠어.\p전에 이 방을 사용한\n손님이 떨어뜨린 건가...?$
+EN: I found a pretty coin here.\pSomeone must have lost it…$
+
+## SSAqua_RoomSE_Text_PokefanmColinSeen | data/maps/SSAqua_RoomSE_hns/scripts.inc:21 | px=74
+KO: 자 아저씨랑 승부다!$
+EN: Hey, kid! Want to battle\nwith me?$
+
+## SSAqua_RoomSE_Text_PokefanmColinBeaten | data/maps/SSAqua_RoomSE_hns/scripts.inc:24 | px=36
+KO: 강하구나!$
+EN: You're strong!$
+
+## SSAqua_RoomSE_Text_PokefanmColinAfter | data/maps/SSAqua_RoomSE_hns/scripts.inc:27 | px=100
+KO: 너 혼자 여행하니?\n어머니가 걱정하시지 않니?$
+EN: You're traveling all alone?\nIsn't your mom worried?$
+
+## SSAqua_RoomSE_Text_TwinsMegandpeg1Seen | data/maps/SSAqua_RoomSE_hns/scripts.inc:31 | px=81
+KO: 꼬맹이라고 생각했죠?\n그렇지 않다고요!$
+EN: You think I'm a baby?\nThat's not fair!$
+
+## SSAqua_RoomSE_Text_TwinsMegandpeg1Beaten | data/maps/SSAqua_RoomSE_hns/scripts.inc:35 | px=39
+KO: 어머 졌네!$
+EN: Oh! We lost!$
+
+## SSAqua_RoomSE_Text_TwinsMegandpeg1After | data/maps/SSAqua_RoomSE_hns/scripts.inc:38 | px=87
+KO: 꼬맹이라는 호칭\n아이들에겐 실례라고요!$
+EN: Baby is a rude name to call\nus girls!$
+
+## SSAqua_RoomSE_Text_TwinsMegandpeg2Seen | data/maps/SSAqua_RoomSE_hns/scripts.inc:42 | px=113
+KO: 우리 꼬맹이가 아니에요\n그런 말은 숙녀에게 실례라고요$
+EN: I'm not a baby!\nThat's not nice to say to a lady!$
+
+## SSAqua_RoomSE_Text_TwinsMegandpeg2Beaten | data/maps/SSAqua_RoomSE_hns/scripts.inc:46 | px=39
+KO: 어머 졌네!$
+EN: Oh! We lost!$
+
+## SSAqua_RoomSE_Text_TwinsMegandpeg2After | data/maps/SSAqua_RoomSE_hns/scripts.inc:49 | px=82
+KO: 어른보다 아이가\n똑똑할 때가 있다고요!$
+EN: Sometimes, kids are smarter\nthan grown-ups!$
+
+## SSAqua_RoomSSE_Text_CantFindGranddaughter | data/maps/SSAqua_RoomSSE_hns/scripts.inc:75 | px=116
+KO: 이봐 얘야...\n손녀가 아직 발견되지 않는구나.\p배의 어딘가에 있다면\n그렇게 걱정할 필요는 없지만\p활발한 여자아이라서\n누군가에게 실례를\l범하지 않을지 모르겠구나...\l아아 걱정이다!$
+EN: Oh, hello…\pI still can't find my\ngranddaughter.\pIf she's on the ship,\nthat's OK.\pShe's an energetic child,\nso she may be bugging someone\lI'm worried…$
+
+## SSAqua_RoomSSE_Text_EntertainedGranddaughter | data/maps/SSAqua_RoomSSE_hns/scripts.inc:85 | px=131
+KO: 그러니까 {PLAYER}{K_I}라고 했던가.\n손녀랑 놀아줘서\l정말 고맙구나!$
+EN: {PLAYER}, was it?\nI heard you entertained my\lgranddaughter.\pI want to thank you for that.$
+
+## SSAqua_RoomSSE_Text_GrandpaHaveThis | data/maps/SSAqua_RoomSSE_hns/scripts.inc:90 | px=90
+KO: 그렇지! 괜찮다면\n이것을 받아주지 않겠나!$
+EN: I know! I'd like you\nto have this!$
+
+## SSAqua_RoomSSE_Text_GrandpaTravelling | data/maps/SSAqua_RoomSSE_hns/scripts.inc:94 | px=81
+KO: 우리들은 온 세상을\n여행하며 돌고 있단다.$
+EN: We're traveling around\nthe world.$
+
+## SSAqua_RoomSSE_Text_GranddaughterWasPlaying | data/maps/SSAqua_RoomSSE_hns/scripts.inc:98 | px=87
+KO: 할아버지 다녀왔습니다!\n선장님이랑\l같이 온 분이랑\l놀았어요!$
+EN: Grandpa, here I am!\nI was playing with\lthe CAPTAIN and this person!$
+
+## SSAqua_RoomSSE_Text_GranddaughterHadFun | data/maps/SSAqua_RoomSSE_hns/scripts.inc:104 | px=63
+KO: 엄청 재미있었어!$
+EN: I had lots of fun playing!$
+
+## SSAqua_RoomSSW_Text_FirebreatherLyleSeen | data/maps/SSAqua_RoomSSW_hns/scripts.inc:14 | px=67
+KO: 관동에 가서\n불꽃의 퍼포먼스를\l펼칠 거야!$
+EN: I'm going to KANTO to put\non fire-breathing shows!$
+
+## SSAqua_RoomSSW_Text_FirebreatherLyleBeaten | data/maps/SSAqua_RoomSSW_hns/scripts.inc:19 | px=52
+KO: 아른 아른...\n불꽃이 작아...$
+EN: Fizzle… The flame's tiny…$
+
+## SSAqua_RoomSSW_Text_FirebreatherLyleAfterBattle | data/maps/SSAqua_RoomSSW_hns/scripts.inc:23 | px=70
+KO: 역시 바다 위에서는\n불꽃이 약하구나...\p상관없어?\n그래?$
+EN: I guess fire is weak on the sea.\nIt doesn't matter? Really?$
+
+## SSAqua_RoomSSW_Text_BugCatcherKenSeen | data/maps/SSAqua_RoomSSW_hns/scripts.inc:29 | px=63
+KO: 할머니 댁에 가서\n곤충채집할 거야!$
+EN: I'm visiting my grandma to\ncatch me some bugs!$
+
+## SSAqua_RoomSSW_Text_BugCatcherKenBeaten | data/maps/SSAqua_RoomSSW_hns/scripts.inc:33 | px=53
+KO: 우하-!\n강하구나- 너!$
+EN: Ooh, wow. You're tough!$
+
+## SSAqua_RoomSSW_Text_BugCatcherKenAfterBattle | data/maps/SSAqua_RoomSSW_hns/scripts.inc:37 | px=82
+KO: 성도의 나무에는\n많은 포켓몬이 있단다!$
+EN: You can find lots of POKéMON\nin the trees of JOHTO!$
+
+## SSAqua_RoomSW_Text_BeautyCassieSeen | data/maps/SSAqua_RoomSW_hns/scripts.inc:14 | px=73
+KO: 포켓몬 승부로\n슬픔을 달랠 거란다.\l상대해 줘야겠어!$
+EN: I'm trying to forget my woes.\nLet's battle!$
+
+## SSAqua_RoomSW_Text_BeautyCassieBeaten | data/maps/SSAqua_RoomSW_hns/scripts.inc:19 | px=82
+KO: 내 마음이 울고 있어...$
+EN: My heart weeps…$
+
+## SSAqua_RoomSW_Text_BeautyCassieAfterBattle | data/maps/SSAqua_RoomSW_hns/scripts.inc:22 | px=106
+KO: 실연의 슬픔을 치유하는 데는\n배를 타는 여행이 최고지만...\p쾌속선은 너무 빨라서\n정취가 없어.$
+EN: A voyage is best for getting over\na broken heart.\pBut a FAST SHIP trip is too short\nfor grieving.$
+
+## SSAqua_RoomSW_Text_GuitaristClydeSeen | data/maps/SSAqua_RoomSW_hns/scripts.inc:28 | px=99
+KO: 금빛시티의 라디오방송국에\n오디션하러 가는 거야!$
+EN: I'm going to audition my songs\nat GOLDENROD's RADIO STATION.$
+

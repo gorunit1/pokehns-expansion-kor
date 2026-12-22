@@ -1,0 +1,3588 @@
+## MultichoiceList_Mechadoll4_Q3 | src/data/script_menu.h:192
+KO: 한 명
+
+## MultichoiceList_Mechadoll4_Q3 | src/data/script_menu.h:193
+KO: 두 명
+
+## MultichoiceList_Mechadoll5_Q1 | src/data/script_menu.h:198
+KO: 두 마리
+
+## MultichoiceList_Mechadoll5_Q1 | src/data/script_menu.h:199
+KO: 세 마리
+
+## MultichoiceList_Mechadoll5_Q1 | src/data/script_menu.h:200
+KO: 네 마리
+
+## MultichoiceList_Mechadoll5_Q2 | src/data/script_menu.h:205
+KO: 6채
+
+## MultichoiceList_Mechadoll5_Q2 | src/data/script_menu.h:206
+KO: 7채
+
+## MultichoiceList_Mechadoll5_Q2 | src/data/script_menu.h:207
+KO: 8채
+
+## MultichoiceList_Mechadoll5_Q3 | src/data/script_menu.h:212
+KO: 여섯 명
+
+## MultichoiceList_Mechadoll5_Q3 | src/data/script_menu.h:213
+KO: 일곱 명
+
+## MultichoiceList_Mechadoll5_Q3 | src/data/script_menu.h:214
+KO: 여덟 명
+
+## MultichoiceList_VendingMachine | src/data/script_menu.h:219
+KO: 맛있는물{CLEAR_TO 72}200원
+
+## MultichoiceList_VendingMachine | src/data/script_menu.h:220
+KO: 미네랄사이다{CLEAR_TO 72}300원
+
+## MultichoiceList_VendingMachine | src/data/script_menu.h:221
+KO: 후르츠밀크{CLEAR_TO 72}350원
+
+## MultichoiceList_MachBikeInfo | src/data/script_menu.h:227
+KO: 타는 방법
+
+## MultichoiceList_MachBikeInfo | src/data/script_menu.h:228
+KO: 도는 방법
+
+## MultichoiceList_MachBikeInfo | src/data/script_menu.h:229
+KO: 모래 비탈길
+
+## MultichoiceList_AcroBikeInfo | src/data/script_menu.h:235
+KO: 윌리
+
+## MultichoiceList_AcroBikeInfo | src/data/script_menu.h:236
+KO: 다니엘
+
+## MultichoiceList_AcroBikeInfo | src/data/script_menu.h:237
+KO: 점프
+
+## MultichoiceList_Satisfaction | src/data/script_menu.h:243
+KO: 만족
+
+## MultichoiceList_Satisfaction | src/data/script_menu.h:244
+KO: 불만
+
+## MultichoiceList_SternDeepSea | src/data/script_menu.h:249
+KO: 심해의이빨
+
+## MultichoiceList_SternDeepSea | src/data/script_menu.h:250
+KO: 심해의비늘
+
+## MultichoiceList_UnusedAshVendor | src/data/script_menu.h:256
+KO: 파랑비드로
+
+## MultichoiceList_UnusedAshVendor | src/data/script_menu.h:257
+KO: 노랑비드로
+
+## MultichoiceList_UnusedAshVendor | src/data/script_menu.h:258
+KO: 빨강비드로
+
+## MultichoiceList_UnusedAshVendor | src/data/script_menu.h:259
+KO: 하양비드로
+
+## MultichoiceList_UnusedAshVendor | src/data/script_menu.h:260
+KO: 검정비드로
+
+## MultichoiceList_UnusedAshVendor | src/data/script_menu.h:261
+KO: 고운 의자
+
+## MultichoiceList_UnusedAshVendor | src/data/script_menu.h:262
+KO: 고운 책
+
+## MultichoiceList_GameCornerDolls | src/data/script_menu.h:268
+KO: 나무지기인형{CLEAR_TO 58}1000개
+
+## MultichoiceList_GameCornerDolls | src/data/script_menu.h:269
+KO: 아차모인형      1000개
+
+## MultichoiceList_GameCornerDolls | src/data/script_menu.h:270
+KO: 물짱이인형      1000개
+
+## MultichoiceList_GameCornerDolls2 | src/data/script_menu.h:276
+KO: 레지락인형      9000개
+
+## MultichoiceList_GameCornerDolls2 | src/data/script_menu.h:277
+KO: 레지아이스인형{CLEAR_TO 58}9000개
+
+## MultichoiceList_GameCornerDolls2 | src/data/script_menu.h:278
+KO: 레지스틸인형{CLEAR_TO 58}9000개
+
+## MultichoiceList_PrizeMons | src/data/script_menu.h:284
+KO: 케이시{CLEAR_TO 64}120개
+
+## MultichoiceList_PrizeMons | src/data/script_menu.h:285
+KO: 삐삐{CLEAR_TO 64}500개
+
+## MultichoiceList_PrizeMons | src/data/script_menu.h:286
+KO: 먹고자{CLEAR_TO 58}2800개
+
+## MultichoiceList_PrizeMons | src/data/script_menu.h:287
+KO: 미뇽{CLEAR_TO 58}5500개
+
+## MultichoiceList_PrizeMons | src/data/script_menu.h:288
+KO: 폴리곤{CLEAR_TO 58}6500개
+
+## MultichoiceList_GameCornerTMs | src/data/script_menu.h:294
+KO: 그림자분신{CLEAR_TO 58}1500개
+
+## MultichoiceList_GameCornerTMs | src/data/script_menu.h:295
+KO: 사이코키네시스{CLEAR_TO 58}3500개
+
+## MultichoiceList_GameCornerTMs | src/data/script_menu.h:296
+KO: 냉동빔{CLEAR_TO 58}4000개
+
+## MultichoiceList_GameCornerTMs | src/data/script_menu.h:297
+KO: 10만볼트{CLEAR_TO 58}4000개
+
+## MultichoiceList_GameCornerTMs | src/data/script_menu.h:298
+KO: 화염방사{CLEAR_TO 58}4000개
+
+## MultichoiceList_GameCornerCoins | src/data/script_menu.h:304
+KO:     50개   {CLEAR_TO 3}1000원
+
+## MultichoiceList_GameCornerCoins | src/data/script_menu.h:305
+KO:   500개 10000원
+
+## MultichoiceList_GameCornerCoins | src/data/script_menu.h:306
+KO: 1000개 10000원
+
+## MultichoiceList_GameCornerCoins | src/data/script_menu.h:307
+KO: 2500개 25000원
+
+## MultichoiceList_GameCornerCoins | src/data/script_menu.h:308
+KO: 5000개 50000원
+
+## MultichoiceList_HowsFishing | src/data/script_menu.h:314
+KO: 최고예요
+
+## MultichoiceList_HowsFishing | src/data/script_menu.h:315
+KO: 그냥 그래요
+
+## gText_LilycoveCity | src/data/script_menu.h:318
+KO: 해안시티
+
+## MultichoiceList_RightLeft | src/data/script_menu.h:336
+KO: 오른쪽
+
+## MultichoiceList_RightLeft | src/data/script_menu.h:337
+KO: 왼쪽
+
+## gText_RedShard | src/data/script_menu.h:356
+KO: 빨강조각
+
+## gText_YellowShard | src/data/script_menu.h:357
+KO: 노랑조각
+
+## gText_BlueShard | src/data/script_menu.h:358
+KO: 파랑조각
+
+## gText_GreenShard | src/data/script_menu.h:359
+KO: 초록조각
+
+## gText_Opponent | src/data/script_menu.h:468
+KO: 대전 상대
+
+## gText_Tourney_Tree | src/data/script_menu.h:469
+KO: 토너먼트 표
+
+## gText_ReadyToStart | src/data/script_menu.h:470
+KO: 준비 완료
+
+## gText_Record2 | src/data/script_menu.h:471
+KO: 기록한다
+
+## gText_Rest | src/data/script_menu.h:472
+KO: 쉰다
+
+## gText_Retire | src/data/script_menu.h:473
+KO: 포기한다
+
+## MultichoiceList_Tent | src/data/script_menu.h:496
+KO: 빨강텐트
+
+## MultichoiceList_Tent | src/data/script_menu.h:497
+KO: 파랑텐트
+
+## gText_TradeCenter | src/data/script_menu.h:500
+KO: 트레이드센터
+
+## gText_Colosseum | src/data/script_menu.h:501
+KO: 콜로세움
+
+## gText_RecordCorner | src/data/script_menu.h:502
+KO: 레코드코너
+
+## MultichoiceList_BattleMode | src/data/script_menu.h:521
+KO: 싱글배틀
+
+## MultichoiceList_BattleMode | src/data/script_menu.h:522
+KO: 더블배틀
+
+## MultichoiceList_BattleMode | src/data/script_menu.h:523
+KO: 멀티배틀
+
+## gText_BerryCrush3 | src/data/script_menu.h:528
+KO: 나무열매크러시
+
+## MultichoiceList_WirelessMinigame | src/data/script_menu.h:556
+KO: 미니 포켓몬 점프
+
+## MultichoiceList_WirelessMinigame | src/data/script_menu.h:557
+KO: 두트리오 나무열매먹기
+
+## MultichoiceList_LinkLeader | src/data/script_menu.h:563
+KO: 그룹에 들어간다
+
+## MultichoiceList_LinkLeader | src/data/script_menu.h:564
+KO: 리더가 된다
+
+## MultichoiceList_ContestRank | src/data/script_menu.h:570
+KO: 노말랭크
+
+## MultichoiceList_ContestRank | src/data/script_menu.h:571
+KO: 슈퍼랭크
+
+## MultichoiceList_ContestRank | src/data/script_menu.h:572
+KO: 하이퍼랭크
+
+## MultichoiceList_ContestRank | src/data/script_menu.h:573
+KO: 마스터랭크
+
+## MultichoiceList_FrontierItemChoose | src/data/script_menu.h:579
+KO: 배틀백
+
+## MultichoiceList_FrontierItemChoose | src/data/script_menu.h:580
+KO: 지닌물건
+
+## MultichoiceList_LinkContestInfo | src/data/script_menu.h:586
+KO: 통신 콘테스트
+
+## MultichoiceList_LinkContestInfo | src/data/script_menu.h:587
+KO: 에메랄드 모드에 대해서
+
+## MultichoiceList_LinkContestInfo | src/data/script_menu.h:588
+KO: 글로벌 모드에 대해서
+
+## MultichoiceList_LinkContestMode | src/data/script_menu.h:594
+KO: 에메랄드 모드
+
+## MultichoiceList_LinkContestMode | src/data/script_menu.h:595
+KO: 글로벌 모드
+
+## MultichoiceList_Fossil | src/data/script_menu.h:650
+KO: 발톱화석
+
+## MultichoiceList_Fossil | src/data/script_menu.h:651
+KO: 뿌리화석
+
+## MultichoiceList_FossilHns | src/data/script_menu.h:657
+KO: 발톱화석
+
+## MultichoiceList_FossilHns | src/data/script_menu.h:658
+KO: 뿌리화석
+
+## MultichoiceList_FossilHns | src/data/script_menu.h:659
+KO: 조개화석
+
+## MultichoiceList_FossilHns | src/data/script_menu.h:660
+KO: 껍질화석
+
+## MultichoiceList_FossilHns | src/data/script_menu.h:661
+KO: 비밀의호박
+
+## MultichoiceList_FrontierRules | src/data/script_menu.h:673
+KO: 2개의 코스
+
+## MultichoiceList_FrontierRules | src/data/script_menu.h:674
+KO: 레벨 50
+
+## MultichoiceList_FrontierRules | src/data/script_menu.h:675
+KO: 오픈 레벨
+
+## MultichoiceList_FrontierRules | src/data/script_menu.h:676
+KO: 포켓몬의 종류와 수
+
+## MultichoiceList_FrontierRules | src/data/script_menu.h:677
+KO: 지닌물건
+
+## MultichoiceList_FrontierPassInfo | src/data/script_menu.h:683
+KO: 심볼
+
+## MultichoiceList_FrontierPassInfo | src/data/script_menu.h:684
+KO: 대전 기록
+
+## MultichoiceList_FrontierPassInfo | src/data/script_menu.h:685
+KO: 배틀포인트
+
+## gText_BattleRules | src/data/script_menu.h:689
+KO: 배틀에서의 주의
+
+## gText_JudgeMind | src/data/script_menu.h:690
+KO: 판정 “마음”
+
+## gText_JudgeSkill | src/data/script_menu.h:691
+KO: 판정 “기술”
+
+## gText_JudgeBody | src/data/script_menu.h:692
+KO: 판정 “몸”
+
+## MultichoiceList_BattleTowerRules | src/data/script_menu.h:705
+KO: 타워에 대해서
+
+## MultichoiceList_BattleTowerRules | src/data/script_menu.h:706
+KO: 데려가는 포켓몬
+
+## MultichoiceList_BattleTowerRules | src/data/script_menu.h:707
+KO: 배틀살롱
+
+## MultichoiceList_BattleTowerRules | src/data/script_menu.h:708
+KO: 통신멀티
+
+## MultichoiceList_BattleDomeRules | src/data/script_menu.h:714
+KO: 조합
+
+## MultichoiceList_BattleDomeRules | src/data/script_menu.h:715
+KO: 토너먼트 표
+
+## MultichoiceList_BattleDomeRules | src/data/script_menu.h:716
+KO: 더블녹아웃
+
+## gText_BasicRules | src/data/script_menu.h:720
+KO: 기본 룰
+
+## gText_SwapPartners | src/data/script_menu.h:721
+KO: 트레이드 상대
+
+## gText_SwapNumber | src/data/script_menu.h:722
+KO: 트레이드 횟수
+
+## gText_SwapNotes | src/data/script_menu.h:723
+KO: 트레이드 주의
+
+## MultichoiceList_BattleFactoryRules | src/data/script_menu.h:731
+KO: 오픈 레벨
+
+## MultichoiceList_BattlePyramidRules | src/data/script_menu.h:747
+KO: 피라미드의 포켓몬
+
+## MultichoiceList_BattlePyramidRules | src/data/script_menu.h:748
+KO: 피라미드의 트레이너
+
+## MultichoiceList_BattlePyramidRules | src/data/script_menu.h:749
+KO: 피라미드의 미로
+
+## MultichoiceList_BattlePyramidRules | src/data/script_menu.h:750
+KO: 배틀백
+
+## MultichoiceList_BattlePikeRules | src/data/script_menu.h:756
+KO: 포켓내비와 가방
+
+## MultichoiceList_BattlePikeRules | src/data/script_menu.h:757
+KO: 지닌물건
+
+## MultichoiceList_BattlePikeRules | src/data/script_menu.h:758
+KO: 포켓몬의 순서
+
+## gText_GoOn | src/data/script_menu.h:762
+KO: 계속한다
+
+## MultichoiceList_TVLati | src/data/script_menu.h:794
+KO: 빨강
+
+## MultichoiceList_TVLati | src/data/script_menu.h:795
+KO: 파랑
+
+## MultichoiceList_BattleTowerFeelings | src/data/script_menu.h:800
+KO: 지금부터 승부다!
+
+## MultichoiceList_BattleTowerFeelings | src/data/script_menu.h:801
+KO: 승부에서 이겼다!
+
+## MultichoiceList_BattleTowerFeelings | src/data/script_menu.h:802
+KO: 승부에서 졌다!
+
+## MultichoiceList_BattleTowerFeelings | src/data/script_menu.h:803
+KO: 가르쳐 주지 않는다
+
+## MultichoiceList_WheresRayquaza | src/data/script_menu.h:808
+KO: 각성의사당
+
+## MultichoiceList_WheresRayquaza | src/data/script_menu.h:809
+KO: 송화산
+
+## MultichoiceList_WheresRayquaza | src/data/script_menu.h:810
+KO: 하늘기둥
+
+## MultichoiceList_WheresRayquaza | src/data/script_menu.h:811
+KO: 기억하지 않는다
+
+## MultichoiceList_BerryPlot | src/data/script_menu.h:845
+KO: 비료를 준다
+
+## MultichoiceList_BerryPlot | src/data/script_menu.h:846
+KO: 나무열매를 심는다
+
+## sMultichoiceList_BikeShop | src/data/script_menu.h:851
+KO: 자전거{CLEAR_TO 73}1000000원
+
+## MultichoiceList_BattleModeHns | src/data/script_menu.h:1284
+KO: 싱글배틀
+
+## MultichoiceList_BattleModeHns | src/data/script_menu.h:1285
+KO: 더블배틀
+
+## gStdStrings | src/data/script_menu.h:1490
+KO: 슈퍼
+
+## gStdStrings | src/data/script_menu.h:1491
+KO: 하이퍼
+
+## gStdStrings | src/data/script_menu.h:1492
+KO: 마스터
+
+## gStdStrings | src/data/script_menu.h:1493
+KO: 근사함
+
+## gStdStrings | src/data/script_menu.h:1494
+KO: 아름다움
+
+## gStdStrings | src/data/script_menu.h:1495
+KO: 귀여움
+
+## gStdStrings | src/data/script_menu.h:1496
+KO: 슬기로움
+
+## gStdStrings | src/data/script_menu.h:1497
+KO: 강인함
+
+## gStdStrings | src/data/script_menu.h:1498
+KO: 도구
+
+## gStdStrings | src/data/script_menu.h:1499
+KO: 중요한 물건
+
+## gStdStrings | src/data/script_menu.h:1500
+KO: 몬스터볼
+
+## gStdStrings | src/data/script_menu.h:1501
+KO: 기술머신
+
+## gStdStrings | src/data/script_menu.h:1502
+KO: 나무열매
+
+## gStdStrings | src/data/script_menu.h:1503
+KO: 싱글
+
+## gStdStrings | src/data/script_menu.h:1504
+KO: 더블
+
+## gStdStrings | src/data/script_menu.h:1505
+KO: 멀티
+
+## gStdStrings | src/data/script_menu.h:1506
+KO: 통신 멀티
+
+## sText_Other | src/script_menu.c:1342
+KO: 그 외
+
+## sText_MoveQuit | src/sliding_puzzle.c:410
+KO: {DPAD_NONE} 이동 {B_BUTTON} 그만두기
+
+## sText_MovePickUpQuit | src/sliding_puzzle.c:411
+KO: {DPAD_NONE} 이동 {A_BUTTON} 집기 {B_BUTTON} 그만두기
+
+## sText_MovePlaceRotateQuit | src/sliding_puzzle.c:412
+KO: {DPAD_NONE} 이동 {A_BUTTON} 놓기 {L_BUTTON}{R_BUTTON} 회전 {B_BUTTON} 그만두기
+
+## sText_MoveSwapRotateQuit | src/sliding_puzzle.c:413
+KO: {DPAD_NONE} 이동 {A_BUTTON} 교환 {L_BUTTON}{R_BUTTON} 회전 {B_BUTTON} 그만두기
+
+## sText_MoveRotateQuit | src/sliding_puzzle.c:414
+KO: {DPAD_NONE} 이동 {L_BUTTON}{R_BUTTON} 회전 {B_BUTTON} 그만두기
+
+## sText_Continue | src/sliding_puzzle.c:415
+KO: {A_BUTTON}{B_BUTTON} 계속
+
+## sText_QuitTheGame | src/slot_machine.c:653
+KO: 게임을 그만두겠습니까?
+
+## sText_YouveGot9999Coins | src/slot_machine.c:654
+KO: 동전이 9999개\n담겨 있습니다.
+
+## sText_YouveRunOutOfCoins | src/slot_machine.c:655
+KO: 동전이 없습니다.\n게임을 종료합니다.
+
+## sText_YouDontHaveThreeCoins | src/slot_machine.c:656
+KO: 동전 3개가 없습니다!
+
+## sText_ReelTimeHelp | src/slot_machine.c:657
+KO:    BD 타임\n   차분히 노리면 어느 마크든\n   멈출 수 있는 찬스 게임!\n   물론 뽑은 횟수만큼\n   BD 타임을 즐길 수 있어!\n   빅 보너스가 나오면 종료
+
+## sText_AM | src/start_menu.c:495
+KO: 오전
+
+## sText_PM | src/start_menu.c:496
+KO: 오후
+
+## gText_ExpandedPlaceholder_Kun | src/strings.c:8
+KO: 군
+
+## gText_ExpandedPlaceholder_Chan | src/strings.c:9
+KO: 양
+
+## gText_ExpandedPlaceholder_Emerald | src/strings.c:12
+KO: 에메랄드
+
+## gText_ExpandedPlaceholder_Aqua | src/strings.c:13
+KO: 아쿠아
+
+## gText_ExpandedPlaceholder_Magma | src/strings.c:14
+KO: 마그마
+
+## gText_ExpandedPlaceholder_Archie | src/strings.c:15
+KO: 아강
+
+## gText_ExpandedPlaceholder_Maxie | src/strings.c:16
+KO: 마적
+
+## gText_ExpandedPlaceholder_Kyogre | src/strings.c:17
+KO: 가이오가
+
+## gText_ExpandedPlaceholder_Groudon | src/strings.c:18
+KO: 그란돈
+
+## gText_ExpandedPlaceholder_Brendan | src/strings.c:19
+KO: 휘웅
+
+## gText_ExpandedPlaceholder_May | src/strings.c:20
+KO: 봄이
+
+## gText_ExpandedPlaceholder_Silver | src/strings.c:23
+KO: 실버
+
+## gText_ExpandedPlaceholder_BoyCallMale | src/strings.c:24
+KO: 형
+
+## gText_ExpandedPlaceholder_BoyCallFemale | src/strings.c:25
+KO: 누나
+
+## gText_ExpandedPlaceholder_GirlCallMale | src/strings.c:26
+KO: 오빠
+
+## gText_ExpandedPlaceholder_GirlCallFemale | src/strings.c:27
+KO: 언니
+
+## gText_ExpandedPlaceholder_Eun | src/strings.c:28
+KO: 은
+
+## gText_ExpandedPlaceholder_Neun | src/strings.c:29
+KO: 는
+
+## gText_ExpandedPlaceholder_Eu | src/strings.c:30
+KO: 으
+
+## gText_ExpandedPlaceholder_I | src/strings.c:31
+KO: 이
+
+## gText_ExpandedPlaceholder_Ga | src/strings.c:32
+KO: 가
+
+## gText_ExpandedPlaceholder_Eul | src/strings.c:33
+KO: 을
+
+## gText_ExpandedPlaceholder_Reul | src/strings.c:34
+KO: 를
+
+## gText_ExpandedPlaceholder_Wa | src/strings.c:35
+KO: 와
+
+## gText_ExpandedPlaceholder_Gwa | src/strings.c:36
+KO: 과
+
+## gText_ExpandedPlaceholder_A | src/strings.c:37
+KO: 아
+
+## gText_ExpandedPlaceholder_Ya | src/strings.c:38
+KO: 야
+
+## gText_EggNickname | src/strings.c:39
+KO: 알
+
+## gText_Pokemon | src/strings.c:40
+KO: 포켓몬
+
+## gText_Time | src/strings.c:43
+KO: 플레이 시간
+
+## gText_PickNextCancel | src/strings.c:57
+KO: {DPAD_UPDOWN}선택한다 {A_BUTTON}다음 {B_BUTTON}끝낸다
+
+## gText_PickCancel | src/strings.c:58
+KO: {DPAD_UPDOWN}선택한다 {A_BUTTON}{B_BUTTON}끝낸다
+
+## gText_AButtonExit | src/strings.c:59
+KO: {A_BUTTON}끝낸다
+
+## gText_Boy | src/strings.c:60
+KO: 남자
+
+## gText_Girl | src/strings.c:61
+KO: 여자
+
+## gText_ThisIsAPokemon | src/strings.c:62
+KO: 이 세계에는 포켓몬스터\n...줄여서 포켓몬이라\l불리는 생명체가\l도처에 살고 있다!{PAUSE 96}\p
+
+## gText_5MarksPokemon | src/strings.c:63
+KO: ?????  포켓몬
+
+## gText_CryOf1 | src/strings.c:72
+KO: 의
+
+## gText_CryOf2 | src/strings.c:73
+KO: 울음소리
+
+## gText_SizeComparedTo | src/strings.c:75
+KO: {K_WAGWA} {PLAYER}의 크기 비교
+
+## gText_HTHeight | src/strings.c:77
+KO: 키
+
+## gText_WTWeight | src/strings.c:78
+KO: 몸무게
+
+## gText_SearchingPleaseWait | src/strings.c:79
+KO: 검색하고 있습니다...
+
+## gText_SearchCompleted | src/strings.c:80
+KO: 검색이 완료되었습니다!
+
+## gText_NoMatchingPkmnWereFound | src/strings.c:81
+KO: 해당하는 포켓몬이 없습니다...
+
+## gText_SearchForPkmnBasedOnParameters | src/strings.c:82
+KO: 조건을 지정해서\n포켓몬을 검색합니다.
+
+## gText_SwitchPokedexListings | src/strings.c:83
+KO: 도감리스트의 순서를 변경합니다.
+
+## gText_ReturnToPokedex | src/strings.c:84
+KO: 도감으로 돌아갑니다
+
+## gText_SelectPokedexMode | src/strings.c:85
+KO: 도감 모드를 지정합니다
+
+## gText_SelectPokedexListingMode | src/strings.c:86
+KO: 도감의 순서를 지정합니다.
+
+## gText_ListByFirstLetter | src/strings.c:87
+KO: 이름의 첫 글자를 지정합니다.\n /발견한 포켓몬만
+
+## gText_ListByBodyColor | src/strings.c:88
+KO: 몸의 색을 지정합니다.\n /발견한 포켓몬만
+
+## gText_ListByType | src/strings.c:89
+KO: 타입을 지정합니다.\n /잡은 포켓몬만
+
+## gText_ExecuteSearchSwitch | src/strings.c:90
+KO: 검색 또는 변경을 실행합니다.
+
+## gText_DexHoennTitle | src/strings.c:92
+KO: 성도도감
+
+## gText_DexNatTitle | src/strings.c:96
+KO: 전국도감
+
+## gText_DexSortNumericalTitle | src/strings.c:97
+KO: 번호순
+
+## gText_DexSortAtoZTitle | src/strings.c:98
+KO: 가나다순
+
+## gText_DexSortHeaviestTitle | src/strings.c:99
+KO: 무거운 순
+
+## gText_DexSortLightestTitle | src/strings.c:100
+KO: 가벼운 순
+
+## gText_DexSortTallestTitle | src/strings.c:101
+KO: 키가 큰 순
+
+## gText_DexSortSmallestTitle | src/strings.c:102
+KO: 키가 작은 순
+
+## gText_DexSearchColorRed | src/strings.c:119
+KO: 빨간색
+
+## gText_DexSearchColorBlue | src/strings.c:120
+KO: 파란색
+
+## gText_DexSearchColorYellow | src/strings.c:121
+KO: 노란색
+
+## gText_DexSearchColorGreen | src/strings.c:122
+KO: 초록색
+
+## gText_DexSearchColorBlack | src/strings.c:123
+KO: 검정색
+
+## gText_DexSearchColorBrown | src/strings.c:124
+KO: 갈색
+
+## gText_DexSearchColorPurple | src/strings.c:125
+KO: 보라색
+
+## gText_DexSearchColorGray | src/strings.c:126
+KO: 회색
+
+## gText_DexSearchColorWhite | src/strings.c:127
+KO: 하얀색
+
+## gText_DexSearchColorPink | src/strings.c:128
+KO: 분홍색
+
+## gText_DexHoennDescription | src/strings.c:130
+KO: 성도지방 포켓몬 도감
+
+## gText_DexNatDescription | src/strings.c:134
+KO: 전국 포켓몬 도감
+
+## gText_DexSortNumericalDescription | src/strings.c:135
+KO: 포켓몬을\n번호순으로 표시합니다.
+
+## gText_DexSortAtoZDescription | src/strings.c:136
+KO: 발견한 포켓몬의 이름을\n가나다순으로 표시합니다.
+
+## gText_DexSortHeaviestDescription | src/strings.c:137
+KO: 잡은 포켓몬을\n무거운 순서대로 표시합니다.
+
+## gText_DexSortLightestDescription | src/strings.c:138
+KO: 잡은 포켓몬을\n가벼운 순서대로 표시합니다.
+
+## gText_DexSortTallestDescription | src/strings.c:139
+KO: 잡은 포켓몬을\n키가 큰 순서대로 표시합니다.
+
+## gText_DexSortSmallestDescription | src/strings.c:140
+KO: 잡은 포켓몬을\n키가 작은 순서대로 표시합니다.
+
+## gText_DexSearchDontSpecify | src/strings.c:142
+KO: 지정하지 않는다
+
+## gText_WelcomeToHOF | src/strings.c:146
+KO: 전당등록을 축하합니다!
+
+## gText_HOFCorrupted | src/strings.c:149
+KO: 전당등록의 기록이 손상되었습니다!
+
+## gText_HOFNumber | src/strings.c:150
+KO: 제{STR_VAR_1}회 전당등록!
+
+## gText_LeagueChamp | src/strings.c:151
+KO: 리그 챔피언! 축하합니다!
+
+## gText_Name | src/strings.c:155
+KO: 이
+
+## gText_BirchInTrouble | src/strings.c:157
+KO: 털보박사님이 위험하다!\n포켓몬을 꺼내서 도와주자!
+
+## gText_ConfirmStarterChoice | src/strings.c:158
+KO: 이 포켓몬으로 결정하겠습니까?
+
+## gText_FlyToWhere | src/strings.c:160
+KO: 어디로 날아갈까요?
+
+## gMenuText_Use | src/strings.c:161
+KO: 사용한다
+
+## gMenuText_Toss | src/strings.c:162
+KO: 버린다
+
+## gMenuText_Register | src/strings.c:163
+KO: 등록
+
+## gMenuText_Give | src/strings.c:164
+KO: 건네준다
+
+## gMenuText_Confirm | src/strings.c:165
+KO: 결정
+
+## gText_Cancel | src/strings.c:166
+KO: 취소
+
+## gText_Cancel2 | src/strings.c:167
+KO: 그만둔다
+
+## gText_None | src/strings.c:169
+KO: 없음
+
+## gText_GoBackPrevMenu | src/strings.c:183
+KO: 이전으로 돌아갑니다!
+
+## gText_WhatWouldYouLike | src/strings.c:184
+KO: 무엇을 하겠습니까?
+
+## gMenuText_Give2 | src/strings.c:185
+KO: 건네준다
+
+## gText_CloseBag | src/strings.c:189
+KO: 가방을 닫는다
+
+## gText_Var1IsSelected | src/strings.c:190
+KO: {STR_VAR_1}{K_EULREUL}\n어떻게 할까요?
+
+## gText_CantWriteMail | src/strings.c:191
+KO: 여기서는 메일을\n쓸 수 없습니다!
+
+## gText_NoPokemon | src/strings.c:192
+KO: 포켓몬이 없다!
+
+## gText_MoveVar1Where | src/strings.c:193
+KO: {STR_VAR_1}{K_EULREUL}\n어디에 넣겠습니까?
+
+## gText_Var1CantBeHeld | src/strings.c:194
+KO: {STR_VAR_1}{K_EULREUL}\n지니게 할 수 없습니다!
+
+## gText_TossHowManyVar1s | src/strings.c:195
+KO: {STR_VAR_1}{K_EULREUL}\n몇 개 버리겠습니까?
+
+## gText_ThrewAwayVar2Var1s | src/strings.c:196
+KO: {STR_VAR_1}{K_EULREUL}\n{STR_VAR_2}개 버렸습니다.
+
+## gText_ConfirmTossItems | src/strings.c:197
+KO: {STR_VAR_1}{K_EULREUL}\n{STR_VAR_2}개 버려도\n괜찮겠습니까?
+
+## gText_DadsAdvice | src/strings.c:199
+KO: 오박사의 말...\n{PLAYER}! 이런 것은\l쓸 때가 따로 있단다!{PAUSE_UNTIL_PRESS}
+
+## gText_PlayerUsedVar2 | src/strings.c:203
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_2}{K_EULREUL} 썼다!{PAUSE_UNTIL_PRESS}
+
+## gText_RepelEffectsLingered | src/strings.c:204
+KO: 아직 전에 썼던\n스프레이의 효과가 남아 있습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_LureEffectsLingered | src/strings.c:205
+KO: 아직 전에 썼던\n코롱의 효과가 남아 있습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_BoxFull | src/strings.c:206
+KO: 박스가 가득 찼습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_TheField | src/strings.c:207
+KO: 필드로
+
+## gText_TheBattle | src/strings.c:208
+KO: 배틀로
+
+## gText_ThePokemonList | src/strings.c:209
+KO: 포켓몬 리스트로
+
+## gText_TheShop | src/strings.c:210
+KO: 숍으로
+
+## gText_ThePC | src/strings.c:211
+KO: PC로
+
+## gText_ReturnToVar1 | src/strings.c:238
+KO: {STR_VAR_1}\n돌아갑니다.
+
+## gPocketNamesStringsTable | src/strings.c:242
+KO: 도구
+
+## gPocketNamesStringsTable | src/strings.c:243
+KO: 몬스터볼
+
+## gPocketNamesStringsTable | src/strings.c:244
+KO: 기술머신
+
+## gPocketNamesStringsTable | src/strings.c:245
+KO: 나무열매
+
+## gPocketNamesStringsTable | src/strings.c:246
+KO: 중요한 물건
+
+## gPocketNamesStringsTable | src/strings.c:247
+KO: 회복
+
+## gText_ShopBuy | src/strings.c:257
+KO: 사러 왔다
+
+## gText_ShopSell | src/strings.c:258
+KO: 팔러 왔다
+
+## gText_ShopQuit | src/strings.c:259
+KO: 아무것도 아닙니다
+
+## gText_ThatItemIsSoldOut | src/strings.c:260
+KO: 그 상품은 품절되었습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_SoldOut | src/strings.c:261
+KO: 품절
+
+## gText_InBagVar1 | src/strings.c:262
+KO: 지닌 개수: {STR_VAR_1}
+
+## gText_QuitShopping | src/strings.c:263
+KO: 쇼핑을 그만둡니다.
+
+## gText_Var1CertainlyHowMany | src/strings.c:264
+KO: {STR_VAR_1}{K_EULREUL}\n몇 개 구입하시겠습니까?
+
+## gText_Var1CertainlyHowMany2 | src/strings.c:265
+KO: {STR_VAR_1}{K_EULREUL}\n몇 개 구입하시겠습니까?
+
+## gText_Var1AndYouWantedVar2 | src/strings.c:266
+KO: {STR_VAR_1} {STR_VAR_2}개로군요\n총 {STR_VAR_3}원입니다.
+
+## gText_Var1AndYouWantedVar2BP | src/strings.c:267
+KO: {STR_VAR_1} {STR_VAR_2}개로군요\n총 {STR_VAR_3}BP입니다.
+
+## gText_Var1IsItThatllBeVar2 | src/strings.c:268
+KO: {STR_VAR_1} 말이죠!\n{STR_VAR_2}원인데 사실래요?
+
+## gText_YouWantedVar1ThatllBeVar2 | src/strings.c:269
+KO: {STR_VAR_1} 말이죠!\n{STR_VAR_2}원인데 사실래요?
+
+## gText_YouWantedVar1ThatllBeVar2BP | src/strings.c:270
+KO: {STR_VAR_1} 말이죠!\n{STR_VAR_2}BP인데 사실래요?
+
+## gText_HereYouGoThankYou | src/strings.c:271
+KO: 네 여기 있습니다.\n대단히 감사합니다.
+
+## gText_ThankYouIllSendItHome | src/strings.c:272
+KO: 감사합니다!\n집의 PC로 전송해 드리겠습니다.
+
+## gText_ThanksIllSendItHome | src/strings.c:273
+KO: 감사합니다!\n집의 PC로 전송해 드리겠습니다.
+
+## gText_YouDontHaveMoney | src/strings.c:274
+KO: 돈이 부족하시군요!{PAUSE_UNTIL_PRESS}
+
+## gText_YouDontHaveEnoughBP | src/strings.c:275
+KO: BP가 부족하시군요!{PAUSE_UNTIL_PRESS}
+
+## gText_DontHaveEnoughVar1 | src/strings.c:276
+KO: {STR_VAR_1}{K_IGA} 부족하시군요!{PAUSE_UNTIL_PRESS}
+
+## gText_Var1SureHowMany | src/strings.c:277
+KO: {STR_VAR_1}{K_EULREUL}\n몇 개 구입하시겠습니까?
+
+## gText_KurtVar1AndYouWantedVar2Plural | src/strings.c:280
+KO: {STR_VAR_2}개를 만들어 달라는 거지?\n{STR_VAR_1} {STR_VAR_3}개가 필요하단다.
+
+## gText_KurtVar1AndYouWantedVar2Singular | src/strings.c:281
+KO: {STR_VAR_2}개를 만들어 달라는 거지?\n{STR_VAR_1} {STR_VAR_3}개가 필요하단다.
+
+## gText_KurtGettingStarted | src/strings.c:282
+KO: 강집: 지금 바로 만들어주마!
+
+## gText_ExitMenu | src/strings.c:283
+KO: 닫는다
+
+## gText_NoMoreRoomForThis | src/strings.c:284
+KO: 그 이상은\n가지고 다닐 수 없어요!{PAUSE_UNTIL_PRESS}
+
+## gText_SpaceForVar1Full | src/strings.c:285
+KO: {STR_VAR_1}{K_EUNNEUN}\n그 이상 지닐 수 없습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_AnythingElseICanHelp | src/strings.c:286
+KO: 그 밖에 저희가\n뭐 도와드릴 건 없습니까?
+
+## gText_CanIHelpWithAnythingElse | src/strings.c:287
+KO: 그 밖에 뭔가 필요한가요?
+
+## gText_ThrowInPremierBall | src/strings.c:288
+KO: 프레미어볼 1개를\n서비스로 드리겠습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_ThrowInPremierBalls | src/strings.c:289
+KO: 프레미어볼 {STR_VAR_1}개를\n서비스로 드리겠습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_CantBuyKeyItem | src/strings.c:290
+KO: {STR_VAR_2}{K_EUNNEUN}\n파실 수 없습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_HowManyToSell | src/strings.c:291
+KO: {STR_VAR_2}{K_EULREUL}\n몇 개 파시겠습니까?
+
+## gText_ICanPayVar1 | src/strings.c:292
+KO: 그 물건은 {STR_VAR_1}원으로\n쳐 드리겠습니다.
+
+## gText_TurnedOverVar1ForVar2 | src/strings.c:293
+KO: {STR_VAR_2}{K_EULREUL} 건네고\n{STR_VAR_1}원을 받았다.
+
+## gText_PokedollarVar1 | src/strings.c:294
+KO: {STR_VAR_1}원
+
+## gText_HP3 | src/strings.c:295
+KO: 체력
+
+## gText_SpAtk3 | src/strings.c:296
+KO: 특수공격
+
+## gText_SpDef3 | src/strings.c:297
+KO: 특수방어
+
+## gText_WontHaveEffect | src/strings.c:298
+KO: 써도 효과가 없다.{PAUSE_UNTIL_PRESS}
+
+## gText_NextFusionMon | src/strings.c:299
+KO: 어느 포켓몬과\n합체하겠습니까?
+
+## gText_CantBeUsedOnPkmn | src/strings.c:300
+KO: 그 포켓몬에게는\n쓸 수 없습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnCantSwitchOut | src/strings.c:301
+KO: {STR_VAR_1}{K_EULREUL}\n돌아오게 할 수 없습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnAlreadyInBattle | src/strings.c:302
+KO: {STR_VAR_1}{K_EUNNEUN}\n이미 배틀 중입니다.{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnAlreadySelected | src/strings.c:303
+KO: {STR_VAR_1}{K_EUNNEUN}\n이미 선택되었습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnHasNoEnergy | src/strings.c:304
+KO: {STR_VAR_1}{K_EUNNEUN} 싸울 수 있는\n기력이 남아 있지 않습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_CantSwitchWithAlly | src/strings.c:305
+KO: {STR_VAR_1}의 포켓몬과는\n교체할 수 없습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_EggCantBattle | src/strings.c:306
+KO: 알은\n배틀에 내보낼 수 없습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_CantUseUntilNewBadge | src/strings.c:307
+KO: 새로운 배지를 얻을 때까지\n아직 쓸 수 없습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_NoMoreThanVar1Pkmn | src/strings.c:308
+KO: 참가할 수 있는 포켓몬은\n{STR_VAR_1}마리까지입니다!{PAUSE_UNTIL_PRESS}
+
+## gText_SendMailToPC | src/strings.c:309
+KO: 받은 메일을 PC로\n전송하겠습니까?
+
+## gText_MailSentToPC | src/strings.c:310
+KO: 메일을 PC에\n전송하였습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_PCMailboxFull | src/strings.c:311
+KO: PC의 메일박스가\n가득 찼습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_MailMessageWillBeLost | src/strings.c:312
+KO: 메일을 받으면 메시지가 지워집니다.\n괜찮겠습니까?
+
+## gText_RemoveMailBeforeItem | src/strings.c:313
+KO: 메일이 있으면\n도구를 지닐 수 없습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnWasGivenItem | src/strings.c:314
+KO: {STR_VAR_1}에게\n{STR_VAR_2}{K_EULREUL} 지니게 했다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnAlreadyHoldingItemSwitch | src/strings.c:315
+KO: {STR_VAR_1}{K_EUNNEUN} 이미\n{STR_VAR_2}{K_EULREUL} 지니고 있습니다.\p지니고 있는 도구를\n교환하겠습니까?
+
+## gText_PkmnNotHolding | src/strings.c:316
+KO: {STR_VAR_1}{K_EUNNEUN} 도구를 아무것도\n지니고 있지 않습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_ReceivedItemFromPkmn | src/strings.c:317
+KO: {STR_VAR_1}{K_EU}로부터\n{STR_VAR_2}{K_EULREUL} 가져왔습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_MailTakenFromPkmn | src/strings.c:318
+KO: 포켓몬으로부터 메일을\n받았습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_SwitchedPkmnItem | src/strings.c:319
+KO: {STR_VAR_2}{K_EULREUL} 가져오고\n{STR_VAR_1}{K_EULREUL} 지니게 했습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnHoldingItemCantHoldMail | src/strings.c:320
+KO: 이미 도구를 지니고 있으므로\n메일을 지니게 할 수 없습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_MailTransferredFromMailbox | src/strings.c:321
+KO: 박스에서 메일을 옮겼습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_BagFullCouldNotRemoveItem | src/strings.c:322
+KO: 가방이 가득 차서 포켓몬의\n도구를 받을 수 없습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnLearnedMove3 | src/strings.c:323
+KO: {STR_VAR_1}{K_EUNNEUN}\n{STR_VAR_2}{K_EULREUL} 배웠다!
+
+## gText_PkmnLearnedMove4 | src/strings.c:324
+KO: {STR_VAR_1}{K_EUNNEUN}\n{STR_VAR_2}{K_EULREUL} 배웠다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnCantLearnMove | src/strings.c:325
+KO: {STR_VAR_1}{K_WAGWA} {STR_VAR_2}{K_EUNNEUN}\n상성이 좋지 않았다!\p{STR_VAR_2}{K_EUNNEUN} 배울 수 없다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnNeedsToReplaceMove | src/strings.c:326
+KO: {STR_VAR_1}{K_EUNNEUN} 새로\n{STR_VAR_2}{K_EULREUL} 배우고 싶다...!\p그러나 {STR_VAR_1}{K_EUNNEUN} 기술을 4개\n알고 있으므로 더 이상 배울 수 없다!\p{STR_VAR_2} 대신\n다른 기술을 잊게 하겠습니까?
+
+## gText_StopLearningMove2 | src/strings.c:327
+KO: 그럼... {STR_VAR_2}{K_EULREUL}\n배우는 것을 포기하겠습니까?
+
+## gText_MoveNotLearned | src/strings.c:328
+KO: {STR_VAR_1}{K_EUNNEUN} {STR_VAR_2}{K_EULREUL}\n결국 배우지 않았다!{PAUSE_UNTIL_PRESS}
+
+## gText_WhichMoveToForget | src/strings.c:329
+KO: 어느 기술을 잊게 하겠습니까?{PAUSE_UNTIL_PRESS}
+
+## gText_12PoofForgotMove | src/strings.c:330
+KO: {PAUSE 32}1, {PAUSE 15}2, {PAUSE 15}... {PAUSE 15}... {PAUSE 15}... {PLAY_SE 0x0038}짠!\p{STR_VAR_1}{K_EUNNEUN} {STR_VAR_2}{K_EULREUL}\n깨끗이 잊었다!\p그리고...!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnAlreadyKnows | src/strings.c:331
+KO: {STR_VAR_1}{K_EUNNEUN} 이미\n{STR_VAR_2}{K_EULREUL} 기억하고 있습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnHPRestoredByVar2 | src/strings.c:332
+KO: {STR_VAR_1}의 체력이\n{STR_VAR_2} 회복되었다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnCuredOfPoison | src/strings.c:333
+KO: {STR_VAR_1}의 독은\n말끔하게 해독됐다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnCuredOfParalysis | src/strings.c:334
+KO: {STR_VAR_1}의\n몸저림이 풀렸다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnWokeUp2 | src/strings.c:335
+KO: {STR_VAR_1}{K_EUNNEUN}\n눈을 떴다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnBurnHealed | src/strings.c:336
+KO: {STR_VAR_1}의\n화상이 나았다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnFrostbiteHealed | src/strings.c:337
+KO: {STR_VAR_1}의\n동상이 나았다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnThawedOut | src/strings.c:338
+KO: {STR_VAR_1}의\n얼었던 몸이 녹았다!{PAUSE_UNTIL_PRESS}
+
+## gText_PPWasRestored | src/strings.c:339
+KO: PP를 회복했다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnBecameHealthy | src/strings.c:341
+KO: {STR_VAR_1}{K_EUNNEUN}\n건강해졌다!{PAUSE_UNTIL_PRESS}
+
+## gText_MovesPPIncreased | src/strings.c:342
+KO: {STR_VAR_1}의\nPP가 늘었다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnElevatedToLvVar2 | src/strings.c:343
+KO: {STR_VAR_1}{K_EUNNEUN}\n레벨 {STR_VAR_2}{K_EU}로 올랐다!
+
+## gText_PkmnGainedExp | src/strings.c:344
+KO: {STR_VAR_1}{K_EUNNEUN}\n{STR_VAR_2} 경험치를 얻었다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnGainedExpAndElevatedToLvVar3 | src/strings.c:345
+KO: {STR_VAR_1}{K_EUNNEUN}\n{STR_VAR_2} 경험치를 얻고\l레벨{STR_VAR_3}{K_EU}로 올랐다!
+
+## gText_PkmnBaseVar2StatIncreased | src/strings.c:346
+KO: {STR_VAR_1}{K_EUNNEUN} {STR_VAR_2}의\n기초 포인트가 올라갔다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnFriendlyBaseVar2Fell | src/strings.c:347
+KO: {STR_VAR_1}{K_WAGWA} 조금 친해졌다!\n{STR_VAR_2}의 기초 포인트가 떨어졌다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnAdoresBaseVar2Fell | src/strings.c:348
+KO: {STR_VAR_1}{K_WAGWA} 최고로 친한 상태다!\n{STR_VAR_2}의 기초 포인트가 떨어졌다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnFriendlyBaseVar2CantFall | src/strings.c:349
+KO: {STR_VAR_1}{K_WAGWA} 조금 친해졌다!\n{STR_VAR_2}의 기초 포인트는 더 떨어지지 않는다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnSnappedOutOfConfusion | src/strings.c:350
+KO: {STR_VAR_1}의\n혼란이 풀렸다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnGotOverInfatuation | src/strings.c:351
+KO: {STR_VAR_1}의\n헤롱헤롱 상태가 나았다!{PAUSE_UNTIL_PRESS}
+
+## gText_PkmnTransformed | src/strings.c:352
+KO: {STR_VAR_1}의\n모습이 변화했다!{PAUSE_UNTIL_PRESS}
+
+## gText_ThrowAwayItem | src/strings.c:353
+KO: {STR_VAR_1}{K_EULREUL}\n버려도 괜찮겠습니까?
+
+## gText_ItemThrownAway | src/strings.c:354
+KO: {STR_VAR_1}{K_EULREUL}\n버렸습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_ChoosePokemon | src/strings.c:356
+KO: 포켓몬을 선택해 주십시오.
+
+## gText_MoveToWhere | src/strings.c:357
+KO: 어느 포켓몬과 바꿀까?
+
+## gText_TeachWhichPokemon | src/strings.c:358
+KO: 어느 포켓몬에게 배우게 하겠습니까?
+
+## gText_UseOnWhichPokemon | src/strings.c:359
+KO: 어느 포켓몬에게 사용하겠습니까?
+
+## gText_GiveToWhichPokemon | src/strings.c:360
+KO: 어느 포켓몬에게 지니게 하겠습니까?
+
+## gText_DoWhatWithPokemon | src/strings.c:361
+KO: {STR_VAR_1}{K_EULREUL} 어떻게 할까?
+
+## gText_NothingToCut | src/strings.c:362
+KO: 벨 수 있는 것이 없습니다!
+
+## gText_CantSurfHere | src/strings.c:363
+KO: 여기서는 탈 수 없습니다.
+
+## gText_AlreadySurfing | src/strings.c:364
+KO: 이미 파도타기를 하고 있습니다.
+
+## gText_CantUseHere | src/strings.c:365
+KO: 여기서는 쓸 수 없습니다.
+
+## gText_RestoreWhichMove | src/strings.c:366
+KO: 어느 기술을 회복할까?
+
+## gText_BoostPP | src/strings.c:367
+KO: 어느 기술의 포인트를 늘릴까?
+
+## gText_DoWhatWithItem | src/strings.c:368
+KO: 지닌물건을 어떻게 할까?
+
+## gText_NoPokemonForBattle | src/strings.c:369
+KO: 대전에 내보낼 포켓몬이 없습니다!
+
+## gText_ChoosePokemon2 | src/strings.c:370
+KO: 어느 포켓몬을 맡기겠습니까?
+
+## gText_NotEnoughHp | src/strings.c:371
+KO: 체력이 부족합니다...
+
+## gText_PokemonAreNeeded | src/strings.c:372
+KO: {STR_VAR_1}마리가 필요합니다.
+
+## gText_PokemonCantBeSame | src/strings.c:373
+KO: 같은 포켓몬이 있습니다!
+
+## gText_NoIdenticalHoldItems | src/strings.c:374
+KO: 같은 도구를 지닌 포켓몬이 있습니다.
+
+## gText_CurrentIsTooFast | src/strings.c:375
+KO: 해류가 빨라서 갈 수 없다!
+
+## gText_DoWhatWithMail | src/strings.c:376
+KO: 메일을 어떻게 할까?
+
+## gText_ChoosePokemonCancel | src/strings.c:377
+KO: 포켓몬이나 취소를 선택
+
+## gText_ChoosePokemonConfirm | src/strings.c:378
+KO: 포켓몬을 선택하고 결정
+
+## gText_SendWhichMonToPC | src/strings.c:379
+KO: 포켓몬을 선택해 주십시오.
+
+## gText_MoveItemWhere | src/strings.c:380
+KO: 어느 포켓몬과 교체할까?
+
+## gText_XsYAnd | src/strings.c:381
+KO: {STR_VAR_1}의 {STR_VAR_2}와\n
+
+## gText_XsYWereSwapped | src/strings.c:382
+KO: {STR_VAR_1}의 {STR_VAR_2}{K_IGA} 교체되었다!{PAUSE_UNTIL_PRESS}
+
+## gText_EnjoyCycling | src/strings.c:383
+KO: 사이클링을 즐겨보자!
+
+## gText_InUseAlready_PM | src/strings.c:384
+KO: 이미 사용하고 있습니다!
+
+## gText_AlreadyHoldingOne | src/strings.c:385
+KO: {STR_VAR_1}{K_EUNNEUN}\n{STR_VAR_2}{K_EULREUL} 지니고 있습니다.
+
+## gText_WhichAppliance | src/strings.c:386
+KO: 어느 가전제품을\n주문하겠습니까?
+
+## gText_NoUse | src/strings.c:387
+KO: 쓸 수 없습니다
+
+## gText_Able | src/strings.c:388
+KO: 참가 안 한다
+
+## gText_First_PM | src/strings.c:389
+KO: 첫 번째
+
+## gText_Second_PM | src/strings.c:390
+KO: 두 번째
+
+## gText_Third_PM | src/strings.c:391
+KO: 세 번째
+
+## gText_Able2 | src/strings.c:392
+KO: 나갈 수 있어요
+
+## gText_NotAble | src/strings.c:393
+KO: 나갈 수 없어요
+
+## gText_Able3 | src/strings.c:394
+KO: 배울 수 있다!
+
+## gText_NotAble2 | src/strings.c:395
+KO: 배울 수 없다
+
+## gText_Learned | src/strings.c:396
+KO: 이미 알고 있다
+
+## gText_Have | src/strings.c:397
+KO: 지니고 있다
+
+## gText_DontHave | src/strings.c:398
+KO: 지니고 있지 않다
+
+## gText_Fourth | src/strings.c:399
+KO: 네 번째
+
+## gText_PkmnCantParticipate | src/strings.c:400
+KO: 그 포켓몬은 참가할 수 없습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_CancelParticipation | src/strings.c:401
+KO: 참가를 그만두겠습니까?
+
+## gText_CancelBattle | src/strings.c:402
+KO: 대전을 중지할까요?
+
+## gText_ReturnToWaitingRoom | src/strings.c:403
+KO: 대기실로 되돌아갈까요?
+
+## gText_CancelChallenge | src/strings.c:404
+KO: 도전을 중지할까요?
+
+## gText_EscapeFromHere | src/strings.c:405
+KO: 여기서 탈출해서\n{STR_VAR_1}{K_EU}로 되돌아갈까요?
+
+## gText_ReturnToHealingSpot | src/strings.c:406
+KO: 마지막으로 휴식을 취한\n{STR_VAR_1}{K_EU}로 순간이동할까요?
+
+## gJPText_AreYouSureYouWantToSpinTradeMon | src/strings.c:408
+KO: {STR_VAR_1}{K_EULREUL} 빙글빙글 교환에\n내보내도 괜찮겠습니까?
+
+## gText_OnlyPkmnForBattle | src/strings.c:409
+KO: 그 포켓몬을 교환하면\n싸울 수 없게 됩니다!
+
+## gText_PkmnCantBeTradedNow | src/strings.c:410
+KO: 그 포켓몬은 지금 교환할 수 없습니다.
+
+## gText_PkmnCantBeTraded | src/strings.c:411
+KO: 그 포켓몬은 교환할 수 없습니다.
+
+## gText_EggCantBeTradedNow | src/strings.c:412
+KO: 알은 지금 교환에 내보낼 수 없습니다.
+
+## gText_OtherTrainersPkmnCantBeTraded | src/strings.c:413
+KO: 상대의 포켓몬과는 지금 교환할 수 없습니다.
+
+## gText_OtherTrainerCantAcceptPkmn | src/strings.c:414
+KO: 상대는 지금 그 포켓몬을 받을 수 없습니다.
+
+## gText_CantTradeWithTrainer | src/strings.c:415
+KO: 그 상대와 지금은 교환할 수 없습니다.
+
+## gText_NotPkmnOtherTrainerWants | src/strings.c:416
+KO: 상대가 갖고 싶어하는 타입의\n포켓몬이 아닙니다.
+
+## gText_ThatIsntAnEgg | src/strings.c:417
+KO: 그것은 알이 아닙니다.
+
+## gText_Register | src/strings.c:418
+KO: 등록한다
+
+## gText_Attack3 | src/strings.c:419
+KO: 공격
+
+## gText_Defense3 | src/strings.c:420
+KO: 방어
+
+## gText_SpAtk4 | src/strings.c:421
+KO: 특수공격
+
+## gText_SpDef4 | src/strings.c:422
+KO: 특수방어
+
+## gText_Speed2 | src/strings.c:423
+KO: 스피드
+
+## gText_OTSlash | src/strings.c:426
+KO: 어버이/
+
+## gText_RentalPkmn | src/strings.c:427
+KO: 대여 포켓몬
+
+## gText_TypeSlash | src/strings.c:428
+KO: 타입/
+
+## gText_Power | src/strings.c:429
+KO: 위력
+
+## gText_Accuracy2 | src/strings.c:430
+KO: 명중
+
+## gText_Appeal | src/strings.c:431
+KO: 어필
+
+## gText_Jam | src/strings.c:432
+KO: 방해
+
+## gText_Status | src/strings.c:433
+KO: 상태
+
+## gText_ExpPoints | src/strings.c:434
+KO: 현재 경험치
+
+## gText_NextLv | src/strings.c:435
+KO: 다음 레벨까지
+
+## gText_RibbonsVar1 | src/strings.c:436
+KO: {STR_VAR_1}개
+
+## gText_Switch | src/strings.c:439
+KO: 교체
+
+## gText_PkmnInfo | src/strings.c:440
+KO: 포켓몬 정보
+
+## gText_PkmnSkills | src/strings.c:441
+KO: 포켓몬 능력
+
+## gText_BattleMoves | src/strings.c:442
+KO: 배틀 기술
+
+## gText_ContestMoves | src/strings.c:443
+KO: 콘테스트 기술
+
+## gText_Info | src/strings.c:444
+KO: 자세히
+
+## gText_EggWillTakeALongTime | src/strings.c:445
+KO: 이 알은\n태어나기까지 상당한\n시간이 걸릴 것 같다.
+
+## gText_EggWillTakeSomeTime | src/strings.c:446
+KO: 무엇이 태어날까?\n태어나기까지 아직\n시간이 걸릴 것 같다.
+
+## gText_EggWillHatchSoon | src/strings.c:447
+KO: 가끔 움직이고 있는 것\n같다. 태어나기까지\n이제 조금 남은 건가?
+
+## gText_EggAboutToHatch | src/strings.c:448
+KO: 안에서 소리가\n들려온다!\n이제 곧 태어날 것 같아!
+
+## gText_EggReadyToHatch_Nuzlocke | src/strings.c:449
+KO: 너즐록 조우 제한 때문에\n태어날 수 없는 상태다!
+
+## gText_HMMovesCantBeForgotten2 | src/strings.c:450
+KO: 중요한 기술입니다.\n잊게 할 수 없습니다!
+
+## gText_XNatureMetAtYZ | src/strings.c:451
+KO: {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} 성격.\n{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}\n에서 {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}일 때 만났다.
+
+## gText_XNatureHatchedAtYZ | src/strings.c:452
+KO: {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} 성격.\n{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}\n에서 부화하여 만났다.
+
+## gText_XNatureObtainedInTrade | src/strings.c:453
+KO: {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} 성격.\n통신교환\n에서 {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}일 때 왔다.
+
+## gText_XNatureFatefulEncounter | src/strings.c:454
+KO: {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} 성격.\n{LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}일 때\n운명적인 만남을 가진 것 같다
+
+## gText_XNatureProbablyMetAt | src/strings.c:455
+KO: {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} 성격.\n{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}\n에서 {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}일 때 만난 것 같다
+
+## gText_XNature | src/strings.c:456
+KO: {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} 성격.
+
+## gText_XNatureMetSomewhereAt | src/strings.c:457
+KO: {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} 성격.\n{DYNAMIC 0}어딘가{DYNAMIC 1}\n에서 {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}일 때 만났다.
+
+## gText_XNatureHatchedSomewhereAt | src/strings.c:458
+KO: {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} 성격.\n{DYNAMIC 0}어딘가{DYNAMIC 1}\n에서 부화하여 만났다.
+
+## gText_OddEggFoundByCouple | src/strings.c:459
+KO: 키우미집 부부에게서 받은\n이상한 포켓몬알이다.
+
+## gText_PeculiarEggNicePlace | src/strings.c:460
+KO: 근사한 장소에서 손에 넣은\n이상하고 또 이상한 포켓몬알이다.
+
+## gText_PeculiarEggTrade | src/strings.c:461
+KO: 통신교환으로 손에 넣은\n이상한 포켓몬알이다.
+
+## gText_OddEggFromDaycare | src/strings.c:463
+KO: 키우미집에서 받은\n이상한 포켓몬알이다.
+
+## gText_ApostropheSBase | src/strings.c:465
+KO: 의 비밀기지
+
+## gText_OkayToDeleteFromRegistry | src/strings.c:466
+KO: {STR_VAR_1}의 등록을\n해제해도 괜찮겠습니까?
+
+## gText_RegisteredDataDeleted | src/strings.c:467
+KO: 등록을 해제했습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_NoRegistry | src/strings.c:468
+KO: 등록 리스트가 없습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_DelRegist | src/strings.c:469
+KO: 등록 해제
+
+## gText_Decorate | src/strings.c:471
+KO: 굿즈를 꺼낸다
+
+## gText_PutAway | src/strings.c:472
+KO: 굿즈를 되돌린다
+
+## gText_Toss2 | src/strings.c:473
+KO: 굿즈를 버린다
+
+## gText_PutOutSelectedDecorItem | src/strings.c:475
+KO: 선택한 굿즈를 방으로 꺼냅니다!
+
+## gText_StoreChosenDecorInPC | src/strings.c:476
+KO: 선택한 굿즈를 PC로 되돌립니다!
+
+## gText_ThrowAwayUnwantedDecors | src/strings.c:477
+KO: 필요 없어진 굿즈를 버립니다!
+
+## gText_NoDecorations | src/strings.c:478
+KO: 굿즈가 없습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_Doll | src/strings.c:485
+KO: 봉제인형
+
+## gText_Gold | src/strings.c:487
+KO: 골드
+
+## gText_Silver | src/strings.c:488
+KO: 실버
+
+## gText_PlaceItHere | src/strings.c:489
+KO: 여기에 놓겠습니까?
+
+## gText_CantBePlacedHere | src/strings.c:490
+KO: 여기에 놓을 수 없습니다!
+
+## gText_CancelDecorating | src/strings.c:491
+KO: 놓기를 그만두겠습니까?
+
+## gText_InUseAlready | src/strings.c:492
+KO: 이미 놓여 있습니다!
+
+## gText_NoMoreDecorations | src/strings.c:493
+KO: 더는 놓을 수 없습니다\n비밀기지에 놓는 건{STR_VAR_1}개까지입니다.
+
+## gText_NoMoreDecorations2 | src/strings.c:494
+KO: 더는 놓을 수 없습니다\n방에 놓는 건{STR_VAR_1}개까지입니다.
+
+## gText_CantPlaceInRoom | src/strings.c:496
+KO: 이 굿즈는\n자신의 방에 놓을 수 없습니다!
+
+## gText_CantThrowAwayInUse | src/strings.c:497
+KO: 이 굿즈는 놓여 있으므로\n버릴 수 없습니다!
+
+## gText_DecorationWillBeDiscarded | src/strings.c:498
+KO: {STR_VAR_1}{K_IGA} 없어져 버립니다만\n괜찮겠습니까?
+
+## gText_DecorationThrownAway | src/strings.c:499
+KO: 굿즈를 버렸습니다!
+
+## gText_StopPuttingAwayDecorations | src/strings.c:500
+KO: 되돌리는 것을 그만두겠습니까?
+
+## gText_NoDecorationHere | src/strings.c:501
+KO: 여기에는 굿즈가 없습니다!
+
+## gText_ReturnDecorationToPC | src/strings.c:502
+KO: 이 굿즈를 PC로 되돌리겠습니까?
+
+## gText_DecorationReturnedToPC | src/strings.c:503
+KO: 굿즈를 PC로 되돌렸습니다!
+
+## gText_NoDecorationsInUse | src/strings.c:504
+KO: 굿즈가 놓여 있지 않습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_NoItems | src/strings.c:505
+KO: 아무것도 없습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_NoMailHere | src/strings.c:506
+KO: 메일이 1통도 없습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_WhatToDoWithVar1sMail | src/strings.c:507
+KO: {STR_VAR_1}의\n메일을 어떻게 하겠습니까?
+
+## gText_MessageWillBeLost | src/strings.c:508
+KO: 내용은 사라져 버립니다만\n괜찮겠습니까?
+
+## gText_BagIsFull | src/strings.c:509
+KO: 가방이 가득 찼습니다!{PAUSE_UNTIL_PRESS}
+
+## gText_MailToBagMessageErased | src/strings.c:510
+KO: 내용을 지운 메일을\n가방에 넣었습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_Mom | src/strings.c:512
+KO: 엄마
+
+## gText_MomHowMuchDeposit | src/strings.c:513
+KO: 엄마에게 돈을 얼마나\n맡기겠습니까?
+
+## gText_MomHowMuchWithdraw | src/strings.c:514
+KO: 엄마에게 맡긴 돈을\n얼마나 찾겠습니까?
+
+## gText_MomMenuCheckSavings | src/strings.c:517
+KO: 맡긴 금액 확인
+
+## gText_MomMenuDeposit | src/strings.c:518
+KO: 맡긴다
+
+## gText_MomMenuWithdraw | src/strings.c:519
+KO: 찾는다
+
+## gText_MomMenuToggleSaving | src/strings.c:520
+KO: 변경
+
+## gText_MomMenuExit | src/strings.c:521
+KO: 그만둔다
+
+## gText_CoolnessContest | src/strings.c:522
+KO: 근사함콘테스트
+
+## gText_BeautyContest | src/strings.c:523
+KO: 아름다움콘테스트
+
+## gText_CutenessContest | src/strings.c:524
+KO: 귀여움콘테스트
+
+## gText_SmartnessContest | src/strings.c:525
+KO: 슬기로움콘테스트
+
+## gText_ToughnessContest | src/strings.c:526
+KO: 강인함콘테스트
+
+## gText_Information | src/strings.c:528
+KO: 등록 설명
+
+## gText_Yes | src/strings.c:529
+KO: 예
+
+## gText_No | src/strings.c:530
+KO: 아니오
+
+## gText_OpenLevel | src/strings.c:532
+KO: 오픈 레벨
+
+## gText_BattleFrontier | src/strings.c:533
+KO: 배틀프런티어
+
+## gText_Cool | src/strings.c:534
+KO: 근사함
+
+## gText_Beauty | src/strings.c:535
+KO: 아름다움
+
+## gText_Cute | src/strings.c:536
+KO: 귀여움
+
+## gText_Smart | src/strings.c:537
+KO: 슬기로움
+
+## gText_Tough | src/strings.c:538
+KO: 강인함
+
+## gText_Normal | src/strings.c:539
+KO: 노말
+
+## gText_Medicine | src/strings.c:543
+KO: 회복
+
+## gText_SomeonesPC | src/strings.c:548
+KO: 누군가의 PC
+
+## gText_LanettesPC | src/strings.c:549
+KO: 유미의 PC
+
+## gText_BillsPc | src/strings.c:550
+KO: 이수재 PC
+
+## gText_PlayersPC | src/strings.c:551
+KO: {PLAYER}의 PC
+
+## gText_HallOfFame | src/strings.c:552
+KO: 전당등록
+
+## gText_LogOff | src/strings.c:553
+KO: 스위치를 끈다
+
+## gText_Challenges | src/strings.c:554
+KO: 챌린지 설정
+
+## gText_MenuOptionPokedex | src/strings.c:559
+KO: 도감
+
+## gText_MenuOptionPokemon | src/strings.c:560
+KO: 포켓몬
+
+## gText_MenuOptionBag | src/strings.c:561
+KO: 가방
+
+## gText_MenuOptionPokenav | src/strings.c:563
+KO: 포켓기어
+
+## gText_MenuOptionSave | src/strings.c:567
+KO: 리포트
+
+## gText_MenuOptionOption | src/strings.c:568
+KO: 설정
+
+## gText_MenuOptionExit | src/strings.c:569
+KO: 닫는다
+
+## gText_SouthernIsland | src/strings.c:570
+KO: 남쪽의 외딴섬
+
+## gText_BirthIsland | src/strings.c:571
+KO: 탄생의 섬
+
+## gText_FarawayIsland | src/strings.c:572
+KO: 머나먼 고도
+
+## gText_NavelRock | src/strings.c:573
+KO: 배꼽바위
+
+## gText_NormalTagMatch | src/strings.c:574
+KO: 노말 태그매치
+
+## gText_VarietyTagMatch | src/strings.c:575
+KO: 슈퍼 태그매치
+
+## gText_UniqueTagMatch | src/strings.c:576
+KO: 하이퍼 태그매치
+
+## gText_ExpertTagMatch | src/strings.c:577
+KO: 마스터 태그매치
+
+## gText_BattleBasics | src/strings.c:578
+KO: 배틀의 기본
+
+## gText_PokemonNature | src/strings.c:579
+KO: 포켓몬의 성격
+
+## gText_PokemonMoves | src/strings.c:580
+KO: 포켓몬의 기술
+
+## gText_Underpowered | src/strings.c:581
+KO: 힘을 발휘할 수 없다
+
+## gText_WhenInDanger | src/strings.c:582
+KO: 위급할 때
+
+## gText_BattlePokemon | src/strings.c:583
+KO: 나와있는 포켓몬
+
+## gText_BattleTrainers | src/strings.c:584
+KO: 배틀하는 트레이너
+
+## gText_1F | src/strings.c:585
+KO: 1층
+
+## gText_2F | src/strings.c:586
+KO: 2층
+
+## gText_3F | src/strings.c:587
+KO: 3층
+
+## gText_4F | src/strings.c:588
+KO: 4층
+
+## gText_5F | src/strings.c:589
+KO: 5층
+
+## gText_6F | src/strings.c:590
+KO: 6층
+
+## gText_7F | src/strings.c:591
+KO: 7층
+
+## gText_8F | src/strings.c:592
+KO: 8층
+
+## gText_9F | src/strings.c:593
+KO: 9층
+
+## gText_10F | src/strings.c:594
+KO: 10층
+
+## gText_11F | src/strings.c:595
+KO: 11층
+
+## gText_B1F | src/strings.c:596
+KO: 지하1층
+
+## gText_B2F | src/strings.c:597
+KO: 지하2층
+
+## gText_B3F | src/strings.c:598
+KO: 지하3층
+
+## gText_B4F | src/strings.c:599
+KO: 지하4층
+
+## gText_Rooftop | src/strings.c:600
+KO: 옥상
+
+## gText_ElevatorNowOn | src/strings.c:601
+KO: 현재 플로어
+
+## gText_RankingHall | src/strings.c:603
+KO: 랭킹홀
+
+## gText_ExchangeService | src/strings.c:604
+KO: 교환 서비스
+
+## gText_SlateportCity | src/strings.c:605
+KO: 잿빛도시
+
+## gText_Exit | src/strings.c:606
+KO: 그만둔다
+
+## gText_YourPartysFull | src/strings.c:607
+KO: 지닌 포켓몬이 가득합니다!
+
+## gText_InParty | src/strings.c:608
+KO: 데리고 있음
+
+## gText_CombineFourWordsOrPhrases | src/strings.c:615
+KO: 4개의 단어를 조합해서
+
+## gText_AndMakeYourProfile | src/strings.c:616
+KO: 프로필을 만들자!
+
+## gText_CombineSixWordsOrPhrases | src/strings.c:617
+KO: 6개의 단어로 메시지를 만들자!
+
+## gText_FindWordsThatDescribeYour | src/strings.c:619
+KO: 지금의 기분에 딱 맞는
+
+## gText_FeelingsRightNow | src/strings.c:620
+KO: 단어를 찾아보자!
+
+## gText_CombineNineWordsOrPhrases | src/strings.c:622
+KO: 9개의 단어를 조합해서
+
+## gText_AndMakeAMessage2 | src/strings.c:623
+KO: 메시지를 만들자!
+
+## gText_ChangeJustOneWordOrPhrase | src/strings.c:624
+KO: 단어를 1개만 바꿔서
+
+## gText_AndImproveTheBardsSong | src/strings.c:625
+KO: 아저씨의 노래를 좋게 해보자!
+
+## gText_YourProfile | src/strings.c:626
+KO: 프로필은
+
+## gText_YourFeelingAtTheBattlesStart | src/strings.c:627
+KO: 대전이 시작될 때의 기분은
+
+## gText_WhatYouSayIfYouWin | src/strings.c:628
+KO: 대전에서 이겼을 때의 인사말은
+
+## gText_WhatYouSayIfYouLose | src/strings.c:629
+KO: 대전에서 졌을 때의 인사말은
+
+## gText_TheAnswer | src/strings.c:630
+KO: 대답은
+
+## gText_TheMailMessage | src/strings.c:631
+KO: 메일에 적을 내용은
+
+## gText_TheBardsSong2 | src/strings.c:633
+KO: 새로운 노래는
+
+## gText_CombineTwoWordsOrPhrases | src/strings.c:634
+KO: 2개의 단어를 조합해서
+
+## gText_AndMakeATrendySaying | src/strings.c:635
+KO: 유행시키고 싶은 말을 만들자!
+
+## gText_TheTrendySaying | src/strings.c:636
+KO: 유행시키고 싶은 말은
+
+## gText_IsAsShownOkay | src/strings.c:637
+KO: 이 대답으로 하시겠습니까?
+
+## gText_CombineTwoWordsOrPhrases2 | src/strings.c:638
+KO: 2개의 단어를 조합해서
+
+## gText_ToTeachHerAGoodSaying | src/strings.c:639
+KO: 좋은 말을 알려주자!
+
+## gText_FindWordsWhichFit | src/strings.c:640
+KO: 트레이너의 이미지에
+
+## gText_TheTrainersImage | src/strings.c:641
+KO: 딱 맞는 말을 찾아보자!
+
+## gText_TheImage | src/strings.c:642
+KO: 이미지는
+
+## gText_OutOfTheListedChoices | src/strings.c:643
+KO: 단어 속에서
+
+## gText_SelectTheAnswerToTheQuiz | src/strings.c:644
+KO: 퀴즈의 답을 선택하자!
+
+## gText_AndCreateAQuiz | src/strings.c:645
+KO: 퀴즈를 만들자!
+
+## gText_PickAWordOrPhraseAnd | src/strings.c:646
+KO: 단어 속에서 하나를 골라
+
+## gText_SetTheQuizAnswer | src/strings.c:647
+KO: 퀴즈의 정답을 만들자!
+
+## gText_TheAnswerColon | src/strings.c:648
+KO: 답은
+
+## gText_ApprenticePhrase | src/strings.c:650
+KO: 제자의 마무리 대사는
+
+## gText_QuitEditing | src/strings.c:651
+KO: 편집을 그만두겠습니까?
+
+## gText_StopGivingPkmnMail | src/strings.c:652
+KO: 메일 건네주기를 그만두겠습니까?
+
+## gText_AndFillOutTheQuestionnaire | src/strings.c:653
+KO: 숍의 앙케이트에 답하자!
+
+## gText_LetsReplyToTheInterview | src/strings.c:654
+KO: 인터뷰에 답하자!
+
+## gText_AllTextBeingEditedWill | src/strings.c:655
+KO: 편집 중인 단어를
+
+## gText_BeDeletedThatOkay | src/strings.c:656
+KO: 모두 지워도 괜찮겠습니까?
+
+## gText_OnlyOnePhrase | src/strings.c:662
+KO: 바꿀 수 있는 단어는 1개까지입니다!
+
+## gText_OriginalSongWillBeUsed | src/strings.c:663
+KO: 노래를 원래대로 되돌립니다!
+
+## gText_CombineTwoWordsOrPhrases3 | src/strings.c:665
+KO: 2개의 단어를 조합해 주십시오!
+
+## gText_Profile | src/strings.c:671
+KO: 프로필
+
+## gText_AtTheBattlesStart | src/strings.c:672
+KO: 대전이 시작되었을 때
+
+## gText_UponWinningABattle | src/strings.c:673
+KO: 대전에서 이겼을 때
+
+## gText_UponLosingABattle | src/strings.c:674
+KO: 대전에서 졌을 때
+
+## gText_TheBardsSong | src/strings.c:675
+KO: 아저씨의 노래
+
+## gText_WhatsHipAndHappening | src/strings.c:676
+KO: 지금의 유행어
+
+## gText_Interview | src/strings.c:677
+KO: 인터뷰
+
+## gText_GoodSaying | src/strings.c:678
+KO: 좋은 말
+
+## gText_FansQuestion | src/strings.c:679
+KO: 팬의 질문
+
+## gText_ApprenticesPhrase | src/strings.c:681
+KO: 제자의 마무리 대사
+
+## gText_Questionnaire | src/strings.c:682
+KO: 앙케이트
+
+## gText_YouCannotQuitHere | src/strings.c:683
+KO: 여기서는 도중에
+
+## gText_SectionMustBeCompleted | src/strings.c:684
+KO: 그만둘 수 없습니다!
+
+## gText_F700sQuiz | src/strings.c:685
+KO: {DYNAMIC 0}님의 퀴즈
+
+## gText_Lady | src/strings.c:686
+KO: 아가씨
+
+## gText_AfterYouHaveReadTheQuiz | src/strings.c:687
+KO: 문제를 읽었다면
+
+## gText_QuestionPressTheAButton | src/strings.c:688
+KO: A 버튼을 눌러 줘!
+
+## gText_TheQuizAnswerIs | src/strings.c:689
+KO: 퀴즈의 답은?
+
+## gText_LikeToQuitQuiz | src/strings.c:690
+KO: 퀴즈 챌린지를
+
+## gText_ChallengeQuestionMark | src/strings.c:691
+KO: 포기하겠습니까?
+
+## gText_IsThisQuizOK | src/strings.c:692
+KO: 퀴즈는 이걸로 괜찮겠습니까?
+
+## gText_CreateAQuiz | src/strings.c:693
+KO: 문제를 만들어 주십시오!
+
+## gText_SelectTheAnswer | src/strings.c:694
+KO: 답을 선택해 주십시오!
+
+## gText_LyricsCantBeDeleted | src/strings.c:695
+KO: 가사를 지울 수 없습니다!
+
+## gText_PokemonLeague | src/strings.c:696
+KO: 포켓몬리그
+
+## gText_PokemonCenter | src/strings.c:697
+KO: 포켓몬센터
+
+## gText_Coolness | src/strings.c:698
+KO: 근사함
+
+## gText_Beauty3 | src/strings.c:699
+KO: 아름다움
+
+## gText_Cuteness | src/strings.c:700
+KO: 귀여움
+
+## gText_Smartness | src/strings.c:701
+KO: 슬기로움
+
+## gText_Toughness | src/strings.c:702
+KO: 강인함
+
+## gText_SaveFailedCheckingBackup | src/strings.c:703
+KO: 데이터를 쓸 수 없었습니다 백업 메모리를 검사합니다...\n잠시 기다려 주십시오. {COLOR RED}“1분 정도 걸립니다.”
+
+## gText_BackupMemoryDamaged | src/strings.c:704
+KO: 백업 기능이 고장났거나 수명이 다 되었습니다. 기록은 할\n수 없지만 게임은 즐기실 수 있습니다.
+
+## gText_GamePlayCannotBeContinued | src/strings.c:705
+KO: {COLOR RED}“더 이상 모험을 계속할 수 없습니다.\n타이틀 화면으로 돌아갑니다...”
+
+## gText_CheckCompleted | src/strings.c:706
+KO: 검사가 종료되었습니다!\n다시 한 번 더 리포트를 작성합니다.\n잠시 기다려 주십시오...
+
+## gText_SaveCompleteGameCannotContinue | src/strings.c:707
+KO: 리포트 작성이 끝났습니다.\n{COLOR RED}“더 이상 모험을 계속할 수 없습니다.\n타이틀 화면으로 돌아갑니다...”
+
+## gText_SaveCompletePressA | src/strings.c:708
+KO: 리포트 작성이 끝났습니다.\n{COLOR RED}“A 버튼을 눌러 주십시오.”
+
+## gText_Hideout | src/strings.c:711
+KO: 아지트
+
+## gText_ResetRTCConfirmCancel | src/strings.c:712
+KO: RTC를 리셋합니다.\nA 버튼: 결정  B 버튼: 취소
+
+## gText_PresentTime | src/strings.c:713
+KO: 현재 게임 내 시간
+
+## gText_PreviousTime | src/strings.c:714
+KO: 지난번 게임 내 시간
+
+## gText_PleaseResetTime | src/strings.c:715
+KO: 시간을 재설정해 주십시오.
+
+## gText_ClockHasBeenReset | src/strings.c:716
+KO: 시간을 재설정했습니다.\n리포트 작성까지 기다려 주십시오...
+
+## gText_SaveCompleted | src/strings.c:717
+KO: 리포트를 작성했습니다!
+
+## gText_SaveFailed | src/strings.c:718
+KO: 리포트를 작성하는 데\n실패했습니다...
+
+## gText_NoSaveFileCantSetTime | src/strings.c:719
+KO: 리포트가 없으므로\n시간을 설정할 수 없습니다!
+
+## gText_InGameClockUsable | src/strings.c:720
+KO: 게임 내 시간재생 시스템을\n다시 쓸 수 있게 되었습니다!
+
+## gText_Spicy2 | src/strings.c:721
+KO: 매운맛
+
+## gText_Dry2 | src/strings.c:722
+KO: 떫은맛
+
+## gText_Sweet2 | src/strings.c:723
+KO: 단맛
+
+## gText_Bitter2 | src/strings.c:724
+KO: 쓴맛
+
+## gText_Sour2 | src/strings.c:725
+KO: 신맛
+
+## gText_Single | src/strings.c:726
+KO: 싱글
+
+## gText_Double | src/strings.c:727
+KO: 더블
+
+## gText_First | src/strings.c:730
+KO: 첫 번째
+
+## gText_Second | src/strings.c:731
+KO: 두 번째
+
+## gText_Third | src/strings.c:732
+KO: 세 번째
+
+## gText_PkmnFainted_FldPsn | src/strings.c:734
+KO: {STR_VAR_1}{K_EUNNEUN}\n힘이 다했다.\p
+
+## gText_PkmnSurvived_FldPsn | src/strings.c:738
+KO: {STR_VAR_1}{K_EUNNEUN} 어떻게든 독을 견뎠다\n독이 사라졌다!\p
+
+## gText_Marco | src/strings.c:739
+KO: 하성
+
+## gText_TrainerCardName | src/strings.c:740
+KO: 이름 
+
+## gText_TrainerCardMoney | src/strings.c:742
+KO: 용돈
+
+## gText_TrainerCardPokedex | src/strings.c:744
+KO: 포켓몬 도감
+
+## gText_EmptyString6 | src/strings.c:745
+KO: 마리
+
+## gText_TrainerCardTime | src/strings.c:748
+KO: 플레이 시간
+
+## gText_Var1sTrainerCard | src/strings.c:750
+KO: {STR_VAR_1}의 트레이너카드
+
+## gText_HallOfFameDebut | src/strings.c:751
+KO: 첫 전당등록  
+
+## gText_LinkBattles | src/strings.c:752
+KO: 통신대전
+
+## gText_LinkCableBattles | src/strings.c:753
+KO: 케이블대전
+
+## gText_WinsLosses | src/strings.c:754
+KO: 승{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}  패{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_2}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}
+
+## gText_PokemonTrades | src/strings.c:755
+KO: 포켓몬 교환
+
+## gText_UnionTradesAndBattles | src/strings.c:756
+KO: 유니언 대전과 교환
+
+## gText_BerryCrush | src/strings.c:757
+KO: 나무열매크러시
+
+## gText_WaitingTrainerFinishReading | src/strings.c:758
+KO: 상대가 카드를 다 보기를\n기다리고 있습니다.
+
+## gText_PokeblocksWithFriends | src/strings.c:759
+KO: 친구와 만든 포켓몬스낵
+
+## gText_WonContestsWFriends | src/strings.c:761
+KO: 친구와 콘테스트 우승
+
+## gText_BattlePtsWon | src/strings.c:762
+KO: 얻은 배틀포인트
+
+## gText_BattleTower | src/strings.c:764
+KO: 배틀타워
+
+## gText_WinsStraight | src/strings.c:765
+KO: 승{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}  연승{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_2}
+
+## gText_BattleTower2 | src/strings.c:766
+KO: 배틀타워
+
+## gText_BattleDome | src/strings.c:767
+KO: 배틀돔
+
+## gText_BattlePalace | src/strings.c:768
+KO: 배틀팰리스
+
+## gText_BattleFactory | src/strings.c:769
+KO: 배틀팩토리
+
+## gText_BattleArena | src/strings.c:770
+KO: 배틀아레나
+
+## gText_BattlePike | src/strings.c:771
+KO: 배틀튜브
+
+## gText_BattlePyramid | src/strings.c:772
+KO: 배틀피라미드
+
+## gText_FacilitySingle | src/strings.c:774
+KO: {STR_VAR_1} 싱글
+
+## gText_FacilityDouble | src/strings.c:775
+KO: {STR_VAR_1} 더블
+
+## gText_FacilityMulti | src/strings.c:776
+KO: {STR_VAR_1} 멀티
+
+## gText_FacilityLink | src/strings.c:777
+KO: {STR_VAR_1} 통신
+
+## gText_Give | src/strings.c:780
+KO: 건네주어야 한다
+
+## gText_NoNeed | src/strings.c:781
+KO: 건네주지 않는다
+
+## gText_AnnouncingResults | src/strings.c:782
+KO: 결과 발표!
+
+## gText_PreliminaryResults | src/strings.c:783
+KO: 1차 심사 결과!
+
+## gText_Round2Results | src/strings.c:784
+KO: 2차 심사 결과!
+
+## gText_ContestantsMonWon | src/strings.c:785
+KO: 우승! {STR_VAR_1}의 {STR_VAR_2}!
+
+## gText_CommunicationStandby | src/strings.c:786
+KO: 통신 대기 중...
+
+## gText_Symbols | src/strings.c:797
+KO: 기호
+
+## gText_Register2 | src/strings.c:798
+KO: 등록
+
+## gText_Exit2 | src/strings.c:799
+KO: 닫는다
+
+## gText_QuitChatting | src/strings.c:800
+KO: 채팅을 그만두겠습니까?
+
+## gText_RegisterTextWhere | src/strings.c:801
+KO: 어디에 등록하겠습니까?
+
+## gText_RegisterTextHere | src/strings.c:802
+KO: 여기에 등록하겠습니까?
+
+## gText_InputText | src/strings.c:803
+KO: 말을 넣어 주십시오!
+
+## gText_F700JoinedChat | src/strings.c:804
+KO: {DYNAMIC 0}님이 채팅에 참가했습니다!
+
+## gText_F700LeftChat | src/strings.c:805
+KO: {DYNAMIC 0}님이 나갔습니다.
+
+## gText_ExitingChat | src/strings.c:808
+KO: 참가자가 없으므로\n종료합니다!
+
+## gText_LeaderLeftEndingChat | src/strings.c:809
+KO: 리더인 {DYNAMIC 0}님이\n나갔으므로 해산합니다!
+
+## gText_RegisteredTextChangedOKToSave | src/strings.c:810
+KO: 등록이 바뀌었습니다.\n포켓몬 리포트를 작성합니까?
+
+## gText_AlreadySavedFile_Chat | src/strings.c:811
+KO: 전에 작성한 리포트에\n덮어써도 괜찮습니까?
+
+## gText_SavingDontTurnOff_Chat | src/strings.c:812
+KO: 리포트를 작성하고 있습니다.\n전원을 끄지 않도록 해주십시오...
+
+## gText_PlayerSavedGame_Chat | src/strings.c:813
+KO: {DYNAMIC 0}{K_EUNNEUN}\n리포트를 꼼꼼히 기록했다!
+
+## gText_IfLeaderLeavesChatEnds | src/strings.c:814
+KO: 리더가 그만두면 해산하게\n됩니다만 괜찮겠습니까?
+
+## gText_Hello | src/strings.c:815
+KO: 안녕
+
+## gText_Pokemon2 | src/strings.c:816
+KO: 포켓몬
+
+## gText_Trade | src/strings.c:817
+KO: 교환
+
+## gText_Battle | src/strings.c:818
+KO: 대전
+
+## gText_Lets | src/strings.c:819
+KO: 하자!
+
+## gText_Sorry | src/strings.c:821
+KO: 미안...
+
+## gText_YaySmileEmoji | src/strings.c:822
+KO: 우와{EMOJI_BIGSMILE}
+
+## gText_ThankYou | src/strings.c:823
+KO: 땡큐
+
+## gText_ByeBye | src/strings.c:824
+KO: 바이바이!
+
+## gText_HatchedFromEgg | src/strings.c:825
+KO: 알이 부화해서\n{STR_VAR_1}{K_IGA} 태어났다!
+
+## gText_NicknameHatchPrompt | src/strings.c:826
+KO: 태어난 {STR_VAR_1}에게 닉네임을 붙일까요?
+
+## gText_ReadyPickBerry | src/strings.c:827
+KO: 나무열매크러시를 시작합니다.\n사용할 나무열매를 선택해 주십시오.\p
+
+## gText_WaitForAllChooseBerry | src/strings.c:828
+KO: 다른 멤버가 나무열매를\n선택할 때까지 기다려 주십시오.
+
+## gText_EndedWithXUnitsPowder | src/strings.c:829
+KO: {PAUSE_MUSIC}{PLAY_BGM MUS_LEVEL_UP}보슬보슬한 가루가\n{STR_VAR_1}만큼 나왔다!{RESUME_MUSIC}\p전부 합해서 가루의 양이\n{STR_VAR_2}만큼이 되었다!\p
+
+## gText_RecordingGameResults | src/strings.c:830
+KO: 게임의 결과를\n포켓몬 리포트에 작성 중입니다.\l잠시 기다려 주십시오...
+
+## gText_PlayBerryCrushAgain | src/strings.c:831
+KO: 나무열매크러시를 한 번 더\n플레이하겠습니까?
+
+## gText_YouHaveNoBerries | src/strings.c:832
+KO: 사용할 나무열매가 없습니다.\n게임을 종료합니다.
+
+## gText_MemberDroppedOut | src/strings.c:833
+KO: 나간 멤버가 있으므로\n게임을 종료합니다.
+
+## gText_TimesUpNoGoodPowder | src/strings.c:834
+KO: 시간이 다 되었습니다.\p좋은 가루가\n만들어지지 않았습니다.\p
+
+## gText_CommunicationStandby2 | src/strings.c:835
+KO: 통신 대기 중
+
+## gText_SpaceTimes2 | src/strings.c:838
+KO: 회
+
+## gText_Var1Berry | src/strings.c:840
+KO: {STR_VAR_1}열매
+
+## gText_TimeColon | src/strings.c:841
+KO: 시간
+
+## gText_PressingSpeed | src/strings.c:842
+KO: 누른 속도
+
+## gText_Silkiness | src/strings.c:843
+KO: 보슬보슬함
+
+## gText_SpaceMin | src/strings.c:845
+KO: 분 
+
+## gText_SpaceSec | src/strings.c:847
+KO: 초
+
+## gText_TimesPerSec | src/strings.c:849
+KO: 회/초
+
+## gText_PressesRankings | src/strings.c:851
+KO: 누른 횟수 랭킹
+
+## gText_CrushingResults | src/strings.c:852
+KO: 부순 결과
+
+## gText_NeatnessRankings | src/strings.c:853
+KO: 신중함 랭킹
+
+## gText_CoopRankings | src/strings.c:854
+KO: 협력 랭킹
+
+## gText_PressingPowerRankings | src/strings.c:855
+KO: 누른 세기 랭킹
+
+## gText_BerryCrush2 | src/strings.c:856
+KO: 나무열매크러시
+
+## gText_PressingSpeedRankings | src/strings.c:857
+KO: 누른 속도 랭킹
+
+## gText_Var1Players | src/strings.c:858
+KO: {STR_VAR_1}인용
+
+## gText_SymbolsEarned | src/strings.c:859
+KO: 손에 넣은 심볼
+
+## gText_BattleRecord | src/strings.c:860
+KO: 대전 기록
+
+## gText_BattlePoints | src/strings.c:861
+KO: 배틀포인트
+
+## gText_CheckFrontierMap | src/strings.c:864
+KO: 배틀프런티어의 맵을 봅니다.
+
+## gText_CheckTrainerCard | src/strings.c:865
+KO: 트레이너카드를 봅니다.
+
+## gText_ViewRecordedBattle | src/strings.c:866
+KO: 기록한 대전을 봅니다.
+
+## gText_PutAwayFrontierPass | src/strings.c:867
+KO: 프런티어패스를 닫습니다.
+
+## gText_CurrentBattlePoints | src/strings.c:868
+KO: 지금 가진 배틀포인트입니다.
+
+## gText_CollectedSymbols | src/strings.c:869
+KO: 여기에 심볼을 모읍니다.
+
+## gText_BattleTowerAbilitySymbol | src/strings.c:870
+KO: 배틀타워 어빌리티심볼
+
+## gText_BattleDomeTacticsSymbol | src/strings.c:871
+KO: 배틀돔 택틱스심볼
+
+## gText_BattlePalaceSpiritsSymbol | src/strings.c:872
+KO: 배틀팰리스 스피릿심볼
+
+## gText_BattleArenaGutsSymbol | src/strings.c:873
+KO: 배틀아레나 거츠심볼
+
+## gText_BattleFactoryKnowledgeSymbol | src/strings.c:874
+KO: 배틀팩토리 놀리지심볼
+
+## gText_BattlePikeLuckSymbol | src/strings.c:875
+KO: 배틀튜브 럭심볼
+
+## gText_BattlePyramidBraveSymbol | src/strings.c:876
+KO: 배틀피라미드 브레이브심볼
+
+## gText_ThereIsNoBattleRecord | src/strings.c:877
+KO: 현재 대전 기록이 없습니다.
+
+## gText_BattleTower3 | src/strings.c:878
+KO: 배틀타워
+
+## gText_BattleDome2 | src/strings.c:879
+KO: 배틀돔
+
+## gText_BattlePalace2 | src/strings.c:880
+KO: 배틀팰리스
+
+## gText_BattleArena2 | src/strings.c:881
+KO: 배틀아레나
+
+## gText_BattleFactory2 | src/strings.c:882
+KO: 배틀팩토리
+
+## gText_BattlePike2 | src/strings.c:883
+KO: 배틀튜브
+
+## gText_BattlePyramid2 | src/strings.c:884
+KO: 배틀피라미드
+
+## gText_BattleTowerDesc | src/strings.c:885
+KO: 연승하여 오로지 위를 향한다.\n재능을 시험받는다.
+
+## gText_BattleDomeDesc | src/strings.c:886
+KO: 토너먼트를 연승해 나간다.\n전술을 시험받는다.
+
+## gText_BattlePalaceDesc | src/strings.c:887
+KO: 승부를 지켜본다.\n포켓몬과의 유대감을 시험받는다.
+
+## gText_BattleArenaDesc | src/strings.c:888
+KO: 강한 포켓몬 팀으로 승리한다.\n투지를 시험받는다.
+
+## gText_BattleFactoryDesc | src/strings.c:889
+KO: 대여 포켓몬으로 승리한다.\n지식을 시험받는다.
+
+## gText_BattlePikeDesc | src/strings.c:890
+KO: 3개의 길 중 1개를 골라 이겨 나간다.\n운을 시험받는다.
+
+## gText_BattlePyramidDesc | src/strings.c:891
+KO: 정상을 향해 모험한다.\n용기를 시험받는다.
+
+## gText_Powder | src/strings.c:892
+KO: 나무열매가루
+
+## gText_BerryPickingRecords | src/strings.c:893
+KO: 두트리오 나무열매먹기의 기록
+
+## gText_BerriesPicked | src/strings.c:894
+KO: 나무열매를 먹은 횟수
+
+## gText_BestScore | src/strings.c:895
+KO: 최고 득점
+
+## gText_BerriesInRowFivePlayers | src/strings.c:896
+KO: 5명이 나무열매를\n이어서 먹은 횟수
+
+## gText_BerryPickingResults | src/strings.c:897
+KO: 나무열매 결과 발표!!
+
+## gText_AnnouncingRankings | src/strings.c:899
+KO: 순위 발표!!
+
+## gText_AnnouncingPrizes | src/strings.c:900
+KO: 상품 발표!!
+
+## gText_FirstPlacePrize | src/strings.c:906
+KO: 1번이 된 사람에게\n{DYNAMIC 0}{K_EULREUL} 선물!!
+
+## gText_CantHoldAnyMore | src/strings.c:907
+KO: {DYNAMIC 0}{K_IGA} 가득합니다...
+
+## gText_FilledStorageSpace | src/strings.c:908
+KO: {DYNAMIC 0}{K_IGA} 가득하게 되었다!
+
+## gText_WantToPlayAgain | src/strings.c:909
+KO: 다시 한 번 놀겠습니까?
+
+## gText_SomeoneDroppedOut | src/strings.c:910
+KO: 누군가가 나갔습니다.\n통신을 종료합니다.
+
+## gText_SpacePoints | src/strings.c:911
+KO: 점
+
+## gText_CommunicationStandby3 | src/strings.c:912
+KO: 통신 대기 중...
+
+## gText_SpacePoints2 | src/strings.c:913
+KO: 점
+
+## gText_SpaceTimes3 | src/strings.c:914
+KO: 회
+
+## gText_PkmnJumpRecords | src/strings.c:915
+KO: 미니 포켓몬 점프의 기록
+
+## gText_JumpsInARow | src/strings.c:916
+KO: 최고 점프 횟수
+
+## gText_BestScore2 | src/strings.c:917
+KO: 최고 득점
+
+## gText_ExcellentsInARow | src/strings.c:918
+KO: 연속 EXCELLENT
+
+## gText_AwesomeWonF701F700 | src/strings.c:919
+KO: 성적이 좋았으므로\n{DYNAMIC 0}{K_EULREUL} {DYNAMIC 1}개 선물!
+
+## gText_FilledStorageSpace2 | src/strings.c:920
+KO: {DYNAMIC 0}{K_IGA}\n가득하게 되었다!
+
+## gText_CantHoldMore | src/strings.c:921
+KO: {DYNAMIC 0}{K_IGA} 가득합니다...
+
+## gText_WantToPlayAgain2 | src/strings.c:922
+KO: 한 번 더 플레이하겠습니까?
+
+## gText_SomeoneDroppedOut2 | src/strings.c:923
+KO: 누군가가 나갔습니다.\n통신을 종료합니다.
+
+## gText_CommunicationStandby4 | src/strings.c:924
+KO: 통신 대기 중...
+
+## gText_LinkContestResults | src/strings.c:925
+KO: {PLAYER}의 통신 콘테스트 성적
+
+## gText_1st | src/strings.c:926
+KO: 1위
+
+## gText_2nd | src/strings.c:927
+KO: 2위
+
+## gText_3rd | src/strings.c:928
+KO: 3위
+
+## gText_4th | src/strings.c:929
+KO: 4위
+
+## gText_Friend | src/strings.c:930
+KO: 친구
+
+## gJPText_MysteryGift | src/strings.c:932
+KO: 이상한 소포
+
+## gJPText_DecideStop | src/strings.c:933
+KO: {A_BUTTON}결정 {B_BUTTON}그만둔다
+
+## gJPText_ReceiveMysteryGiftWithEReader | src/strings.c:934
+KO: 카드 e 리더{PLUS}로\n이상한 소포를 읽습니다.
+
+## gJPText_SelectConnectFromEReaderMenu | src/strings.c:935
+KO: 카드 e 리더{PLUS}의 메뉴에서\n‘통신'을 선택하고
+
+## gJPText_SelectConnectWithGBA | src/strings.c:936
+KO: ‘게임보이 어드밴스와 통신'을\n선택해 주십시오.
+
+## gJPText_LinkIsIncorrect | src/strings.c:938
+KO: 접속이 잘못되었습니다.
+
+## gJPText_CardReadingHasBeenHalted | src/strings.c:939
+KO: 카드 읽기를\n중지했습니다.
+
+## gJPText_Connecting | src/strings.c:941
+KO: 통신 중...
+
+## gJPText_ConnectionErrorCheckLink | src/strings.c:942
+KO: 통신 에러입니다.\n접속을 확인해 주십시오.
+
+## gJPText_ConnectionErrorTryAgain | src/strings.c:943
+KO: 통신 에러입니다.\n처음부터 다시 한 번 시도해 주십시오.
+
+## gJPText_AllowEReaderToLoadCard | src/strings.c:944
+KO: 카드 e 리더{PLUS}가\n카드를 읽도록 해주십시오.
+
+## gJPText_ConnectionComplete | src/strings.c:945
+KO: 통신 종료!
+
+## gJPText_NewTrainerHasComeToHoenn | src/strings.c:946
+KO: 새로운 트레이너가\n호연지방에 찾아왔다!
+
+## gJPText_PleaseWaitAMoment | src/strings.c:947
+KO: 잠시 기다려 주십시오.
+
+## gJPText_WriteErrorUnableToSaveData | src/strings.c:948
+KO: 쓰기 에러입니다.\n데이터를 저장할 수 없었습니다.
+
+## gText_SingleBattleRoomResults | src/strings.c:949
+KO: {PLAYER}의 싱글 배틀룸 성적
+
+## gText_DoubleBattleRoomResults | src/strings.c:950
+KO: {PLAYER}의 더블 배틀룸 성적
+
+## gText_MultiBattleRoomResults | src/strings.c:951
+KO: {PLAYER}의 멀티 배틀룸 성적
+
+## gText_LinkMultiBattleRoomResults | src/strings.c:952
+KO: {PLAYER}의 통신멀티 배틀룸 성적
+
+## gText_SingleBattleTourneyResults | src/strings.c:953
+KO: {PLAYER}의 싱글 배틀토너먼트 성적
+
+## gText_DoubleBattleTourneyResults | src/strings.c:954
+KO: {PLAYER}의 더블 배틀토너먼트 성적
+
+## gText_SingleBattleHallResults | src/strings.c:955
+KO: {PLAYER}의 싱글 배틀홀 성적
+
+## gText_DoubleBattleHallResults | src/strings.c:956
+KO: {PLAYER}의 더블 배틀홀 성적
+
+## gText_BattleChoiceResults | src/strings.c:957
+KO: {PLAYER}의 배틀게임 성적
+
+## gText_SetKOTourneyResults | src/strings.c:958
+KO: {PLAYER}의 연승팀배틀 성적
+
+## gText_BattleSwapSingleResults | src/strings.c:959
+KO: {PLAYER}의 배틀트레이드 싱글 성적
+
+## gText_BattleSwapDoubleResults | src/strings.c:960
+KO: {PLAYER}의 배틀트레이드 더블 성적
+
+## gText_BattleQuestResults | src/strings.c:961
+KO: {PLAYER}의 배틀어드벤처 성적
+
+## gText_Lv502 | src/strings.c:962
+KO: 레벨 50
+
+## gText_OpenLv | src/strings.c:963
+KO: 오픈 레벨
+
+## gText_WinStreak | src/strings.c:964
+KO: {STR_VAR_1}연승
+
+## gText_Current | src/strings.c:965
+KO: 현재
+
+## gText_Record | src/strings.c:966
+KO: 최고
+
+## gText_Prev | src/strings.c:967
+KO: 지난번
+
+## gText_RentalSwap | src/strings.c:968
+KO: 대여/교환
+
+## gText_Total | src/strings.c:969
+KO: 통산
+
+## gText_ClearStreak | src/strings.c:970
+KO: {STR_VAR_1}연패
+
+## gText_Championships | src/strings.c:971
+KO: {STR_VAR_1}회 우승
+
+## gText_RoomsCleared | src/strings.c:972
+KO: {STR_VAR_1}방 돌파
+
+## gText_TimesCleared | src/strings.c:973
+KO: {STR_VAR_1}회 클리어
+
+## gText_KOsInARow | src/strings.c:974
+KO: {STR_VAR_1}명 돌파
+
+## gText_TimesVar1 | src/strings.c:975
+KO: {STR_VAR_1}회
+
+## gText_FloorsCleared | src/strings.c:976
+KO: {STR_VAR_1}단 제패
+
+## gText_RecordsLv50 | src/strings.c:978
+KO: 레벨 50
+
+## gText_RecordsOpenLevel | src/strings.c:979
+KO: 오픈 레벨
+
+## gText_FrontierFacilityWinStreak | src/strings.c:980
+KO: {STR_VAR_2}연승
+
+## gText_FrontierFacilityClearStreak | src/strings.c:981
+KO: {STR_VAR_2}연패
+
+## gText_FrontierFacilityRoomsCleared | src/strings.c:982
+KO: {STR_VAR_2}방 돌파
+
+## gText_FrontierFacilityKOsStreak | src/strings.c:983
+KO: {STR_VAR_2}명 돌파
+
+## gText_FrontierFacilityFloorsCleared | src/strings.c:984
+KO: {STR_VAR_2}단 제패
+
+## gText_FrontierFacilityTotalCaughtSpeciesBanned | src/strings.c:986
+KO: 과 잡은 포켓몬 중\n{STR_VAR_2}종은 참가시킬 수 없습니다!
+
+## gText_FrontierFacilityIncluding | src/strings.c:987
+KO: \p해당 포켓몬: 
+
+## gText_FrontierFacilityAreInelegible | src/strings.c:988
+KO: 은 참가시킬 수 없습니다!
+
+## gText_YesNo | src/strings.c:990
+KO: 예\n아니오
+
+## gText_Peekaboo | src/strings.c:992
+KO: 까꿍!
+
+## gText_CommErrorCheckConnections | src/strings.c:993
+KO: 통신 에러가 발생했습니다.\n{CLEAR 11}주변 기기와의 접속을\n{CLEAR 11}제대로 확인하고 나서\n{CLEAR 4}전원을 다시 켜 주십시오.
+
+## gText_CommErrorEllipsis | src/strings.c:994
+KO: 통신 에러가 발생했습니다.
+
+## gText_MoveCloserToLinkPartner | src/strings.c:995
+KO: 통신 에러가 발생했습니다.\n  통신 상대와 가까이 있고\n장애물이 없도록 해주십시오.
+
+## gText_ABtnRegistrationCounter | src/strings.c:996
+KO: A 버튼으로 접수처로 돌아갑니다.
+
+## gText_ABtnTitleScreen | src/strings.c:997
+KO: A 버튼으로 타이틀 화면으로 돌아갑니다.
+
+## gText_NumPlayerLink | src/strings.c:998
+KO: {STR_VAR_1}인 접속
+
+## gText_BronzeCard | src/strings.c:999
+KO: 브론즈
+
+## gText_CopperCard | src/strings.c:1000
+KO: 코퍼
+
+## gText_SilverCard | src/strings.c:1001
+KO: 실버
+
+## gText_GoldCard | src/strings.c:1002
+KO: 골드
+
+## gText_Day | src/strings.c:1003
+KO: 날짜
+
+## gText_Confirm2 | src/strings.c:1005
+KO: 확인
+
+## gText_MenuPokedex | src/strings.c:1011
+KO: 도감
+
+## gText_MenuPokemon | src/strings.c:1012
+KO: 포켓몬
+
+## gText_MenuBag | src/strings.c:1013
+KO: 가방
+
+## gText_MenuPokenav | src/strings.c:1015
+KO: 포켓기어
+
+## gText_MenuSave | src/strings.c:1020
+KO: 리포트
+
+## gText_MenuOption | src/strings.c:1021
+KO: 설정
+
+## gText_MenuExit | src/strings.c:1022
+KO: 닫는다
+
+## gText_MenuRetire | src/strings.c:1023
+KO: 포기한다
+
+## gText_MenuRest | src/strings.c:1024
+KO: 쉰다
+
+## gText_MenuDexNav | src/strings.c:1025
+KO: 도감 내비
+
+## gText_SafariBallStock | src/strings.c:1026
+KO: 사파리볼\n{STR_VAR_1}개 남음
+
+## gText_BattlePyramidFloor | src/strings.c:1028
+KO: 배틀피라미드\n{STR_VAR_1}
+
+## gText_Floor1 | src/strings.c:1029
+KO: 현재 1단째
+
+## gText_Floor2 | src/strings.c:1030
+KO: 현재 2단째
+
+## gText_Floor3 | src/strings.c:1031
+KO: 현재 3단째
+
+## gText_Floor4 | src/strings.c:1032
+KO: 현재 4단째
+
+## gText_Floor5 | src/strings.c:1033
+KO: 현재 5단째
+
+## gText_Floor6 | src/strings.c:1034
+KO: 현재 6단째
+
+## gText_Floor7 | src/strings.c:1035
+KO: 현재 7단째
+
+## gText_Peak | src/strings.c:1036
+KO: 현재 정상
+
+## gText_LinkStandby2 | src/strings.c:1037
+KO: 통신 대기 중\n......B 버튼으로 취소합니다.
+
+## gText_PressAToLoadEvent | src/strings.c:1038
+KO: A 버튼으로 사건을 읽어들입니다.\n......B 버튼으로 취소합니다.
+
+## gText_LoadingEvent | src/strings.c:1039
+KO: 사건을 읽어들이는 중!!
+
+## gText_DontRemoveCableTurnOff | src/strings.c:1040
+KO: 통신케이블을 뽑지 말아 주십시오.\n전원을 끄지 않도록 해주십시오.
+
+## gText_LoadErrorEndingSession | src/strings.c:1042
+KO: 에러가 발생했습니다.\n종료합니다.
+
+## gText_DexNational | src/strings.c:1046
+KO: 전국
+
+## gText_PokedexDiploma | src/strings.c:1047
+KO: 플레이어 {CLEAR 16}{COLOR RED}{SHADOW LIGHT_RED}{PLAYER}님\n\n{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}{STR_VAR_1} 포켓몬 도감을\n훌륭히 완성시킨\n위대한 공적을 기려서\n이에 증명합니다\n\n{CLEAR_TO 66}{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK
+
+## gText_Johto | src/strings.c:1052
+KO: 성도지방
+
+## gText_JohtoKanto | src/strings.c:1053
+KO: 성도지방 & 관동지방
+
+## gText_XWillBeSentToY | src/strings.c:1054
+KO: {STR_VAR_2}{K_EULREUL} {STR_VAR_1}에게 보냅니다!
+
+## gText_ByeByeVar1 | src/strings.c:1055
+KO: 바이바이 {STR_VAR_2}!
+
+## gText_XSentOverY | src/strings.c:1056
+KO: {STR_VAR_1}{K_EU}로부터 {STR_VAR_3}{K_IGA} 전송됐다!
+
+## gText_TakeGoodCareOfX | src/strings.c:1057
+KO: {STR_VAR_3}{K_EULREUL} 귀여워해 줘!
+
+## gText_MaxHP | src/strings.c:1061
+KO: 최대HP
+
+## gText_Attack | src/strings.c:1062
+KO: 공격
+
+## gText_Defense | src/strings.c:1063
+KO: 방어
+
+## gText_Speed | src/strings.c:1064
+KO: 스피드
+
+## gText_SpAtk | src/strings.c:1065
+KO: 특수공격
+
+## gText_SpDef | src/strings.c:1066
+KO: 특수방어
+
+## gText_MixingRecords | src/strings.c:1069
+KO: 레코드를 섞고 있습니다.
+
+## gText_RecordMixingComplete | src/strings.c:1070
+KO: 레코드 통신이 끝났습니다!\n수고하셨습니다.
+
+## gText_RentalPkmn2 | src/strings.c:1071
+KO: 포켓몬 대여
+
+## gText_SelectFirstPkmn | src/strings.c:1072
+KO: 1번째 포켓몬을 선택해 주십시오.
+
+## gText_SelectSecondPkmn | src/strings.c:1073
+KO: 2번째 포켓몬을 선택해 주십시오.
+
+## gText_SelectThirdPkmn | src/strings.c:1074
+KO: 3번째 포켓몬을 선택해 주십시오.
+
+## gText_Rent | src/strings.c:1075
+KO: 대여받는다
+
+## gText_Summary | src/strings.c:1076
+KO: 능력치 보기
+
+## gText_Others2 | src/strings.c:1077
+KO: 닫는다
+
+## gText_Deselect | src/strings.c:1078
+KO: 떼어낸다
+
+## gText_TheseThreePkmnOkay | src/strings.c:1079
+KO: 이 3마리로 하시겠습니까?
+
+## gText_Yes2 | src/strings.c:1080
+KO: 예
+
+## gText_No2 | src/strings.c:1081
+KO: 아니오
+
+## gText_CantSelectSamePkmn | src/strings.c:1082
+KO: 같은 포켓몬은 선택할 수 없습니다.
+
+## gText_PkmnSwap | src/strings.c:1083
+KO: 포켓몬 교환
+
+## gText_SelectPkmnToSwap | src/strings.c:1084
+KO: 교환할 포켓몬을 선택해 주십시오.
+
+## gText_SelectPkmnToAccept | src/strings.c:1085
+KO: 받을 포켓몬을 선택해 주십시오.
+
+## gText_Swap | src/strings.c:1086
+KO: 교환한다
+
+## gText_Summary2 | src/strings.c:1087
+KO: 능력치 보기
+
+## gText_Rechoose | src/strings.c:1088
+KO: 닫는다
+
+## gText_QuitSwapping | src/strings.c:1089
+KO: 교환을 중지하겠습니까?
+
+## gText_Yes3 | src/strings.c:1090
+KO: 예
+
+## gText_No3 | src/strings.c:1091
+KO: 아니오
+
+## gText_PkmnForSwap | src/strings.c:1092
+KO: 교환할 포켓몬
+
+## gText_Cancel3 | src/strings.c:1093
+KO: 중지
+
+## gText_AcceptThisPkmn | src/strings.c:1096
+KO: 이 포켓몬을 받겠습니까?
+
+## gText_SamePkmnInPartyAlready | src/strings.c:1098
+KO: 같은 포켓몬이 있습니다!
+
+## gText_SavingPlayer | src/strings.c:1100
+KO: 주인공
+
+## gText_SavingBadges | src/strings.c:1101
+KO: 가진 배지
+
+## gText_SavingPokedex | src/strings.c:1102
+KO: 포켓몬 도감
+
+## gText_SavingTime | src/strings.c:1103
+KO: 플레이 시간
+
+## gText_WirelessCommStatus | src/strings.c:1104
+KO: 무선 통신 상황
+
+## gText_PeopleTrading | src/strings.c:1105
+KO: 교환 중인 사람
+
+## gText_PeopleBattling | src/strings.c:1106
+KO: 대전 중인 사람
+
+## gText_PeopleInUnionRoom | src/strings.c:1107
+KO: 유니언 룸에 있는 사람
+
+## gText_PeopleCommunicating | src/strings.c:1108
+KO: 통신 중인 사람
+
+## gText_WonderCards | src/strings.c:1121
+KO: 이상한 카드
+
+## gText_WonderNews | src/strings.c:1122
+KO: 이상한 뉴스
+
+## gText_WirelessCommunication | src/strings.c:1123
+KO: 조이스폿
+
+## gText_Friend2 | src/strings.c:1124
+KO: 친구
+
+## gText_Exit3 | src/strings.c:1125
+KO: 그만둔다
+
+## gText_Receive | src/strings.c:1126
+KO: 읽어들인다
+
+## gText_Send | src/strings.c:1127
+KO: 보낸다
+
+## gText_Toss | src/strings.c:1128
+KO: 버린다
+
+## gText_DontHaveCardNewOneInput | src/strings.c:1133
+KO: 이상한 카드를 가지고 있지 않으므로\n새로운 카드를 읽습니다.
+
+## gText_DontHaveNewsNewOneInput | src/strings.c:1134
+KO: 이상한 뉴스를 가지고 있지 않으므로\n새로운 뉴스를 읽습니다.
+
+## gText_WhereShouldCardBeAccessed | src/strings.c:1135
+KO: 어느 쪽에서 이상한 카드를\n읽겠습니까?
+
+## gText_WhereShouldNewsBeAccessed | src/strings.c:1136
+KO: 어느 쪽에서 이상한 뉴스를\n읽겠습니까?
+
+## gText_Communicating | src/strings.c:1138
+KO: 통신하고 있습니다...
+
+## gText_CommunicationCompleted | src/strings.c:1139
+KO: 통신을 종료했습니다.
+
+## gText_CommunicationError | src/strings.c:1140
+KO: 통신 에러가 발생했습니다.
+
+## gText_CommunicationCanceled | src/strings.c:1141
+KO: 통신을 취소했습니다.
+
+## gText_ThrowAwayWonderCard | src/strings.c:1142
+KO: 이 이상한 카드를 버리고\n새로운 카드를 읽겠습니까?
+
+## gText_HaventReceivedCardsGift | src/strings.c:1143
+KO: 아직 카드의 소포를 받지\n않았습니다만 정말로 읽겠습니까?
+
+## gText_WonderCardReceivedFrom | src/strings.c:1144
+KO: {STR_VAR_1}{K_EU}부터 이상한 카드가\n전송되었습니다!
+
+## gText_WonderNewsReceivedFrom | src/strings.c:1145
+KO: {STR_VAR_1}{K_EU}부터 뉴스가\n전송되었습니다!
+
+## gText_WonderCardReceived | src/strings.c:1146
+KO: 새로운 이상한 카드가\n전송되었습니다!
+
+## gText_WonderNewsReceived | src/strings.c:1147
+KO: 새로운 뉴스가\n전송되었습니다!
+
+## gText_NewStampReceived | src/strings.c:1148
+KO: 새로운 스탬프가\n전송되었습니다!
+
+## gText_NewTrainerReceived | src/strings.c:1149
+KO: 새로운 트레이너가\n전송되었습니다!
+
+## gText_AlreadyHadCard | src/strings.c:1150
+KO: 같은 이상한 카드를\n이미 가지고 있습니다.
+
+## gText_AlreadyHadNews | src/strings.c:1151
+KO: 같은 뉴스를\n이미 가지고 있습니다.
+
+## gText_AlreadyHadStamp | src/strings.c:1152
+KO: 같은 스탬프를\n이미 가지고 있습니다.
+
+## gText_NoMoreRoomForStamps | src/strings.c:1153
+KO: 스탬프가 가득 찼으므로\n더 받을 수 없습니다!
+
+## gText_RecordUploadedViaWireless | src/strings.c:1154
+KO: 자신의 기록을\n조이스폿에 올렸습니다!
+
+## gText_CantAcceptCardFromTrainer | src/strings.c:1155
+KO: 이 상대로부터는 이상한 카드를\n받을 수 없습니다!
+
+## gText_CantAcceptNewsFromTrainer | src/strings.c:1156
+KO: 이 상대로부터는 뉴스를\n받을 수 없습니다!
+
+## gText_NothingSentOver | src/strings.c:1157
+KO: 아무것도 전송되지\n않았습니다.
+
+## gText_WhatToDoWithCards | src/strings.c:1158
+KO: 카드를 어떻게 하겠습니까?
+
+## gText_WhatToDoWithNews | src/strings.c:1159
+KO: 뉴스를 어떻게 하겠습니까?
+
+## gText_SendingWonderCard | src/strings.c:1160
+KO: 이상한 카드를\n전송하고 있습니다...
+
+## gText_SendingWonderNews | src/strings.c:1161
+KO: 뉴스를\n전송하고 있습니다...
+
+## gText_WonderCardSentTo | src/strings.c:1162
+KO: {STR_VAR_1}에게 이상한 카드를\n전송했습니다!
+
+## gText_WonderNewsSentTo | src/strings.c:1163
+KO: {STR_VAR_1}에게 뉴스를\n전송했습니다!
+
+## gText_StampSentTo | src/strings.c:1164
+KO: {STR_VAR_1}에게 스탬프를\n전송했습니다!
+
+## gText_GiftSentTo | src/strings.c:1165
+KO: {STR_VAR_1}에게 선물을 전송했습니다!
+
+## gText_OtherTrainerHasCard | src/strings.c:1166
+KO: 상대가 같은\n이상한 카드를 가지고 있습니다!
+
+## gText_OtherTrainerHasNews | src/strings.c:1167
+KO: 상대가 같은\n뉴스를 가지고 있습니다!
+
+## gText_OtherTrainerHasStamp | src/strings.c:1168
+KO: 상대가 같은\n스탬프를 가지고 있습니다!
+
+## gText_OtherTrainerCanceled | src/strings.c:1169
+KO: 상대가 통신을\n취소했습니다.
+
+## gText_CantSendGiftToTrainer | src/strings.c:1170
+KO: 이 상대에게는\n이상한 소포를 보낼 수 없습니다.
+
+## gText_IfThrowAwayCardEventWontHappen | src/strings.c:1171
+KO: 카드를 버리면 사건이\n없어지게 됩니다만 괜찮겠습니까?
+
+## gText_OkayToDiscardNews | src/strings.c:1172
+KO: 정말로 뉴스를\n버려도 괜찮겠습니까?
+
+## gText_HaventReceivedGiftOkayToDiscard | src/strings.c:1173
+KO: 소포를 받지 않았습니다만\n정말로 버리겠습니까?
+
+## gText_DataWillBeSaved | src/strings.c:1174
+KO: 리포트를 작성하고 있습니다.\n잠시 기다려 주십시오...
+
+## gText_SaveCompletedPressA | src/strings.c:1175
+KO: 리포트를 작성했습니다!\nA 버튼을 눌러 주십시오.
+
+## gText_WonderCardThrownAway | src/strings.c:1176
+KO: 이상한 카드를 버렸습니다.
+
+## gText_WonderNewsThrownAway | src/strings.c:1177
+KO: 뉴스를 버렸습니다.
+
+## gText_MysteryGift | src/strings.c:1178
+KO: 이상한 소포
+
+## gText_PickOKExit | src/strings.c:1179
+KO: {DPAD_UPDOWN}선택한다 {A_BUTTON}결정 {B_BUTTON}그만둔다
+
+## gText_PickOKCancel | src/strings.c:1180
+KO: {DPAD_UPDOWN}선택한다 {A_BUTTON}결정 {B_BUTTON}그만둔다
+
+## gText_PlayersBattleResults | src/strings.c:1181
+KO: {PLAYER}의 대전 성적
+
+## gText_TotalRecordWLD | src/strings.c:1182
+KO: {STR_VAR_1}승 {STR_VAR_2}패 {STR_VAR_3}무승부
+
+## gText_WinLoseDraw | src/strings.c:1183
+KO: {CLEAR_TO 83}승{CLEAR_TO 128}패{CLEAR_TO 176}무승부
+
+## gText_CommunicationStandby5 | src/strings.c:1184
+KO: 통신 대기 중...
+
+## gDaycareText_GetAlongVeryWell | src/strings.c:1185
+KO: 2마리는 사이가\n아주 좋은 것 같구먼!
+
+## gDaycareText_GetAlong | src/strings.c:1186
+KO: 2마리는 사이가\n그럭저럭인 것 같구먼.
+
+## gDaycareText_DontLikeOther | src/strings.c:1187
+KO: 2마리의 사이가\n그다지 좋지 않구먼.
+
+## gDaycareText_PlayOther | src/strings.c:1188
+KO: 2마리는 서로\n다른 포켓몬과 놀고 있구먼...
+
+## gText_TimeBoard | src/strings.c:1192
+KO: 타임보드
+
+## gText_TimeCleared | src/strings.c:1193
+KO: 클리어타임
+
+## gText_XMinYDotZSec | src/strings.c:1194
+KO:  {STR_VAR_1}분 {STR_VAR_2}.{STR_VAR_3}초
+
+## gText_TeachWhichMoveToPkmn | src/strings.c:1199
+KO: {STR_VAR_1}에게\n어느 기술을 배우게 하겠습니까?
+
+## gText_MoveRelearnerTeachMoveConfirm | src/strings.c:1200
+KO: {STR_VAR_2}{K_EULREUL}\n배우게 하겠습니까?
+
+## gText_MoveRelearnerTeachMoveConfirmUseTm | src/strings.c:1201
+KO: {STR_VAR_2}{K_EULREUL} 배우게 하겠습니까?\n{STR_VAR_3} 1개가 없어집니다
+
+## gText_MoveRelearnerGiveUp | src/strings.c:1208
+KO: 그럼... {STR_VAR_1}에게 기술을\n배우게 하는 것을 포기하겠습니까?
+
+## gText_MoveRelearnerStop | src/strings.c:1209
+KO: {STR_VAR_1}에게 새 기술을\n배우게 하는 것을 그만두겠습니까?
+
+## gText_MoveRelearnerBattleMoves | src/strings.c:1211
+KO: 배틀 기술
+
+## gText_MoveRelearnerContestMovesTitle | src/strings.c:1212
+KO: 콘테스트 기술
+
+## gText_MoveRelearnerPower | src/strings.c:1215
+KO: 위력/
+
+## gText_MoveRelearnerAccuracy | src/strings.c:1216
+KO: 명중/
+
+## gText_MoveRelearnerAppeal | src/strings.c:1217
+KO: 어필
+
+## gText_MoveRelearnerJam | src/strings.c:1218
+KO: 방해
+
+## gText_ClearAllSaveData | src/strings.c:1219
+KO: 모든 저장 데이터를\n정리하겠습니까?
+
+## gText_ClearingData | src/strings.c:1220
+KO: 정리하고 있습니다...\n잠시 기다려 주십시오.
+
+## gText_IsThisTheCorrectTime | src/strings.c:1221
+KO: 정말 이 시간이 맞습니까?
+
+## gText_Confirm3 | src/strings.c:1222
+KO: 결정
+
+## gText_Cancel4 | src/strings.c:1223
+KO: 돌아간다
+
+## gText_CommStandbyAwaitingOtherPlayer | src/strings.c:1224
+KO: 통신 대기 중\n상대의 선택을 기다리고 있습니다...
+
+## gText_BattleWasRefused | src/strings.c:1225
+KO: 대전이 거절되었습니다.{PAUSE 60}
+
+## gText_RefusedBattle | src/strings.c:1226
+KO: 대전을 사양했습니다.{PAUSE 60}
+
+## gText_DelAll | src/strings.c:1242
+KO: 전부 삭제
+
+## gText_Cancel5 | src/strings.c:1243
+KO: 취소
+
+## gText_Ok2 | src/strings.c:1244
+KO: 결정
+
+## gText_Quiz | src/strings.c:1245
+KO: 퀴즈
+
+## gText_Answer | src/strings.c:1246
+KO: 대답
+
+## gText_Obtained999RareCandies | src/strings.c:1250
+KO: 이상한사탕 999개를\n손에 넣었다!{PAUSE_UNTIL_PRESS}
+
+## gText_ExpShareOn | src/strings.c:1251
+KO: 학습장치를 켰습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_ExpShareOff | src/strings.c:1252
+KO: 학습장치를 껐습니다.{PAUSE_UNTIL_PRESS}
+
+## gText_Ghost | src/strings.c:1253
+KO: 유령
+
+## gText_Boulderbadge | src/strings.c:1254
+KO: 회색배지
+
+## gText_Cascadebadge | src/strings.c:1255
+KO: 블루배지
+
+## gText_Thunderbadge | src/strings.c:1256
+KO: 오렌지배지
+
+## gText_Rainbowbadge | src/strings.c:1257
+KO: 무지개배지
+
+## gText_Soulbadge | src/strings.c:1258
+KO: 핑크배지
+
+## gText_Marshbadge | src/strings.c:1259
+KO: 골드배지
+
+## gText_Volcanobadge | src/strings.c:1260
+KO: 진홍색배지
+
+## gText_Earthbadge | src/strings.c:1261
+KO: 그린배지
+
+## gText_GBPlayerOn | src/strings.c:1265
+KO: GB플레이어의 전원을\n켰다!{PAUSE_UNTIL_PRESS}
+
+## gText_GBPlayerOff | src/strings.c:1266
+KO: GB플레이어의 전원을\n껐다!{PAUSE_UNTIL_PRESS}
+
+## gText_Sunday | src/strings.c:1268
+KO: 일요일
+
+## gText_Monday | src/strings.c:1269
+KO: 월요일
+
+## gText_Tuesday | src/strings.c:1270
+KO: 화요일
+
+## gText_Wednesday | src/strings.c:1271
+KO: 수요일
+
+## gText_Thursday | src/strings.c:1272
+KO: 목요일
+
+## gText_Friday | src/strings.c:1273
+KO: 금요일
+
+## gText_Saturday | src/strings.c:1274
+KO: 토요일
+
+## gText_LoveBall | src/strings.c:1275
+KO: 러브볼{CLEAR_TO 35}/ 복슝열매 / (페어리/에스퍼)
+
+## gText_Lure | src/strings.c:1276
+KO: 루어볼{CLEAR_TO 35}/ 복분열매 / (물/드래곤)
+
+## gText_FriendBall | src/strings.c:1277
+KO: 프렌드볼 / 버치열매 / (벌레/풀)
+
+## gText_Heavy | src/strings.c:1278
+KO: 헤비볼{CLEAR_TO 35}/ 오랭열매 / (바위/땅/강철)
+
+## gText_Moon | src/strings.c:1279
+KO: 문볼{CLEAR_TO 35} / 유루열매 / (악/고스트/독)
+
+## gText_Fast | src/strings.c:1280
+KO: 스피드볼 / 배리열매 / (전기/격투/불꽃)
+
+## gText_LevelBall | src/strings.c:1281
+KO: 레벨볼{CLEAR_TO 35}/ 시몬열매 / (노말/비행/얼음)
+
+## gText_Vermilion | src/strings.c:1282
+KO: 갈색시티
+
+## gText_Olivine | src/strings.c:1283
+KO: 담청시티
+
+## gText_Floor0 | src/strings.c:1284
+KO: 0층
+
+## gText_Pal | src/strings.c:1285
+KO: 동료
+
+## gText_Underling | src/strings.c:1286
+KO: 부하
+
+## gText_Strategy | src/strings.c:1287
+KO: 작전
+
+## gText_Training | src/strings.c:1288
+KO: 육성
+
+## gText_Cheating | src/strings.c:1289
+KO: 사기
+
+## gText_WeakPerson | src/strings.c:1290
+KO: 약한 사람
+
+## gText_ToughPerson | src/strings.c:1291
+KO: 강한 사람
+
+## gText_Anybody | src/strings.c:1292
+KO: 누구든지
+
+## gText_Love2 | src/strings.c:1293
+KO: 애정
+
+## gText_Violence | src/strings.c:1294
+KO: 폭력
+
+## gText_Knowledge | src/strings.c:1295
+KO: 지시
+
+## gText_Tough3 | src/strings.c:1296
+KO: 강한 편
+
+## gText_Weak | src/strings.c:1297
+KO: 약한 편
+
+## gText_Both | src/strings.c:1298
+KO: 어느 쪽이든
+
+## gText_GreenStone | src/strings.c:1299
+KO: 초록돌
+
+## gText_RedStone | src/strings.c:1300
+KO: 빨간돌
+
+## gText_BlueStone | src/strings.c:1301
+KO: 파랑돌
+
+## gText_EasyChatKeyboard_ABCDEFothers | src/text_input_strings.c:4
+KO: {CLEAR_TO 6}ㄱ{CLEAR_TO 23}ㄲ{CLEAR_TO 40}ㄴ{CLEAR_TO 83}ㄷ{CLEAR_TO 100}ㄸ{CLEAR_TO 117}ㄹ{CLEAR_TO 142}기타
+
+## gText_EasyChatKeyboard_GHIJKL | src/text_input_strings.c:5
+KO: {CLEAR_TO 6}ㅁ{CLEAR_TO 23}ㅂ{CLEAR_TO 40}ㅃ{CLEAR_TO 83}ㅅ{CLEAR_TO 100}ㅆ{CLEAR_TO 117}ㅇ
+
+## gText_EasyChatKeyboard_MNOPQRS | src/text_input_strings.c:6
+KO: {CLEAR_TO 6}ㅈ{CLEAR_TO 23}ㅉ{CLEAR_TO 40}ㅊ{CLEAR_TO 83}ㅋ{CLEAR_TO 100}ㅌ{CLEAR_TO 117}ㅍ{CLEAR_TO 134}ㅎ
+
+## gText_NamingScreenKeyboard_ABCDEF | src/text_input_strings.c:14
+KO: ㅃ{CLEAR_TO 16}ㅉ{CLEAR_TO 32}ㄸ{CLEAR_TO 48}ㄲ{CLEAR_TO 64}ㅆ{CLEAR_TO 80}!{CLEAR_TO 96}?{CLEAR_TO 112}-{CLEAR_TO 128}ㅒ{CLEAR_TO 144}ㅖ
+
+## gText_NamingScreenKeyboard_GHIJKL | src/text_input_strings.c:15
+KO: ㅂ{CLEAR_TO 16}ㅈ{CLEAR_TO 32}ㄷ{CLEAR_TO 48}ㄱ{CLEAR_TO 64}ㅅ{CLEAR_TO 80}ㅛ{CLEAR_TO 96}ㅕ{CLEAR_TO 112}ㅑ{CLEAR_TO 128}ㅐ{CLEAR_TO 144}ㅔ
+
+## gText_NamingScreenKeyboard_MNOPQRS | src/text_input_strings.c:16
+KO: ㅁ{CLEAR_TO 16}ㄴ{CLEAR_TO 32}ㅇ{CLEAR_TO 48}ㄹ{CLEAR_TO 64}ㅎ{CLEAR_TO 80}ㅗ{CLEAR_TO 96}ㅓ{CLEAR_TO 112}ㅏ{CLEAR_TO 128}ㅣ{CLEAR_TO 144}/
+
+## gText_NamingScreenKeyboard_TUVWXYZ | src/text_input_strings.c:17
+KO: ㅋ{CLEAR_TO 16}ㅌ{CLEAR_TO 32}ㅊ{CLEAR_TO 48}ㅍ{CLEAR_TO 64}{CLEAR_TO 80}ㅠ{CLEAR_TO 96}ㅜ{CLEAR_TO 112}ㅡ{CLEAR_TO 128},{CLEAR_TO 144}.
+
+## sText_IsThisTradeOkay | src/data/trade.h:43
+KO: 이대로 교환하시겠습니까?
+
+## sText_Cancel | src/data/trade.h:44
+KO: 취소
+
+## sText_ChooseAPkmn | src/data/trade.h:45
+KO: 포켓몬을 선택해 주십시오.
+
+## sText_CancelTrade | src/data/trade.h:48
+KO: 교환을 그만두겠습니까?
+
+## sText_Summary2 | src/data/trade.h:50
+KO: 능력치를 본다
+
+## sText_Trade2 | src/data/trade.h:51
+KO: 교환한다
+
+## sText_CommunicationStandby | src/data/trade.h:52
+KO: {BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}통신 대기 중...\n잠시 기다려 주십시오.
+
+## sText_TheTradeHasBeenCanceled | src/data/trade.h:53
+KO: {BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}교환이\n취소되었습니다.
+
+## sText_OnlyPkmnForBattle | src/data/trade.h:54
+KO: 그 포켓몬을 교환하면\n싸울 수 없게 됩니다!
+
+## sText_WaitingForYourFriend | src/data/trade.h:55
+KO: {BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}상대가 끝낼 때까지\n기다리고 있습니다...
+
+## sText_YourFriendWantsToTrade | src/data/trade.h:56
+KO: 상대가 포켓몬을\n교환하자고 합니다.
+
+## sIngameTrades | src/data/trade.h:1021
+KO: 냐
+
+## sIngameTrades | src/data/trade.h:1030
+KO: 마리페
+
+## sIngameTrades | src/data/trade.h:1038
+KO: 덜덜이
+
+## sIngameTrades | src/data/trade.h:1047
+KO: 수빈
+
+## sIngameTrades | src/data/trade.h:1054
+KO: 근육
+
+## sIngameTrades | src/data/trade.h:1063
+KO: 청수
+
+## sIngameTrades | src/data/trade.h:1070
+KO: 찌릭
+
+## sIngameTrades | src/data/trade.h:1079
+KO: 중수
+
+## sIngameTrades | src/data/trade.h:1086
+KO: 사철이
+
+## sIngameTrades | src/data/trade.h:1095
+KO: 임남
+
+## sIngameTrades | src/data/trade.h:1102
+KO: 치프
+
+## sIngameTrades | src/data/trade.h:1114
+KO: 몬드
+
+## sIngameTrades | src/data/trade.h:1137
+KO: 강철이
+
+## sIngameTrades | src/data/trade.h:1146
+KO: 성호
+
+## sIngameTrades | src/data/trade.h:1153
+KO: 우디
+
+## sIngameTrades | src/data/trade.h:1162
+KO: 웅
+
+## sIngameTrades | src/data/trade.h:1169
+KO: 철톤
+
+## sIngameTrades | src/data/trade.h:1178
+KO: 규리
+
+## sIngameTrades | src/data/trade.h:1185
+KO: 미미엔
+
+## sIngameTrades | src/data/trade.h:1194
+KO: 레일리
+
+## sIngameTrades | src/data/trade.h:1217
+KO: 토리
+
+## sIngameTrades | src/data/trade.h:1226
+KO: 제시카
+
+## sIngameTrades | src/data/trade.h:1233
+KO: 토리
+
+## sIngameTrades | src/data/trade.h:1242
+KO: 제시카
+
+## sIngameTrades | src/data/trade.h:1249
+KO: 토리
+
+## sIngameTrades | src/data/trade.h:1258
+KO: 제시카
+
+## sText_GetsAPokeBlockQuestion | src/use_pokeblock.c:159
+KO: 에게 포켓몬스낵을 주겠습니까?
+
+## sText_WasEnhanced | src/use_pokeblock.c:160
+KO: 이 올랐다!
+
+## sText_NothingChanged | src/use_pokeblock.c:161
+KO: 변함이 없다!
+
+## sText_WontEatAnymore | src/use_pokeblock.c:162
+KO: 더 이상 먹지 않는다...
+
+## sText_NatureSlash | src/use_pokeblock.c:163
+KO: 성격
+
+## sText_QuitTheGame | src/voltorb_flip.c:151
+KO: 그만두겠습니까?
+

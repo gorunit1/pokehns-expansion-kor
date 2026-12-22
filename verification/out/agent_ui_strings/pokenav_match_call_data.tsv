@@ -1,0 +1,39 @@
+src/pokenav_match_call_data.c	190		desc		'DEVON PRES'
+src/pokenav_match_call_data.c	191		name		'MR. STONE'
+src/pokenav_match_call_data.c	214		desc		'RELIABLE ONE'
+src/pokenav_match_call_data.c	215		name		'DAD'
+src/pokenav_match_call_data.c	235		desc		'포켓몬박사'
+src/pokenav_match_call_data.c	236		name		'공박사'
+src/pokenav_match_call_data.c	251		desc	sMomTextScripts	'차분하고 친절한'
+src/pokenav_match_call_data.c	252		name	sMomTextScripts	'엄마'
+src/pokenav_match_call_data.c	266		desc	sMomTextScripts	'사파리원장'
+src/pokenav_match_call_data.c	267		name	sMomTextScripts	'바오바'
+src/pokenav_match_call_data.c	281		desc	sMomTextScripts	'HARD AS ROCK'
+src/pokenav_match_call_data.c	282		name	sMomTextScripts	'STEVEN'
+src/pokenav_match_call_data.c	295		textData	gText_MayBrendanMatchCallDesc	'RAD NEIGHBOR'
+src/pokenav_match_call_data.c	357		desc	gText_MayBrendanMatchCallDesc	'{PKMN} LOVER'
+src/pokenav_match_call_data.c	381		desc	gText_MayBrendanMatchCallDesc	'ELUSIVE EYES'
+src/pokenav_match_call_data.c	382		name	gText_MayBrendanMatchCallDesc	'SCOTT'
+src/pokenav_match_call_data.c	401		desc	gText_MayBrendanMatchCallDesc	"ROCKIN' WHIZ"
+src/pokenav_match_call_data.c	418		desc	gText_MayBrendanMatchCallDesc	'THE BIG HIT'
+src/pokenav_match_call_data.c	435		desc	gText_MayBrendanMatchCallDesc	'SWELL SHOCK'
+src/pokenav_match_call_data.c	452		desc	gText_MayBrendanMatchCallDesc	'PASSION BURN'
+src/pokenav_match_call_data.c	469		desc	gText_MayBrendanMatchCallDesc	'SKY TAMER'
+src/pokenav_match_call_data.c	486		desc	gText_MayBrendanMatchCallDesc	'MYSTIC DUO'
+src/pokenav_match_call_data.c	503		desc	gText_MayBrendanMatchCallDesc	'DANDY CHARM'
+src/pokenav_match_call_data.c	514		textData	gText_EliteFourMatchCallDesc	'ELITE FOUR'
+src/pokenav_match_call_data.c	578		desc	gText_EliteFourMatchCallDesc	'CHAMPION'
+src/pokenav_match_call_data.c	1085	MC_HEADER_WALLACE	leader	gText_MatchCallSteven_Strategy	'Attack the weak points!'
+src/pokenav_match_call_data.c	1086	MC_HEADER_WALLACE	leader	gText_MatchCallSteven_Pokemon	'Ultimate STEEL POKéMON.'
+src/pokenav_match_call_data.c	1088	MC_HEADER_WALLACE	leader	gText_MatchCallBrendan_Strategy	'Battle with knowledge!'
+src/pokenav_match_call_data.c	1089	MC_HEADER_WALLACE	leader	gText_MatchCallBrendan_Pokemon	'I will use various POKéMON.'
+src/pokenav_match_call_data.c	1090	MC_HEADER_WALLACE	leader	gText_MatchCallBrendan_Intro1	"I'll be a better POKéMON"
+src/pokenav_match_call_data.c	1091	MC_HEADER_WALLACE	leader	gText_MatchCallBrendan_Intro2	'prof than my father is!'
+src/pokenav_match_call_data.c	1093	MC_HEADER_WALLACE	leader	gText_MatchCallMay_Strategy	"I'm not so good at battles."
+src/pokenav_match_call_data.c	1094	MC_HEADER_WALLACE	leader	gText_MatchCallMay_Pokemon	"I'll use any POKéMON!"
+src/pokenav_match_call_data.c	1095	MC_HEADER_WALLACE	leader	gText_MatchCallMay_Intro1	'My POKéMON and I help'
+src/pokenav_match_call_data.c	1096	MC_HEADER_WALLACE	leader	gText_MatchCallMay_Intro2	"my father's research."
+src/pokenav_match_call_data.c	1107	CHECK_PAGE_INTRO_1		sCheckPageOverrides	"I'd climb even waterfalls"
+src/pokenav_match_call_data.c	1108	CHECK_PAGE_INTRO_2		sCheckPageOverrides	'to find a rare stone!'
+src/pokenav_match_call_data.c	1118	CHECK_PAGE_INTRO_1		sCheckPageOverrides	"I'm the strongest and most"
+src/pokenav_match_call_data.c	1119	CHECK_PAGE_INTRO_2		sCheckPageOverrides	'energetic after all!'

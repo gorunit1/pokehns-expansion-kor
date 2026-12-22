@@ -1,0 +1,14 @@
+hns trainerbattle text args scanned=838 affected=13 (arg#2 of trainerbattle_single/double = defeat text; arg#1 of *_no_intro = defeat text)
+data/maps/Melemele_PlayerHouse_hns/scripts.inc:599 Alola_Melemele_SamsonOakVilla_Dialogue_Text_5 [arg#1 of trainerbattle_no_intro] | 대단하구나 {PLAYER}!$
+data/maps/AzaleaTown_Gym_hns/scripts.inc:768 AzaleaTown_Gym_Text_TwinsAmyMay1Seen [arg#1 of trainerbattle_double] | 루비: 관장님에게 \n도전하는 건가요-?\l그거 무리예요 무리-$
+data/maps/CianwoodGym_hns/scripts.inc:141 CianwoodGym_Text_ChuckIntro2 [arg#1 of trainerbattle_no_intro] | 으으-\n...... ...... ......\p이야아아!!$
+data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:102 IndigoPlateau_Text_RivalWin [arg#1 of trainerbattle_no_intro] | ...... ...... ......\p내 패배를 인정하지...$
+data/maps/MtMoon_Cave_hns/scripts.inc:96 MtMoon_Cave_Text_Rival_Win [arg#1 of trainerbattle_no_intro] | …… …… ……\p이 녀석들이 지닌 힘을\n최대한 발휘할 수 있도록\l키웠다고 생각했는데…\p…아직 부족한 것인가…$
+data/maps/PewterCity_Gym_hns/scripts.inc:52 PewterCity_Gym_Text_Brock_WinLoss [arg#1 of trainerbattle_no_intro] | 웅: ...방어를 웃도는\n강렬한 공격...\l내 예상 이상이야...!\p자 이 배지를 가져가렴!$
+data/maps/Route18_hns/scripts.inc:52 Route18_Text_BirdKeeperBobBeaten [arg#2 of trainerbattle_single] | ...... ......후우!$
+data/maps/Route25_hns/scripts.inc:451 Route25_Text_CamperLloydSeen [arg#1 of trainerbattle_single] | 좋아! 5번째는\n내가 상대해주마!$
+data/maps/Route25_hns/scripts.inc:473 Route25_Text_SupernerdPatSeen [arg#1 of trainerbattle_single] | 훗훗훗...\p나는 6명 쓰러뜨리기와는\n아무 관계도 없는 남자\p싸움을 끝내고 난 후\n지친 너를 쓰러뜨리기 위해\l여기에서 기다리고 있었다!$
+data/maps/Route47_hns/scripts.inc:49 Route47_Text_Couple1Seen [arg#1 of trainerbattle_double] | 톰: 1 더하기 1은 2지만\n우리 둘은\l그것보다 더 강하다고!\p앤: 우리 둘은\n평범한 두 사람이 아니야!$
+data/maps/Route47_hns/scripts.inc:10 Route47_Text_HikerSeen [arg#1 of trainerbattle_single] | 너무 사람이 그리워지고\n있던 참이었지만... \p승부는 승부지 간다!$
+data/maps/SSAqua_RoomNE_hns/scripts.inc:26 SSAqua_RoomNE_Text_PokemaniacEthanSeen [arg#1 of trainerbattle_single] | 릴리를 알고 있어?\n관동에서 인기 있는 DJ야.$
+data/maps/ViridianCity_Gym_hns/scripts.inc:73 ViridianCity_Gym_Text_LeaderBlue_Win [arg#1 of trainerbattle_no_intro] | 그린: 뭐야!\p내가 이런 녀석에게\n지다니!!\p...... ...... ......\n...쳇 할 수 없군\l자 그린배지다\l네게 주겠어!$

@@ -1,0 +1,4 @@
+src/trader.c	20	NUM_TRADER_ITEMS		sDefaultTraderNames	'TRISTAN'
+src/trader.c	21	NUM_TRADER_ITEMS		sDefaultTraderNames	'PHILIP'
+src/trader.c	22	NUM_TRADER_ITEMS		sDefaultTraderNames	'DENNIS'
+src/trader.c	23	NUM_TRADER_ITEMS		sDefaultTraderNames	'ROBERTO'

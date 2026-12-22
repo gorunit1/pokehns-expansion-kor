@@ -1,0 +1,3 @@
+src/pokenav_list.c	101			gText_PokenavMatchCall_Strategy	'작전'
+src/pokenav_list.c	102			gText_PokenavMatchCall_TrainerPokemon	'지닌 포켓몬'
+src/pokenav_list.c	103			gText_PokenavMatchCall_SelfIntroduction	'자기소개'

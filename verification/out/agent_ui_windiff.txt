@@ -1,0 +1,51 @@
+DIFF src/battle_bg.c sStandardBattleWindowTemplates
+    25 base (255, None, None, None, None, None, None) head (0, 21, 9, 8, 4, 5, 956)
+    26 base None head (255, None, None, None, None, None, None)
+DIFF src/battle_interface.c winTemplate
+    0 base (0, None, None, None, None, None, None) head None
+DIFF src/battle_pyramid_bag.c sWindowTemplates
+    2 base (1, 2, 15, 27, 4, 15, 354) head (1, 2, 15, 26, 4, 15, 354)
+DIFF src/berry_blender.c sWindowTemplates
+    4 base (0, 2, 15, 27, 4, 14, 96) head (0, 2, 15, 26, 4, 14, 96)
+ONLY HEAD src/debug.c sDebugMenuWindowTemplateExtra 1
+ONLY HEAD src/debug.c sDebugMenuWindowTemplateFullScreen 1
+ONLY HEAD src/debug.c sDebugMenuWindowTemplateMain 1
+ONLY HEAD src/debug.c sDebugMenuWindowTemplateSound 1
+ONLY HEAD src/debug.c sDebugMenuWindowTemplateWeather 1
+DIFF src/item_menu.c sContextMenuWindowTemplates
+    4 base (1, 2, 15, 27, 4, 15, 433) head (1, 2, 15, 26, 4, 15, 433)
+ONLY HEAD src/map_preview_screen.c sMapNameWindow 1
+ONLY HEAD src/map_preview_screen.c sMapNameWindowLarge 1
+DIFF src/menu.c sStandardTextBox_WindowTemplates
+    0 base (0, 2, 15, 27, 4, 15, 404) head (0, 2, 15, 26, 4, 15, 404)
+DIFF src/mom_savings.c sMomInputWindowTemplates
+    2 base (0, 2, 15, 27, 4, 15, 418) head (0, 2, 15, 26, 4, 15, 418)
+DIFF src/oak_speech_hns.c sNewGameHnsSpeechTextWindows
+    0 base (0, 2, 15, 27, 4, 15, 1) head (0, 2, 15, 26, 4, 15, 1)
+ONLY HEAD src/party_menu.c sShowcaseMultiFullPartyMenuWindowTemplate 7
+DIFF src/pokeblock.c sWindowTemplates
+    10 base (1, 2, 15, 27, 4, 15, 414) head (1, 2, 15, 26, 4, 15, 414)
+ONLY BASE src/pokedex_plus_hgss.c sPokemonList_WindowTemplate
+ONLY BASE src/pokedex_plus_hgss.c sSearchMenu_WindowTemplate
+DIFF src/pokedex_plus_hgss.c sStatsScreen_WindowTemplates
+    9 base (2, 0, 14, 12, 4, 0, 593) head (255, None, None, None, None, None, None)
+    10 base (255, None, None, None, None, None, None) head None
+DIFF src/pokemon_summary_screen.c sSummaryTemplate
+    16 base (0, 1, 2, 5, 2, 7, 403) head (0, 18, 2, 11, 2, 15, 800)
+    17 base (0, 1, 12, 9, 2, 6, 413) head (0, 1, 2, 5, 2, 7, 403)
+    18 base (0, 1, 14, 9, 4, 6, 431) head (0, 1, 12, 9, 2, 6, 413)
+    19 base (255, None, None, None, None, None, None) head (0, 1, 14, 9, 4, 6, 431)
+    20 base None head (255, None, None, None, None, None, None)
+ONLY HEAD src/region_map.c sFlyMapWindowTemplates 4
+DIFF src/reset_rtc_screen.c sWindowTemplates
+    1 base (0, 2, 15, 27, 4, 15, 233) head (0, 2, 15, 26, 4, 15, 233)
+DIFF src/save_failed_screen.c textWin
+    1 base None head (255, None, None, None, None, None, None)
+DIFF src/shop.c sShopBuyMenuWindowTemplates
+    5 base (0, 2, 15, 27, 4, 15, 418) head (0, 2, 15, 26, 4, 15, 418)
+DIFF src/slot_machine.c sWindowTemplates
+    0 base (0, 2, 15, 27, 4, 15, 404) head (0, 2, 15, 26, 4, 15, 404)
+DIFF src/trainer_card.c sTrainerCardWindowTemplates
+    0 base (1, 2, 15, 27, 4, 15, 595) head (1, 2, 15, 26, 4, 15, 595)
+ONLY HEAD src/ui_screenshots.c sScreenshotsWindowTemplates 2
+total head templates 645

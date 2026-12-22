@@ -1,0 +1,24 @@
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/daycare.o src/daycare.c
+python3 tools/learnset_helpers/make_tutors.py tools/learnset_helpers/build/all_tutors.json
+src/daycare.c: In function 'InheritIVs':
+src/daycare.c:671:14: warning: 'slot' may be used uninitialized [-Wmaybe-uninitialized]
+  671 |         iv = GetBoxMonData(&daycare->mons[slot].mon, MON_DATA_HP_IV + powerStat);
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/daycare.c:635:16: note: 'slot' was declared here
+  635 |     u32 i, iv, slot;
+      |                ^~~~
+src/daycare.c:671:14: warning: 'powerStat' may be used uninitialized [-Wmaybe-uninitialized]
+  671 |         iv = GetBoxMonData(&daycare->mons[slot].mon, MON_DATA_HP_IV + powerStat);
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/daycare.c:636:15: note: 'powerStat' was declared here
+  636 |     enum Stat powerStat;
+      |               ^~~~~~~~~
+Memory region         Used Size  Region Size  %age Used
+           EWRAM:      250564 B       256 KB     95.58%
+           IWRAM:       25572 B        32 KB     78.04%
+             ROM:    32509780 B        32 MB     96.89%
+cd build/hns-debug && arm-none-eabi-ld -Map ../../pokehns.map --print-memory-usage --gc-sections -T ../../ld_script_modern.ld -o ../../pokehns.elf <objs> <libs> | cat
+tools/gbafix/gbafix pokehns.elf -t"POKEMON HNS" -cBPEE -m01 -r0 --silent
+arm-none-eabi-objcopy -O binary pokehns.elf pokehns.gba
+tools/gbafix/gbafix pokehns.gba -p --silent
+exit=0

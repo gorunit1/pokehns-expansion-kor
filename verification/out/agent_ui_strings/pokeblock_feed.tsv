@@ -1,0 +1,3 @@
+src/pokeblock_feed.c	99			sText_Var1AteTheVar2	'{STR_VAR_1}{K_EUNNEUN} {STR_VAR_2}{K_EULREUL}\\n먹었다!{PAUSE_UNTIL_PRESS}'
+src/pokeblock_feed.c	100			sText_Var1HappilyAteVar2	'{STR_VAR_1}{K_EUNNEUN} {STR_VAR_2}{K_EULREUL}\\n기뻐하며 먹었다!{PAUSE_UNTIL_PRESS}'
+src/pokeblock_feed.c	101			sText_Var1DisdainfullyAteVar2	'{STR_VAR_1}{K_EUNNEUN} {STR_VAR_2}{K_EULREUL}\\n싫어하며 먹었다!{PAUSE_UNTIL_PRESS}'

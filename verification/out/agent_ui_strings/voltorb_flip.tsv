@@ -1,0 +1,4 @@
+src/voltorb_flip.c	150			sText_Level	'Lv.'
+src/voltorb_flip.c	151			sText_QuitTheGame	'그만두겠습니까?'
+src/voltorb_flip.c	1255	col	isShown	sTextWhite	'{COLOR WHITE}{SHADOW DARK_GRAY}'
+src/voltorb_flip.c	1256	col	isShown	sTextGrey	'{COLOR LIGHT_GRAY}{SHADOW DARK_GRAY}'

@@ -1,0 +1,32 @@
+src/data/easy_chat/easy_chat_group_actions.h: base n=78 head n=78 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_adjectives.h: base n=36 head n=36 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_battle.h: base n=63 head n=63 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_conditions.h: base n=69 head n=69 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_endings.h: base n=69 head n=69 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_events.h: base n=29 head n=29 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_feelings.h: base n=69 head n=69 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_greetings.h: base n=42 head n=42 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_hobbies.h: base n=54 head n=54 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_lifestyle.h: base n=45 head n=45 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_misc.h: base n=42 head n=42 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_move_1.h: valuelist base n=154 head n=154 same_order=False same_set=True
+src/data/easy_chat/easy_chat_group_move_2.h: valuelist base n=200 head n=200 same_order=False same_set=True
+src/data/easy_chat/easy_chat_group_people.h: base n=75 head n=75 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_pokemon.h: valuelist base n=202 head n=202 same_order=False same_set=True
+src/data/easy_chat/easy_chat_group_pokemon2.h: valuelist base n=251 head n=251 same_order=False same_set=True
+src/data/easy_chat/easy_chat_group_speech.h: base n=60 head n=60 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_status.h: base n=109 head n=109 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_time.h: base n=45 head n=45 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_trainer.h: base n=27 head n=27 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_trendy_saying.h: base n=33 head n=33 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_group_voices.h: base n=63 head n=63 sameset=True enabled_same=True dup_head=0 alphaOrder_perm=True
+src/data/easy_chat/easy_chat_groups.h: valuelist base n=0 head n=0 same_order=True same_set=True
+total word entries head 1008
+constants base 1037 head 1038 changed {'EC_MAX_WORDS_IN_GROUP': ('270 // The closest is words by letter S, at 262', '338 // Korean initial Ieung has 338 registered words.'), 'EC_WORD_BUFFER_LENGTH': (None, '15 // Longest registered Korean word, including EOS.')}
+src/data/easy_chat/easy_chat_group_move_1.h: valuelist base n=154 head n=154 same_order=False same_set=True
+src/data/easy_chat/easy_chat_group_move_2.h: valuelist base n=200 head n=200 same_order=False same_set=True
+src/data/easy_chat/easy_chat_group_pokemon.h: valuelist base n=202 head n=202 same_order=False same_set=True
+src/data/easy_chat/easy_chat_group_pokemon2.h: valuelist base n=251 head n=251 same_order=False same_set=True
+src/data/easy_chat/easy_chat_groups.h: valuelist base n=0 head n=0 same_order=True same_set=True
+total word entries head 1008
+constants base 1037 head 1038 changed {'EC_WORD_BUFFER_LENGTH': (None, '15 // Longest registered Korean word, including EOS.'), 'EC_MAX_WORDS_IN_GROUP': ('270 // The closest is words by letter S, at 262', '338 // Korean initial Ieung has 338 registered words.')}

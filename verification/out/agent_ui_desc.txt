@@ -1,0 +1,14 @@
+## move descriptions: n=936
+  site summary: font=NORMAL max=154px lines<=2: width-over=0 line-over=0
+  site battle-info: font=NARROW max=144px lines<=2: width-over=0 line-over=0
+  site relearner: font=NARROW max=128px lines<=2: width-over=0 line-over=0
+  site hgss-dex: font=SMALL max=139px lines<=2: width-over=0 line-over=0
+## contest effect descriptions: n=48
+  site summary: font=NORMAL max=154px lines<=2: width-over=0 line-over=0
+  site hgss-dex: font=SMALL max=139px lines<=2: width-over=0 line-over=0
+  site relearner-contest: font=NARROW max=128px lines<=2: width-over=0 line-over=0
+## ability descriptions: n=320
+  site summary: font=NORMAL max=144px lines<=1: width-over=0 line-over=0
+  site hgss-dex-stats: font=NORMAL max=144px lines<=1: width-over=0 line-over=0
+## item descriptions: n=902
+  site bag/shop: font=NORMAL max=109px lines<=3: width-over=0 line-over=0

@@ -1,0 +1,44 @@
+# non-text script diff origin/master -> 1821fd6749
+# files A=1565 B=1565 onlyA=0 onlyB=0
+=== data/maps/FourIsland_Frlg/scripts.inc (2 lines, 2 non-mechanical)
+  [FourIsland_EventScript_DaycareEggWaiting]
+  - clearflag FLAG_PENDING_DAYCARE_EGG
+  [FourIsland_EventScript_DaycareReceivedEgg]
+  - clearflag FLAG_PENDING_DAYCARE_EGG
+=== data/maps/PokemonLeague_BrunosRoom_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [PokemonLeague_BrunosRoom_EventScript_BrunoRematch]
+  + goto_if_ge VAR_ALOLA_STATE, 4, PokemonLeague_BrunosRoom_EventScript_BrunoRematchPostOBC
+  + goto_if_set FLAG_USED_TELEPORTER, PokemonLeague_BrunosRoom_EventScript_BrunoRematchPostOBC
+=== data/maps/PokemonLeague_ChampionsRoom_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [PokemonLeague_WillsRoom_EventScript_LanceRematch]
+  + goto_if_ge VAR_ALOLA_STATE, 4, PokemonLeague_WillsRoom_EventScript_LanceRematchPostOBC
+  + goto_if_set FLAG_USED_TELEPORTER, PokemonLeague_WillsRoom_EventScript_LanceRematchPostOBC
+=== data/maps/PokemonLeague_KarensRoom_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [PokemonLeague_KarensRoom_EventScript_KarenRematch]
+  + goto_if_ge VAR_ALOLA_STATE, 4, PokemonLeague_KarensRoom_EventScript_KarenRematchPostOBC
+  + goto_if_set FLAG_USED_TELEPORTER, PokemonLeague_KarensRoom_EventScript_KarenRematchPostOBC
+=== data/maps/PokemonLeague_KogasRoom_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [PokemonLeague_KogasRoom_EventScript_KogaRematch]
+  + goto_if_ge VAR_ALOLA_STATE, 4, PokemonLeague_KogasRoom_EventScript_KogaRematchPostOBC
+  + goto_if_set FLAG_USED_TELEPORTER, PokemonLeague_KogasRoom_EventScript_KogaRematchPostOBC
+=== data/maps/PokemonLeague_WillsRoom_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [PokemonLeague_WillsRoom_EventScript_WillRematch]
+  + goto_if_ge VAR_ALOLA_STATE, 4, PokemonLeague_WillsRoom_EventScript_WillRematchPostOBC
+  + goto_if_set FLAG_USED_TELEPORTER, PokemonLeague_WillsRoom_EventScript_WillRematchPostOBC
+=== data/scripts/day_care.inc (2 lines, 2 non-mechanical)
+  [Route117_EventScript_DaycareEggWaiting]
+  - clearflag FLAG_PENDING_DAYCARE_EGG
+  [Route117_EventScript_DaycareReceiveEgg]
+  - clearflag FLAG_PENDING_DAYCARE_EGG
+=== data/text/oak_speech_hns.inc (5 lines, 5 non-mechanical)
+  [gText_Oak_LateNight]
+  + gText_Oak_LateNight::
+  [gText_Oak_Morning]
+  + gText_Oak_Morning::
+  [gText_Oak_Day]
+  + gText_Oak_Day::
+  [gText_Oak_Evening]
+  + gText_Oak_Evening::
+  [gText_Oak_Night]
+  + gText_Oak_Night::
+# totals {'files': 77, 'non': 19, 'files_nontext': 8}

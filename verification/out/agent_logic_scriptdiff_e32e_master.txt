@@ -1,0 +1,1022 @@
+# non-text script diff e32e278909 -> origin/master
+# files A=1565 B=1565 onlyA=0 onlyB=0
+=== data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc (13 lines, 13 non-mechanical)
+  [AzaleaTown_KurtsHouse_EventScript_Kurt2]
+  - turnobject LOCALID_AZALEA_TOWN_KURT, DIR_SOUTH
+  + call_if_eq VAR_FACING, DIR_EAST, AzaleaTown_KurtsHouse_EventScript_TurnWest
+  + call_if_eq VAR_FACING, DIR_WEST, AzaleaTown_KurtsHouse_EventScript_TurnEast
+  + call_if_eq VAR_FACING, DIR_NORTH, AzaleaTown_KurtsHouse_EventScript_TurnSouth
+  [AzaleaTown_KurtsHouse_EventScript_TurnSouth]
+  + AzaleaTown_KurtsHouse_EventScript_TurnSouth::
+  + turnobject LOCALID_AZALEA_TOWN_KURT, DIR_SOUTH
+  + return
+  [AzaleaTown_KurtsHouse_EventScript_TurnWest]
+  + AzaleaTown_KurtsHouse_EventScript_TurnWest::
+  + turnobject LOCALID_AZALEA_TOWN_KURT, DIR_WEST
+  + return
+  [AzaleaTown_KurtsHouse_EventScript_TurnEast]
+  + AzaleaTown_KurtsHouse_EventScript_TurnEast::
+  + turnobject LOCALID_AZALEA_TOWN_KURT, DIR_EAST
+  + return
+=== data/maps/BattleFrontier_Lounge5/scripts.inc (4 lines, 4 non-mechanical)
+  [BattleFrontier_Lounge5_EventScript_NatureGirl]
+  - specialvar VAR_RESULT, ScriptGetPartyMonSpecies
+  - goto_if_eq VAR_RESULT, SPECIES_EGG, BattleFrontier_Lounge5_EventScript_NatureGirlEgg
+  + special IsSelectedMonEgg
+  + goto_if_eq VAR_RESULT, TRUE, BattleFrontier_Lounge5_EventScript_NatureGirlEgg
+=== data/maps/BattleFrontier_Lounge5_hns/scripts.inc (4 lines, 4 non-mechanical)
+  [BattleFrontier_Lounge5_EventScript_NatureGirl_hns]
+  - specialvar VAR_RESULT, ScriptGetPartyMonSpecies
+  - goto_if_eq VAR_RESULT, SPECIES_EGG, BattleFrontier_Lounge5_EventScript_NatureGirl_hnsEgg_hns
+  + special IsSelectedMonEgg
+  + goto_if_eq VAR_RESULT, TRUE, BattleFrontier_Lounge5_EventScript_NatureGirl_hnsEgg_hns
+=== data/maps/CherrygroveCity_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [CherryGroveCity_EventScript_GentTour]
+  - playbgm MUS_HG_FOLLOW_ME_1, FALSE
+  + playbgm MUS_HG_FOLLOW_ME_2, FALSE
+=== data/maps/DragonsDen_Cavern_hns/scripts.inc (6 lines, 6 non-mechanical)
+  [DragonsDen_Cavern_Trigger_ClairLeft]
+  + playbgm MUS_HG_CLAIR, FALSE
+  + fadedefaultbgm
+  [DragonsDen_Cavern_Trigger_ClairMid]
+  + playbgm MUS_HG_CLAIR, FALSE
+  + fadedefaultbgm
+  [DragonsDen_Cavern_Trigger_ClairRight]
+  + playbgm MUS_HG_CLAIR, FALSE
+  + fadedefaultbgm
+=== data/maps/DragonsDen_Shrine_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [DragonsDen_Shrine_EventScript_ClairEnter]
+  + playbgm MUS_HG_CLAIR, FALSE
+  + fadedefaultbgm
+=== data/maps/FallarborTown_BattleTentLobby_hns/scripts.inc (3 lines, 3 non-mechanical)
+  [FallarborTown_BattleTentLobby_hns_EventScript_GivePrize]
+  + givebp 10
+  + msgbox BattleTentLobby_Text_EarnedBattlePoints, MSGBOX_DEFAULT
+  - givebp 10
+=== data/maps/Gate_CeladonCity_Route16_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [Gate_CeladonCity_Route16_EnterCyclingRoad]
+  + releaseall
+  [Gate_CeladonCity_Route16_ExitCyclingRoad]
+  + releaseall
+=== data/maps/Gate_NationalPark_hns/scripts.inc (4 lines, 4 non-mechanical)
+  [Gate_NationalPark_EventScript_AttendantStart]
+  + playbgm MUS_HG_BUG_CONTEST_PREP, FALSE
+  [Gate_NationalPark_EventScript_AttendantFaint]
+  + fadedefaultbgm
+  [Gate_NationalPark_EventScript_AttendantCancel]
+  + fadedefaultbgm
+  [Gate_NationalPark_EventScript_BAttendantStart]
+  + playbgm MUS_HG_BUG_CONTEST_PREP, FALSE
+=== data/maps/Gate_SaffronCity_Route5_hns/scripts.inc (1 lines, 1 non-mechanical)
+  [Gate_SaffronCity_Route5_hns_MapScripts]
+  - map_script MAP_SCRIPT_ON_FRAME_TABLE, SaffronCity_OnFrame
+=== data/maps/Gate_SaffronCity_Route6_hns/scripts.inc (1 lines, 1 non-mechanical)
+  [Gate_SaffronCity_Route6_hns_MapScripts]
+  - map_script MAP_SCRIPT_ON_FRAME_TABLE, SaffronCity_OnFrame
+=== data/maps/Gate_SaffronCity_Route7_hns/scripts.inc (1 lines, 1 non-mechanical)
+  [Gate_SaffronCity_Route7_hns_MapScripts]
+  - map_script MAP_SCRIPT_ON_FRAME_TABLE, SaffronCity_OnFrame
+=== data/maps/Gate_SaffronCity_Route8_hns/scripts.inc (1 lines, 1 non-mechanical)
+  [Gate_SaffronCity_Route8_hns_MapScripts]
+  - map_script MAP_SCRIPT_ON_FRAME_TABLE, SaffronCity_OnFrame
+=== data/maps/GoldenrodCity_DepartmentStore_2F_hns/scripts.inc (6 lines, 6 non-mechanical)
+  [GoldenrodDeptStore_EventScript_TryBuyDrink]
+  - bufferstdstring STR_VAR_3, STDSTRING_ITEMS
+  + bufferstdstring STR_VAR_3, STDSTRING_MEDICINE
+  - bufferstdstring STR_VAR_3, STDSTRING_ITEMS
+  + bufferstdstring STR_VAR_3, STDSTRING_MEDICINE
+  - bufferstdstring STR_VAR_3, STDSTRING_ITEMS
+  + bufferstdstring STR_VAR_3, STDSTRING_MEDICINE
+=== data/maps/GoldenrodCity_FlowerShop_hns/scripts.inc (1 lines, 1 non-mechanical)
+  [GoldenrodCity_FlowerShop_Mints]
+  - .2byte ITEM_MIRROR_HERB
+=== data/maps/GoldenrodCity_GameCorner_hns/scripts.inc (5 lines, 5 non-mechanical)
+  [GoldenrodCity_GameCorner_EventScript_VoltorbFlip]
+  - playbgm MUS_RG_OAK, FALSE
+  [GoldenrodCity_GameCorner_EventScript_VF_CheckCoinCap]
+  - savebgm MUS_DUMMY
+  - fadedefaultbgm
+  [GoldenrodCity_GameCorner_EventScript_VF_ShowMenu]
+  - savebgm MUS_DUMMY
+  - fadedefaultbgm
+=== data/maps/GoldenrodCity_RadioTower_1F_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [RadioTower1F_EventScript_ReceptionGiveRadio]
+  - playfanfare MUS_OBTAIN_ITEM
+  + playfanfare MUS_RG_OBTAIN_KEY_ITEM
+=== data/maps/GoldenrodCity_UndergroundSwitches_hns/scripts.inc (15 lines, 14 non-mechanical)
+  [GoldenrodUnderground1_OnLoad]
+  + setvar VAR_TEMP_0, 0
+  [GoldenrodCity_UndergroundSwitches_InDoorAntiLock]
+  + GoldenrodCity_UndergroundSwitches_InDoorAntiLock::
+  + lock
+  + msgbox GoldenrodCity_UndergroundSwitches_EventScript_AntiSoftLock_Text, MSGBOX_YESNO
+  + closemessage
+  + goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NoOp
+  + warp MAP_GOLDENROD_CITY_UNDERGROUND_SWITCHES_HNS, 2, 25, 5
+  + release
+  + end
+  [GoldenrodCity_UndergroundSwitches_InDoorAntiLock2]
+  + GoldenrodCity_UndergroundSwitches_InDoorAntiLock2::
+  + lock
+  + setvar VAR_TEMP_0, 1
+  + release
+  + end
+=== data/maps/GoldenrodCity_UndergroundTunnel_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [GoldenrodUnderground_EventScript_Haircut1]
+  - special HaircutBrother1
+  + special HaircutBrother2
+=== data/maps/LavaridgeTown_HerbShop/scripts.inc (1 lines, 1 non-mechanical)
+  [LavaridgeTown_HerbShop_Pokemart]
+  + .2byte ITEM_MIRROR_HERB
+=== data/maps/LilycoveCity_DepartmentStoreRooftop/scripts.inc (6 lines, 6 non-mechanical)
+  [LilycoveCity_DepartmentStoreRooftop_EventScript_TryBuyDrink]
+  - bufferstdstring STR_VAR_3, STDSTRING_ITEMS
+  + bufferstdstring STR_VAR_3, STDSTRING_MEDICINE
+  - bufferstdstring STR_VAR_3, STDSTRING_ITEMS
+  + bufferstdstring STR_VAR_3, STDSTRING_MEDICINE
+  - bufferstdstring STR_VAR_3, STDSTRING_ITEMS
+  + bufferstdstring STR_VAR_3, STDSTRING_MEDICINE
+=== data/maps/Melemele_House_hns/scripts.inc (19 lines, 18 non-mechanical)
+  [Melemele_House_hns_MapScripts_MAP_SCRIPT_ON_TRANSITION]
+  + end
+  [Alola_Melemele_Pokecenter_EventScript_Swimmer]
+  + Alola_Melemele_Pokecenter_EventScript_Swimmer::
+  + lock
+  + faceplayer
+  + msgbox Alola_Melemele_Pokecenter_Text_Swimmer, MSGBOX_DEFAULT
+  + closemessage
+  + turnobject LOCALID_MELEMELE_POKEMONCENTER_SWIMMER, DIR_NORTH
+  + release
+  + end
+  [Alola_Melemele_Pokecenter_Text_Swimmer]
+  + Alola_Melemele_Pokecenter_Text_Swimmer:
+  [Alola_Melemele_Pokecenter_Map]
+  + Alola_Melemele_Pokecenter_Map::
+  + lockall
+  + setvar VAR_0x8000, 0
+  + msgbox Alola_Melemele_Pokecenter_Map_Text_0, MSGBOX_DEFAULT
+  + closemessage
+  + callnative OpenScreenshotsFromScript
+  + releaseall
+  [Alola_Melemele_Pokecenter_Map_Text_0]
+  + Alola_Melemele_Pokecenter_Map_Text_0:
+=== data/maps/MtSilver_1F_ItemRoom_hns/scripts.inc (4 lines, 4 non-mechanical)
+  [MtSilver_1F_ItemRoom_hns_MapScripts]
+  + map_script MAP_SCRIPT_ON_RESUME, MtSilver_1F_ItemRoom_OnResume
+  [MtSilver_1F_ItemRoom_OnResume]
+  + MtSilver_1F_ItemRoom_OnResume::
+  + setescapewarp MAP_MT_SILVER_OUTSIDE_HNS, 17, 8
+  + end
+=== data/maps/MtSilver_1F_MoltresRoom_hns/scripts.inc (5 lines, 5 non-mechanical)
+  [MtSilver_1F_MoltresRoom_hns_MapScripts]
+  - map_script MAP_SCRIPT_ON_RESUME, SetTimeEncounters
+  + map_script MAP_SCRIPT_ON_RESUME, MtSilver_1F_MoltresRoom_OnResume
+  [MtSilver_1F_MoltresRoom_OnResume]
+  + MtSilver_1F_MoltresRoom_OnResume::
+  + setescapewarp MAP_MT_SILVER_OUTSIDE_HNS, 17, 8
+  + end
+=== data/maps/MtSilver_1F_WaterfallRoom_hns/scripts.inc (7 lines, 7 non-mechanical)
+  [MtSilver_1F_WaterfallRoom_hns_MapScripts]
+  - map_script MAP_SCRIPT_ON_RESUME, SetTimeEncounters
+  + map_script MAP_SCRIPT_ON_RESUME, MtSilver_1F_WaterfallRoom_OnResume
+  [MtSilver_1F_WaterfallRoom_OnResume]
+  + MtSilver_1F_WaterfallRoom_OnResume::
+  + callnative SetTimeBasedEncounters
+  + setescapewarp MAP_MT_SILVER_OUTSIDE_HNS, 17, 8
+  + end
+  [MtSilver_1F_WaterfallRoom_OnTransition]
+  + setescapewarp MAP_MT_SILVER_OUTSIDE_HNS, 17, 8
+=== data/maps/MtSilver_2F_hns/scripts.inc (7 lines, 7 non-mechanical)
+  [MtSilver_2F_hns_MapScripts]
+  - map_script MAP_SCRIPT_ON_RESUME, SetTimeEncounters
+  + map_script MAP_SCRIPT_ON_RESUME, MtSilver_2F_OnResume
+  [MtSilver_2F_OnResume]
+  + MtSilver_2F_OnResume::
+  + callnative SetTimeBasedEncounters
+  + setescapewarp MAP_MT_SILVER_OUTSIDE_HNS, 17, 8
+  + end
+  [MtSilver_2F_OnTransition]
+  + setescapewarp MAP_MT_SILVER_OUTSIDE_HNS, 17, 8
+=== data/maps/MtSilver_3F_hns/scripts.inc (6 lines, 6 non-mechanical)
+  [MtSilver_3F_hns_MapScripts]
+  - map_script MAP_SCRIPT_ON_RESUME, SetTimeEncounters
+  + map_script MAP_SCRIPT_ON_RESUME, MtSilver_3F_OnResume
+  [MtSilver_3F_OnResume]
+  + MtSilver_3F_OnResume::
+  + callnative SetTimeBasedEncounters
+  + setescapewarp MAP_MT_SILVER_OUTSIDE_HNS, 17, 8
+  + end
+=== data/maps/MtSilver_SummitDay_hns/scripts.inc (10 lines, 10 non-mechanical)
+  [MtSilver_SummitDay_EventScript_Red]
+  - trainerbattle_no_intro TRAINER_RED_2_HNS, MtSilver_SummitDay_Text_RedBeaten
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, MtSilver_SummitDay_EventScript_RedStandard
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, MtSilver_SummitDay_EventScript_RedPostOBC
+  [MtSilver_SummitDay_EventScript_RedStandard]
+  + MtSilver_SummitDay_EventScript_RedStandard::
+  + trainerbattle_no_intro TRAINER_RED_HNS, MtSilver_SummitDay_Text_RedBeaten
+  + goto MtSilver_SummitDay_EventScript_RedOnDefeat
+  [MtSilver_SummitDay_EventScript_RedPostOBC]
+  + MtSilver_SummitDay_EventScript_RedPostOBC::
+  + trainerbattle_no_intro TRAINER_RED_POSTOBC_HNS, MtSilver_SummitDay_Text_RedBeaten
+  + goto MtSilver_SummitDay_EventScript_RedOnDefeat
+  [MtSilver_SummitDay_EventScript_RedOnDefeat]
+  + MtSilver_SummitDay_EventScript_RedOnDefeat::
+=== data/maps/NewBarkTown_Lab_hns/scripts.inc (7 lines, 7 non-mechanical)
+  [NewBarkTown_Lab_EventScript_MrPokemon]
+  - msgbox NewBarkTown_Lab_Text_ElmDirections1, MSGBOX_DEFAULT
+  + msgbox NewBarkTown_Lab_Text_ElmDirections1_Register, MSGBOX_DEFAULT
+  + playfanfare MUS_REGISTER_MATCH_CALL
+  + msgbox NewBarkTown_Lab_Text_RegisteredElm, MSGBOX_DEFAULT
+  + waitfanfare
+  [NewBarkTown_Lab_Text_ElmDirections1_Register]
+  + NewBarkTown_Lab_Text_ElmDirections1_Register:
+  [NewBarkTown_Lab_Text_RegisteredElm]
+  + NewBarkTown_Lab_Text_RegisteredElm:
+=== data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc (9 lines, 9 non-mechanical)
+  [NewBarkTown_PlayersHouse_1F_MomEventScript_GoodLuck]
+  + playbgm MUS_HG_FOLLOW_ME_1, FALSE
+  + fadedefaultbgm
+  [NewBarkTown_PlayersHouse_1F_EventScript_Mom_Regular]
+  + playbgm MUS_HG_FOLLOW_ME_1, FALSE
+  + fadedefaultbgm
+  [NewBarkTown_PlayersHouse_1F_EventScript_Mom_PokecenterChallenge]
+  + fadedefaultbgm
+  [NewBarkTown_PlayersHouse_1F_EventScript_MomsIntro]
+  + playbgm MUS_HG_FOLLOW_ME_1, FALSE
+  + fadedefaultbgm
+  [NewBarkTown_PlayersHouse_1F_EventScript_GivePokeGear]
+  - playfanfare MUS_OBTAIN_ITEM
+  + playfanfare MUS_REGISTER_MATCH_CALL
+=== data/maps/NewSinjoh_PokemonCenter_hns/scripts.inc (19 lines, 18 non-mechanical)
+  [NewSinjoh_PokemonCenter_EventScript_Skiier]
+  + NewSinjoh_PokemonCenter_EventScript_Skiier::
+  + lock
+  + faceplayer
+  + msgbox NewSinjoh_PokemonCenter_Text_Skiier, MSGBOX_DEFAULT
+  + closemessage
+  + turnobject LOCALID_NEWSINJOH_POKEMONCENTER_SKIIER, DIR_NORTH
+  + release
+  + end
+  [NewSinjoh_PokemonCenter_hns_Map]
+  + NewSinjoh_PokemonCenter_hns_Map::
+  + lockall
+  + setvar VAR_0x8000, 1
+  + msgbox NewSinjoh_PokemonCenter_hns_Text_0, MSGBOX_DEFAULT
+  + closemessage
+  + callnative OpenScreenshotsFromScript
+  + releaseall
+  + end
+  [NewSinjoh_PokemonCenter_Text_Skiier]
+  + NewSinjoh_PokemonCenter_Text_Skiier:
+  [NewSinjoh_PokemonCenter_hns_Text_0]
+  + NewSinjoh_PokemonCenter_hns_Text_0:
+=== data/maps/NewSinjoh_hns/scripts.inc (13 lines, 13 non-mechanical)
+  [NewSinjoh_EventScript_TriggerNorthGate]
+  - msgbox NewSinjoh_Text_TriggerNorthGate, MSGBOX_AUTOCLOSE
+  + msgbox NewSinjoh_Text_TriggerNorthGate, MSGBOX_DEFAULT
+  + closemessage
+  [NewSinjoh_MilkMan_EventScript_Seller]
+  + release
+  [NewSinjoh_Pokemart_TravelShop]
+  - release
+  - end
+  [NewSinjoh_EventScript_Mother]
+  - msgbox NewSinjoh_Text_Mother, MSGBOX_AUTOCLOSE
+  + msgbox NewSinjoh_Text_Mother, MSGBOX_DEFAULT
+  + closemessage
+  [NewSinjoh_EventScript_Cave_Sign]
+  + NewSinjoh_EventScript_Cave_Sign::
+  + msgbox NewSinjoh_Text_Cave_Sign, MSGBOX_SIGN
+  + end
+  [NewSinjoh_Text_Cave_Sign]
+  + NewSinjoh_Text_Cave_Sign:
+=== data/maps/PalletTown_Lab_hns/scripts.inc (1 lines, 1 non-mechanical)
+  [PalletTown_Lab_EventScript_Oak16Badges]
+  + setvar VAR_ROUTE28_SCIENTIST, 1
+=== data/maps/PokemonLeague_BrunosRoom_hns/scripts.inc (9 lines, 9 non-mechanical)
+  [PokemonLeague_BrunosRoom_EventScript_BrunoRematch]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, PokemonLeague_BrunosRoom_EventScript_BrunoRematchStandard
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, PokemonLeague_BrunosRoom_EventScript_BrunoRematchPostOBC
+  [PokemonLeague_BrunosRoom_EventScript_BrunoRematchStandard]
+  + PokemonLeague_BrunosRoom_EventScript_BrunoRematchStandard::
+  + goto PokemonLeague_BrunosRoom_EventScript_BrunoOnDefeat
+  [PokemonLeague_BrunosRoom_EventScript_BrunoRematchPostOBC]
+  + PokemonLeague_BrunosRoom_EventScript_BrunoRematchPostOBC::
+  + msgbox PokemonLeague_BrunosRoom_Text_RematchBefore, MSGBOX_DEFAULT
+  + setflag FLAG_TEMP_3
+  + setflag FLAG_TEMP_5
+  + trainerbattle_no_intro TRAINER_BRUNO_POSTOBC_HNS, PokemonLeague_BrunosRoom_Text_Beaten
+=== data/maps/PokemonLeague_ChampionsRoom_hns/scripts.inc (9 lines, 9 non-mechanical)
+  [PokemonLeague_WillsRoom_EventScript_LanceRematch]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, PokemonLeague_WillsRoom_EventScript_LanceRematchStandard
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, PokemonLeague_WillsRoom_EventScript_LanceRematchPostOBC
+  [PokemonLeague_WillsRoom_EventScript_LanceRematchStandard]
+  + PokemonLeague_WillsRoom_EventScript_LanceRematchStandard::
+  + goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
+  [PokemonLeague_WillsRoom_EventScript_LanceRematchPostOBC]
+  + PokemonLeague_WillsRoom_EventScript_LanceRematchPostOBC::
+  + msgbox PokemonLeague_ChampionsRoom_Text_RematchBattleIntro, MSGBOX_DEFAULT
+  + setflag FLAG_TEMP_3
+  + setflag FLAG_TEMP_5
+  + trainerbattle_no_intro TRAINER_LANCE_POSTOBC_HNS, PokemonLeague_ChampionsRoom_Text_BattleWin
+=== data/maps/PokemonLeague_KarensRoom_hns/scripts.inc (9 lines, 9 non-mechanical)
+  [PokemonLeague_KarensRoom_EventScript_KarenRematch]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, PokemonLeague_KarensRoom_EventScript_KarenRematchStandard
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, PokemonLeague_KarensRoom_EventScript_KarenRematchPostOBC
+  [PokemonLeague_KarensRoom_EventScript_KarenRematchStandard]
+  + PokemonLeague_KarensRoom_EventScript_KarenRematchStandard::
+  + goto PokemonLeague_KarensRoom_EventScript_KarenOnDefeat
+  [PokemonLeague_KarensRoom_EventScript_KarenRematchPostOBC]
+  + PokemonLeague_KarensRoom_EventScript_KarenRematchPostOBC::
+  + msgbox PokemonLeague_KarensRoom_Text_RematchBefore, MSGBOX_DEFAULT
+  + setflag FLAG_TEMP_3
+  + setflag FLAG_TEMP_5
+  + trainerbattle_no_intro TRAINER_KAREN_POSTOBC_HNS, PokemonLeague_KarensRoom_Text_Beaten
+=== data/maps/PokemonLeague_KogasRoom_hns/scripts.inc (9 lines, 9 non-mechanical)
+  [PokemonLeague_KogasRoom_EventScript_KogaRematch]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, PokemonLeague_KogasRoom_EventScript_KogaRematchStandard
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, PokemonLeague_KogasRoom_EventScript_KogaRematchPostOBC
+  [PokemonLeague_KogasRoom_EventScript_KogaRematchStandard]
+  + PokemonLeague_KogasRoom_EventScript_KogaRematchStandard::
+  + goto PokemonLeague_KogasRoom_EventScript_KogaOnDefeat
+  [PokemonLeague_KogasRoom_EventScript_KogaRematchPostOBC]
+  + PokemonLeague_KogasRoom_EventScript_KogaRematchPostOBC::
+  + msgbox PokemonLeague_KogasRoom_Text_RematchBefore, MSGBOX_DEFAULT
+  + setflag FLAG_TEMP_3
+  + setflag FLAG_TEMP_5
+  + trainerbattle_no_intro TRAINER_KOGA_POSTOBC_HNS, PokemonLeague_KogasRoom_Text_Beaten
+=== data/maps/PokemonLeague_WillsRoom_hns/scripts.inc (9 lines, 9 non-mechanical)
+  [PokemonLeague_WillsRoom_EventScript_WillRematch]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, PokemonLeague_WillsRoom_EventScript_WillRematchStandard
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, PokemonLeague_WillsRoom_EventScript_WillRematchPostOBC
+  [PokemonLeague_WillsRoom_EventScript_WillRematchStandard]
+  + PokemonLeague_WillsRoom_EventScript_WillRematchStandard::
+  + goto PokemonLeague_WillsRoom_EventScript_WillOnDefeat
+  [PokemonLeague_WillsRoom_EventScript_WillRematchPostOBC]
+  + PokemonLeague_WillsRoom_EventScript_WillRematchPostOBC::
+  + msgbox PokemonLeague_WillsRoom_Text_RematchBefore, MSGBOX_DEFAULT
+  + setflag FLAG_TEMP_3
+  + setflag FLAG_TEMP_5
+  + trainerbattle_no_intro TRAINER_WILL_POSTOBC_HNS, PokemonLeague_WillsRoom_Text_Beaten
+=== data/maps/Route10_PowerPlantBackRoom_hns/scripts.inc (1 lines, 1 non-mechanical)
+  [Route10_PowerPlantBackRoom_EventScript_ManagerCheckPart]
+  + setvar VAR_VERMILION_CITY_SAMSON, 1
+=== data/maps/Route12_hns/scripts.inc (10 lines, 10 non-mechanical)
+  [Route12_EventScript_Magikarp]
+  + Route12_EventScript_Magikarp::
+  + lock
+  + faceplayer
+  + waitse
+  + playmoncry SPECIES_MAGIKARP, CRY_MODE_NORMAL
+  + msgbox Route12_Text_Magikarp, MSGBOX_DEFAULT
+  + waitmoncry
+  + release
+  + end
+  [Route12_Text_Magikarp]
+  + Route12_Text_Magikarp:
+=== data/maps/Route22_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [Route22_EventScript_Scene]
+  - playbgm MUS_RG_ROUTE3, FALSE
+  + playbgm MUS_HG_ROUTE3, FALSE
+=== data/maps/Route25_BillsHouse_hns/scripts.inc (1 lines, 1 non-mechanical)
+  [Route25_BillsHouse_hns_CutsceneCleanup]
+  + setflag FLAG_USED_TELEPORTER
+=== data/maps/Route28_hns/scripts.inc (51 lines, 51 non-mechanical)
+  [Route28_EventScript_Trigger_Scientist]
+  + Route28_EventScript_Trigger_Scientist::
+  + lock
+  + clearflag FLAG_HIDE_ROUTE28_SCIENTIST
+  + addobject LOCALID_ROUTE28_SCIENTIST
+  + special SpawnCameraObject
+  + applymovement2 OBJ_EVENT_ID_CAMERA, Route28_Movement_CameraPanDown
+  + waitmovement OBJ_EVENT_ID_CAMERA
+  + playse SE_POKENAV_CALL
+  + waitse
+  + msgbox Route28_Text_Scientist, MSGBOX_DEFAULT
+  + playse SE_POKENAV_HANG_UP
+  + msgbox Route28_Text_Scientist2, MSGBOX_DEFAULT
+  + closemessage
+  + applymovement2 LOCALID_ROUTE28_SCIENTIST, Route28_Movement_ScientistLeave
+  + waitmovement LOCALID_ROUTE28_SCIENTIST
+  + applymovement2 OBJ_EVENT_ID_CAMERA, Route28_Movement_CameraPanUp
+  + waitmovement OBJ_EVENT_ID_CAMERA
+  + special RemoveCameraObject
+  + setvar VAR_ROUTE28_SCIENTIST, 2
+  + setflag FLAG_HIDE_ROUTE28_SCIENTIST
+  + removeobject LOCALID_ROUTE28_SCIENTIST
+  + release
+  + end
+  [Route28_Movement_CameraPanDown]
+  + Route28_Movement_CameraPanDown:
+  + walk_down
+  + walk_down
+  + walk_down
+  + walk_diag_southwest
+  + walk_diag_southwest
+  + step_end
+  [Route28_Movement_CameraPanUp]
+  + Route28_Movement_CameraPanUp:
+  + walk_diag_northeast
+  + walk_diag_northeast
+  + walk_up
+  + walk_up
+  + walk_up
+  + step_end
+  [Route28_Movement_ScientistLeave]
+  + Route28_Movement_ScientistLeave:
+  + walk_left
+  + walk_left
+  + walk_left
+  + walk_left
+  + walk_left
+  + walk_left
+  + walk_left
+  + walk_left
+  + walk_left
+  + walk_left
+  + step_end
+  [Route28_Text_Scientist]
+  + Route28_Text_Scientist:
+  [Route28_Text_Scientist2]
+  + Route28_Text_Scientist2:
+=== data/maps/Route2_hns/scripts.inc (32 lines, 32 non-mechanical)
+  [Route2_OnTransition]
+  - end
+  [Route2_EventScript_Rob]
+  - Route2_EventScript_Rob::
+  - trainerbattle_single TRAINER_ROB_HNS, Route2_Text_BugCatcherRob_Seen, Route2_Text_BugCatcherRob_Beaten, Route2_EventScript_RegisterRob
+  - specialvar VAR_RESULT, ShouldTryRematchBattle
+  - goto_if_eq VAR_RESULT, TRUE, Route2_EventScript_RematchRob
+  - msgbox Route2_Text_BugCatcherRob_AfterBattle, MSGBOX_AUTOCLOSE
+  - end
+  [Route2_EventScript_RegisterRob]
+  - Route2_EventScript_RegisterRob::
+  - special PlayerFaceTrainerAfterBattle
+  - waitmovement 0
+  - msgbox Route2_Text_RobRegister, MSGBOX_DEFAULT
+  - register_matchcall TRAINER_ROB_HNS
+  - release
+  - end
+  [Route2_EventScript_RematchRob]
+  - Route2_EventScript_RematchRob::
+  - trainerbattle_rematch TRAINER_ROB_HNS, Route2_Text_RobRematchIntro, Route2_Text_RobRematchDefeat
+  - msgbox Route2_Text_RobPostRematch, MSGBOX_AUTOCLOSE
+  - goto_if_defeated TRAINER_ROB_2_HNS, Route2_EventScript_RematchRobTryGiveItem
+  - end
+  [Route2_EventScript_RematchRobTryGiveItem]
+  - Route2_EventScript_RematchRobTryGiveItem::
+  - checkitem ITEM_TM_X_SCISSOR
+  - goto_if_eq VAR_RESULT, TRUE, Common_EventScript_NoOp
+  - giveitem ITEM_TM_X_SCISSOR
+  - closemessage
+  - end
+  [Route2_EventScript_Ed]
+  - Route2_EventScript_Ed::
+  - trainerbattle_single TRAINER_ED_HNS, Route2_Text_BugCatcherEd_Seen, Route2_Text_BugCatcherEd_Beaten
+  - msgbox Route2_Text_BugCatcherEd_AfterBattle, MSGBOX_AUTOCLOSE
+  - end
+  [Route2_EventScript_Doug]
+  - Route2_EventScript_Doug::
+  - trainerbattle_single TRAINER_DOUG_HNS, Route2_Text_BugCatcherDoug_Seen, Route2_Text_BugCatcherDoug_Beaten
+  - msgbox Route2_Text_BugCatcherDoug_AfterBattle, MSGBOX_AUTOCLOSE
+=== data/maps/Route34_DayCare_hns/scripts.inc (4 lines, 4 non-mechanical)
+  [Route34_DayCare_EventScript_Clerk_GaveEgg]
+  - playfanfare MUS_OBTAIN_ITEM
+  + playfanfare MUS_RG_OBTAIN_KEY_ITEM
+  [Route34_EventScript_DaycareReceiveEgg]
+  - playfanfare MUS_LEVEL_UP
+  + playfanfare MUS_HG_OBTAIN_EGG
+=== data/maps/Route39_Barn_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [Route39_Barn_EventScript_Miltank_NeedBerries1]
+  - playfanfare MUS_OBTAIN_BADGE
+  + playfanfare MUS_HEAL
+=== data/maps/Route39_hns/scripts.inc (4 lines, 4 non-mechanical)
+  [Route39_EventScript_BaobaIntro]
+  - playse MUS_HG_POKEGEAR_REGISTERED
+  + playfanfare MUS_REGISTER_MATCH_CALL
+  - waitse
+  + waitfanfare
+=== data/maps/SSAqua_1F_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [SSAqua_1F_EventScript_LeaveBoat]
+  + setflag FLAG_HIDE_VERMILION_CITY_SAMSON
+  + setflag FLAG_HIDE_ROUTE28_SCIENTIST
+=== data/maps/SafariZoneGate_SafariZoneEntrance_hns/scripts.inc (19 lines, 19 non-mechanical)
+  [SafariZoneGate_SafariZoneEntrance_EventScript_Chart1]
+  + SafariZoneGate_SafariZoneEntrance_EventScript_Chart1::
+  + lock
+  + helpwindow HELP_POKEBLOCK_WINDOW
+  + release
+  + end
+  [SafariZoneGate_SafariZoneEntrance_EventScript_Chart2]
+  + SafariZoneGate_SafariZoneEntrance_EventScript_Chart2::
+  + lock
+  + helpwindow HELP_GOLD_POKEBLOCK_WINDOW
+  + release
+  + end
+  [SafariZoneGate_SafariZoneEntrance_EventScript_Boy]
+  + checkitem ITEM_POKEBLOCK_CASE
+  + goto_if_eq VAR_RESULT, FALSE, SafariZoneGate_SafariZoneEntrance_EventScript_BoyGiveExtraPokeblockCase
+  + closemessage
+  + release
+  + end
+  [SafariZoneGate_SafariZoneEntrance_EventScript_BoyGiveExtraPokeblockCase]
+  + SafariZoneGate_SafariZoneEntrance_EventScript_BoyGiveExtraPokeblockCase::
+  + msgbox SafariZoneGate_SafariZoneEntrance_Text_BoyGiveCase, MSGBOX_DEFAULT
+  + giveitem ITEM_POKEBLOCK_CASE
+  [SafariZoneGate_SafariZoneEntrance_Text_BoyGiveCase]
+  + SafariZoneGate_SafariZoneEntrance_Text_BoyGiveCase:
+=== data/maps/SaffronCity_FightingDojoVIP_hns/scripts.inc (192 lines, 192 non-mechanical)
+  [SaffronCity_FightingDojoVIP_EventScript_Falkner]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Falkner_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Falkner_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Falkner_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Falkner_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Falkner_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Falkner_PostOBC::
+  + trainerbattle_no_intro TRAINER_FALKNER_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Falkner_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Bugsy]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Bugsy_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Bugsy_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Bugsy_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Bugsy_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Bugsy_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Bugsy_PostOBC::
+  + trainerbattle_no_intro TRAINER_BUGSY_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Bugsy_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Whitney]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Whitney_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Whitney_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Whitney_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Whitney_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Whitney_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Whitney_PostOBC::
+  + trainerbattle_no_intro TRAINER_WHITNEY_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Whitney_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Morty]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Morty_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Morty_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Morty_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Morty_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Morty_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Morty_PostOBC::
+  + trainerbattle_no_intro TRAINER_MORTY_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Morty_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Chuck]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Chuck_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Chuck_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Chuck_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Chuck_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Chuck_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Chuck_PostOBC::
+  + trainerbattle_no_intro TRAINER_CHUCK_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Chuck_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Jasmine]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Jasmine_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Jasmine_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Jasmine_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Jasmine_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Jasmine_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Jasmine_PostOBC::
+  + trainerbattle_no_intro TRAINER_JASMINE_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Jasmine_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Pryce]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Pryce_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Pryce_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Pryce_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Pryce_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Pryce_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Pryce_PostOBC::
+  + trainerbattle_no_intro TRAINER_PRYCE_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Pryce_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Clair]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Clair_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Clair_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Clair_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Clair_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Clair_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Clair_PostOBC::
+  + trainerbattle_no_intro TRAINER_CLAIR_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Clair_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Brock]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Brock_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Brock_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Brock_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Brock_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Brock_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Brock_PostOBC::
+  + trainerbattle_no_intro TRAINER_BROCK_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Brock_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Misty]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Misty_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Misty_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Misty_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Misty_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Misty_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Misty_PostOBC::
+  + trainerbattle_no_intro TRAINER_MISTY_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Misty_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Surge]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Surge_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Surge_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Surge_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Surge_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Surge_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Surge_PostOBC::
+  + trainerbattle_no_intro TRAINER_LTSURGE_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Surge_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Erika]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Erika_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Erika_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Erika_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Erika_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Erika_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Erika_PostOBC::
+  + trainerbattle_no_intro TRAINER_ERIKA_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Erika_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Janine]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Janine_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Janine_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Janine_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Janine_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Janine_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Janine_PostOBC::
+  + trainerbattle_no_intro TRAINER_JANINE_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Janine_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Sabrina]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Sabrina_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Sabrina_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Sabrina_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Sabrina_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Sabrina_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Sabrina_PostOBC::
+  + trainerbattle_no_intro TRAINER_SABRINA_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Sabrina_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Blaine]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Blaine_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Blaine_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Blaine_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Blaine_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Blaine_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Blaine_PostOBC::
+  + trainerbattle_no_intro TRAINER_BLAINE_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Blaine_RematchDefeat
+  [SaffronCity_FightingDojoVIP_EventScript_Blue]
+  + goto_if_unset FLAG_IS_KANTO_CHAMPION, SaffronCity_FightingDojoVIP_EventScript_Blue_Rematch
+  + goto_if_ge VAR_SINJOH_STORYLINE, 13, SaffronCity_FightingDojoVIP_EventScript_Blue_PostOBC
+  [SaffronCity_FightingDojoVIP_EventScript_Blue_Rematch]
+  + SaffronCity_FightingDojoVIP_EventScript_Blue_Rematch::
+  + applymovement2 VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+  + waitmovement 0
+  + givebp 10
+  + msgbox BattleFrontier_Text_ObtainedXBattlePoints, MSGBOX_DEFAULT
+  + closemessage
+  + release
+  + end
+  [SaffronCity_FightingDojoVIP_EventScript_Blue_PostOBC]
+  + SaffronCity_FightingDojoVIP_EventScript_Blue_PostOBC::
+  + trainerbattle_no_intro TRAINER_BLUE_POSTOBC_HNS, SaffronCity_FightingDojoVIP_Text_Blue_RematchDefeat
+=== data/maps/SaffronCity_hns/scripts.inc (13 lines, 13 non-mechanical)
+  [SaffronCity_OnFrame]
+  - SaffronCity_OnFrame::
+  - map_script_2 VAR_SAFFRON_CITY_STATE, 0, SaffronCity_EventScript_BaobaCall
+  - .2byte 0
+  [SaffronCity_EventScript_CityEnter]
+  - end
+  [SaffronCity_EventScript_BaobaCall]
+  - SaffronCity_EventScript_BaobaCall::
+  - lock
+  - setspeaker SaffronCity_Text_BaobaName
+  - pokenavcall SaffronCity_Text_Baoba
+  - waitmessage
+  - delay 30
+  - setflag FLAG_SAFARI_ZONE_EAST_EXPANSION
+  - setvar VAR_SAFFRON_CITY_STATE, 1
+  - release
+=== data/maps/SlateportCity_BattleTentCorridor_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [SlateportCity_BattleTentCorridor_hns_EventScript_AskRetireChallenge]
+  - case 0, SlateportCity_BattleTent_EventScript_WarpToLobbyLost
+  + case 0, SlateportCity_BattleTent_hns_EventScript_WarpToLobbyLost
+=== data/maps/SlateportCity_BattleTentLobby_hns/scripts.inc (9 lines, 9 non-mechanical)
+  [SlateportCity_BattleTentLobby_hns_EventScript_GivePrize]
+  - goto SlateportCity_BattleTentLobby_hns_EventScript_EndGivePrize
+  + goto SlateportCity_BattleTentLobby_hns_EventScript_EndGivePrizeWon
+  [SlateportCity_BattleTentLobby_hns_EventScript_EndGivePrize]
+  + releaseall
+  + end
+  [SlateportCity_BattleTentLobby_hns_EventScript_EndGivePrizeWon]
+  + SlateportCity_BattleTentLobby_hns_EventScript_EndGivePrizeWon::
+  + msgbox BattleTentLobby_Text_EarnedBattlePoints, MSGBOX_DEFAULT
+  + msgbox SlateportCity_BattleTentLobby_Text_LookForwardToNextVisit, MSGBOX_DEFAULT
+  + closemessage
+  + setvar VAR_TEMP_CHALLENGE_STATUS, 255
+=== data/maps/VerdanturfTown_BattleTentLobby_hns/scripts.inc (3 lines, 3 non-mechanical)
+  [VerdanturfTown_BattleTentLobby_hns_EventScript_GivePrize]
+  + givebp 10
+  + msgbox BattleTentLobby_Text_EarnedBattlePoints, MSGBOX_DEFAULT
+  - givebp 10
+=== data/maps/VermilionCity_hns/scripts.inc (46 lines, 46 non-mechanical)
+  [VermilionCity_EventScript_LatiChoice]
+  - waitmovement 0
+  + waitmovement LOCALID_VERMILIONCITY_STEVEN
+  [VermilionCity_Movement_StevenWalkToPlayer]
+  + walk_in_place_down
+  [VermilionCity_EventScript_TriggerSamson]
+  + VermilionCity_EventScript_TriggerSamson::
+  + lock
+  + clearflag FLAG_HIDE_VERMILION_CITY_SAMSON
+  + addobject LOCALID_VERMILION_CITY_SAMSON
+  + playse SE_BANG
+  + applymovement LOCALID_VERMILION_CITY_SAMSON, VermilionCity_Movement_SamsonEnter
+  + applymovement LOCALID_PLAYER, VermilionCity_Movement_PlayerSlideback
+  + waitmovement LOCALID_VERMILION_CITY_SAMSON
+  + waitmovement LOCALID_PLAYER
+  + msgbox VermilionCity_Text_Samson, MSGBOX_DEFAULT
+  + closemessage
+  + applymovement LOCALID_VERMILION_CITY_SAMSON, VermilionCity_Movement_SamsonLeave
+  + waitmovement LOCALID_VERMILION_CITY_SAMSON
+  + removeobject LOCALID_VERMILION_CITY_SAMSON
+  + setflag FLAG_HIDE_VERMILION_CITY_SAMSON
+  + setvar VAR_VERMILION_CITY_SAMSON, 2
+  + release
+  + end
+  [VermilionCity_Movement_PlayerSlideback]
+  + VermilionCity_Movement_PlayerSlideback:
+  + lock_facing_direction
+  + walk_fast_down
+  + walk_fast_down
+  + unlock_facing_direction
+  + step_end
+  [VermilionCity_Movement_SamsonEnter]
+  + VermilionCity_Movement_SamsonEnter:
+  + walk_fast_down
+  + walk_fast_down
+  + step_end
+  [VermilionCity_Movement_SamsonLeave]
+  + VermilionCity_Movement_SamsonLeave:
+  + walk_fast_right
+  + walk_fast_right
+  + walk_fast_right
+  + walk_fast_right
+  + walk_fast_right
+  + walk_fast_right
+  + walk_fast_right
+  + walk_fast_right
+  + walk_fast_right
+  + walk_fast_right
+  + walk_fast_right
+  + walk_fast_right
+  + step_end
+  [VermilionCity_Text_Samson]
+  + VermilionCity_Text_Samson:
+=== data/maps/VioletCity_PokemonCenter_hns/scripts.inc (11 lines, 11 non-mechanical)
+  [VioletCity_PokemonCenter_EventScript_Aide]
+  + goto_if_eq VAR_0x8004, 1, VioletCity_PokemonCenter_EventScript_Aide_Offer
+  [VioletCity_PokemonCenter_EventScript_Aide_Offer]
+  + VioletCity_PokemonCenter_EventScript_Aide_Offer::
+  [VioletCity_PokemonCenter_EventScript_Aide_Accepted]
+  + goto_if_eq VAR_0x8004, 1, VioletCity_PokemonCenter_EventScript_Aide_GiveEgg
+  [VioletCity_PokemonCenter_EventScript_Aide_GiveEgg]
+  + VioletCity_PokemonCenter_EventScript_Aide_GiveEgg::
+  + goto_if_eq VAR_RESULT, MON_CANT_GIVE, Common_EventScript_NoMoreRoomForPokemon
+  + call_if_eq VAR_RESULT, MON_GIVEN_TO_PC, VioletCity_PokemonCenter_EventScript_Aide_EggSentToPC
+  [VioletCity_PokemonCenter_EventScript_Aide_EggSentToPC]
+  + VioletCity_PokemonCenter_EventScript_Aide_EggSentToPC::
+  + msgbox VioletCity_PokeCenter_Text_ElmsAideEggToPC, MSGBOX_DEFAULT
+  + closemessage
+  + return
+  [VioletCity_PokeCenter_Text_ElmsAideEggToPC]
+  + VioletCity_PokeCenter_Text_ElmsAideEggToPC:
+=== data/maps/VioletCity_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [VioletCity_EventScript_EarlTrainerSchool]
+  - playbgm MUS_HG_FOLLOW_ME_1, FALSE
+  + playbgm MUS_HG_FOLLOW_ME_2, FALSE
+=== data/maps/ViridianForest_hns/scripts.inc (32 lines, 32 non-mechanical)
+  [ViridianForest_EventScript_SetPichu]
+  + end
+  [ViridianForest_EventScript_Rob]
+  + ViridianForest_EventScript_Rob::
+  + trainerbattle_single TRAINER_ROB_HNS, Route2_Text_BugCatcherRob_Seen, Route2_Text_BugCatcherRob_Beaten, ViridianForest_EventScript_RegisterRob
+  + specialvar VAR_RESULT, ShouldTryRematchBattle
+  + goto_if_eq VAR_RESULT, TRUE, ViridianForest_EventScript_RematchRob
+  + msgbox Route2_Text_BugCatcherRob_AfterBattle, MSGBOX_AUTOCLOSE
+  + end
+  [ViridianForest_EventScript_RegisterRob]
+  + ViridianForest_EventScript_RegisterRob::
+  + special PlayerFaceTrainerAfterBattle
+  + waitmovement 0
+  + msgbox Route2_Text_RobRegister, MSGBOX_DEFAULT
+  + register_matchcall TRAINER_ROB_HNS
+  + release
+  + end
+  [ViridianForest_EventScript_RematchRob]
+  + ViridianForest_EventScript_RematchRob::
+  + trainerbattle_rematch TRAINER_ROB_HNS, Route2_Text_RobRematchIntro, Route2_Text_RobRematchDefeat
+  + msgbox Route2_Text_RobPostRematch, MSGBOX_AUTOCLOSE
+  + goto_if_defeated TRAINER_ROB_2_HNS, ViridianForest_EventScript_RematchRobTryGiveItem
+  + end
+  [ViridianForest_EventScript_RematchRobTryGiveItem]
+  + ViridianForest_EventScript_RematchRobTryGiveItem::
+  + checkitem ITEM_TM_X_SCISSOR
+  + goto_if_eq VAR_RESULT, TRUE, Common_EventScript_NoOp
+  + giveitem ITEM_TM_X_SCISSOR
+  + closemessage
+  + end
+  [ViridianForest_EventScript_Ed]
+  + ViridianForest_EventScript_Ed::
+  + trainerbattle_single TRAINER_ED_HNS, Route2_Text_BugCatcherEd_Seen, Route2_Text_BugCatcherEd_Beaten
+  + msgbox Route2_Text_BugCatcherEd_AfterBattle, MSGBOX_AUTOCLOSE
+  + end
+  [ViridianForest_EventScript_Doug]
+  + ViridianForest_EventScript_Doug::
+  + trainerbattle_single TRAINER_DOUG_HNS, Route2_Text_BugCatcherDoug_Seen, Route2_Text_BugCatcherDoug_Beaten
+  + msgbox Route2_Text_BugCatcherDoug_AfterBattle, MSGBOX_AUTOCLOSE
+=== data/scripts/berry_blender.inc (9 lines, 9 non-mechanical)
+  [BerryBlender_EventScript_BerryBlender1]
+  + #if IS_HNS
+  + goto_if_unset FLAG_IS_CHAMPION, BerryBlender_EventScript_TooWeakToBlend
+  + #endif
+  [BerryBlender_EventScript_TooWeakToBlend]
+  + BerryBlender_EventScript_TooWeakToBlend::
+  + msgbox BerryBlender_Text_TooWeakToBlend, MSGBOX_DEFAULT
+  + closemessage
+  + releaseall
+  + end
+  [BerryBlender_Text_TooWeakToBlend]
+  + BerryBlender_Text_TooWeakToBlend::
+=== data/scripts/bug_contest.inc (18 lines, 18 non-mechanical)
+  [BugContest_EventScript_First]
+  - playfanfare MUS_OBTAIN_BERRY
+  + playfanfare MUS_HG_BUG_CONTEST_3RD_PLACE
+  - playfanfare MUS_OBTAIN_BERRY
+  + playfanfare MUS_HG_BUG_CONTEST_2ND_PLACE
+  - playfanfare MUS_OBTAIN_BADGE
+  + playfanfare MUS_HG_BUG_CONTEST_1ST_PLACE
+  [BugContest_EventScript_Second]
+  - playfanfare MUS_OBTAIN_BERRY
+  + playfanfare MUS_HG_BUG_CONTEST_3RD_PLACE
+  - playfanfare MUS_OBTAIN_BERRY
+  + playfanfare MUS_HG_BUG_CONTEST_2ND_PLACE
+  - playfanfare MUS_OBTAIN_BADGE
+  + playfanfare MUS_HG_BUG_CONTEST_1ST_PLACE
+  [BugContest_EventScript_Third]
+  - playfanfare MUS_OBTAIN_BERRY
+  + playfanfare MUS_HG_BUG_CONTEST_3RD_PLACE
+  - playfanfare MUS_OBTAIN_BERRY
+  + playfanfare MUS_HG_BUG_CONTEST_2ND_PLACE
+  - playfanfare MUS_OBTAIN_BADGE
+  + playfanfare MUS_HG_BUG_CONTEST_1ST_PLACE
+=== data/scripts/debug.inc (4 lines, 4 non-mechanical)
+  [Debug_EventScript_Script_1]
+  - giveegg SPECIES_TOGEPI
+  - givemon SPECIES_NATU, 5
+  - givenamedmon 1
+  + goto UnionCave_B2F_EventScript_Lapras
+=== data/scripts/new_game.inc (4 lines, 4 non-mechanical)
+  [EventScript_ResetAllMapFlagsHnS]
+  - setflag FLAG_EXTENDED_CONTENT_SET_101
+  - setflag FLAG_EXTENDED_CONTENT_SET_102
+  + setflag FLAG_HIDE_VERMILION_CITY_SAMSON
+  + setflag FLAG_HIDE_ROUTE28_SCIENTIST
+=== data/scripts/obtain_item.inc (18 lines, 18 non-mechanical)
+  [EventScript_BufferKeyItemsPocket]
+  - call_if_eq VAR_0x8007, TRUE, EventScript_PlayFanfareObtainedItem
+  + call_if_eq VAR_0x8007, TRUE, EventScript_PlayFanfareObtainedKeyItem
+  [EventScript_BufferBerriesPocket]
+  - call_if_eq VAR_0x8007, TRUE, EventScript_PlayFanfareObtainedItem
+  + call_if_eq VAR_0x8007, TRUE, EventScript_PlayFanfareObtainedBerry
+  [EventScript_PlayFanfareObtainedKeyItem]
+  + EventScript_PlayFanfareObtainedKeyItem::
+  + #if IS_HNS || IS_FRLG
+  + playfanfare MUS_RG_OBTAIN_KEY_ITEM
+  + #else
+  + playfanfare MUS_OBTAIN_ITEM
+  + #endif
+  + return
+  [EventScript_PlayFanfareObtainedTMHM]
+  + return
+  [EventScript_PlayFanfareObtainedBerry]
+  + EventScript_PlayFanfareObtainedBerry::
+  + #if IS_HNS
+  + playfanfare MUS_OBTAIN_BERRY
+  + #else
+  + playfanfare MUS_OBTAIN_ITEM
+  + #endif
+=== data/scripts/safari_zone.inc (11 lines, 11 non-mechanical)
+  [SafariZone_EventScript_PokeblockGone]
+  + SafariZone_EventScript_PokeblockGone::
+  + lockall
+  + message SafariZone_Text_PokeblockGone
+  + waitmessage
+  + waitbuttonpress
+  + releaseall
+  + end
+  [SafariZone_Text_PokeblockGone]
+  + SafariZone_Text_PokeblockGone:
+  [Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase]
+  + #if IS_HNS
+  + #else
+  + #endif
+=== data/text/battle_tent.inc (1 lines, 1 non-mechanical)
+  [BattleTentLobby_Text_EarnedBattlePoints]
+  + BattleTentLobby_Text_EarnedBattlePoints:
+=== data/text/event_ticket_2.inc (6 lines, 6 non-mechanical)
+  [FarawayIsland_Entrance_Text_SailorReturn]
+  + #if IS_HNS
+  + #else
+  + #endif
+  [BirthIsland_Harbor_Text_SailorReturn]
+  + #if IS_HNS
+  + #else
+  + #endif
+# totals {'files': 83, 'non': 740, 'files_nontext': 66, 'mech': 3}

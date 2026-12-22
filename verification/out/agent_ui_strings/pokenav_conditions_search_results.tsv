@@ -1,0 +1,4 @@
+src/pokenav_conditions_search_results.c	25			gText_NumberIndex	'No. {DYNAMIC 0}'
+src/pokenav_conditions_search_results.c	130	CONDITION_SEARCH_FUNC_SELECT_MON	baseBlock	sText_MaleSymbol	'{TEXT_COLORS LIGHT_RED GREEN WHITE}{BACKGROUND WHITE}♂{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}{BACKGROUND WHITE}'
+src/pokenav_conditions_search_results.c	131	CONDITION_SEARCH_FUNC_SELECT_MON	baseBlock	sText_FemaleSymbol	'{TEXT_COLORS LIGHT_GREEN BLUE WHITE}{BACKGROUND WHITE}♀{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}{BACKGROUND WHITE}'
+src/pokenav_conditions_search_results.c	132	CONDITION_SEARCH_FUNC_SELECT_MON	baseBlock	sText_NoGenderSymbol	'{UNK_SPACER}'

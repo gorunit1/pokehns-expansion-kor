@@ -1,0 +1,161 @@
+check	src	id	file	line	match	context
+LATIN_IN_KOREAN	S	BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules	data/maps/BattleFrontier_BattleArenaLobby/scripts.inc	562	nHP	몬의 HP를 봅니다.\p대전이 시작하기 전의\nHP와 비교해\l대전 후의 HP가 얼마나
+LATIN_IN_KOREAN	S	Text_BootUpPC	data/text/pc.inc	1	nPC	  \nPC 전원을 켰다!
+LATIN_IN_KOREAN	S	gText_WouldYouLikeToRestYourPkmn	data/text/pkmn_center_nurse.inc	1	nHP	!\n포켓몬센터입니다.\p여기에서는 포켓몬의\nHP를 회복시켜 드립니다.\p당신의 포켓
+LATIN_IN_KOREAN	S	gText_WelcomeCutShort	data/text/pkmn_center_nurse.inc	21	nHP	!\n포켓몬센터입니다.\p여기에서는 포켓몬의\nHP를 회복시켜 드립니다.\p당신의 포켓
+LATIN_IN_KOREAN	S	gText_TheDecorWasTransferredToThePC	data/text/obtain_item.inc	30	nPC	  \nPC로 전송되었다!
+LATIN_IN_KOREAN	S	gText_SelectWithoutRegisteredHoldItem	data/event_scripts.s	1482	nSELECT	중요한 물건을 등록하면\nSELECT 버튼을 길게 눌러 쓸 수 있습니다.
+LATIN_IN_KOREAN	S	gText_PlayerHouseBootPC	data/event_scripts.s	1495	nPC	  \nPC 전원을 켰다!
+HARD_JOSA_AFTER_VAR	S	ContestHall_Text_GettingStartedParticipantsAsFollows	data/scripts/contest_hall.inc	1511	{STR_VAR_2}를	이제부터\n{STR_VAR_3}랭크\l포켓몬 {STR_VAR_2}를\l시작하겠습니다!\p참가한 트레이너
+HARD_JOSA_AFTER_VAR	S	ContestHall_Text_GettingStartedParticipantsAsFollowsLink	data/scripts/contest_hall.inc	1519	{STR_VAR_2}를	: 네! 이제부터\n친구 4인 통신\l포켓몬 {STR_VAR_2}를\l시작하겠습니다!\p참가한 트레이너
+HARD_JOSA_AFTER_VAR	S	ContestHall_Text_GettingStartedWireless	data/scripts/contest_hall.inc	1778	{STR_VAR_2}를	: 네! 이제부터\n친구 4인 통신\l포켓몬 {STR_VAR_2}를\l시작하겠습니다!
+LATIN_IN_KOREAN	S	BugContest_Text_TransferAndReturn	data/scripts/bug_contest.inc	194	nPC	선택한 벌레포켓몬은\nPC로 보내 드리겠습니다.\p맡아 두었던
+DOUBLE_JOSA	S	AzaleaTown_Text_Youngster	data/maps/AzaleaTown_hns/scripts.inc	407	을을	고동마을을 빠져나가면\n너도밤나무숲이야.\p하
+LATIN_IN_KOREAN	S	AzaleaTown_Text_Kurt2	data/maps/AzaleaTown_hns/scripts.inc	422	nGS	  \nGS볼을 돌려주마!
+LATIN_IN_KOREAN	S	Route31_Text_BugCatcherWade1_After	data/maps/Route31_hns/scripts.inc	131	lPC	6마리 지니고 있을 때\n포켓몬을 잡으면\lPC 통신을 이용해서 자동으로\l박스에 
+LATIN_IN_KOREAN	S	Route31_Text_DescribeRest	data/maps/Route31_hns/scripts.inc	166	pGood	.. ......\p...헛! “잠자기”다!\pGood Sleep 즉 편안히\n잠들어서 체
+LATIN_IN_KOREAN	S	Route31_Text_DescribeRest	data/maps/Route31_hns/scripts.inc	166	Sleep	...\p...헛! “잠자기”다!\pGood Sleep 즉 편안히\n잠들어서 체력을\l회복
+DOUBLE_JOSA	S	Route44_Text_FisherWilton1Seen	data/maps/Route44_hns/scripts.inc	108	이가 	아아! 너 때문에\n발챙이가 도망갔잖아!\l어떻게 할꺼야!
+DOUBLE_JOSA	S	Route44_Text_WiltonRematchIntro	data/maps/Route44_hns/scripts.inc	128	이가 	아아! 너 때문에\n발챙이가 도망갔잖아!\l어떻게 할꺼야!
+DOUBLE_JOSA	S	CeladonCity_Text_Gramps1	data/maps/CeladonCity_hns/scripts.inc	89	이가 	게 되었단다.\p저기 집 앞의 연못에도\n질퍽이가 있잖니!\p어디서 왔을까?\n곤란하구
+DOUBLE_JOSA	S	SaffronCity_Text_Lass2	data/maps/SaffronCity_hns/scripts.inc	157	을을	서 이 마을이\n소개되었단다.\p살고 있는 마을을 칭찬받는 거\n약간 낯간지러워!
+LATIN_IN_KOREAN	S	NewBarkTown_Lab_Text_AideSave	data/maps/NewBarkTown_Lab_hns/scripts.inc	1048	pSTART	포트를 자주 작성해\n모험을 기록해 두세요!\pSTART 버튼을 누른 다음\n리포트를 기록하
+LATIN_IN_KOREAN	S	VioletCity_PokeCenter_Text_GameboyKid	data/maps/VioletCity_PokemonCenter_hns/scripts.inc	168	nPC	이수재라는 사람이\nPC에 포켓몬을 맡기는\l시스템을 만들었
+DOUBLE_JOSA	S	AzaleaTown_Gym_Text_BugsyAdvice	data/maps/AzaleaTown_Gym_hns/scripts.inc	711	이가 	호일: 벌레포켓몬은\n깊이가 있어.\p아직 연구할 것이\n많이 있
+LATIN_IN_KOREAN	S	GoldenrodCity_GameCorner_Text_VF_Advanced	data/maps/GoldenrodCity_GameCorner_hns/scripts.inc	847	nLv	게임 레벨이\nLv.  로 올랐습니다!
+LATIN_IN_KOREAN	S	GoldenrodCity_GameCorner_Text_VF_Dropped	data/maps/GoldenrodCity_GameCorner_hns/scripts.inc	854	nLv	게임 레벨이\nLv.  로 내려갔습니다.
+DOUBLE_SPACE	S	GoldenrodCity_GameCorner_Text_VF_AboutNotes	data/maps/GoldenrodCity_GameCorner_hns/scripts.inc	906	나  버	이나  버튼으로 메모를 선택하고\n 버튼으로 
+LATIN_IN_KOREAN	S	GoldenrodCity_RadioTower_1F_Text_TicketMatchesPCMon	data/maps/GoldenrodCity_RadioTower_1F_hns/scripts.inc	408	pPC	축하합니다!\pPC에 맡겨놓은\n 의 ID와\l일치하는
+DOUBLE_JOSA	S	GoldenrodCity_RadioTower_2F_Text_GruntM5Beaten	data/maps/GoldenrodCity_RadioTower_2F_hns/scripts.inc	199	의의 	정의의 사도 흉내냐?
+LATIN_IN_KOREAN	S	OlivineCity_Gym_Text_JasmineWantToTrade	data/maps/OlivineCity_Gym_hns/scripts.inc	380	RUSTY	 때부터\n제가 키운 포켓몬이에요.\p하지만 RUSTY도 당신 같은\n트레이너와 함께라면\
+LATIN_IN_KOREAN	S	OlivineCity_Gym_Text_JasmineWantToTrade	data/maps/OlivineCity_Gym_hns/scripts.inc	380	RUSTY	것 같아요.\p당신의 포켓몬 중 하나와\n제 RUSTY를 교환해 주시겠어요?
+LATIN_IN_KOREAN	S	OlivineCity_Gym_Text_JasmineTakeCare	data/maps/OlivineCity_Gym_hns/scripts.inc	391	nRUSTY	...감사합니다.\nRUSTY에게 잘해 주세요...
+LATIN_IN_KOREAN	S	OlivineCity_Gym_Text_JasmineTradeCompleted	data/maps/OlivineCity_Gym_hns/scripts.inc	399	RUSTY	...RUSTY는 잘 지내나요?\n잘 돌봐주고 계시
+LATIN_IN_KOREAN	S	PewterCity_Gym_Text_BrockTakeCare	data/maps/PewterCity_Gym_hns/scripts.inc	181	nWOODY	웅: 고마워!\nWOODY를 잘 부탁해!
+LATIN_IN_KOREAN	S	PewterCity_Gym_Text_BrockDeclineTrade	data/maps/PewterCity_Gym_hns/scripts.inc	185	nWOODY	웅: 싫어? 괜찮아.\nWOODY와 함께 계속 수련해야지.
+LATIN_IN_KOREAN	S	PewterCity_Gym_Text_BrockTradeCompleted	data/maps/PewterCity_Gym_hns/scripts.inc	193	WOODY	웅: WOODY는 잘 지내?\n꼬지지는 보기보다 튼
+LATIN_IN_KOREAN	S	PewterCity_Museum_1F_Text_FossilWomanAfter	data/maps/PewterCity_Museum_1F_hns/scripts.inc	59	pPC	유적 연구원들과\n종종 연구 자료를 나누지.\pPC를 통해서\n화석을 주고받기도 한단다
+DOUBLE_PUNCT	S	PokemonFanClub_Text_Chairman_Rapidash	data/maps/VermilionCity_FanClub_hns/scripts.inc	92	?.	.\l끝없이... 원츄\l...그렇게 생각하나?...\l...푸핫!\p...껴안고..
+DOUBLE_JOSA	S	PokemonFanClub_Text_ClefairyGuy_ReturnDoll	data/maps/VermilionCity_FanClub_hns/scripts.inc	159	이가 	렇구나...\n이 삐삐인형을 잃어버린\l여자아이가 슬퍼하고 있다고?\p...알았어!\n
+DOUBLE_JOSA	S	LavenderMart_Text_PokefanM	data/maps/LavenderTown_Mart_hns/scripts.inc	12	이가 	동굴을 탐험할 때는\n벌레회피스프레이가 매우 활약!\p탐험을 아주 좋아하는 
+LATIN_IN_KOREAN	S	CeladonMansion3F_Text_DevRoomSign	data/maps/CeladonCity_Apartments_3F_hns/scripts.inc	66	GAME	GAME FREAK 개발실
+LATIN_IN_KOREAN	S	CeladonMansion3F_Text_DevRoomSign	data/maps/CeladonCity_Apartments_3F_hns/scripts.inc	66	FREAK	GAME FREAK 개발실
+DOUBLE_JOSA	S	CeladonMansionRoofHouse_Text_PharmacistStory	data/maps/CeladonCity_Apartments_RoofHouse_hns/scripts.inc	40	이가 	어떤 남자아이가 새\n자전거를 선물 받았다...\p남
+LATIN_IN_KOREAN	S	SaffronCity_FightingDojo_Text_Cooltrainer	data/maps/SaffronCity_FightingDojo_hns/scripts.inc	221	VIP	관동의 배지를 모두 모은\n트레이너만 VIP실에 들어갈 수 있어.
+LATIN_IN_KOREAN	S	SaffronCity_FightingDojoVIP_Text_Statue	data/maps/SaffronCity_FightingDojoVIP_hns/scripts.inc	710	VIP	격투도장 VIP 라운지
+DOUBLE_JOSA	S	Route39_Text_BarnTwinMoomooIsSick	data/maps/Route39_Barn_hns/scripts.inc	142	이가 	튼튼이가 기운이 없어...\n제일 좋아하는 오
+LATIN_IN_KOREAN	S	IlexForest_Text_ShrineCelebiEvent	data/maps/IlexForest_hns/scripts.inc	719	nGS	...\p어라? 이게 뭐지?\p구멍이 있다.\nGS볼을 안에 넣으면\l꼭 맞을 것 같다
+LATIN_IN_KOREAN	S	IlexForest_Text_ShrineCelebiEvent	data/maps/IlexForest_hns/scripts.inc	719	pGS	nGS볼을 안에 넣으면\l꼭 맞을 것 같다.\pGS볼을 넣겠습니까?
+LATIN_IN_KOREAN	S	IlexForest_Text_InsertGSBall	data/maps/IlexForest_hns/scripts.inc	728	nGS	  \nGS볼을 넣었다!
+DOUBLE_JOSA	S	NationalPark_Normal_Text_SchoolboyJack1_Seen	data/maps/NationalPark_Normal_hns/scripts.inc	185	이가 	포켓몬은 정말 깊이가 있어\n아직도 모르는 게 잔뜩이야.\
+DOUBLE_JOSA	S	LakeOfRage_Text_CooltrainerfLoisSeen	data/maps/LakeOfRage_hns/scripts.inc	351	에에 	빨간 갸라도스는 어떻게 됐어?\p에에 이젠 없는 거야?\n그럴 수가 애써 
+DOUBLE_JOSA	S	TohjoFalls_GiovanniRoom_Text_GiovanniIntro	data/maps/TohjoFalls_GiovanniRoom_hns/scripts.inc	202	이가 	n모르겠다.\p하지만 이곳은 너 같은\n어린아이가 올 곳이 아니야.\p그 눈빛...\p
+DOUBLE_JOSA	S	RocketHideout_B2F_Text_ArianaChallenge	data/maps/RocketHideout_B2F_hns/scripts.inc	254	이가 	프라이드는\l상처 입고 상처 입어서\l상처투성이가 돼 버린다고-!\p...그러니까\n슬
+DOUBLE_PUNCT	S	RocketHideout_B3F_Text_GruntM28After	data/maps/RocketHideout_B3F_hns/scripts.inc	674	.,	하!\p두목님 방문의 패스워드는...\p어..., 확실히\n레트라의 꼬리였을 거야.
+DOUBLE_JOSA	S	SSAqua_RoomSE_Text_TwinsMegandpeg2Seen	data/maps/SSAqua_RoomSE_hns/scripts.inc	42	이가 	우리 꼬맹이가 아니에요\n그런 말은 숙녀에게 실례라
+DOUBLE_JOSA	S	BattleFrontier_OutsideEast_Text_LegendOfBattlePyramid_hns	data/maps/BattleFrontier_OutsideEast_hns/scripts.inc	348	이가 	n금자탑의 정상을 향할 때\l사나이 중의 사나이가 나타난다.\p...어때? 모르겠지-!
+LATIN_IN_KOREAN	S	BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules_hns	data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc	563	nHP	몬의 HP를 봅니다.\p대전이 시작하기 전의\nHP와 비교해\l대전 후의 HP가 얼마나
+DOUBLE_JOSA	S	BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong_hns	data/maps/BattleFrontier_Lounge7_hns/scripts.inc	455	이가 	 두 할멈은 서로에\n대해 나쁘게 말해서\l사이가 안 좋다고 생각하지?\p하지만 정말로
+LATIN_IN_KOREAN	S	BattleFrontier_PokemonCenter_1F_Text_NextStopBattleArena_hns	data/maps/BattleFrontier_PokemonCenter_1F_hns/scripts.inc	47	lPC	은 배틀아레나다!\n그 포켓몬과 그 포켓몬을\lPC에서 데리고 가자!
+LATIN_IN_KOREAN	S	SinjohRuins_Lab_Text_Biologist	data/maps/SinjohRuins_House1_hns/scripts.inc	505	pDNA	 다른 곳에서\n발견되는 가디와는 다릅니다.\pDNA 분석 결과 다른 지방의 가디와\n공
+DOUBLE_JOSA	S	Alola_Melemele_SamsonOak_Trigger_Beginning_Text_3	data/maps/MelemeleIsle_hns/scripts.inc	716	을을	촌\n오박사를 알고 있을지도 모르겠구나.\p마을을 안내해 주마!
+LATIN_IN_KOREAN	S	Alola_Melemele_Pokecenter_Jessica_Text_TakeCare	data/maps/Melemele_House_hns/scripts.inc	159	nTORY	고마워!\nTORY 잘 지내!
+LATIN_IN_KOREAN	S	Alola_Melemele_Pokecenter_Jessica_Text_TradeCompleted	data/maps/Melemele_House_hns/scripts.inc	167	TORY	야아! 나랑 바꾼 TORY\n잘 지내?
+HARD_JOSA_AFTER_VAR	C	gBattleStringsTable	src/battle_message.c	576	{B_CURRENT_MOVE}가	{B_ATK_PREFIX3}\n{B_CURRENT_MOVE}가 지켜 줬다!
+HARD_JOSA_AFTER_VAR	C	gBattleStringsTable	src/battle_message.c	657	{B_LAST_ITEM}와	B_ATK_NAME_WITH_PREFIX}의 {B_LAST_ITEM}와\n{B_ATK_TRAINER_NAM
+LATIN_IN_KOREAN	C	gBattleStringsTable	src/battle_message.c	808	nPP	  \nPP가 회복되었다!
+LATIN_IN_KOREAN	C	gBattleStringsTable	src/battle_message.c	938	nPC	  \nPC로 보냈다!
+LATIN_IN_KOREAN	C	sDesc_Sturdy	src/challenge_menu.c	379	nHP	5세대 이후의 옹골참을 사용합니다.\nHP가 가득 차면 일격에 쓰러지지 않습니
+LATIN_IN_KOREAN	C	sDesc_NewCitrus	src/challenge_menu.c	382	nHP	3세대처럼 자뭉열매가\nHP를 30 회복합니다.
+LATIN_IN_KOREAN	C	sDesc_SurvivePoison	src/challenge_menu.c	403	nHP	독에 걸려도 이동 중에는\nHP가 1 남아 쓰러지지 않습니다.
+LATIN_IN_KOREAN	C	sCreditsText_NOAProductTesting	src/data/credits_hns.h	424	NOA	NOA 제품 테스트
+DOUBLE_JOSA	C	gDecorations	src/data/decoration/header.h	908	이가 	물짱이가 프린트되어 있는\n작은 포스터
+DOUBLE_SPACE	C	gHelpWindowInfo	src/data/help_window.h	165	외  떫	 아닌 능력치가 정해집니다.\n매운맛:특공 제외  떫은맛:공격 제외\n단맛:특방 제외  
+DOUBLE_SPACE	C	gHelpWindowInfo	src/data/help_window.h	165	외    쓴	특공 제외  떫은맛:공격 제외\n단맛:특방 제외    쓴맛:스피드 제외\n신맛:HP 제외\n
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	645	nHP	기절해 버린 포켓몬\n1마리를 건강하게 하고\nHP를 절반까지 회복한다.
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	664	nHP	기절해 버린 포켓몬\n1마리를 건강하게 하고\nHP를 모두 회복한다.
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	840	nHP	매우 쓴 약초.\n기절한 포켓몬 1마리의\nHP를 모두 회복한다.
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	1117	nHP	칠 정도로 달콤한\n초콜릿. 포켓몬 1마리의\nHP를 20만큼 회복한다.
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	1137	nHP	 비퀸이 만든\n꿀. 기절한 포켓몬 1마리의\nHP를 모두 회복한다.
+DOUBLE_JOSA	C	gItemsInfo	src/data/items.h	6096	이가 	대짱이가 메가진화할\n수 있게 되는 도구.
+DOUBLE_JOSA	C	gItemsInfo	src/data/items.h	6967	이가 	다크라이가 지니면\n배틀 중 메가진화할 수 있다
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	10229	nHP	지니게 하면 공격할 때마다\nHP가 조금씩 줄지만\n기술의 위력이 올
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	10425	nHP	지니게 하면 독타입은\nHP를 회복하고 다른\n타입은 HP가 줄
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	10522	nHP	니게 하면 HP를\n흡수하는 기술로 더 많은\nHP를 회복할 수 있다.
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	11128	nPP	포켓몬에게 지니게 하면\nPP를 10만큼 회복한다.
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	11148	nHP	포켓몬에게 지니게 하면\nHP를 10만큼 회복한다.
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	11208	nHP	포켓몬에게 지니게 하면\nHP를 조금 회복한다.
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	12572	nHP	준 데미지의 절반만큼\nHP를 회복한다.
+LATIN_IN_KOREAN	C	gItemsInfo	src/data/items.h	13121	nHP	준 데미지의 절반만큼\nHP를 회복한다.
+LATIN_IN_KOREAN	C	sText_CantStoreImportantItems	src/item_menu.c	229	nPC	중요한 물건은\nPC에 맡길 수 없습니다!
+HARD_JOSA_AFTER_VAR	C	sText_ItemsSorted	src/item_menu.c	2863	{STR_VAR_1}으로	{STR_VAR_1}으로\n지닌 물건을 정리했습니다!
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	1917	nHP	준 데미지의 절반만큼\nHP를 회복한다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	1944	nHP	준 데미지의 절반만큼\nHP를 회복한다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	3702	nHP	빗나가거나 실패하면 자신의 최대\nHP의 1/2만큼 데미지를 입는다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	3847	nHP	준 데미지의 절반만큼\nHP를 회복한다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	4523	nHP	PP가 없을 때 쓰는 공격. 최대\nHP의 1/4만큼 반동을 받는다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	4698	nHP	잠든 상대에게 매 턴 최대\nHP의 1/4만큼 데미지를 준다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	5544	nHP	준 데미지의 절반만큼\nHP를 회복한다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	9911	nHP	자신은 기절하고 다음 포켓몬의\nHP와 상태 이상을 회복한다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	11097	nHP	준 데미지의 절반만큼\nHP를 회복한다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	12315	nHP	부하들의 도움으로 최대\nHP의 절반을 회복한다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	12439	nHP	자신은 기절하고 다음 포켓몬의\nHP·PP·상태 이상을 회복한다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	15430	nHP	준 데미지의 3/4만큼\nHP를 회복한다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	16321	nHP	적당히 공격하여 상대의\nHP를 반드시 1은 남긴다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	16398	nHP	준 데미지의 3/4만큼\nHP를 회복한다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	17931	nHP	강력한 공격을 하지만 최대\nHP의 절반만큼 반동을 받는다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	20189	nHP	상대를 공격한 반동으로 최대\nHP의 절반만큼 데미지를 입는다.
+LATIN_IN_KOREAN	C	gMovesInfo	src/data/moves_info.h	20828	nHP	기절한 지닌 포켓몬을 최대\nHP의 1/2 상태로 부활시킨다.
+DOUBLE_SPACE	C	sText_MoveOkBack	src/naming_screen.c	437	동  결	이동  결정  {B_BUTTON}취소
+LATIN_IN_KOREAN	C	Task_NewGameHnsSpeech_ChallengeDisclaimer	src/oak_speech_hns.c	732	nPC	십시오.\p 챌린지 설정은 게임을 시작한 뒤\nPC에서 언제든 변경할 수 있습니다.\p
+LATIN_IN_KOREAN	C	sDesc_NewBackgrounds	src/option_menu.c	336	HnS	HnS의 현대화된\n배틀 배경을 사용합니다
+LATIN_IN_KOREAN	C	sTabItems_Sound	src/option_menu.c	517	BGM	자전거 BGM
+LATIN_IN_KOREAN	C	sTabItems_Sound	src/option_menu.c	523	BGM	파도타기 BGM
+HARD_JOSA_AFTER_VAR	C	sText_askText	src/party_menu.c	511	{STR_VAR_2}로	{STR_VAR_1}의 특성을\n{STR_VAR_2}로 바꾸겠습니까?
+HARD_JOSA_AFTER_VAR	C	sText_doneText	src/party_menu.c	512	{STR_VAR_2}로	{STR_VAR_1}의 특성이\n{STR_VAR_2}로 변화했다!
+HARD_JOSA_AFTER_VAR	C	sText_ThrowAwayVar1	src/pokeblock.c	135	{STR_VAR_1}을	{STR_VAR_1}을\n버려도 괜찮겠습니까?
+HARD_JOSA_AFTER_VAR	C	sText_Var1ThrownAway	src/pokeblock.c	136	{STR_VAR_1}을	{STR_VAR_1}을\n버렸습니다.
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_1_families.h	1915	이가 	 시력이 좋다. 아무리 높은 장소에서라도\n먹이가 움직이는 모습을 분별한다.
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_1_families.h	2151	이가 	뭐든지 먹기 때문에 먹이가 될 만한 것이\n있는 장소에 정착하여
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_1_families.h	8828	이가 	배의 소용돌이가 미묘하게 꾸불거리므로\n가만히 보고 
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_1_families.h	11280	이가 	가끔 찌릿해하며 인상을\n쓴다. 먹고 있는 먹이가 원인이라는 듯하다.
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_1_families.h	12322	이가 	지나가고 나서 남은 몸의 일부에서 다시\n질퍽이가 태어나 주변은 더욱 악취가 난다.
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_1_families.h	14185	이가 	개의 머리는 생각하는 것이 각각 다르지만\n사이가 좋아서 싸우지 않는 것 같다.
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_1_families.h	15908	이가 	있으면 커다란 덤불로밖에 보이지\n않는다. 먹이가 다가오면 덩굴로 포박한다.
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_1_families.h	18184	이가 	다. 무리를 지키는 강한\n켄타로스는 상처투성이가 된 뿔을 자랑한다.
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_2_families.h	1358	이가 	먹이가 근처를 지나갈 때까지 자신의 둥지에서
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_2_families.h	4878	이가 	얼굴을 겨냥하고 날아와 들러붙어\n먹이가 놀라는 사이에 독침을 찌른다.
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_3_families.h	969	이가 	노리는 먹이가 기진맥진 지칠 때까지\n뒤쫓아가지만 
+LATIN_IN_KOREAN	C	gSpeciesInfo	src/data/pokemon/species_info/gen_3_families.h	13483	DNA	레이저를 쬔 우주 바이러스의 DNA가 돌연변이를 일으켜\n태어난 포켓몬
+LATIN_IN_KOREAN	C	gSpeciesInfo	src/data/pokemon/species_info/gen_3_families.h	13642	DNA	레이저를 쬔 우주 바이러스의 DNA가 돌연변이를 일으켜\n태어난 포켓몬
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_4_families.h	1209	이가 	더듬이가 서로 부딪치면 딩동딩동 실로폰 같은 
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_4_families.h	1929	이가 	 추운 계절을\n견딘다. 따뜻한 계절에는 도롱이가 얇다.
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_4_families.h	3336	이가 	으로 착각해 흔들풍손을 가지고 있었던\n어린아이가 사라지는 경우가 있다고 한다.
+LATIN_IN_KOREAN	C	gSpeciesInfo	src/data/pokemon/species_info/gen_5_families.h	10024	UFO	50년 전 UFO가 추락했다는 소문이\n도는 사막에서
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_5_families.h	12459	이가 	우면 다른\n지역으로 이동한다. 두 머리는 사이가 나쁘다.
+LATIN_IN_KOREAN	C	gSpeciesInfo	src/data/pokemon/species_info/gen_7_families.h	7732	nUB	체내에 수백 리터의 독액을 갖고 있다.\nUB라고 불리는 생물의 일종이다.
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_8_families.h	4183	이가 	몸에 있는 소용돌이가 약점이다. 휘저으면\n형태가 무너져서
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_9_families.h	291	이가 	 생명력이 섞여서\n머리 위에 알 모양의 불덩이가 생겨났다.
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_9_families.h	1331	이가 	어느새 아이가 늘었다. 가족같이 지내지만,\n세 마
+DOUBLE_JOSA	C	gSpeciesInfo	src/data/pokemon/species_info/gen_9_families.h	7626	이가 	가의 차통에 깃든 모습. 저렴한 차통과는\n차이가 있지만 아마추어는 구분할 수 없다.
+DOUBLE_JOSA	C	sOPT_Report_LavenderTower_5	src/data/text/radio_strings.h	346	이가 	으스스한 느낌이 든다는 이가 있지.
+LATIN_IN_KOREAN	C	CB2_FlashNotDetectedScreen	src/save_failed_screen.c	452	nFlash	수 없습니다.\n에뮬레이터에서는 저장 형식을\nFlash 1Mb/128K로 설정한 뒤\nRO
+LATIN_IN_KOREAN	C	CB2_FlashNotDetectedScreen	src/save_failed_screen.c	452	nROM	을\nFlash 1Mb/128K로 설정한 뒤\nROM을 다시 불러와 주세요.\n\n실제 
+DOUBLE_SPACE	C	sText_MovePickUpQuit	src/sliding_puzzle.c	411	동  집	 이동  집기 {B_BUTTON} 그만두기
+DOUBLE_SPACE	C	sText_MovePlaceRotateQuit	src/sliding_puzzle.c	412	동  놓	 이동  놓기  회전 {B_BUTTON} 그만두
+DOUBLE_SPACE	C	sText_MovePlaceRotateQuit	src/sliding_puzzle.c	412	기  회	 이동  놓기  회전 {B_BUTTON} 그만두기
+DOUBLE_SPACE	C	sText_MoveSwapRotateQuit	src/sliding_puzzle.c	413	동  교	 이동  교환  회전 {B_BUTTON} 그만두
+DOUBLE_SPACE	C	sText_MoveSwapRotateQuit	src/sliding_puzzle.c	413	환  회	 이동  교환  회전 {B_BUTTON} 그만두기
+DOUBLE_SPACE	C	sText_MoveRotateQuit	src/sliding_puzzle.c	414	동  회	 이동  회전 {B_BUTTON} 그만두기
+DOUBLE_SPACE	C	gText_5MarksPokemon	src/strings.c	63	?  포	?????  포켓몬
+JOSA_TOKEN_AFTER_SPACE	C	gText_SizeComparedTo	src/strings.c	75	{K_WAGWA}	{K_WAGWA} {PLAYER}의 크기 비교
+LATIN_IN_KOREAN	C	gText_MovesPPIncreased	src/strings.c	342	nPP	 의\nPP가 늘었다! 
+HARD_JOSA_AFTER_VAR	C	gText_XsYAnd	src/strings.c	381	{STR_VAR_2}와	{STR_VAR_1}의 {STR_VAR_2}와\n
+LATIN_IN_KOREAN	C	gText_ResetRTCConfirmCancel	src/strings.c	712	RTC	RTC를 리셋합니다.\nA 버튼: 결정  
+LATIN_IN_KOREAN	C	gText_ExcellentsInARow	src/strings.c	918	EXCELLENT	연속 EXCELLENT
+LATIN_IN_KOREAN	C	gText_PokedexDiploma	src/strings.c	1047	GAME	 공적을 기려서\n이에 증명합니다\n\n   GAME FREAK
+LATIN_IN_KOREAN	C	gText_PokedexDiploma	src/strings.c	1047	FREAK	기려서\n이에 증명합니다\n\n   GAME FREAK
+DOUBLE_PUNCT	C	gText_NamingScreenKeyboard_TUVWXYZ	src/text_input_strings.c	17	,.	ㅋㅌㅊㅍㅠㅜㅡ,.
+LATIN_IN_KOREAN	C	sText_PlayerOKdRegistration	src/data/union_room.h	115	nOK	 에게서 멤버 등록\nOK라는 연락이 왔습니다!
+LATIN_IN_KOREAN	C	sText_OfferToTradeMon	src/data/union_room.h	226	nLV	등록했던\nLV 인   \pLV 인  의\n교환 신
+LATIN_IN_KOREAN	C	sText_OfferToTradeMon	src/data/union_room.h	226	pLV	등록했던\nLV 인   \pLV 인  의\n교환 신청이 들어왔습니다

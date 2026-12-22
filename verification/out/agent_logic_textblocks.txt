@@ -1,0 +1,54 @@
+{'text_labels_B': 17537, 'mid_dollar': 7, 'lost': 42, 'no_term': 4}
+MID_DOLLAR data/event_scripts.s:1556 gText_RegisteredTrainerinPokeNav n=2 inA=2
+MID_DOLLAR data/maps/BlackthornCity_Gym_hns/scripts.inc:399 BlackthornGym_Text_GuideText n=2 inA=2
+TEXT_LABEL_LOST_STRINGS data/maps/MtChimney/scripts.inc MtChimney_Text_MetoriteFittedOnMachine
+TEXT_LABEL_LOST_STRINGS data/maps/Route12_FishingHouse_Frlg/scripts.inc Route12_FishingHouse_Text_WhoaXInchesTakeThis
+TEXT_LABEL_LOST_STRINGS data/maps/Route12_FishingHouse_Frlg/scripts.inc Route12_FishingHouse_Text_HuhXInchesSameSizeAsLast
+TEXT_LABEL_LOST_STRINGS data/maps/Route12_FishingHouse_Frlg/scripts.inc Route12_FishingHouse_Text_HmmXInchesDoesntMeasureUp
+TEXT_LABEL_LOST_STRINGS data/maps/Route12_FishingHouse_Frlg/scripts.inc Route12_FishingHouse_Text_MostGiganticMagikarpXInches
+TEXT_LABEL_LOST_STRINGS data/maps/SixIsland_WaterPath_House1_Frlg/scripts.inc SixIsland_WaterPath_House1_Text_ItsXInchesDeserveReward
+TEXT_LABEL_LOST_STRINGS data/maps/SixIsland_WaterPath_House1_Frlg/scripts.inc SixIsland_WaterPath_House1_Text_ItsXInchesSameAsBefore
+TEXT_LABEL_LOST_STRINGS data/maps/SixIsland_WaterPath_House1_Frlg/scripts.inc SixIsland_WaterPath_House1_Text_ItsXInchesYInchesWasBiggest
+TEXT_LABEL_LOST_STRINGS data/maps/SixIsland_WaterPath_House1_Frlg/scripts.inc SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXInches
+NO_TERMINATOR data/scripts/safari_zone.inc:207 Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase tail=' 가지고\\n다시 찾아와 주세요.\\p포켓몬스낵케이스는\\n'
+MID_DOLLAR data/text/battle_tent.inc:4 FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent n=2 inA=2
+MID_DOLLAR data/text/battle_tent.inc:139 VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent n=2 inA=2
+MID_DOLLAR data/text/battle_tent.inc:250 SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent n=2 inA=2
+MID_DOLLAR data/text/event_ticket_1.inc:25 EventTicket_Text_SouthernIslandSailBack n=2 inA=2
+NO_TERMINATOR data/text/event_ticket_2.inc:35 FarawayIsland_Entrance_Text_SailorReturn tail='하선박사님은 정말\\n변덕스러운 분이라니까...\\p'
+NO_TERMINATOR data/text/event_ticket_2.inc:44 BirthIsland_Harbor_Text_SailorReturn tail='정말 이상한 모양의 섬이구나!\\n'
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Roxanne1
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Roxanne2
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Roxanne3
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Roxanne4
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Brawly1
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Brawly2
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Brawly3
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Brawly4
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Wattson1
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Wattson2
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Wattson3
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Wattson4
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Flannery1
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Flannery2
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Flannery3
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Flannery4
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Winona1
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Winona2
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Winona3
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Winona4
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_TateLiza1
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_TateLiza2
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_TateLiza3
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_TateLiza4
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Juan1
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Juan2
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Juan3
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Juan4
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Norman6
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Norman7
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Norman8
+TEXT_LABEL_LOST_STRINGS data/text/match_call.inc MatchCall_Text_Norman9
+NO_TERMINATOR data/text/pc_transfer.inc:7 gText_PkmnTransferredLanettesPC tail='{STR_VAR_2}{K_EUNNEUN}\\n'
+TEXT_LABEL_LOST_STRINGS data/text/pc_transfer.inc gText_PkmnTransferredLanettesPCBoxFull
+MID_DOLLAR data/text/tv.inc:1194 gTVTodaysRivalTrainerText10 n=2 inA=2

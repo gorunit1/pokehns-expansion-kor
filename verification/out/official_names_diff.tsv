@@ -1,0 +1,283 @@
+kind	const	current	official	file	line	note
+species	SPECIES_MISMAGIUS	안농	무우마직	src/data/pokemon/species_info/gen_2_families.h	4106	DIFF
+species	SPECIES_WORMADAM_TRASH	나메일	도롱마담	src/data/pokemon/species_info/gen_4_families.h	2341	DIFF
+species	SPECIES_SHAYMIN_SKY	아르세우스	쉐이미	src/data/pokemon/species_info/gen_4_families.h	7981	DIFF
+species	SPECIES_MELOETTA_PIROUETTE	게노세크트	메로엣타	src/data/pokemon/species_info/gen_5_families.h	14146	DIFF
+species	SPECIES_TALONFLAME	분이벌레	파이어로	src/data/pokemon/species_info/gen_6_families.h	1326	DIFF
+species	SPECIES_SCATTERBUG_POKEBALL	분떠도리	분이벌레	src/data/pokemon/species_info/gen_6_families.h	1411	DIFF
+species	SPECIES_SPEWPA_POKEBALL	비비용	분떠도리	src/data/pokemon/species_info/gen_6_families.h	1496	DIFF
+species	SPECIES_PYROAR_MEGA	플라베베	화염레오	src/data/pokemon/species_info/gen_6_families.h	1990	DIFF
+species	SPECIES_FLABEBE_WHITE	플라엣테	플라베베	src/data/pokemon/species_info/gen_6_families.h	2097	DIFF
+species	SPECIES_FLOETTE_ETERNAL	플라제스	플라엣테	src/data/pokemon/species_info/gen_6_families.h	2252	DIFF
+species	SPECIES_PANGORO	트리미앙	부란다	src/data/pokemon/species_info/gen_6_families.h	2710	DIFF
+species	SPECIES_TYPE_NULL	실버디	타입:널	src/data/pokemon/species_info/gen_7_families.h	4654	DIFF
+species	SPECIES_SILVALLY_FAIRY	메테노	실버디	src/data/pokemon/species_info/gen_7_families.h	4741	DIFF
+species	SPECIES_MILCERY	마휘핑	마빌크	src/data/pokemon/species_info/gen_8_families.h	5154	DIFF
+species	SPECIES_FEZANDIPITI	오거폰	기로치	src/data/pokemon/species_info/gen_9_families.h	8024	DIFF
+genus	SPECIES_GROWLITHE_HISUI	망보기	강아지	src/data/pokemon/species_info/gen_1_families.h	8600	DIFF
+genus	SPECIES_PONYTA_GALAR	일각	불의말	src/data/pokemon/species_info/gen_1_families.h	10818	DIFF
+genus	SPECIES_RAPIDASH_GALAR	일각	불의말	src/data/pokemon/species_info/gen_1_families.h	10898	DIFF
+genus	SPECIES_SLOWKING_GALAR	술사	임금	src/data/pokemon/species_info/gen_1_families.h	11442	DIFF
+genus	SPECIES_VOLTORB_HISUI	구체	볼	src/data/pokemon/species_info/gen_1_families.h	13936	DIFF
+genus	SPECIES_ELECTRODE_HISUI	구체	볼	src/data/pokemon/species_info/gen_1_families.h	14015	DIFF
+genus	SPECIES_MR_MIME_GALAR	댄스	배리어	src/data/pokemon/species_info/gen_1_families.h	16939	DIFF
+genus	SPECIES_ARTICUNO_GALAR	냉혹	냉동	src/data/pokemon/species_info/gen_1_families.h	20748	DIFF
+genus	SPECIES_ZAPDOS_GALAR	건각	전기	src/data/pokemon/species_info/gen_1_families.h	20916	DIFF
+genus	SPECIES_MOLTRES_GALAR	사악	화염	src/data/pokemon/species_info/gen_1_families.h	21106	DIFF
+genus	SPECIES_TYPHLOSION_HISUI	도깨비불	화산	src/data/pokemon/species_info/gen_2_families.h	542	DIFF
+genus	SPECIES_WOOPER_PALDEA	독물고기	수어	src/data/pokemon/species_info/gen_2_families.h	3647	DIFF
+genus	SPECIES_MISMAGIUS	심볼	매지컬	src/data/pokemon/species_info/gen_2_families.h	4109	DIFF
+genus	SPECIES_OVERQWIL	침봉	침붕포켓몬몬	src/data/pokemon/species_info/gen_2_families.h	5348	DIFF
+genus	SPECIES_WORMADAM_TRASH	나방	도롱이벌레	src/data/pokemon/species_info/gen_4_families.h	2344	DIFF
+genus	SPECIES_SHAYMIN_SKY	창조	감사	src/data/pokemon/species_info/gen_4_families.h	7984	DIFF
+genus	SPECIES_LILLIGANT_HISUI	스핀	꽃장식	src/data/pokemon/species_info/gen_5_families.h	4480	DIFF
+genus	SPECIES_BASCULIN_WHITE_STRIPED	온후	흉포	src/data/pokemon/species_info/gen_5_families.h	4691	DIFF
+genus	SPECIES_DARMANITAN_GALAR_STANDARD	달마	염상	src/data/pokemon/species_info/gen_5_families.h	5396	DIFF
+genus	SPECIES_ZORUA_HISUI	원한여우	나쁜여우	src/data/pokemon/species_info/gen_5_families.h	6989	DIFF
+genus	SPECIES_ZOROARK_HISUI	저주여우	요괴여우	src/data/pokemon/species_info/gen_5_families.h	7070	DIFF
+genus	SPECIES_BRAVIARY_HISUI	부르짖기	용맹	src/data/pokemon/species_info/gen_5_families.h	12022	DIFF
+genus	SPECIES_MELOETTA_PIROUETTE	고생대	선율	src/data/pokemon/species_info/gen_5_families.h	14149	DIFF
+genus	SPECIES_TALONFLAME	가루뿜기	열화	src/data/pokemon/species_info/gen_6_families.h	1329	DIFF
+genus	SPECIES_SPEWPA_POKEBALL	인분	가루뿜기	src/data/pokemon/species_info/gen_6_families.h	1499	DIFF
+genus	SPECIES_PYROAR_MEGA	한송이	임금	src/data/pokemon/species_info/gen_6_families.h	1993	DIFF
+genus	SPECIES_FLOETTE_ETERNAL	가든	한송이	src/data/pokemon/species_info/gen_6_families.h	2255	DIFF
+genus	SPECIES_PANGORO	푸들	무서운얼굴	src/data/pokemon/species_info/gen_6_families.h	2713	DIFF
+genus	SPECIES_SLIGGOO_HISUI	달팽이	연체	src/data/pokemon/species_info/gen_6_families.h	5376	DIFF
+genus	SPECIES_GOODRA_HISUI	껍질숨기	드래곤	src/data/pokemon/species_info/gen_6_families.h	5457	DIFF
+genus	SPECIES_HOOPA_UNBOUND	마신	장난	src/data/pokemon/species_info/gen_6_families.h	7504	DIFF
+genus	SPECIES_SILVALLY_FAIRY	유성	인공	src/data/pokemon/species_info/gen_7_families.h	4744	DIFF
+genus	SPECIES_CALYREX_ICE	엠페러	킹	src/data/pokemon/species_info/gen_8_families.h	8182	DIFF
+genus	SPECIES_CALYREX_SHADOW	엠페러	킹	src/data/pokemon/species_info/gen_8_families.h	8251	DIFF
+genus	SPECIES_PALAFIN_HERO	히어로	돌고래	src/data/pokemon/species_info/gen_9_families.h	4269	DIFF
+genus	SPECIES_GIMMIGHOUL_ROAMING	보물찾기	보물상자	src/data/pokemon/species_info/gen_9_families.h	6761	DIFF
+genus	SPECIES_FEZANDIPITI	가면	수하	src/data/pokemon/species_info/gen_9_families.h	8027	DIFF
+move	MOVE_NONE	-		src/data/moves_info.h	27	NO_OFFICIAL_ENTRY
+move	MOVE_VISE_GRIP	찝기		src/data/moves_info.h	299	NO_OFFICIAL_ENTRY
+move	MOVE_BRICK_BREAK	깨트리기	깨뜨리다	src/data/moves_info.h	7711	DIFF
+move	MOVE_COVET	탐내기	탐내다	src/data/moves_info.h	9433	DIFF
+move	MOVE_DOODLE	베껴그리기	배껴그리기	src/data/moves_info.h	20912	DIFF
+move	MOVE_COLLISION_COURSE	액셀브레이크	엑셀브레이크	src/data/moves_info.h	21118	DIFF
+move	MOVE_BREAKNECK_BLITZ	울트라대시어택		src/data/moves_info.h	22129	NO_OFFICIAL_ENTRY
+move	MOVE_ALL_OUT_PUMMELING	전력무쌍격렬권		src/data/moves_info.h	22145	NO_OFFICIAL_ENTRY
+move	MOVE_SUPERSONIC_SKYSTRIKE	파이널다이브클래시	초음파	src/data/moves_info.h	22161	DIFF
+move	MOVE_ACID_DOWNPOUR	애시드포이즌딜리트	용해액	src/data/moves_info.h	22177	DIFF
+move	MOVE_TECTONIC_RAGE	라이징랜드오버		src/data/moves_info.h	22193	NO_OFFICIAL_ENTRY
+move	MOVE_CONTINENTAL_CRUSH	월즈엔드폴		src/data/moves_info.h	22210	NO_OFFICIAL_ENTRY
+move	MOVE_SAVAGE_SPIN_OUT	절대포식회전참		src/data/moves_info.h	22226	NO_OFFICIAL_ENTRY
+move	MOVE_NEVER_ENDING_NIGHTMARE	무한암야로의유인		src/data/moves_info.h	22242	NO_OFFICIAL_ENTRY
+move	MOVE_CORKSCREW_CRASH	초월나선연격		src/data/moves_info.h	22258	NO_OFFICIAL_ENTRY
+move	MOVE_INFERNO_OVERDRIVE	다이내믹풀플레임	연옥	src/data/moves_info.h	22274	DIFF
+move	MOVE_HYDRO_VORTEX	슈퍼아쿠아토네이도		src/data/moves_info.h	22290	NO_OFFICIAL_ENTRY
+move	MOVE_BLOOM_DOOM	블룸샤인엑스트라		src/data/moves_info.h	22306	NO_OFFICIAL_ENTRY
+move	MOVE_GIGAVOLT_HAVOC	스파킹기가볼트		src/data/moves_info.h	22322	NO_OFFICIAL_ENTRY
+move	MOVE_SHATTERED_PSYCHE	맥시멈사이브레이커		src/data/moves_info.h	22338	NO_OFFICIAL_ENTRY
+move	MOVE_SUBZERO_SLAMMER	레이징지오프리즈		src/data/moves_info.h	22354	NO_OFFICIAL_ENTRY
+move	MOVE_DEVASTATING_DRAKE	얼티메이트드래곤번		src/data/moves_info.h	22370	NO_OFFICIAL_ENTRY
+move	MOVE_BLACK_HOLE_ECLIPSE	블랙홀이클립스		src/data/moves_info.h	22386	NO_OFFICIAL_ENTRY
+move	MOVE_TWINKLE_TACKLE	러블리스타임팩트		src/data/moves_info.h	22402	NO_OFFICIAL_ENTRY
+move	MOVE_10000000_VOLT_THUNDERBOLT	1000만볼트		src/data/moves_info.h	22434	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_VINE_LASH	거다이편달		src/data/moves_info.h	23136	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_WILDFIRE	거다이옥염		src/data/moves_info.h	23156	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_CANNONADE	거다이포격		src/data/moves_info.h	23176	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_BEFUDDLE	거다이고혹		src/data/moves_info.h	23196	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_VOLT_CRASH	거다이만뢰		src/data/moves_info.h	23216	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_GOLD_RUSH	거다이금화		src/data/moves_info.h	23236	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_CHI_STRIKE	거다이회심격		src/data/moves_info.h	23256	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_TERROR	거다이환영		src/data/moves_info.h	23277	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_FOAM_BURST	거다이포말		src/data/moves_info.h	23297	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_RESONANCE	거다이선율		src/data/moves_info.h	23319	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_CUDDLE	거다이포옹		src/data/moves_info.h	23340	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_REPLENISH	거다이재생		src/data/moves_info.h	23360	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_MALODOR	거다이악취		src/data/moves_info.h	23381	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_MELTDOWN	거다이융격		src/data/moves_info.h	23401	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_DRUM_SOLO	거다이난타		src/data/moves_info.h	23421	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_FIREBALL	거다이화염구		src/data/moves_info.h	23442	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_HYDROSNIPE	거다이저격		src/data/moves_info.h	23463	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_WIND_RAGE	거다이풍격		src/data/moves_info.h	23484	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_GRAVITAS	거다이천도		src/data/moves_info.h	23504	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_STONESURGE	거다이암진		src/data/moves_info.h	23525	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_VOLCALITH	거다이분석		src/data/moves_info.h	23545	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_TARTNESS	거다이산격		src/data/moves_info.h	23565	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_SWEETNESS	거다이감로		src/data/moves_info.h	23587	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_SANDBLAST	거다이사진		src/data/moves_info.h	23608	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_STUN_SHOCK	거다이감전		src/data/moves_info.h	23628	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_CENTIFERNO	거다이백화		src/data/moves_info.h	23648	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_SMITE	거다이천벌		src/data/moves_info.h	23668	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_SNOOZE	거다이수마		src/data/moves_info.h	23689	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_FINALE	거다이단원		src/data/moves_info.h	23709	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_STEELSURGE	거다이강철진		src/data/moves_info.h	23730	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_DEPLETION	거다이감쇠		src/data/moves_info.h	23750	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_ONE_BLOW	거다이일격		src/data/moves_info.h	23770	NO_OFFICIAL_ENTRY
+move	MOVE_G_MAX_RAPID_FLOW	거다이연격		src/data/moves_info.h	23788	NO_OFFICIAL_ENTRY
+ability	ABILITY_NONE	-------		src/data/abilities.h	5	NO_OFFICIAL_ENTRY
+ability	ABILITY_POWER_OF_ALCHEMY	화학의힘	과학의힘	src/data/abilities.h	1771	DIFF
+ability	ABILITY_AS_ONE_ICE_RIDER	혼연일체		src/data/abilities.h	2121	NO_OFFICIAL_ENTRY
+ability	ABILITY_AS_ONE_SHADOW_RIDER	혼연일체		src/data/abilities.h	2133	NO_OFFICIAL_ENTRY
+ability	ABILITY_314	-------		src/data/abilities.h	2526	NO_OFFICIAL_ENTRY
+ability	ABILITY_317	-------		src/data/abilities.h	2544	NO_OFFICIAL_ENTRY
+item	ITEM_HEALTH_FEATHER	체력깃털		src/data/items.h	1466	NO_OFFICIAL_ENTRY
+item	ITEM_MUSCLE_FEATHER	근력깃털		src/data/items.h	1484	NO_OFFICIAL_ENTRY
+item	ITEM_RESIST_FEATHER	저항력깃털		src/data/items.h	1502	NO_OFFICIAL_ENTRY
+item	ITEM_GENIUS_FEATHER	지력깃털		src/data/items.h	1520	NO_OFFICIAL_ENTRY
+item	ITEM_CLEVER_FEATHER	정신력깃털		src/data/items.h	1538	NO_OFFICIAL_ENTRY
+item	ITEM_SWIFT_FEATHER	순발력깃털		src/data/items.h	1556	NO_OFFICIAL_ENTRY
+item	ITEM_PRETTY_FEATHER	고운깃털		src/data/items.h	3078	NO_OFFICIAL_ENTRY
+item	ITEM_ORANGE_MAIL	오렌지메일		src/data/items.h	3922	NO_OFFICIAL_ENTRY
+item	ITEM_HARBOR_MAIL	항구메일		src/data/items.h	3940	NO_OFFICIAL_ENTRY
+item	ITEM_GLITTER_MAIL	반짝메일		src/data/items.h	3958	NO_OFFICIAL_ENTRY
+item	ITEM_MECH_MAIL	기계메일		src/data/items.h	3976	NO_OFFICIAL_ENTRY
+item	ITEM_WOOD_MAIL	나무메일		src/data/items.h	3994	NO_OFFICIAL_ENTRY
+item	ITEM_WAVE_MAIL	물결메일		src/data/items.h	4012	NO_OFFICIAL_ENTRY
+item	ITEM_BEAD_MAIL	구슬메일		src/data/items.h	4030	NO_OFFICIAL_ENTRY
+item	ITEM_SHADOW_MAIL	그림자메일		src/data/items.h	4048	NO_OFFICIAL_ENTRY
+item	ITEM_TROPIC_MAIL	트로피컬메일		src/data/items.h	4066	NO_OFFICIAL_ENTRY
+item	ITEM_DREAM_MAIL	꿈메일		src/data/items.h	4084	NO_OFFICIAL_ENTRY
+item	ITEM_FAB_MAIL	멋쟁이메일		src/data/items.h	4102	NO_OFFICIAL_ENTRY
+item	ITEM_RETRO_MAIL	복고메일		src/data/items.h	4120	NO_OFFICIAL_ENTRY
+item	ITEM_UPGRADE	업그레이드		src/data/items.h	4455	NO_OFFICIAL_ENTRY
+item	ITEM_FLOETTITE	플라엣테나이트	플라베베나이트	src/data/items.h	6809	DIFF
+item	ITEM_GB_PLAYER	GB플레이어		src/data/items.h	7275	NO_OFFICIAL_ENTRY
+item	ITEM_NORMALIUM_Z	노말Z		src/data/items.h	7644	NO_OFFICIAL_ENTRY
+item	ITEM_FIRIUM_Z	불꽃Z		src/data/items.h	7662	NO_OFFICIAL_ENTRY
+item	ITEM_WATERIUM_Z	물Z		src/data/items.h	7680	NO_OFFICIAL_ENTRY
+item	ITEM_ELECTRIUM_Z	전기Z		src/data/items.h	7698	NO_OFFICIAL_ENTRY
+item	ITEM_GRASSIUM_Z	풀Z		src/data/items.h	7716	NO_OFFICIAL_ENTRY
+item	ITEM_ICIUM_Z	얼음Z		src/data/items.h	7734	NO_OFFICIAL_ENTRY
+item	ITEM_FIGHTINIUM_Z	격투Z		src/data/items.h	7752	NO_OFFICIAL_ENTRY
+item	ITEM_POISONIUM_Z	독Z		src/data/items.h	7770	NO_OFFICIAL_ENTRY
+item	ITEM_GROUNDIUM_Z	땅Z		src/data/items.h	7788	NO_OFFICIAL_ENTRY
+item	ITEM_FLYINIUM_Z	비행Z		src/data/items.h	7806	NO_OFFICIAL_ENTRY
+item	ITEM_PSYCHIUM_Z	에스퍼Z		src/data/items.h	7824	NO_OFFICIAL_ENTRY
+item	ITEM_BUGINIUM_Z	벌레Z		src/data/items.h	7842	NO_OFFICIAL_ENTRY
+item	ITEM_ROCKIUM_Z	바위Z		src/data/items.h	7860	NO_OFFICIAL_ENTRY
+item	ITEM_GHOSTIUM_Z	고스트Z		src/data/items.h	7878	NO_OFFICIAL_ENTRY
+item	ITEM_DRAGONIUM_Z	드래곤Z		src/data/items.h	7896	NO_OFFICIAL_ENTRY
+item	ITEM_DARKINIUM_Z	악Z		src/data/items.h	7914	NO_OFFICIAL_ENTRY
+item	ITEM_STEELIUM_Z	강철Z		src/data/items.h	7932	NO_OFFICIAL_ENTRY
+item	ITEM_FAIRIUM_Z	페어리Z		src/data/items.h	7950	NO_OFFICIAL_ENTRY
+item	ITEM_PIKANIUM_Z	피카츄Z		src/data/items.h	7968	NO_OFFICIAL_ENTRY
+item	ITEM_EEVIUM_Z	이브이Z		src/data/items.h	7986	NO_OFFICIAL_ENTRY
+item	ITEM_SNORLIUM_Z	잠만보Z		src/data/items.h	8004	NO_OFFICIAL_ENTRY
+item	ITEM_MEWNIUM_Z	뮤Z		src/data/items.h	8022	NO_OFFICIAL_ENTRY
+item	ITEM_DECIDIUM_Z	모크나이퍼Z		src/data/items.h	8040	NO_OFFICIAL_ENTRY
+item	ITEM_INCINIUM_Z	어흥염Z		src/data/items.h	8058	NO_OFFICIAL_ENTRY
+item	ITEM_PRIMARIUM_Z	누리레느Z		src/data/items.h	8076	NO_OFFICIAL_ENTRY
+item	ITEM_LYCANIUM_Z	루가루암Z		src/data/items.h	8094	NO_OFFICIAL_ENTRY
+item	ITEM_MIMIKIUM_Z	따라큐Z		src/data/items.h	8112	NO_OFFICIAL_ENTRY
+item	ITEM_KOMMONIUM_Z	짜랑고우거Z		src/data/items.h	8130	NO_OFFICIAL_ENTRY
+item	ITEM_TAPUNIUM_Z	카푸Z		src/data/items.h	8148	NO_OFFICIAL_ENTRY
+item	ITEM_SOLGANIUM_Z	솔가레오Z		src/data/items.h	8166	NO_OFFICIAL_ENTRY
+item	ITEM_LUNALIUM_Z	루나아라Z		src/data/items.h	8184	NO_OFFICIAL_ENTRY
+item	ITEM_MARSHADIUM_Z	마샤도Z		src/data/items.h	8202	NO_OFFICIAL_ENTRY
+item	ITEM_ALORAICHIUM_Z	알로라이Z		src/data/items.h	8220	NO_OFFICIAL_ENTRY
+item	ITEM_PIKASHUNIUM_Z	지우피카Z		src/data/items.h	8238	NO_OFFICIAL_ENTRY
+item	ITEM_ULTRANECROZIUM_Z	울트라네크로Z		src/data/items.h	8256	NO_OFFICIAL_ENTRY
+item	ITEM_LEEK	대파		src/data/items.h	8300	NO_OFFICIAL_ENTRY
+item	ITEM_TM_FOCUS_PUNCH	기술머신01		src/data/items.h	12300	NO_OFFICIAL_ENTRY
+item	ITEM_TM_DRAGON_CLAW	기술머신02		src/data/items.h	12313	NO_OFFICIAL_ENTRY
+item	ITEM_TM_WATER_PULSE	기술머신03		src/data/items.h	12326	NO_OFFICIAL_ENTRY
+item	ITEM_TM_CALM_MIND	기술머신04		src/data/items.h	12339	NO_OFFICIAL_ENTRY
+item	ITEM_TM_ROAR	기술머신05		src/data/items.h	12352	NO_OFFICIAL_ENTRY
+item	ITEM_TM_TOXIC	기술머신06		src/data/items.h	12366	NO_OFFICIAL_ENTRY
+item	ITEM_TM_HAIL	기술머신07		src/data/items.h	12380	NO_OFFICIAL_ENTRY
+item	ITEM_TM_BULK_UP	기술머신08		src/data/items.h	12400	NO_OFFICIAL_ENTRY
+item	ITEM_TM_BULLET_SEED	기술머신09		src/data/items.h	12413	NO_OFFICIAL_ENTRY
+item	ITEM_TM_HIDDEN_POWER	기술머신10		src/data/items.h	12426	NO_OFFICIAL_ENTRY
+item	ITEM_TM_SUNNY_DAY	기술머신11		src/data/items.h	12439	NO_OFFICIAL_ENTRY
+item	ITEM_TM_TAUNT	기술머신12		src/data/items.h	12452	NO_OFFICIAL_ENTRY
+item	ITEM_TM_ICE_BEAM	기술머신13		src/data/items.h	12472	NO_OFFICIAL_ENTRY
+item	ITEM_TM_BLIZZARD	기술머신14		src/data/items.h	12490	NO_OFFICIAL_ENTRY
+item	ITEM_TM_HYPER_BEAM	기술머신15		src/data/items.h	12510	NO_OFFICIAL_ENTRY
+item	ITEM_TM_LIGHT_SCREEN	기술머신16		src/data/items.h	12529	NO_OFFICIAL_ENTRY
+item	ITEM_TM_PROTECT	기술머신17		src/data/items.h	12543	NO_OFFICIAL_ENTRY
+item	ITEM_TM_RAIN_DANCE	기술머신18		src/data/items.h	12557	NO_OFFICIAL_ENTRY
+item	ITEM_TM_GIGA_DRAIN	기술머신19		src/data/items.h	12570	NO_OFFICIAL_ENTRY
+item	ITEM_TM_SAFEGUARD	기술머신20		src/data/items.h	12583	NO_OFFICIAL_ENTRY
+item	ITEM_TM_FRUSTRATION	기술머신21		src/data/items.h	12596	NO_OFFICIAL_ENTRY
+item	ITEM_TM_SOLAR_BEAM	기술머신22		src/data/items.h	12609	NO_OFFICIAL_ENTRY
+item	ITEM_TM_IRON_TAIL	기술머신23		src/data/items.h	12623	NO_OFFICIAL_ENTRY
+item	ITEM_TM_THUNDERBOLT	기술머신24		src/data/items.h	12636	NO_OFFICIAL_ENTRY
+item	ITEM_TM_THUNDER	기술머신25		src/data/items.h	12649	NO_OFFICIAL_ENTRY
+item	ITEM_TM_EARTHQUAKE	기술머신26		src/data/items.h	12662	NO_OFFICIAL_ENTRY
+item	ITEM_TM_RETURN	기술머신27		src/data/items.h	12676	NO_OFFICIAL_ENTRY
+item	ITEM_TM_DIG	기술머신28		src/data/items.h	12689	NO_OFFICIAL_ENTRY
+item	ITEM_TM_PSYCHIC	기술머신29		src/data/items.h	12702	NO_OFFICIAL_ENTRY
+item	ITEM_TM_SHADOW_BALL	기술머신30		src/data/items.h	12716	NO_OFFICIAL_ENTRY
+item	ITEM_TM_BRICK_BREAK	기술머신31		src/data/items.h	12730	NO_OFFICIAL_ENTRY
+item	ITEM_TM_DOUBLE_TEAM	기술머신32		src/data/items.h	12744	NO_OFFICIAL_ENTRY
+item	ITEM_TM_REFLECT	기술머신33		src/data/items.h	12757	NO_OFFICIAL_ENTRY
+item	ITEM_TM_SHOCK_WAVE	기술머신34		src/data/items.h	12771	NO_OFFICIAL_ENTRY
+item	ITEM_TM_FLAMETHROWER	기술머신35		src/data/items.h	12785	NO_OFFICIAL_ENTRY
+item	ITEM_TM_SLUDGE_BOMB	기술머신36		src/data/items.h	12798	NO_OFFICIAL_ENTRY
+item	ITEM_TM_SANDSTORM	기술머신37		src/data/items.h	12811	NO_OFFICIAL_ENTRY
+item	ITEM_TM_FIRE_BLAST	기술머신38		src/data/items.h	12824	NO_OFFICIAL_ENTRY
+item	ITEM_TM_ROCK_TOMB	기술머신39		src/data/items.h	12837	NO_OFFICIAL_ENTRY
+item	ITEM_TM_AERIAL_ACE	기술머신40		src/data/items.h	12850	NO_OFFICIAL_ENTRY
+item	ITEM_TM_TORMENT	기술머신41		src/data/items.h	12863	NO_OFFICIAL_ENTRY
+item	ITEM_TM_FACADE	기술머신42		src/data/items.h	12876	NO_OFFICIAL_ENTRY
+item	ITEM_TM_SECRET_POWER	기술머신43		src/data/items.h	12890	NO_OFFICIAL_ENTRY
+item	ITEM_TM_REST	기술머신44		src/data/items.h	12903	NO_OFFICIAL_ENTRY
+item	ITEM_TM_ATTRACT	기술머신45		src/data/items.h	12916	NO_OFFICIAL_ENTRY
+item	ITEM_TM_THIEF	기술머신46		src/data/items.h	12930	NO_OFFICIAL_ENTRY
+item	ITEM_TM_STEEL_WING	기술머신47		src/data/items.h	12944	NO_OFFICIAL_ENTRY
+item	ITEM_TM_SKILL_SWAP	기술머신48		src/data/items.h	12957	NO_OFFICIAL_ENTRY
+item	ITEM_TM_SNATCH	기술머신49		src/data/items.h	12970	NO_OFFICIAL_ENTRY
+item	ITEM_TM_OVERHEAT	기술머신50		src/data/items.h	12984	NO_OFFICIAL_ENTRY
+item	ITEM_HM_CUT	비전머신01		src/data/items.h	13664	NO_OFFICIAL_ENTRY
+item	ITEM_HM_FLY	비전머신02		src/data/items.h	13677	NO_OFFICIAL_ENTRY
+item	ITEM_HM_SURF	비전머신03		src/data/items.h	13690	NO_OFFICIAL_ENTRY
+item	ITEM_HM_STRENGTH	비전머신04		src/data/items.h	13708	NO_OFFICIAL_ENTRY
+item	ITEM_HM_FLASH	비전머신05		src/data/items.h	13721	NO_OFFICIAL_ENTRY
+item	ITEM_HM_ROCK_SMASH	비전머신06		src/data/items.h	13734	NO_OFFICIAL_ENTRY
+item	ITEM_HM_WATERFALL	비전머신07		src/data/items.h	13747	NO_OFFICIAL_ENTRY
+item	ITEM_HM_WHIRLPOOL	비전머신08		src/data/items.h	13767	NO_OFFICIAL_ENTRY
+item	ITEM_HM_DIVE	비전머신08		src/data/items.h	13780	NO_OFFICIAL_ENTRY
+item	ITEM_N_SOLARIZER	네크로플러스솔		src/data/items.h	13960	NO_OFFICIAL_ENTRY
+item	ITEM_N_LUNARIZER	네크로플러스루나		src/data/items.h	13976	NO_OFFICIAL_ENTRY
+item	ITEM_BERRY_POUCH	열매주머니		src/data/items.h	14230	NO_OFFICIAL_ENTRY
+item	ITEM_POKEMON_BOX_LINK	{PKMN} 박스링크	포켓몬 박스	src/data/items.h	14247	DIFF
+item	ITEM_POWDER_JAR	가루상자		src/data/items.h	14279	NO_OFFICIAL_ENTRY
+item	ITEM_POKEBLOCK_CASE	포켓몬스낵케이스		src/data/items.h	14327	NO_OFFICIAL_ENTRY
+item	ITEM_FAME_CHECKER	보이스체커		src/data/items.h	14376	NO_OFFICIAL_ENTRY
+item	ITEM_TEACHY_TV	가르침TV		src/data/items.h	14392	NO_OFFICIAL_ENTRY
+item	ITEM_MYSTIC_TICKET	신비의티켓		src/data/items.h	14442	NO_OFFICIAL_ENTRY
+item	ITEM_AURORA_TICKET	오로라티켓		src/data/items.h	14458	NO_OFFICIAL_ENTRY
+item	ITEM_OLD_SEA_MAP	고대해도		src/data/items.h	14474	NO_OFFICIAL_ENTRY
+item	ITEM_BASEMENT_KEY	지하열쇠	지하의열쇠	src/data/items.h	14556	DIFF
+item	ITEM_MAGMA_EMBLEM	마그마단엠블럼		src/data/items.h	14699	NO_OFFICIAL_ENTRY
+item	ITEM_BIKE_VOUCHER	교환권		src/data/items.h	14763	NO_OFFICIAL_ENTRY
+item	ITEM_TRI_PASS	트라이패스		src/data/items.h	14850	NO_OFFICIAL_ENTRY
+item	ITEM_RAINBOW_PASS	레인보우패스		src/data/items.h	14867	NO_OFFICIAL_ENTRY
+item	ITEM_RUBY	루비		src/data/items.h	14901	NO_OFFICIAL_ENTRY
+item	ITEM_SAPPHIRE	사파이어		src/data/items.h	14918	NO_OFFICIAL_ENTRY
+item	ITEM_BERSERK_GENE	분노의유전자		src/data/items.h	15619	NO_OFFICIAL_ENTRY
+item	ITEM_FRESH_START_MOCHI	새출발경단	순백떡	src/data/items.h	15878	DIFF
+item	ITEM_STELLAR_TERA_SHARD	테라피스 스텔라		src/data/items.h	15930	NO_OFFICIAL_ENTRY
+item	ITEM_JUBILIFE_MUFFIN	축복시티머핀		src/data/items.h	15946	NO_OFFICIAL_ENTRY
+item	ITEM_REMEDY	회복약		src/data/items.h	15965	NO_OFFICIAL_ENTRY
+item	ITEM_FINE_REMEDY	좋은회복약		src/data/items.h	15985	NO_OFFICIAL_ENTRY
+item	ITEM_SUPERB_REMEDY	최고회복약		src/data/items.h	16009	NO_OFFICIAL_ENTRY
+item	ITEM_AUX_EVASION	회피의비약		src/data/items.h	16033	NO_OFFICIAL_ENTRY
+item	ITEM_AUX_GUARD	방어의비약		src/data/items.h	16056	NO_OFFICIAL_ENTRY
+item	ITEM_AUX_POWER	공격의비약		src/data/items.h	16080	NO_OFFICIAL_ENTRY
+item	ITEM_AUX_POWERGUARD	공격방어의비약		src/data/items.h	16104	NO_OFFICIAL_ENTRY
+item	ITEM_CHOICE_DUMPLING	선택만두		src/data/items.h	16128	NO_OFFICIAL_ENTRY
+item	ITEM_SWAP_SNACK	교환사탕		src/data/items.h	16142	NO_OFFICIAL_ENTRY
+item	ITEM_TWICE_SPICED_RADISH	두번양념무		src/data/items.h	16156	NO_OFFICIAL_ENTRY
+item	ITEM_POKESHI_DOLL	포켓시인형		src/data/items.h	16171	NO_OFFICIAL_ENTRY
+item	ITEM_GS_BALL	GS볼		src/data/items.h	16189	NO_OFFICIAL_ENTRY
+item	ITEM_FERTILIZER	무럭무럭비료		src/data/items.h	16205	NO_OFFICIAL_ENTRY
+item	ITEM_EXP_SHARE_SMALL	학습장치S	학습장치	src/data/items.h	16220	DIFF
+item	ITEM_HEALING_HEART	힐링하트		src/data/items.h	16236	NO_OFFICIAL_ENTRY
+item	ITEM_INFINITE_REPEL	무한스프레이		src/data/items.h	16253	NO_OFFICIAL_ENTRY
+item	ITEM_INFINITE_RARE_CANDIES	이상한사탕상자		src/data/items.h	16269	NO_OFFICIAL_ENTRY
+item	ITEM_RAINBOW_WING	무지갯빛날개	무지갯빛깃털	src/data/items.h	16361	DIFF
+item	ITEM_SILVER_WING	은빛날개	은빛깃털	src/data/items.h	16408	DIFF
+item	ITEM_RADIO	라디오		src/data/items.h	16437	NO_OFFICIAL_ENTRY
+item	ITEM_ROOM_1_KEY	1호실열쇠		src/data/items.h	16468	NO_OFFICIAL_ENTRY
+item	ITEM_ROOM_2_KEY	2호실열쇠		src/data/items.h	16484	NO_OFFICIAL_ENTRY
+item	ITEM_ROOM_4_KEY	4호실열쇠		src/data/items.h	16500	NO_OFFICIAL_ENTRY
+item	ITEM_ROOM_6_KEY	6호실열쇠		src/data/items.h	16516	NO_OFFICIAL_ENTRY
+item	ITEM_UNUSED_BERRY_1	자뭉열매		src/data/items.h	16532	NO_OFFICIAL_ENTRY
+item	ITEM_UNUSED_BERRY_2	????????		src/data/items.h	16549	NO_OFFICIAL_ENTRY
+item	ITEM_UNUSED_BERRY_3	????????		src/data/items.h	16563	NO_OFFICIAL_ENTRY

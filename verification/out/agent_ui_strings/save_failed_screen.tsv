@@ -1,0 +1,1 @@
+src/save_failed_screen.c	452	CLOCK_RUNNING	baseBlock	saveFailedMessage	'{COLOR RED}오류! 플래시 메모리를\\n찾을 수 없습니다.\\n에뮬레이터에서는 저장 형식을\\nFlash 1Mb/128K로 설정한 뒤\\nROM을 다시 불러와 주세요.\\n\\n실제 기기에서는 카트리지에\\n정상적인 플래시 칩이 없습니다.'

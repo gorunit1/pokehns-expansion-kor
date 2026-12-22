@@ -1,0 +1,5 @@
+src/pokedex.c	682		baseBlock	sText_No0000	'{NO}0000'
+src/pokedex.c	683		baseBlock	sText_No000	'{NO}000'
+src/pokedex.c	685		baseBlock	sText_TenDashes	'----------'
+src/pokedex.c	687		baseBlock	sExpandedPlaceholder_PokedexDescription	''
+src/pokedex.c	823	WIN_FOOTPRINT	baseBlock	sText_TenDashes2	'----------'

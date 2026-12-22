@@ -1,0 +1,2 @@
+src/data/speaker_names.h	3	SP_NAME_MOM		gSpeakerNamesTable	'MOM'
+src/data/speaker_names.h	4	SP_NAME_PLAYER		gSpeakerNamesTable	'{PLAYER}'

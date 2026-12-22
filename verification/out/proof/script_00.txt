@@ -1,0 +1,2175 @@
+## EventTicket_Text_SailHome | /home/user/kor-artifacts/es.flat.s.pre:164227 | px=86
+KO: 좋아! 그럼 돌아가자고!$
+EN: Aye, right, then!\nSail home we will!$
+
+## EventTicket_Text_AsYouLike | /home/user/kor-artifacts/es.flat.s.pre:164230 | px=54
+KO: 그러냐\n뭐 마음대로 해$
+EN: Aye, right, as you like, then.$
+
+## SouthernIsland_Exterior_Text_Sign | /home/user/kor-artifacts/es.flat.s.pre:164238 | px=118
+KO: (기억이 흐려지는 자는\n마음에 새기는 것을 희망한다...)$
+EN: “Those whose memories fade seek to\ncarve them in their hearts…”$
+
+## SlateportCity_BattleTentLobby_Text_TakeChallenge | /home/user/kor-artifacts/es.flat.s.pre:173552 | px=62
+KO: 배틀트레이드에\n도전하겠습니까?$
+EN: Would you like to take the Battle\nSwap challenge?$
+
+## SlateportCity_BattleTentLobby_Text_ExplainSlateportTent | /home/user/kor-artifacts/es.flat.s.pre:173556 | px=121
+KO: 팩토리 배틀텐트에서는\n대여 포켓몬을 빌려서\l배틀트레이드라는 이벤트를\l열고 있습니다!\p우선 배틀트레이드 전용의\n포켓몬 3마리를 빌려드립니다!\p다음은 그 포켓몬을\n써서 싱글배틀을\l치르시면 됩니다!\p훌륭히 배틀에서 승리하면\n싸웠던 트레이너와 포켓몬을\l트레이드할 수 있습니다!\p트레이드와 배틀을 반복해서\n멋지게 3연승을 하시면\l근사한 상품을 드립니다!\p또한 도중에 도전을\n중단하고 싶을 경우에는\l제대로 리포트를 작성하지 않으면\l계속해서 도전할 수 없습니다!\p아무쪼록 주의를 부탁드립니다!$
+EN: Here at the FACTORY BATTLE TENT,\nHere at the SLATEPORT BATTLE TENT,\nwe hold Battle Swap events\lusing rental POKéMON.\pFirst, you will be loaned three\nPOKéMON specifically for this event.\pUsing the supplied rental POKéMON,\nyou must conduct a SINGLE BATTLE.\pIf you win, you are permitted to trade\none of your rental POKéMON.\pRepeat this cycle of battling and\ntrading--if you win three times in\la row, you will earn a fine prize.\pIf you want to interrupt your\nchallenge, please save the game.\pIf you don't save before interrupting,\nyou will be disqualified.$
+
+## SlateportCity_BattleTentLobby_Text_LookForwardToNextVisit | /home/user/kor-artifacts/es.flat.s.pre:173582 | px=133
+KO: 다음번 방문을 기다리고 있겠습니다!$
+EN: We look forward to your next visit.$
+
+## SlateportCity_BattleTentLobby_Text_SaveBeforeChallenge | /home/user/kor-artifacts/es.flat.s.pre:173590 | px=140
+KO: 그럼 도전을 시작하기 전에\n리포트를 작성합니다만 괜찮겠습니까?$
+EN: Before you begin your challenge,\nI need to save data. Is that okay?$
+
+## SlateportCity_BattleTentLobby_Text_StepThisWay | /home/user/kor-artifacts/es.flat.s.pre:173599 | px=82
+KO: 그럼 이쪽으로 오세요!$
+EN: Please step this way.$
+
+## SlateportCity_BattleTentLobby_Text_ReturnRentalMonsSaveResults | /home/user/kor-artifacts/es.flat.s.pre:173602 | px=102
+KO: 수고하셨습니다!\p대여 포켓몬과\n맡아두고 있던 포켓몬을\l교환합니다!\p성적을 리포트에 작성하므로\n잠시 기다려 주십시오!$
+EN: Thank you for participating!\pI will return your POKéMON in exchange\nfor our rental POKéMON.\pI must also save your event results.\nPlease wait.$
+
+## SlateportCity_BattleTentLobby_Text_WonThreeMatchesReturnMons | /home/user/kor-artifacts/es.flat.s.pre:173615 | px=86
+KO: 3연승 축하합니다!\n대여 포켓몬과\l맡아두고 있던 포켓몬을\l교환합니다!\p리포트를 작성하므로\n잠시 기다려 주십시오!$
+EN: Congratulations!\nYou've won three straight matches!\pI will return your POKéMON in exchange\nfor our rental POKéMON.\pI must also save your event results.\nPlease wait.$
+
+## SlateportCity_BattleTentLobby_Text_AwardYouThisPrize | /home/user/kor-artifacts/es.flat.s.pre:173623 | px=71
+KO: 3연승을 기념하여\n상품을 선물합니다!$
+EN: In recognition of your 3-win streak,\nwe award you this prize.$
+
+## SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom | /home/user/kor-artifacts/es.flat.s.pre:173627 | px=100
+KO: 어라?\n도구가 가득찬 모양이군요-\p도구를 정리하고 나서\n다시 와 주세요!$
+EN: Oh?\nYou seem to have no room for this.\pPlease make room in your BAG and\nlet me know.$
+
+## SlateportCity_BattleTentLobby_Text_BeenWaitingForYou | /home/user/kor-artifacts/es.flat.s.pre:173633 | px=79
+KO: 기다리고 있었습니다!\p도전을 재개하기 전에\n리포트를 작성합니다!$
+EN: We've been waiting for you!\pBefore we resume your challenge,\nI must save the game.$
+
+## SlateportCity_BattleTentLobby_Text_DidntSaveBeforeQuitting | /home/user/kor-artifacts/es.flat.s.pre:173638 | px=121
+KO: 손님-!!\p지난번에 종료하기 전에 리포트를\n제대로 작성하지 않으셨죠!\p죄송합니다만\n도전은 무효가 됩니다!$
+EN: I'm sorry to say this, but you didn't\nsave before you quit playing last time.\pAs a result, you have been disqualified\nfrom your challenge.$
+
+## SlateportCity_BattleTentLobby_Text_ExplainBasicRules | /home/user/kor-artifacts/es.flat.s.pre:173662 | px=121
+KO: 배틀트레이드에서 사용할 수 있는\n포켓몬은 3마리까지입니다.\p대여할 때 트레이드할 때\n어느 때라도\l같은 종류의 포켓몬을\l2마리 이상 지닐 수는 없습니다.$
+EN: In a Battle Swap event, you may use\nonly three POKéMON.\pWhether you are renting or swapping,\nyour team may not have two or more\lof the same POKéMON.$
+
+## SlateportCity_BattleTentLobby_Text_ExplainSwapPartnerRules | /home/user/kor-artifacts/es.flat.s.pre:173670 | px=129
+KO: 트레이드할 수 있는 상대는\n당신이 배틀에서\l쓰러뜨린 트레이너입니다.\p트레이드로 받을 수 있는 건\n트레이너가 사용하던 포켓몬입니다.$
+EN: You may swap POKéMON only with\nthe TRAINER you have just defeated.\pYou may swap for only those POKéMON\nused by the beaten TRAINER.$
+
+## SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules | /home/user/kor-artifacts/es.flat.s.pre:173677 | px=108
+KO: 한 번 배틀에서 이길 때마다\n1회에 1마리만 포켓몬을\l트레이드할 수 있습니다.\p1회의 도전으로\n트레이드할 수 있는 건\l2번째의 트레이너까지입니다.$
+EN: After every battle you win, you may\nswap for one of your defeated\lopponent's POKéMON.\pYou will not be able to swap POKéMON\nwith the third TRAINER in the event.$
+
+## SlateportCity_BattleTentLobby_Text_ExplainSwapNotes | /home/user/kor-artifacts/es.flat.s.pre:173685 | px=111
+KO: 트레이드를 할 때에는\n2개 주의할 사항이 있습니다.\p1번째로 트레이드를 할 때는\n상대로부터 받는 포켓몬의\l능력치를 확인할 수 없습니다.\p2번째로 도전을 시작했을 때에\n빌린 대여 포켓몬의 순서가\l트레이드 이후의 배틀에도\l이어지게 됩니다.$
+EN: There are two key points to be aware\nof when swapping POKéMON.\pFirst, when swapping, you can't check\nthe stats of the POKéMON you are\labout to receive.\pSecond, the POKéMON on your team\nare lined up in sequence, depending on\lthe order in which you rented them.\pThis sequence remains unchanged\neven when swaps are made.$
+
+## SlateportCity_BattleTentLobby_Text_ExplainMonRules | /home/user/kor-artifacts/es.flat.s.pre:173696 | px=110
+KO: 배틀텐트 잿빛회장의 포켓몬은\n모두 대여 포켓몬입니다.\p대여 포켓몬의 레벨은\n모두 30입니다.$
+EN: The POKéMON of the SLATEPORT\nBATTLE TENT are all rentals.\pAll rental POKéMON are kept at\nLevel 30.$
+
+## BattleTentLobby_Text_ExplainLevelRules | /home/user/kor-artifacts/es.flat.s.pre:173767 | px=120
+KO: 배틀텐트에서는\n당신의 포켓몬의 레벨에 맞춰서\l대전하는 트레이너의 포켓몬의\l레벨도 바뀝니다.\p하지만 레벨 30보다 낮은 레벨의\n포켓몬을 지닌 트레이너가\l나타날 일은 없습니다.$
+EN: At this BATTLE TENT, the levels of\nyour opponents will be adjusted to\lmatch the levels of your POKéMON.\pHowever, no TRAINER you face will\nhave any POKéMON below Level 30.$
+
+## VerdanturfTown_BattleTentLobby_Text_RulesAreListed | /home/user/kor-artifacts/es.flat.s.pre:173776 | px=75
+KO: 배틀텐트 잔디회장의\n규칙이 적혀 있다!$
+EN: The VERDANTURF BATTLE TENT\nrules are listed.$
+
+## BattleTentLobby_Text_EarnedBattlePoints | /home/user/kor-artifacts/es.flat.s.pre:173780 | px=62
+KO: 배틀포인트를\n{STR_VAR_1}BP 손에 넣었다!$
+
+## Common_Text_ReceivedMon | data/event_scripts.s:1429 | px=50
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_1}{K_EULREUL} 받았다!$
+EN: {PLAYER} received {STR_VAR_1}!$
+
+## Common_Text_PartyIsFull | data/event_scripts.s:1433 | px=122
+KO: 어 이런\n더 이상 포켓몬을 지닐 수 없잖아.$
+EN: Whoa, wait. You can't carry any\nmore POKéMON.$
+
+## gText_SelectWithoutRegisteredItem | data/event_scripts.s:1478 | px=127
+KO: 가방의 도구를 SELECT 버튼에\n등록하면 편리하게 쓸 수 있습니다.$
+EN: An item in the BAG can be\nregistered to SELECT for easy use.$
+
+## gText_SelectWithoutRegisteredHoldItem | data/event_scripts.s:1482 | px=161
+KO: 중요한 물건을 등록하면\nSELECT 버튼을 길게 눌러 쓸 수 있습니다.$
+EN: A KEY ITEM can be registered\nto holding SELECT for easy use.$
+
+## gText_PlayerHouseBootPC | data/event_scripts.s:1495 | px=62
+KO: {PLAYER}{K_EUNNEUN}\nPC 전원을 켰다!$
+EN: {PLAYER} booted up the PC.$
+
+## gText_PlayerWhitedOut | data/event_scripts.s:1506 | px=104
+KO: {PLAYER}에게는 이제\n싸울 수 있는 포켓몬이 없다!\p{PLAYER}{K_EUNNEUN}\n눈앞이 하얘졌다!$
+EN: {PLAYER} is out of usable\nPOKéMON!\p{PLAYER} whited out!$
+
+## gText_PokerusExplanation | data/event_scripts.s:1573 | px=127
+KO: 맡겨 주신 포켓몬에\n포켓러스가 붙어 있는 것 같습니다.\p자세한 것은 알 수 없지만\n포켓러스라고 하는 것은\l포켓몬에 붙는\l작은 생명체라고 합니다.\p이것이 붙어 있는 동안\n포켓몬이 잘 큰다고 합니다.$
+EN: Your POKéMON may be infected with\nPOKéRUS.\pLittle is known about the POKéRUS\nexcept that they are microscopic life-\lforms that attach to POKéMON.\pWhile infected, POKéMON are said to\ngrow exceptionally well.$
+
+## gText_PlayerFoundOneTMHM | data/event_scripts.s:1619 | px=53
+KO: {PLAYER}{K_EUNNEUN} {STR_VAR_1}\n{STR_VAR_2}{K_EULREUL} 발견했다!$
+EN: {PLAYER} found one {STR_VAR_1}\n{STR_VAR_2}!$
+
+## gText_PlayerFoundTMHMs | data/event_scripts.s:1623 | px=64
+KO: {PLAYER}{K_EUNNEUN} {STR_VAR_1} {STR_VAR_3}개\n{STR_VAR_2}{K_EULREUL} 발견했다!$
+EN: {PLAYER} found {STR_VAR_3} {STR_VAR_1}\n{STR_VAR_2}!$
+
+## gText_LegendaryFlewAway | data/event_scripts.s:1632 | px=90
+KO: {STR_VAR_1}{K_EUNNEUN}\n어딘가로 날아가 버렸다!$
+EN: The {STR_VAR_1} flew away!$
+
+## Alola_Akala_Sign_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:495 | px=32
+KO: 아칼라섬$
+EN: AKALA ISLE$
+
+## Alola_Akala_House_Sign_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:498 | px=94
+KO: 아칼라 별장\p아칼라섬을 찾은 손님들이\n머물 수 있는 곳$
+EN: AKALA VILLA\pA place for visitors to stay while\non AKALA ISLE.$
+
+## Alola_Akala_Natu_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:503 | px=58
+KO: 네이티: 티이이!$
+EN: NATU: TUUUUU!$
+
+## Alola_Akala_OldManOnBench_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:506 | px=129
+KO: 아 오늘은 날씨가\n참 좋지 않니?\p네이티들에게 먹이를 주고 있었는데\n이 녀석이 벤치에 올라와\l내 곁에 앉지 뭐니!$
+EN: Ah the weather is so nice today,\nisn't it?\pI was just feeding the NATU and this\none decided to join me on my bench!$
+
+## Alola_Akala_TotemBattle_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:513 | px=36
+KO: 마그마아!$
+EN: Mortaar!$
+
+## Alola_Akala_TotemBattle_Text_1 | data/maps/AkalaIsle_hns/scripts.inc:516 | px=106
+KO: 주인 마그마번을 쓰러뜨렸다!\n어디론가 달아나 버렸다...$
+EN: Totem MAGMORTAR was defeated!\nIt scampered off somewhere…$
+
+## Alola_Akala_TotemBattle_Text_2 | data/maps/AkalaIsle_hns/scripts.inc:520 | px=28
+KO: 대코오!$
+EN: Prrrob!$
+
+## Alola_Akala_TotemBattle_Text_3 | data/maps/AkalaIsle_hns/scripts.inc:523 | px=106
+KO: 주인 대코파스를 쓰러뜨렸다!\n어디론가 달아나 버렸다...$
+EN: Totem PROBOPASS was defeated!\nIt scampered off somewhere…$
+
+## Alola_Akala_Totem_sign_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:527 | px=108
+KO: 기둥에서 강한 힘이\n뿜어져 나오고 있다...\p기둥을 만져서\n다른 섬으로 이동하겠습니까?$
+EN: The totem is emanating a strong\nenergy…\pTouch the totem to teleport to another\nIsle?$
+
+## Alola_Akala_Totem_sign_Text_1 | data/maps/AkalaIsle_hns/scripts.inc:533 | px=40
+KO: 멜레멜레섬$
+EN: MELEMELE ISLE$
+
+## Alola_Akala_Totem_sign_Text_2 | data/maps/AkalaIsle_hns/scripts.inc:536 | px=40
+KO: 울라울라섬$
+EN: ULA'ULA ISLE$
+
+## Alola_Akala_Totem_sign_Text_3 | data/maps/AkalaIsle_hns/scripts.inc:539 | px=24
+KO: 포니섬$
+EN: PONI ISLE$
+
+## Alola_Akala_Totem_sign_Text_4 | data/maps/AkalaIsle_hns/scripts.inc:542 | px=16
+KO: 취소$
+EN: CANCEL$
+
+## Alola_Akala_Totem_sign_Text_5 | data/maps/AkalaIsle_hns/scripts.inc:545 | px=98
+KO: 신비한 기둥이 서 있다.\n힘이 뿜어져 나오고 있다...$
+EN: A strange totem stands here,\npower is emanating from it…$
+
+## Alola_Akala_BattleVsTapuLele_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:549 | px=36
+KO: 나비나비!$
+EN: Le-Lele!$
+
+## Alola_Akala_TrainerBattleHiker_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:552 | px=78
+KO: 제도의 산을 오르려고\n여기까지 왔다!$
+EN: I came to the ISLES to hike the\nmountains!$
+
+## Alola_Akala_TrainerBattleHiker_Text_1 | data/maps/AkalaIsle_hns/scripts.inc:556 | px=92
+KO: 데굴데굴 굴러떨어지네...$
+EN: And down I tumble…$
+
+## Alola_Akala_TrainerBattleHiker_Text_2 | data/maps/AkalaIsle_hns/scripts.inc:559 | px=98
+KO: 등산은 역시 아칼라섬이지!\p울창한 숲에 험한 산길까지\n모두 갖추고 있거든!$
+EN: AKALA ISLE has the best hiking!\nIt's got lush forests and rugged trails!$
+
+## Alola_Akala_TrainerBattlePicnicker_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:564 | px=94
+KO: 짠! 내가 있는 줄 몰랐지?$
+EN: Ha! Didn't see me, did you?$
+
+## Alola_Akala_TrainerBattlePicnicker_Text_1 | data/maps/AkalaIsle_hns/scripts.inc:567 | px=106
+KO: 기습한다고 언제나\n효과가 굉장한 건 아니구나...$
+EN: I guess the element of surprise isn't\nalways super effective…$
+
+## Alola_Akala_TrainerBattlePicnicker_Text_2 | data/maps/AkalaIsle_hns/scripts.inc:571 | px=112
+KO: 아칼라섬은 숲이 울창해서\n나무 사이에 숨기 좋단 말이야!$
+EN: It's so lush on AKALA ISLE,\nI can easily hide in the trees!$
+
+## Alola_Akala_TrainerBattleCamper_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:575 | px=112
+KO: 주인 포켓몬에게 실력을\n인정받는 건 내가 처음일 거야!$
+EN: I want to be the first to prove myself\nto the Totem POKéMON!$
+
+## Alola_Akala_TrainerBattleCamper_Text_1 | data/maps/AkalaIsle_hns/scripts.inc:579 | px=70
+KO: 쳇 이런 실력으로는\n어림도 없겠어.$
+EN: Drat,\nthat's not going to help my case.$
+
+## Alola_Akala_TrainerBattleCamper_Text_2 | data/maps/AkalaIsle_hns/scripts.inc:583 | px=100
+KO: 앞에 이상한 기둥은 있던데\n주인 포켓몬은 보지 못했어.$
+EN: There's a weird Totem further ahead but\nI haven't seen a Totem POKéMON.$
+
+## Alola_Akala_TrainerBattleSwimmerLand_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:587 | px=113
+KO: 어이! 해변에서는 신발을 벗어!$
+EN: Hey! No shoes on the beach!$
+
+## Alola_Akala_TrainerBattleSwimmerLand_Text_1 | data/maps/AkalaIsle_hns/scripts.inc:590 | px=128
+KO: 아이코...\n이럴 때 구조대는 어디 있는 거야...$
+EN: Ouch,\nwhere's a lifeguard when you need one…$
+
+## Alola_Akala_TrainerBattleSwimmerLand_Text_2 | data/maps/AkalaIsle_hns/scripts.inc:594 | px=109
+KO: 해변은 역시 아칼라섬이지!\n모래는 부드럽고 물도 맑거든!$
+EN: AKALA ISLE has the best beaches!\nIt's got soft sand and clear waters!$
+
+## Alola_Akala_TrainerBattleSwimmerWater_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:598 | px=96
+KO: 비켜 비켜!\n나 지금 왕복 수영 중이야!$
+EN: Out of my way!\nI'm swimming laps!$
+
+## Alola_Akala_TrainerBattleSwimmerWater_Text_1 | data/maps/AkalaIsle_hns/scripts.inc:602 | px=106
+KO: 내가 바라던 휴식은 아닌데...$
+EN: Not the break I was looking for…$
+
+## Alola_Akala_TrainerBattleSwimmerWater_Text_2 | data/maps/AkalaIsle_hns/scripts.inc:605 | px=106
+KO: 해변은 역시 울라울라섬이지!\n다른 말은 다 무시해!$
+EN: ULA'ULA ISLE has the best beaches!\nIgnore anyone who says otherwise!$
+
+## Alola_Akala_TrainerBattleSwimmerWaterM_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:609 | px=106
+KO: 하하! 넌 포켓몬을 타야\n파도타기를 할 수 있는 거야?$
+EN: Hah!\nYou need to ride a POKéMON to surf?$
+
+## Alola_Akala_TrainerBattleSwimmerWaterM_Text_1 | data/maps/AkalaIsle_hns/scripts.inc:613 | px=109
+KO: 직접 헤엄치지만 않았어도\n이길 힘이 남아 있었을 텐데...$
+EN: If I hadn't swam myself\nmaybe I would've had the energy to win…$
+
+## Alola_Akala_TrainerBattleSwimmerWaterM_Text_2 | data/maps/AkalaIsle_hns/scripts.inc:617 | px=113
+KO: 이곳의 해류는 거칠어!\p이 제도까지 건너오는 포켓몬은\n정말 힘이 세야 할 거야!$
+EN: The current out here is strong!\nA POKéMON must be really powerful to\lmigrate all the way out to the ISLES!$
+
+## Alola_Akala_Bench_Heal_Text_0 | data/maps/AkalaIsle_hns/scripts.inc:622 | px=65
+KO: 이 벤치에서\n잠시 쉬겠습니까?$
+EN: Would you like to take a rest on this\nbench?$
+
+## Alola_Melemele_BattleMarowak_Text_0 | data/maps/Akala_Cave_hns/scripts.inc:102 | px=36
+KO: 텅구리이!$
+EN: Raah!$
+
+## Alola_Melemele_BattleDugtrio_Text_0 | data/maps/Akala_Cave_hns/scripts.inc:105 | px=36
+KO: 다그다그!$
+EN: Cha-Cha!$
+
+## Alola_AkalaCave_TrainerBattleHiker_Text_0 | data/maps/Akala_Cave_hns/scripts.inc:108 | px=90
+KO: 여기까지 올라왔다면\n너도 제법 튼튼하겠는걸!$
+EN: You must be tough if you made it all the\nway up here!$
+
+## Alola_AkalaCave_TrainerBattleHiker_Text_1 | data/maps/Akala_Cave_hns/scripts.inc:112 | px=63
+KO: 나보다 튼튼하네!$
+EN: Tougher than me!$
+
+## Alola_AkalaCave_TrainerBattleHiker_Text_2 | data/maps/Akala_Cave_hns/scripts.inc:115 | px=95
+KO: 너무 더워서\n등산을 멈춰야 했어.\p누가 꼭대기에 불이라도\n피워놓은 것 같더라니까...$
+EN: I had to stop climbing because it was\ngetting far too hot.\pIt's like someone's got a fire going\nup on the peak…$
+
+## Alola_AkalaCave_TrainerBattlePicnicker_Text_0 | data/maps/Akala_Cave_hns/scripts.inc:121 | px=92
+KO: 너무 많이 걸어서 지쳤어.\n한번 승부하자!$
+EN: I'm tired from all this walking,\nlet's have a battle!$
+
+## Alola_AkalaCave_TrainerBattlePicnicker_Text_1 | data/maps/Akala_Cave_hns/scripts.inc:125 | px=90
+KO: 후아 기분이 상쾌해졌어!$
+EN: Well that was refreshing!$
+
+## Alola_AkalaCave_TrainerBattlePicnicker_Text_2 | data/maps/Akala_Cave_hns/scripts.inc:128 | px=124
+KO: 평소에는 이 정도로 지치지 않는데\n동굴이 더워서 힘이 다 빠져!$
+EN: I'm usually not this tired but\nthe heat in this cave is exhausting!$
+
+## Alola_AkalaCave_TrainerBattleCamper_Text_0 | data/maps/Akala_Cave_hns/scripts.inc:132 | px=82
+KO: 이것 좀 봐!\n강한 포켓몬을 잡았어!$
+EN: Check me out!\nI caught some strong POKéMON!$
+
+## Alola_AkalaCave_TrainerBattleCamper_Text_1 | data/maps/Akala_Cave_hns/scripts.inc:136 | px=59
+KO: 나쁘지는 않지만\n아직 부족해!$
+EN: Not bad,\nbut not good enough!$
+
+## Alola_AkalaCave_TrainerBattleCamper_Text_2 | data/maps/Akala_Cave_hns/scripts.inc:140 | px=60
+KO: 여기 덥지 않아?\n나만 그런가?$
+EN: Is it warm in here or is it just me?$
+
+## Alola_AkalaForest_TrainerBattleBugCatcher1_Text_0 | data/maps/Akala_Forest_hns/scripts.inc:62 | px=113
+KO: 이 제도의 멋진 벌레포켓몬들을\n좀 보라고!$
+EN: Look at all the cool bugs here on the \nISLES!$
+
+## Alola_AkalaForest_TrainerBattleBugCatcher1_Text_1 | data/maps/Akala_Forest_hns/scripts.inc:66 | px=55
+KO: 아프잖아, 잉...$
+EN: Ouch, that stung!$
+
+## Alola_AkalaForest_TrainerBattleBugCatcher1_Text_2 | data/maps/Akala_Forest_hns/scripts.inc:69 | px=141
+KO: 이 제도는 다른 땅과 멀리 떨어져 있어.\p그래서 벌레포켓몬들이\n이곳 환경에 적응한 거겠지.$
+EN: The ISLES are far away from other land,\nso Bug-type POKéMON here must have\ladapted to the environment.$
+
+## Alola_AkalaForest_TrainerBattleBugCatcher2_Text_0 | data/maps/Akala_Forest_hns/scripts.inc:74 | px=77
+KO: 내가 뭘 잡았는지 봐!$
+EN: Look at what I caught!$
+
+## Alola_AkalaForest_TrainerBattleBugCatcher2_Text_1 | data/maps/Akala_Forest_hns/scripts.inc:77 | px=55
+KO: 아야 따끔하네!$
+EN: Awh, that bites!$
+
+## Alola_AkalaForest_TrainerBattleBugCatcher2_Text_2 | data/maps/Akala_Forest_hns/scripts.inc:80 | px=108
+KO: 알로라제도는 기후가\n조금 다르잖아...\p그래서 이곳에는 특이한\n벌레포켓몬들이 있는 걸 거야.$
+EN: The climate is a bit different on the\nALOLA ISLES…\pI'm sure that's why there are some\nunique Bug-type POKéMON here.$
+
+## Alola_Akala_BattleRaichu_Text_0 | data/maps/Akala_Forest_hns/scripts.inc:87 | px=58
+KO: 라이츄: 라이츄!$
+EN: Gaaah!$
+
+## Alola_Akala_House_OldWoman_Text_0 | data/maps/Akala_House_hns/scripts.inc:13 | px=94
+KO: 매일 남편에게 네이티한테\n먹이를 주지 말라고 해도\l도통 듣지를 않아!\p언젠가는 그 녀석을\n집에 데려올 게 뻔해!$
+EN: I tell my husband everyday not to feed\nthe NATU, but he never listens!\pOne day he'll bring one of those darn\nthings home, I just know it!$
+
+## Alola_MelemeleSea_TrainerBattleSwimmer_Text_0 | data/maps/AlolaWater_hns/scripts.inc:12 | px=101
+KO: 끝없이 바다가 펼쳐져 있네!$
+EN: So much open water here!$
+
+## Alola_MelemeleSea_TrainerBattleSwimmer_Text_1 | data/maps/AlolaWater_hns/scripts.inc:15 | px=68
+KO: 아야!\n다리에 쥐가 났어…$
+EN: Ouch,\npulled a hamstring…$
+
+## Alola_MelemeleSea_TrainerBattleSwimmer_Text_2 | data/maps/AlolaWater_hns/scripts.inc:19 | px=130
+KO: 여기는 해류가 아주 거세.\n그래서 강한 포켓몬이 모이는 걸까?$
+EN: There are some strong currents here.\nI think it attracts strong POKéMON!$
+
+## AzaleaTown_Gym_Text_GymStatue | data/maps/AzaleaTown_Gym_hns/scripts.inc:661 | px=83
+KO: 고동마을 포켓몬체육관$
+EN: AZALEA POKéMON GYM$
+
+## AzaleaTown_Gym_Text_GymStatueCertified | data/maps/AzaleaTown_Gym_hns/scripts.inc:664 | px=83
+KO: 고동마을 포켓몬체육관\p관장 호일\n인정 트레이너!\l{PLAYER}$
+EN: AZALEA TOWN POKéMON GYM\pBUGSY'S CERTIFIED TRAINERS:\n{PLAYER}$
+
+## AzaleaTown_Gym_Text_BugsyIntro | data/maps/AzaleaTown_Gym_hns/scripts.inc:670 | px=102
+KO: 호일: 내 이름은 호일!\n벌레포켓몬에 대한 것이라면\l누구한테도 지지 않아!\p누가 뭐라고 하든 장래에는\n벌레포켓몬 연구로\l훌륭한 박사님이 될 거니까!\p그러니까 내\n연구 성과를 보여줄게.$
+EN: I'm BUGSY!\pI never lose when it comes\nto bug POKéMON.\pMy research is going to make me the\nauthority on bug POKéMON!\pLet me demonstrate all I've\nlearned from my studies.$
+
+## AzaleaTown_Gym_Text_BugsyBeaten | data/maps/AzaleaTown_Gym_hns/scripts.inc:680 | px=93
+KO: 호일: 우와 대단해!\n너 포켓몬을 잘 아는구나!\p아-아\n내 연구는 아직 멀었어!\p응! 알았어\n이 배지를 가지고 가!$
+EN: Whoa, amazing! You're an\nexpert on POKéMON!\pMy research isn't complete\nyet.\pOK, you win. Take this\nBADGE.$
+
+## AzaleaTown_Gym_Text_ReceivedHiveBadge | data/maps/AzaleaTown_Gym_hns/scripts.inc:688 | px=85
+KO: {PLAYER}{K_EUNNEUN} 호일에게\n인섹트배지를 받았다!$
+EN: {PLAYER} received HIVEBADGE.$
+
+## AzaleaTown_Gym_Text_HiveBadgeSpeech | data/maps/AzaleaTown_Gym_hns/scripts.inc:692 | px=121
+KO: 호일: 인섹트배지의\n효과는 알고 있니?\p인섹트배지를 달고 있으면\n다른 사람에게 받은 포켓몬이라도\l레벨 30까지의 포켓몬이\l잘 따르게 돼!\p또 풀베기를 배운\n포켓몬은 싸우지 않을 때도\l그 기술을 쓸 수 있어!\p그리고 이것도 가지고 가!$
+EN: Do you know the benefits\nof HIVEBADGE?\pIf you have it, POKéMON up\nto L30 will obey you,\leven traded ones.\pPOKéMON that know CUT will be able\nto use it outside of battle too.\pHere, I also want you to\nhave this.$
+
+## AzaleaTown_Gym_Text_FuryCutterSpeech | data/maps/AzaleaTown_Gym_hns/scripts.inc:704 | px=131
+KO: 기술머신89의 내용물은 유턴이야!\p상대에게 데미지를 준 다음\n같은 턴에 포켓몬을 교체할 수 있지!\p어때 대단하지?\n내가 발견했단다!$
+EN: TM89 contains U-TURN.\pU-TURN lets you do damage and\nswitch your POKéMON in the same\lturn!\pIsn't that great?\nI discovered it!$
+
+## AzaleaTown_Gym_Text_BugsyAdvice | data/maps/AzaleaTown_Gym_hns/scripts.inc:711 | px=100
+KO: 호일: 벌레포켓몬은\n깊이가 있어.\p아직 연구할 것이\n많이 있거든.\p너도 좋아하는 포켓몬\n철저하게 조사해보면 어때?$
+EN: Bug POKéMON are deep. There are\nmany mysteries to be explored.\pStudy your favorites thoroughly.$
+
+## AzaleaTown_Gym_Text_BugCatcherBennySeen | data/maps/AzaleaTown_Gym_hns/scripts.inc:731 | px=98
+KO: 벌레포켓몬은 진화가 빨라!\n알아? 그만큼\l빨리 강해진다는 거야!$
+EN: Bug POKéMON evolve young. So they\nget stronger that much faster.$
+
+## AzaleaTown_Gym_Text_BugCatcherBennyBeaten | data/maps/AzaleaTown_Gym_hns/scripts.inc:736 | px=110
+KO: 진화시킨 것만으로는 안되는가$
+EN: Just evolving isn't enough!$
+
+## AzaleaTown_Gym_Text_BugCatcherBennyAfter | data/maps/AzaleaTown_Gym_hns/scripts.inc:739 | px=77
+KO: 포켓몬은 진화하면\n더 강해져. 정말이야!$
+EN: POKéMON become stronger\nif they evolve. Really!$
+
+## AzaleaTown_Gym_Text_BugCatcherAlSeen | data/maps/AzaleaTown_Gym_hns/scripts.inc:743 | px=98
+KO: 벌레포켓몬은 멋지고 강해!\n내가 증명해 주겠어!$
+EN: Bug POKéMON are cool and tough!\nI'll prove it to you!$
+
+## AzaleaTown_Gym_Text_BugCatcherAlBeaten | data/maps/AzaleaTown_Gym_hns/scripts.inc:747 | px=128
+KO: 네가 얼마나 강한지를 알게 되었다!$
+EN: You proved how tough you are…$
+
+## AzaleaTown_Gym_Text_BugCatcherAlAfter | data/maps/AzaleaTown_Gym_hns/scripts.inc:750 | px=102
+KO: 벌레포켓몬은 이렇게 멋진데\n여자애들은 대부분 싫어해.\p왜 그런지 모르겠어...$
+EN: They're so cool, but most girls\ndon't like bug POKéMON.\pI don't know why…$
+
+## AzaleaTown_Gym_Text_BugCatcherJoshSeen | data/maps/AzaleaTown_Gym_hns/scripts.inc:755 | px=93
+KO: 야돈을 구해줬다고?\n꽤 하는데\p하지만 나의 포켓몬도\n열심히 키워서 꽤 강하지!$
+EN: You saved all the SLOWPOKE?\nWhew, you're mighty!\pBut my grown-up POKéMON are\npretty tough too!$
+
+## AzaleaTown_Gym_Text_BugCatcherJoshBeaten | data/maps/AzaleaTown_Gym_hns/scripts.inc:761 | px=33
+KO: 으으으...$
+EN: Urrgggh!$
+
+## AzaleaTown_Gym_Text_BugCatcherJoshAfter | data/maps/AzaleaTown_Gym_hns/scripts.inc:764 | px=82
+KO: 더 좋은 기술을\n가르쳐야 할 것 같아...$
+EN: I guess I should teach them\nbetter moves…$
+
+## AzaleaTown_Gym_Text_TwinsAmyMay1Seen | data/maps/AzaleaTown_Gym_hns/scripts.inc:768 | px=76
+KO: 루비: 관장님에게 \n도전하는 건가요-?\l그거 무리예요 무리-$
+EN: AMY: Hi! Are you challenging\nthe LEADER? No way!$
+
+## AzaleaTown_Gym_Text_TwinsAmyMay1Beaten | data/maps/AzaleaTown_Gym_hns/scripts.inc:773 | px=103
+KO: 루비와 루미: 에고 에고네요.$
+EN: AMY & MAY: Oh, double\ngoodness!$
+
+## AzaleaTown_Gym_Text_TwinsAmyMay1After | data/maps/AzaleaTown_Gym_hns/scripts.inc:776 | px=118
+KO: 루비: 너 정말 강하구나!\p하지만 호일님은 더 강해!\p호일님의 스라크는 연속자르기를\n쓸수록 위력이 강해져!$
+EN: AMY: You're really strong!\pBut BUGSY's even stronger!\nHis SCYTHER's CUT almost\lalways makes critical hits!$
+
+## AzaleaTown_Gym_Text_TwinsAmyMay2Seen | data/maps/AzaleaTown_Gym_hns/scripts.inc:782 | px=129
+KO: 루미: 관장님을 만나고 싶어?\n행운을 빌어!\p호일님은 정말 강하거든!\p스라크의 연속자르기는 계속 맞으면\n점점 더 아파질 거야!$
+EN: MAY: You want to see the\nLEADER? Good luck!\pBUGSY is so strong!\nHis SCYTHER's CUT always\lseems to crit!$
+
+## AzaleaTown_Gym_Text_TwinsAmyMay2Beaten | data/maps/AzaleaTown_Gym_hns/scripts.inc:789 | px=103
+KO: 루비와 루미: 에고 에고네요.$
+EN: AMY & MAY: Oh, double\ngoodness!$
+
+## AzaleaTown_Gym_Text_TwinsAmyMay2After | data/maps/AzaleaTown_Gym_hns/scripts.inc:792 | px=128
+KO: 루미: 우리 벌레포켓몬이 졌어!\n아쉽다.\p하지만 호일님의 포켓몬은\n지지 않을 거야!\p피콘은 구르기로 불꽃타입이나\n비행타입의 약점을 찌를 수 있거든!$
+EN: MAY: Our bug POKéMON lost!\nOh, what a shame.\pBUGSY's won't lose though!\pHis PINECO makes short work\nof ROCK-type POKéMON!$
+
+## AzaleaTown_Gym_Text_GymGuide | data/maps/AzaleaTown_Gym_hns/scripts.inc:800 | px=143
+KO: 여어, 도전자!\p호일은 어리지만 벌레포켓몬에 대한\n지식만큼은 진짜야.\p내 조언이 없으면 힘들겠지.\p어디 보자... 호일의 피콘은\n바위타입 기술에 약하지만,\p구르기로 불꽃타입이나 비행타입에\n맞설 수 있으니 방심하지 마!\p그리고 스라크의 연속자르기도\n계속 맞지 않도록 조심해! 행운을 빈다!$
+EN: Yo, challenger!\pBUGSY's young, but his knowledge\nof bug POKéMON is for real.\pIt's going to be tough\nwithout my advice.\pLet's see… BUGSY's bagworm POKéMON\nknows a move that covers its\lROCK-type weakness.\pHe's also developed a new verison\nof CUT that is BUG-type.\pOh, and don't forget about those\nnasty critical hits! Good luck!$
+
+## AzaleaTown_Gym_Text_GymGuideWin | data/maps/AzaleaTown_Gym_hns/scripts.inc:812 | px=75
+KO: 제법인데!\n어린 트레이너끼리의\l세찬 배틀...\p포켓몬 세계의\n미래는 밝다!$
+EN: Well done! That was a great\nclash of talented young trainers.\pWith people like you, the\nfuture of POKéMON is bright!$
+
+## CharcoalKiln_Text_Boss1 | data/maps/AzaleaTown_House1_hns/scripts.inc:78 | px=127
+KO: 마을에서 야돈이 사라졌다.\p으-음 숲의 신이\n분노하셨나...?\p뭔가 좋지 않은 징조일지도 모르지.\n이럴 때는 가만히 있는 게 좋아$
+EN: All the SLOWPOKE have disappeared\nfrom the town.\pThe forest's protector may be\nangry with us…\pIt may be a bad omen. We should\nstay in.$
+
+## CharcoalKiln_Text_Boss2 | data/maps/AzaleaTown_House1_hns/scripts.inc:85 | px=76
+KO: 야돈은 돌아왔지만...$
+EN: The SLOWPOKE have returned…$
+
+## CharcoalKiln_Text_Boss3 | data/maps/AzaleaTown_House1_hns/scripts.inc:88 | px=93
+KO: 야돈은 돌아왔지만...\p우리 수습생 녀석이\n너도밤나무숲에서\l아직도 돌아오지 않았어.\p하여튼! 그 게으른 녀석은\n대체 어디 있는 거야!$
+EN: The SLOWPOKE have returned…\pBut my APPRENTICE hasn't come back\nfrom ILEX FOREST.\pWhere in the world is that lazy guy?$
+
+## CharcoalKiln_Text_Boss4 | data/maps/AzaleaTown_House1_hns/scripts.inc:96 | px=129
+KO: 로켓단을 쫓아내고\n너도밤나무숲에 겁도 없이 들어가는\l너의 배짱이 마음에 들었다!\p어떤가! 나와 함께\n수행하지 않겠는가!$
+EN: You chased off TEAM ROCKET and\nwent to ILEX FOREST alone?\pThat takes guts! I like that.\nCome train with us.$
+
+## CharcoalKiln_Text_Apprentice1 | data/maps/AzaleaTown_House1_hns/scripts.inc:103 | px=94
+KO: 어째서 야돈이 사라졌을까\n어디 놀러 갔나?$
+EN: Where have all the SLOWPOKE gone?\pAre they out playing somewhere?$
+
+## CharcoalKiln_Text_Apprentice2 | data/maps/AzaleaTown_House1_hns/scripts.inc:107 | px=63
+KO: 야돈이 돌아왔어!$
+EN: The SLOWPOKE came back!$
+
+## CharcoalKiln_Text_Apprentice3 | data/maps/AzaleaTown_House1_hns/scripts.inc:110 | px=86
+KO: 그건 그렇고 너한테\n답례 안 했나?\p이거 내가 만든 숯이야.\n포켓몬에게 지니게 하면\l불꽃타입 기술의 위력이\l올라가!$
+EN: I'm sorry--I forgot to thank you.\pThis is CHARCOAL that I made.\pFIRE-type POKéMON would be happy\nto hold that.$
+
+## CharcoalKiln_Text_Apprentice4 | data/maps/AzaleaTown_House1_hns/scripts.inc:118 | px=62
+KO: 야돈도 돌아왔고\n파오리도 찾았어.\l너 꽤 멋있구나!$
+EN: The SLOWPOKE came back, and you even\nfound FARFETCH'D.\pYou're the coolest, man!$
+
+## CharcoalKiln_Text_Farfetchd | data/maps/AzaleaTown_House1_hns/scripts.inc:123 | px=60
+KO: 파오리: 파오-리$
+EN: FARFETCH'D: Kwaa!$
+
+## KurtsHouse_Text_BallAnyway | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:212 | px=65
+KO: 그건 그렇고\n볼을 만들어줄까?$
+EN: Anyway, can I make you some BALLS?$
+
+## KurtsHouse_Text_KurtMakingBallsMustWait | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:266 | px=116
+KO: 오호 자네는 누군가?\p그런가 {PLAYER}{K_I}로군.\n볼을 만들어줬으면 하는가?\l미안하지만 그럴 때가 아니야.\p로켓단을 알고 있느냐?\n뭐 몰라도 좋아.\l이야기를 계속하지.\p로켓단은\n포켓몬을 강제로 나쁜 짓에 쓰는\l아무 쓸모없는 녀석들이지.\p3년 전에\n해산했을 텐데...\p어쨌든 그 녀석들이\n우물에서 야돈의 꼬리를\l잘라서 팔고 있어.\p그래서 내가 가서\n좀 혼내주려고 하네!\p좋-아! 기다려라 야돈!\n사나이 강집이 구해주겠다!$
+EN: Hm? Who are you?\p{PLAYER}, eh? You want me to make\nsome BALLS?\pSorry, but that'll have to wait.\pDo you know TEAM ROCKET?\nAh, don't worry.\pI'll tell you anyhow.\pTEAM ROCKET's an evil gang that\nuses POKéMON for their dirty work.\pThey're supposed to have disbanded\nthree years ago.\pAnyway, they're at the WELL,\ncutting off SLOWPOKETAILS to sell!\pSo I'm going to go give them a\nlesson in pain!\pHang on, SLOWPOKE! Old KURT\nis on his way!$
+
+## KurtsHouse_Text_KurtHonoredToMakeBalls | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:287 | px=98
+KO: 강집: 오호 {PLAYER}{K_AYA}!\n우물에서는 정말 훌륭했다!\p나는 네가 마음에 들었다!\p너를 위해서라면 기꺼이\n볼을 만들어주지!\p지금 가지고 있는 것은\n이것뿐이지만\l우선 가져가거라!$
+EN: KURT: Hi, {PLAYER}!\pYou handled yourself like a\nreal hero at the WELL.\pI like your style!\pI would be honored to make\nBALLS for a trainer like you.\pThis is all I have now, \nbut take it.$
+
+## KurtsHouse_Text_KurtBallsFromApricorns | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:297 | px=100
+KO: 강집: 나는 나무열매를 써서\n특제 볼을 만든다.\p각지의 나무를 조사해서\n열매를 모아오면 좋을 게다.\p그러면 내가\n몬스터볼을 만들어주지.$
+EN: KURT: I make BALLS from BERRIES.\pCollect them from trees and bring\n'em to me.\pI'll make POKé BALLS out of them.$
+
+## KurtsHouse_Text_KurtAskYouHaveAnApricorn | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:305 | px=98
+KO: 강집: 오옷\n나무열매를 가지고 있구나!\l좋아 볼을 만들어주지!$
+EN: KURT: You have BERRIES for me?\pFine! I'll turn them into POKé BALLS.$
+
+## KurtsHouse_Text_KurtFinishedPlural | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:313 | px=93
+KO: 강집: {PLAYER}{K_AYA}!\n{STR_VAR_1}{K_IGA} 완성됐다. 가져가거라!$
+EN: KURT: {PLAYER}!\nYour {STR_VAR_1}s are done. Here!$
+
+## KurtsHouse_Text_KurtObtainedPlural | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:317 | px=50
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_1} {STR_VAR_2}개를\l손에 넣었다!$
+EN: {PLAYER} obtained\n{STR_VAR_2} {STR_VAR_1}s!$
+
+## KurtsHouse_Text_KurtFinishedSingular | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:322 | px=93
+KO: 강집: {PLAYER}{K_AYA}!\n{STR_VAR_1}{K_IGA} 완성됐다. 가져가거라!$
+EN: KURT: {PLAYER}!\nYour {STR_VAR_1} is done. Here!$
+
+## KurtsHouse_Text_KurtObtainedSingular | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:326 | px=58
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_1}{K_EULREUL} 손에 넣었다!$
+EN: {PLAYER} obtained\nthe {STR_VAR_1}!$
+
+## KurtsHouse_Text_KurtTurnedOutGreat | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:330 | px=89
+KO: 강집: 잘 만들어졌구먼!\p그것으로 잡을 수 있는지\n포켓몬과 승부해보게!$
+EN: KURT: That turned out great.\pTry catching POKéMON with it.$
+
+## KurtsHouse_Text_KurtWhatIsThat | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:335 | px=84
+KO: 이 이건 뭐지?\p처음 보는 물건이군.\p몬스터볼 같지만\n뭔가 다른 것 같아.\p내가 한번 조사해 주마.$
+EN: Wh-what is that?\pI've never seen one before.\pIt looks a like a POKé BALL, but\nit appears to be something else.\pLet me check it for you.$
+
+## KurtsHouse_Text_KurtThisBallStartedToShake | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:348 | px=101
+KO: {PLAYER}{K_AYA}!\p조사하던 중에\n이 볼이 흔들리기 시작했다!\p분명 무언가가 있겠군!$
+EN: {PLAYER}!\pThis BALL started to shake\nwhile I was checking it.\pThere must be something to this!$
+
+## KurtsHouse_Text_Kurt_Whatwasthat | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:354 | px=93
+KO: 방금 무슨 소리지?!\p밖에 나가서 조사해 보자!$
+EN: What was that sound?!\pLet's go outside to investigate!$
+
+## KurtsHouse_Text_GranddaughterSlowpokeGone | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:358 | px=92
+KO: 야돈이 사라져버렸어...\n어떡해...\l나쁜 사람이 잡아갔을까?$
+EN: The SLOWPOKE are gone… \nWere they taken away by bad people?$
+
+## KurtsHouse_Text_GranddaughterLonely | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:363 | px=101
+KO: 할아버지가 어디 가셨지...?\n나 너무 쓸쓸해...$
+EN: Grandpa's gone… I'm so lonely…$
+
+## KurtsHouse_Text_GranddaughterSlowpokeBack | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:367 | px=85
+KO: 아빠한테 받은\n내 야돈이 돌아왔어!\l꼬리도 다시 자랄 거야!$
+EN: The SLOWPOKE my dad gave me came back!\pIts TAIL is growing back too!$
+
+## KurtsHouse_Text_GranddaughterDad | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:372 | px=105
+KO: 아빠는 실프주식회사에서\n새로운 몬스터볼의\l연구를 하고 계셔\p그동안 나는\n할아버지와 야돈과 집을 지켜$
+EN: Dad works at SILPH where\nhe studies POKé BALLS.\pI have to stay home\nwith Grandpa and SLOWPOKE.$
+
+## KurtsHouse_Text_GranddaughterSound | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:387 | px=75
+KO: 너도밤나무숲에서\n난 소리였을까????$
+EN: Did that sound come from\nILEX FOREST????$
+
+## KurtsHouse_Text_Forest | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:391 | px=92
+KO: 너도밤나무숲엔 가 봤나?\n아주 소란스러운 것 같군.$
+EN: Did you check ILEX FOREST yet?\nIt sounds very restless.$
+
+## KurtsHouse_Text_OakPhoto | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:398 | px=93
+KO: ...젊었을 때의 오박사님?$
+EN: …A young PROF. OAK?$
+
+## KurtsHouse_Text_CelebiStatue | data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc:401 | px=84
+KO: 숲의 신을 기리고 있다.$
+EN: It's a statue of the forest's\nprotector.$
+
+## AzaleaMart_Text_CooltrainerM | data/maps/AzaleaTown_Mart_hns/scripts.inc:20 | px=100
+KO: 너는 수퍼볼을 살 수 있니?\n난 몬스터볼밖에 못 사거든.\p체육관 배지를 모으면\n살 수 있는 도구의 종류가\l늘어난다고 들었어!\p강집 할아버지가 특제 볼을\n만들어주면 좋을 텐데.$
+EN: Are you able to buy a GREAT BALL?\nAll I can buy are POKé BALLS.\pI heard that more items become\navailable to buy when you earn\lGYM BADGES!\pI wish KURT would make me some\nof his custom BALLS.$
+
+## AzaleaMart_Text_BugCatcher | data/maps/AzaleaTown_Mart_hns/scripts.inc:29 | px=116
+KO: 수퍼볼을 사용하면\n몬스터볼 보다도\l포켓몬을 잡기 쉬워져\p하지만 경우에 따라서는\n강집 할아버지의 볼이 제일이지.$
+EN: A GREAT BALL is better for catch-\ning POKéMON than a POKé BALL.\pBut KURT's might be better some-\ntimes.$
+
+## AzaleaPokecenter_Text_Gentleman | data/maps/AzaleaTown_PokemonCenter_hns/scripts.inc:33 | px=111
+KO: 포켓몬에게 비전기술을\n가르쳐 보았나?\p그런 기술은 포켓몬이\n기절해 있어도 사용할 수 있지.$
+EN: Do your POKéMON know HM moves?\pThose moves can be used even if\nyour POKéMON has fainted.$
+
+## AzaleaPokecenter_Text_FishingGuru | data/maps/AzaleaTown_PokemonCenter_hns/scripts.inc:45 | px=97
+KO: 이수재가 만든\n포켓몬 보관 시스템은\p하나의 박스에 포켓몬을\n30마리까지 맡길 수 있어!$
+EN: BILL's PC can store up to 30\nPOKéMON per BOX.$
+
+## AzaleaPokecenter_Text_PokefanF | data/maps/AzaleaTown_PokemonCenter_hns/scripts.inc:51 | px=94
+KO: 너 나무열매라고 아니?\p나무열매를 잘라서\n내용물을 꺼내\l특수한 장치를 넣는단다.\p그러면 포켓몬을\n잡을 수 있게 돼!\p몬스터볼이 팔리기 전까지\n모두 나무열매를 써서\l포켓몬을 잡았었어.$
+EN: Do you know about BERRIES?\pCrack one open, hollow it out and\nfit it with a special device.\pThen you can catch POKéMON with it.\pBefore POKé BALLS were invented,\neveryone used BERRIES.$
+
+## AzaleaTown_Text_RivalBefore | data/maps/AzaleaTown_hns/scripts.inc:344 | px=141
+KO: {RIVAL}: ...물어보고 싶은 게 있다.\p로켓단이\n부활했다는 게 정말이냐?\p뭐!?\n네가 쓰러뜨렸다고?\p거짓말하지 마라.\n그게 정말이라면...\l그 실력을\l나한테 보여봐라!\p$
+EN: …Tell me something.\pIs it true that TEAM ROCKET\nhas returned?\pWhat? You beat them? Hah! Quit\nlying.\pYou're not joking?\nThen let's see how good you are.$
+
+## AzaleaTown_Text_RivalWin | data/maps/AzaleaTown_hns/scripts.inc:356 | px=108
+KO: ...흥!\n쓸모없는 포켓몬이군\p...잘 들어 네가 이긴 것은\n내 포켓몬이 약했기 때문이야.$
+EN: …Humph! Useless POKéMON!\pListen, you. You only won because\nmy POKéMON were weak.$
+
+## AzaleaTown_Text_RivalAfter | data/maps/AzaleaTown_hns/scripts.inc:362 | px=111
+KO: {RIVAL}: ...나는\n약한 녀석이 정말 싫다.\p포켓몬이든지\n트레이너든지...\p나는 강해져서\n약한 녀석들을 전부 없애겠어.\p로켓단도 똑같아.\p한 명 한 명은 약한 주제에\n모여서 잘난 체하고\l훌륭한 척하는\l그런 녀석들을 용서할 수 없어.\p너는 어슬렁거리지 마.\p너 같은 약한 녀석은\n방해만 될 뿐이니까.$
+EN: I hate the weak.\pPOKéMON, trainers. It doesn't\nmatter who or what.\pI'm going to be strong and wipe\nout the weak.\pThat goes for TEAM ROCKET too.\pThey act big and tough in a group.\pBut get them alone, and they're weak.\nI hate them all.\pYou stay out of my way. A weakling\nlike you is only a distraction.$
+
+## AzaleaTown_Text_Rocket1 | data/maps/AzaleaTown_hns/scripts.inc:381 | px=93
+KO: 안은 위험하니까요.\n이렇게 망보고 있답니다.\p크으- 나 좋은 사람이죠?$
+EN: It's unsafe to go in there,\nso I'm standing guard.\pAren't I a good Samaritan?$
+
+## AzaleaTown_Text_Rocket2 | data/maps/AzaleaTown_hns/scripts.inc:386 | px=125
+KO: 너 야돈의 꼬리에 대해 알고 있니?\n소문으로는 맛있다는 것 같아\p이런 좋은 것을 가르쳐 주다니\n크으- 나 좋은 사람이지?$
+EN: Do you know about SLOWPOKETAIL?\nI heard it's tasty!\pAren't you glad I told you that?$
+
+## AzaleaTown_Text_GrampsBefore | data/maps/AzaleaTown_hns/scripts.inc:392 | px=122
+KO: 마을에서 야돈이 사라졌네...\p어디에선가 야돈의 꼬리가\n팔리고 있다는 이야기가 있다지...$
+EN: The SLOWPOKE have disappeared\nfrom town…\pI heard their TAILS are being\nsold somewhere.$
+
+## AzaleaTown_Text_GrampsAfter | data/maps/AzaleaTown_hns/scripts.inc:397 | px=140
+KO: 야돈이 돌아왔네\n뭐 느긋한 야돈이니까\l어디선가 느긋하게 있었을지도 모르지.$
+EN: The SLOWPOKE have returned.\pKnowing them, they could've just\nbeen goofing off somewhere.$
+
+## AzaleaTown_Text_Teacher | data/maps/AzaleaTown_hns/scripts.inc:402 | px=95
+KO: 너도 강집 할아버지에게\n볼을 만들어 달라고 왔니?\l그런 사람 참 많단다.$
+EN: Did you come to get KURT to make\nsome BALLS?\pA lot of people do just that.$
+
+## AzaleaTown_Text_Youngster | data/maps/AzaleaTown_hns/scripts.inc:407 | px=121
+KO: 고동마을을 빠져나가면\n너도밤나무숲이야.\p하지만 가느다란 나무가 방해해서\n앞으로 나아갈 수 없어\p숯전문가의 포켓몬이라면\n가느다란 나무를 벨 수 있을 텐데$
+EN: Cut through AZALEA and you'll be\nin ILEX FOREST.\pBut these skinny trees make it\nimpossible to get through.\pThe CHARCOAL MAN's POKéMON\ncan CUT down trees.$
+
+## AzaleaTown_Text_Slowpoke1 | data/maps/AzaleaTown_hns/scripts.inc:415 | px=53
+KO: 야돈: ...야아?$
+EN: SLOWPOKE:..........\p...............YAWN?$
+
+## AzaleaTown_Text_Kurt1 | data/maps/AzaleaTown_hns/scripts.inc:418 | px=103
+KO: 너도밤나무숲이 소란스럽군!\p무슨 일이지?$
+EN: ILEX FOREST is restless!\pWhat is going on?$
+
+## AzaleaTown_Text_Kurt2 | data/maps/AzaleaTown_hns/scripts.inc:422 | px=67
+KO: {PLAYER}{K_AYA}\nGS볼을 돌려주마!$
+EN: {PLAYER}, here's your GS BALL back!$
+
+## AzaleaTown_Text_Kurt3 | data/maps/AzaleaTown_hns/scripts.inc:426 | px=118
+KO: 너도밤나무숲이 왜 소란스러운지\n보고 와주겠나?$
+EN: Could you go see why ILEX FOREST\nis so restless?$
+
+## AzaleaTown_Text_Sign | data/maps/AzaleaTown_hns/scripts.inc:430 | px=89
+KO: 여기는 고동마을\n사람들과 포켓몬이\l소박하게 살고 있는 마을$
+EN: AZALEA TOWN\nWhere People and POKéMON Live in\lHappy Harmony.$
+
+## AzaleaTown_Text_KurtsHouseSign | data/maps/AzaleaTown_hns/scripts.inc:435 | px=35
+KO: 강집의 집$
+EN: KURT'S HOUSE$
+
+## AzaleaTown_Text_GymSign | data/maps/AzaleaTown_hns/scripts.inc:438 | px=121
+KO: 고동마을 포켓몬체육관\n관장 호일\l걸어 다니는 벌레포켓몬 만물박사$
+EN: AZALEA TOWN\nPOKéMON GYM\pLEADER: BUGSY\pThe Walking Bug POKéMON\nEncyclopedia$
+
+## AzaleaTown_Text_SlowpokeWellSign | data/maps/AzaleaTown_hns/scripts.inc:443 | px=113
+KO: 야돈우물\n다른 이름은 비를 내리는 우물\p이 지방에서는\n야돈이 하품을 할 때마다\l비가 내린다고 믿고 있습니다\p실제로 400년 전\n가뭄 때 모두를 구한 것은\l야돈이 하품을 했기 때문이라고\l당시의 기록에 남아 있습니다$
+EN: SLOWPOKE WELL\pAlso known as the RAINMAKER WELL.\pLocals believe that a SLOWPOKE's\nyawn summons rain.\pRecords show that a SLOWPOKE's\nyawn ended a drought 400 years ago.$
+
+## AzaleaTown_Text_CharcoalKilnSign | data/maps/AzaleaTown_hns/scripts.inc:454 | px=38
+KO: 숯 굽는 집$
+EN: CHARCOAL KILN$
+
+## AzaleaTown_Text_IlexForestSign | data/maps/AzaleaTown_hns/scripts.inc:457 | px=75
+KO: 게이트를 빠져나가면\n바로 너도밤나무숲$
+EN: ILEX FOREST\pEnter through the gate.$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_SetKOTourneyBegin | data/maps/BattleFrontier_BattleArenaBattleRoom/scripts.inc:494 | px=66
+KO: 심판: 연승팀배틀!\n시작---!!$
+EN: REFEREE: Set KO Tourney!\nBegin!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsPlayer | data/maps/BattleFrontier_BattleArenaBattleRoom/scripts.inc:498 | px=68
+KO: 심판: 승자는---!\n{PLAYER}!!$
+EN: REFEREE: The winner is {PLAYER}!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsOpponent | data/maps/BattleFrontier_BattleArenaBattleRoom/scripts.inc:502 | px=68
+KO: 심판: 승자는---!\n{STR_VAR_1}!!$
+EN: REFEREE: The winner is {STR_VAR_1}!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_MonsWillBeRestored | data/maps/BattleFrontier_BattleArenaBattleRoom/scripts.inc:506 | px=87
+KO: 포켓몬의 체력을\n회복시켜 드리겠습니다!$
+EN: Your POKéMON will be restored to\nfull health.$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor2ndOpponent | data/maps/BattleFrontier_BattleArenaBattleRoom/scripts.inc:510 | px=96
+KO: 다음은 2명째 상대입니다!\n준비되셨습니까?$
+EN: Next up, your second opponent!\nAre you ready to move on?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor3rdOpponent | data/maps/BattleFrontier_BattleArenaBattleRoom/scripts.inc:514 | px=96
+KO: 다음은 3명째 상대입니다!\n준비되셨습니까?$
+EN: Next up, your third opponent!\nAre you ready to move on?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_SaveAndShutDown | data/maps/BattleFrontier_BattleArenaBattleRoom/scripts.inc:534 | px=67
+KO: 리포트를 작성하고\n중단할까요?$
+EN: Would you like to save the game and\nshut down now?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_RetireFromChallenge | data/maps/BattleFrontier_BattleArenaBattleRoom/scripts.inc:538 | px=75
+KO: 연승팀배틀의 도전을\n중단할까요?$
+EN: Would you like to retire from your\nSet KO Tourney challenge?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_SavingPleaseWait | data/maps/BattleFrontier_BattleArenaBattleRoom/scripts.inc:542 | px=106
+KO: 리포트를 작성하고 있습니다!\n잠시 기다려 주십시오$
+EN: I am saving your game data.\nPlease wait.$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_PlayerStepForward_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:486 | px=103
+KO: 심판: 트레이너 {PLAYER}!\n앞으로---!$
+EN: REFEREE: TRAINER {PLAYER}!\nStep forward, please!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_OpponentStepForward_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:490 | px=61
+KO: 심판: 트레이너 {STR_VAR_1}!\n앞으로---!$
+EN: REFEREE: TRAINER {STR_VAR_1}!\nStep forward, please!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_SetKOTourneyBegin_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:494 | px=66
+KO: 심판: 연승팀배틀!\n시작---!!$
+EN: REFEREE: Set KO Tourney!\nBegin!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsPlayer_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:498 | px=68
+KO: 심판: 승자는---!\n{PLAYER}!!$
+EN: REFEREE: The winner is {PLAYER}!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsOpponent_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:502 | px=68
+KO: 심판: 승자는---!\n{STR_VAR_1}!!$
+EN: REFEREE: The winner is {STR_VAR_1}!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_MonsWillBeRestored_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:506 | px=86
+KO: 포켓몬의 HP 등을\n회복시켜 드리겠습니다.$
+EN: Your POKéMON will be restored to\nfull health.$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor2ndOpponent_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:510 | px=77
+KO: 다음은 2차전입니다!\n준비되셨습니까?$
+EN: Next up, your second opponent!\nAre you ready to move on?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor3rdOpponent_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:514 | px=77
+KO: 다음은 3차전입니다!\n준비되셨습니까?$
+EN: Next up, your third opponent!\nAre you ready to move on?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor4thOpponent_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:518 | px=77
+KO: 다음은 4차전입니다!\n준비되셨습니까?$
+EN: Next up, your fourth opponent!\nAre you ready to move on?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor5thOpponent_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:522 | px=77
+KO: 다음은 5차전입니다!\n준비되셨습니까?$
+EN: Next up, your fifth opponent!\nAre you ready to move on?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor6thOpponent_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:526 | px=77
+KO: 다음은 6차전입니다!\n준비되셨습니까?$
+EN: Next up, your sixth opponent!\nAre you ready to move on?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor7thOpponent_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:530 | px=77
+KO: 다음은 7차전입니다!\n준비되셨습니까?$
+EN: Next up, your seventh opponent!\nAre you ready to move on?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_SaveAndShutDown_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:534 | px=97
+KO: 리포트를 작성하고\n게임을 중단하시겠습니까?$
+EN: Would you like to save the game and\nshut down now?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_RetireFromChallenge_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:538 | px=67
+KO: 배틀아레나 도전을\n중지하겠습니까?$
+EN: Would you like to retire from your\nSet KO Tourney challenge?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_SavingPleaseWait_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:542 | px=105
+KO: 리포트를 작성하고 있습니다.\n잠시 기다려 주십시오.$
+EN: I am saving your game data.\nPlease wait.$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_RecordLastBattle_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:546 | px=121
+KO: 지금의 배틀을\n프런티어패스에 기록하겠습니까?$
+EN: Would you like to record your last\nbattle on your FRONTIER PASS?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_NowFaceTycoon_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:550 | px=102
+KO: 손님!\p당신의 실력은\n실로 굉장하군요!\p그러니 이쯤에서 한번\n우리들의 대장 아레나캡틴과\l한 수 부탁드립니다!$
+EN: My dear challenger!\pYour skill level is truly astounding!\pWe now would like you to face our\nleader, the ARENA TYCOON!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_PreparedForTycoon_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:558 | px=79
+KO: 아레나캡틴과의 승부!\n각오는 되셨습니까?$
+EN: A battle with the ARENA TYCOON!\nAre you prepared?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_MakeWayForGreta_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:562 | px=97
+KO: 심판: 아레나캡틴! 나리님!\n입장하십니다---!$
+EN: REFEREE: The ARENA TYCOON!\nMake way for GRETA!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureChallenger_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:566 | px=100
+KO: 나리: 안-녕! 잘 부탁해-!!\p... 아니 당신이 도전자야?$
+EN: GRETA: Hey!\nHowdy!\p…Wait, are you the challenger?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_IsThatRight_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:570 | px=109
+KO: 흐-음... 헤-에... 헤에에에...$
+EN: Is that right? Hmm…\nHmhm…$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_YouLookWeakTakeThingsEasy_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:573 | px=112
+KO: 뭐랄까- 솔직히 말해서\n은근 약할 것 같은 느낌인데-\l나하고 배틀해도\l괜찮으려나-?\p으으-음...\p뭐 좋아!\n우선 가볍게 솜씨 좀 봐야겠어!$
+EN: I don't know how to say it, but…\nTo put it bluntly, you look pretty weak.\lAre you sure you're up for me?\pHmm…\pWell, all right!\nWe'll take things easy to start with!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_IgniteMyPassionForBattle_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:582 | px=85
+KO: 자!\n내 투지에 불을 붙여줘!$
+EN: Okay! Let's see you ignite my passion\nfor battle!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureToughAfterAll_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:586 | px=129
+KO: 나리: 어머 잠깐만-!\n당신 엄청나게 강하잖아-!\l마음에 들었어! 프런티어패스 줘봐!$
+EN: GRETA: Ow, wait a second!\nYou are tough after all!\pI like you!\nLet's see your FRONTIER PASS.$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_ReceivedGutsSymbol_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:591 | px=79
+KO: 프런티어패스에\n거츠심볼이 새겨졌다!$
+EN: The Guts Symbol was embossed on\nthe FRONTIER PASS!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_GoingToBeFunNextTime_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:595 | px=77
+KO: 으으-음!\p다음에 만날 때가\n기대되기 시작했어-!$
+EN: Hmm…\pIt's going to be fun the next time!\nI'm looking forward to it!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_GretaLookingForwardToSeeingAgain_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:600 | px=107
+KO: 나리: 안-녕! 오랜만이네-!\n드디어 여기까지 이겨왔구나!\p늦어서 걱정했단 말야-!\n당신과 만나는 걸 엄-청나게!\l기대하고 있었거든-!!$
+EN: GRETA: Hey! Howdy!\nYou finally won your way up to me!\pI was getting worried waiting for you!\nI was really looking forward to seeing\lyou again!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_SoAreYouReady_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:607 | px=76
+KO: ... ... ...\n준비는 다 됐습니까?$
+EN: … … …\nSo, are you ready?$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_WontAllowHalfheartedEffort_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:611 | px=127
+KO: 어중간한 배틀은 용서 안 할 거야!!\n각오하고 있으라고!!$
+EN: I won't allow a halfhearted effort!\nBe ready for a thrashing!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_LetsGetThisStarted_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:615 | px=78
+KO: 이봐 심판!\n얼른 시작하도록 해!!$
+EN: Come on, REFEREE!\nLet's get this started!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_GretaBlownAway_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:619 | px=97
+KO: 나리: 아---! 정말---!!\n얼른 프런티어패스 줘봐!$
+EN: GRETA: Gaaah! Blown away!\nLet's see your FRONTIER PASS!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_GutsSymbolTookGoldenShine_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:623 | px=63
+KO: 거츠심볼이\n금색으로 빛났다!$
+EN: The Guts Symbol took on\na golden shine!$
+
+## BattleFrontier_BattleArenaBattleRoom_Text_IfWeBattleAgainWontLose_hns | data/maps/BattleFrontier_BattleArenaBattleRoom_hns/scripts.inc:627 | px=130
+KO: 으아-아!! 분하다---아!!\p다음에 배틀하게 된다면\n절-대로 지지 않을 거얏! 바이바이!$
+EN: Arrrgh!\nThis is so infuriating!\pIf we ever battle again, I won't lose!\nDon't you forget it! Bye-bye!$
+
+## BattleFrontier_BattleArenaCorridor_Text_PleaseStepIn_hns | data/maps/BattleFrontier_BattleArenaCorridor_hns/scripts.inc:87 | px=109
+KO: 이 앞이 대전의 방입니다!\n부디 안으로 들어가 주십시오!$
+EN: Your battles shall be waged in\nthe next room. Please step in!$
+
+## BattleFrontier_BattleArenaLobby_Text_RulesAreListed | data/maps/BattleFrontier_BattleArenaLobby/scripts.inc:518 | px=66
+KO: 연승팀배틀의\n규칙이 적혀 있다!$
+EN: The Set KO Tourney's rules are listed.$
+
+## BattleFrontier_BattleArenaLobby_Text_ReadWhichHeading | data/maps/BattleFrontier_BattleArenaLobby/scripts.inc:522 | px=92
+KO: 어느 설명을 읽겠습니까?$
+EN: Which heading do you want to read?$
+
+## BattleFrontier_BattleArenaLobby_Text_ExplainBattleRules | data/maps/BattleFrontier_BattleArenaLobby/scripts.inc:525 | px=108
+KO: 연승팀배틀은 보통의 배틀과\n다른 특별한 규칙이 있습니다.\p먼저 1번째 배틀은\n3턴에 끝나게 됩니다.\p3턴에 승부가 나지 않을 때는\n심판에 의한 판정이 납니다.\p판정은 포켓몬의 배틀 방식을\n보고 승패를 결정합니다.\p또 승부가 날 때까지\n포켓몬을 교체할 수 없습니다.$
+EN: The Set KO Tourney has special rules,\nunlike standard battles.\pFirst, one battle lasts only\nthree turns.\pIf the outcome is not decided after\nthree turns, it goes to judging.\pThe REFEREE will choose the winner\nbased on how the POKéMON battled.\pAlso, a POKéMON cannot be switched out\nuntil its battle's outcome is decided.$
+
+## BattleFrontier_BattleArenaLobby_Text_ExplainMindRules | data/maps/BattleFrontier_BattleArenaLobby/scripts.inc:537 | px=129
+KO: 1번째 판정 포인트인\n“마음”은\l공격한 정도를 봅니다.\p얼마나 트레이너가 공격하는 기술로\n명령을 따랐는지에 따라\l평가가 바뀝니다.$
+EN: The first judging factor is “Mind.”\nThis factor evaluates how aggressive\lthe battlers were.\pThe judging is based on how often\nthe TRAINERS ordered the use of\loffensive moves.$
+
+## BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules | data/maps/BattleFrontier_BattleArenaLobby/scripts.inc:545 | px=124
+KO: 2번째 판정 포인트인\n“기술”은 포켓몬의 기술이\l잘 통했는지를 봅니다.\p기술이 성공하면\n평가가 올라갑니다.\p기술이 실패하면\n평가가 떨어집니다.\p게다가 상대에게 기술을 맞혔을 때\n“효과가 굉장하면” 올라가고\l“효과가 별로면” 내려갑니다.\p또 “방어”나 “판별”은\n써도 평가가 오르지 않습니다.\p상대의 “방어”나 “판별”로\n기술을 쓰지 못해도\l평가는 내려가지 않습니다.$
+EN: The second judging factor is “Skill.”\nThis factor evaluates how effectively\lPOKéMON moves were used.\pIf a move worked successfully,\nthe Skill rating goes up.\pIf a move failed, the Skill rating\nis lowered.\pIf it was an offensive move, the Skill\nrating goes up if the move was “super\leffective” and goes down if it was\l“not very effective.”\pThe Skill rating will not go up for\nmoves such as PROTECT and DETECT.\pIf the opponent used PROTECT or\nDETECT, and your POKéMON failed to\lhit with a move, its Skill rating will not\lgo down.$
+
+## BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules | data/maps/BattleFrontier_BattleArenaLobby/scripts.inc:562 | px=128
+KO: 3번째 판정 포인트인\n“몸”은 대전 이후의\l포켓몬의 HP를 봅니다.\p대전이 시작하기 전의\nHP와 비교해\l대전 후의 HP가 얼마나 남았는가로\l평가가 바뀝니다.$
+EN: The third judging factor is “Body.”\nThis factor is based on how much HP\lremained at the end of a battle.\pThe rating takes into account how much\nHP a POKéMON had at the start of\lbattle, and what remained at the end.$
+
+## BattleFrontier_BattleArenaLobby_Text_WelcomeToBattleArena_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:359 | px=129
+KO: 트레이너의 투지를 시험하는 장소!!\p배틀아레나에\n어서 오십시오!\p여기서는 연승팀배틀의\n안내를 하고 있습니다!$
+EN: Where the battling spirit of TRAINERS\nis put to the test!\pI welcome you to the BATTLE ARENA!\pI am your guide to the Set KO Tourney!$
+
+## BattleFrontier_BattleArenaLobby_Text_WishToTakeChallenge_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:366 | px=70
+KO: 그럼 배틀아레나에\n도전하시겠습니까?$
+EN: Now, do you wish to take\nthe BATTLE ARENA challenge?$
+
+## BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:370 | px=92
+KO: 다음에 또 도전해 주시죠.\n기다리고 있겠습니다!$
+EN: We await your challenge on\nanother occasion!$
+
+## BattleFrontier_BattleArenaLobby_Text_ExplainChallenge_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:374 | px=119
+KO: 배틀아레나는 연승팀배틀을\n할 수 있는 시설입니다!\p참가하는 분께서는 출전시킬\n3마리의 포켓몬과 배틀에 내보낼\l순서를 정해 주십시오!\p배틀하는 동안은\n이 순서대로\l포켓몬을 내보내게 됩니다!\p배틀에 한번 내보낸 포켓몬은\n결착이 날 때까지\l교체할 수 없습니다!\p게다가 3턴 이내에\n배틀의 결착이 나지 않는다면\l판정이 나게 됩니다!\p또한 도중에 도전을\n중단하고 싶을 경우에는\l리포트를 작성하지 않으면\l계속해서 도전을 할 수 없으므로\l주의해 주십시오!\p멋지게 7명을 돌파하시면\n배틀포인트를 드립니다!$
+EN: In the BATTLE ARENA, we undertake\nthe Set KO Tourney.\pAll participants enter with a team of\nthree POKéMON.\pThe three POKéMON must be lined up in\nthe order in which they are to appear.\pDuring battle, the POKéMON will appear\none at a time in the preset order.\pOnce a POKéMON enters battle, it must\nremain out until the match is decided.\pIf a match remains undecided in\nthree turns, it goes to judging.\pIf you wish to interrupt your challenge,\nplease save the game.\pIf you don't save, you will not be able\nto continue with your challenge.\pIf you pull off the feat of beating\nseven TRAINERS in succession,\lwe will present you with Battle Points.$
+
+## BattleFrontier_BattleArenaLobby_Text_OkayToSave_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:397 | px=124
+KO: 배틀아레나로 안내하기 전에\n리포트를 작성해도 괜찮겠습니까?$
+EN: Before showing you to the BATTLE\nARENA, you must save. Is that okay?$
+
+## BattleFrontier_BattleArenaLobby_Text_WhichLevelMode_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:401 | px=128
+KO: 배틀아레나에는\n레벨 50과 오픈 레벨이 있습니다만\l어느 쪽으로 입장하겠습니까?$
+EN: The BATTLE ARENA offers two levels\nof challenge, Level 50 and Open Level.\lWhich is your choice?$
+
+## BattleFrontier_BattleArenaLobby_Text_SelectThreeMons_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:406 | px=87
+KO: 그럼 참가할 포켓몬을\n3마리 선택해 주십시오.$
+EN: Very well, now select your\nthree POKéMON, please.$
+
+## BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLvOpen_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:410 | px=109
+KO: 손님!!\p참가할 수 있는 포켓몬이\n3마리는 필요합니다!\p참가하려면\n종류가 다른 포켓몬을\l3마리 준비해 주십시오!\p또한 지니게 할 도구도\n모두 다른 도구로 해주십시오!\p그리고 알{STR_VAR_1}$
+EN: My dear challenger!\pYou do not have the three POKéMON\nrequired for entry.\pTo qualify, you must bring three\ndifferent kinds of POKéMON.\pThey also must not hold the same\nkinds of items.\pEGGS{STR_VAR_1}.$
+
+## BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsEnd_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:421 | px=81
+KO: 준비가 되시면\n다시 찾아와 주십시오.$
+EN: When you have made your preparations,\nplease do return.$
+
+## BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLv50_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:425 | px=109
+KO: 손님!!\p참가할 수 있는 포켓몬이\n3마리는 필요합니다!\p참가하려면 레벨100 이하의\n종류가 다른 포켓몬을\l3마리 준비해 주십시오!\p또한 지니게 할 도구도\n모두 다른 도구로 해주십시오!\p그리고 알{STR_VAR_1}$
+EN: My dear challenger!\pYou do not have the three POKéMON\nrequired for entry.\pTo qualify, you must bring three\ndifferent kinds of POKéMON.\pThe three different POKéMON\nmust all be Level 50 or lower.\pThey also must not hold the same\nkinds of items.\pEGGS{STR_VAR_1}.$
+
+## BattleFrontier_BattleArenaLobby_Text_GuideYouToArena_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:436 | px=67
+KO: 그럼 배틀아레나로\n안내하겠습니다!$
+EN: I shall now guide you to\nthe BATTLE ARENA.$
+
+## BattleFrontier_BattleArenaLobby_Text_DidntSaveBeforeShuttingDown_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:440 | px=135
+KO: 손님!\p지난번 종료하기 전에\n리포트를 제대로 작성하지 않으셨죠?\p유감이지만 이런 경우에는\n도전이 무효가 됩니다!\p다시 처음부터\n도전해 주십시오!!$
+EN: My dear challenger!\pYou did not save the game before\nshutting down, did you?\pIt is unfortunate, but that has\nresulted in your disqualification\lfrom your challenge.\pYou may, of course, start with a fresh\nchallenge.$
+
+## BattleFrontier_BattleArenaLobby_Text_CongratsOnSevenWins_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:449 | px=95
+KO: 7명 돌파를 달성하셨군요.\n정말로 멋졌습니다!$
+EN: We congratulate you for your splendid\nstring of wins over seven TRAINERS!$
+
+## BattleFrontier_BattleArenaLobby_Text_RecordAchievement_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:453 | px=140
+KO: 도전 결과를 기록하겠습니다.\n리포트를 작성하므로 기다려 주십시오.$
+EN: Your achievement will be recorded.\nPlease wait while I save the game.$
+
+## BattleFrontier_BattleArenaLobby_Text_ThankYouWaitWhileSave_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:474 | px=132
+KO: 수고하셨습니다!\p포켓몬 리포트를 작성하고 있습니다.\n전원을 끄지 않도록 해주십시오$
+EN: Thank you so much for participating!\pPlease wait while I save the game.$
+
+## BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge_hns2_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:479 | px=79
+KO: 다음 도전을\n기다리고 있겠습니다!$
+EN: We await your challenge on\nanother occasion!$
+
+## BattleFrontier_BattleArenaLobby_Text_LookingForwardToArrivalSaveGame_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:483 | px=140
+KO: 기다리고 있었습니다!\p배틀아레나로 안내하기 전에\n리포트를 작성하므로 기다려 주십시오.$
+EN: We have been looking forward to\nyour arrival.\pBefore I show you to the BATTLE\nARENA, I must save the game.\lPlease wait.$
+
+## BattleFrontier_BattleArenaLobby_Text_RecordLastMatch_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:488 | px=121
+KO: 배틀아레나에서\n마지막으로 한 배틀을\l프런티어패스에 기록하겠습니까?$
+EN: Shall I record your last BATTLE ARENA\nmatch on your FRONTIER PASS?$
+
+## BattleFrontier_BattleArenaLobby_Text_BadIdeaToNotAttack_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:493 | px=128
+KO: 판정에서 져버렸어...\p방어하기만 해서\n공격하지 못한 게 좋지 않았나 봐...$
+EN: I lost on the REFEREE's decision…\pI don't think it was a good idea to only\nuse defensive moves and not attack…$
+
+## BattleFrontier_BattleArenaLobby_Text_LandingHitsWorked_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:498 | px=125
+KO: 판정에서 이겼어!\p상대 포켓몬에게\n기술을 확실하게 맞춰서 다행이야!$
+EN: I won in judging!\pLanding hits consistently on\nthe opponent's POKéMON worked!$
+
+## BattleFrontier_BattleArenaLobby_Text_MatchWasDeclaredDraw_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:503 | px=93
+KO: 판정으로 무승부가 났어.\p시간이 다 되었을 때\n상대 포켓몬과 남은 HP가\l같았기 때문이지...$
+EN: Our match was declared a draw.\pWhen we ran out of time, both my\nPOKéMON and the opponent's had about\lthe same amount of HP left.$
+
+## BattleFrontier_BattleArenaLobby_Text_OrderOfMonsImportant_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:509 | px=126
+KO: 배틀아레나에서는 포켓몬의 순서가\n엄청 중요해!\p예를 들어 1번째 포켓몬의\n약점이 되는 타입에 대해\p효과가 굉장한 기술을 가지고 있는\n포켓몬을 2번째로 참가시킨다면\l좋은 팀이 될 거라고 생각해!$
+EN: In the BATTLE ARENA, the order of\nPOKéMON is totally important.\pFor example, if your first POKéMON\nhas certain type disadvantages,\ltry making your second POKéMON one\lwith moves that are super effective\lagainst the first one.\pI think that will be a good way of\nmaking an effective team.$
+
+## BattleFrontier_BattleArenaLobby_Text_RulesAreListed_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:518 | px=66
+KO: 연승팀배틀의\n규칙이 적혀 있다!$
+EN: The Set KO Tourney's rules are listed.$
+
+## BattleFrontier_BattleArenaLobby_Text_ReadWhichHeading_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:522 | px=62
+KO: 어느 항목을\n읽으시겠습니까?$
+EN: Which heading do you want to read?$
+
+## BattleFrontier_BattleArenaLobby_Text_ExplainBattleRules_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:526 | px=108
+KO: 연승팀배틀은 보통의 배틀과\n다른 특별한 규칙이 있습니다.\p먼저 1번째 배틀은\n3턴에 끝나게 됩니다.\p3턴에 승부가 나지 않을 때는\n심판에 의한 판정이 납니다.\p판정은 포켓몬의 배틀 방식을\n보고 승패를 결정합니다.\p또 승부가 날 때까지\n포켓몬을 교체할 수 없습니다.$
+EN: The Set KO Tourney has special rules,\nunlike standard battles.\pFirst, one battle lasts only\nthree turns.\pIf the outcome is not decided after\nthree turns, it goes to judging.\pThe REFEREE will choose the winner\nbased on how the POKéMON battled.\pAlso, a POKéMON cannot be switched out\nuntil its battle's outcome is decided.$
+
+## BattleFrontier_BattleArenaLobby_Text_ExplainMindRules_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:538 | px=129
+KO: 1번째 판정 포인트인\n“마음”은\l공격한 정도를 봅니다.\p얼마나 트레이너가 공격하는 기술로\n명령을 따랐는지에 따라\l평가가 바뀝니다.$
+EN: The first judging factor is “Mind.”\nThis factor evaluates how aggressive\lthe battlers were.\pThe judging is based on how often\nthe TRAINERS ordered the use of\loffensive moves.$
+
+## BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:546 | px=123
+KO: 두 번째 판정 기준은 “기술”이야.\p포켓몬의 기술을 얼마나\n효과적으로 썼는지 평가하지.\p기술이 성공하면\n기술점수가 올라가.\p기술이 실패하면\n기술점수가 내려갈 수 있어.\p공격 기술은 “효과가 굉장”하면\n점수가 올라가고\l“효과가 별로”면 점수가 내려가.\p방어나 판별 같은 기술로는\n기술점수가 올라가지 않아.\p상대의 방어나 판별에\n공격이 막힐 수 있으니\l기술 선택에 주의해.$
+EN: The second judging factor is “Skill.”\nThis factor evaluates how effectively\lPOKéMON moves were used.\pIf a move worked successfully,\nthe Skill rating goes up.\pIf a move failed, the Skill rating\nis lowered.\pIf it was an offensive move, the Skill\nrating goes up if the move was “super\leffective” and goes down if it was\l“not very effective.”\pThe Skill rating will not go up for\nmoves such as PROTECT and DETECT.\pIf the opponent used PROTECT or\nDETECT, and your POKéMON failed to\lhit with a move, its Skill rating will not\lgo down.$
+
+## BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:563 | px=128
+KO: 3번째 판정 포인트인\n“몸”은 대전 이후의\l포켓몬의 HP를 봅니다.\p대전이 시작하기 전의\nHP와 비교해\l대전 후의 HP가 얼마나 남았는가로\l평가가 바뀝니다.$
+EN: The third judging factor is “Body.”\nThis factor is based on how much HP\lremained at the end of a battle.\pThe rating takes into account how much\nHP a POKéMON had at the start of\lbattle, and what remained at the end.$
+
+## BattleFrontier_BattleArenaLobby_Text_CongratsOnDefeatingTycoon_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:572 | px=104
+KO: 아레나캡틴에게 승리!\n그리고 7명을 돌파하셨군요!\l정말 훌륭했습니다!$
+EN: A victory snatched from the ARENA\nTYCOON, and a seven-TRAINER sweep!\pWe congratulate you on your most\nsplendid challenge!$
+
+## BattleFrontier_BattleArenaLobby_Text_PleaseAcceptBattlePoints_hns | data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc:577 | px=105
+KO: 끊임없이 도전하는 그 정신에\n경의를 표하며\l배틀포인트를 드리겠습니다!$
+EN: My dear challenger, in recognition of\nyour indefatigable spirit, please\laccept these Battle Point(s).$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_PlayerHasEnteredDome_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:926 | px=58
+KO: {PLAYER}님의\n입장입니다!$
+EN: {PLAYER} has entered the BATTLE DOME!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTrainer_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:930 | px=95
+KO: {STR_VAR_1}전!\p{PLAYER}님 VS\n{STR_VAR_2}님\p지금부터 시작하겠습니다!$
+EN: {STR_VAR_1}\nmatch!\p{PLAYER} versus {STR_VAR_2}!\pLet the battle begin!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsWinner_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:936 | px=105
+KO: {PLAYER}님의 승리입니다!\n축하드립니다!$
+EN: {PLAYER} is the winner!\nCongratulations!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_TrainerIsWinner_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:940 | px=63
+KO: {STR_VAR_2}님의 승리입니다!\n축하드립니다!$
+EN: {STR_VAR_2} is the winner!\nCongratulations!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:944 | px=113
+KO: 배틀토너먼트 레벨 50\n우승자는 {PLAYER}님입니다!\l축하드립니다!$
+EN: {PLAYER} is the Level 50\nBattle Tournament Champion!\pCongratulations!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:949 | px=113
+KO: 배틀토너먼트 오픈 레벨\n우승자는 {PLAYER}님입니다!\l축하드립니다!$
+EN: {PLAYER} is the Open Level\nBattle Tournament Champion!\pCongratulations!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_RefereeDecisionPleaseWait_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:954 | px=102
+KO: 엄청난 일이 일어났습니다!\p더블 녹아웃의 경우\n배틀토너먼트의 규칙에 의해\l판정됩니다.\p잠시 기다려 주십시오...!$
+EN: What an unbelievable finish!\nWe have a double knockout!\pIn this event, the Battle Tournament\nrules call for a REFEREE'S decision.\pPlease wait while the judging\nis under way.$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTrainer_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:961 | px=90
+KO: 심판으로부터\n판정 결과가 나왔습니다!\p승자는\n바로! 바로! 바로!\l{STR_VAR_1}님입니다!\l축하드립니다!$
+EN: The REFEREES have reached\na decision!\pThe winner is…\nOh, my goodness!\lThe winner is {STR_VAR_1}!\lCongratulations!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerPlayer_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:969 | px=90
+KO: 심판으로부터\n판정 결과가 나왔습니다!\p승자는\n바로! 바로! 바로!\l{PLAYER}님입니다!\l축하드립니다!$
+EN: The REFEREES have reached\na decision!\pThe winner is…\nOh, my goodness!\lThe winner is {PLAYER}!\lCongratulations!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_BrightNewHope_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:977 | px=74
+KO: 기대받는 대형 신인!\p$
+EN: The bright new hope!\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_RisingStar_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:981 | px=77
+KO: 더 높은 곳을 향해서!\p$
+EN: The rising star!\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_WillTheyRaceToChampionship_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:985 | px=91
+KO: 한번에 우승까지\n올라갈 수 있을 것인가!?\p$
+EN: Will this TRAINER race to\nthe championship?\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_CanAchieveChampionFirstTry_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:990 | px=118
+KO: 첫 출전 첫 우승의\n위업을 달성할 수 있을 것인가!?\p$
+EN: Can the feat of a championship\non the first try be achieved?\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_CanLossBeAvenged_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:995 | px=126
+KO: 지난번의 리벤지를 할 수 있을까!?\p$
+EN: Can the loss of the last match\nbe avenged?\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_OnFireForChampionship_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:999 | px=86
+KO: 처음으로 우승을 향해서\n불타고 있습니다!\p$
+EN: The TRAINER is on fire for\nthe first championship try!\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_WinHereAdvancesToFinal_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1004 | px=79
+KO: 이 시합에서 이기면\n드디어 결승전입니다!\p$
+EN: A win here means this TRAINER\nadvances to the final!\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_WillLongHeldDreamComeTrue_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1009 | px=123
+KO: 꿈꾸던 우승은 이루어질 것인가!?\p$
+EN: Will the long-held dream of\na championship finally come true?\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_TheInvincibleChampion_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1013 | px=55
+KO: 무적의 챔피언!\p$
+EN: The invincible champion!\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_CanAnyoneHopeToBeatTrainer_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1017 | px=127
+KO: 이 사람을 이길 수 있는 트레이너는\n정말로 있는 걸까요!?\p$
+EN: Can anyone hope to beat this\nTRAINER?\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_DoBattlesExistSolelyForTrainer_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1022 | px=91
+KO: 이 사람을 위해\n이 대회가 있는 걸까요!?\p$
+EN: Do battles exist solely for\nthis TRAINER?\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_CurrentChampAimingToRetainTitle_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1027 | px=91
+KO: 과연 연패가 될 것인가!?\p$
+EN: The current champion aiming to\nretain the title!\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_FormerChampHasReturned_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1031 | px=52
+KO: 돌아왔습니다!\n전 챔피언!\p$
+EN: The former champion has returned!\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_FormerToughnessReturned_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1036 | px=90
+KO: 그 강함이 돌아왔습니다!\p$
+EN: The former toughness has returned!\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_WillDoExpectedAdvanceToFinals_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1040 | px=91
+KO: 결승으로 향하는 건\n역시 이 사람인 걸까요!?\p$
+EN: Will this TRAINER do as expected\nand advance to the finals?\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_WillFormerChampRegainGlory_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1045 | px=86
+KO: 멋지게 부활해서 우승을\n거머쥘 것인가!?\p$
+EN: Will the former champ regain\nlost glory?\p$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_FeelGlowOfTrueMaster_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1050 | px=90
+KO: 왕자의 품격이 느껴진다!$
+EN: Feel the glow of a true master!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_MakeWayForDomeAceTucker_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1053 | px=103
+KO: 그리고... {PLAYER}님의\n기록을 막아설 트레이너는...\p그렇습니다... 그 이름은!!\n배틀돔의 위원장이기도 한!!\l우리들의 돔슈퍼스타!!\l하인즈입니다아------!$
+EN: And now… The TRAINER standing in\n{PLAYER}'s record-setting path…\pYes! The one and only!\nThe BATTLE DOME COMMISSIONER!\lOur very own DOME ACE!\lMake way for TUCKER!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_SpectatorTuckerChant_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1061 | px=102
+KO: 관객: 하인즈!! 하인즈!!\n하인즈!! 하인즈!! 하인즈!!$
+EN: Spectators: TUCKER! TUCKER!\nTUCKER! TUCKER! TUCKER!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_TuckerSilverIntro_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1065 | px=118
+KO: 하인즈: 아하하!!\p들려? 이 커다란 함성이!\n우리들의 시합을 눈앞에 두고\l모두 들떠 있는 거야!!\p아하하!!\p너는 나와 배틀할 생각에\n흥분하고 긴장해서\l부들부들 떨고 있구나!!\p하지만 괜찮아!!\p배틀돔의 일등성!!\n돔슈퍼스타 하인즈의 반짝임으로\l너를 비춰줄 테니까!!$
+EN: TUCKER: Ahahah!\pDo you hear it? This crowd!\nThey're all itching to see our match!\pAhahah!\pI bet you're twitching all over from\nthe tension of getting to battle me!\pBut don't you worry about a thing!\pI'm the no. 1 star of the BATTLE DOME!\nI, TUCKER the DOME ACE, will bathe you\lin my brilliant glow!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_LetsSeeYourStrategy_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1079 | px=81
+KO: 네 전략! 내게 보여줘!$
+EN: Your strategy!\nLet's see it!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_IncredibleVictorIsPlayer_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1082 | px=161
+KO: 이럴 수가------! 이럴 수가------앗!\n배틀에서 이긴 사람은\l{PLAYER}입니다아---!$
+EN: Unbelievable! It's incredible!\nThe victor is {PLAYER}!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_WinnerIsTucker_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1087 | px=111
+KO: 돔슈퍼스타!!\n하인즈의 승리입니다!\p축하드립니다----! 하인즈!!$
+EN: The winner is TUCKER!\nThe DOME ACE has prevailed!\pCongratulations, TUCKER!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_SeeYourFrontierPass_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1092 | px=102
+KO: 하인즈: 규칙은 규칙이니까!\n네 프런티어패스를 빌려줘!!$
+EN: TUCKER: Rules are rules!\nLet me see your FRONTIER PASS.$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_ReceivedTacticsSymbol_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1096 | px=87
+KO: 프런티어패스에\n택틱스심볼이 새겨졌다!$
+EN: The Tactics Symbol was embossed on\nthe FRONTIER PASS!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_WontUnderestimateYouNextTime_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1100 | px=103
+KO: ...... ...... ......\p나는 널 잘못 보고 있었구나.\n다음엔 이렇지 않을 거야...$
+EN: … … … … … …\pI sorely underestimated you. I won't\nmake the same mistake next time…$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_CanWinStreakBeStretched_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1105 | px=111
+KO: 어디까지 이겨 나갈 생각인가?\n관록은 충분!$
+EN: Can the win streak be stretched?\nThe confidence is there!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_LegendHasReturnedDomeAceTucker_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1109 | px=148
+KO: ... 그리고 여러부----운!!\p드디어! 드디어 그 트레이너가\n돌아왔습니다---!\p그렇습니다... 그 트레이너의 이름은---\n우리들의 돔슈퍼스타---!!\l하인즈입니다아------!$
+EN: Ladies and gentlemen!\nBoys, girls, and POKéMON!\pFinally!\nFinally, the legend has returned!\pYes, the name of that legend!\nOur very own DOME ACE!\lIt's none other than TUCKER!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_TuckerGoldIntro_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1117 | px=121
+KO: 하인즈: 우레와도 같은 함성...\n숨이 막히는 것 같은 열기...\l역시 이곳은 굉장하군...\p... 나는 돔슈퍼스타...\n모두의 기대와 존경을 받는 별...\l흘러 사라질 일은 없어...\p더욱더 빛나고! 더욱더 반짝여서!\n이곳에 찾아오는 모든 사람들을\l비추지 않으면 안 돼!!$
+EN: TUCKER: Ah…\nThe pummeling roar of the crowd…\lTheir furnace-like heat of excitement…\lThis is a wonderful place…\pTo the crowd, I am the DOME ACE…\nI represent their hopes and dreams…\lI must never fade from their sight…\pI must burn!\nBrighter and more brilliant!\lI must light all that gather here!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_UnleashAllPowerIPossess_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1128 | px=75
+KO: 자! 내 모든 걸!\n여기에 내보이겠어!!$
+EN: I will unleash all the power that\nI possess! Right here and now!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_NeverLostWhenPowerUnleashed_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1132 | px=118
+KO: 하인즈: 정-말로 멋지군! 너는!!\p모든 걸 쏟아부은 내가\n이길 수 없다니 처음이야!!\p자아! 네 프런티어패스를 줘!!$
+EN: TUCKER: You're genuinely fantastic!\pNever before! I haven't ever lost in the\ntimes I've had to unleash my power.\pYes, quite fantastic!\nYour FRONTIER PASS, please?$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_TacticsSymbolTookGoldenShine_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1138 | px=63
+KO: 택틱스심볼이\n금색으로 빛났다!$
+EN: The Tactics Symbol took on\na golden shine!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_LookForwardToNextEncounter_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1142 | px=117
+KO: 강하고! 무엇보다도 귀여운 너!!\p너에게서 나 같은\n슈퍼스타가 될 수 있는\l가능성을 느낄 수 있어!\l다시 만날 때를 기대할게!!$
+EN: You're strong, but above all,\nyou have a unique charm!\pIn you, I see a definite potential for\na superstar like me.\pI will very much look forward to\nour next encounter!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTucker_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1161 | px=95
+KO: 결승전!\p{PLAYER}님 VS\n돔슈퍼스타 하인즈\p지금부터 시작하겠습니다!$
+EN: The final match!\p{PLAYER} versus the DOME ACE, TUCKER!\pLet the battle begin!$
+
+## BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTucker_hns | data/maps/BattleFrontier_BattleDomeBattleRoom_hns/scripts.inc:1167 | px=126
+KO: 심판으로부터\n판정 결과가 나왔습니다!\p승자는\n바로! 바로! 바로!\l우리들의 슈퍼스타! 하인즈입니다!\p축하합니다! 그리고 고맙습니다!!\n우리들의 돔슈퍼스타 하인즈!!$
+EN: The REFEREES have reached\na decision!\pThe winner is…\nOh, my goodness!\lThe winner is our very own DOME ACE!\lIt's TUCKER!\pCongratulations! And thank you!\nLet's hear it for the DOME ACE, TUCKER!$
+
+## BattleFrontier_BattleDomeLobby_Text_ReceivedPrize | data/maps/BattleFrontier_BattleDomeLobby/scripts.inc:527 | px=50
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_1}{K_EULREUL} 받았다!$
+EN: {PLAYER} received the prize\n{STR_VAR_1}.$
+
+## BattleFrontier_BattleDomeLobby_Text_WelcomeSingleBattle_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:439 | px=125
+KO: 트레이너의 전략을 시험하는 장소!\n배틀돔에 어서 오십시오!\p여기서는\n싱글 배틀토너먼트의\l안내를 하고 있습니다.$
+EN: Where the strategies of TRAINERS\nare put to the test!\pWelcome to the BATTLE DOME!\pI am your guide to the SINGLE BATTLE\nTournament.$
+
+## BattleFrontier_BattleDomeLobby_Text_TakeSinglesChallenge_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:446 | px=75
+KO: 싱글 배틀토너먼트에\n도전하겠습니까?$
+EN: Would you like to challenge\nthe SINGLE BATTLE Tournament?$
+
+## BattleFrontier_BattleDomeLobby_Text_HopeToSeeYouAgain_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:450 | px=111
+KO: 그럼 다음에 또 이용해 주세요.\n기다리고 있겠습니다!$
+EN: We hope to see you again.$
+
+## BattleFrontier_BattleDomeLobby_Text_ExplainSinglesChallenge_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:454 | px=135
+KO: 싱글 배틀토너먼트는\n싱글배틀로 이루어지는\l토너먼트 대회입니다.\p참가하는 분께서는 출전시킬\n포켓몬을 3마리 선택해 주십시오.\p시합에서는 3마리의 지닌 포켓몬에서\n1마리를 대기시키고\l2마리로 대전을 진행합니다.\p내보낼 포켓몬은 대전 상대의\n포켓몬을 잘 보고 선택해 주세요.\p토너먼트를 4회 연속으로 이기면\n훌륭히 우승하게 됩니다.\p배틀포인트를 받을 수 있으므로\n열심히 해주세요!\p또한 도중에 도전을\n중단하고 싶을 경우에는\l제대로 리포트를 작성하지 않으면\l계속해서 도전을 할 수 없으므로\l주의해 주세요!$
+EN: The SINGLE BATTLE Tournament\nis exactly as the name suggests--\la tournament of SINGLE BATTLES.\pAll participating TRAINERS must\nenter three POKéMON each.\pIn each battle, one of the three\nPOKéMON must be held in reserve.\pThe other two POKéMON can battle\none at a time.\pChoose the two battling POKéMON after\nexamining the opponent's trio.\pYou win the tournament by defeating\nfour TRAINERS.\pBattle Points are awarded to\nthe tournament winner.\pIf you want to interrupt your\ntournament, please save the game.\pIf you don't save before interrupting,\nyou will be disqualified.$
+
+## BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:475 | px=124
+KO: 배틀돔로 안내하기 전에\n리포트를 작성해도 괜찮겠습니까?$
+EN: Before I show you to the BATTLE DOME,\nI must save the data. Is that okay?$
+
+## BattleFrontier_BattleDomeLobby_Text_WhichLevelMode_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:479 | px=128
+KO: 토너먼트에는\n레벨 50과 오픈 레벨이 있습니다만\l어느 쪽으로 도전하겠습니까?$
+EN: The tournament offers two levels\nof challenge, Level 50 and Open Level.\lWhich is your choice?$
+
+## BattleFrontier_BattleDomeLobby_Text_SelectThreeMons_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:484 | px=87
+KO: 그럼 참가할 포켓몬을\n3마리 선택해 주십시오.$
+EN: Now select the three POKéMON that\nyou wish to enter, please.$
+
+## BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLvOpen_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:488 | px=109
+KO: 손님!\p참가할 수 있는 포켓몬이\n3마리는 필요합니다!\p또한 지니게 할 도구도\n모두 다른 도구로 해주십시오!\p그리고 알{STR_VAR_1}$
+EN: Excuse me!\pYou don't have three eligible POKéMON.\pAlso, the POKéMON must be holding\ndifferent kinds of items.\pEGGS{STR_VAR_1}.$
+
+## BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsEnd_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:496 | px=81
+KO: 준비되면\n다시 방문해 주십시오.$
+EN: Please come see me when you are ready.$
+
+## BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLv50_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:500 | px=109
+KO: 손님!\p참가할 수 있는 포켓몬이\n3마리는 필요합니다!\p참가하려면 레벨100 이하의\n종류가 다른 포켓몬을\l3마리 준비해 주십시오.\p또한 지니게 할 도구도\n모두 다른 도구로 해주십시오!\p그리고 알{STR_VAR_1}$
+EN: Excuse me!\pYou don't have three eligible POKéMON.\pYou must have three different POKéMON\nof Level 50 or less to enter.\pThey also must be holding different\nkinds of items.\pEGGS{STR_VAR_1}.$
+
+## BattleFrontier_BattleDomeLobby_Text_ShowYouToBattleDome_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:511 | px=60
+KO: 그럼 배틀돔으로\n안내하겠습니다!$
+EN: I will now show you to\nthe BATTLE DOME.$
+
+## BattleFrontier_BattleDomeLobby_Text_DidntSaveBeforeQuitting_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:515 | px=141
+KO: 손님-!!\p지난번에 종료하기 전에\n리포트를 제대로 작성하지 않으셨네요!\p도전은 무효가 됩니다!$
+EN: Excuse me!\pYou didn't save before you quit your\nchallenge last time.\pBecause of that, your challenge so far\nhas been disqualified. Sorry!$
+
+## BattleFrontier_BattleDomeLobby_Text_CongratsForWinningTourney_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:521 | px=67
+KO: 배틀토너먼트 우승\n축하합니다!$
+EN: Congratulations for winning\nyour Battle Tournament!$
+
+## BattleFrontier_BattleDomeLobby_Text_ThankYouForPlaying_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:541 | px=60
+KO: 수고하셨습니다!$
+EN: Thank you for playing!$
+
+## BattleFrontier_BattleDomeLobby_Text_RecordWillBeSaved_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:544 | px=79
+KO: 안내하기 전에\n리포트를 작성합니다!$
+EN: Your record will be saved.\nPlease wait.$
+
+## BattleFrontier_BattleDomeLobby_Text_WeveBeenWaitingForYou_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:548 | px=79
+KO: 기다리고 있었습니다!$
+EN: We've been waiting for you!$
+
+## BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge_hns2_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:551 | px=124
+KO: 배틀돔로 안내하기 전에\n리포트를 작성해도 괜찮겠습니까?$
+EN: Before I show you to the BATTLE DOME,\nI must save the data. Is that okay?$
+
+## BattleFrontier_BattleDomeLobby_Text_WelcomeDoubleBattle_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:555 | px=125
+KO: 트레이너의 전략을 시험하는 장소!\n배틀돔에 어서 오십시오!\p이쪽에서는\n더블 배틀토너먼트의\l안내를 하고 있습니다.$
+EN: Where the strategies of TRAINERS\nare put to the test!\pWelcome to the BATTLE DOME!\pI am your guide to the DOUBLE BATTLE\nTournament.$
+
+## BattleFrontier_BattleDomeLobby_Text_TakeDoublesChallenge_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:562 | px=75
+KO: 더블 배틀토너먼트에\n도전하겠습니까?$
+EN: Would you like to challenge\nthe DOUBLE BATTLE Tournament?$
+
+## BattleFrontier_BattleDomeLobby_Text_ExplainDoublesChallenge_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:566 | px=135
+KO: 더블 배틀토너먼트는\n더블배틀로 이루어지는\l토너먼트 대회입니다.\p참가하는 분께서는 출전시킬\n포켓몬을 3마리 선택해 주십시오.\p시합에서는 3마리의 지닌 포켓몬에서\n1마리를 대기시키고\l2마리로 더블배틀\l대전을 진행합니다.\p내보낼 포켓몬은 대전 상대의\n포켓몬을 잘 보고 선택해 주세요.\p토너먼트를 4회 연속으로 이기면\n훌륭히 우승하게 됩니다.\p배틀포인트를 받을 수 있으므로\n열심히 해주세요!\p또한 도중에 도전을\n중단하고 싶을 경우에는\l제대로 리포트를 작성하지 않으면\l계속해서 도전을 할 수 없으므로\l주의해 주세요!$
+EN: The DOUBLE BATTLE Tournament\nis exactly as the name suggests--\la tournament of DOUBLE BATTLES.\pAll participating TRAINERS must\nenter three POKéMON each.\pIn each battle, one of the three\nPOKéMON must be held in reserve.\pThe remaining two POKéMON must take\npart in a DOUBLE BATTLE.\pChoose the two battling POKéMON after\nexamining the opponent's trio.\pYou win the tournament by defeating\nfour TRAINERS.\pBattle Points are awarded to\nthe tournament winner.\pIf you want to interrupt your\ntournament, please save the game.\pIf you don't save before interrupting,\nyou will be disqualified.$
+
+## BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLv50_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:588 | px=106
+KO: 지난번에 치뤄진 레벨 50\n싱글 배틀토너먼트의 결과다!$
+EN: They're the results of the last\nLevel 50 SINGLE BATTLE Tournament.$
+
+## BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLv50_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:592 | px=106
+KO: 지난번에 치뤄진 레벨 50\n더블 배틀토너먼트의 결과다!$
+EN: They're the results of the last\nLevel 50 DOUBLE BATTLE Tournament.$
+
+## BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLvOpen_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:596 | px=106
+KO: 지난번에 치뤄진 오픈 레벨\n싱글 배틀토너먼트의 결과다!$
+EN: They're the results of the last\nOpen Level SINGLE BATTLE Tournament.$
+
+## BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLvOpen_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:600 | px=106
+KO: 지난번에 치뤄진 오픈 레벨\n더블 배틀토너먼트의 결과다!$
+EN: They're the results of the last\nOpen Level DOUBLE BATTLE Tournament.$
+
+## BattleFrontier_OutsideWest_Text_LongDreamedAboutBattleFrontier_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:612 | px=79
+KO: 배틀프런티어...\n내가 꿈꾸던 곳이야...$
+EN: The BATTLE FRONTIER…\nI've long dreamed about a place like it.$
+
+## BattleFrontier_BattleDomeLobby_Text_WinnersGainReputation_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:626 | px=121
+KO: 배틀돔에서 연패를 계속하게 되면\n그 소문을 듣고\l강한 트레이너가 모여들게 돼.\p연패를 계속해 나가야\n진정한 슈퍼스타라고 할 수 있지!$
+EN: When a TRAINER chains tournament\nwins at the BATTLE DOME, he or she\lgains a reputation as a star.\pTough TRAINERS are drawn by that\nreputation to the BATTLE DOME.\pA true superstar is a TRAINER who\ncan keep winning tournaments.$
+
+## BattleFrontier_BattleDomeLobby_Text_TrashedInFirstRound_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:633 | px=94
+KO: 1차전에서 갑자기\n우승 후보하고 만나버려서\l완전 엉망으로 졌어...$
+EN: I ran into one of the tournament\nfavorites in the very first round.\pOf course I got trashed…$
+
+## BattleFrontier_BattleDomeLobby_Text_NeedToCheckOpponentCarefully_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:638 | px=116
+KO: 이 포켓몬을 대기시켜 놓으면\n이길 수 있으려나-\p시합에 내보낼 포켓몬을 고를 때\n상대의 포켓몬을 잘 보는 건\l정말로 중요해!$
+EN: I would've won if I'd kept this POKéMON\nheld in reserve.\pYou need to check your opponent's\nPOKéMON carefully before choosing\lyour battling POKéMON.$
+
+## BattleFrontier_BattleDomeLobby_Text_CongratsDefeatedTucker_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:645 | px=102
+KO: 축하합니다!\p멋지게 돔슈퍼스타를 이겨서\n배틀토너먼트의\l우승자가 되셨습니다!$
+EN: Congratulations!\pYou defeated the DOME ACE and won\nthe Battle Tournament!$
+
+## BattleFrontier_BattleDomeLobby_Text_AwardTheseBattlePoints_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:651 | px=103
+KO: 정말 아름다웠던 그 전략을\n인정하여\l배틀포인트를 드리겠습니다!$
+EN: In recognition of your strategy--\na thing of beauty it was, too--\lwe award you these Battle Point(s)!$
+
+## BattleFrontier_BattleDomeLobby_Text_RecordLastMatch_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:656 | px=121
+KO: 배틀돔에서\n마지막으로 한 배틀을\l프런티어패스에 기록하겠습니까?$
+EN: Would you like to record your\nlast BATTLE DOME match on your\lFRONTIER PASS?$
+
+## BattleFrontier_BattleDomeLobby_Text_RulesAreListed_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:661 | px=65
+KO: 배틀토너먼트의\n규칙이 적혀 있다.$
+EN: The Battle Tournament rules\nare listed.$
+
+## BattleFrontier_BattleDomeLobby_Text_ReadWhichHeading_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:665 | px=62
+KO: 어느 항목을\n읽으시겠습니까?$
+EN: Which heading do you want to read?$
+
+## BattleFrontier_BattleDomeLobby_Text_ExplainMatchupRules_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:669 | px=124
+KO: 토너먼트의 조합은\n트레이너가 데리고 있는\l포켓몬의 힘을 보고 만들어집니다.\p처음부터 강한 트레이너끼리는\n만나지 않도록 되어있습니다.$
+EN: The tournament matchups are drawn up\nbased on the toughness of POKéMON\lheld by TRAINERS.\pThe matchups avoid having tough\nTRAINERS face each other right away.$
+
+## BattleFrontier_BattleDomeLobby_Text_ExplainTourneyTree_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:676 | px=106
+KO: 토너먼트표는\n시합 전에 대기실에서\l담당자가 보여줄 겁니다.\p토너먼트표에는\n“지난번의 시합 결과”\p“트레이너가 지니고 있는\n  포켓몬의 정보”\p“트레이너의 배틀 방식”\p...등의 정보가 적혀 있으므로\n제대로 보도록 합시다.$
+EN: The tournament chart, or as we call it,\nthe “Tree,” is available for viewing\lin the Waiting Room from any guide.\pThe Tournament Tree will provide\nseveral kinds of data.\pThe data on view includes the previous\ntournament's results, the POKéMON held\lby TRAINERS, and the battle styles of\lTRAINERS.$
+
+## BattleFrontier_BattleDomeLobby_Text_ExplainDoubleKORules_hns | data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc:688 | px=116
+KO: 토너먼트의 시합에서\n같은 턴에 동시에 쓰러진\l더블녹아웃이 되었을 때는\l시합을 보고 있던 심판단에 의한\l판정으로 승자가 결정됩니다.$
+EN: If battling POKéMON faint at the same\ntime--a double KO--in a tournament\lmatch, the REFEREES will review\lthe match and declare the winner.$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound1_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:272 | px=77
+KO: 다음은 1회전입니다!\n준비되셨습니까?$
+EN: Your 1st-round match is next.\nAre you ready?$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound2_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:276 | px=77
+KO: 다음은 2회전입니다!\n준비되셨습니까?$
+EN: Your 2nd-round match is next.\nAre you ready?$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForSemifinals_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:280 | px=87
+KO: 다음은 준결승전입니다!\n준비되셨습니까?$
+EN: Your semifinal match is next.\nAre you ready?$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForFinals_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:284 | px=79
+KO: 다음은 결승전입니다!\n준비되셨습니까?$
+EN: Your final match is next.\nAre you ready?$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_ChooseTwoMons_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:288 | px=122
+KO: 그럼 시합에 내보낼\n포켓몬 2마리를 선택해 주십시오.$
+EN: Please choose the two POKéMON\nthat are to appear in battle.$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_RightThisWay_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:292 | px=93
+KO: 자 어서 이쪽으로 오세요!$
+EN: Right this way, please.$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_RestoreMonsToFullHealth_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:295 | px=98
+KO: 참가해 주셔서 감사합니다!\p포켓몬을\n건강하게 해드리겠습니다.$
+EN: Thank you for competing!\pI'll restore your POKéMON to\nfull health.$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_Round1Complete_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:300 | px=98
+KO: 이걸로 1차전은\n모두 종료되었습니다!\p승리한 팀들을 봐주십시오!$
+EN: All 1st-round matches have been\ncompleted.\pThese are the teams that advanced!$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_Round2Complete_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:305 | px=98
+KO: 이걸로 2차전은\n모두 종료되었습니다!\p승리한 팀들을 봐주십시오!$
+EN: All 2nd-round matches have been\ncompleted.\pThese are the teams that advanced!$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_SemifinalsComplete_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:310 | px=98
+KO: 이걸로 준결승은\n모두 종료되었습니다!\p승리한 팀들을 봐주십시오!$
+EN: All semifinal matches have been\ncompleted.\pThese are the teams that advanced!$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_PlayersNextOpponentIsTrainer_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:336 | px=89
+KO: {PLAYER}님의\n다음 상대는 이분입니다.$
+EN: {PLAYER}'s next opponent\nis this TRAINER.$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound1_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:340 | px=59
+KO: 현재 토너먼트는\n1차전입니다!$
+EN: The tournament is in the 1st round.$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound2_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:344 | px=59
+KO: 현재 토너먼트는\n2차전입니다!$
+EN: The tournament is in the 2nd round.$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInSemifinals_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:348 | px=59
+KO: 현재 토너먼트는\n준결승입니다!$
+EN: The tournament is in the semifinals.$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInFinals_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:352 | px=59
+KO: 현재 토너먼트는\n결승전입니다!$
+EN: The tournament is up to the final.$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_SaveAndQuitGame_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:356 | px=67
+KO: 리포트를 작성하고\n중단할까요?$
+EN: Would you like to save and\nquit the game?$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_RetireYourChallenge_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:360 | px=62
+KO: 배틀돔 도전을\n중지하겠습니까?$
+EN: Would you like to retire from your\nBattle Tournament challenge?$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_SavingDataPleaseWait_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:364 | px=105
+KO: 리포트를 작성하고 있습니다.\n잠시 기다려 주십시오.$
+EN: I am saving your data.\nPlease wait.$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_RecordLastMatch_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:368 | px=121
+KO: 방금 전의 배틀을\n프런티어패스에 기록하겠습니까?$
+EN: Should I record your last match\non your FRONTIER PASS?$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilver_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:372 | px=110
+KO: 결승 진출\n축하합니다.\p다음은 돔슈퍼스타 하인즈님과\n대결하는 결승전입니다!\p준비는 다 되셨습니까?$
+EN: Congratulations for advancing\nto the final match.\pFor the final match, you will challenge\nthe DOME ACE TUCKER.\pAre you ready?$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGold_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:380 | px=110
+KO: 결승 진출\n축하합니다.\p다음은 돔슈퍼스타 하인즈님과\n대결하는 결승전입니다!\p준비는 다 되셨습니까?$
+EN: Congratulations for advancing\nto the final match.\pFor the final match, you will challenge\nthe DOME ACE TUCKER.\pAre you ready?$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilver_hnsShort_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:387 | px=121
+KO: 다음은 하인즈와의 결승전입니다.\n준비되셨습니까?$
+EN: Your final battle against TUCKER is\nnext. Are you ready?$
+
+## BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGold_hnsShort_hns | data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc:392 | px=121
+KO: 다음은 하인즈와의 결승전입니다.\n준비되셨습니까?$
+EN: Your final battle against TUCKER is\nnext. Are you ready?$
+
+## BattleFrontier_BattleFactoryBattleRoom_Text_GetAMoveOn_hns | data/maps/BattleFrontier_BattleFactoryBattleRoom_hns/scripts.inc:242 | px=70
+KO: 자자! 빨리 오라고!$
+EN: Hey, hey!\nGet a move on!$
+
+## BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead_hns | data/maps/BattleFrontier_BattleFactoryBattleRoom_hns/scripts.inc:245 | px=113
+KO: 안녕! 내 이름은 다투라!\n이곳을 맡고 있는\l팩토리책임자다!\p너의 배틀체인지 기록을 봤다.\p요령은 잘 아는 것 같지만\n아직 생각이 딱딱하군!\p잘 들어! 지식은 책을 읽거나\n책상 앞에서 공부하는 것만으로\l얻는 게 아니야.\p그렇게만 해서는…\n아무 쓸모도 없을 수 있어!\p마음과 몸으로 직접\n경험해야 한다고! 알겠나?\p너와 같은 조건으로 싸우겠다.\p나도 렌탈포켓몬을 사용하지!$
+EN: Hey, my name's NOLAND!\nI'm basically in charge of this place,\lwhich is why I'm the FACTORY HEAD!\pI had a look at your Battle Swap data.\pYou seem to have the right idea,\nbut you're still square in your head!\pListen up, okay? Knowledge isn't only\nabout reading books or doing desk work.\pJust doing that sort of thing…\nIt may as well be useless!\pYou have to experience things with\nyour heart and your body, understand?\pI'll take you on under the same\nconditions as you.\pI'll be using rental POKéMON, too!$
+
+## BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn_hns | data/maps/BattleFrontier_BattleFactoryBattleRoom_hns/scripts.inc:262 | px=97
+KO: 있는 지식을 모두 쥐어짜서\n덤벼 봐!$
+EN: Shake out every last bit of your\nknowledge and bring it on!$
+
+## BattleFrontier_BattleFactoryBattleRoom_Text_NolandLetsSeeFrontierPass_hns | data/maps/BattleFrontier_BattleFactoryBattleRoom_hns/scripts.inc:266 | px=71
+KO: 다투라: 좋아!\n프런티어패스 줘봐!$
+EN: NOLAND: Smart going!\nLet's see your FRONTIER PASS.$
+
+## BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedKnowledgeSymbol_hns | data/maps/BattleFrontier_BattleFactoryBattleRoom_hns/scripts.inc:270 | px=87
+KO: 프런티어패스에\n놀리지심볼이 새겨졌다!$
+EN: The Knowledge Symbol was embossed\non the FRONTIER PASS!$
+
+## BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred_hns | data/maps/BattleFrontier_BattleFactoryBattleRoom_hns/scripts.inc:274 | px=101
+KO: 흥... 재밌구만...\p다음에 만날 때는\n나도 진심으로 상대해 주지!\p제대로 공부해 두라고!!$
+EN: Heh…\nYou're a pretty bright spark…\pNext time, I'll come after you hard.\nNo holds barred, understand?\pYou keep up your studies!$
+
+## BattleFrontier_BattleFactoryBattleRoom_Text_HarderLookThanLastTime_hns | data/maps/BattleFrontier_BattleFactoryBattleRoom_hns/scripts.inc:280 | px=115
+KO: 다투라: 안녕! 상태는 어때-?\n제대로 공부하고 있어?\p... 오?\p너 지난번에 봤을 때보다\n좀 더 좋은 얼굴을 하고 있는데!\p이거 기대되는걸-!\n두근거리기 시작했어! 어이!$
+EN: NOLAND: Hey, hey! How's it going?\nYou keeping up with your studies?\p…Oh?\pYou've taken on a harder look than\nthe last time I saw you.\pNow, this should be fun!\nI'm getting excited, hey!$
+
+## BattleFrontier_BattleFactoryBattleRoom_Text_AllRightBringItOn_hns | data/maps/BattleFrontier_BattleFactoryBattleRoom_hns/scripts.inc:289 | px=86
+KO: 좋아!! 진심으로 와라!!$
+EN: All right!\nBring it on!$
+
+## BattleFrontier_BattleFactoryBattleRoom_Text_OutOfMyLeagueLetsSeePass_hns | data/maps/BattleFrontier_BattleFactoryBattleRoom_hns/scripts.inc:292 | px=117
+KO: 다투라: 뭐야 너어-!!\n엄청난 녀석이 되어버렸잖아!\p정말이지 프런티어패스 내놔 봐!$
+EN: NOLAND: What the…\nYou're getting out of my league!\pSheesh!\nLet's see that FRONTIER PASS!$
+
+## BattleFrontier_BattleFactoryBattleRoom_Text_KnowledgeSymbolTookGoldenShine_hns | data/maps/BattleFrontier_BattleFactoryBattleRoom_hns/scripts.inc:297 | px=63
+KO: 놀리지심볼이\n금색으로 빛났다!$
+EN: The Knowledge Symbol took on\na golden shine!$
+
+## BattleFrontier_BattleFactoryBattleRoom_Text_LastTimeILoseToYou_hns | data/maps/BattleFrontier_BattleFactoryBattleRoom_hns/scripts.inc:301 | px=101
+KO: 젠장-!!\p다음엔 절대로 지지 않겠어!\n또 배틀하자고!!$
+EN: Pfft, man!\pThat's absolutely the last time\nI lose to you!\pWe have to do this again, hey?$
+
+## BattleFrontier_BattleFactoryLobby_Text_RulesAreListed | data/maps/BattleFrontier_BattleFactoryLobby/scripts.inc:510 | px=125
+KO: 배틀트레이드의 규칙이 적혀 있다!$
+EN: The Battle Swap rules are listed.$
+
+## BattleFrontier_BattleFactoryLobby_Text_ReadWhichHeading | data/maps/BattleFrontier_BattleFactoryLobby/scripts.inc:513 | px=92
+KO: 어느 설명을 읽겠습니까?$
+EN: Which heading do you want to read?$
+
+## BattleFrontier_BattleFactoryLobby_Text_WelcomeForSingleBattle_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:325 | px=117
+KO: 트레이너의 지능을 시험하는 곳!\p배틀팩토리에 잘 오셨습니다!\p저는 배틀트레이드 싱글 대회의\n안내를 맡고 있습니다.$
+EN: Where the intelligence of TRAINERS\nis put to the test!\pWelcome to the BATTLE FACTORY!\pI am your guide to the Battle Swap\nSingle Tournament.$
+
+## BattleFrontier_BattleFactoryLobby_Text_TakeSinglesChallenge_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:331 | px=86
+KO: 포켓몬 교환 싱글배틀에\n도전하시겠습니까?$
+EN: Would you like to take the Battle\nSwap Single challenge?$
+
+## BattleFrontier_BattleFactoryLobby_Text_ExplainSinglesChallenge_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:335 | px=149
+KO: 배틀트레이드 싱글 대회는\n대여 포켓몬만을 사용한\l싱글배틀 대회입니다.\p먼저 대회 전용 포켓몬\n3마리를 대여해 드립니다.\p대여받은 포켓몬을 사용해서\n싱글배틀을 해주시기 바랍니다.\p배틀에 승리하시면 한 번만\n포켓몬 1마리를 트레이드할 수 있습니다.\p트레이드와 배틀을 반복하면서\n멋지게 7연승을 하면\l배틀포인트를 드립니다!\p또한 도전을\n중단하고 싶을 경우에는\p리포트를 작성하지 않으면\n계속해서 도전을 할 수 없습니다!$
+EN: The Battle Swap Single Tournament\nis a SINGLE BATTLE competition using\lonly rental POKéMON.\pFirst, you will be loaned three\nPOKéMON specifically for this event.\pUsing the supplied rental POKéMON,\nyou must conduct a SINGLE BATTLE.\pIf you win, you are permitted to trade\none of your rental POKéMON.\pRepeat this cycle of battling and\ntrading--if you win seven times in\la row, you will earn Battle Points.\pIf you want to interrupt your\nchallenge, please save the game.\pIf you don't save, you will be\ndisqualified from your challenge.$
+
+## BattleFrontier_BattleFactoryLobby_Text_LookForwardToNextVisit_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:353 | px=59
+KO: 또 이용해주시길\n부탁드립니다.$
+EN: We look forward to your next visit.$
+
+## BattleFrontier_BattleFactoryLobby_Text_WhichLevelMode_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:357 | px=108
+KO: 레벨 50과 오픈 레벨 중\n어느 쪽으로 도전하겠습니까?$
+EN: Which level do you wish to challenge?\nLevel 50 or Open Level?$
+
+## BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:361 | px=140
+KO: 그럼 도전을 시작하기 전에\n리포트를 작성합니다만 괜찮겠습니까?$
+EN: Before you begin your challenge,\nI need to save the game. Is that okay?$
+
+## BattleFrontier_BattleFactoryLobby_Text_StepThisWay_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:370 | px=82
+KO: 그럼 이쪽으로 오세요!$
+EN: Please step this way.$
+
+## BattleFrontier_BattleFactoryLobby_Text_ReturnMons_hnsSaveResults_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:373 | px=137
+KO: 참가해 주셔서 감사합니다!\p렌탈포켓몬을 돌려받고\n맡아두신 포켓몬을 돌려드리겠습니다.\p대회 결과를 기록하겠습니다.\n잠시 기다려 주십시오.$
+EN: Thank you for participating!\pI will return your POKéMON in exchange\nfor our rental POKéMON.\pI must also save the event results.\nPlease wait.$
+
+## BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:385 | px=104
+KO: 축하드립니다!\n포켓몬을 교환하며\l멋지게 7연승을 하셨습니다!$
+EN: Congratulations! You've won seven\nstraight Battle Swap matches!$
+
+## BattleFrontier_BattleFactoryLobby_Text_WaitingForYouToResume_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:402 | px=94
+KO: 기다리고 있었습니다!\p도전을 계속하기 전에\n리포트를 작성하겠습니다.$
+EN: We've been waiting for you!\pBefore we resume your challenge,\nI must save the game.$
+
+## BattleFrontier_BattleFactoryLobby_Text_DidntSaveBeforeQuitting_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:407 | px=141
+KO: 손님-!!\p지난번에 종료하기 전에\n리포트를 제대로 작성하지 않으셨네요!\p도전은 무효가 됩니다!$
+EN: I'm sorry to say this, but you didn't\nsave before you quit playing last time.\pAs a result, you have been disqualified\nfrom your challenge.$
+
+## BattleFrontier_BattleFactoryLobby_Text_WelcomeForDoubleBattle_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:422 | px=117
+KO: 트레이너의 지능을 시험하는 곳!\p배틀팩토리에 잘 오셨습니다!\p저는 배틀트레이드 더블 대회의\n안내를 맡고 있습니다.$
+EN: Where the intelligence of TRAINERS\nis put to the test!\pWelcome to the BATTLE FACTORY!\pI am your guide to the Battle Swap\nDouble Tournament.$
+
+## BattleFrontier_BattleFactoryLobby_Text_TakeDoublesChallenge_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:428 | px=86
+KO: 포켓몬 교환 더블배틀에\n도전하시겠습니까?$
+EN: Would you like to take the Battle\nSwap Double challenge?$
+
+## BattleFrontier_BattleFactoryLobby_Text_ExplainDoublesChallenge_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:432 | px=149
+KO: 배틀트레이드 더블 대회는\n대여 포켓몬만을 사용한\l더블배틀 대회입니다.\p먼저 대회 전용 포켓몬\n3마리를 대여해 드립니다.\p대여받은 포켓몬을 사용해서\n더블배틀을 해주시기 바랍니다.\p배틀에 승리하시면 한 번만\n포켓몬 1마리를 트레이드할 수 있습니다.\p트레이드와 배틀을 반복하면서\n멋지게 7연승을 하면\l배틀포인트를 드립니다!\p또한 도전을\n중단하고 싶을 경우에는\p리포트를 작성하지 않으면\n계속해서 도전을 할 수 없습니다!$
+EN: The Battle Swap Double Tournament\nis a DOUBLE BATTLE competition using\lonly rental POKéMON.\pFirst, you will be loaned three\nPOKéMON specifically for this event.\pUsing the supplied rental POKéMON,\nyou must conduct a DOUBLE BATTLE.\pIf you win, you are permitted to trade\none of your rental POKéMON.\pRepeat this cycle of battling and\ntrading--if you win seven times in\la row, you will earn Battle Points.\pIf you want to interrupt your\nchallenge, please save the game.\pIf you don't save before interrupting,\nyou will be disqualified.$
+
+## BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:450 | px=95
+KO: 팩토리책임자에게서 승리!\n또 7연승 달성을\l축하드립니다!$
+EN: Congratulations for defeating\nthe FACTORY HEAD and winning\lseven matches in a row!$
+
+## BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:455 | px=105
+KO: 풍부한 지식과 뛰어난 지능을\n인정하여\l배틀포인트를 드리겠습니다!$
+EN: In recognition of your wealth of\nknowledge and keen intelligence,\lwe award you these Battle Point(s).$
+
+## BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:460 | px=102
+KO: 대여 포켓몬과\n맡아두고 있던 포켓몬을\l교환합니다!\p성적을 리포트에 작성하므로\n잠시 기다려 주십시오!$
+EN: Let me exchange your POKéMON\nfor our rental POKéMON.\pI need to save the battle data,\nso please wait.$
+
+## BattleFrontier_BattleFactoryLobby_Text_RecordLastMatch_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:467 | px=121
+KO: 배틀팩토리에서\n마지막으로 한 배틀을\l프런티어패스에 기록하겠습니까?$
+EN: Would you like to record your last\nBATTLE FACTORY match on your\lFRONTIER PASS?$
+
+## BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:472 | px=99
+KO: 잠깐! 너!\p포켓몬을 키우지 않아도\n도전할 수 있으니까 쉽네-!\p라고 생각하는 거 아냐?\p여기는 포켓몬과 그 기술에\n관한 지식이 없으면\l이겨나가기 엄-청나게\l힘든 장소라고!!$
+EN: Hi!\nYou, there!\pAre you thinking that the events here\nare easy since you don't need to have\la raised team of POKéMON?\pI wouldn't be too sure about winning\nthat easily.\pIf you don't have thorough knowledge\nabout POKéMON and their moves,\lit will be tough to keep winning.$
+
+## BattleFrontier_BattleFactoryLobby_Text_SwappedForWeakMon_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:482 | px=105
+KO: 종류에 속아서 약한 포켓몬과\n교환해 버렸어...\p완패야...$
+EN: I swapped for a weak POKéMON…\nI thought it was a good kind to have…\pThey wiped the floor with us…$
+
+## BattleFrontier_BattleFactoryLobby_Text_NeedToCheckOpponentsMons_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:487 | px=121
+KO: 안되겠네-!\p트레이너가 좋은 포켓몬을 가지고\n있으면 배틀하는 도중에\l체크해야겠어!$
+EN: Things haven't been going my way\nat all.\pYou need to check your opponent's\nPOKéMON during battle to see if\lthey're any good.$
+
+## BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:493 | px=116
+KO: 여기 스태프 말야 배틀하기 전에\n다음에 싸울 트레이너에 대해\l조금만 알려주잖아-?\p근데 나 어른인데도\n그 녀석들이 하는 설명을\l전혀 못 알아듣겠어.$
+EN: You know how the staff here give you\na few hints about your next opponent?\pWell, I'm a full-grown man, but I have\ntrouble figuring out their hints.$
+
+## BattleFrontier_BattleFactoryLobby_Text_RulesAreListed_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:510 | px=125
+KO: 배틀트레이드의 규칙이 적혀 있다!$
+EN: The Battle Swap rules are listed.$
+
+## BattleFrontier_BattleFactoryLobby_Text_ReadWhichHeading_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:513 | px=62
+KO: 어느 항목을\n읽으시겠습니까?$
+EN: Which heading do you want to read?$
+
+## BattleFrontier_BattleFactoryLobby_Text_ExplainBasicRules_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:517 | px=121
+KO: 배틀트레이드에서 사용할 수 있는\n포켓몬은 3마리까지입니다.\p대여할 때 트레이드할 때\n어느 때라도\l같은 종류의 포켓몬을\l2마리 이상 지닐 수는 없습니다.$
+EN: In a Battle Swap event, you may use\nonly three POKéMON.\pWhether you are renting or swapping,\nyour team may not have two or more\lof the same POKéMON.$
+
+## BattleFrontier_BattleFactoryLobby_Text_ExplainSwapPartnerRules_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:525 | px=129
+KO: 트레이드할 수 있는 상대는\n당신이 배틀에서\l쓰러뜨린 트레이너입니다.\p트레이드로 받을 수 있는 건\n트레이너가 사용하던 포켓몬입니다.$
+EN: You may swap POKéMON only with\nthe TRAINER you have just defeated.\pYou may swap for only those POKéMON\nused by the beaten TRAINER.$
+
+## BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:532 | px=108
+KO: 배틀에서 이길 때마다\n상대 포켓몬 중 1마리와\l교환할 수 있습니다.\p단 7번째 트레이너와는\n포켓몬을 교환할 수 없습니다.$
+EN: After every battle you win, you may\nswap for one of your defeated\lopponent's POKéMON.\pYou will not be able to swap POKéMON\nwith the seventh TRAINER in the event.$
+
+## BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:539 | px=111
+KO: 트레이드를 할 때에는\n2개 주의할 사항이 있습니다.\p1번째로 트레이드를 할 때는\n상대로부터 받는 포켓몬의\l능력치를 확인할 수 없습니다.\p2번째로 도전을 시작했을 때에\n빌린 대여 포켓몬의 순서가\l트레이드 이후의 배틀에도\l이어지게 됩니다.$
+EN: There are two key points to be aware\nof when swapping POKéMON.\pFirst, when swapping, you can't check\nthe stats of the POKéMON you are\labout to receive.\pSecond, the POKéMON on your team\nare lined up in sequence, depending on\lthe order in which you rented them.\pThis sequence remains unchanged\neven when swaps are made.$
+
+## BattleFrontier_BattleFactoryLobby_Text_ExplainOpenLvRules_hns | data/maps/BattleFrontier_BattleFactoryLobby_hns/scripts.inc:550 | px=113
+KO: 오픈 레벨에서는 대여 포켓몬과\n상대 트레이너의 포켓몬 모두\l레벨 100으로 싸웁니다.$
+EN: In the Open Level, the rental POKéMON\nand the opposing TRAINERS' POKéMON\lare all Level 100.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_HoldMonsChooseFromSelection | data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.inc:455 | px=105
+KO: 그럼 먼저 손님의\n포켓몬을 맡고\l포켓몬 대여를 실시합니다!\l잘 생각하고 선택해 주세요!!$
+EN: First, we will hold your POKéMON for\nsafekeeping.\pYou may then choose from our\nselection of POKéMON.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_LetUsRestoreMons | data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.inc:461 | px=122
+KO: 수고하셨습니다!\n포켓몬을 회복시켜 드리겠습니다!$
+EN: Thank you for competing!\nLet us restore your POKéMON!$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor2ndOpponent | data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.inc:465 | px=77
+KO: 다음은 2차전입니다!\n준비되셨습니까?$
+EN: The 2nd match is next!\nAre you ready?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor3rdOpponent | data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.inc:469 | px=77
+KO: 다음은 3차전입니다!\n준비되셨습니까?$
+EN: The 3rd match is next!\nAre you ready?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_SaveAndQuitGame | data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.inc:489 | px=67
+KO: 리포트를 작성하고\n중단할까요?$
+EN: Would you like to save and quit\nthe game?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_RetireFromChallenge | data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.inc:493 | px=75
+KO: 배틀트레이드 도전을\n중지하겠습니까?$
+EN: Would you like to retire from your\nBattle Swap challenge?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_LikeToSwapMon | data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.inc:613 | px=100
+KO: 그럼 배틀을 시작하기 전에\n포켓몬 교환을 하겠습니까?$
+EN: Before starting the battle, would you\nlike to swap a POKéMON?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_YourSwapIsComplete | data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.inc:617 | px=98
+KO: 수고하셨습니다!\n포켓몬 교환이 끝났습니다!$
+EN: Thank you!\nYour POKéMON swap is complete.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_RightThisWay | data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.inc:621 | px=93
+KO: 자 어서 이쪽으로 오세요!$
+EN: Right this way, please!$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_SavingDataPleaseWait | data/maps/BattleFrontier_BattleFactoryPreBattleRoom/scripts.inc:624 | px=105
+KO: 리포트를 작성하고 있습니다.\n잠시 기다려 주십시오$
+EN: I am saving your data.\nPlease wait.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_HoldMonsChooseFromSelection_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:455 | px=105
+KO: 그럼 먼저 손님의\n포켓몬을 맡고\l포켓몬 대여를 실시합니다!\l잘 생각하고 선택해 주세요!!$
+EN: First, we will hold your POKéMON for\nsafekeeping.\pYou may then choose from our\nselection of POKéMON.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_LetUsRestoreMons_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:461 | px=122
+KO: 수고하셨습니다!\n포켓몬을 회복시켜 드리겠습니다!$
+EN: Thank you for competing!\nLet us restore your POKéMON!$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor2ndOpponent_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:465 | px=77
+KO: 다음은 2차전입니다!\n준비되셨습니까?$
+EN: The 2nd match is next!\nAre you ready?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor3rdOpponent_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:469 | px=77
+KO: 다음은 3차전입니다!\n준비되셨습니까?$
+EN: The 3rd match is next!\nAre you ready?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor4thOpponent_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:473 | px=77
+KO: 다음은 4차전입니다!\n준비되셨습니까?$
+EN: The 4th match is next!\nAre you ready?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor5thOpponent_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:477 | px=77
+KO: 다음은 5차전입니다!\n준비되셨습니까?$
+EN: The 5th match is next!\nAre you ready?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor6thOpponent_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:481 | px=77
+KO: 다음은 6차전입니다!\n준비되셨습니까?$
+EN: The 6th match is next!\nAre you ready?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor7thOpponent_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:485 | px=104
+KO: 드디어 다음은 7차전입니다!\n준비되셨습니까?$
+EN: Finally, the 7th match is next!\nAre you ready?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_SaveAndQuitGame_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:489 | px=67
+KO: 리포트를 작성하고\n중단할까요?$
+EN: Would you like to save and quit\nthe game?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_RetireFromChallenge_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:493 | px=89
+KO: 포켓몬 교환 배틀 도전을\n중지하겠습니까?$
+EN: Would you like to retire from your\nBattle Swap challenge?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_InvestigatedUpcomingOpponent_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:497 | px=97
+KO: 자자!\n이번 대전 상대 말입니다만\l저의 조사로는...$
+EN: I've conducted a little investigation\nabout your upcoming opponent.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInNormalType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:502 | px=90
+KO: 아무래도 노말타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the NORMAL type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFireType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:506 | px=90
+KO: 아무래도 불꽃타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the FIRE type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInWaterType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:510 | px=90
+KO: 아무래도 물타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the WATER type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInElectricType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:514 | px=90
+KO: 아무래도 전기타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the ELECTRIC type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGrassType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:518 | px=90
+KO: 아무래도 풀타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the GRASS type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInIceType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:522 | px=90
+KO: 아무래도 얼음타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the ICE type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFightingType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:526 | px=90
+KO: 아무래도 격투타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the FIGHTING type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPoisonType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:530 | px=90
+KO: 아무래도 독타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the POISON type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGroundType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:534 | px=90
+KO: 아무래도 땅타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the GROUND type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFlyingType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:538 | px=90
+KO: 아무래도 비행타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the FLYING type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPsychicType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:542 | px=90
+KO: 아무래도 에스퍼타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the PSYCHIC type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInBugType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:546 | px=90
+KO: 아무래도 벌레타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the BUG type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInRockType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:550 | px=90
+KO: 아무래도 바위타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the ROCK type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGhostType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:554 | px=90
+KO: 아무래도 고스트타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the GHOST type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDragonType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:558 | px=90
+KO: 아무래도 드래곤타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the DRAGON type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDarkType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:562 | px=90
+KO: 아무래도 악타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the DARK type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFairyType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:566 | px=111
+KO: 상대 트레이너는 페어리타입을\n다루는 데 능숙한 것 같습니다.$
+EN: The TRAINER is apparently skilled\nin the handling of the FAIRY type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInSteelType_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:570 | px=90
+KO: 아무래도 강철타입을\n가장 잘 다루는 듯하고...$
+EN: The TRAINER is apparently skilled\nin the handling of the STEEL type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerHasNoClearFavorite_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:574 | px=102
+KO: 아무래도 포켓몬의 타입에는\n구애를 받지 않는 듯하고...$
+EN: The TRAINER appears to have no clear\nfavorites when it comes to type.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleSlowAndSteady_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:578 | px=98
+KO: “차분하고 천천히” 배틀을\n하는 성격인 것 같습니다!$
+EN: The favorite battle style appears to\nbe slow and steady.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleEndurance_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:582 | px=110
+KO: “지금부터 시작이야!” 배틀을\n하는 성격인 것 같습니다!$
+EN: The favorite battle style appears to\nbe one of endurance.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleHighRisk_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:586 | px=120
+KO: “운에 맡기고 단판 승부” 배틀을\n하는 성격인 것 같습니다!$
+EN: The favorite battle style appears to\nbe high risk, high return.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleDependsOnFlow_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:590 | px=93
+KO: “흘러가는 대로” 배틀을\n하는 성격인 것 같습니다!$
+EN: The favorite battle style appears to\ndepend on the battle's flow.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleTotalPreparation_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:594 | px=93
+KO: “준비가 완벽”한 배틀을\n하는 성격인 것 같습니다!$
+EN: The favorite battle style appears to\nbe one based on total preparation.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleWeakenFoe_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:598 | px=126
+KO: “우선은 약하게 만들자...” 배틀을\n하는 성격인 것 같습니다!$
+EN: The favorite battle style appears\nto be weakening the foe to start.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleFlexible_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:602 | px=93
+KO: “임기응변” 배틀을\n하는 성격인 것 같습니다!$
+EN: The favorite battle style appears to\nbe flexibly adaptable to the situation.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleImpossibleToPredict_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:606 | px=93
+KO: “예측 불가능”한 배틀을\n하는 성격인 것 같습니다!$
+EN: The favorite battle style appears to\nbe impossible to predict.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleUnrestrained_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:610 | px=93
+KO: “자유분방”한 배틀을\n하는 성격인 것 같습니다!$
+EN: The favorite battle style appears to\nbe free-spirited and unrestrained.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_LikeToSwapMon_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:614 | px=100
+KO: 그럼 배틀을 시작하기 전에\n포켓몬 교환을 하겠습니까?$
+EN: Before starting the battle, would you\nlike to swap a POKéMON?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_YourSwapIsComplete_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:618 | px=98
+KO: 수고하셨습니다!\n포켓몬 교환이 끝났습니다!$
+EN: Thank you!\nYour POKéMON swap is complete.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_RightThisWay_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:622 | px=82
+KO: 그럼 이쪽으로 오세요!$
+EN: Right this way, please!$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_SavingDataPleaseWait_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:625 | px=105
+KO: 리포트를 작성하고 있습니다.\n잠시 기다려 주십시오.$
+EN: I am saving your data.\nPlease wait.$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_RecordLatestBattle_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:629 | px=121
+KO: 지금의 배틀을\n프런티어패스에 기록하겠습니까?$
+EN: Would you like to record your latest\nbattle on your FRONTIER PASS?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_WaitFewMoments_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:633 | px=82
+KO: 죄송합니다!\n잠시 기다려 주십시오!$
+EN: Excuse me! Excuse me, please!\nMay I get you to wait a few moments?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_UnderstoodSirWillDo_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:637 | px=103
+KO: ... 엇 ... ? ...히익!\n알겠습니다!! 확인했습니다!$
+EN: …Uh-huh? What?! …Whoa!\nUnderstood, sir! Will do!$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_MessageFromHeadComeRightNow_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:641 | px=99
+KO: 아하하... 기다리셨습니다!\p이 시설의 소장이신\n팩토리책임자로부터 연락이\l왔으니 전하겠습니다!\p“좋아! 지금 당장 와라!”\n라고 말씀하셨습니다!$
+EN: Oh, my…\nSorry to keep you waiting!\pI have a message from this facility's\nboss, the FACTORY HEAD.\pHe says, “We're going to do it!\nCome here right now!”$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_PreparedToFaceHead_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:649 | px=111
+KO: 팩토리책임자께서 부르십니다!\n각오는 되셨나요?$
+EN: The FACTORY HEAD is demanding you.\nAre you prepared to face him?$
+
+## BattleFrontier_BattleFactoryPreBattleRoom_Text_CantTellAnythingAboutHead_hns | data/maps/BattleFrontier_BattleFactoryPreBattleRoom_hns/scripts.inc:653 | px=109
+KO: 죄송합니다만\n팩토리책임자에 대해서는\l정보를 알려드릴 수 없습니다!$
+EN: I'm terribly sorry, but I can't tell you\nanything about the FACTORY HEAD.$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_LetMeRestoreYourMons | data/maps/BattleFrontier_BattlePalaceBattleRoom/scripts.inc:443 | px=103
+KO: 훌륭하구먼...\n포켓몬을 회복시켜 주겠네...$
+EN: Excellent…\nLet me restore your POKéMON.$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor2ndOpponent | data/maps/BattleFrontier_BattlePalaceBattleRoom/scripts.inc:447 | px=84
+KO: 다음은 2번째 상대라네\n준비는 되었는가?$
+EN: The 2nd opponent is next.\nAre you prepared?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor3rdOpponent | data/maps/BattleFrontier_BattlePalaceBattleRoom/scripts.inc:451 | px=84
+KO: 다음은 3번째 상대라네\n준비는 되었는가?$
+EN: The 3rd opponent is next.\nAre you prepared?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_SaveAndQuitGame | data/maps/BattleFrontier_BattlePalaceBattleRoom/scripts.inc:471 | px=67
+KO: 리포트를 작성하고\n중단할까요?$
+EN: Would you like to save and quit\nthe game?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_WishToQuitChallenge | data/maps/BattleFrontier_BattlePalaceBattleRoom/scripts.inc:475 | px=76
+KO: 도전을 중단할 텐가?$
+EN: Do you wish to quit your challenge?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_SavingData | data/maps/BattleFrontier_BattlePalaceBattleRoom/scripts.inc:478 | px=95
+KO: 리포트를 작성 중이라네...\n잠시 기다려 주게...$
+EN: Saving the data.\nHave patience…$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_LetMeRestoreYourMons_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:443 | px=97
+KO: 훌륭하군...\n포켓몬을 회복시켜 주겠네.$
+EN: Excellent…\nLet me restore your POKéMON.$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor2ndOpponent_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:447 | px=77
+KO: 다음은 2차전입니다!\n준비되셨습니까?$
+EN: The 2nd opponent is next.\nAre you prepared?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor3rdOpponent_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:451 | px=77
+KO: 다음은 3차전입니다!\n준비되셨습니까?$
+EN: The 3rd opponent is next.\nAre you prepared?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor4thOpponent_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:455 | px=77
+KO: 다음은 4차전입니다!\n준비되셨습니까?$
+EN: The 4th opponent is next.\nAre you prepared?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor5thOpponent_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:459 | px=77
+KO: 다음은 5차전입니다!\n준비되셨습니까?$
+EN: The 5th opponent is next.\nAre you prepared?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor6thOpponent_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:463 | px=77
+KO: 다음은 6차전입니다!\n준비되셨습니까?$
+EN: The 6th opponent is next.\nAre you prepared?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor7thOpponent_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:467 | px=77
+KO: 다음은 7차전입니다!\n준비되셨습니까?$
+EN: The 7th opponent is next.\nAre you prepared?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_SaveAndQuitGame_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:471 | px=67
+KO: 리포트를 작성하고\n중단할까요?$
+EN: Would you like to save and quit\nthe game?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_WishToQuitChallenge_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:475 | px=76
+KO: 도전을 중단할 텐가?$
+EN: Do you wish to quit your challenge?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_SavingData_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:478 | px=105
+KO: 리포트를 작성하고 있습니다.\n조금만 기다려 주십시오.$
+EN: Saving the data.\nHave patience…$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_RecordLastMatch_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:482 | px=105
+KO: 지금의 배틀을\n프런티어패스에 기록하겠나?$
+EN: Do you wish to record your latest\nmatch on your FRONTIER PASS?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_ChallengingPalaceMaven_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:486 | px=110
+KO: 자 그럼...\p지금까지 연승해 온 자네는\n우리들의 주인 팰리스가디언께\l도전할 자격을 얻었다네...$
+EN: And now…\pBy winning consistently, you have\nearned the privilege of challenging\lour master, the PALACE MAVEN…$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_ReadyForPalaceMaven_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:492 | px=94
+KO: 팰리스가디언을 부르겠네.\n...각오는 되었는가?$
+EN: I shall send for the PALACE MAVEN.\nAre you ready?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_AnnounceArrivalOfSpenser_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:496 | px=97
+KO: 팰리스가디언 우근님---!\n입장하십니다---!!$
+EN: Let great fanfare announce the arrival\nof the PALACE MAVEN, SPENSER!$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_SpenserFirstIntro_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:500 | px=93
+KO: 우근: 이 몸\n항상 포켓몬과 함께하리!\p이 마음\n항상 포켓몬과 함께하리!\p젊은 트레이너여!!\n자네는 포켓몬을\l믿고 있는가?\p자네는 포켓몬을\n계속 믿어나갈 수 있는가!\p약한 유대감으로는\n내 형제를 이길 수 없다!!$
+EN: SPENSER: My physical being is with\nPOKéMON always!\pMy heart beats as one with\nPOKéMON always!\pYoung one of a TRAINER!\nDo you believe in your POKéMON?\pCan you believe them through\nand through?\pIf your bonds of trust are frail,\nyou will never beat my brethren!$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_ProveYourBondWithMons_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:513 | px=75
+KO: 포켓몬과의 유대감!!\n여기에 보여 봐라!!$
+EN: The bond you share with your POKéMON!\nProve it to me here!$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_SpenserPostSilverBattle_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:517 | px=97
+KO: 우근: 크하하핫!\p역시 허세는 안 통하는군!!\n겁줘서 미안했네!!\p이봐! 그걸 가져오게!$
+EN: SPENSER: Gwahahah!\pHah, you never fell for my bluster!\nSorry for trying that stunt!\pHere!\nBring me the thing!$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_LetsSeeFrontierPass_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:523 | px=126
+KO: 이런이런 그대로 위엄을\n유지해 주셨으면 좋았을 텐데...\p이보게! 프런티어패스를 줘보게나!$
+EN: My, my, if only you could maintain that\nfacade of distinguished authority…\pHere!\nLet's see your FRONTIER PASS!$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_ReceivedSpiritsSymbol_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:528 | px=87
+KO: 프런티어패스에\n스피릿심볼이 새겨졌다!$
+EN: The Spirits Symbol was embossed on\nthe FRONTIER PASS!$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_SpenserAwaitNextTime_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:532 | px=96
+KO: 우근: 자네의 포켓몬들은\n정말 맑은 눈을 하고 있군!\p다음을 기대하고 있겠네!$
+EN: SPENSER: Your POKéMON's eyes are \ntruly clear and unclouded.\pI will eagerly await the next\nopportunity to see you.$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_SpenserThisTimeWontHoldBack_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:537 | px=98
+KO: 우근: 크하하핫!\n여기까지 이겨왔단 말인가!\p자넨 포켓몬들과\n정말 좋은 관계를\l맺은 것 같구먼!\p음!\p그렇다면 이번엔 우리도\n허세나 적당히 봐주는 건\l전부 그만두도록 하지!\p알았나? 각오하거라!!$
+EN: SPENSER: Gwahahah!\nYou've battled your way up again?\pYou must have developed a truly\nformidable bond with your POKéMON.\pSo be it!\pThis time, I won't bluster or hold back.\nThis time, there's no fooling around.\pReady now?\nPrepare to lose!$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_Kaaah_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:549 | px=97
+KO: ...... ...... ...... 카-악!!!$
+EN: … … …Kaaah!$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_SpenserYourTeamIsAdmirable_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:552 | px=115
+KO: 우근: 거 참 정말로 해냈구먼!!\n전력을 다한 내 형제가\l지다니 말이야!\p이야- 자네들은 정말 대단하군!\n이보게-! 빨리 그걸 가져오게!$
+EN: SPENSER: Well, that was some display!\nEven fully unleashed, my brethren\lcould not overpower you.\pYour team spirit is truly admirable!\pHere!\nBring me that thing, will you?$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_HurryWithFrontierPass_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:559 | px=106
+KO: 정말 이곳의 체면은\n생각해 주지 않는 분이시군...\p에잇! 자네!!\n빨리 프런티어패스를 줘보게!$
+EN: My, my, if only you could maintain\na certain level of decorum…\pGaaah, here!\nHurry with that FRONTIER PASS, you!$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_SpiritsSymbolTookGoldenShine_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:565 | px=63
+KO: 스피릿심볼이\n금색으로 빛났다!$
+EN: The Spirits Symbol took on\na golden shine!$
+
+## BattleFrontier_BattlePalaceBattleRoom_Text_SpenserComeSeeMeAgain_hns | data/maps/BattleFrontier_BattlePalaceBattleRoom_hns/scripts.inc:569 | px=124
+KO: 우근: 크하하핫!\p앞으로도 가끔씩 찾아오거라!\n나도 형제도 기다리고 있을 테니!!$
+EN: SPENSER: Gwahahah!\pCome see me time and again!\nMy brethren and I will be waiting!$
+
+## BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame_hns | data/maps/BattleFrontier_BattlePalaceCorridor_hns/scripts.inc:122 | px=106
+KO: 사람도 포켓몬도 모두 같다...\p각자 성격에 따라\n능숙하고 서투른 것이 있지...$
+EN: People and POKéMON, they are but\nthe same…\pTheir individual nature makes them\ngood at certain things, and not good\lat others.$
+
+## BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes_hns | data/maps/BattleFrontier_BattlePalaceCorridor_hns/scripts.inc:127 | px=111
+KO: 서투른 것보단 능숙한 것...\p포켓몬의 기분으로\n배우게 할 기술을 생각해 봐라.$
+EN: Rather than trying to make a POKéMON\ndo what it dislikes, try to let it do\lwhat it likes and is good at doing.\pPut yourself in the POKéMON's position\nand consider what moves it would like.$
+
+## BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered_hns | data/maps/BattleFrontier_BattlePalaceCorridor_hns/scripts.inc:132 | px=95
+KO: 성격이란 신기한 것이지...\p궁지에 몰림으로써 갑자기\n행동이 바뀌기도 한다네.$
+EN: A POKéMON's nature is a remarkable\nthing…\pSome POKéMON behave in a completely\ndifferent way when they are cornered.$
+
+## BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature_hns | data/maps/BattleFrontier_BattlePalaceCorridor_hns/scripts.inc:137 | px=90
+KO: ... 슬슬 포켓몬의 성격을\n지켜볼 수 있게 되었나?$
+EN: Are you beginning to understand how\na POKéMON's nature makes it behave?$
+
+## BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons_hns | data/maps/BattleFrontier_BattlePalaceCorridor_hns/scripts.inc:141 | px=106
+KO: 오오... 자네와 포켓몬 사이에\n강한 유대감이 보이는구먼...$
+EN: Ah… I see a strong, heartfelt bond\nbetween you and your POKéMON…$
+
+## BattleFrontier_BattlePalaceLobby_Text_NoSpaceForPrize | data/maps/BattleFrontier_BattlePalaceLobby/scripts.inc:481 | px=103
+KO: 도구가 가득한 모양이구먼...\p도구를 정리하고 나서\n다시 와 주게나...$
+EN: You seem to have no space for\nour prize.\pYou should return when you have\norganized your BAG.$
+
+## BattleFrontier_BattlePalaceLobby_Text_WeHaveBeenWaiting | data/maps/BattleFrontier_BattlePalaceLobby/scripts.inc:486 | px=68
+KO: 기다리고 있었네...$
+EN: We have been waiting for you…$
+
+## BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge | data/maps/BattleFrontier_BattlePalaceLobby/scripts.inc:489 | px=84
+KO: 배틀홀로 가기 전에\n리포트를 작성하겠네...$
+EN: I must save before I show you to\nthe BATTLE HALL. Is that okay?$
+
+## BattleFrontier_BattlePalaceLobby_Text_FailedToSaveBeforeEndingChallenge | data/maps/BattleFrontier_BattlePalaceLobby/scripts.inc:493 | px=94
+KO: 자네...\p지난번 종료하기 전에\n리포트를 제대로\l작성하지 않았지?\p안타깝지만 이런 경우에는\n도전이 무효가 된다네...$
+EN: Sigh…\pYou failed to save before you ended\nyour challenge the last time.\pAs a result, your challenge has been\ndisqualified. It is most unfortunate.$
+
+## BattleFrontier_BattlePalaceLobby_Text_ReadWhichHeading | data/maps/BattleFrontier_BattlePalaceLobby/scripts.inc:601 | px=92
+KO: 어느 설명을 읽겠습니까?$
+EN: Which heading do you want to read?$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainRulesBasics | data/maps/BattleFrontier_BattlePalaceLobby/scripts.inc:604 | px=105
+KO: 여기서는 포켓몬들이\n스스로 생각해서 배틀합니다.\p순수한 야생과는 달리\n사람과 살아온 포켓몬은\l성격에 따라 어떤 행동을\l할지가 결정됩니다.$
+EN: Here, POKéMON are required to think\nand battle by themselves.\pUnlike in the wild, POKéMON that live\nwith people behave differently\ldepending on their nature.$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainRulesNature | data/maps/BattleFrontier_BattlePalaceLobby/scripts.inc:612 | px=124
+KO: 아무튼 공격하는 것을\n선호하는 성격\p자신의 몸을 지키는 것을\n선호하는 성격\p상대를 난처하게\n만드는 것을 선호하는 성격\p포켓몬은 성격에 따라\n좋아하고 능숙한 기술과\l싫어하고 서투른 기술이 다릅니다.$
+EN: Depending on its nature, a POKéMON\nmay prefer to attack no matter what.\pAnother POKéMON may prefer to protect\nitself from any harm.\pYet another may enjoy vexing or\nconfounding its foes.\pDue to its nature, a POKéMON\nwill have favorite moves that it is good\lat using.\pIt may also dislike certain moves that\nit has trouble using.$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainRulesMoves | data/maps/BattleFrontier_BattlePalaceLobby/scripts.inc:623 | px=108
+KO: 상대를 향해서 자신이\n직접 데미지를 주는\l공격 기술\p배틀의 준비나 상처입은 몸을\n회복하는 방어 기술\p상대의 능력을 내리거나\n독이나 마비를 거는 등의\l조금 변화를 주는 기술\p포켓몬은 모든 기술을\n크게 3개의 종류로 나눠서\l어떤 기술을 쓸지 생각합니다.$
+EN: There are offensive moves that inflict\ndirect damage on the foe.\pThere are defensive moves that are\nused to prepare for enemy attacks or\lused to heal HP and so on.\pThere are also other somewhat-odd\nmoves that may enfeeble the foes with\lstat problems including poison and \lparalysis.\pPOKéMON will consider using moves in\nthese three categories.$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainRulesUnderpowered | data/maps/BattleFrontier_BattlePalaceLobby/scripts.inc:636 | px=116
+KO: 트레이너의 명령을 받지 않는\n포켓몬은 기술을 잘\l쓸 수 없을 때가 있습니다.\p포켓몬은 싫어하는 기술을\n쓰는 것에 서투릅니다.\p성격에 맞지 않는 기술만을\n배우고 있다면 배틀에서\l포켓몬이 자신의 힘을 발휘하지.\l못할 확률이 큽니다.$
+EN: When not under command by its TRAINER,\na POKéMON may be unable to effectively\luse certain moves.\pA POKéMON is not good at using any\nmove that it dislikes.\pIf a POKéMON only knows moves that\ndo not match its nature, it will often\lbe unable to live up to its potential.$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainRulesWhenInDanger | data/maps/BattleFrontier_BattlePalaceLobby/scripts.inc:647 | px=105
+KO: 포켓몬의 성격 중에서는\n위기에 몰리면 원래\l성격과는 다른 종류의\l기술을 쓰는\l경우가 있습니다.\p위기에 몰렸을 때\n별난 행동을 시작한 포켓몬은\l주의하도록 합시다.$
+EN: Depending on its nature, a POKéMON may\nstart using moves that don't match its\lnature when it is in trouble.\pIf a POKéMON begins behaving oddly\nin a pinch, watch it carefully.$
+
+## BattleFrontier_BattlePalaceLobby_Text_WelcomeForSingleBattle_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:380 | px=121
+KO: 트레이너의 마음을 시험하는 장소\n배틀팰리스에 어서 오게.\p여기서는 싱글 배틀홀로의\n도전을 받고 있지...$
+EN: Where the hearts of TRAINERS\nare put to the test.\pI welcome you to the BATTLE PALACE.\pI accept challenges to the SINGLE\nBATTLE HALLS.$
+
+## BattleFrontier_BattlePalaceLobby_Text_TakeSingleBattleChallenge_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:386 | px=70
+KO: 싱글배틀 홀에\n도전하시겠습니까?$
+EN: Do you wish to take\nthe SINGLE BATTLE HALL challenge?$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainSingleBattleChallenge_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:390 | px=121
+KO: 여기에는 싱글 배틀홀이라는\n이름의 싱글배틀을 하기 위한\l방이 여러 개 준비되어 있네.\p이곳의 배틀에서는\n반드시 지켜야만 하는\l하나의 규칙이 있지.\p여기서는 포켓몬에게\n교체만 명령할 수 있고\p그 외의 명령은\n일체 금지되어 있다네!\p포켓몬이 성격대로\n생각하고 행동해야 하지!\p자네는 자신의\n포켓몬들을 믿고\l배틀을 지켜보면 된다네.\p훌륭히 7명의 트레이너를\n돌파하게 된다면\l배틀포인트를 주도록 하지.\p또한 도중에 도전을\n중단하고 싶을 경우에는\l제대로 리포트를 작성하지 않으면\l계속해서 도전할 수 없게 되니\l주의를 부탁하네...$
+EN: In the BATTLE PALACE, there are\nseveral auditoriums for SINGLE BATTLES\lthat are named SINGLE BATTLE HALLS.\pThe SINGLE BATTLES are conducted in\nthe usual way, except with one crucial\lrule that must be obeyed.\pTRAINERS are permitted only to switch\ntheir POKéMON in and out.\pTRAINERS are otherwise forbidden to\ncommand their POKéMON.\pThe POKéMON are to behave according\nto their nature and battle on their own.\pYou must put your trust in your\nPOKéMON and watch over them.\pIf you achieve the honor of beating\nseven TRAINERS in succession,\lwe will present you with Battle Points.\pIf you want to interrupt your\nchallenge, you must save the game.\pIf you don't save before interrupting,\ny
+
+## BattleFrontier_BattlePalaceLobby_Text_ReturnWhenFortified_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:415 | px=140
+KO: 자신의 마음과 포켓몬을 단련하고 나서\n다시 오도록 하게나...$
+EN: When you have fortified your heart\nand POKéMON, you must return.$
+
+## BattleFrontier_BattlePalaceLobby_Text_WhichChallenge_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:419 | px=114
+KO: 레벨 50과 오픈 레벨의 방이\n있는데 어느 쪽에 도전할 텐가?$
+EN: There are two BATTLE HALLS,\nLevel 50 and Open Level.\lWhich is your choice of a challenge?$
+
+## BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLv50_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:423 | px=104
+KO: 자네...\p도전할 수 있는 포켓몬이\n3마리는 필요하다네!\p도전하려면 레벨100 이하의\n종류가 다른 포켓몬을\p3마리 준비해 주게.\p또한 지니게 할 도구도\n모두 다른 도구여야 하네.\p그리고 알{STR_VAR_1}$
+EN: Sigh…\pYou do not have the three POKéMON\nrequired for the challenge.\pTo enter, you must provide three\ndifferent kinds of POKéMON.\pThese POKéMON must all be of\nLevel 50 or lower.\pThey also must not be holding\nthe same kinds of items.\pEGGS{STR_VAR_1}.$
+
+## BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsEnd_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:434 | px=70
+KO: 준비가 되시면\n다시 찾아오십시오.$
+EN: Come back when you have made\nyour preparations.$
+
+## BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLvOpen_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:438 | px=92
+KO: 자네...\p도전할 수 있는 포켓몬이\n3마리는 필요하다네!\p도전하려면\n종류가 다른 포켓몬을\p3마리 준비해 주게.\p또한 지니게 할 도구도\n모두 다른 도구여야 하네.\p그리고 알{STR_VAR_1}$
+EN: Sigh…\pYou do not have the three POKéMON\nrequired for the challenge.\pTo enter, you must provide three\ndifferent kinds of POKéMON.\pThey also must not be holding\nthe same kinds of items.\pEGGS{STR_VAR_1}.$
+
+## BattleFrontier_BattlePalaceLobby_Text_NowSelectThreeMons_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:449 | px=116
+KO: 좋습니다. 그럼 참가할 포켓몬을\n3마리 선택해 주십시오.$
+EN: Good. Now, you must select your\nthree POKéMON.$
+
+## BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge_hns2_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:453 | px=124
+KO: 배틀홀로 안내하기 전에\n리포트를 작성해도 괜찮겠습니까?$
+EN: I must save before I show you to\nthe BATTLE HALL. Is that okay?$
+
+## BattleFrontier_BattlePalaceLobby_Text_FollowMe_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:457 | px=60
+KO: 그럼\n나를 따라오게...$
+EN: Good.\nNow, follow me.$
+
+## BattleFrontier_BattlePalaceLobby_Text_ResultsWillBeRecorded_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:461 | px=124
+KO: 좋은 구경을 했네.\p그럼 성적을 리포트에 작성할 테니\n잠시 기다려 주게...$
+EN: I feel privileged for having seen\nyour POKéMON's exploits.\pThe results will be recorded.\nI must ask you to briefly wait.$
+
+## BattleFrontier_BattlePalaceLobby_Text_FirmTrueBondsFor7WinStreak_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:466 | px=121
+KO: 7연승 달성이라니...\p자네와 포켓몬의 마음속 유대감은\n진짜로구먼...$
+EN: To achieve a 7-win streak…\pThe bonds that bind your heart with\nyour POKéMON seem firm and true.$
+
+## BattleFrontier_BattlePalaceLobby_Text_FeatWillBeRecorded_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:471 | px=105
+KO: 성적을 리포트에 작성할 테니\n잠시 기다려 주게...$
+EN: Your feat will be recorded.\nI must ask you to briefly wait.$
+
+## BattleFrontier_BattlePalaceLobby_Text_WeHaveBeenWaiting_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:486 | px=84
+KO: 기다리고 있었습니다...$
+EN: We have been waiting for you…$
+
+## BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:489 | px=124
+KO: 배틀홀로 안내하기 전에\n리포트를 작성해도 괜찮겠습니까?$
+EN: I must save before I show you to\nthe BATTLE HALL. Is that okay?$
+
+## BattleFrontier_BattlePalaceLobby_Text_FailedToSaveBeforeEndingChallenge_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:493 | px=135
+KO: 이런...\p지난 도전을 끝내기 전에\n리포트를 작성하지 않으셨군요.\p그로 인해 도전이 무효가 되었습니다.\n참으로 안타까운 일입니다.$
+EN: Sigh…\pYou failed to save before you ended\nyour challenge the last time.\pAs a result, your challenge has been\ndisqualified. It is most unfortunate.$
+
+## BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:505 | px=109
+KO: 나 같은 노력파에게는\n노력 성격의 포켓몬이 최고야.\p공격이 최선의 방어!\n끊임없이 공격하는 게 최고지!\p아니, 하려던 이야기는\n그게 아니었는데.\p가끔 정말 귀여운 아가씨가\n여기에 들르거든.\p포켓몬이 무슨 생각을 하는지\n알 수 있다고 하더군.\p그건 잘 모르겠지만\n정말 귀여운 아가씨야.\p응?\n왜 그런 눈으로 보는 거야?$
+EN: For a hardy fellow like me,\nhardy POKéMON are the best.\pOffense is the best defense!\nA relentless attack is the ultimate!\pBut that's not what I wanted to chat\nabout.\pEvery so often a really cute lady\nswings by here.\pShe says that she can tell what\nPOKéMON are thinking.\pI don't know about that part,\nbut she is really cute.\pHuh?\nWhy are you looking at me like that?$
+
+## BattleFrontier_BattlePalaceLobby_Text_NatureAndMovesKeyHere_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:521 | px=129
+KO: 으-음...\p아무래도 여기서는 포켓몬의 성격과\n배운 기술의 상성이\l배틀의 열쇠를 쥐고 있는 것 같아.\p그래... 만약 네 포켓몬이\n자신의 힘을 발휘하지 못해\l곤란해하고 있다면\l배운 기술부터\l바꿀 필요가 있을지도 몰라.$
+EN: Hmm…\pIt appears that the nature of POKéMON\nand the moves that they have been\ltaught are the keys to battle here.\pTo be more precise, it's how well\nthe moves match the nature of\lthe POKéMON.\pIf your POKéMON is in trouble and\nunable to live up to its potential,\lyou may need to examine how well\lits moves match its nature.$
+
+## BattleFrontier_BattlePalaceLobby_Text_MonDocileButTransforms_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:532 | px=105
+KO: 내 포켓몬\n평소에는 아주 얌전해.\p근데 배틀홀에서 싸울 때에는\n가끔씩 눈빛이\l확 달라져!\p박력이 엄청나서 놀랐어!$
+EN: My POKéMON is usually very docile.\pBut when it's in a BATTLE HALL,\nit sometimes seems to become\ltransformed into something wicked!\pIt becomes totally intimidating.\nIt's shocking, even.$
+
+## BattleFrontier_BattlePalaceLobby_Text_WhatNatureFavorsChippingAway_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:540 | px=87
+KO: 상대를 약하게 하거나...\n천천히 몰아가는 건\l어떤 성격일까...\p... 의외로 촐랑인가?\p... 에이 설마...$
+EN: I wonder what sort of nature a POKéMON\nwould have if it favored enfeebling its\lopponents and chipping away slowly.\pI'd be surprised if it was a LAX nature.\pBut, nah, that can't be right.$
+
+## BattleFrontier_BattlePalaceLobby_Text_WelcomeForDoubleBattle_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:547 | px=121
+KO: 트레이너의 마음을 시험하는 장소\n배틀팰리스에 어서 오게.\p여기서는 더블 배틀홀로의\n도전을 받고 있지...$
+EN: Where the hearts of TRAINERS\nare put to the test.\pI welcome you to the BATTLE PALACE.\pI accept challenges to the DOUBLE\nBATTLE HALLS.$
+
+## BattleFrontier_BattlePalaceLobby_Text_TakeDoubleBattleChallenge_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:553 | px=51
+KO: 더블 배틀홀에\n도전할 텐가?$
+EN: Do you wish to take\nthe DOUBLE BATTLE HALL challenge?$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainDoubleBattleChallenge_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:557 | px=121
+KO: 여기에는 더블 배틀홀이라는\n이름의 더블배틀을 하기 위한\l방이 여러 개 준비되어 있네.\p이곳의 배틀에서는\n반드시 지켜야만 하는\l하나의 규칙이 있다네.\p여기서는 포켓몬에게\n교체만 명령할 수 있고\p그 외의 명령은\n일체 금지되어 있다네!\p포켓몬이 성격대로\n생각하고 행동해야 하지!\p자네는 자신의\n포켓몬들을 믿고\l배틀을 지켜보면 된다네.\p훌륭히 7명의 트레이너를\n돌파하게 된다면\l배틀포인트를 주도록 하지.\p또한 도중에 도전을\n중단하고 싶을 경우에는\l제대로 리포트를 작성하지 않으면\l계속해서 도전할 수 없게 되니\l주의를 부탁하네...$
+EN: In the BATTLE PALACE, there are\nseveral auditoriums for DOUBLE BATTLES\lthat are named DOUBLE BATTLE HALLS.\pThe DOUBLE BATTLES are conducted in\nthe usual way, except with one crucial\lrule that must be obeyed.\pTRAINERS are permitted only to switch\ntheir POKéMON in and out.\pTRAINERS are otherwise forbidden to\ncommand their POKéMON.\pThe POKéMON are to behave according\nto their nature and battle on their own.\pYou must put your trust in your\nPOKéMON and watch over them.\pIf you achieve the honor of beating\nseven TRAINERS in succession,\lwe will present you with Battle Points.\pIf you want to interrupt your\nchallenge, please save the game.\pIf you don't save before interrupting,\nyou
+
+## BattleFrontier_BattlePalaceLobby_Text_ToDefeatMavenAnd7Trainers_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:582 | px=99
+KO: 팰리스가디언을 쓰러뜨리고\n7연승을 달성하다니...$
+EN: To defeat the PALACE MAVEN\nand seven TRAINERS in a row…$
+
+## BattleFrontier_BattlePalaceLobby_Text_PresentYouWithBattlePoints_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:586 | px=121
+KO: 자네와 포켓몬의 유대감을 기려서\n배틀포인트를 수여하겠네...$
+EN: In honor of the bond you share with\nyour POKéMON, we present you with\lthese Battle Point(s).$
+
+## BattleFrontier_BattlePalaceLobby_Text_LikeToRecordMatch_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:590 | px=105
+KO: 배틀팰리스에서\n마지막에 했던 배틀을\l프런티어패스에 기록하겠나?$
+EN: Would you like to record your latest\nBATTLE PALACE match on your\lFRONTIER PASS?$
+
+## BattleFrontier_BattlePalaceLobby_Text_RulesAreListed_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:595 | px=101
+KO: 배틀홀의 규칙이 적혀 있다!$
+EN: The BATTLE HALL rules are listed.$
+
+## BattleFrontier_BattlePalaceLobby_Text_ReadWhichHeading_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:598 | px=62
+KO: 어느 항목을\n읽으시겠습니까?$
+EN: Which heading do you want to read?$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainRulesBasics_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:602 | px=105
+KO: 여기서는 포켓몬들이\n스스로 생각해서 배틀합니다.\p순수한 야생과는 달리\n사람과 살아온 포켓몬은\l성격에 따라 어떤 행동을\l할지가 결정됩니다.$
+EN: Here, POKéMON are required to think\nand battle by themselves.\pUnlike in the wild, POKéMON that live\nwith people behave differently\ldepending on their nature.$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainRulesNature_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:610 | px=124
+KO: 아무튼 공격하는 것을\n선호하는 성격\p자신의 몸을 지키는 것을\n선호하는 성격\p상대를 난처하게\n만드는 것을 선호하는 성격\p포켓몬은 성격에 따라\n좋아하고 능숙한 기술과\l싫어하고 서투른 기술이 다릅니다.$
+EN: Depending on its nature, a POKéMON\nmay prefer to attack no matter what.\pAnother POKéMON may prefer to protect\nitself from any harm.\pYet another may enjoy vexing or\nconfounding its foes.\pDue to its nature, a POKéMON\nwill have favorite moves that it is good\lat using.\pIt may also dislike certain moves that\nit has trouble using.$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainRulesMoves_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:621 | px=108
+KO: 상대를 향해서 자신이\n직접 데미지를 주는\l공격 기술\p배틀의 준비나 상처입은 몸을\n회복하는 방어 기술\p상대의 능력을 내리거나\n독이나 마비를 거는 등의\l조금 변화를 주는 기술\p포켓몬은 모든 기술을\n크게 3개의 종류로 나눠서\l어떤 기술을 쓸지 생각합니다.$
+EN: There are offensive moves that inflict\ndirect damage on the foe.\pThere are defensive moves that are\nused to prepare for enemy attacks or\lused to heal HP and so on.\pThere are also other somewhat-odd\nmoves that may enfeeble the foes with\lstat problems including poison and \lparalysis.\pPOKéMON will consider using moves in\nthese three categories.$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainRulesUnderpowered_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:634 | px=113
+KO: 트레이너의 명령을 받지 않는\n포켓몬은 기술을 잘\l쓸 수 없을 때가 있습니다.\p포켓몬은 싫어하는 기술을\n쓰는 것에 서투릅니다.\p성격에 맞지 않는 기술만을\n배우고 있다면 배틀에서\l포켓몬이 자신의 힘을 발휘하지\l못할 확률이 큽니다.$
+EN: When not under command by its TRAINER,\na POKéMON may be unable to effectively\luse certain moves.\pA POKéMON is not good at using any\nmove that it dislikes.\pIf a POKéMON only knows moves that\ndo not match its nature, it will often\lbe unable to live up to its potential.$
+
+## BattleFrontier_BattlePalaceLobby_Text_ExplainRulesWhenInDanger_hns | data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc:645 | px=105
+KO: 포켓몬의 성격 중에서는\n위기에 몰리면 원래\l성격과는 다른 종류의\l기술을 쓰는\l경우가 있습니다.\p위기에 몰렸을 때\n별난 행동을 시작한 포켓몬은\l주의하도록 합시다.$
+EN: Depending on its nature, a POKéMON may\nstart using moves that don't match its\lnature when it is in trouble.\pIf a POKéMON begins behaving oddly\nin a pinch, watch it carefully.$
+
+## BattleFrontier_BattlePikeCorridor_Text_YourChallengeHasBegun_hns | data/maps/BattleFrontier_BattlePikeCorridor_hns/scripts.inc:57 | px=115
+KO: ... 배틀게임을 시작하겠습니다!$
+EN: Your Battle Choice challenge\nhas now begun…$
+
+## BattleFrontier_BattlePikeLobby_Text_WelcomeToBattlePike_hns | data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc:274 | px=122
+KO: 트레이너의 운을 시험하는 장소...\n배틀튜브에 어서 오세요...\p배틀게임의 안내는\n이쪽에서 하고 있습니다...$
+EN: Where the luck of TRAINERS\nis put to the test…\pWelcome to the BATTLE PIKE…\pI am your guide to the BATTLE PIKE…$
+
+## BattleFrontier_BattlePikeLobby_Text_TakeChallenge_hns | data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc:280 | px=70
+KO: 배틀튜브 도전을\n시작하시겠습니까?$
+EN: Would you like to take the Battle\nChoice challenge?$
+
+## BattleFrontier_BattlePikeLobby_Text_ExplainBattlePike_hns | data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc:284 | px=118
+KO: 이곳에서는 배틀게임이라고 하는\n행사를 개최하고 있습니다.\p배틀게임의 규칙은 간단...\p3개의 길을 선택하면서\n배틀튜브의 가장 안쪽에 있는\l목표인 방을 향해\l나아가기만 하면 됩니다.\p... 단 선택한 길 앞에\n뭐가 일어날지는 손님의\l운에 달렸습니다...\p만약 목표에 도달하게 된다면\n배틀포인트를 드리겠습니다.\p또한 게임의 도전을\n중단하고 싶을 경우에는\l큰 방에 있는 스태프에게\l말씀해 주세요...\p리포트를 작성하지 않으면\n게임을 재개할 수 없습니다.\p아무쪼록 주의해 주십시오...$
+EN: Here we conduct an event we call\nthe Battle Choice.\pThe Battle Choice rules are very\nsimple…\pChoose one of three paths and make\nyour way to the goal room at the end\lof the BATTLE PIKE. It's that simple.\pHowever, what happens on the chosen\npath depends entirely on the luck\lof the challenger…\pIf you reach the goal, you will be\nrewarded with Battle Points.\pIf you want to interrupt your\nchallenge, please have a word with\lour staff in the big rooms on the way.\pIf you don't save before interrupting,\nyou will be disqualified.$
+
+## BattleFrontier_BattlePikeLobby_Text_LookForwardToSeeingYou_hns | data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc:305 | px=84
+KO: 그럼 다음 기회를\n기다리고 있겠습니다...$
+EN: We look forward to seeing you\non another occasion…$
+
+## BattleFrontier_BattlePikeLobby_Text_WhichChallengeMode_hns | data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc:309 | px=108
+KO: 레벨 50과 오픈 레벨\n어느 쪽에 도전하시겠습니까?$
+EN: You have the choice of two courses,\nLevel 50 and Open Level.\lWhich will you challenge?$
+
+## BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLv50_hns | data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc:313 | px=104
+KO: ... 손님\p배틀게임에 참가할 수 있는\n포켓몬 3마리가 없습니다...\p참가하려면 레벨100 이하의\n종류가 다른 포켓몬을\l3마리 준비해 주십시오.\p또한 지니게 할 도구도\n모두 다르게 해주십시오...\p그리고 알{STR_VAR_1}$
+EN: I beg your pardon, but…\pYou do not have three eligible\nPOKéMON for the Battle Choice event.\pYou must have three different POKéMON\nof Level 50 or less to enter.\pThey also must be holding different\nkinds of items.\pEGGS{STR_VAR_1}.$
+
+## BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsEnd_hns | data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc:324 | px=81
+KO: 준비되면\n다시 방문해 주십시오.$
+EN: Please come see me when\nyou are ready…$
+
+## BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen_hns | data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc:328 | px=122
+KO: ... 손님\p배틀게임에 참가할 수 있는\n포켓몬 3마리가 없습니다...\p참가하려면 종류가 다른\n포켓몬을 3마리 준비해 주십시오.\p또한 지니게 할 도구도\n모두 다르게 해주십시오...\p그리고 알{STR_VAR_1}$
+EN: I beg your pardon, but…\pYou do not have three eligible\nPOKéMON for the Battle Choice event.\pYou must have three different\nPOKéMON to enter.\pThey also must be holding different\nkinds of items.\pEGGS{STR_VAR_1}.$
+
+## BattleFrontier_BattlePikeLobby_Text_PleaseChooseThreeMons_hns | data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc:338 | px=93
+KO: 그럼 참가할 포켓몬을\n3마리 선택해 주십시오...$
+EN: Please choose the three POKéMON\nyou wish to enter in the challenge…$
+
+## BattleFrontier_BattlePikeLobby_Text_SaveBeforeChallenge_hns | data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc:342 | px=97
+KO: 도전을 시작하기 전에\n리포트를 작성해야 합니다.\l괜찮으시겠습니까?$
+EN: Before starting your Battle Choice\nchallenge, I must save the game.\lIs that acceptable?$
+
+## BattleFrontier_BattlePikeLobby_Text_StepThisWay_hns | data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc:347 | px=87
+KO: 그럼 이쪽으로 오세요...$
+EN: Please step this way…$
+

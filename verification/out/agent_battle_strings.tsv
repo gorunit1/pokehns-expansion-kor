@@ -1,0 +1,931 @@
+sText_EmptyString4	72			
+gText_PkmnShroudedInMist	74	{B_ATK_PREFIX2}\n흰안개에 둘러싸였다!	{B_ATK_TEAM1} team became shrouded in mist!	{B_ATK_NAME_WITH_PREFIX} surrounds itself with a protective mist!
+gText_PkmnGettingPumped	75	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n의욕이 넘치고 있다!	{B_DEF_NAME_WITH_PREFIX} is getting pumped!	{B_DEF_NAME_WITH_PREFIX} is getting pumped!
+gText_PkmnsXPreventsSwitching	76	{B_BUFF1}의 {B_LAST_ABILITY} 때문에\n바꿀 수 없다!\p	{B_BUFF1} is preventing switching out with its {B_LAST_ABILITY} Ability!\p	{B_BUFF1} is preventing switching out with its {B_LAST_ABILITY} Ability!\p
+gText_StatSharply	77	크게 	sharply 	 sharply
+gText_StatRose	78	올라갔다!	rose!	rose!
+gText_StatFell	79	떨어졌다!	fell!	fell!
+gText_DefendersStatRose	80	{B_DEF_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_IGA} {B_BUFF2}올라갔다!	{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1} {B_BUFF2}rose!	{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1} rose{B_BUFF2}!
+sText_GotAwaySafely	81	{PLAY_SE 0x0011}무사히 도망쳤다!\p	{PLAY_SE SE_FLEE}You got away safely!\p	{PLAY_SE SE_FLEE}You got away safely!\p
+sText_PlayerDefeatedLinkTrainer	82	{B_LINK_OPPONENT1_NAME}{B_TXT_WAGWA}의\n승부에서 이겼다!	You defeated {B_LINK_OPPONENT1_NAME}!	You defeated {B_LINK_OPPONENT1_NAME}!
+sText_TwoLinkTrainersDefeated	83	{B_LINK_OPPONENT1_NAME}{B_TXT_WAGWA} {B_LINK_OPPONENT2_NAME}{B_TXT_WAGWA}의\n승부에서 이겼다!	You defeated {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!	You defeated {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!
+sText_PlayerLostAgainstLinkTrainer	84	{B_LINK_OPPONENT1_NAME}{B_TXT_WAGWA}의\n승부에서 졌다!	You lost against {B_LINK_OPPONENT1_NAME}!	You lost against {B_LINK_OPPONENT1_NAME}!
+sText_PlayerLostToTwo	85	{B_LINK_OPPONENT1_NAME}{B_TXT_WAGWA} {B_LINK_OPPONENT2_NAME}{B_TXT_WAGWA}의\n승부에서 졌다!	You lost to {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!	You lost to {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!
+sText_PlayerBattledToDrawLinkTrainer	86	{B_LINK_OPPONENT1_NAME}{B_TXT_WAGWA}의\n승부에서 비겼다!	You battled to a draw against {B_LINK_OPPONENT1_NAME}!	You battled to a draw against {B_LINK_OPPONENT1_NAME}!
+sText_PlayerBattledToDrawVsTwo	87	{B_LINK_OPPONENT1_NAME}{B_TXT_WAGWA} {B_LINK_OPPONENT2_NAME}{B_TXT_WAGWA}의\n승부에서 비겼다!	You battled to a draw against {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!	You battled to a draw against {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!
+sText_WildFled	88	{PLAY_SE 0x0011}항복으로 대전이 중지되었습니다.	{PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} fled!	{PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} fled!
+sText_TwoWildFled	89	{PLAY_SE 0x0011}항복으로 대전이 중지되었습니다.	{PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME} fled!	{PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME} fled!
+sText_PlayerDefeatedLinkTrainerTrainer1	90	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_WAGWA}의\n승부에서 이겼다!\p	You defeated {B_TRAINER1_NAME_WITH_CLASS}!\p	You defeated {B_TRAINER1_NAME_WITH_CLASS}!\p
+sText_OpponentMon1Appeared	91	{B_OPPONENT_MON1_NAME}{B_TXT_IGA} 튀어나왔다!\p	{B_OPPONENT_MON1_NAME} appeared!\p	{B_OPPONENT_MON1_NAME} appeared!\p
+sText_WildPkmnAppeared	92	앗! 야생 {B_OPPONENT_MON1_NAME}{B_TXT_IGA} 튀어나왔다!\p	You encountered a wild {B_OPPONENT_MON1_NAME}!\p	You encountered a wild {B_OPPONENT_MON1_NAME}!\p
+sText_WildPkmnAppearedLR	93	앗! 야생 {B_OPPONENT_MON1_NAME}{B_TXT_IGA} 튀어나왔다!\n도망갈까? {L_BUTTON}+{R_BUTTON}+{A_BUTTON}\p	Wild {B_OPPONENT_MON1_NAME} appeared!\nRun? {L_BUTTON}+{R_BUTTON}+{A_BUTTON}\p	<<NOT IN 1.17.1>>
+sText_WildPkmnAppearedB	94	앗! 야생 {B_OPPONENT_MON1_NAME}{B_TXT_IGA} 튀어나왔다!\n도망갈까? {B_BUTTON}.\p	Wild {B_OPPONENT_MON1_NAME} appeared!\nRun? Press {B_BUTTON}.\p	<<NOT IN 1.17.1>>
+sText_LegendaryPkmnAppeared	95	{B_OPPONENT_MON1_NAME}{B_TXT_IGA} 나타났다!\p	You encountered a wild {B_OPPONENT_MON1_NAME}!\p	You encountered a wild {B_OPPONENT_MON1_NAME}!\p
+sText_WildPkmnAppearedPause	96	앗! 야생 {B_OPPONENT_MON1_NAME}{B_TXT_IGA} 튀어나왔다!{PAUSE 127}	You encountered a wild {B_OPPONENT_MON1_NAME}!{PAUSE 127}	You encountered a wild {B_OPPONENT_MON1_NAME}!{PAUSE 127}
+sText_TwoWildPkmnAppeared	97	앗! 야생 {B_OPPONENT_MON1_NAME}{B_TXT_WAGWA}\n{B_OPPONENT_MON2_NAME}{B_TXT_IGA} 튀어나왔다!\p	Oh! A wild {B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME} appeared!\p	Oh! A wild {B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME} appeared!\p
+sText_GhostAppearedCantId	98	The GHOST appeared!\pDarn!\nThe GHOST can't be ID'd!\p	The GHOST appeared!\pDarn!\nThe GHOST can't be ID'd!\p	The GHOST appeared!\pDarn!\nThe GHOST can't be ID'd!\p
+sText_TheGhostAppeared	99	The GHOST appeared!\p	The GHOST appeared!\p	The GHOST appeared!\p
+sText_Trainer1WantsToBattle	100	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_IGA}\n승부를 걸어왔다!\p	You are challenged by {B_TRAINER1_NAME_WITH_CLASS}!\p	You are challenged by {B_TRAINER1_NAME_WITH_CLASS}!\p
+sText_LinkTrainerWantsToBattle	101	{B_LINK_OPPONENT1_NAME}{B_TXT_IGA}\n승부를 걸어왔다!	You are challenged by {B_LINK_OPPONENT1_NAME}!	You are challenged by {B_LINK_OPPONENT1_NAME}!
+sText_TwoLinkTrainersWantToBattle	102	{B_LINK_OPPONENT1_NAME}{B_TXT_WAGWA} {B_LINK_OPPONENT2_NAME}{B_TXT_IGA}\n승부를 걸어왔다!	You are challenged by {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!	You are challenged by {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!
+sText_Trainer1SentOutPkmn	103	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_EUNNEUN}\n{B_OPPONENT_MON1_NAME}{B_TXT_EULREUL} 내보냈다!	{B_TRAINER1_NAME_WITH_CLASS} sent out {B_OPPONENT_MON1_NAME}!	{B_TRAINER1_NAME_WITH_CLASS} sent out {B_OPPONENT_MON1_NAME}!
+sText_Trainer1SentOutTwoPkmn	104	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_EUNNEUN}\n{B_OPPONENT_MON1_NAME}{B_TXT_WAGWA} {B_OPPONENT_MON2_NAME}{B_TXT_EULREUL} 내보냈다!	{B_TRAINER1_NAME_WITH_CLASS} sent out {B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME}!	{B_TRAINER1_NAME_WITH_CLASS} sent out {B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME}!
+sText_Trainer1SentOutPkmn2	105	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 내보냈다!	{B_TRAINER1_NAME_WITH_CLASS} sent out {B_BUFF1}!	{B_TRAINER1_NAME_WITH_CLASS} sent out {B_BUFF1}!
+sText_LinkTrainerIntroSendOutPkmn	106	{B_LINK_OPPONENT1_NAME}{B_TXT_EUNNEUN}\n{B_LINK_OPPONENT_MON1_NAME}{B_TXT_EULREUL} 내보냈다!	<<NOT IN BASE>>	{B_LINK_OPPONENT1_NAME} sent out {B_LINK_OPPONENT_MON1_NAME}!
+sText_LinkTrainerSentOutPkmn	107	{B_LINK_OPPONENT1_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 내보냈다!	{B_LINK_OPPONENT1_NAME} sent out {B_OPPONENT_MON1_NAME}!	{B_LINK_OPPONENT1_NAME} sent out {B_BUFF1}!
+sText_LinkTrainer2SentOutPkmn2	108	{B_LINK_OPPONENT2_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 내보냈다!	{B_LINK_OPPONENT2_NAME} sent out {B_OPPONENT_MON2_NAME}!	{B_LINK_OPPONENT2_NAME} sent out {B_BUFF1}!
+sText_LinkTrainerSentOutTwoPkmn	109	{B_LINK_OPPONENT1_NAME}{B_TXT_EUNNEUN}\n{B_OPPONENT_MON1_NAME}{B_TXT_WAGWA} {B_OPPONENT_MON2_NAME}{B_TXT_EULREUL} 내보냈다!	{B_LINK_OPPONENT1_NAME} sent out {B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME}!	{B_LINK_OPPONENT1_NAME} sent out {B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME}!
+sText_TwoLinkTrainersIntroSendOutPkmn	110	{B_LINK_OPPONENT1_NAME}{B_TXT_EUNNEUN}\n{B_LINK_OPPONENT_MON1_NAME}{B_TXT_EULREUL} 내보냈다!\p{B_LINK_OPPONENT2_NAME}{B_TXT_EUNNEUN}\n{B_LINK_OPPONENT_MON2_NAME}{B_TXT_EULREUL} 내보냈다!	<<NOT IN BASE>>	{B_LINK_OPPONENT1_NAME} sent out {B_LINK_OPPONENT_MON1_NAME}! {B_LINK_OPPONENT2_NAME} sent out {B_LINK_OPPONENT_MON2_NAME}!
+sText_LinkTrainerSentOutPkmn2	114	{B_LINK_OPPONENT1_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 내보냈다!	{B_LINK_OPPONENT1_NAME} sent out {B_BUFF1}!	{B_LINK_OPPONENT1_NAME} sent out {B_LINK_OPPONENT_MON2_NAME}!
+sText_LinkTrainerMultiSentOutPkmn	115	{B_LINK_SCR_TRAINER_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 내보냈다!	{B_LINK_SCR_TRAINER_NAME} sent out {B_BUFF1}!	{B_LINK_SCR_TRAINER_NAME} sent out {B_BUFF1}!
+sText_GoPkmn	116	가랏! {B_PLAYER_MON1_NAME}!	Go! {B_PLAYER_MON1_NAME}!	Go! {B_PLAYER_MON1_NAME}!
+sText_GoTwoPkmn	117	가랏! {B_PLAYER_MON1_NAME}{B_TXT_WAGWA} {B_PLAYER_MON2_NAME}!	Go! {B_PLAYER_MON1_NAME} and {B_PLAYER_MON2_NAME}!	Go! {B_PLAYER_MON1_NAME} and {B_PLAYER_MON2_NAME}!
+sText_GoPkmn2	118	가랏! {B_BUFF1}!	Go! {B_BUFF1}!	Go! {B_BUFF1}!
+sText_DoItPkmn	119	다녀와! {B_BUFF1}!	You're in charge, {B_BUFF1}!	You're in charge, {B_BUFF1}!
+sText_GoForItPkmn	120	힘내! {B_BUFF1}!	Go for it, {B_BUFF1}!	Go for it, {B_BUFF1}!
+sText_BeCarefulPkmn	121	Be careful, {B_PLAYER_MON1_NAME}!	<<NOT IN BASE>>	Be careful, {B_PLAYER_MON1_NAME}!
+sText_JustALittleMorePkmn	122	앞으로 조금이야!\n힘내! {B_BUFF1}!	Just a little more! Hang in there, {B_BUFF1}!	Just a little more! Hang in there, {B_BUFF1}!
+sText_YourFoesWeakGetEmPkmn	123	상대가 약해져 있어!\n기회다! {B_BUFF1}!	Your opponent's weak! Get 'em, {B_BUFF1}!	Your opponent's weak! Get 'em, {B_BUFF1}!
+sText_LinkPartnerSentOutPkmn1GoPkmn	124	{B_LINK_PARTNER_NAME}{B_TXT_EUNNEUN}\n{B_LINK_PLAYER_MON1_NAME}{B_TXT_EULREUL} 내보냈다!\l가랏! {B_LINK_PLAYER_MON2_NAME}!	{B_LINK_PARTNER_NAME} sent out {B_LINK_PLAYER_MON1_NAME}! Go! {B_LINK_PLAYER_MON2_NAME}!	{B_LINK_PARTNER_NAME} sent out {B_LINK_PLAYER_MON1_NAME}! Go, {B_LINK_PLAYER_MON2_NAME}!
+sText_LinkPartnerSentOutPkmn2GoPkmn	125	{B_LINK_PARTNER_NAME}{B_TXT_EUNNEUN}\n{B_LINK_PLAYER_MON2_NAME}{B_TXT_EULREUL} 내보냈다!\l가랏! {B_LINK_PLAYER_MON1_NAME}!	{B_LINK_PARTNER_NAME} sent out {B_LINK_PLAYER_MON2_NAME}! Go! {B_LINK_PLAYER_MON1_NAME}!	{B_LINK_PARTNER_NAME} sent out {B_LINK_PLAYER_MON2_NAME}! Go, {B_LINK_PLAYER_MON1_NAME}!
+sText_LinkPartnerSentOutPkmn1	126	{B_LINK_PARTNER_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 내보냈다!	{B_LINK_PARTNER_NAME} sent out {B_LINK_PLAYER_MON1_NAME}!	{B_LINK_PARTNER_NAME} sent out {B_BUFF1}!
+sText_LinkPartnerSentOutPkmn2	127	{B_LINK_PARTNER_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 내보냈다!	{B_LINK_PARTNER_NAME} sent out {B_LINK_PLAYER_MON2_NAME}!	{B_LINK_PARTNER_NAME} sent out {B_BUFF1}!
+sText_LinkPartnerWithdrewPkmn1	128	{B_LINK_PARTNER_NAME}{B_TXT_EUNNEUN}\n{B_LINK_PLAYER_MON1_NAME}{B_TXT_EULREUL} 넣어버렸다!	{B_LINK_PARTNER_NAME} withdrew {B_LINK_PLAYER_MON1_NAME}!	{B_LINK_PARTNER_NAME} withdrew {B_LINK_PLAYER_MON1_NAME}!
+sText_LinkPartnerWithdrewPkmn2	129	{B_LINK_PARTNER_NAME}{B_TXT_EUNNEUN}\n{B_LINK_PLAYER_MON2_NAME}{B_TXT_EULREUL} 넣어버렸다!	{B_LINK_PARTNER_NAME} withdrew {B_LINK_PLAYER_MON2_NAME}!	{B_LINK_PARTNER_NAME} withdrew {B_LINK_PLAYER_MON2_NAME}!
+sText_PkmnSwitchOut	130	{B_BUFF1}, switch out! Come back!	{B_BUFF1}, switch out! Come back!	{B_BUFF1}, switch out! Come back!
+sText_PkmnThatsEnough	131	{B_BUFF1} 이제 됐어!\n돌아와!	{B_BUFF1}, that's enough! Come back!	{B_BUFF1}, that's enough! Come back!
+sText_PkmnComeBack	132	{B_BUFF1}\n돌아와!	{B_BUFF1}, come back!	{B_BUFF1}, come back!
+sText_PkmnOkComeBack	133	{B_BUFF1} 좋았어!\n돌아와!	OK, {B_BUFF1}! Come back!	OK, {B_BUFF1}! Come back!
+sText_PkmnGoodComeBack	134	{B_BUFF1} 잘했어!\n돌아와!	Good job, {B_BUFF1}! Come back!	Good job, {B_BUFF1}! Come back!
+sText_Trainer1WithdrewPkmn	135	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 넣어버렸다!	{B_TRAINER1_NAME_WITH_CLASS} withdrew {B_BUFF1}!	{B_TRAINER1_NAME_WITH_CLASS} withdrew {B_BUFF1}!
+sText_Trainer2WithdrewPkmn	136	{B_TRAINER2_CLASS} {B_TRAINER2_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 넣어버렸다!	{B_TRAINER2_NAME_WITH_CLASS} withdrew {B_BUFF1}!	{B_TRAINER2_NAME_WITH_CLASS} withdrew {B_BUFF1}!
+sText_LinkTrainer1WithdrewPkmn	137	{B_LINK_OPPONENT1_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 넣어버렸다!	{B_LINK_OPPONENT1_NAME} withdrew {B_BUFF1}!	{B_LINK_OPPONENT1_NAME} withdrew {B_BUFF1}!
+sText_LinkTrainer2WithdrewPkmn	138	{B_LINK_SCR_TRAINER_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 넣어버렸다!	{B_LINK_OPPONENT2_NAME} withdrew {B_BUFF1}!	{B_LINK_OPPONENT2_NAME} withdrew {B_BUFF1}!
+sText_WildPkmnPrefix	139	야생 	The wild 	The wild 
+sText_FoePkmnPrefix	140	상대 	The opposing 	The opposing 
+sText_WildPkmnPrefixLower	141	야생 	the wild 	the wild 
+sText_FoePkmnPrefixLower	142	상대 	the opposing 	the opposing 
+sText_EmptyString8	143			
+sText_FoePkmnPrefix2	144	상대	Opposing	Opposing
+sText_AllyPkmnPrefix	145	우리 편	Ally	Ally
+sText_FoePkmnPrefix3	146	상대는	Opposing	Opposing
+sText_AllyPkmnPrefix2	147	우리 편은	Ally	Ally
+sText_FoePkmnPrefix4	148	상대를	Opposing	Opposing
+sText_AllyPkmnPrefix3	149	우리 편을	Ally	Ally
+sText_AttackerUsedX	150	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF3}{B_TXT_EULREUL} 썼다!	{B_ATK_NAME_WITH_PREFIX} used {B_BUFF3}!	{B_ATK_NAME_WITH_PREFIX} used {B_BUFF3}!
+sText_ExclamationMark	151	{B_TXT_EULREUL} 썼다!	!	!
+sText_ExclamationMark2	152	{B_TXT_EULREUL} 썼다!	!	!
+sText_ExclamationMark3	153	{B_TXT_EULREUL} 썼다!	!	!
+sText_ExclamationMark4	154	 공격!	!	!
+sText_ExclamationMark5	155	!	!	!
+sText_HP	156	HP	HP	HP
+sText_Attack	157	공격	ATTACK	Attack
+sText_Defense	158	방어	DEFENSE	Defense
+sText_Speed	159	스피드	SPEED	Speed
+sText_SpAttack	160	특수공격	SP. ATK	Sp. Atk
+sText_SpDefense	161	특수방어	SP. DEF	Sp. Def
+sText_Accuracy	162	명중률	accuracy	accuracy
+sText_Evasiveness	163	회피율	evasiveness	evasiveness
+gPokeblockWasTooXStringTable[FLAVOR_SPICY]	178	너무 맵다!	was too spicy!	was too spicy!
+gPokeblockWasTooXStringTable[FLAVOR_DRY]	179	너무 떫다!	was too dry!	was too dry!
+gPokeblockWasTooXStringTable[FLAVOR_SWEET]	180	너무 달다!	was too sweet!	was too sweet!
+gPokeblockWasTooXStringTable[FLAVOR_BITTER]	181	너무 쓰다!	was too bitter!	was too bitter!
+gPokeblockWasTooXStringTable[FLAVOR_SOUR]	182	너무 시다!	was too sour!	was too sour!
+sText_Someones	185	누군가의	someone's	someone's
+sText_Lanettes	186	유미의	LANETTE's	LANETTE's
+sText_Bills	187	이수재의	BILL's	BILL's
+sText_EnigmaBerry	188	의문열매	ENIGMA BERRY	ENIGMA BERRY
+sText_BerrySuffix	189	열매	 BERRY	 BERRY
+gText_EmptyString3	190			
+sText_TwoInGameTrainersDefeated	192	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_WAGWA}\n{B_TRAINER2_CLASS} {B_TRAINER2_NAME}{B_TXT_WAGWA}의\l승부에서 이겼다!\p	You defeated {B_TRAINER1_NAME_WITH_CLASS} and {B_TRAINER2_NAME_WITH_CLASS}!\p	You defeated {B_TRAINER1_NAME_WITH_CLASS} and {B_TRAINER2_NAME_WITH_CLASS}!\p
+gText_drastically	195	매우 크게 	drastically 	 drastically
+gText_severely	196	매우 크게 	severely 	severely 
+sText_TerrainReturnedToNormal	197	The terrain returned to normal!	The terrain returned to normal!	The terrain returned to normal!
+STRINGID_TRAINER1LOSETEXT	201	{B_TRAINER1_LOSE_TEXT}	{B_TRAINER1_LOSE_TEXT}	{B_TRAINER1_LOSE_TEXT}
+STRINGID_PKMNGAINEDEXP	202	{B_BUFF1}{B_TXT_EUNNEUN}{B_BUFF2}\n{B_BUFF3} 경험치를 얻었다!\p	{B_BUFF1} gained{B_BUFF2} {B_BUFF3} Exp. Points!\p	{B_BUFF1} gained{B_BUFF2} {B_BUFF3} Exp. Points!\p
+STRINGID_PKMNGREWTOLV	203	{B_BUFF1}{B_TXT_EUNNEUN}\n레벨{B_BUFF2}{B_TXT_EU}로 올랐다!{WAIT_SE}\p	{B_BUFF1} grew to Lv. {B_BUFF2}!{WAIT_SE}\p	{B_BUFF1} grew to Lv. {B_BUFF2}!{WAIT_SE}\p
+STRINGID_PKMNLEARNEDMOVE	204	{B_BUFF1}{B_TXT_EUNNEUN}\n{B_BUFF2}{B_TXT_EULREUL} 배웠다!{WAIT_SE}\p	{B_BUFF1} learned {B_BUFF2}!{WAIT_SE}\p	{B_BUFF1} learned {B_BUFF2}!{WAIT_SE}\p
+STRINGID_TRYTOLEARNMOVE1	205	{B_BUFF1}{B_TXT_EUNNEUN} 새로\n{B_BUFF2}{B_TXT_EULREUL} 배우고 싶다...!\p	{B_BUFF1} wants to learn the move {B_BUFF2}.\p	{B_BUFF1} wants to learn the move {B_BUFF2}.\p
+STRINGID_TRYTOLEARNMOVE2	206	그러나 {B_BUFF1}{B_TXT_EUNNEUN} 기술을 4개\n알고 있으므로 더 이상 배울 수 없다!\p	However, {B_BUFF1} already knows four moves.\p	However, {B_BUFF1} already knows four moves.\p
+STRINGID_TRYTOLEARNMOVE3	207	{B_BUFF2} 대신\n다른 기술을 잊게 하겠습니까?	Should another move be forgotten and replaced with {B_BUFF2}?	Should another move be forgotten and replaced with {B_BUFF2}?
+STRINGID_PKMNFORGOTMOVE	208	{B_BUFF1}{B_TXT_EUNNEUN} {B_BUFF2}{B_TXT_EULREUL}\n깨끗이 잊었다!\p	{B_BUFF1} forgot {B_BUFF2}…\p	{B_BUFF1} forgot {B_BUFF2}…\p
+STRINGID_STOPLEARNINGMOVE	209	{PAUSE 32}그럼... {B_BUFF2}{B_TXT_EULREUL}\n배우는 것을 포기하겠습니까?	{PAUSE 32}Do you want to give up on having {B_BUFF1} learn {B_BUFF2}?	{PAUSE 32}Do you want to give up on having {B_BUFF1} learn {B_BUFF2}?
+STRINGID_DIDNOTLEARNMOVE	210	{B_BUFF1}{B_TXT_EUNNEUN} {B_BUFF2}{B_TXT_EULREUL}\n결국 배우지 않았다!\p	{B_BUFF1} did not learn {B_BUFF2}.\p	{B_BUFF1} did not learn {B_BUFF2}.\p
+STRINGID_PKMNLEARNEDMOVE2	211	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 배웠다!	{B_ATK_NAME_WITH_PREFIX} learned {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX} learned {B_BUFF1}!
+STRINGID_PKMNPROTECTEDITSELF	212	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 공격으로부터\n몸을 지켰다!	{B_SCR_NAME_WITH_PREFIX} protected itself!	{B_SCR_NAME_WITH_PREFIX} protected itself!
+STRINGID_ITDOESNTAFFECT	213	{B_DEF_NAME_WITH_PREFIX}에게는\n효과가 없는 것 같다...	It doesn't affect {B_DEF_NAME_WITH_PREFIX2}…	It doesn't affect {B_DEF_NAME_WITH_PREFIX2}…
+STRINGID_ITDOESNTAFFECTSCR	214	{B_SCR_NAME_WITH_PREFIX}에게는\n효과가 없는 것 같다...	<<NOT IN BASE>>	It doesn't affect {B_SCR_NAME_WITH_PREFIX2}…
+STRINGID_BATTLERFAINTED	215	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 쓰러졌다!\p	{B_SCR_NAME_WITH_PREFIX} fainted!\p	{B_SCR_NAME_WITH_PREFIX} fainted!\p
+STRINGID_PLAYERGOTMONEY	216	{B_PLAYER_NAME}{B_TXT_EUNNEUN} 상금으로\n{B_BUFF1}원을 손에 넣었다!\p	You got ¥{B_BUFF1} for winning!\p	You got ¥{B_BUFF1} for winning!\p
+STRINGID_PLAYERWHITEOUT	217	{B_PLAYER_NAME}에게는\n싸울 수 있는 포켓몬이 없다!\p	You have no more Pokémon that can fight!\p	You have no more Pokémon that can fight!\p
+STRINGID_PLAYERWHITEOUT2_WILD	218	{B_PLAYER_NAME}{B_TXT_EUNNEUN} 당황해서\n{B_BUFF1}원을 잃어버렸다!\p	You panicked and dropped ¥{B_BUFF1}…	You panicked and dropped ¥{B_BUFF1}…
+STRINGID_PLAYERWHITEOUT2_TRAINER	219	{B_PLAYER_NAME}{B_TXT_EUNNEUN} 상금으로\n{B_BUFF1}원을 지불했다!\p	You gave ¥{B_BUFF1} to the winner…	You gave ¥{B_BUFF1} to the winner…
+STRINGID_PLAYERWHITEOUT3	220	{B_PLAYER_NAME}{B_TXT_EUNNEUN}\n눈앞이 캄캄해졌다!	You were overwhelmed by your defeat!	You were overwhelmed by your defeat!
+STRINGID_PREVENTSESCAPE	221	{B_SCR_NAME_WITH_PREFIX}의\n{B_SCR_ABILITY} 때문에 도망칠 수 없다!\p	{B_SCR_NAME_WITH_PREFIX} prevents escape with {B_SCR_ABILITY}!\p	{B_SCR_NAME_WITH_PREFIX} prevents escape with {B_SCR_ABILITY}!\p
+STRINGID_HITXTIMES	222	{B_BUFF1}번 맞았다!	The Pokémon was hit {B_BUFF1} time(s)!	The Pokémon was hit {B_BUFF1} time{B_BUFF2}!
+STRINGID_PKMNFELLASLEEP	223	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n잠들어 버렸다!	{B_EFF_NAME_WITH_PREFIX} fell asleep!	{B_EFF_NAME_WITH_PREFIX} fell asleep!
+STRINGID_PKMNMADESLEEP	224	{B_SCR_NAME_WITH_PREFIX}의 {B_SCR_ABILITY} 때문에\n{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 잠들어 버렸다!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} made {B_EFF_NAME_WITH_PREFIX2} sleep!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} made {B_EFF_NAME_WITH_PREFIX2} sleep!
+STRINGID_PKMNALREADYASLEEP	225	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 이미\n잠들어 있다	{B_DEF_NAME_WITH_PREFIX} is already asleep!	{B_SCR_NAME_WITH_PREFIX} is already asleep!
+STRINGID_PKMNALREADYASLEEP2	226	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 이미\n잠들어 있다	{B_ATK_NAME_WITH_PREFIX} is already asleep!	{B_ATK_NAME_WITH_PREFIX} is already asleep!
+STRINGID_PKMNWASPOISONED	227	{B_EFF_NAME_WITH_PREFIX}의 몸에 독이 퍼졌다!	{B_EFF_NAME_WITH_PREFIX} was poisoned!	{B_EFF_NAME_WITH_PREFIX} was poisoned!
+STRINGID_PKMNPOISONEDBY	228	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n맹독구슬 때문에 맹독에 중독됐다!	{B_EFF_NAME_WITH_PREFIX} was poisoned by {B_SCR_NAME_WITH_PREFIX2}'s {B_BUFF1}!	{B_EFF_NAME_WITH_PREFIX} was poisoned by {B_SCR_NAME_WITH_PREFIX2}'s {B_BUFF1}!
+STRINGID_PKMNHURTBYPOISON	229	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n독에 의한 데미지를 입고 있다!	{B_ATK_NAME_WITH_PREFIX} was hurt by its poisoning!	{B_ATK_NAME_WITH_PREFIX} was hurt by its poisoning!
+STRINGID_PKMNALREADYPOISONED	230	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 이미\n몸에 독이 퍼진 상태다	{B_DEF_NAME_WITH_PREFIX} is already poisoned!	{B_SCR_NAME_WITH_PREFIX} is already poisoned!
+STRINGID_PKMNBADLYPOISONED	231	{B_EFF_NAME_WITH_PREFIX}의\n몸에 맹독이 퍼졌다!	{B_EFF_NAME_WITH_PREFIX} was badly poisoned!	{B_EFF_NAME_WITH_PREFIX} was badly poisoned!
+STRINGID_PKMNENERGYDRAINED	232	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EU}로부터\n체력을 흡수했다!	{B_DEF_NAME_WITH_PREFIX} had its energy drained!	{B_SCR_NAME_WITH_PREFIX} had its energy drained!
+STRINGID_PKMNWASBURNED	233	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n화상을 입었다!	{B_EFF_NAME_WITH_PREFIX} was burned!	{B_EFF_NAME_WITH_PREFIX} was burned!
+STRINGID_PKMNBURNEDBY	234	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n화염구슬 때문에 화상을 입었다!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} burned {B_EFF_NAME_WITH_PREFIX2}!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} burned {B_EFF_NAME_WITH_PREFIX2}!
+STRINGID_PKMNHURTBYBURN	235	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n화상 데미지를 입고 있다!	{B_ATK_NAME_WITH_PREFIX} was hurt by its burn!	{B_ATK_NAME_WITH_PREFIX} was hurt by its burn!
+STRINGID_PKMNWASFROZEN	236	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n얼어붙었다!	{B_EFF_NAME_WITH_PREFIX} was frozen solid!	{B_EFF_NAME_WITH_PREFIX} was frozen solid!
+STRINGID_PKMNFROZENBY	237	{B_SCR_NAME_WITH_PREFIX}의 {B_SCR_ABILITY} 때문에\n{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 얼어붙었다!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} froze {B_EFF_NAME_WITH_PREFIX2} solid!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} froze {B_EFF_NAME_WITH_PREFIX2} solid!
+STRINGID_PKMNISFROZEN	238	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n얼어버려서 움직이지 않는다!	{B_ATK_NAME_WITH_PREFIX} is frozen solid!	{B_ATK_NAME_WITH_PREFIX} is frozen solid!
+STRINGID_PKMNWASDEFROSTED	239	{B_SCR_NAME_WITH_PREFIX}의\n얼음이 녹았다!	{B_SCR_NAME_WITH_PREFIX} thawed out!	{B_SCR_NAME_WITH_PREFIX} thawed out!
+STRINGID_PKMNWASDEFROSTEDBY	240	{B_SCR_NAME_WITH_PREFIX}의\n{B_CURRENT_MOVE} 때문에 얼음이 녹았다!	{B_SCR_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} melted the ice!	{B_SCR_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} melted the ice!
+STRINGID_PKMNWASPARALYZED	241	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 마비되어\n기술이 나오기 어려워졌다!	{B_EFF_NAME_WITH_PREFIX} is paralyzed, so it may be unable to move!	{B_EFF_NAME_WITH_PREFIX} is paralyzed, so it may be unable to move!
+STRINGID_PKMNWASPARALYZEDBY	242	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_SCR_NAME_WITH_PREFIX}의 {B_SCR_ABILITY} 때문에\l마비되어 기술이 나오기 어려워졌다!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} paralyzed {B_EFF_NAME_WITH_PREFIX2}, so it may be unable to move!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} paralyzed {B_EFF_NAME_WITH_PREFIX2}, so it may be unable to move!
+STRINGID_PKMNISPARALYZED	243	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n몸이 저려서 움직일 수 없다	{B_ATK_NAME_WITH_PREFIX} couldn't move because it's paralyzed!	{B_ATK_NAME_WITH_PREFIX} couldn't move because it's paralyzed!
+STRINGID_PKMNISALREADYPARALYZED	244	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n이미 마비되어 있다	{B_DEF_NAME_WITH_PREFIX} is already paralyzed!	{B_SCR_NAME_WITH_PREFIX} is already paralyzed!
+STRINGID_PKMNHEALEDPARALYSIS	245	{B_DEF_NAME_WITH_PREFIX}의\n몸저림이 풀렸다!	{B_DEF_NAME_WITH_PREFIX} was cured of paralysis!	{B_DEF_NAME_WITH_PREFIX} was cured of paralysis!
+STRINGID_STATSWONTINCREASE	246	{B_SCR_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_EUNNEUN} 더 올라가지 않는다!	{B_ATK_NAME_WITH_PREFIX}'s {B_BUFF1} won't go any higher!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} won't go any higher!
+STRINGID_STATSWONTDECREASE	247	{B_SCR_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_EUNNEUN} 더 떨어지지 않는다!	{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1} won't go any lower!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} won't go any lower!
+STRINGID_PKMNISCONFUSED	248	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n혼란에 빠져 있다!	{B_ATK_NAME_WITH_PREFIX} is confused!	{B_ATK_NAME_WITH_PREFIX} is confused!
+STRINGID_PKMNHEALEDCONFUSION	249	{B_ATK_NAME_WITH_PREFIX}의\n혼란이 풀렸다!	{B_ATK_NAME_WITH_PREFIX} snapped out of its confusion!	{B_ATK_NAME_WITH_PREFIX} snapped out of its confusion!
+STRINGID_PKMNWASCONFUSED	250	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n혼란에 빠졌다!	{B_EFF_NAME_WITH_PREFIX} became confused!	{B_EFF_NAME_WITH_PREFIX} became confused!
+STRINGID_PKMNALREADYCONFUSED	251	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n이미 혼란에 빠져 있다	{B_DEF_NAME_WITH_PREFIX} is already confused!	{B_DEF_NAME_WITH_PREFIX} is already confused!
+STRINGID_PKMNFELLINLOVE	252	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n헤롱헤롱해졌다!	{B_DEF_NAME_WITH_PREFIX} fell in love!	{B_DEF_NAME_WITH_PREFIX} fell in love!
+STRINGID_PKMNINLOVE	253	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_SCR_NAME_WITH_PREFIX}에게 헤롱헤롱해 있다!	{B_ATK_NAME_WITH_PREFIX} is in love with {B_SCR_NAME_WITH_PREFIX2}!	{B_ATK_NAME_WITH_PREFIX} is in love with {B_SCR_NAME_WITH_PREFIX2}!
+STRINGID_PKMNIMMOBILIZEDBYLOVE	254	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n헤롱헤롱해서 기술을 쓸 수 없었다!	{B_ATK_NAME_WITH_PREFIX} is immobilized by love!	{B_ATK_NAME_WITH_PREFIX} is immobilized by love!
+STRINGID_PKMNCHANGEDTYPE	255	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}타입이 됐다!	{B_ATK_NAME_WITH_PREFIX} transformed into the {B_BUFF1} type!	{B_ATK_NAME_WITH_PREFIX} transformed into the {B_BUFF1} type!
+STRINGID_PKMNFLINCHED	256	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n풀이 죽어 기술을 쓸 수 없다!	{B_ATK_NAME_WITH_PREFIX} flinched and couldn't move!	{B_ATK_NAME_WITH_PREFIX} flinched and couldn't move!
+STRINGID_PKMNREGAINEDHEALTH	257	{B_DEF_NAME_WITH_PREFIX}의\n체력이 회복되었다!	{B_DEF_NAME_WITH_PREFIX}'s HP was restored.	{B_DEF_NAME_WITH_PREFIX}'s HP was restored.
+STRINGID_PKMNHPFULL	258	그러나 {B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n체력이 가득찬 상태다!	{B_DEF_NAME_WITH_PREFIX}'s HP is full!	{B_DEF_NAME_WITH_PREFIX}'s HP is full!
+STRINGID_PKMNRAISEDSPDEF	259	{B_ATK_PREFIX2} {B_CURRENT_MOVE}{B_TXT_EU}로\n특수공격에 강해졌다!	Light Screen made {B_ATK_TEAM2} team stronger against special moves!	Light Screen made {B_ATK_TEAM2} side stronger against special moves!
+STRINGID_PKMNRAISEDDEF	260	{B_ATK_PREFIX2} {B_CURRENT_MOVE}{B_TXT_EU}로\n물리공격에 강해졌다!	Reflect made {B_ATK_TEAM2} team stronger against physical moves!	Reflect made {B_ATK_TEAM2} side stronger against physical moves!
+STRINGID_PKMNRAISEDDEFSPDEF	261	{B_ATK_PREFIX2} {B_CURRENT_MOVE}{B_TXT_EU}로\n물리공격과 특수공격에 강해졌다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PKMNAURORAVEIL	262	{B_ATK_PREFIX2} {B_CURRENT_MOVE}{B_TXT_EU}로\n물리공격과 특수공격에 강해졌다!	<<NOT IN BASE>>	Aurora Veil made {B_ATK_TEAM2} side stronger against physical and special moves!
+STRINGID_PKMNCOVEREDBYVEIL	263	{B_ATK_PREFIX2}\n신비의 베일에 둘러싸였다!	{B_ATK_TEAM1} team cloaked itself in a mystical veil!	{B_ATK_TEAM1} side became cloaked in a mystical veil!
+STRINGID_PKMNUSEDSAFEGUARD	264	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EULREUL}\n신비의 베일이 지켜주고 있다!	{B_SCR_NAME_WITH_PREFIX} is protected by Safeguard!	{B_SCR_NAME_WITH_PREFIX} is protected by Safeguard!
+STRINGID_PKMNSAFEGUARDEXPIRED	265	{B_ATK_PREFIX3} 감싸던\n신비의 베일이 없어졌다!	{B_ATK_TEAM1} team is no longer protected by Safeguard!	{B_ATK_TEAM1} side is no longer protected by the mystical veil!
+STRINGID_PKMNWENTTOSLEEP	266	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n잠을 자기 시작했다!	{B_ATK_NAME_WITH_PREFIX} went to sleep!	{B_ATK_NAME_WITH_PREFIX} went to sleep!
+STRINGID_PKMNSLEPTHEALTHY	267	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n잠이 들어 건강해졌다!	{B_ATK_NAME_WITH_PREFIX} slept and restored its HP!	{B_ATK_NAME_WITH_PREFIX} slept and restored its HP!
+STRINGID_PKMNWHIPPEDWHIRLWIND	268	{B_ATK_NAME_WITH_PREFIX}의 주위에서\n공기가 소용돌이친다!	{B_ATK_NAME_WITH_PREFIX} whipped up a whirlwind!	{B_ATK_NAME_WITH_PREFIX} whipped up a whirlwind!
+STRINGID_PKMNTOOKSUNLIGHT	269	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n빛을 흡수했다!	{B_ATK_NAME_WITH_PREFIX} absorbed light!	{B_ATK_NAME_WITH_PREFIX} absorbed light!
+STRINGID_PKMNLOWEREDHEAD	270	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n목을 움츠렸다!	{B_ATK_NAME_WITH_PREFIX} tucked in its head!	{B_ATK_NAME_WITH_PREFIX} tucked in its head!
+STRINGID_PKMNFLEWHIGH	271	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n하늘 높이 날아올랐다!	{B_ATK_NAME_WITH_PREFIX} flew up high!	{B_ATK_NAME_WITH_PREFIX} flew up high!
+STRINGID_PKMNDUGHOLE	272	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n구멍을 파서 땅속에 파고들었다!	{B_ATK_NAME_WITH_PREFIX} burrowed its way under the ground!	{B_ATK_NAME_WITH_PREFIX} burrowed its way under the ground!
+STRINGID_PKMNSQUEEZEDBYBIND	273	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_SCR_NAME_WITH_PREFIX}에게 조이기를 당했다!	{B_DEF_NAME_WITH_PREFIX} was squeezed by {B_ATK_NAME_WITH_PREFIX2}!	{B_EFF_NAME_WITH_PREFIX} was squeezed by {B_SCR_NAME_WITH_PREFIX2}!
+STRINGID_PKMNTRAPPEDINVORTEX	274	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n소용돌이 속에 갇혔다!	{B_DEF_NAME_WITH_PREFIX} became trapped in the vortex!	{B_EFF_NAME_WITH_PREFIX} became trapped in the vortex!
+STRINGID_PKMNWRAPPEDBY	275	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_SCR_NAME_WITH_PREFIX}에게 휘감겼다!	{B_DEF_NAME_WITH_PREFIX} was wrapped by {B_ATK_NAME_WITH_PREFIX2}!	{B_EFF_NAME_WITH_PREFIX} was wrapped by {B_SCR_NAME_WITH_PREFIX2}!
+STRINGID_PKMNCLAMPED	276	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_SCR_NAME_WITH_PREFIX}의 껍질에 꼈다!	{B_ATK_NAME_WITH_PREFIX} clamped down on {B_DEF_NAME_WITH_PREFIX2}!	{B_SCR_NAME_WITH_PREFIX} clamped down on {B_EFF_NAME_WITH_PREFIX2}!
+STRINGID_PKMNHURTBY	277	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_BUFF1}의\n데미지를 입고 있다	{B_ATK_NAME_WITH_PREFIX} is hurt by {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX} is hurt by {B_BUFF1}!
+STRINGID_PKMNFREEDFROM	278	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EU}로부터 풀려났다!	{B_ATK_NAME_WITH_PREFIX} was freed from {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX} was freed from {B_BUFF1}!
+STRINGID_PKMNCRASHED	279	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n의욕이 넘쳐서 땅에 부딪혔다!	{B_ATK_NAME_WITH_PREFIX} kept going and crashed!	{B_ATK_NAME_WITH_PREFIX} kept going and crashed!
+STRINGID_PKMNSHROUDEDINMIST	280	->gText_PkmnShroudedInMist	->gText_PkmnShroudedInMist	->gText_PkmnShroudedInMist
+STRINGID_PKMNPROTECTEDBYMIST	281	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EULREUL}\n흰안개가 지켜주고 있다	{B_SCR_NAME_WITH_PREFIX} is protected by the mist!	{B_SCR_NAME_WITH_PREFIX} is protected by the mist!
+STRINGID_PKMNGETTINGPUMPED	282	->gText_PkmnGettingPumped	->gText_PkmnGettingPumped	->gText_PkmnGettingPumped
+STRINGID_PKMNHITWITHRECOIL	283	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n반동으로 데미지를 입었다!	{B_ATK_NAME_WITH_PREFIX} was damaged by the recoil!	{B_ATK_NAME_WITH_PREFIX} was damaged by the recoil!
+STRINGID_PKMNPROTECTEDITSELF2	284	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n방어 태세에 들어갔다!	{B_ATK_NAME_WITH_PREFIX} protected itself!	{B_ATK_NAME_WITH_PREFIX} protected itself!
+STRINGID_PKMNBUFFETEDBYSANDSTORM	285	모래바람이 {B_ATK_NAME_WITH_PREFIX}{B_TXT_EULREUL}\n덮쳤다!	{B_ATK_NAME_WITH_PREFIX} is buffeted by the sandstorm!	{B_ATK_NAME_WITH_PREFIX} is buffeted by the sandstorm!
+STRINGID_PKMNPELTEDBYHAIL	286	싸라기눈이 {B_ATK_NAME_WITH_PREFIX}{B_TXT_EULREUL}\n덮쳤다!	{B_ATK_NAME_WITH_PREFIX} is buffeted by the hail!	{B_ATK_NAME_WITH_PREFIX} is buffeted by the hail!
+STRINGID_PKMNSEEDED	287	{B_DEF_NAME_WITH_PREFIX}에게\n씨앗을 심었다!	{B_DEF_NAME_WITH_PREFIX} was seeded!	{B_DEF_NAME_WITH_PREFIX} was seeded!
+STRINGID_PKMNAVOIDEDATTACK	288	{B_DEF_NAME_WITH_PREFIX}에게는\n맞지 않았다!	{B_SCR_NAME_WITH_PREFIX} avoided the attack!	{B_DEF_NAME_WITH_PREFIX} avoided the attack!
+STRINGID_BATTLERAVOIDEDATTACK	289	{B_SCR_NAME_WITH_PREFIX}에게는\n맞지 않았다!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX} avoided the attack!
+STRINGID_PKMNSAPPEDBYLEECHSEED	290	씨뿌리기가 {B_SCR_NAME_WITH_PREFIX}의\n체력을 빼앗는다!	{B_ATK_NAME_WITH_PREFIX}'s health is sapped by Leech Seed!	{B_SCR_NAME_WITH_PREFIX}'s health is sapped by Leech Seed!
+STRINGID_PKMNFASTASLEEP	291	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n쿨쿨 잠들어 있다	{B_ATK_NAME_WITH_PREFIX} is fast asleep.	{B_ATK_NAME_WITH_PREFIX} is fast asleep.
+STRINGID_PKMNWOKEUP	292	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 눈을 떴다!	{B_ATK_NAME_WITH_PREFIX} woke up!	{B_ATK_NAME_WITH_PREFIX} woke up!
+STRINGID_PKMNWOKEUPINUPROAR	293	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n소란스러워서 눈을 떴다!	The uproar woke {B_EFF_NAME_WITH_PREFIX2}!	The uproar woke {B_EFF_NAME_WITH_PREFIX2}!
+STRINGID_PKMNCAUSEDUPROAR	294	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 소란피기 시작했다!	{B_ATK_NAME_WITH_PREFIX} caused an uproar!	{B_EFF_NAME_WITH_PREFIX} caused an uproar!
+STRINGID_PKMNMAKINGUPROAR	295	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 소란피우고 있다!	{B_ATK_NAME_WITH_PREFIX} is making an uproar!	{B_ATK_NAME_WITH_PREFIX} is making an uproar!
+STRINGID_PKMNCALMEDDOWN	296	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n얌전해졌다	{B_ATK_NAME_WITH_PREFIX} calmed down.	{B_ATK_NAME_WITH_PREFIX} calmed down.
+STRINGID_PKMNSTOCKPILED	297	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}개 비축했다!	{B_ATK_NAME_WITH_PREFIX} stockpiled {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX} stockpiled {B_BUFF1}!
+STRINGID_PKMNCANTSLEEPINUPROAR2	298	그러나 {B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n소란피고 있어서 잠들지 않는다!	But {B_DEF_NAME_WITH_PREFIX2} can't sleep in an uproar!	But {B_DEF_NAME_WITH_PREFIX2} can't sleep in an uproar!
+STRINGID_UPROARKEPTPKMNAWAKE	299	그러나 {B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n소란스러워서 잠들 수 없다!	But the uproar kept {B_DEF_NAME_WITH_PREFIX2} awake!	But the uproar kept {B_DEF_NAME_WITH_PREFIX2} awake!
+STRINGID_PKMNSTAYEDAWAKEUSING	300	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n잠들지 않는다!	{B_DEF_NAME_WITH_PREFIX} stayed awake using its {B_DEF_ABILITY}!	{B_DEF_NAME_WITH_PREFIX} stayed awake!
+STRINGID_PKMNCANNOTBEPOISONED	301	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n독에 중독되지 않는다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PKMNCANNOTBURN	302	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n화상을 입지 않는다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PKMNCANNOTPARALYZE	303	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n마비되지 않는다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PKMNCANNOTFREEZE	304	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n얼지 않는다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PKMNCANNOTSLEEP	305	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n잠들지 않는다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PKMNSTORINGENERGY	306	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 참고 있다	{B_ATK_NAME_WITH_PREFIX} is storing energy!	{B_ATK_NAME_WITH_PREFIX} is storing energy!
+STRINGID_PKMNUNLEASHEDENERGY	307	{B_ATK_NAME_WITH_PREFIX}의\n참기가 풀렸다!	{B_ATK_NAME_WITH_PREFIX} unleashed its energy!	{B_ATK_NAME_WITH_PREFIX} unleashed its energy!
+STRINGID_PKMNFATIGUECONFUSION	308	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n몹시 지쳐서 혼란에 빠졌다!	{B_SCR_NAME_WITH_PREFIX} became confused due to fatigue!	{B_SCR_NAME_WITH_PREFIX} became confused due to fatigue!
+STRINGID_PLAYERPICKEDUPMONEY	309	{B_PLAYER_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}원을 주웠다!\p	You picked up ¥{B_BUFF1}!\p	You picked up ¥{B_BUFF1}!\p
+STRINGID_PKMNUNAFFECTED	310	{B_DEF_NAME_WITH_PREFIX}에게는\n전혀 효과가 없다!	{B_DEF_NAME_WITH_PREFIX} is unaffected!	{B_DEF_NAME_WITH_PREFIX} is unaffected!
+STRINGID_PKMNTRANSFORMEDINTO	311	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EU}로 변신했다!	{B_ATK_NAME_WITH_PREFIX} transformed into {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX} transformed into {B_BUFF1}!
+STRINGID_PKMNMADESUBSTITUTE	312	{B_ATK_NAME_WITH_PREFIX}의\n대타가 나타났다	{B_ATK_NAME_WITH_PREFIX} put in a substitute!	{B_ATK_NAME_WITH_PREFIX} put in a substitute!
+STRINGID_PKMNHASSUBSTITUTE	313	그러나 {B_ATK_NAME_WITH_PREFIX}의\n대타는 이미 나와있다!	{B_ATK_NAME_WITH_PREFIX} already has a substitute!	{B_ATK_NAME_WITH_PREFIX} already has a substitute!
+STRINGID_SUBSTITUTEDAMAGED	314	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EULREUL} 대신하여\n대타가 공격을 받았다!\p	The substitute took damage for {B_DEF_NAME_WITH_PREFIX2}!\p	The substitute took damage for {B_DEF_NAME_WITH_PREFIX2}!\p
+STRINGID_PKMNSUBSTITUTEFADED	315	{B_SCR_NAME_WITH_PREFIX}의\n대타는 사라져 버렸다...\p	{B_DEF_NAME_WITH_PREFIX}'s substitute faded!\p	{B_SCR_NAME_WITH_PREFIX}'s substitute faded!\p
+STRINGID_PKMNMUSTRECHARGE	316	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n공격의 반동으로 움직일 수 없다!	{B_ATK_NAME_WITH_PREFIX} must recharge!	{B_ATK_NAME_WITH_PREFIX} must recharge!
+STRINGID_PKMNRAGEBUILDING	317	{B_DEF_NAME_WITH_PREFIX}의\n분노 볼티지가 올라가고 있다!	{B_DEF_NAME_WITH_PREFIX}'s rage is building!	{B_DEF_NAME_WITH_PREFIX}'s rage is building!
+STRINGID_PKMNMOVEWASDISABLED	318	{B_DEF_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_EULREUL} 봉인했다!	{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1} was disabled!	{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1} was disabled!
+STRINGID_PKMNMOVEISDISABLED	319	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 사슬묶기 때문에\n{B_CURRENT_MOVE}{B_TXT_EULREUL} 쓸 수 없다!\p	{B_ATK_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} is disabled!\p	{B_ATK_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} is disabled!\p
+STRINGID_PKMNMOVEDISABLEDNOMORE	320	{B_ATK_NAME_WITH_PREFIX}의\n사슬묶기가 풀렸다!	{B_SCR_NAME_WITH_PREFIX}'s move is no longer disabled!	{B_SCR_NAME_WITH_PREFIX}'s move is no longer disabled!
+STRINGID_PKMNGOTENCORE	321	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n앙코르를 받았다!	{B_DEF_NAME_WITH_PREFIX} must do an encore!	{B_DEF_NAME_WITH_PREFIX} must do an encore!
+STRINGID_PKMNGOTENCOREDMOVE	322	앙코르의 효과로\n{B_CURRENT_MOVE}밖에 쓸 수 없다!\p	{B_SCR_NAME_WITH_PREFIX} can only use {B_CURRENT_MOVE}!\p	{B_SCR_NAME_WITH_PREFIX} can only use {B_CURRENT_MOVE}!\p
+STRINGID_PKMNENCOREENDED	323	{B_ATK_NAME_WITH_PREFIX}의\n앙코르 상태가 풀렸다!	{B_SCR_NAME_WITH_PREFIX} ended its encore!	{B_SCR_NAME_WITH_PREFIX} ended its encore!
+STRINGID_PKMNTOOKAIM	324	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 목표를\n{B_DEF_NAME_WITH_PREFIX}{B_TXT_EU}로 결정했다!	{B_ATK_NAME_WITH_PREFIX} took aim at {B_DEF_NAME_WITH_PREFIX2}!	{B_ATK_NAME_WITH_PREFIX} took aim at {B_DEF_NAME_WITH_PREFIX2}!
+STRINGID_PKMNSKETCHEDMOVE	325	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 스케치했다!	{B_ATK_NAME_WITH_PREFIX} sketched {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX} sketched {B_BUFF1}!
+STRINGID_PKMNTRYINGTOTAKEFOE	326	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 상대를\n길동무로 삼으려 하고 있다	{B_ATK_NAME_WITH_PREFIX} is hoping to take its attacker down with it!	{B_ATK_NAME_WITH_PREFIX} is hoping to take its attacker down with it!
+STRINGID_PKMNTOOKFOE	327	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 상대를\n길동무로 삼았다!	{B_DEF_NAME_WITH_PREFIX} took its attacker down with it!	{B_DEF_NAME_WITH_PREFIX} took its attacker down with it!
+STRINGID_PKMNREDUCEDPP	328	{B_DEF_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_EULREUL} {B_BUFF2} 깎았다!	{B_DEF_NAME_WITH_PREFIX} lost {B_BUFF2} PP from {B_BUFF1}!	{B_DEF_NAME_WITH_PREFIX} lost {B_BUFF2} PP from {B_BUFF1}!
+STRINGID_PKMNSTOLEITEM	329	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_BUFF2}{B_TXT_EU}로부터\n{B_LAST_ITEM}{B_TXT_EULREUL} 빼앗았다!	{B_ATK_NAME_WITH_PREFIX} stole {B_EFF_NAME_WITH_PREFIX2}'s {B_LAST_ITEM}!	{B_ATK_NAME_WITH_PREFIX} stole {B_BUFF2}'s {B_LAST_ITEM}!
+STRINGID_TARGETCANTESCAPENOW	330	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n이제 도망칠 수 없다!	{B_DEF_NAME_WITH_PREFIX} can no longer escape!	{B_DEF_NAME_WITH_PREFIX} can no longer escape!
+STRINGID_PKMNFELLINTONIGHTMARE	331	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n악몽을 꾸기 시작했다!	{B_DEF_NAME_WITH_PREFIX} began having a nightmare!	{B_DEF_NAME_WITH_PREFIX} began having a nightmare!
+STRINGID_PKMNLOCKEDINNIGHTMARE	332	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n악몽에 시달리고 있다!	{B_ATK_NAME_WITH_PREFIX} is locked in a nightmare!	{B_ATK_NAME_WITH_PREFIX} is locked in a nightmare!
+STRINGID_PKMNLAIDCURSE	333	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n자신의 체력을 깎아서\l{B_DEF_NAME_WITH_PREFIX}에게 저주를 걸었다!	{B_ATK_NAME_WITH_PREFIX} cut its own HP and put a curse on {B_DEF_NAME_WITH_PREFIX2}!	{B_ATK_NAME_WITH_PREFIX} cut its own HP and put a curse on {B_DEF_NAME_WITH_PREFIX2}!
+STRINGID_PKMNAFFLICTEDBYCURSE	334	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n저주받고 있다!	{B_ATK_NAME_WITH_PREFIX} is afflicted by the curse!	{B_ATK_NAME_WITH_PREFIX} is afflicted by the curse!
+STRINGID_SPIKESSCATTERED	335	{B_DEF_PREFIX1}의 발밑에\n압정이 뿌려졌다!	Spikes were scattered on the ground all around {B_DEF_TEAM2} team!	Spikes were scattered on the ground all around {B_DEF_TEAM2} side!
+STRINGID_PKMNHURTBYSPIKES	336	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 압정뿌리기의\n데미지를 입었다!	{B_SCR_NAME_WITH_PREFIX} was hurt by the spikes!	{B_SCR_NAME_WITH_PREFIX} was hurt by the spikes!
+STRINGID_PKMNIDENTIFIED	337	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_DEF_NAME_WITH_PREFIX}의\n정체를 꿰뚫어 보았다!	{B_DEF_NAME_WITH_PREFIX} was identified!	{B_DEF_NAME_WITH_PREFIX} was identified!
+STRINGID_PKMNPERISHCOUNTFELL	338	{B_ATK_NAME_WITH_PREFIX}의 멸망의\n카운트가 {B_BUFF1}{B_TXT_IGA} 되었다!	{B_ATK_NAME_WITH_PREFIX}'s perish count fell to {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX}'s perish count fell to {B_BUFF1}!
+STRINGID_PKMNBRACEDITSELF	339	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n버티기 태세에 들어갔다!	{B_ATK_NAME_WITH_PREFIX} braced itself!	{B_ATK_NAME_WITH_PREFIX} braced itself!
+STRINGID_PKMNENDUREDHIT	340	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n공격을 버텼다!	{B_DEF_NAME_WITH_PREFIX} endured the hit!	{B_DEF_NAME_WITH_PREFIX} endured the hit!
+STRINGID_MAGNITUDESTRENGTH	341	매그니튜드 {B_BUFF1}!!	Magnitude {B_BUFF1}!	Magnitude {B_BUFF1}!
+STRINGID_PKMNCUTHPMAXEDATTACK	342	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n체력을 깎아서 풀 파워로 만들었다!	{B_ATK_NAME_WITH_PREFIX} cut its own HP and maximized its ATTACK!	{B_ATK_NAME_WITH_PREFIX} cut its own HP and maximized its Attack!
+STRINGID_PKMNCOPIEDSTATCHANGES	343	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_DEF_NAME_WITH_PREFIX}의\n능력 변화를 복사했다!	{B_SCR_NAME_WITH_PREFIX} copied {B_EFF_NAME_WITH_PREFIX2}'s stat changes!	{B_SCR_NAME_WITH_PREFIX} copied {B_EFF_NAME_WITH_PREFIX2}'s stat changes!
+STRINGID_PKMNGOTFREE	344	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_DEF_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_EU}로부터 풀려났다!	{B_ATK_NAME_WITH_PREFIX} got free of {B_DEF_NAME_WITH_PREFIX2}'s {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX} was freed from {B_BUFF1}!
+STRINGID_PKMNSHEDLEECHSEED	345	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n씨뿌리기로부터 풀려났다!	{B_ATK_NAME_WITH_PREFIX} shed Leech Seed!	{B_ATK_NAME_WITH_PREFIX} was freed from Leech Seed!
+STRINGID_PKMNBLEWAWAYSPIKES	346	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n압정을 날려버렸다!	{B_ATK_NAME_WITH_PREFIX} blew away Spikes!	{B_ATK_NAME_WITH_PREFIX} blew away Spikes!
+STRINGID_PKMNFLEDFROMBATTLE	347	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n배틀에서 이탈했다!	{B_ATK_NAME_WITH_PREFIX} fled from battle!	{B_ATK_NAME_WITH_PREFIX} fled from battle!
+STRINGID_PKMNFORESAWATTACK	348	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n미래의 공격을 예지했다!	{B_ATK_NAME_WITH_PREFIX} foresaw an attack!	{B_ATK_NAME_WITH_PREFIX} foresaw an attack!
+STRINGID_PKMNTOOKATTACK	349	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1} 공격을 받았다!	{B_DEF_NAME_WITH_PREFIX} took the {B_BUFF1} attack!	{B_DEF_NAME_WITH_PREFIX} took the {B_BUFF1} attack!
+STRINGID_PKMNATTACK	350	{B_BUFF1}의 공격!	{B_BUFF1}'s attack!	{B_BUFF1}'s attack!
+STRINGID_PKMNCENTERATTENTION	351	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n주목의 대상이 되었다!	{B_DEF_NAME_WITH_PREFIX} became the center of attention!	{B_DEF_NAME_WITH_PREFIX} became the center of attention!
+STRINGID_PKMNCHARGINGPOWER	352	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n충전을 시작했다!	{B_ATK_NAME_WITH_PREFIX} began charging power!	{B_ATK_NAME_WITH_PREFIX} began charging power!
+STRINGID_NATUREPOWERTURNEDINTO	353	자연의힘은\n{B_CURRENT_MOVE}{B_TXT_IGA} 되었다!	Nature Power turned into {B_CURRENT_MOVE}!	{B_ATK_NAME_WITH_PREFIX}'s Nature Power turned into {B_CURRENT_MOVE}!
+STRINGID_PKMNSTATUSNORMAL	354	{B_ATK_NAME_WITH_PREFIX}의\n상태이상이 나았다!	{B_ATK_NAME_WITH_PREFIX}'s status returned to normal!	{B_ATK_NAME_WITH_PREFIX}'s status returned to normal!
+STRINGID_PKMNPOISONCURED	355	{B_ATK_NAME_WITH_PREFIX}의 독은\n말끔하게 해독됐다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PKMNBURNCURED	356	{B_ATK_NAME_WITH_PREFIX}의\n화상이 나았다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PKMNPARALYSISCURED	357	{B_ATK_NAME_WITH_PREFIX}의\n몸저림이 풀렸다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PKMNHASNOMOVESLEFT	358	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n쓸 수 있는 기술이 없다!\p	{B_ATK_NAME_WITH_PREFIX} has no moves left that it can use!\p	{B_ATK_NAME_WITH_PREFIX} has no moves left that it can use!\p
+STRINGID_PKMNSUBJECTEDTOTORMENT	359	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n트집을 잡혔다!	{B_DEF_NAME_WITH_PREFIX} was subjected to torment!	{B_DEF_NAME_WITH_PREFIX} was subjected to torment!
+STRINGID_PKMNCANTUSEMOVETORMENT	360	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n트집을 잡혔기 때문에\l계속해서 같은 기술을 쓸 수 없다!\p	{B_ATK_NAME_WITH_PREFIX} can't use the same move twice in a row due to the torment!\p	{B_ATK_NAME_WITH_PREFIX} can't use the same move twice in a row due to the torment!\p
+STRINGID_PKMNTIGHTENINGFOCUS	361	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n집중력을 높이고 있다!	{B_ATK_NAME_WITH_PREFIX} is tightening its focus!	{B_SCR_NAME_WITH_PREFIX} is tightening its focus!
+STRINGID_PKMNFELLFORTAUNT	362	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n도발에 넘어가 버렸다!	{B_DEF_NAME_WITH_PREFIX} fell for the taunt!	{B_DEF_NAME_WITH_PREFIX} fell for the taunt!
+STRINGID_PKMNCANTUSEMOVETAUNT	363	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 도발당한 상태라서\n{B_CURRENT_MOVE}{B_TXT_EULREUL} 쓸 수 없다!\p	{B_ATK_NAME_WITH_PREFIX} can't use {B_CURRENT_MOVE} after the taunt!\p	{B_ATK_NAME_WITH_PREFIX} can't use {B_CURRENT_MOVE} after the taunt!\p
+STRINGID_PKMNREADYTOHELP	364	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_DEF_NAME_WITH_PREFIX}에게\n도우미가 되어주려 한다!	{B_ATK_NAME_WITH_PREFIX} is ready to help {B_DEF_NAME_WITH_PREFIX2}!	{B_ATK_NAME_WITH_PREFIX} is ready to help {B_DEF_NAME_WITH_PREFIX2}!
+STRINGID_PKMNSWITCHEDITEMS	365	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 서로의\n도구를 교체했다!	{B_ATK_NAME_WITH_PREFIX} switched items with its target!	{B_ATK_NAME_WITH_PREFIX} switched items with its target!
+STRINGID_PKMNCOPIEDFOE	366	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_DEF_NAME_WITH_PREFIX}의\n{B_DEF_ABILITY}{B_TXT_EULREUL} 복사했다!	{B_ATK_NAME_WITH_PREFIX} copied {B_DEF_NAME_WITH_PREFIX2}'s Ability!	{B_ATK_NAME_WITH_PREFIX} copied {B_DEF_NAME_WITH_PREFIX2}'s Ability!
+STRINGID_PKMNWISHCAMETRUE	367	{B_BUFF1}의\n희망사항이 이루어졌다!	{B_BUFF1}'s wish came true!	{B_BUFF1}'s wish came true!
+STRINGID_PKMNPLANTEDROOTS	368	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 뿌리를 뻗었다!	{B_ATK_NAME_WITH_PREFIX} planted its roots!	{B_ATK_NAME_WITH_PREFIX} planted its roots!
+STRINGID_PKMNABSORBEDNUTRIENTS	369	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 뿌리로부터\n양분을 흡수했다!	{B_ATK_NAME_WITH_PREFIX} absorbed nutrients with its roots!	{B_ATK_NAME_WITH_PREFIX} absorbed nutrients with its roots!
+STRINGID_PKMNANCHOREDITSELF	370	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 뿌리를 뻗어서\n움직이지 않는다!	{B_DEF_NAME_WITH_PREFIX} anchored itself with its roots!	{B_EFF_NAME_WITH_PREFIX} is anchored in place with its roots!
+STRINGID_PKMNWASMADEDROWSY	371	{B_DEF_NAME_WITH_PREFIX}의\n졸음을 유도했다!	{B_DEF_NAME_WITH_PREFIX} grew drowsy!	{B_DEF_NAME_WITH_PREFIX} grew drowsy!
+STRINGID_PKMNKNOCKEDOFF	372	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_DEF_NAME_WITH_PREFIX}의\n{B_LAST_ITEM}{B_TXT_EULREUL} 탁 쳐서 떨구었다!	{B_ATK_NAME_WITH_PREFIX} knocked off {B_DEF_NAME_WITH_PREFIX2}'s {B_LAST_ITEM}!	{B_ATK_NAME_WITH_PREFIX} knocked off {B_EFF_NAME_WITH_PREFIX2}'s {B_LAST_ITEM}!
+STRINGID_PKMNSWAPPEDABILITIES	373	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n서로의 특성을 교체했다!	{B_ATK_NAME_WITH_PREFIX} swapped Abilities with its target!	{B_ATK_NAME_WITH_PREFIX} swapped Abilities with its target!
+STRINGID_PKMNSEALEDOPPONENTMOVE	374	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n상대의 기술을 봉인했다!	{B_ATK_NAME_WITH_PREFIX} sealed any moves its target shares with it!	{B_ATK_NAME_WITH_PREFIX} sealed any moves its target shares with it!
+STRINGID_PKMNCANTUSEMOVESEALED	375	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 봉인 때문에\n{B_CURRENT_MOVE}{B_TXT_EULREUL} 쓸 수 없다!\p	{B_ATK_NAME_WITH_PREFIX} can't use its sealed {B_CURRENT_MOVE}!\p	{B_ATK_NAME_WITH_PREFIX} can't use its sealed {B_CURRENT_MOVE}!\p
+STRINGID_PKMNWANTSGRUDGE	376	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 상대에게\n원념을 걸려 하고 있다!	{B_ATK_NAME_WITH_PREFIX} wants its target to bear a grudge!	{B_ATK_NAME_WITH_PREFIX} wants its target to bear a grudge!
+STRINGID_PKMNLOSTPPGRUDGE	377	{B_ATK_NAME_WITH_PREFIX}의 {B_BUFF1}{B_TXT_EUNNEUN}\n원념으로 PP가 0이 되었다!	{B_ATK_NAME_WITH_PREFIX}'s {B_BUFF1} lost all its PP due to the grudge!	{B_ATK_NAME_WITH_PREFIX} lost all of {B_BUFF1}'s PP due to the grudge!
+STRINGID_PKMNSHROUDEDITSELF	378	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_CURRENT_MOVE}에 둘러싸였다!	{B_ATK_NAME_WITH_PREFIX} shrouded itself with Magic Coat!	{B_ATK_NAME_WITH_PREFIX} shrouded itself with Magic Coat!
+STRINGID_PKMNMOVEBOUNCED	379	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_CURRENT_MOVE}{B_TXT_EULREUL} 되받아쳤다!	{B_EFF_NAME_WITH_PREFIX} bounced the {B_CURRENT_MOVE} back!	{B_ATK_NAME_WITH_PREFIX} bounced the {B_CURRENT_MOVE} back!
+STRINGID_PKMNWAITSFORTARGET	380	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n상대의 움직임을 살피고 있다!	{B_ATK_NAME_WITH_PREFIX} waits for a target to make a move!	{B_ATK_NAME_WITH_PREFIX} is waiting for a target to make a move!
+STRINGID_PKMNSNATCHEDMOVE	381	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_SCR_NAME_WITH_PREFIX}의\n기술을 가로챘다!	{B_DEF_NAME_WITH_PREFIX} snatched {B_SCR_NAME_WITH_PREFIX2}'s move!	{B_ATK_NAME_WITH_PREFIX} snatched {B_SCR_NAME_WITH_PREFIX2}'s move!
+STRINGID_PKMNMADEITRAIN	382	비가 내리기 시작했다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} made it rain!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} made it rain!
+STRINGID_PKMNPROTECTEDBY	383	그러나 {B_DEF_NAME_WITH_PREFIX}에게는\n실패하고 말았다!	{B_DEF_NAME_WITH_PREFIX} was protected by {B_DEF_ABILITY}!	{B_DEF_NAME_WITH_PREFIX} was protected by {B_DEF_ABILITY}!
+STRINGID_PKMNPREVENTSUSAGE	384	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_CURRENT_MOVE}{B_TXT_EULREUL} 쓸 수 없다!	{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} prevents {B_ATK_NAME_WITH_PREFIX2} from using {B_CURRENT_MOVE}!	{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} prevents {B_ATK_NAME_WITH_PREFIX2} from using {B_CURRENT_MOVE}!
+STRINGID_PKMNRESTOREDHPUSING	385	{B_DEF_NAME_WITH_PREFIX}의\n체력이 회복되었다!	{B_SCR_NAME_WITH_PREFIX} restored HP using its {B_SCR_ABILITY}!	{B_SCR_NAME_WITH_PREFIX} had its HP restored.
+STRINGID_PKMNCHANGEDTYPEWITH	386	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}타입이 됐다!	{B_EFF_NAME_WITH_PREFIX}'s {B_EFF_ABILITY} made it the {B_BUFF1} type!	{B_EFF_NAME_WITH_PREFIX}'s type changed to {B_BUFF1}!
+STRINGID_PKMNPREVENTSROMANCEWITH	387	{B_DEF_NAME_WITH_PREFIX}에게는\n효과가 없는 것 같다...	{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} prevents romance!	{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} prevents romance!
+STRINGID_PKMNPREVENTSCONFUSIONWITH	388	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n혼란되지 않는다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} prevents confusion!	{B_SCR_NAME_WITH_PREFIX} cannot be confused!
+STRINGID_PKMNRAISEDFIREPOWERWITH	389	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n불꽃의 위력이 올라갔다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} raised the power of Fire-type moves!	The power of {B_SCR_NAME_WITH_PREFIX}'s Fire-type moves rose!
+STRINGID_PKMNANCHORSITSELFWITH	390	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_DEF_ABILITY} 때문에 들러붙어 있다!	{B_DEF_NAME_WITH_PREFIX} anchors itself with {B_DEF_ABILITY}!	{B_EFF_NAME_WITH_PREFIX} is anchored in place with its suction cups!
+STRINGID_PKMNPREVENTSSTATLOSSWITH	391	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_SCR_ABILITY}의 효과로 능력이 떨어지지 않는다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} prevents stat loss!	{B_SCR_NAME_WITH_PREFIX}'s stats were not lowered!
+STRINGID_PKMNHURTSWITH	392	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n상처를 입었다!	{B_ATK_NAME_WITH_PREFIX} was hurt by {B_DEF_NAME_WITH_PREFIX2}'s {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX} was hurt by {B_DEF_NAME_WITH_PREFIX2}'s {B_BUFF1}!
+STRINGID_PKMNTRACED	393	{B_BUFF1}의\n{B_BUFF2}{B_TXT_EULREUL} 트레이스했다!	It traced {B_BUFF1}'s {B_BUFF2}!	It traced {B_BUFF1}'s {B_BUFF2}!
+STRINGID_STATSHARPLY	394	->gText_StatSharply	->gText_StatSharply	->gText_StatSharply
+STRINGID_STATHARSHLY	395	매우 크게 	harshly 	harshly 
+STRINGID_STATROSE	396	{B_SCR_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_IGA} {B_BUFF2}올라갔다!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} rose{B_BUFF2}!
+STRINGID_STATFELL	397	{B_SCR_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_IGA} {B_BUFF2}떨어졌다!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} {B_BUFF2}fell!
+STRINGID_CRITICALHIT	398	급소에 맞았다!	A critical hit!	A critical hit!
+STRINGID_ONEHITKO	399	일격필살!	It's a one-hit KO!	It's a one-hit KO!
+STRINGID_123POOF	400	{PAUSE 32}1, {PAUSE 15}2, {PAUSE 15}... {PAUSE 15}... {PAUSE 15}... {PLAY_SE 0x0038}짠!\p	One…{PAUSE 10}two…{PAUSE 10}and…{PAUSE 10}{PAUSE 20}{PLAY_SE SE_BALL_BOUNCE_1}ta-da!\p	One…{PAUSE 10}two…{PAUSE 10}and…{PAUSE 10}{PAUSE 20}{PLAY_SE SE_BALL_BOUNCE_1}ta-da!\p
+STRINGID_ANDELLIPSIS	401	그리고...!\p	And…\p	And…\p
+STRINGID_NOTVERYEFFECTIVE	402	효과가 별로인 듯하다.	It's not very effective…	It's not very effective…
+STRINGID_SUPEREFFECTIVE	403	효과가 굉장했다!	It's super effective!	It's super effective!
+STRINGID_GOTAWAYSAFELY	404	->sText_GotAwaySafely	->sText_GotAwaySafely	->sText_GotAwaySafely
+STRINGID_WILDPKMNFLED	405	{PLAY_SE 0x0011}야생 {B_BUFF1}{B_TXT_EUNNEUN} 도망쳤다!	{PLAY_SE SE_FLEE}The wild {B_BUFF1} fled!	{PLAY_SE SE_FLEE}The wild {B_BUFF1} fled!
+STRINGID_NORUNNINGFROMTRAINERS	406	안돼! 승부 도중에\n상대에게 등을 보일 순 없어!\p	No! There's no running from a Trainer battle!\p	No! There's no running from a Trainer battle!\p
+STRINGID_CANTESCAPE	407	도망칠 수 없다!\p	You can't escape!\p	You can't escape!\p
+STRINGID_DONTLEAVEBIRCH	408	털보박사: 외, 외면하지 말아줘-!\p	PROF. BIRCH: Don't leave me like this!\p	PROF. BIRCH: Don't leave me like this!\p
+STRINGID_BUTNOTHINGHAPPENED	409	그러나 아무 일도 일어나지 않았다	But nothing happened!	But nothing happened!
+STRINGID_BUTITFAILED	410	그러나 실패하고 말았다!	But it failed!	But it failed!
+STRINGID_ITHURTCONFUSION	411	영문도 모른 채\n자신을 공격했다!	It hurt itself in its confusion!	It hurt itself in its confusion!
+STRINGID_STARTEDTORAIN	412	비가 내리기 시작했다!	It started to rain!	It started to rain!
+STRINGID_DOWNPOURSTARTED	413	폭우로 변했다!	A downpour started!	A downpour started!
+STRINGID_RAINCONTINUES	414	비가 내리고 있다!	Rain continues to fall.	Rain continues to fall.
+STRINGID_DOWNPOURCONTINUES	415	폭우가 계속 내리고 있다	The downpour continues.	The downpour continues.
+STRINGID_RAINSTOPPED	416	비가 그쳤다!	The rain stopped.	The rain stopped.
+STRINGID_SANDSTORMBREWED	417	모래바람이 불기 시작했다!	A sandstorm kicked up!	A sandstorm kicked up!
+STRINGID_SANDSTORMRAGES	418	모래바람이 세차게 분다!	The sandstorm is raging.	The sandstorm is raging.
+STRINGID_SANDSTORMSUBSIDED	419	모래바람이 가라앉았다!	The sandstorm subsided.	The sandstorm subsided.
+STRINGID_SUNLIGHTGOTBRIGHT	420	햇살이 강해졌다!	The sunlight turned harsh!	The sunlight turned harsh!
+STRINGID_SUNLIGHTSTRONG	421	햇살이 강하다!	The sunlight is strong.	The sunlight is strong.
+STRINGID_SUNLIGHTFADED	422	햇살이 약해졌다!	The sunlight faded.	The sunlight faded.
+STRINGID_STARTEDHAIL	423	눈이 내리기 시작했다!	It started to hail!	It started to hail!
+STRINGID_HAILCONTINUES	424	눈이 내리고 있다!	The hail is crashing down.	The hail is crashing down.
+STRINGID_HAILSTOPPED	425	눈이 그쳤다!	The hail stopped.	The hail stopped.
+STRINGID_STATCHANGESGONE	426	모든 상태가\n원래대로 되돌아왔다!	All stat changes were eliminated!	All stat changes were eliminated!
+STRINGID_COINSSCATTERED	427	돈이 주위에 흩어졌다!	Coins were scattered everywhere!	Coins were scattered everywhere!
+STRINGID_TOOWEAKFORSUBSTITUTE	428	그러나 대타를 내보내기에는\n체력이 부족했다!	But it does not have enough HP left to make a substitute!	But it does not have enough HP left to make a substitute!
+STRINGID_SHAREDPAIN	429	서로의 체력을 나누어 가졌다!	The battlers shared their pain!	The battlers shared their pain!
+STRINGID_BELLCHIMED	430	방울소리가 울려 퍼졌다!	A bell chimed!	A bell chimed!
+STRINGID_FAINTINTHREE	431	멸망의노래를 들은 포켓몬은\n3턴 후에 쓰러져 버린다!	All Pokémon that heard the song will faint in three turns!	All Pokémon that heard the song will faint in three turns!
+STRINGID_NOPPLEFT	432	남은 PP가 없다!\p	There's no PP left for this move!\p	There's no PP left for this move!\p
+STRINGID_BUTNOPPLEFT	433	그러나 남은 PP가 없었다!	But there was no PP left for the move!	But there was no PP left for the move!
+STRINGID_PLAYERUSEDITEM	434	{B_PLAYER_NAME}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}{B_TXT_EULREUL} 썼다!	You used {B_LAST_ITEM}!	You used {B_LAST_ITEM}!
+STRINGID_WALLYUSEDITEM	435	민진은\n{B_LAST_ITEM}{B_TXT_EULREUL} 썼다!	WALLY used {B_LAST_ITEM}!	<<NOT IN 1.17.1>>
+STRINGID_TRAINERBLOCKEDBALL	436	트레이너가 볼을 튕겨내 버렸다!	The Trainer blocked your Poké Ball!	The Trainer blocked your Poké Ball!
+STRINGID_DONTBEATHIEF	437	남의 것에 손대면 도둑!	Don't be a thief!	Don't be a thief!
+STRINGID_ITDODGEDBALL	438	피했다!\n이 녀석은 잡힐 것 같지 않군!	It dodged your thrown Poké Ball! This Pokémon can't be caught!	It dodged your thrown Poké Ball! This Pokémon can't be caught!
+STRINGID_PKMNBROKEFREE	439	안돼! 포켓몬이\n볼에서 나와버렸다!	Oh no! The Pokémon broke free!	Oh no! The Pokémon broke free!
+STRINGID_ITAPPEAREDCAUGHT	440	아아!\n잡았다고 생각했는데!	Aww! It appeared to be caught!	Aww! It appeared to be caught!
+STRINGID_AARGHALMOSTHADIT	441	아쉽다!\n조금만 더하면 잡을 수 있었는데!	Aargh! Almost had it!	Aargh! Almost had it!
+STRINGID_SHOOTSOCLOSE	442	아깝다!\n조금만 더하면 됐는데!	Gah! It was so close, too!	Gah! It was so close, too!
+STRINGID_GOTCHAPKMNCAUGHTPLAYER	444	신난다-!\n{B_DEF_NAME}{B_TXT_EULREUL} 붙잡았다!{WAIT_SE}{PLAY_BGM 659}\p	Gotcha! {B_DEF_NAME} was caught!{WAIT_SE}{PLAY_BGM 659}\p	Gotcha! {B_DEF_NAME} was caught!{WAIT_SE}{PLAY_BGM MUS_CAUGHT}\p
+STRINGID_GOTCHAPKMNCAUGHTWALLY	445	신난다-!\n{B_DEF_NAME}{B_TXT_EULREUL} 붙잡았다!{WAIT_SE}{PLAY_BGM 659}{PAUSE 127}	Gotcha! {B_DEF_NAME} was caught!{WAIT_SE}{PLAY_BGM 659}{PAUSE 127}	Gotcha! {B_DEF_NAME} was caught!{WAIT_SE}{PLAY_BGM MUS_CAUGHT}{PAUSE 127}
+STRINGID_GOTCHAPKMNCAUGHTPLAYER@L447	447	신난다-!\n{B_DEF_NAME}{B_TXT_EULREUL} 붙잡았다!{WAIT_SE}{PLAY_BGM MUS_CAUGHT}\p	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_GOTCHAPKMNCAUGHTWALLY@L448	448	신난다-!\n{B_DEF_NAME}{B_TXT_EULREUL} 붙잡았다!{WAIT_SE}{PLAY_BGM MUS_CAUGHT}{PAUSE 127}	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_GIVENICKNAMECAPTURED	450	잡은 {B_OPPONENT_MON1_NAME}에게\n닉네임을 붙이겠습니까?	Would you like to give {B_DEF_NAME} a nickname?	Would you like to give {B_DEF_NAME} a nickname?
+STRINGID_PKMNDATAADDEDTODEX	451	{B_OPPONENT_MON1_NAME}의 데이터가 새로\n포켓몬 도감에 등록됩니다!\p	{B_DEF_NAME}'s data has been added to the Pokédex!\p	{B_DEF_NAME}'s data has been added to the Pokédex!\p
+STRINGID_ITISRAINING	452	비가 내리고 있다!	It's raining!	It's raining!
+STRINGID_SANDSTORMISRAGING	453	모래바람이 세차게 분다!	The sandstorm is raging!	The sandstorm is raging!
+STRINGID_CANTESCAPE2	454	도망칠 수 없다!\p	You couldn't get away!\p	You couldn't get away!\p
+STRINGID_PKMNIGNORESASLEEP	455	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 잠든 채로\n명령을 무시했다!	{B_ATK_NAME_WITH_PREFIX} ignored orders and kept sleeping!	{B_ATK_NAME_WITH_PREFIX} ignored orders and kept sleeping!
+STRINGID_PKMNIGNOREDORDERS	456	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 명령을 무시했다!	{B_ATK_NAME_WITH_PREFIX} ignored orders!	{B_ATK_NAME_WITH_PREFIX} ignored orders!
+STRINGID_PKMNBEGANTONAP	457	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 낮잠을 자기 시작했다!	{B_ATK_NAME_WITH_PREFIX} began to nap!	{B_ATK_NAME_WITH_PREFIX} began to nap!
+STRINGID_PKMNLOAFING	458	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 게으름을 피우고 있다!	{B_ATK_NAME_WITH_PREFIX} is loafing around!	{B_ATK_NAME_WITH_PREFIX} is loafing around!
+STRINGID_PKMNWONTOBEY	459	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 말을 듣지 않는다!	{B_ATK_NAME_WITH_PREFIX} won't obey!	{B_ATK_NAME_WITH_PREFIX} won't obey!
+STRINGID_PKMNTURNEDAWAY	460	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 외면했다!	{B_ATK_NAME_WITH_PREFIX} turned away!	{B_ATK_NAME_WITH_PREFIX} turned away!
+STRINGID_PKMNPRETENDNOTNOTICE	461	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 모른 체했다!	{B_ATK_NAME_WITH_PREFIX} pretended not to notice!	{B_ATK_NAME_WITH_PREFIX} pretended not to notice!
+STRINGID_ENEMYABOUTTOSWITCHPKMN	462	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_EUNNEUN}\n{B_BUFF2}{B_TXT_EULREUL} 내보내려 하고 있다\p{B_PLAYER_NAME}도 포켓몬을\n교체하겠습니까?	{B_TRAINER1_NAME_WITH_CLASS} is about to send out {B_BUFF2}.\pWill you switch your Pokémon?	{B_TRAINER1_NAME_WITH_CLASS} is about to send out {B_BUFF2}. Will you switch your Pokémon?
+STRINGID_CREPTCLOSER	463	{B_PLAYER_NAME}{B_TXT_EUNNEUN}\n{B_OPPONENT_MON1_NAME}에게 다가갔다!	{B_PLAYER_NAME} crept closer to {B_OPPONENT_MON1_NAME}!	{B_PLAYER_NAME} crept closer to {B_OPPONENT_MON1_NAME}!
+STRINGID_CANTGETCLOSER	464	{B_PLAYER_NAME}{B_TXT_EUNNEUN}\n더 이상 다가갈 수 없다!	{B_PLAYER_NAME} can't get any closer!	{B_PLAYER_NAME} can't get any closer!
+STRINGID_PKMNWATCHINGCAREFULLY	465	{B_OPPONENT_MON1_NAME}{B_TXT_EUNNEUN}\n상황을 살피고 있다!	{B_OPPONENT_MON1_NAME} is watching carefully!	{B_OPPONENT_MON1_NAME} is watching carefully!
+STRINGID_PKMNCURIOUSABOUTX	466	{B_OPPONENT_MON1_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}에 흥미가 있는 듯하다!	{B_OPPONENT_MON1_NAME} is curious about the {B_BUFF1}!	{B_OPPONENT_MON1_NAME} is curious about the {B_BUFF1}!
+STRINGID_PKMNENTHRALLEDBYX	467	{B_OPPONENT_MON1_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}에 푹 빠진 모양이다!	{B_OPPONENT_MON1_NAME} is enthralled by the {B_BUFF1}!	{B_OPPONENT_MON1_NAME} is enthralled by the {B_BUFF1}!
+STRINGID_PKMNIGNOREDX	468	{B_OPPONENT_MON1_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}에 눈길도 주지 않는다!	{B_OPPONENT_MON1_NAME} completely ignored the {B_BUFF1}!	{B_OPPONENT_MON1_NAME} completely ignored the {B_BUFF1}!
+STRINGID_THREWPOKEBLOCKATPKMN	469	{B_PLAYER_NAME}{B_TXT_EUNNEUN}\n{B_OPPONENT_MON1_NAME}에게 포켓몬스넥을 던졌다!	{B_PLAYER_NAME} threw a {POKEBLOCK} at the {B_OPPONENT_MON1_NAME}!	{B_PLAYER_NAME} threw a {POKEBLOCK} at the {B_OPPONENT_MON1_NAME}!
+STRINGID_OUTOFSAFARIBALLS	470	{PLAY_SE 0x0049}방송: 딩동!\n사파리볼을 다 썼으므로 종료합니다!\p	{PLAY_SE SE_DING_DONG}ANNOUNCER: You're out of Safari Balls! Game over!\p	{PLAY_SE SE_DING_DONG}ANNOUNCER: You're out of Safari Balls! Game over!\p
+STRINGID_PKMNSITEMCUREDPARALYSIS	471	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n마비가 풀렸다!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its paralysis!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its paralysis!
+STRINGID_PKMNSITEMCUREDPOISON	472	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n독이 해독됐다!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its poison!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its poison!
+STRINGID_PKMNSITEMHEALEDBURN	473	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n화상이 나았다!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its burn!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its burn!
+STRINGID_PKMNSITEMDEFROSTEDIT	474	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n얼음 상태가 나았다!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} defrosted it!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} defrosted it!
+STRINGID_PKMNSITEMWOKEIT	475	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n눈을 떴다!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} woke it up!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} woke it up!
+STRINGID_PKMNSITEMSNAPPEDOUT	476	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n혼란이 풀렸다!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} snapped it out of its confusion!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} snapped it out of its confusion!
+STRINGID_PKMNSITEMCUREDPROBLEM	477	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n{B_BUFF1}상태가 나았다!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its {B_BUFF1} problem!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its {B_BUFF1} problem!
+STRINGID_PKMNSITEMRESTOREDHEALTH	478	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n체력을 회복했다!	{B_SCR_NAME_WITH_PREFIX} restored its health using its {B_LAST_ITEM}!	{B_SCR_NAME_WITH_PREFIX} restored its health using its {B_LAST_ITEM}!
+STRINGID_PKMNSITEMRESTOREDPP	479	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n{B_BUFF1}의 PP를 회복했다!	{B_SCR_NAME_WITH_PREFIX} restored PP to its move {B_BUFF1} using its {B_LAST_ITEM}!	{B_SCR_NAME_WITH_PREFIX} restored PP to its move {B_BUFF1} using its {B_LAST_ITEM}!
+STRINGID_PKMNSITEMRESTOREDSTATUS	480	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n상태를 원래대로 되돌렸다!	{B_SCR_NAME_WITH_PREFIX} returned its stats to normal using its {B_LAST_ITEM}!	{B_SCR_NAME_WITH_PREFIX} returned its stats to normal using its {B_LAST_ITEM}!
+STRINGID_PKMNSITEMRESTOREDHPALITTLE	481	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}{B_TXT_EU}로 인해 조금 회복했다.	{B_SCR_NAME_WITH_PREFIX} restored a little HP using its {B_LAST_ITEM}!	{B_SCR_NAME_WITH_PREFIX} restored a little HP using its {B_LAST_ITEM}!
+STRINGID_ITEMALLOWSONLYYMOVE	482	{B_LAST_ITEM}의 효과로\n{B_CURRENT_MOVE}밖에 쓸 수 없다!\p	{B_LAST_ITEM} only allows the use of {B_CURRENT_MOVE}!\p	{B_LAST_ITEM} only allows the use of {B_CURRENT_MOVE}!\p
+STRINGID_PKMNHUNGONWITHX	483	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}{B_TXT_EU}로 버텼다!	{B_DEF_NAME_WITH_PREFIX} hung on using its {B_LAST_ITEM}!	{B_DEF_NAME_WITH_PREFIX} hung on using its {B_LAST_ITEM}!
+STRINGID_EMPTYSTRING3	484	->gText_EmptyString3	->gText_EmptyString3	->gText_EmptyString3
+STRINGID_PKMNSXRESTOREDHPALITTLE2	485	{B_ATK_NAME_WITH_PREFIX}의\n체력이 회복되었다.	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} restored its HP a little!	{B_ATK_NAME_WITH_PREFIX} had its HP restored.
+STRINGID_PKMNSXWHIPPEDUPSANDSTORM	486	모래바람이 불기 시작했다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} whipped up a sandstorm!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} whipped up a sandstorm!
+STRINGID_PKMNSXPREVENTSYLOSS	487	{B_SCR_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_EUNNEUN} 떨어지지 않는다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} prevents {B_BUFF1} loss!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} was not lowered!
+STRINGID_PKMNSXINFATUATEDY	488	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n헤롱헤롱해졌다!	{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} infatuated {B_ATK_NAME_WITH_PREFIX2}!	{B_ATK_NAME_WITH_PREFIX} fell in love!
+STRINGID_PKMNSXMADEYINEFFECTIVE	489	{B_DEF_NAME_WITH_PREFIX}에게는\n효과가 없는 것 같다...	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} made {B_CURRENT_MOVE} ineffective!	{B_SCR_NAME_WITH_PREFIX}'s item cannot be removed!
+STRINGID_ITSUCKEDLIQUIDOOZE	490	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n해감액을 흡수했다!	{B_ATK_NAME_WITH_PREFIX} sucked up the liquid ooze!	{B_EFF_NAME_WITH_PREFIX} sucked up the liquid ooze!
+STRINGID_PKMNTRANSFORMED	491	{B_SCR_NAME_WITH_PREFIX}의\n모습이 변화했다!	{B_SCR_NAME_WITH_PREFIX} transformed!	{B_SCR_NAME_WITH_PREFIX} transformed!
+STRINGID_ELECTRICITYWEAKENED	492	전기의 위력이 약해졌다!	Electricity's power was weakened!	Electricity's power was weakened!
+STRINGID_FIREWEAKENED	493	불꽃의 위력이 약해졌다!	Fire's power was weakened!	Fire's power was weakened!
+STRINGID_PKMNHIDUNDERWATER	494	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n물속에 몸을 숨겼다!	{B_ATK_NAME_WITH_PREFIX} hid underwater!	{B_ATK_NAME_WITH_PREFIX} hid underwater!
+STRINGID_PKMNSPRANGUP	495	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n뛰어올랐다!	{B_ATK_NAME_WITH_PREFIX} sprang up!	{B_ATK_NAME_WITH_PREFIX} sprang up!
+STRINGID_HMMOVESCANTBEFORGOTTEN	496	그건 중요한 기술입니다\n잊게 할 수 없습니다!\p	HM moves can't be forgotten now.\p	HM moves can't be forgotten now.\p
+STRINGID_XFOUNDONEY	497	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}{B_TXT_EULREUL} 주워 왔다!	{B_ATK_NAME_WITH_PREFIX} found one {B_LAST_ITEM}!	{B_ATK_NAME_WITH_PREFIX} found one {B_LAST_ITEM}!
+STRINGID_PLAYERDEFEATEDTRAINER1	498	->sText_PlayerDefeatedLinkTrainerTrainer1	->sText_PlayerDefeatedLinkTrainerTrainer1	->sText_PlayerDefeatedLinkTrainerTrainer1
+STRINGID_SOOTHINGAROMA	499	기분 좋은 향기가 퍼졌다!	A soothing aroma wafted through the area!	A soothing aroma wafted through the area!
+STRINGID_ITEMSCANTBEUSEDNOW	500	여기에서는 도구를 사용할 수 없습니다!{PAUSE 64}	Items can't be used now.{PAUSE 64}	Items can't be used now.{PAUSE 64}
+STRINGID_USINGITEMSTATOFPKMNROSE	501	{B_SCR_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n{B_BUFF1}{B_TXT_IGA} {B_BUFF2}올라갔다!	Using {B_LAST_ITEM}, the {B_BUFF1} of {B_SCR_NAME_WITH_PREFIX2} {B_BUFF2}rose!	The {B_LAST_ITEM}{B_BUFF2} boosted {B_SCR_NAME_WITH_PREFIX2}'s {B_BUFF1}!
+STRINGID_USINGITEMSTATOFPKMNFELL	502	{B_SCR_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n{B_BUFF1}{B_TXT_IGA} {B_BUFF2}떨어졌다!	Using {B_LAST_ITEM}, the {B_BUFF1} of {B_SCR_NAME_WITH_PREFIX2} {B_BUFF2}fell!	The {B_LAST_ITEM}{B_BUFF2} lowered {B_SCR_NAME_WITH_PREFIX2}'s {B_BUFF1}!
+STRINGID_PKMNUSEDXTOGETPUMPED	503	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EULREUL} 써서\n의욕이 넘치기 시작했다!	{B_SCR_NAME_WITH_PREFIX} used the {B_LAST_ITEM} to get pumped!	{B_SCR_NAME_WITH_PREFIX} used the {B_LAST_ITEM} to get pumped!
+STRINGID_PKMNSXMADEYUSELESS	504	{B_DEF_NAME_WITH_PREFIX}에게는\n효과가 없는 것 같다...	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} made {B_CURRENT_MOVE} useless!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} made {B_CURRENT_MOVE} useless!
+STRINGID_PKMNTRAPPEDBYSANDTOMB	505	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n모래지옥에 붙잡혔다!	{B_DEF_NAME_WITH_PREFIX} became trapped by the quicksand!	{B_EFF_NAME_WITH_PREFIX} became trapped by the quicksand!
+STRINGID_EMPTYSTRING4	506			
+STRINGID_ABOOSTED	507	 많은 양의	 a boosted	 a boosted
+STRINGID_PKMNSXINTENSIFIEDSUN	508	햇살이 강해졌다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} intensified the sun's rays!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} intensified the sun's rays!
+STRINGID_YOUTHROWABALLNOWRIGHT	509	여기서 볼을 던지는 거군요\n저... 해볼게요!	You throw a Ball now, right? I… I'll do my best!	You throw a Ball now, right? I… I'll do my best!
+STRINGID_PKMNSXTOOKATTACK	510	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n공격을 끌어들였다!	{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} took the attack!	{B_DEF_NAME_WITH_PREFIX} took the attack!
+STRINGID_PKMNCHOSEXASDESTINY	511	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_CURRENT_MOVE}{B_TXT_EULREUL} 미래에 맡겼다!	{B_ATK_NAME_WITH_PREFIX} chose Doom Desire as its destiny!	{B_ATK_NAME_WITH_PREFIX} chose Doom Desire as its destiny!
+STRINGID_PKMNLOSTFOCUS	512	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 집중력이\n떨어져서 기술을 쓸 수 없었다!	{B_ATK_NAME_WITH_PREFIX} lost its focus and couldn't move!	{B_ATK_NAME_WITH_PREFIX} lost its focus and couldn't move!
+STRINGID_USENEXTPKMN	513	다음 포켓몬을 쓰겠습니까?	Use next Pokémon?	Use next Pokémon?
+STRINGID_PKMNFLEDUSINGITS	514	{PLAY_SE 0x0011}{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 가지고 있던\n{B_LAST_ITEM}{B_TXT_EULREUL} 써서 도망쳤다\p	{PLAY_SE SE_FLEE}{B_ATK_NAME_WITH_PREFIX} fled using its {B_LAST_ITEM}!\p	{PLAY_SE SE_FLEE}{B_ATK_NAME_WITH_PREFIX} fled using its {B_LAST_ITEM}!\p
+STRINGID_PKMNFLEDUSING	515	{PLAY_SE 0x0011}무사히 도망쳤다\p	{PLAY_SE SE_FLEE}{B_ATK_NAME_WITH_PREFIX} fled using {B_ATK_ABILITY}!\p	{PLAY_SE SE_FLEE}{B_ATK_NAME_WITH_PREFIX} fled using {B_ATK_ABILITY}!\p
+STRINGID_PKMNWASDRAGGEDOUT	516	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n배틀에 끌려 나왔다!\p	{B_DEF_NAME_WITH_PREFIX} was dragged out!\p	{B_DEF_NAME_WITH_PREFIX} was dragged out!\p
+STRINGID_PKMNSITEMNORMALIZEDSTATUS	517	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n상태이상이 나았다!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} normalized its status!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} normalized its status!
+STRINGID_TRAINER1USEDITEM	518	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}{B_TXT_EULREUL} 썼다!	{B_ATK_TRAINER_NAME_WITH_CLASS} used {B_LAST_ITEM}!	{B_ATK_TRAINER_NAME_WITH_CLASS} used {B_LAST_ITEM}!
+STRINGID_BOXISFULL	519	박스가 가득 찼습니다!\n더 이상 잡을 수 없습니다!\p	The Box is full! You can't catch any more!\p	The Box is full! You can't catch any more!\p
+STRINGID_PKMNSXMADEITINEFFECTIVE	520	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_SCR_ABILITY} 때문에 잠들지 않는다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} made it ineffective!	{B_SCR_NAME_WITH_PREFIX} made it ineffective!
+STRINGID_PKMNSXPREVENTSFLINCHING	521	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_EFF_ABILITY} 때문에\n풀이 죽지 않는다!	{B_EFF_NAME_WITH_PREFIX}'s {B_EFF_ABILITY} prevents flinching!	{B_EFF_NAME_WITH_PREFIX}'s {B_EFF_ABILITY} prevents flinching!
+STRINGID_PKMNALREADYHASBURN	522	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 이미\n화상을 입은 상태다	{B_DEF_NAME_WITH_PREFIX} is already burned!	{B_DEF_NAME_WITH_PREFIX} is already burned!
+STRINGID_PKMNSXBLOCKSY	523	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_DEF_ABILITY} 때문에\n{B_CURRENT_MOVE}{B_TXT_EULREUL} 받지 않는다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} blocks {B_CURRENT_MOVE}!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} blocks {B_CURRENT_MOVE}!
+STRINGID_PKMNSXWOREOFF	524	{B_ATK_PREFIX1} {B_BUFF1}의\n효과가 떨어졌다!	{B_ATK_TEAM1} team's {B_BUFF1} wore off!	{B_ATK_TEAM1} side's {B_BUFF1} wore off!
+STRINGID_THEWALLSHATTERED	525	벽이 깨졌다!	The wall shattered!	The wall shattered!
+STRINGID_REFLECTWOREOFF	526	{B_ATK_PREFIX1}의 리플렉터가\n없어졌다!	<<NOT IN BASE>>	{B_DEF_TEAM1} side's Reflect wore off!
+STRINGID_LIGHTSCREENWOREOFF	527	{B_ATK_PREFIX1}의 빛의장막이\n없어졌다!	<<NOT IN BASE>>	{B_DEF_TEAM1} side's Light Screen wore off!
+STRINGID_AURORAVEILWOREOFF	528	{B_ATK_PREFIX1}의 오로라베일이\n없어졌다!	<<NOT IN BASE>>	{B_DEF_TEAM1} side's Aurora Veil wore off!
+STRINGID_NOLONGERMIST	529	{B_ATK_PREFIX3} 감싸던\n흰안개가 없어졌다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PKMNSXCUREDITSYPROBLEM	530	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_SCR_ABILITY} 때문에\n{B_BUFF1}{B_TXT_IGA} 나았다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} cured its {B_BUFF1} problem!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} cured its {B_BUFF1} problem!
+STRINGID_ATTACKERCANTESCAPE	531	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 도망칠 수 없다!	{B_ATK_NAME_WITH_PREFIX} can't escape!	{B_ATK_NAME_WITH_PREFIX} can't escape!
+STRINGID_PKMNOBTAINEDX	532	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_BUFF1}{B_TXT_EULREUL}\n손에 넣었다!	{B_ATK_NAME_WITH_PREFIX} obtained {B_BUFF1}.	{B_ATK_NAME_WITH_PREFIX} obtained {B_BUFF1}.
+STRINGID_PKMNOBTAINEDX2	533	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_BUFF2}{B_TXT_EULREUL}\n손에 넣었다!	{B_DEF_NAME_WITH_PREFIX} obtained {B_BUFF2}.	{B_DEF_NAME_WITH_PREFIX} obtained {B_BUFF2}.
+STRINGID_PKMNOBTAINEDXYOBTAINEDZ	534	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_BUFF1}{B_TXT_EULREUL}\n손에 넣었다!\p{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_BUFF2}{B_TXT_EULREUL}\n손에 넣었다!	{B_ATK_NAME_WITH_PREFIX} obtained {B_BUFF1}.\p{B_DEF_NAME_WITH_PREFIX} obtained {B_BUFF2}.	{B_ATK_NAME_WITH_PREFIX} obtained {B_BUFF1}.\p{B_DEF_NAME_WITH_PREFIX} obtained {B_BUFF2}.
+STRINGID_BUTNOEFFECT	535	그러나 효과가 없었다!	But it had no effect!	But it had no effect!
+STRINGID_TWOENEMIESDEFEATED	536	->sText_TwoInGameTrainersDefeated	->sText_TwoInGameTrainersDefeated	->sText_TwoInGameTrainersDefeated
+STRINGID_TRAINER2LOSETEXT	537	{B_TRAINER2_LOSE_TEXT}	{B_TRAINER2_LOSE_TEXT}	{B_TRAINER2_LOSE_TEXT}
+STRINGID_PKMNINCAPABLEOFPOWER	538	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n자신의 힘을 발휘할 수 없는 것 같다!	{B_ATK_NAME_WITH_PREFIX} appears incapable of using its power!	{B_ATK_NAME_WITH_PREFIX} appears incapable of using its power!
+STRINGID_GLINTAPPEARSINEYE	539	{B_SCR_NAME_WITH_PREFIX}의 눈빛이 바뀌었다!	A glint appears in {B_SCR_NAME_WITH_PREFIX2}'s eyes!	A glint appears in {B_SCR_NAME_WITH_PREFIX2}'s eyes!
+STRINGID_PKMNGETTINGINTOPOSITION	540	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 태세를 가다듬었다!	{B_SCR_NAME_WITH_PREFIX} is getting into position!	{B_SCR_NAME_WITH_PREFIX} is getting into position!
+STRINGID_PKMNBEGANGROWLINGDEEPLY	541	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 낮게 으르렁거리기 시작했다!	{B_SCR_NAME_WITH_PREFIX} began growling deeply!	{B_SCR_NAME_WITH_PREFIX} began growling deeply!
+STRINGID_PKMNEAGERFORMORE	542	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 아직도 의욕이 넘친다!	{B_SCR_NAME_WITH_PREFIX} is eager for more!	{B_SCR_NAME_WITH_PREFIX} is eager for more!
+STRINGID_DEFEATEDOPPONENTBYREFEREE	543	{B_PLAYER_MON1_NAME}{B_TXT_EUNNEUN} 판정으로\n상대 {B_OPPONENT_MON1_NAME}{B_TXT_EULREUL} 이겼다!	{B_PLAYER_MON1_NAME} defeated the opponent {B_OPPONENT_MON1_NAME} in a REFEREE's decision!	{B_PLAYER_MON1_NAME} defeated the opponent {B_OPPONENT_MON1_NAME} in a REFEREE's decision!
+STRINGID_LOSTTOOPPONENTBYREFEREE	544	{B_PLAYER_MON1_NAME}{B_TXT_EUNNEUN} 판정으로\n상대 {B_OPPONENT_MON1_NAME}에게 졌다!	{B_PLAYER_MON1_NAME} lost to the opponent {B_OPPONENT_MON1_NAME} in a REFEREE's decision!	{B_PLAYER_MON1_NAME} lost to the opponent {B_OPPONENT_MON1_NAME} in a REFEREE's decision!
+STRINGID_TIEDOPPONENTBYREFEREE	545	{B_PLAYER_MON1_NAME}{B_TXT_EUNNEUN} 판정으로\n상대 {B_OPPONENT_MON1_NAME}{B_TXT_WAGWA} 비겼다!	{B_PLAYER_MON1_NAME} tied the opponent {B_OPPONENT_MON1_NAME} in a REFEREE's decision!	{B_PLAYER_MON1_NAME} tied the opponent {B_OPPONENT_MON1_NAME} in a REFEREE's decision!
+STRINGID_QUESTIONFORFEITMATCH	546	승부를 포기하고\n해산하겠습니까?	Would you like to forfeit the match and quit now?	Would you like to forfeit the match and quit now?
+STRINGID_FORFEITEDMATCH	547	{B_PLAYER_NAME}{B_TXT_EUNNEUN}\n승부를 포기했다!	The match was forfeited.	The match was forfeited.
+STRINGID_PKMNTRANSFERREDSOMEONESPC	548	->gText_PkmnTransferredSomeonesPC	->gText_PkmnTransferredSomeonesPC	->gText_PkmnTransferredSomeonesPC
+STRINGID_PKMNTRANSFERREDLANETTESPC	549	->gText_PkmnTransferredLanettesPC	->gText_PkmnTransferredLanettesPC	->gText_PkmnTransferredLanettesPC
+STRINGID_PKMNBOXSOMEONESPCFULL	550	->gText_PkmnTransferredSomeonesPCBoxFull	->gText_PkmnTransferredSomeonesPCBoxFull	->gText_PkmnTransferredSomeonesPCBoxFull
+STRINGID_PKMNBOXLANETTESPCFULL	551	->gText_PkmnTransferredLanettesPCBoxFull	->gText_PkmnTransferredLanettesPCBoxFull	->gText_PkmnTransferredLanettesPCBoxFull
+STRINGID_TRAINER1WINTEXT	552	{B_TRAINER1_WIN_TEXT}	{B_TRAINER1_WIN_TEXT}	{B_TRAINER1_WIN_TEXT}
+STRINGID_TRAINER2WINTEXT	553	{B_TRAINER2_WIN_TEXT}	{B_TRAINER2_WIN_TEXT}	{B_TRAINER2_WIN_TEXT}
+STRINGID_ENDUREDSTURDY	554	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n공격을 버텼다!	{B_DEF_NAME_WITH_PREFIX} endured the hit using {B_DEF_ABILITY}!	{B_DEF_NAME_WITH_PREFIX} endured the hit using {B_DEF_ABILITY}!
+STRINGID_POWERHERB	555	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n힘이 넘쳐흐른다!	{B_ATK_NAME_WITH_PREFIX} became fully charged due to its {B_LAST_ITEM}!	{B_ATK_NAME_WITH_PREFIX} became fully charged due to its {B_LAST_ITEM}!
+STRINGID_HURTBYITEM	556	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM} 때문에!\n데미지를 입었다!	{B_ATK_NAME_WITH_PREFIX} was hurt by the {B_LAST_ITEM}!	{B_ATK_NAME_WITH_PREFIX} was hurt by the {B_LAST_ITEM}!
+STRINGID_GRAVITYINTENSIFIED	557	중력이 강해졌다!	Gravity intensified!	Gravity intensified!
+STRINGID_TARGETWOKEUP	558	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n눈을 떴다!	{B_DEF_NAME_WITH_PREFIX} woke up!	{B_EFF_NAME_WITH_PREFIX} woke up!
+STRINGID_TAILWINDBLEW	559	{B_ATK_TEAM1}에게\n순풍이 불기 시작했다!	The Tailwind blew from behind {B_ATK_TEAM2} team!	A tailwind started blowing on {B_ATK_TEAM2} side!
+STRINGID_PKMNWENTBACK	560	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_ATK_TRAINER_NAME}의 곁으로 돌아간다!	{B_ATK_NAME_WITH_PREFIX} went back to {B_ATK_TRAINER_NAME}!	{B_ATK_NAME_WITH_PREFIX} went back to {B_ATK_TRAINER_NAME}!
+STRINGID_PKMNCANTUSEITEMSANYMORE	561	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n도구를 쓸 수 없게 되었다!	{B_DEF_NAME_WITH_PREFIX} can't use items anymore!	{B_DEF_NAME_WITH_PREFIX} can't use items anymore!
+STRINGID_PKMNFLUNG	562	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}{B_TXT_EULREUL} 내던졌다!	{B_ATK_NAME_WITH_PREFIX} flung its {B_LAST_ITEM}!	{B_EFF_NAME_WITH_PREFIX} flung its {B_LAST_ITEM}!
+STRINGID_PKMNPREVENTEDFROMHEALING	563	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n회복 동작을 봉인당했다!	{B_DEF_NAME_WITH_PREFIX} was prevented from healing!	{B_DEF_NAME_WITH_PREFIX} was prevented from healing!
+STRINGID_PKMNSWITCHEDATKANDDEF	564	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n공격과 방어를 바꿨다!	{B_ATK_NAME_WITH_PREFIX} switched its ATTACK and DEFENSE!	{B_ATK_NAME_WITH_PREFIX} switched its Attack and Defense!
+STRINGID_PKMNSABILITYSUPPRESSED	565	{B_DEF_NAME_WITH_PREFIX}의\n특성이 효과를 발휘하지 못하게 되었다!	{B_DEF_NAME_WITH_PREFIX}'s Ability was suppressed!	{B_DEF_NAME_WITH_PREFIX}'s Ability was suppressed!
+STRINGID_SHIELDEDFROMCRITICALHITS	566	주술의 힘으로\n{B_ATK_TEAM1}의 급소가 숨겨졌다!	Lucky Chant shielded {B_ATK_TEAM2} team from critical hits!	Lucky Chant shielded {B_ATK_TEAM2} side from critical hits!
+STRINGID_PKMNACQUIREDABILITY	567	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_DEF_ABILITY}{B_TXT_IGA} 되었다!	{B_DEF_NAME_WITH_PREFIX} acquired {B_DEF_ABILITY}!	{B_DEF_NAME_WITH_PREFIX} acquired {B_DEF_ABILITY}!
+STRINGID_POISONSPIKESSCATTERED	568	{B_DEF_PREFIX1}의 발밑에\n독압정이 뿌려졌다!	Poison spikes were scattered on the ground all around {B_DEF_TEAM2} team!	Toxic spikes were scattered on the ground all around {B_DEF_TEAM2} side!
+STRINGID_PKMNSWITCHEDSTATCHANGES	569	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 상대와 자신의\n 능력 변화를 바꿨다!	{B_ATK_NAME_WITH_PREFIX} switched stat changes with its target!	{B_ATK_NAME_WITH_PREFIX} switched stat changes with its target!
+STRINGID_PKMNSURROUNDEDWITHVEILOFWATER	570	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n물의 고리를 머금었다!	{B_ATK_NAME_WITH_PREFIX} surrounded itself with a veil of water!	{B_ATK_NAME_WITH_PREFIX} surrounded itself with a veil of water!
+STRINGID_PKMNLEVITATEDONELECTROMAGNETISM	571	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n전자력으로 떠올랐다!	{B_ATK_NAME_WITH_PREFIX} levitated with electromagnetism!	{B_ATK_NAME_WITH_PREFIX} levitated with electromagnetism!
+STRINGID_PKMNTWISTEDDIMENSIONS	572	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n시공을 뒤틀었다!	{B_ATK_NAME_WITH_PREFIX} twisted the dimensions!	{B_ATK_NAME_WITH_PREFIX} twisted the dimensions!
+STRINGID_POINTEDSTONESFLOAT	573	{B_DEF_PREFIX1}의 주위에\n뾰족한 바위가 떠다니기 시작했다!	Pointed stones float in the air around {B_DEF_TEAM2} team!	Pointed stones float in the air on {B_DEF_TEAM2} side!
+STRINGID_TRAPPEDBYSWIRLINGMAGMA	574	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n불꽃의 소용돌이에 갇혔다!	{B_DEF_NAME_WITH_PREFIX} became trapped by swirling magma!	{B_EFF_NAME_WITH_PREFIX} became trapped by swirling magma!
+STRINGID_VANISHEDINSTANTLY	575	{B_ATK_NAME_WITH_PREFIX}의 모습이\n일순간에 사라졌다!	{B_ATK_NAME_WITH_PREFIX} vanished instantly!	{B_ATK_NAME_WITH_PREFIX} vanished instantly!
+STRINGID_PROTECTEDTEAM	576	{B_ATK_PREFIX3}\n{B_CURRENT_MOVE}가 지켜 줬다!	{B_CURRENT_MOVE} protected {B_ATK_TEAM2} team!	{B_CURRENT_MOVE} now protects {B_ATK_TEAM2} side!
+STRINGID_SHAREDITSGUARD	577	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n서로의 가드를 셰어했다!	{B_ATK_NAME_WITH_PREFIX} shared its guard with the target!	{B_ATK_NAME_WITH_PREFIX} shared its guard with the target!
+STRINGID_SHAREDITSPOWER	578	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n서로의 파워를 셰어했다!	{B_ATK_NAME_WITH_PREFIX} shared its power with the target!	{B_ATK_NAME_WITH_PREFIX} shared its power with the target!
+STRINGID_SWAPSDEFANDSPDEFOFALLPOKEMON	579	방어와 특수방어가 바뀌는\n공간을 만들어 냈다!	It created a bizarre area in which DEFENSE and SP. DEF stats are swapped!	It created a bizarre area in which Defense and Sp. Def stats are swapped!
+STRINGID_BECAMENIMBLE	580	{B_ATK_NAME_WITH_PREFIX}의\n몸이 가벼워졌다!	{B_ATK_NAME_WITH_PREFIX} became nimble!	{B_EFF_NAME_WITH_PREFIX} became nimble!
+STRINGID_HURLEDINTOTHEAIR	581	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EULREUL}\n허공에 띄웠다!	{B_DEF_NAME_WITH_PREFIX} was hurled into the air!	{B_DEF_NAME_WITH_PREFIX} was hurled into the air!
+STRINGID_HELDITEMSLOSEEFFECTS	582	지니게 한 도구의 효과가\n없어지는 공간을 만들어 냈다!	It created a bizarre area in which Pokémon's held items lose their effects!	It created a bizarre area in which Pokémon's held items lose their effects!
+STRINGID_FELLSTRAIGHTDOWN	583	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n떨어뜨리기를 당해서 땅에 떨어졌다!	{B_DEF_NAME_WITH_PREFIX} fell straight down!	{B_EFF_NAME_WITH_PREFIX} fell straight down!
+STRINGID_TARGETCHANGEDTYPE	584	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}타입이 됐다!	{B_DEF_NAME_WITH_PREFIX} transformed into the {B_BUFF1} type!	{B_DEF_NAME_WITH_PREFIX} transformed into the {B_BUFF1} type!
+STRINGID_KINDOFFER	585	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n배려를 받아들이기로 했다!	{B_DEF_NAME_WITH_PREFIX} took the kind offer!	{B_DEF_NAME_WITH_PREFIX} took the kind offer!
+STRINGID_RESETSTARGETSSTATLEVELS	586	모든 상태가\n원래대로 되돌아왔다!	{B_DEF_NAME_WITH_PREFIX}'s stat changes were removed!	{B_EFF_NAME_WITH_PREFIX}'s stat changes were removed!
+STRINGID_ALLYSWITCHPOSITION	587	{B_ATK_NAME_WITH_PREFIX}{B_TXT_WAGWA}\n{B_SCR_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN} 자리를 바꿨다!	{B_ATK_NAME_WITH_PREFIX} and {B_SCR_NAME_WITH_PREFIX2} switched places!	{B_ATK_NAME_WITH_PREFIX} and {B_SCR_NAME_WITH_PREFIX2} switched places!
+STRINGID_REFLECTTARGETSTYPE	588	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_DEF_NAME_WITH_PREFIX2}{B_TXT_WAGWA}\l같은 타입이 되었다!	{B_ATK_NAME_WITH_PREFIX} became the same type as {B_DEF_NAME_WITH_PREFIX2}!	{B_ATK_NAME_WITH_PREFIX} became the same type as {B_DEF_NAME_WITH_PREFIX2}!
+STRINGID_EMBARGOENDS	589	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n도구를 쓸 수 있게 되었다!	{B_ATK_NAME_WITH_PREFIX} can use items again!	{B_ATK_NAME_WITH_PREFIX} can use items again!
+STRINGID_ELECTROMAGNETISM	590	전자부유	electromagnetism	electromagnetism
+STRINGID_BUFFERENDS	591	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}의 효과가 풀렸다!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} wore off!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} wore off!
+STRINGID_TELEKINESISENDS	592	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n텔레키네시스에서 풀려났다!	{B_ATK_NAME_WITH_PREFIX} was freed from the telekinesis!	{B_ATK_NAME_WITH_PREFIX} was freed from the telekinesis!
+STRINGID_TAILWINDENDS	593	{B_ATK_TEAM1}의\n순풍이 멈췄다!	{B_ATK_TEAM1} team's Tailwind petered out!	{B_ATK_TEAM1} side's tailwind petered out!
+STRINGID_LUCKYCHANTENDS	594	{B_ATK_TEAM1}의\n주술이 풀렸다!	{B_ATK_TEAM1} team's Lucky Chant wore off!	{B_ATK_TEAM1} side's Lucky Chant wore off!
+STRINGID_TRICKROOMENDS	595	뒤틀린 시공이 원래대로 되돌아왔다!	The twisted dimensions returned to normal!	The twisted dimensions returned to normal!
+STRINGID_WONDERROOMENDS	596	원더룸이 해제되어\n방어와 특수방어가 원래대로 되돌아왔다!	Wonder Room wore off, and DEFENSE and SP. DEF stats returned to normal!	Wonder Room wore off, and Defense and Sp. Def stats returned to normal!
+STRINGID_MAGICROOMENDS	597	매직룸이 해제되어\n도구의 효과가 원래대로 되돌아왔다!	Magic Room wore off, and held items' effects returned to normal!	Magic Room wore off, and held items' effects returned to normal!
+STRINGID_MUDSPORTENDS	598	흙놀이의 효과가\n없어졌다!	The effects of Mud Sport have faded.	The effects of Mud Sport have faded.
+STRINGID_WATERSPORTENDS	599	물놀이의 효과가\n없어졌다!	The effects of Water Sport have faded.	The effects of Water Sport have faded.
+STRINGID_GRAVITYENDS	600	중력이 원래대로 되돌아왔다!	Gravity returned to normal!	Gravity returned to normal!
+STRINGID_AQUARINGHEAL	601	{B_ATK_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN}\n물의 고리로 체력을 회복했다!	A veil of water restored {B_ATK_NAME_WITH_PREFIX2}'s HP!	A veil of water restored {B_ATK_NAME_WITH_PREFIX2}'s HP!
+STRINGID_ELECTRICTERRAINENDS	602	발밑의 전기가 사라졌다!	The electricity disappeared from the battlefield.	The electricity disappeared from the battlefield.
+STRINGID_MISTYTERRAINENDS	603	발밑의 안개가 사라졌다!	The mist disappeared from the battlefield.	The mist disappeared from the battlefield.
+STRINGID_PSYCHICTERRAINENDS	604	발밑의 이상한 느낌이 사라졌다!	The weirdness disappeared from the battlefield!	The weirdness disappeared from the battlefield!
+STRINGID_GRASSYTERRAINENDS	605	발밑의 풀이 사라졌다!	The grass disappeared from the battlefield.	The grass disappeared from the battlefield.
+STRINGID_TARGETABILITYSTATRAISE	606	{B_DEF_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_IGA} {B_BUFF2}올라갔다!	{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} {B_BUFF2}raised its {B_BUFF1}!	{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} {B_BUFF2}raised its {B_BUFF1}!
+STRINGID_STATWASMAXEDOUT	607	{B_SCR_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_IGA} 최고치까지 올라갔다!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX} maxed its {B_BUFF1}!
+STRINGID_ATTACKERABILITYSTATRAISE	608	{B_ATK_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_IGA} {B_BUFF2}올라갔다!	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} {B_BUFF2}raised its {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} {B_BUFF2}raised its {B_BUFF1}!
+STRINGID_POISONHEALHPUP	609	The poisoning healed {B_ATK_NAME_WITH_PREFIX2} a little bit!	The poisoning healed {B_ATK_NAME_WITH_PREFIX2} a little bit!	The poisoning healed {B_ATK_NAME_WITH_PREFIX2} a little bit!
+STRINGID_BADDREAMSDMG	610	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n나이트메어에 시달리고 있다!	{B_DEF_NAME_WITH_PREFIX} is tormented!	{B_DEF_NAME_WITH_PREFIX} is tormented!
+STRINGID_MOLDBREAKERENTERS	611	{B_SCR_NAME_WITH_PREFIX}의\n틀깨기!	{B_SCR_NAME_WITH_PREFIX} breaks the mold!	{B_SCR_NAME_WITH_PREFIX} breaks the mold!
+STRINGID_TERAVOLTENTERS	612	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n세차게 튀는 오라를 발산하고 있다!	{B_SCR_NAME_WITH_PREFIX} is radiating a bursting aura!	{B_SCR_NAME_WITH_PREFIX} is radiating a bursting aura!
+STRINGID_TURBOBLAZEENTERS	613	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n활활 타오르는 오라를 발산하고 있다!	{B_SCR_NAME_WITH_PREFIX} is radiating a blazing aura!	{B_SCR_NAME_WITH_PREFIX} is radiating a blazing aura!
+STRINGID_SLOWSTARTENTERS	614	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n컨디션이 좋아지지 않는다!	{B_SCR_NAME_WITH_PREFIX} is slow to get going!	{B_SCR_NAME_WITH_PREFIX} is slow to get going!
+STRINGID_SLOWSTARTEND	615	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n컨디션을 회복했다!	{B_ATK_NAME_WITH_PREFIX} finally got its act together!	{B_ATK_NAME_WITH_PREFIX} finally got its act together!
+STRINGID_SOLARPOWERHPDROP	616	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} takes its toll!	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} takes its toll!	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} takes its toll!
+STRINGID_PKMNWASHURT	617	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n상처를 입었다!	<<NOT IN BASE>>	{B_ATK_NAME_WITH_PREFIX} was hurt!
+STRINGID_ANTICIPATIONACTIVATES	618	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n몸을 떨었다!	{B_SCR_NAME_WITH_PREFIX} shuddered!	{B_SCR_NAME_WITH_PREFIX} shuddered!
+STRINGID_FOREWARNACTIVATES	619	{B_EFF_NAME_WITH_PREFIX2}의\n{B_BUFF1}{B_TXT_EULREUL} 간파했다!	{B_SCR_ABILITY} alerted {B_SCR_NAME_WITH_PREFIX2} to {B_EFF_NAME_WITH_PREFIX2}'s {B_BUFF1}!	{B_SCR_ABILITY} alerted {B_SCR_NAME_WITH_PREFIX2} to {B_EFF_NAME_WITH_PREFIX2}'s {B_BUFF1}!
+STRINGID_ICEBODYHPGAIN	620	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} healed it a little bit!	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} healed it a little bit!	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} healed it a little bit!
+STRINGID_SNOWWARNINGHAIL	621	눈이 내리기 시작했다!	It started to hail!	It started to hail!
+STRINGID_FRISKACTIVATES	622	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_SCR_NAME_WITH_PREFIX2}의\n{B_LAST_ITEM}{B_TXT_EULREUL} 통찰했다!	{B_ATK_NAME_WITH_PREFIX} frisked {B_DEF_NAME_WITH_PREFIX2} and found its {B_LAST_ITEM}!	{B_SCR_NAME_WITH_PREFIX} was frisked, revealing its {B_LAST_ITEM}!
+STRINGID_UNNERVEENTERS	623	{B_EFF_TEAM1}{B_TXT_EUNNEUN} 긴장해서\n나무열매를 먹을 수 없게 되었다!	{B_EFF_TEAM1} team is too nervous to eat Berries!	{B_EFF_TEAM1} side is too nervous to eat Berries!
+STRINGID_HARVESTBERRY	624	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}{B_TXT_EULREUL} 수확했다!	{B_ATK_NAME_WITH_PREFIX} harvested its {B_LAST_ITEM}!	{B_ATK_NAME_WITH_PREFIX} harvested its {B_LAST_ITEM}!
+STRINGID_PROTEANTYPECHANGE	625	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}타입이 됐다!	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} transformed it into the {B_BUFF1} type!	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} transformed it into the {B_BUFF1} type!
+STRINGID_SYMBIOSISITEMPASS	626	{B_EFF_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN} {B_SCR_NAME_WITH_PREFIX}{B_TXT_EU}로부터\n{B_LAST_ITEM}{B_TXT_EULREUL} 받았다!	{B_SCR_NAME_WITH_PREFIX} passed its {B_LAST_ITEM} to {B_EFF_NAME_WITH_PREFIX2} through {B_LAST_ABILITY}!	{B_SCR_NAME_WITH_PREFIX} shared its {B_LAST_ITEM} with {B_EFF_NAME_WITH_PREFIX2}!
+STRINGID_STEALTHROCKDMG	627	{B_SCR_NAME_WITH_PREFIX2}에게\n뾰족한 바위가 박혔다!	Pointed stones dug into {B_SCR_NAME_WITH_PREFIX2}!	Pointed stones dug into {B_SCR_NAME_WITH_PREFIX2}!
+STRINGID_TOXICSPIKESABSORBED	628	{B_EFF_TEAM2} 발밑의\n독압정이 사라졌다!	The poison spikes disappeared from the ground around {B_EFF_TEAM2} team!	The toxic spikes disappeared from the ground around {B_EFF_TEAM2} side!
+STRINGID_TOXICSPIKESPOISONED	629	{B_SCR_NAME_WITH_PREFIX}의\n몸에 독이 퍼졌다!	{B_SCR_NAME_WITH_PREFIX} was poisoned!	{B_SCR_NAME_WITH_PREFIX} was poisoned!
+STRINGID_TOXICSPIKESBADLYPOISONED	630	{B_SCR_NAME_WITH_PREFIX}의\n몸에 맹독이 퍼졌다!	{B_SCR_NAME_WITH_PREFIX} was badly poisoned!	{B_SCR_NAME_WITH_PREFIX} was badly poisoned!
+STRINGID_STICKYWEBSWITCHIN	631	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n끈적끈적네트에 걸렸다!	{B_SCR_NAME_WITH_PREFIX} was caught in a sticky web!	{B_EFF_NAME_WITH_PREFIX} was caught in a sticky web!
+STRINGID_HEALINGWISHCAMETRUE	632	치유소원이\n{B_SCR_NAME_WITH_PREFIX2}에게 전해졌다!	The healing wish came true for {B_SCR_NAME_WITH_PREFIX2}!	The healing wish came true for {B_SCR_NAME_WITH_PREFIX2}!
+STRINGID_HEALINGWISHHEALED	633	{B_SCR_NAME_WITH_PREFIX}의\n체력이 회복되었다!	{B_SCR_NAME_WITH_PREFIX} regained health!	{B_SCR_NAME_WITH_PREFIX} regained health!
+STRINGID_LUNARDANCECAMETRUE	634	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n신비한 달빛에 둘러싸였다!	{B_SCR_NAME_WITH_PREFIX} became cloaked in mystical moonlight!	{B_SCR_NAME_WITH_PREFIX} became cloaked in mystical moonlight!
+STRINGID_CURSEDBODYDISABLED	635	{B_ATK_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_EULREUL} 봉인했다!	{B_ATK_NAME_WITH_PREFIX}'s {B_BUFF1} was disabled by {B_DEF_NAME_WITH_PREFIX2}'s {B_DEF_ABILITY}!	{B_ATK_NAME_WITH_PREFIX}'s {B_BUFF1} was disabled!
+STRINGID_ATTACKERACQUIREDABILITY	636	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_ATK_ABILITY}{B_TXT_IGA} 되었다!	{B_ATK_NAME_WITH_PREFIX} acquired {B_ATK_ABILITY}!	{B_ATK_NAME_WITH_PREFIX} acquired {B_ATK_ABILITY}!
+STRINGID_TARGETABILITYSTATLOWER	637	{B_DEF_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_EUNNEUN} 더 떨어지지 않는다!	{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} {B_BUFF2}lowered its {B_BUFF1}!	{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} {B_BUFF2}lowered its {B_BUFF1}!
+STRINGID_TARGETSTATWONTGOHIGHER	638	{B_DEF_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_EUNNEUN} 더 올라가지 않는다!	{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1} won't go any higher!	{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1} won't go any higher!
+STRINGID_PKMNMOVEBOUNCEDABILITY	639	{B_DEF_NAME_WITH_PREFIX}의\n{B_CURRENT_MOVE}{B_TXT_EULREUL} 되받아쳤다!	{B_ATK_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} was bounced back by {B_DEF_NAME_WITH_PREFIX2}'s {B_DEF_ABILITY}!	{B_DEF_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} was bounced back!
+STRINGID_IMPOSTERTRANSFORM	640	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_DEF_NAME_WITH_PREFIX2}{B_TXT_EU}로 변신했다!	{B_ATK_NAME_WITH_PREFIX} transformed into {B_DEF_NAME_WITH_PREFIX2} using {B_LAST_ABILITY}!	{B_ATK_NAME_WITH_PREFIX} transformed into {B_DEF_NAME_WITH_PREFIX2}!
+STRINGID_ASSAULTVESTDOESNTALLOW	641	{B_LAST_ITEM}의 효과로\n변화 기술을 쓸 수 없다!\p	The effects of the {B_LAST_ITEM} prevent status moves from being used!\p	The effects of the {B_LAST_ITEM} prevent status moves from being used!\p
+STRINGID_GRAVITYPREVENTSUSAGE	642	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n중력이 강해서\n{B_CURRENT_MOVE}{B_TXT_EULREUL} 쓸 수 없다!\p	{B_ATK_NAME_WITH_PREFIX} can't use {B_CURRENT_MOVE} because of gravity!\p	{B_ATK_NAME_WITH_PREFIX} can't use {B_CURRENT_MOVE} because of gravity!\p
+STRINGID_HEALBLOCKPREVENTSUSAGE	643	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 회복봉인 때문에\n{B_CURRENT_MOVE}{B_TXT_EULREUL} 쓸 수 없다!\p	{B_ATK_NAME_WITH_PREFIX} was prevented from healing!\p	{B_ATK_NAME_WITH_PREFIX} was prevented from healing!\p
+STRINGID_NOTDONEYET	644	This move effect is not done yet!\p	This move effect is not done yet!\p	This move effect is not done yet!\p
+STRINGID_STICKYWEBUSED	645	{B_DEF_TEAM2} 발밑에\n끈적끈적네트가 펼쳐졌다!	A sticky web has been laid out on the ground around {B_DEF_TEAM2} team!	A sticky web has been laid out on the ground on {B_DEF_TEAM2} side!
+STRINGID_QUASHSUCCESS	646	{B_DEF_NAME_WITH_PREFIX}의\n순서를 미뤘다!	{B_DEF_NAME_WITH_PREFIX}'s move was postponed!	{B_DEF_NAME_WITH_PREFIX}'s move was postponed!
+STRINGID_PKMNBLEWAWAYTOXICSPIKES	647	{B_ATK_NAME_WITH_PREFIX} blew away Toxic Spikes!	{B_ATK_NAME_WITH_PREFIX} blew away Toxic Spikes!	{B_ATK_NAME_WITH_PREFIX} blew away Toxic Spikes!
+STRINGID_PKMNBLEWAWAYSTICKYWEB	648	{B_ATK_NAME_WITH_PREFIX} blew away Sticky Web!	{B_ATK_NAME_WITH_PREFIX} blew away Sticky Web!	{B_ATK_NAME_WITH_PREFIX} blew away Sticky Web!
+STRINGID_PKMNBLEWAWAYSTEALTHROCK	649	{B_ATK_NAME_WITH_PREFIX} blew away Stealth Rock!	{B_ATK_NAME_WITH_PREFIX} blew away Stealth Rock!	{B_ATK_NAME_WITH_PREFIX} blew away Stealth Rock!
+STRINGID_IONDELUGEON	650	전기 입자가 쏟아졌다!	A deluge of ions showers the battlefield!	A deluge of ions showers the battlefield!
+STRINGID_TOPSYTURVYSWITCHEDSTATS	651	{B_DEF_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN}\n능력 변화가 뒤집혔다!	All stat changes on {B_DEF_NAME_WITH_PREFIX2} were inverted!	All stat changes on {B_DEF_NAME_WITH_PREFIX2} were inverted!
+STRINGID_TERRAINBECOMESMISTY	652	발밑이 안개로 자욱해졌다!	Mist swirled around the battlefield!	Mist swirled around the battlefield!
+STRINGID_TERRAINBECOMESGRASSY	653	발밑에 풀이 무성해졌다!	Grass grew to cover the battlefield!	Grass grew to cover the battlefield!
+STRINGID_TERRAINBECOMESELECTRIC	654	발밑에 전기가 흐르기 시작했다!	An electric current ran across the battlefield!	An electric current ran across the battlefield!
+STRINGID_TERRAINBECOMESPSYCHIC	655	발밑에서 이상한 느낌이 든다!	The battlefield got weird!	The battlefield got weird!
+STRINGID_TARGETELECTRIFIED	656	{B_DEF_NAME_WITH_PREFIX}의 기술이\n송전으로 전기타입이 되었다!	{B_DEF_NAME_WITH_PREFIX}'s moves have been electrified!	{B_DEF_NAME_WITH_PREFIX}'s moves have been electrified!
+STRINGID_MEGAEVOREACTING	657	{B_ATK_NAME_WITH_PREFIX}의 {B_LAST_ITEM}와\n{B_ATK_TRAINER_NAME}의 메가링이 반응했다!	{B_ATK_NAME_WITH_PREFIX}'s {B_LAST_ITEM} is reacting to {B_ATK_TRAINER_NAME}'s Mega Ring!	{B_ATK_NAME_WITH_PREFIX}'s {B_LAST_ITEM} is reacting to {B_ATK_TRAINER_NAME}'s Mega Ring!
+STRINGID_MEGAEVOEVOLVED	658	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n메가{B_BUFF1}{B_TXT_EU}로 메가진화했다!	{B_ATK_NAME_WITH_PREFIX} has Mega Evolved into Mega {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX} has Mega Evolved into Mega {B_BUFF1}!
+STRINGID_DRASTICALLY	659	->gText_drastically	->gText_drastically	->gText_drastically
+STRINGID_SEVERELY	660	->gText_severely	->gText_severely	->gText_severely
+STRINGID_INFESTATION	661	{B_SCR_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN}\n{B_EFF_NAME_WITH_PREFIX}에게 엉겨 붙었다!	{B_DEF_NAME_WITH_PREFIX} has been afflicted with an infestation by {B_ATK_NAME_WITH_PREFIX2}!	{B_EFF_NAME_WITH_PREFIX} has been afflicted with an infestation by {B_SCR_NAME_WITH_PREFIX2}!
+STRINGID_NOEFFECTONTARGET	662	{B_DEF_NAME_WITH_PREFIX2}에게는\n효과가 없는 것 같다...	It won't have any effect on {B_DEF_NAME_WITH_PREFIX2}!	It won't have any effect on {B_DEF_NAME_WITH_PREFIX2}!
+STRINGID_BURSTINGFLAMESHIT	663	분출하는 불꽃이\n{B_EFF_NAME_WITH_PREFIX2}에게 명중했다!	The bursting flames hit {B_SCR_NAME_WITH_PREFIX2}!	The bursting flames hit {B_EFF_NAME_WITH_PREFIX2}!
+STRINGID_BESTOWITEMGIVING	664	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EULREUL}\n{B_DEF_NAME_WITH_PREFIX2}에게 지니게 했다!	{B_DEF_NAME_WITH_PREFIX} received {B_LAST_ITEM} from {B_ATK_NAME_WITH_PREFIX2}!	{B_DEF_NAME_WITH_PREFIX} received {B_LAST_ITEM} from {B_ATK_NAME_WITH_PREFIX2}!
+STRINGID_THIRDTYPEADDED	665	{B_DEF_NAME_WITH_PREFIX2}에게\n{B_BUFF1}타입이 추가되었다!	{B_BUFF1} type was added to {B_DEF_NAME_WITH_PREFIX2}!	{B_BUFF1} type was added to {B_DEF_NAME_WITH_PREFIX2}!
+STRINGID_FELLFORFEINT	666	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n페인트에 걸렸다!	{B_DEF_NAME_WITH_PREFIX} fell for the feint!	{B_EFF_NAME_WITH_PREFIX} fell for the feint!
+STRINGID_POKEMONCANNOTUSEMOVE	667	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_CURRENT_MOVE}{B_TXT_EULREUL} 쓸 수 없다!	{B_ATK_NAME_WITH_PREFIX} cannot use {B_CURRENT_MOVE}!	{B_ATK_NAME_WITH_PREFIX} cannot use {B_CURRENT_MOVE}!
+STRINGID_COVEREDINPOWDER	668	{B_DEF_NAME_WITH_PREFIX}에게\n분진을 뒤집어씌웠다!	{B_DEF_NAME_WITH_PREFIX} is covered in powder!	{B_DEF_NAME_WITH_PREFIX} is covered in powder!
+STRINGID_POWDEREXPLODES	669	{B_CURRENT_MOVE}에 반응하여\n분진이 폭발했다!	When the flame touched the powder on the Pokémon, it exploded!	When the flame touched the powder on the Pokémon, it exploded!
+STRINGID_BELCHCANTSELECT	670	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n나무열매를 먹지 않아서 기술을 쓸 수 없다!\p	{B_ATK_NAME_WITH_PREFIX} hasn't eaten any held Berries, so it can't possibly belch!\p	{B_ATK_NAME_WITH_PREFIX} hasn't eaten any held Berries, so it can't possibly belch!\p
+STRINGID_SPECTRALTHIEFSTEAL	671	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n올라간 능력을 빼앗았다!	{B_ATK_NAME_WITH_PREFIX} stole the target's boosted stats!	{B_ATK_NAME_WITH_PREFIX} stole the target's boosted stats!
+STRINGID_GRAVITYGROUNDING	672	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n중력의 영향으로\l공중에 있을 수 없게 되었다!	{B_DEF_NAME_WITH_PREFIX} fell from the sky due to the gravity!	{B_DEF_NAME_WITH_PREFIX} fell from the sky due to the gravity!
+STRINGID_MISTYTERRAINPREVENTS	673	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EULREUL}\n미스트필드가 지켜 주고 있다!	{B_DEF_NAME_WITH_PREFIX} surrounds itself with a protective mist!	{B_DEF_NAME_WITH_PREFIX} surrounds itself with a protective mist!
+STRINGID_GRASSYTERRAINHEALS	674	{B_ATK_NAME_WITH_PREFIX}의\n체력이 회복되었다!	{B_ATK_NAME_WITH_PREFIX} is healed by the grassy terrain!	{B_ATK_NAME_WITH_PREFIX} is healed by the grassy terrain!
+STRINGID_ELECTRICTERRAINPREVENTS	675	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n일렉트릭필드가 지켜 주고 있다!	{B_DEF_NAME_WITH_PREFIX} surrounds itself with electrified terrain!	{B_DEF_NAME_WITH_PREFIX} surrounds itself with electrified terrain!
+STRINGID_PSYCHICTERRAINPREVENTS	676	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n사이코필드가 지켜 주고 있다!	{B_SCR_NAME_WITH_PREFIX} is protected by the Psychic Terrain!	{B_SCR_NAME_WITH_PREFIX} is protected by the Psychic Terrain!
+STRINGID_SAFETYGOGGLESPROTECTED	677	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM} 때문에\n분진에 당하지 않는다!	{B_SCR_NAME_WITH_PREFIX} is not affected thanks to its {B_LAST_ITEM}!	{B_SCR_NAME_WITH_PREFIX} is not affected thanks to its {B_LAST_ITEM}!
+STRINGID_FLOWERVEILPROTECTED	678	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EULREUL}\n플라워베일이 지켜 주고 있다!	{B_DEF_NAME_WITH_PREFIX} surrounded itself with a veil of petals!	{B_SCR_NAME_WITH_PREFIX} surrounded itself with a veil of petals!
+STRINGID_FLOWERVEILPROTECTEDTARGET	679	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EULREUL}\n플라워베일이 지켜 주고 있다!	<<NOT IN BASE>>	{B_DEF_NAME_WITH_PREFIX} surrounded itself with a veil of petals!
+STRINGID_AROMAVEILPROTECTED	680	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EULREUL}\n아로마베일이 지켜 주고 있다!	{B_DEF_NAME_WITH_PREFIX} is protected by an aromatic veil!	{B_DEF_NAME_WITH_PREFIX} is protected by an aromatic veil!
+STRINGID_CELEBRATEMESSAGE	681	축하합니다, {B_PLAYER_NAME}!	Congratulations, {B_PLAYER_NAME}!	Congratulations, {B_PLAYER_NAME}!
+STRINGID_USEDINSTRUCTEDMOVE	682	{B_ATK_NAME_WITH_PREFIX2}의 지시로\n{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 기술을 사용했다!	{B_DEF_NAME_WITH_PREFIX} followed {B_ATK_NAME_WITH_PREFIX2}'s instructions!	{B_DEF_NAME_WITH_PREFIX} followed {B_ATK_NAME_WITH_PREFIX2}'s instructions!
+STRINGID_THROATCHOPENDS	683	{B_ATK_NAME_WITH_PREFIX} can use sound-based moves again!	{B_ATK_NAME_WITH_PREFIX} can use sound-based moves again!	{B_ATK_NAME_WITH_PREFIX} can use sound-based moves again!
+STRINGID_PKMNCANTUSEMOVETHROATCHOP	684	{B_ATK_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN}\n지옥찌르기 효과로 기술을 쓸 수 없다!\p	The effects of Throat Chop prevent {B_ATK_NAME_WITH_PREFIX2} from using certain moves!\p	The effects of Throat Chop prevent {B_ATK_NAME_WITH_PREFIX2} from using certain moves!\p
+STRINGID_LASERFOCUS	685	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n정신을 가다듬었다!	{B_ATK_NAME_WITH_PREFIX} concentrated intensely!	{B_ATK_NAME_WITH_PREFIX} concentrated intensely!
+STRINGID_GEMACTIVATES	686	{B_LAST_ITEM}{B_TXT_EUNNEUN} {B_CURRENT_MOVE}의\n위력을 강하게 했다!	The {B_LAST_ITEM} strengthened {B_ATK_NAME_WITH_PREFIX2}'s power!	The {B_LAST_ITEM} strengthened {B_ATK_NAME_WITH_PREFIX2}'s power!
+STRINGID_BERRYDMGREDUCES	687	{B_SCR_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN} 입는 데미지를\n{B_LAST_ITEM}{B_TXT_IGA} 약하게 했다!	The {B_LAST_ITEM} weakened the damage to {B_SCR_NAME_WITH_PREFIX2}!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} lessened the damage it took!
+STRINGID_AIRBALLOONFLOAT	688	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n풍선 때문에 떠 있다!	{B_SCR_NAME_WITH_PREFIX} floats in the air with its Air Balloon!	{B_SCR_NAME_WITH_PREFIX} floats in the air with its Air Balloon!
+STRINGID_AIRBALLOONPOP	689	{B_DEF_NAME_WITH_PREFIX}의\n풍선이 터졌다!	{B_DEF_NAME_WITH_PREFIX}'s Air Balloon popped!	{B_DEF_NAME_WITH_PREFIX}'s Air Balloon popped!
+STRINGID_INCINERATEBURN	690	{B_EFF_NAME_WITH_PREFIX}의\n{B_LAST_ITEM}{B_TXT_IGA} 불타 없어졌다!	{B_EFF_NAME_WITH_PREFIX}'s {B_LAST_ITEM} was burnt up!	{B_EFF_NAME_WITH_PREFIX}'s {B_LAST_ITEM} was burnt up!
+STRINGID_BUGBITE	691	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}{B_TXT_EULREUL} 빼앗아 먹었다!	{B_ATK_NAME_WITH_PREFIX} stole and ate its target's {B_LAST_ITEM}!	{B_ATK_NAME_WITH_PREFIX} stole and ate its target's {B_LAST_ITEM}!
+STRINGID_ILLUSIONWOREOFF	692	{B_SCR_NAME_WITH_PREFIX}의\n일루전이 풀렸다!	{B_SCR_NAME_WITH_PREFIX}'s illusion wore off!	{B_SCR_NAME_WITH_PREFIX}'s illusion wore off!
+STRINGID_ATTACKERCUREDTARGETSTATUS	693	{B_ATK_NAME_WITH_PREFIX} cured {B_DEF_NAME_WITH_PREFIX2}'s problem!	{B_ATK_NAME_WITH_PREFIX} cured {B_DEF_NAME_WITH_PREFIX2}'s problem!	{B_ATK_NAME_WITH_PREFIX} cured {B_DEF_NAME_WITH_PREFIX2}'s problem!
+STRINGID_PURIFYTARGETSTATUSNORMAL	694	{B_SCR_NAME_WITH_PREFIX}의\n상태이상이 나았다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PURIFYTARGETPOISONCURED	695	{B_SCR_NAME_WITH_PREFIX}의 독은\n말끔하게 해독됐다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PURIFYTARGETBURNCURED	696	{B_SCR_NAME_WITH_PREFIX}의\n화상이 나았다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PURIFYTARGETPARALYSISCURED	697	{B_SCR_NAME_WITH_PREFIX}의\n몸저림이 풀렸다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_PURIFYTARGETSLEEPCURED	698	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 눈을 떴다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_ATTACKERLOSTFIRETYPE	699	{B_EFF_NAME_WITH_PREFIX}의 불꽃은 다 타 버렸다!	{B_ATK_NAME_WITH_PREFIX} burned itself out!	{B_EFF_NAME_WITH_PREFIX} burned itself out!
+STRINGID_HEALERCURE	700	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n치유되었다!	{B_ATK_NAME_WITH_PREFIX}'s {B_LAST_ABILITY} cured {B_SCR_NAME_WITH_PREFIX2}'s problem!	{B_ATK_NAME_WITH_PREFIX} was cured of {B_SCR_NAME_WITH_PREFIX2}!
+STRINGID_SCRIPTINGABILITYSTATRAISE	701	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_SCR_ABILITY}{B_TXT_EU}로 {B_BUFF1}{B_TXT_IGA} {B_BUFF2}올라갔다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} {B_BUFF2}raised its {B_BUFF1}!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} {B_BUFF2}raised its {B_BUFF1}!
+STRINGID_RECEIVERABILITYTAKEOVER	702	{B_SCR_NAME_WITH_PREFIX}의\n{B_SCR_ABILITY}{B_TXT_EULREUL} 이어받았다!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} was taken over!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} was taken over!
+STRINGID_PKNMABSORBINGPOWER	703	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n파워를 모으고 있다!	{B_ATK_NAME_WITH_PREFIX} is absorbing power!	{B_ATK_NAME_WITH_PREFIX} is absorbing power!
+STRINGID_NOONEWILLBEABLETORUNAWAY	704	다음 턴은 도망갈 수 없다!	No one will be able to run away during the next turn!	No one will be able to leave the battlefield during the next turn!
+STRINGID_DESTINYKNOTACTIVATES	705	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM} 때문에 헤롱헤롱해졌다!	{B_DEF_NAME_WITH_PREFIX} fell in love because of the {B_LAST_ITEM}!	{B_DEF_NAME_WITH_PREFIX} fell in love because of the {B_LAST_ITEM}!
+STRINGID_CLOAKEDINAFREEZINGLIGHT	706	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n차가운 빛에 둘러싸였다!	{B_ATK_NAME_WITH_PREFIX} became cloaked in a freezing light!	{B_ATK_NAME_WITH_PREFIX} became cloaked in a freezing light!
+STRINGID_CLEARAMULETWONTLOWERSTATS	707	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}의 효과로 능력이 떨어지지 않는다!	The effects of the {B_LAST_ITEM} held by {B_SCR_NAME_WITH_PREFIX2} prevents its stats from being lowered!	The effects of the {B_LAST_ITEM} held by {B_SCR_NAME_WITH_PREFIX2} prevents its stats from being lowered!
+STRINGID_FERVENTWISHREACHED	708	{B_ATK_TRAINER_NAME}의 강한 기도가\n{B_ATK_NAME_WITH_PREFIX2}에게 닿았다!	{B_ATK_TRAINER_NAME}'s fervent wish has reached {B_ATK_NAME_WITH_PREFIX2}!	{B_ATK_TRAINER_NAME}'s fervent wish has reached {B_ATK_NAME_WITH_PREFIX2}!
+STRINGID_AIRLOCKACTIVATES	709	날씨의 영향이 없어졌다.	The effects of the weather disappeared.	The effects of the weather disappeared.
+STRINGID_PRESSUREENTERS	710	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n프레셔를 발산하고 있다!	{B_SCR_NAME_WITH_PREFIX} is exerting its pressure!	{B_SCR_NAME_WITH_PREFIX} is exerting its pressure!
+STRINGID_DARKAURAENTERS	711	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n다크오라를 발산하고 있다!	{B_SCR_NAME_WITH_PREFIX} is radiating a dark aura!	{B_SCR_NAME_WITH_PREFIX} is radiating a dark aura!
+STRINGID_FAIRYAURAENTERS	712	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n페어리오라를 발산하고 있다!	{B_SCR_NAME_WITH_PREFIX} is radiating a fairy aura!	{B_SCR_NAME_WITH_PREFIX} is radiating a fairy aura!
+STRINGID_AURABREAKENTERS	713	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n모든 오라를 제압한다!	{B_SCR_NAME_WITH_PREFIX} reversed all other Pokémon's auras!	{B_SCR_NAME_WITH_PREFIX} reversed all other Pokémon's auras!
+STRINGID_COMATOSEENTERS	714	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n비몽사몽 상태!	{B_SCR_NAME_WITH_PREFIX} is drowsing!	{B_SCR_NAME_WITH_PREFIX} is drowsing!
+STRINGID_SCREENCLEANERENTERS	715	All screens on the field were cleansed!	All screens on the field were cleansed!	All screens on the field were cleansed!
+STRINGID_FETCHEDPOKEBALL	716	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}{B_TXT_EULREUL} 주워 왔다!	{B_SCR_NAME_WITH_PREFIX} found a {B_LAST_ITEM}!	{B_SCR_NAME_WITH_PREFIX} found a {B_LAST_ITEM}!
+STRINGID_ASANDSTORMKICKEDUP	717	모래바람이 불기 시작했다!	A sandstorm kicked up!	A sandstorm kicked up!
+STRINGID_PKMNSWILLPERISHIN3TURNS	718	두 포켓몬 모두 3턴 후에 쓰러져 버린다!	Both Pokémon will perish in three turns!	Both Pokémon will faint in three turns!
+STRINGID_AURAFLAREDTOLIFE	719	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n오라에 둘러싸였다!	{B_DEF_NAME_WITH_PREFIX}'s aura flared to life!	{B_ATK_NAME_WITH_PREFIX}'s aura flared to life!
+STRINGID_ASONEENTERS	720	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n두 가지 특성을 겸비한다!	{B_SCR_NAME_WITH_PREFIX} has two Abilities!	{B_SCR_NAME_WITH_PREFIX} has two Abilities!
+STRINGID_CURIOUSMEDICINEENTERS	721	{B_EFF_NAME_WITH_PREFIX}의\n능력 변화가 원래대로 되돌아왔다!	{B_EFF_NAME_WITH_PREFIX}'s stat changes were removed!	{B_EFF_NAME_WITH_PREFIX}'s stat changes were removed!
+STRINGID_CANACTFASTERTHANKSTO	722	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_BUFF1}{B_TXT_EU}로\n행동이 빨라졌다!	{B_ATK_NAME_WITH_PREFIX} can act faster than normal, thanks to its {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX} can act faster than normal, thanks to its {B_BUFF1}!
+STRINGID_MICLEBERRYACTIVATES	723	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n다음에 쓸 기술이 명중하기 쉬워졌다!	{B_SCR_NAME_WITH_PREFIX} boosted the accuracy of its next move using {B_LAST_ITEM}!	{B_SCR_NAME_WITH_PREFIX} boosted the accuracy of its next move using {B_LAST_ITEM}!
+STRINGID_PKMNSHOOKOFFTHETAUNT	724	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n도발의 효과가 풀렸다!	{B_SCR_NAME_WITH_PREFIX} shook off the taunt!	{B_SCR_NAME_WITH_PREFIX} shook off the taunt!
+STRINGID_PKMNGOTOVERITSINFATUATION	725	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n헤롱헤롱 상태가 나았다!	{B_SCR_NAME_WITH_PREFIX} got over its infatuation!	{B_SCR_NAME_WITH_PREFIX} got over its infatuation!
+STRINGID_ITEMCANNOTBEREMOVED	726	{B_ATK_NAME_WITH_PREFIX}의\n도구를 빼앗을 수 없다!	{B_ATK_NAME_WITH_PREFIX}'s item cannot be removed!	{B_ATK_NAME_WITH_PREFIX}'s item cannot be removed!
+STRINGID_STICKYBARBTRANSFER	727	The {B_LAST_ITEM} attached itself to {B_ATK_NAME_WITH_PREFIX2}!	The {B_LAST_ITEM} attached itself to {B_ATK_NAME_WITH_PREFIX2}!	The {B_LAST_ITEM} attached itself to {B_ATK_NAME_WITH_PREFIX2}!
+STRINGID_PKMNBURNHEALED	728	{B_DEF_NAME_WITH_PREFIX}의\n화상이 나았다!	{B_DEF_NAME_WITH_PREFIX}'s burn was cured!	{B_DEF_NAME_WITH_PREFIX}'s burn was cured!
+STRINGID_REDCARDACTIVATE	729	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 레드카드를\n{B_ATK_NAME_WITH_PREFIX2}에게 꺼내 들었다!	{B_SCR_NAME_WITH_PREFIX} held up its Red Card against {B_ATK_NAME_WITH_PREFIX2}!	{B_SCR_NAME_WITH_PREFIX} held up its Red Card against {B_ATK_NAME_WITH_PREFIX2}!
+STRINGID_EJECTBUTTONACTIVATE	730	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM} 때문에 돌아간다!	{B_SCR_NAME_WITH_PREFIX} is switched out with the {B_LAST_ITEM}!	{B_SCR_NAME_WITH_PREFIX} is switched out with the {B_LAST_ITEM}!
+STRINGID_ATKGOTOVERINFATUATION	731	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n헤롱헤롱 상태가 나았다!	{B_SCR_NAME_WITH_PREFIX} got over its infatuation!	{B_SCR_NAME_WITH_PREFIX} cured its infatuation status using its {B_LAST_ITEM}!
+STRINGID_TORMENTEDNOMORE	732	{B_SCR_NAME_WITH_PREFIX}의\n트집 효과가 사라졌다!	{B_SCR_NAME_WITH_PREFIX} is no longer tormented!	{B_SCR_NAME_WITH_PREFIX} is no longer tormented!
+STRINGID_HEALBLOCKEDNOMORE	733	{B_SCR_NAME_WITH_PREFIX}의\n회복봉인 효과가 사라졌다!	{B_SCR_NAME_WITH_PREFIX} is cured of its heal block!	{B_SCR_NAME_WITH_PREFIX} is no longer prevented from healing!
+STRINGID_ATTACKERBECAMEFULLYCHARGED	734	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n유대의 힘이 넘쳐흐른다!\p	{B_ATK_NAME_WITH_PREFIX} became fully charged due to its bond with its trainer!\p	{B_ATK_NAME_WITH_PREFIX} became fully charged due to its bond with its trainer!\p
+STRINGID_ATTACKERBECAMEASHSPECIES	735	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n지우개굴닌자로 변했다!\p	{B_ATK_NAME_WITH_PREFIX} became Ash-Greninja!\p	{B_ATK_NAME_WITH_PREFIX} became Ash-Greninja!\p
+STRINGID_EXTREMELYHARSHSUNLIGHT	736	햇살이 아주 강해졌다!	The sunlight turned extremely harsh!	The sunlight turned extremely harsh!
+STRINGID_EXTREMESUNLIGHTFADED	737	햇살이 원래대로 되돌아왔다!	The extremely harsh sunlight faded!	The extremely harsh sunlight faded!
+STRINGID_MOVEEVAPORATEDINTHEHARSHSUNLIGHT	738	강한 햇살의 영향으로\n물타입의 공격이 증발했다!	The Water-type attack evaporated in the extremely harsh sunlight!	The Water-type attack evaporated in the extremely harsh sunlight!
+STRINGID_EXTREMELYHARSHSUNLIGHTWASNOTLESSENED	739	강한 햇살의 기세는 멈추지 않는다!	The extremely harsh sunlight was not lessened at all!	The extremely harsh sunlight was not lessened at all!
+STRINGID_HEAVYRAIN	740	강한 비가 내리기 시작했다!	A heavy rain began to fall!	A heavy rain began to fall!
+STRINGID_HEAVYRAINLIFTED	741	강한 비가 그쳤다!	The heavy rain has lifted!	The heavy rain has lifted!
+STRINGID_MOVEFIZZLEDOUTINTHEHEAVYRAIN	742	강한 비의 영향으로\n불꽃타입의 공격이 사라졌다!	The Fire-type attack fizzled out in the heavy rain!	The Fire-type attack fizzled out in the heavy rain!
+STRINGID_NORELIEFROMHEAVYRAIN	743	강한 비의 기세는 멈추지 않는다!	There is no relief from this heavy rain!	There is no relief from this heavy rain!
+STRINGID_MYSTERIOUSAIRCURRENT	744	수수께끼의 난기류가\n비행포켓몬을 지킨다!	Mysterious strong winds are protecting Flying-type Pokémon!	Mysterious strong winds are protecting Flying-type Pokémon!
+STRINGID_STRONGWINDSDISSIPATED	745	수수께끼의 난기류가 가라앉았다!	The mysterious strong winds have dissipated!	The mysterious strong winds have dissipated!
+STRINGID_MYSTERIOUSAIRCURRENTBLOWSON	746	수수께끼의 난기류의 기세는 멈추지 않는다!	The mysterious strong winds blow on regardless!	The mysterious strong winds blow on regardless!
+STRINGID_ATTACKWEAKENEDBSTRONGWINDS	747	수수께끼의 난기류가 공격을 약하게 만들었다!	The mysterious strong winds weakened the attack!	The mysterious strong winds weakened the attack!
+STRINGID_STUFFCHEEKSCANTSELECT	748	나무열매를 지니고 있지 않아 기술을 쓸 수 없다!\p	It can't use the move because it doesn't have a Berry!\p	It can't use the move because it doesn't have a Berry!\p
+STRINGID_PKMNREVERTEDTOPRIMAL	749	{B_SCR_NAME_WITH_PREFIX}의 원시회귀!\n원시의 모습으로 돌아갔다!	{B_SCR_NAME_WITH_PREFIX}'s Primal Reversion! It reverted to its primal state!	{B_SCR_NAME_WITH_PREFIX}'s Primal Reversion! It reverted to its primal state!
+STRINGID_BUTPOKEMONCANTUSETHEMOVE	750	하지만 {B_ATK_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN}\n사용할 수 없었다!	But {B_ATK_NAME_WITH_PREFIX2} can't use the move!	But {B_ATK_NAME_WITH_PREFIX2} can't use the move!
+STRINGID_BUTHOOPACANTUSEIT	751	하지만 지금의 {B_ATK_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN}\n사용할 수 없었다!	But {B_ATK_NAME_WITH_PREFIX2} can't use it the way it is now!	But {B_ATK_NAME_WITH_PREFIX2} can't use it the way it is now!
+STRINGID_BROKETHROUGHPROTECTION	752	{B_EFF_NAME_WITH_PREFIX2}의\n방어를 깨뜨렸다!	It broke through {B_DEF_NAME_WITH_PREFIX2}'s protection!	It broke through {B_EFF_NAME_WITH_PREFIX2}'s protection!
+STRINGID_ABILITYALLOWSONLYMOVE	753	{B_ATK_ABILITY}의 효과로\n{B_CURRENT_MOVE}밖에 쓸 수 없다!\p	{B_ATK_ABILITY} only allows the use of {B_CURRENT_MOVE}!\p	{B_ATK_ABILITY} only allows the use of {B_CURRENT_MOVE}!\p
+STRINGID_SWAPPEDABILITIES	754	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n서로의 특성을 교체했다!	{B_DEF_NAME_WITH_PREFIX} swapped Abilities with its target!	{B_DEF_NAME_WITH_PREFIX} swapped Abilities with its target!
+STRINGID_PKMNHEALEDPOISON	755	{B_DEF_NAME_WITH_PREFIX}의 독은 말끔하게 해독됐다!	<<NOT IN BASE>>	{B_DEF_NAME_WITH_PREFIX} was cured of its poisoning!
+STRINGID_BATTLERTYPECHANGEDTO	756	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}타입이 됐다!	{B_SCR_NAME_WITH_PREFIX}'s type changed to {B_BUFF1}!	{B_SCR_NAME_WITH_PREFIX}'s type changed to {B_BUFF1}!
+STRINGID_BOTHCANNOLONGERESCAPE	757	서로의 포켓몬은\n도망칠 수 없게 되었다!	Neither Pokémon can run away!	Neither Pokémon can run away!
+STRINGID_CANTESCAPEDUETOUSEDMOVE	758	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 배수의 진을 쳐서\n도망칠 수 없게 되었다!	{B_ATK_NAME_WITH_PREFIX} can no longer escape because it used No Retreat!	{B_ATK_NAME_WITH_PREFIX} can no longer escape because it used No Retreat!
+STRINGID_PKMNBECAMEWEAKERTOFIRE	759	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n불꽃에 약해졌다!	{B_DEF_NAME_WITH_PREFIX} became weaker to fire!	{B_DEF_NAME_WITH_PREFIX} became weaker to fire!
+STRINGID_ABOUTTOUSEPOLTERGEIST	760	{B_LAST_ITEM}{B_TXT_IGA}\n{B_EFF_NAME_WITH_PREFIX}에게 덤벼들었다!	{B_DEF_NAME_WITH_PREFIX} is about to be attacked by its {B_BUFF1}!	{B_EFF_NAME_WITH_PREFIX} is about to be attacked by its {B_LAST_ITEM}!
+STRINGID_CANTESCAPEBECAUSEOFCURRENTMOVE	761	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n문어굳히기 때문에 도망칠 수 없게 되었다!	{B_DEF_NAME_WITH_PREFIX} can no longer escape because of Octolock!	{B_DEF_NAME_WITH_PREFIX} can no longer escape because of Octolock!
+STRINGID_NEUTRALIZINGGASENTERS	762	주위가 화학변화가스로 가득 찼다!	Neutralizing gas filled the area!	Neutralizing gas filled the area!
+STRINGID_NEUTRALIZINGGASOVER	763	화학변화가스의 효과가 사라졌다!	The effects of the neutralizing gas wore off!	The effects of the neutralizing gas wore off!
+STRINGID_TARGETTOOHEAVY	764	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n너무 무거워서 들 수 없다!	{B_DEF_NAME_WITH_PREFIX} is too heavy to be lifted!	{B_DEF_NAME_WITH_PREFIX} is too heavy to be lifted!
+STRINGID_PKMNTOOKTARGETHIGH	765	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_DEF_NAME_WITH_PREFIX2}{B_TXT_EULREUL}\n상공으로 데려갔다!	{B_ATK_NAME_WITH_PREFIX} took {B_DEF_NAME_WITH_PREFIX2} into the sky!	{B_ATK_NAME_WITH_PREFIX} took {B_DEF_NAME_WITH_PREFIX2} into the sky!
+STRINGID_PKMNINSNAPTRAP	766	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n집게덫에 붙잡혔다!	{B_DEF_NAME_WITH_PREFIX} got trapped by a snap trap!	{B_EFF_NAME_WITH_PREFIX} got trapped by a snap trap!
+STRINGID_METEORBEAMCHARGING	767	{B_ATK_NAME_WITH_PREFIX}에게서\n우주의 힘이 넘쳐난다!	{B_ATK_NAME_WITH_PREFIX} is overflowing with space power!	{B_ATK_NAME_WITH_PREFIX} is overflowing with space power!
+STRINGID_HEATUPBEAK	768	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n부리를 가열하기 시작했다!	{B_ATK_NAME_WITH_PREFIX} started heating up its beak!	{B_SCR_NAME_WITH_PREFIX} started heating up its beak!
+STRINGID_COURTCHANGE	769	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n서로의 필드 효과를 교체했다!	{B_ATK_NAME_WITH_PREFIX} swapped the battle effects affecting each side of the field!	{B_ATK_NAME_WITH_PREFIX} swapped the battle effects affecting each side of the field!
+STRINGID_ZPOWERSURROUNDS	770	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\nZ파워에 몸이 둘러싸였다!	{B_ATK_NAME_WITH_PREFIX} surrounded itself with its Z-Power!	{B_ATK_NAME_WITH_PREFIX} surrounded itself with its Z-Power!
+STRINGID_ZMOVEUNLEASHED	771	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 뿜어내는\n전력의 Z기술!	{B_ATK_NAME_WITH_PREFIX} unleashes its full-force Z-Move!	{B_ATK_NAME_WITH_PREFIX} unleashes its full-force Z-Move!
+STRINGID_ZMOVERESETSSTATS	772	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} Z파워로\n떨어진 능력을 원래대로 되돌렸다!	{B_SCR_NAME_WITH_PREFIX} returned its decreased stats to normal using its Z-Power!	{B_SCR_NAME_WITH_PREFIX} returned its decreased stats to normal using its Z-Power!
+STRINGID_ZMOVEALLSTATSUP	773	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\nZ파워로 능력이 올라갔다!	{B_SCR_NAME_WITH_PREFIX} boosted its stats using its Z-Power!	{B_SCR_NAME_WITH_PREFIX} boosted its stats using its Z-Power!
+STRINGID_ZMOVEZBOOSTCRIT	774	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} Z파워로\n급소에 맞기 쉬워졌다!	{B_SCR_NAME_WITH_PREFIX} boosted its critical-hit ratio using its Z-Power!	{B_SCR_NAME_WITH_PREFIX} boosted its critical-hit ratio using its Z-Power!
+STRINGID_ZMOVERESTOREHP	775	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\nZ파워로 체력을 회복했다!	{B_SCR_NAME_WITH_PREFIX} restored its HP using its Z-Power!	{B_SCR_NAME_WITH_PREFIX} restored its HP using its Z-Power!
+STRINGID_ZMOVESTATUP	776	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\nZ파워로 능력이 올라갔다!	{B_SCR_NAME_WITH_PREFIX} boosted its stats using its Z-Power!	{B_SCR_NAME_WITH_PREFIX} boosted its stats using its Z-Power!
+STRINGID_ZMOVEHPTRAP	777	{B_SCR_NAME_WITH_PREFIX}의\n체력을 Z파워로 회복했다!	{B_SCR_NAME_WITH_PREFIX}'s HP was restored by the Z-Power!	{B_SCR_NAME_WITH_PREFIX}'s HP was restored by the Z-Power!
+STRINGID_ATTACKEREXPELLEDTHEPOISON	778	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 걱정 끼치지 않으려고\n스스로 독을 치료했다!	{B_ATK_NAME_WITH_PREFIX} managed to expel the poison so you wouldn't worry!	{B_ATK_NAME_WITH_PREFIX} managed to expel the poison so you wouldn't worry!
+STRINGID_ATTACKERSHOOKITSELFAWAKE	779	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 걱정 끼치지\n않으려고 어떻게든 잠에서 깨어났다!	{B_ATK_NAME_WITH_PREFIX} shook itself awake so you wouldn't worry!	{B_ATK_NAME_WITH_PREFIX} shook itself awake so you wouldn't worry!
+STRINGID_ATTACKERBROKETHROUGHPARALYSIS	780	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 걱정 끼치지 않으려고\n정신력으로 마비를 치료했다!	{B_ATK_NAME_WITH_PREFIX} gathered all its energy to break through its paralysis so you wouldn't worry!	{B_ATK_NAME_WITH_PREFIX} gathered all its energy to break through its paralysis so you wouldn't worry!
+STRINGID_ATTACKERHEALEDITSBURN	781	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 걱정 끼치지 않으려고\n근성으로 화상을 치료했다!	{B_ATK_NAME_WITH_PREFIX} cured its burn through sheer determination so you wouldn't worry!	{B_ATK_NAME_WITH_PREFIX} cured its burn through sheer determination so you wouldn't worry!
+STRINGID_ATTACKERMELTEDTHEICE	782	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 걱정 끼치지 않으려고\n열심히 얼음을 녹였다!	{B_ATK_NAME_WITH_PREFIX} melted the ice with its fiery determination so you wouldn't worry!	{B_ATK_NAME_WITH_PREFIX} melted the ice with its fiery determination so you wouldn't worry!
+STRINGID_TARGETTOUGHEDITOUT	783	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n슬프지 않게 하려고 버텼다!	{B_DEF_NAME_WITH_PREFIX} toughed it out so you wouldn't feel sad!	{B_DEF_NAME_WITH_PREFIX} toughed it out so you wouldn't feel sad!
+STRINGID_ATTACKERLOSTELECTRICTYPE	784	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n전기를 다 써 버렸다!	{B_ATK_NAME_WITH_PREFIX} used up all its electricity!	{B_EFF_NAME_WITH_PREFIX} used up all its electricity!
+STRINGID_ATTACKERSWITCHEDSTATWITHTARGET	785	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n서로의 {B_BUFF1}{B_TXT_EULREUL} 교체했다!	{B_ATK_NAME_WITH_PREFIX} switched {B_BUFF1} with its target!	{B_ATK_NAME_WITH_PREFIX} switched {B_BUFF1} with its target!
+STRINGID_BEINGHITCHARGEDPKMNWITHPOWER	786	{B_EFF_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN}\n{B_CURRENT_MOVE}에 맞아 충전되었다!	Being hit by {B_CURRENT_MOVE} charged {B_DEF_NAME_WITH_PREFIX2} with power!	Being hit by {B_CURRENT_MOVE} charged {B_EFF_NAME_WITH_PREFIX2} with power!
+STRINGID_SUNLIGHTACTIVATEDABILITY	787	{B_SCR_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN}\n쾌청에 의해 고대활성을 발동했다!	The harsh sunlight activated {B_SCR_NAME_WITH_PREFIX2}'s Protosynthesis!	The harsh sunlight activated {B_SCR_NAME_WITH_PREFIX2}'s Protosynthesis!
+STRINGID_ORICHALCUMPULSEACTIVATES	788	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 햇살을 강하게 하여\n고대의 고동을 폭발시켰다!!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX} turned the sunlight harsh, sending its ancient pulse into a frenzy!
+STRINGID_ORICHALCUMPULSEACTIVATESINSUN	789	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 햇살을 받아\n고대의 고동을 폭발시켰다!!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX} basked in the sunlight, sending its ancient pulse into a frenzy!
+STRINGID_STATWASHEIGHTENED	790	{B_SCR_NAME_WITH_PREFIX}의\n{B_BUFF1}{B_TXT_IGA} 강화되었다!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} was heightened!	{B_SCR_NAME_WITH_PREFIX}'s {B_BUFF1} was heightened!
+STRINGID_ELECTRICTERRAINACTIVATEDABILITY	791	{B_SCR_NAME_WITH_PREFIX2}{B_TXT_EUNNEUN}\n일렉트릭필드에 의해 쿼크차지를 발동했다!	The Electric Terrain activated {B_SCR_NAME_WITH_PREFIX2}'s Quark Drive!	The Electric Terrain activated {B_SCR_NAME_WITH_PREFIX2}'s Quark Drive!
+STRINGID_HADRONENGINEACTIVATES	792	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 일렉트릭필드를 전개하여\n미래 기관을 가동했다!!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX} turned the ground into Electric Terrain, energizing its futuristic engine!
+STRINGID_HADRONENGINEACTIVATESINTERRAIN	793	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 일렉트릭필드의 힘으로\n미래 기관을 가동했다!!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX} used the Electric Terrain to energize its futuristic engine!
+STRINGID_ABILITYWEAKENEDSURROUNDINGMONSSTAT	794	{B_SCR_NAME_WITH_PREFIX}의 {B_SCR_ABILITY}에 의해\n주위의 {B_BUFF1}{B_TXT_IGA} 약해졌다!\p	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} weakened the {B_BUFF1} of all surrounding Pokémon!\p	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} weakened the {B_BUFF1} of all surrounding Pokémon!\p
+STRINGID_ATTACKERGAINEDSTRENGTHFROMTHEFALLEN	795	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n쓰러진 동료에게서 힘을 받았다!	{B_SCR_NAME_WITH_PREFIX} gained strength from the fallen!	{B_SCR_NAME_WITH_PREFIX} gained strength from the fallen!
+STRINGID_PKMNSABILITYPREVENTSABILITY	796	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} prevents {B_DEF_NAME_WITH_PREFIX2}'s {B_DEF_ABILITY} from working!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} prevents {B_DEF_NAME_WITH_PREFIX2}'s {B_DEF_ABILITY} from working!	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} prevents {B_DEF_NAME_WITH_PREFIX2}'s {B_DEF_ABILITY} from working!
+STRINGID_PREPARESHELLTRAP	797	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n트랩셸을 설치했다!	{B_ATK_NAME_WITH_PREFIX} set a shell trap!	{B_SCR_NAME_WITH_PREFIX} set a shell trap!
+STRINGID_SHELLTRAPDIDNTWORK	798	{B_ATK_NAME_WITH_PREFIX}의\n트랩셸은 불발로 끝났다!	{B_ATK_NAME_WITH_PREFIX}'s shell trap didn't work!	{B_ATK_NAME_WITH_PREFIX}'s shell trap didn't work!
+STRINGID_SPIKESDISAPPEAREDFROMTEAM	799	{B_ATK_TEAM2} 발밑의\n압정이 사라졌다!	The spikes disappeared from the ground around {B_ATK_TEAM2} team!	The spikes disappeared from the ground around {B_ATK_TEAM2} side!
+STRINGID_TOXICSPIKESDISAPPEAREDFROMTEAM	800	{B_ATK_TEAM2} 발밑의\n독압정이 사라졌다!	The poison spikes disappeared from the ground around {B_ATK_TEAM2} team!	The toxic spikes disappeared from the ground around {B_ATK_TEAM2} side!
+STRINGID_STICKYWEBDISAPPEAREDFROMTEAM	801	{B_ATK_TEAM2} 발밑의\n끈적끈적네트가 사라졌다!	The sticky web has disappeared from the ground around {B_ATK_TEAM2} team!	The sticky web has disappeared from the ground on {B_ATK_TEAM2} side!
+STRINGID_STEALTHROCKDISAPPEAREDFROMTEAM	802	{B_ATK_TEAM2} 주변의\n스텔스록이 사라졌다!	The pointed stones disappeared from around {B_ATK_TEAM2} team!	The pointed stones disappeared from {B_ATK_TEAM2} side!
+STRINGID_COULDNTFULLYPROTECT	803	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n공격을 막아 내지 못하고 데미지를 입었다!	{B_DEF_NAME_WITH_PREFIX} couldn't fully protect itself and got hurt!	{B_DEF_NAME_WITH_PREFIX} couldn't fully protect itself and got hurt!
+STRINGID_STOCKPILEDEFFECTWOREOFF	804	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n비축해 두었던 효과가 사라졌다!	{B_ATK_NAME_WITH_PREFIX}'s stockpiled effect wore off!	{B_ATK_NAME_WITH_PREFIX}'s stockpiled effect wore off!
+STRINGID_PKMNREVIVEDREADYTOFIGHT	805	{B_BUFF1}{B_TXT_EUNNEUN}\n정신을 차려 싸울 수 있게 되었다!	{B_BUFF1} was revived and is ready to fight again!	{B_BUFF1} was revived and is ready to fight again!
+STRINGID_ITEMRESTOREDSPECIESHEALTH	806	{B_BUFF1}의\n체력이 회복되었다.	{B_BUFF1} had its HP restored.	{B_BUFF1} had its HP restored.
+STRINGID_ITEMCUREDSPECIESSTATUS	807	{B_BUFF1}{B_TXT_EUNNEUN}\n건강해졌다!	{B_BUFF1} had its status healed!	{B_BUFF1} had its status healed!
+STRINGID_ITEMRESTOREDSPECIESPP	808	{B_BUFF1}{B_TXT_EUNNEUN}\nPP가 회복되었다!	{B_BUFF1} had its PP restored!	The PP of {B_BUFF1}'s {B_BUFF2} was restored!
+STRINGID_THUNDERCAGETRAPPED	809	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_EFF_NAME_WITH_PREFIX2}{B_TXT_EULREUL} 번개우리로 가뒀다!	{B_ATK_NAME_WITH_PREFIX} trapped {B_DEF_NAME_WITH_PREFIX2}!	{B_SCR_NAME_WITH_PREFIX} trapped {B_EFF_NAME_WITH_PREFIX2}!
+STRINGID_PKMNHURTBYFROSTBITE	810	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n동상 데미지를 입고 있다!	{B_ATK_NAME_WITH_PREFIX} was hurt by its frostbite!	{B_ATK_NAME_WITH_PREFIX} was hurt by its frostbite!
+STRINGID_PKMNGOTFROSTBITE	811	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n동상을 입었다!	{B_EFF_NAME_WITH_PREFIX} got frostbite!	{B_EFF_NAME_WITH_PREFIX} got frostbite!
+STRINGID_PKMNSITEMHEALEDFROSTBITE	812	{B_SCR_NAME_WITH_PREFIX}의 {B_LAST_ITEM}{B_TXT_EUNNEUN}\n동상을 치료했다!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its frostbite!	{B_SCR_NAME_WITH_PREFIX}'s {B_LAST_ITEM} cured its frostbite!
+STRINGID_ATTACKERHEALEDITSFROSTBITE	813	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 걱정 끼치지 않으려고\n열심히 얼음을 녹였다!	{B_ATK_NAME_WITH_PREFIX} cured its frostbite through sheer determination so you wouldn't worry!	{B_ATK_NAME_WITH_PREFIX} cured its frostbite through sheer determination so you wouldn't worry!
+STRINGID_PKMNFROSTBITEHEALED	814	{B_SCR_NAME_WITH_PREFIX}의\n동상이 나았다!	{B_SCR_NAME_WITH_PREFIX}'s frostbite was cured!	{B_SCR_NAME_WITH_PREFIX}'s frostbite was cured!
+STRINGID_PKMNFROSTBITEHEALEDBY	815	{B_SCR_NAME_WITH_PREFIX}의\n{B_CURRENT_MOVE} 때문에 동상이 나았다!	{B_SCR_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} cured its frostbite!	{B_SCR_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE} cured its frostbite!
+STRINGID_MIRRORHERBCOPIED	816	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 흉내허브를 써서\n상대의 능력 변화를 흉내 냈다!	{B_SCR_NAME_WITH_PREFIX} used its Mirror Herb to mirror its opponent's stat changes!	{B_SCR_NAME_WITH_PREFIX} used its Mirror Herb to mirror its opponent's stat changes!
+STRINGID_STARTEDSNOW	817	눈이 내리기 시작했다!	It started to snow!	It started to snow!
+STRINGID_SNOWCONTINUES	818	눈이 내리고 있다.	Snow continues to fall.	Snow continues to fall.
+STRINGID_SNOWSTOPPED	819	눈이 그쳤다.	The snow stopped.	The snow stopped.
+STRINGID_SNOWWARNINGSNOW	820	눈이 내리기 시작했다!	It started to snow!	It started to snow!
+STRINGID_PKMNITEMMELTED	821	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_DEF_NAME_WITH_PREFIX2}{B_TXT_IGA} 지닌 {B_LAST_ITEM}{B_TXT_EULREUL} 녹여 버렸다!	{B_ATK_NAME_WITH_PREFIX} corroded {B_DEF_NAME_WITH_PREFIX2}'s {B_LAST_ITEM}!	{B_ATK_NAME_WITH_PREFIX} corroded {B_DEF_NAME_WITH_PREFIX2}'s {B_LAST_ITEM}!
+STRINGID_ULTRABURSTREACTING	822	{B_ATK_NAME_WITH_PREFIX2}{B_TXT_EU}로부터\n눈부신 빛이 넘쳐흐른다!	Bright light is about to burst out of {B_ATK_NAME_WITH_PREFIX2}!	Bright light is about to burst out of {B_ATK_NAME_WITH_PREFIX2}!
+STRINGID_ULTRABURSTCOMPLETED	823	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 울트라버스트로 인해\n새로운 모습을 드러냈다!	{B_ATK_NAME_WITH_PREFIX} regained its true power through Ultra Burst!	{B_ATK_NAME_WITH_PREFIX} regained its true power through Ultra Burst!
+STRINGID_TEAMGAINEDEXP	824	학습장치로 각자\n경험치를 얻었다!\p	The rest of your team gained Exp. Points thanks to the Exp. Share!\p	The rest of your team gained Exp. Points thanks to the Exp. Share!\p
+STRINGID_CURRENTMOVECANTSELECT	825	{B_BUFF1}{B_TXT_EUNNEUN}\n쓸 수 없다!\p	{B_BUFF1} cannot be used!\p	{B_BUFF1} cannot be used!\p
+STRINGID_TARGETISBEINGSALTCURED	826	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n소금에 절여졌다!	{B_DEF_NAME_WITH_PREFIX} is being salt cured!	{B_EFF_NAME_WITH_PREFIX} is being salt cured!
+STRINGID_TARGETISHURTBYSALTCURE	827	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_BUFF1}의 데미지를 입고 있다.	{B_ATK_NAME_WITH_PREFIX} is hurt by {B_BUFF1}!	{B_ATK_NAME_WITH_PREFIX} is hurt by {B_BUFF1}!
+STRINGID_TARGETCOVEREDINSTICKYCANDYSYRUP	828	{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n물엿범벅이 되었다!	{B_DEF_NAME_WITH_PREFIX} got covered in sticky candy syrup!	{B_EFF_NAME_WITH_PREFIX} got covered in sticky candy syrup!
+STRINGID_SHARPSTEELFLOATS	829	{B_DEF_TEAM2} 주변에\n뾰족한 강철이 떠다니기 시작했다!	Sharp-pointed pieces of steel started floating around {B_DEF_TEAM2} Pokémon!	Sharp-pointed pieces of steel started floating around {B_DEF_TEAM2} Pokémon!
+STRINGID_SHARPSTEELDMG	830	{B_DEF_NAME_WITH_PREFIX2}에게\n뾰족한 강철이 박혔다!	The sharp steel bit into {B_DEF_NAME_WITH_PREFIX2}!	The sharp steel bit into {B_DEF_NAME_WITH_PREFIX2}!
+STRINGID_PKMNBLEWAWAYSHARPSTEEL	831	{B_ATK_TEAM2} 주변의\n강철이 사라졌다!	{B_ATK_NAME_WITH_PREFIX} blew away sharp steel!	{B_ATK_NAME_WITH_PREFIX} blew away sharp steel!
+STRINGID_SHARPSTEELDISAPPEAREDFROMTEAM	832	{B_ATK_TEAM2} 주변의\n강철이 사라졌다!	The pieces of steel surrounding {B_ATK_TEAM2} Pokémon disappeared!	The pieces of steel surrounding {B_ATK_TEAM2} Pokémon disappeared!
+STRINGID_TEAMTRAPPEDWITHVINES	833	{B_EFF_TEAM1} 포켓몬은\n채찍의 맹타에 휩싸였다!	{B_DEF_TEAM1} Pokémon got trapped with vines!	{B_EFF_TEAM1} Pokémon got trapped with vines!
+STRINGID_PKMNHURTBYVINES	834	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n거다이편달이 퍼붓는 맹타에 아파하고 있다!	{B_ATK_NAME_WITH_PREFIX} is hurt by G-Max Vine Lash's ferocious beating!	{B_ATK_NAME_WITH_PREFIX} is hurt by G-Max Vine Lash's ferocious beating!
+STRINGID_TEAMCAUGHTINVORTEX	835	{B_EFF_TEAM1} 포켓몬은\n거친 물살에 휩싸였다!	{B_DEF_TEAM1} Pokémon got caught in a vortex of water!	{B_EFF_TEAM1} Pokémon got caught in a vortex of water!
+STRINGID_PKMNHURTBYVORTEX	836	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n거다이포격의 물살에 삼켜져서 괴로워하고 있다!	{B_ATK_NAME_WITH_PREFIX} is hurt by G-Max Cannonade's vortex!	{B_ATK_NAME_WITH_PREFIX} is hurt by G-Max Cannonade's vortex!
+STRINGID_TEAMSURROUNDEDBYFIRE	837	{B_EFF_TEAM1} 포켓몬은\n불꽃에 휩싸였다!	{B_DEF_TEAM1} Pokémon were surrounded by fire!	{B_EFF_TEAM1} Pokémon were surrounded by fire!
+STRINGID_PKMNBURNINGUP	838	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n거다이옥염의 불꽃에 휩싸여서 뜨거워하고 있다!	{B_ATK_NAME_WITH_PREFIX} is burning up within G-Max Wildfire's flames!	{B_ATK_NAME_WITH_PREFIX} is burning up within G-Max Wildfire's flames!
+STRINGID_TEAMSURROUNDEDBYROCKS	839	{B_EFF_TEAM1} 포켓몬은\n바위에 둘러싸였다!	{B_DEF_TEAM1} Pokémon became surrounded by rocks!	{B_EFF_TEAM1} Pokémon became surrounded by rocks!
+STRINGID_PKMNHURTBYROCKSTHROWN	840	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n거다이석탄으로 날아든 바위에 맞아서 아파하고 있다!	{B_ATK_NAME_WITH_PREFIX} is hurt by rocks thrown out by G-Max Volcalith!	{B_ATK_NAME_WITH_PREFIX} is hurt by rocks thrown out by G-Max Volcalith!
+STRINGID_MOVEBLOCKEDBYDYNAMAX	841	다이맥스의\n힘으로 튕겨 냈다!	The move was blocked by the power of Dynamax!	The move was blocked by the power of Dynamax!
+STRINGID_ZEROTOHEROTRANSFORMATION	842	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n변신하고 돌아왔다!	{B_SCR_NAME_WITH_PREFIX} underwent a heroic transformation!	{B_SCR_NAME_WITH_PREFIX} underwent a heroic transformation!
+STRINGID_THETWOMOVESBECOMEONE	843	2개의 기술이 하나가 되었다!\n콤비네이션 기술이다!{PAUSE 16}	The two moves have become one! It's a combined move!{PAUSE 16}	The two moves have become one! It's a combined move!{PAUSE 16}
+STRINGID_ARAINBOWAPPEAREDONSIDE	844	{B_ATK_TEAM2} 하늘에 무지개가 걸렸다!	A rainbow appeared in the sky on {B_ATK_TEAM2} team's side!	A rainbow appeared in the sky on {B_EFF_TEAM2} side!
+STRINGID_THERAINBOWDISAPPEARED	845	{B_ATK_TEAM2} 하늘에서 무지개가 사라졌다!	The rainbow on {B_ATK_TEAM2} team's side disappeared!	The rainbow on {B_ATK_TEAM2} side disappeared!
+STRINGID_WAITINGFORPARTNERSMOVE	846	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_ATK_PARTNER_NAME}{B_TXT_EULREUL} 기다리고 있다...{PAUSE 16}	{B_ATK_NAME_WITH_PREFIX} is waiting for {B_ATK_PARTNER_NAME}'s move…{PAUSE 16}	{B_ATK_NAME_WITH_PREFIX} is waiting for {B_ATK_PARTNER_NAME}'s move…{PAUSE 16}
+STRINGID_SEAOFFIREENVELOPEDSIDE	847	{B_DEF_TEAM2} 주변이\n불바다에 둘러싸였다!	A sea of fire enveloped {B_DEF_TEAM2} team!	A sea of fire enveloped {B_EFF_TEAM2} side!
+STRINGID_HURTBYTHESEAOFFIRE	848	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n불바다의 데미지를 입었다!	{B_ATK_NAME_WITH_PREFIX} was hurt by the sea of fire!	{B_ATK_NAME_WITH_PREFIX} was hurt by the sea of fire!
+STRINGID_THESEAOFFIREDISAPPEARED	849	{B_ATK_TEAM2} 주변의\n불바다가 사라졌다!	The sea of fire around {B_ATK_TEAM2} team disappeared!	The sea of fire around {B_ATK_TEAM2} side disappeared!
+STRINGID_SWAMPENVELOPEDSIDE	850	{B_DEF_TEAM2} 주변에\n습지초원이 펼쳐졌다!	A swamp enveloped {B_DEF_TEAM2} team!	A swamp enveloped {B_EFF_TEAM2} side!
+STRINGID_THESWAMPDISAPPEARED	851	{B_ATK_TEAM2} 주변의\n습지초원이 사라졌다!	The swamp around {B_ATK_TEAM2} team disappeared!	The swamp around {B_ATK_TEAM2} side disappeared!
+STRINGID_PKMNTELLCHILLINGRECEPTIONJOKE	852	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n썰렁한 개그를 선보였다!	{B_ATK_NAME_WITH_PREFIX} is preparing to tell a chillingly bad joke!	{B_ATK_NAME_WITH_PREFIX} is preparing to tell a chillingly bad joke!
+STRINGID_HOSPITALITYRESTORATION	853	{B_SCR_NAME_WITH_PREFIX2}{B_TXT_IGA} 내온 차를\n{B_EFF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 모두 비웠다!	{B_EFF_NAME_WITH_PREFIX} drank down all the matcha that {B_SCR_NAME_WITH_PREFIX2} made!	{B_EFF_NAME_WITH_PREFIX} drank down all the matcha that {B_SCR_NAME_WITH_PREFIX2} made!
+STRINGID_ELECTROSHOTCHARGING	854	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n전기를 흡수했다!	{B_ATK_NAME_WITH_PREFIX} absorbed electricity!	{B_ATK_NAME_WITH_PREFIX} absorbed electricity!
+STRINGID_ITEMWASUSEDUP	855	{B_LAST_ITEM}{B_TXT_EUNNEUN} 역할을 다하고\n사라져 버렸다...	The {B_LAST_ITEM} was used up…	The {B_LAST_ITEM} was used up…
+STRINGID_ATTACKERLOSTITSTYPE	856	{B_EFF_NAME_WITH_PREFIX}의\n타입이 원래대로 되돌아왔다!	{B_ATK_NAME_WITH_PREFIX} lost its {B_BUFF1} type!	{B_EFF_NAME_WITH_PREFIX} lost its {B_BUFF1} type!
+STRINGID_SHEDITSTAIL	857	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n꼬리를 잘라 대타로 삼았다!	{B_ATK_NAME_WITH_PREFIX} shed its tail to create a decoy!	{B_ATK_NAME_WITH_PREFIX} shed its tail to create a decoy!
+STRINGID_CLOAKEDINAHARSHLIGHT	858	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EU}로부터\n눈부신 빛이 넘쳐흐른다!	{B_ATK_NAME_WITH_PREFIX} became cloaked in a harsh light!	{B_ATK_NAME_WITH_PREFIX} became cloaked in a harsh light!
+STRINGID_SUPERSWEETAROMAWAFTS	859	{B_EFF_NAME_WITH_PREFIX2}에게\n향기가 배어서 가시지 않게 되었다!	A supersweet aroma is wafting from the syrup covering {B_ATK_NAME_WITH_PREFIX2}!	A supersweet aroma is wafting from the syrup covering {B_EFF_NAME_WITH_PREFIX2}!
+STRINGID_DIMENSIONSWERETWISTED	860	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n시공을 뒤틀었다!	The dimensions were twisted!	The dimensions were twisted!
+STRINGID_BIZARREARENACREATED	861	지니게 한 도구의 효과가\n없어지는 공간을 만들어 냈다!	A bizarre area was created in which Pokémon's held items lose their effects!	A bizarre area was created in which Pokémon's held items lose their effects!
+STRINGID_BIZARREAREACREATED	862	방어와 특수방어가 바뀌는\n공간을 만들어 냈다!	A bizarre area was created in which DEFENSE and SP. DEF stats are swapped!	A bizarre area was created in which Defense and Sp. Def stats are swapped!
+STRINGID_TIDYINGUPCOMPLETE	863	정리정돈 끝!	Tidying up complete!	Tidying up complete!
+STRINGID_PKMNTERASTALLIZEDINTO	864	{B_ATK_NAME_WITH_PREFIX} terastallized into the {B_BUFF1} type!	{B_ATK_NAME_WITH_PREFIX} terastallized into the {B_BUFF1} type!	{B_ATK_NAME_WITH_PREFIX} terastallized into the {B_BUFF1} type!
+STRINGID_BOOSTERENERGYACTIVATES	865	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}에 의해 {B_SCR_ABILITY}{B_TXT_EULREUL} 발동했다!	{B_SCR_NAME_WITH_PREFIX} used its {B_LAST_ITEM} to activate {B_SCR_ABILITY}!	{B_SCR_NAME_WITH_PREFIX} used its {B_LAST_ITEM} to activate {B_SCR_ABILITY}!
+STRINGID_FOGCREPTUP	866	안개가 자욱이 끼기 시작했다!	Fog crept up as thick as soup!	Fog crept up as thick as soup!
+STRINGID_FOGISDEEP	867	안개가 짙다.	The fog is deep…	The fog is deep…
+STRINGID_FOGLIFTED	868	안개가 걷혔다.	The fog lifted.	The fog lifted.
+STRINGID_PKMNMADESHELLGLEAM	869	{B_DEF_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 등껍질을 빛나게 하여\n타입 상성을 왜곡시켰다!!	{B_DEF_NAME_WITH_PREFIX} made its shell gleam! It's distorting type matchups!	{B_DEF_NAME_WITH_PREFIX} made its shell gleam! It's distorting type matchups!
+STRINGID_FICKLEBEAMDOUBLED	870	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n전력을 다하기 시작했다!	{B_ATK_NAME_WITH_PREFIX} is going all out for this attack!	{B_ATK_NAME_WITH_PREFIX} is going all out for this attack!
+STRINGID_COMMANDERACTIVATES	871	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 사령탑이 되어\n{B_EFF_NAME_WITH_PREFIX2}에게 삼켜졌다!	{B_SCR_NAME_WITH_PREFIX} was swallowed by Dondozo and became Dondozo's commander!	{B_SCR_NAME_WITH_PREFIX} was swallowed by {B_BUFF1} and became {B_BUFF1}'s commander!
+STRINGID_POKEFLUTECATCHY	872	{B_PLAYER_NAME} played the {B_LAST_ITEM}.\pNow, that's a catchy tune!	{B_PLAYER_NAME} played the {B_LAST_ITEM}.\pNow, that's a catchy tune!	{B_PLAYER_NAME} played the {B_LAST_ITEM}.\pNow, that's a catchy tune!
+STRINGID_POKEFLUTE	873	{B_PLAYER_NAME} played the {B_LAST_ITEM}.	{B_PLAYER_NAME} played the {B_LAST_ITEM}.	{B_PLAYER_NAME} played the {B_LAST_ITEM}.
+STRINGID_MONHEARINGFLUTEAWOKE	874	The Pokémon hearing the flute awoke!	The Pokémon hearing the flute awoke!	The Pokémon hearing the flute awoke!
+STRINGID_SUNLIGHTISHARSH	875	햇살이 강하다!	The sunlight is harsh!	The sunlight is harsh!
+STRINGID_ITISHAILING	876	It's hailing!	It's hailing!	It's hailing!
+STRINGID_ITISSNOWING	877	눈이 내리고 있다!	It's snowing!	It's snowing!
+STRINGID_ISCOVEREDWITHGRASS	878	발밑에 풀이 무성하다!	The battlefield is covered with grass!	The battlefield is covered with grass!
+STRINGID_MISTSWIRLSAROUND	879	발밑이 안개로 자욱하다!	Mist swirls around the battlefield!	Mist swirls around the battlefield!
+STRINGID_ELECTRICCURRENTISRUNNING	880	발밑에 전기가 흐르고 있다!	An electric current is running across the battlefield!	An electric current is running across the battlefield!
+STRINGID_SEEMSWEIRD	881	발밑의 느낌이 이상하다!	The battlefield seems weird!	The battlefield seems weird!
+STRINGID_WAGGLINGAFINGER	882	손가락을 흔들었더니\n{B_CURRENT_MOVE} 나왔다!	Waggling a finger let it use {B_CURRENT_MOVE}!	Waggling a finger let it use {B_CURRENT_MOVE}!
+STRINGID_BLOCKEDBYSLEEPCLAUSE	883	Sleep Clause kept {B_DEF_NAME_WITH_PREFIX2} awake!	Sleep Clause kept {B_DEF_NAME_WITH_PREFIX2} awake!	Sleep Clause kept {B_DEF_NAME_WITH_PREFIX2} awake!
+STRINGID_SUPEREFFECTIVETWOFOES	884	{B_DEF_NAME_WITH_PREFIX2}{B_TXT_WAGWA} {B_DEF_PARTNER_NAME}에게\n효과가 굉장했다!	It's super effective on {B_DEF_NAME_WITH_PREFIX2} and {B_DEF_PARTNER_NAME}!	It's super effective on {B_DEF_NAME_WITH_PREFIX2} and {B_DEF_PARTNER_NAME}!
+STRINGID_NOTVERYEFFECTIVETWOFOES	885	{B_DEF_NAME_WITH_PREFIX2}{B_TXT_WAGWA} {B_DEF_PARTNER_NAME}에게\n효과가 별로였다.	It's not very effective on {B_DEF_NAME_WITH_PREFIX2} and {B_DEF_PARTNER_NAME}!	It's not very effective on {B_DEF_NAME_WITH_PREFIX2} and {B_DEF_PARTNER_NAME}.
+STRINGID_ITDOESNTAFFECTTWOFOES	886	{B_DEF_NAME_WITH_PREFIX2}{B_TXT_WAGWA} {B_DEF_PARTNER_NAME}에게는\n효과가 없는 것 같다…	It doesn't affect {B_DEF_NAME_WITH_PREFIX2} and {B_DEF_PARTNER_NAME}…	It doesn't affect {B_DEF_NAME_WITH_PREFIX2} and {B_DEF_PARTNER_NAME}…
+STRINGID_SENDCAUGHTMONPARTYORBOX	887	{B_DEF_NAME}{B_TXT_EULREUL}\n지닌 포켓몬에 넣겠습니까?	Add {B_DEF_NAME} to your party?	Add {B_DEF_NAME} to your party?
+STRINGID_PKMNSENTTOPCAFTERCATCH	888	->gText_PkmnSentToPCAfterCatch	->gText_PkmnSentToPCAfterCatch	->gText_PkmnSentToPCAfterCatch
+STRINGID_PKMNDYNAMAXED	889	{B_ATK_NAME_WITH_PREFIX} grew huge into its Dynamax form!	{B_ATK_NAME_WITH_PREFIX} grew huge into its Dynamax form!	{B_ATK_NAME_WITH_PREFIX} grew huge into its Dynamax form!
+STRINGID_PKMNGIGANTAMAXED	890	{B_ATK_NAME_WITH_PREFIX} grew huge into its Gigantamax form!	{B_ATK_NAME_WITH_PREFIX} grew huge into its Gigantamax form!	{B_ATK_NAME_WITH_PREFIX} grew huge into its Gigantamax form!
+STRINGID_TIMETODYNAMAX	891	Time to Dynamax!	Time to Dynamax!	Time to Dynamax!
+STRINGID_TIMETOGIGANTAMAX	892	Time to Gigantamax!	Time to Gigantamax!	Time to Gigantamax!
+STRINGID_QUESTIONFORFEITBATTLE	893	승부를 포기하고 항복합니다.\n패배로 처리됩니다만 괜찮겠습니까?	Would you like to give up on this battle and quit now? Quitting the battle is the same as losing the battle.	Would you like to give up on this battle and quit now? Quitting the battle is the same as losing the battle.
+STRINGID_POWERCONSTRUCTPRESENCEOFMANY	894	많은 기척이 느껴진다...!	You sense the presence of many!	You sense the presence of many!
+STRINGID_POWERCONSTRUCTTRANSFORM	895	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n퍼펙트폼으로 바뀌었다!	{B_ATK_NAME_WITH_PREFIX} transformed into its Complete Forme!	{B_ATK_NAME_WITH_PREFIX} transformed into its Complete Forme!
+STRINGID_ABILITYSHIELDPROTECTS	896	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}의 효과로 특성을 보호받고 있다!	{B_ATK_NAME_WITH_PREFIX}'s Ability is protected by the effects of its {B_LAST_ITEM}!	{B_ATK_NAME_WITH_PREFIX}'s Ability is protected by the effects of its {B_LAST_ITEM}!
+STRINGID_MONTOOSCAREDTOMOVE	897	{B_ATK_NAME_WITH_PREFIX} is too scared to move!	{B_ATK_NAME_WITH_PREFIX} is too scared to move!	{B_ATK_NAME_WITH_PREFIX} is too scared to move!
+STRINGID_GHOSTGETOUTGETOUT	898	GHOST: Get out…… Get out……	GHOST: Get out…… Get out……	GHOST: Get out…… Get out……
+STRINGID_SILPHSCOPEUNVEILED	899	SILPH SCOPE unveiled the GHOST's\nidentity!	SILPH SCOPE unveiled the GHOST's\nidentity!	SILPH SCOPE unveiled the GHOST's\nidentity!
+STRINGID_GHOSTWASMAROWAK	900	The GHOST was MAROWAK!\p	The GHOST was MAROWAK!\p\n	The GHOST was MAROWAK!\p
+STRINGID_TRAINER1MON1COMEBACK	901	{B_TRAINER1_NAME}: {B_OPPONENT_MON1_NAME}\n돌아와!	{B_TRAINER1_NAME}: {B_OPPONENT_MON1_NAME}, come back!	{B_TRAINER1_NAME}: {B_OPPONENT_MON1_NAME}, come back!
+STRINGID_THREWROCK	902	{B_PLAYER_NAME} threw a ROCK\nat the {B_OPPONENT_MON1_NAME}!	{B_PLAYER_NAME} threw a ROCK\nat the {B_OPPONENT_MON1_NAME}!	{B_PLAYER_NAME} threw a ROCK\nat the {B_OPPONENT_MON1_NAME}!
+STRINGID_THREWBAIT	903	{B_PLAYER_NAME} threw some BAIT\nat the {B_OPPONENT_MON1_NAME}!	{B_PLAYER_NAME} threw some BAIT\nat the {B_OPPONENT_MON1_NAME}!	{B_PLAYER_NAME} threw some BAIT\nat the {B_OPPONENT_MON1_NAME}!
+STRINGID_PKMNANGRY	904	{B_OPPONENT_MON1_NAME} is angry!	{B_OPPONENT_MON1_NAME} is angry!	{B_OPPONENT_MON1_NAME} is angry!
+STRINGID_PKMNEATING	905	{B_OPPONENT_MON1_NAME} is eating!	{B_OPPONENT_MON1_NAME} is eating!	{B_OPPONENT_MON1_NAME} is eating!
+STRINGID_PKMNDISGUISEWASBUSTED	906	{B_SCR_NAME_WITH_PREFIX}의\n정체가 드러났다!	{B_SCR_NAME_WITH_PREFIX}'s disguise was busted!	{B_SCR_NAME_WITH_PREFIX}'s disguise was busted!
+STRINGID_ZENMODETRIGGERED	907	{B_SCR_ABILITY} 발동!	{B_SCR_ABILITY} triggered!	{B_SCR_ABILITY} triggered!
+STRINGID_ZENMODEENDED	908	{B_SCR_ABILITY} 해제!	{B_SCR_ABILITY} ended!	{B_SCR_ABILITY} ended!
+STRINGID_SCRCUREDPARALYSIS	909	{B_SCR_NAME_WITH_PREFIX}의\n몸저림이 풀렸다!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX} was cured of paralysis!
+STRINGID_SCRCUREDPOISON	910	{B_SCR_NAME_WITH_PREFIX}의 독은\n말끔하게 해독됐다!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX} was cured of its poisoning!
+STRINGID_SCRCUREDBURN	911	{B_SCR_NAME_WITH_PREFIX}의\n화상이 나았다!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX}'s burn was cured!
+STRINGID_SCRCUREDSLEEP	912	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} 눈을 떴다!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX} woke up!
+STRINGID_SCRCUREDCONFUSION	913	{B_SCR_NAME_WITH_PREFIX}의\n혼란이 풀렸다!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX} snapped out of its confusion!
+STRINGID_PARTYCUREDPARALYSIS	914	{B_BUFF1}의\n몸저림이 풀렸다!	<<NOT IN BASE>>	{B_BUFF1} was cured of paralysis!
+STRINGID_PARTYCUREDPOISON	915	{B_BUFF1}의 독은\n말끔하게 해독됐다!	<<NOT IN BASE>>	{B_BUFF1} was cured of its poisoning!
+STRINGID_PARTYCUREDBURN	916	{B_BUFF1}의\n화상이 나았다!	<<NOT IN BASE>>	{B_BUFF1}'s burn was cured!
+STRINGID_PARTYCUREDSLEEP	917	{B_BUFF1}{B_TXT_EUNNEUN} 눈을 떴다!	<<NOT IN BASE>>	{B_BUFF1} woke up!
+STRINGID_PARTYCUREDFREEZE	918	{B_BUFF1}의\n얼음이 녹았다!	<<NOT IN BASE>>	{B_BUFF1} thawed out!
+STRINGID_PARTYCUREDFROSTBITE	919	{B_BUFF1}의\n동상이 나았다!	<<NOT IN BASE>>	{B_BUFF1}'s frostbite was cured!
+STRINGID_PKMNATKNOTLOWERED	920	{B_SCR_NAME_WITH_PREFIX}의\n공격은 떨어지지 않는다!	<<NOT IN BASE>>	{B_SCR_NAME_WITH_PREFIX}'s Attack was not lowered!
+STRINGID_VICTORYCATCH	921	{B_DEF_NAME}{B_TXT_IGA} 약해져 있다!\n지금이 볼을 던질 수 있는 기회다!	<<NOT IN BASE>>	{B_DEF_NAME} is weak!\nThrow a Poké Ball now!
+STRINGID_CANTUSEMOVE	922	이 기술은 쓸 수 없다!\p	<<NOT IN BASE>>	This move can't be used!\p
+STRINGID_WILDPKMNDROPPEDITEM	923	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n{B_LAST_ITEM}{B_TXT_EULREUL} 떨어뜨렸다!\p	The wild Pokémon dropped\nits {B_LAST_ITEM}!\p	<<NOT IN 1.17.1>>
+STRINGID_DROPPEDITEMBAGFULL	924	가방이 가득 차서\n아이템을 주울 수 없습니다!\p	The wild Pokémon dropped an item,\nbut your Bag is full!\p	<<NOT IN 1.17.1>>
+STRINGID_MOSTLYINEFFECTIVE	925	효과가 매우 별로인 듯하다.	<<NOT IN BASE>>	It's mostly ineffective…
+STRINGID_EXTREMELYEFFECTIVE	926	효과가 매우 굉장했다!!	<<NOT IN BASE>>	It's extremely effective!
+STRINGID_NOTVERYEFFECTIVEONDEF	927	{B_DEF_NAME_WITH_PREFIX2}에게\n효과가 별로인 듯하다.	<<NOT IN BASE>>	It's not very effective on {B_DEF_NAME_WITH_PREFIX2}.
+STRINGID_SUPEREFFECTIVEONDEF	928	{B_DEF_NAME_WITH_PREFIX2}에게\n효과가 굉장했다!	<<NOT IN BASE>>	It's super effective on {B_DEF_NAME_WITH_PREFIX2}!
+STRINGID_MOSTLYINEFFECTIVEONDEF	929	{B_DEF_NAME_WITH_PREFIX2}에게\n효과가 매우 별로인 듯하다.	<<NOT IN BASE>>	It's mostly ineffective on {B_DEF_NAME_WITH_PREFIX2}.
+STRINGID_EXTREMELYEFFECTIVEONDEF	930	{B_DEF_NAME_WITH_PREFIX2}에게\n효과가 매우 굉장했다!!	<<NOT IN BASE>>	It's extremely effective on {B_DEF_NAME_WITH_PREFIX2}!
+STRINGID_EXTREMELYEFFECTIVETWOFOES	931	{B_DEF_NAME_WITH_PREFIX2}{B_TXT_WAGWA} {B_DEF_PARTNER_NAME}에게\n효과가 매우 굉장했다!!	<<NOT IN BASE>>	It's extremely effective on {B_DEF_NAME_WITH_PREFIX2} and {B_DEF_PARTNER_NAME}!
+STRINGID_MOSTLYINEFFECTIVETWOFOES	932	{B_DEF_NAME_WITH_PREFIX2}{B_TXT_WAGWA} {B_DEF_PARTNER_NAME}에게\n효과가 매우 별로였다.	<<NOT IN BASE>>	It's mostly ineffective on {B_DEF_NAME_WITH_PREFIX2} and {B_DEF_PARTNER_NAME}.
+STRINGID_CRITICALHITONDEF	933	{B_DEF_NAME_WITH_PREFIX2}의\n급소에 맞았다!	<<NOT IN BASE>>	A critical hit on {B_DEF_NAME_WITH_PREFIX2}!
+STRINGID_S	934	s	<<NOT IN BASE>>	s
+STRINGID_LOSTSOMEOFITSHP	935	{B_ATK_NAME_WITH_PREFIX}의\n생명이 조금 깎였다!	<<NOT IN BASE>>	{B_ATK_NAME_WITH_PREFIX} lost some of its HP!
+STRINGID_BELCHCANTUSE	936	{B_ATK_NAME_WITH_PREFIX}{B_TXT_EUNNEUN}\n나무열매를 먹지 않아서 기술을 쓸 수 없다!	<<NOT IN BASE>>	{B_ATK_NAME_WITH_PREFIX} hasn't eaten any held Berries, so it can't possibly belch!\p
+STRINGID_HNSSTOLENITEMSENTTOPC	938	{B_LAST_ITEM}{B_TXT_EULREUL}\nPC로 보냈다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+STRINGID_HNSSTEALITEMNOROOM	939	도구가 가득 차서\n빼앗을 수 없다!	<<NOT IN BASE>>	<<NOT IN 1.17.1>>
+gText_PkmnIsEvolving	1521	...오잉!?\n{STR_VAR_1}의 모습이...!	What?\n{STR_VAR_1} is evolving!	What?\n{STR_VAR_1} is evolving!
+gText_CongratsPkmnEvolved	1522	축하합니다! {STR_VAR_1}{B_TXT_EUNNEUN}\n{STR_VAR_2}{B_TXT_EU}로 진화했습니다!{WAIT_SE}\p	Congratulations! Your {STR_VAR_1}\nevolved into {STR_VAR_2}!{WAIT_SE}\p	Congratulations! Your {STR_VAR_1}\nevolved into {STR_VAR_2}!{WAIT_SE}\p
+gText_PkmnStoppedEvolving	1523	얼라리...?\n{STR_VAR_1}의 변화가 멈췄다!\p	Huh? {STR_VAR_1}\nstopped evolving!\p	Huh? {STR_VAR_1}\nstopped evolving!\p
+gText_EllipsisQuestionMark	1524	...?\p	……?\p	……?\p
+gText_WhatWillPkmnDo	1525	{B_BUFF1}{B_TXT_EUNNEUN}\n무엇을 할까?	What will\n{B_BUFF1} do?	What will\n{B_BUFF1} do?
+gText_WhatWillPkmnDo2	1526	{B_PLAYER_NAME}{B_TXT_EUNNEUN}\n무엇을 할까?	What will\n{B_PLAYER_NAME} do?	What will\n{B_PLAYER_NAME} do?
+gText_WhatWillWallyDo	1527	민진은\n무엇을 할까?	What will\nWALLY do?	What will\nWALLY do?
+gText_LinkStandby	1528	{PAUSE 16}통신 대기 중...	{PAUSE 16}Link standby…	{PAUSE 16}Link standby…
+gText_BattleMenu	1529	{SIZE 7}싸운다{CLEAR_TO 56}가방\n포켓몬{CLEAR_TO 56}도망간다	BATTLE{CLEAR_TO 56}BAG\nPOKéMON{CLEAR_TO 56}RUN	Battle{CLEAR_TO 56}Bag\nPokémon{CLEAR_TO 56}Run
+gText_SafariZoneMenu	1530	{SIZE 7}볼{CLEAR_TO 56}포켓몬스낵\n다가간다{CLEAR_TO 56}도망간다	BALL{CLEAR_TO 56}{POKEBLOCK}\nGO NEAR{CLEAR_TO 56}RUN	Ball{CLEAR_TO 56}{POKEBLOCK}\nGo Near{CLEAR_TO 56}Run
+gText_SafariZoneMenuFrlg	1531	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}BALL{CLEAR_TO 56}BAIT\nROCK{CLEAR_TO 56}RUN	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}BALL{CLEAR_TO 56}BAIT\nROCK{CLEAR_TO 56}RUN	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}BALL{CLEAR_TO 56}BAIT\nROCK{CLEAR_TO 56}RUN
+gText_MoveInterfacePP	1532	PP 	PP 	PP 
+gText_MoveInterfaceType	1533	타입/	TYPE/	TYPE/
+gText_MoveInterfacePPType	1534	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}PP\n타입/	<<NOT IN BASE>>	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}PP\nTYPE/
+gText_MoveInterfaceDynamicColors	1535	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}
+gText_WhichMoveToForget4	1536	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}어느 기술을\n잊게 하겠습니까?	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Which move should\nbe forgotten?	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Which move should\nbe forgotten?
+gText_BattleCatchOrNot	1537	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}Catch\nDon't catch	<<NOT IN BASE>>	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Catch\nDon't catch
+gText_BattleYesNoChoice	1538	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}예\n아니오	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Yes\nNo	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Yes\nNo
+gText_BattleSwitchWhich	1539	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}바꿀 기술을\n선택해 주세요	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Switch\nwhich?	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Switch\nwhich?
+gText_BattleSwitchWhich2	1540	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}	{PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}
+gText_BattleSwitchWhich3	1541	{UP_ARROW}	{UP_ARROW}	{UP_ARROW}
+gText_BattleSwitchWhich4	1542	{ESCAPE 4}	{ESCAPE 4}	{ESCAPE 4}
+gText_BattleSwitchWhich5	1543	-	-	-
+gText_SafariBalls	1544	{HIGHLIGHT DARK_GRAY}사파리볼	SAFARI BALLS	Safari Balls
+gText_SafariBallLeft	1545	{HIGHLIGHT DARK_GRAY}{ENG}개 남음${HIGHLIGHT DARK_GRAY}	Left: $	Left: $
+gText_Sleep	1546	잠듦	sleep	sleep
+gText_Poison	1547	독	poison	poison
+gText_Burn	1548	화상	burn	burn
+gText_Paralysis	1549	마비	paralysis	paralysis
+gText_Ice	1550	얼음	ice	ice
+gText_Confusion	1551	혼란	confusion	confusion
+gText_Love	1552	헤롱헤롱	love	love
+gText_SpaceAndSpace	1553	{B_TXT_WAGWA} 	 and 	 and 
+gText_CommaSpace	1554	, 	, 	, 
+gText_Space2	1555	 	 	 
+gText_LineBreak	1556	\l	\l	\l
+gText_NewLine	1557	\n	\n	\n
+gText_Are	1558	{B_TXT_EUNNEUN} 	are	are
+gText_Are2	1559	{B_TXT_EUNNEUN}\l	are	are
+gText_BadEgg	1560	불량알	Bad Egg	Bad Egg
+gText_BattleWallyName	1561	민진	WALLY	WALLY
+gText_Win	1562	{HIGHLIGHT TRANSPARENT}승	{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Win	{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Win
+gText_Loss	1563	{HIGHLIGHT TRANSPARENT}패	{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Loss	{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Loss
+gText_Draw	1564	{HIGHLIGHT TRANSPARENT}무승부	{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Draw	{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Draw
+sText_SpaceIs	1565	{B_TXT_EUNNEUN}	 is	 is
+sText_ApostropheS	1566	의	's	's
+gText_BattleTourney	1567	배틀토너먼트	BATTLE TOURNEY	BATTLE TOURNEY
+gRoundsStringTable[DOME_ROUND1]	1571	1차	Round 1	Round 1
+gRoundsStringTable[DOME_ROUND2]	1572	2차	Round 2	Round 2
+gRoundsStringTable[DOME_SEMIFINAL]	1573	준결승	Semifinal	Semifinal
+gRoundsStringTable[DOME_FINAL]	1574	결승	Final	Final
+gText_TheGreatNewHope	1577	기대받는 대형 신인!\p	The great new hope!\p	The great new hope!\p
+gText_WillChampionshipDreamComeTrue	1578	꿈꾸던 우승은 이루어질 것인가!?\p	Will the championship dream come true?!\p	Will the championship dream come true?!\p
+gText_AFormerChampion	1579	전 챔피언!\p	A former champion!\p	A former champion!\p
+gText_ThePreviousChampion	1580	전회 챔피언!\p	The previous champion!\p	The previous champion!\p
+gText_TheUnbeatenChampion	1581	무적의 챔피언!\p	The unbeaten champion!\p	The unbeaten champion!\p
+gText_PlayerMon1Name	1582	{B_PLAYER_MON1_NAME}	{B_PLAYER_MON1_NAME}	{B_PLAYER_MON1_NAME}
+gText_Vs	1583	vs	VS	VS
+gText_OpponentMon1Name	1584	{B_OPPONENT_MON1_NAME}	{B_OPPONENT_MON1_NAME}	{B_OPPONENT_MON1_NAME}
+gText_Mind	1585	마음	Mind	Mind
+gText_Skill	1586	기술	Skill	Skill
+gText_Body	1587	몸	Body	Body
+gText_Judgment	1588	{B_BUFF1}{CLEAR 13}판정{CLEAR 13}{B_BUFF2}	{B_BUFF1}{CLEAR 13}Judgment{CLEAR 13}{B_BUFF2}	{B_BUFF1}{CLEAR 13}Judgment{CLEAR 13}{B_BUFF2}
+sText_TwoTrainersSentPkmn	1589	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_EUNNEUN}\n{B_OPPONENT_MON1_NAME}{B_TXT_EULREUL} 내보냈다!\p{B_TRAINER2_CLASS} {B_TRAINER2_NAME}{B_TXT_EUNNEUN}\n{B_OPPONENT_MON2_NAME}{B_TXT_EULREUL} 내보냈다!	{B_TRAINER1_NAME_WITH_CLASS} sent out {B_OPPONENT_MON1_NAME}!\p{B_TRAINER2_NAME_WITH_CLASS} sent out {B_OPPONENT_MON2_NAME}!	{B_TRAINER1_NAME_WITH_CLASS} sent out {B_OPPONENT_MON1_NAME}!\p{B_TRAINER2_NAME_WITH_CLASS} sent out {B_OPPONENT_MON2_NAME}!
+sText_Trainer2SentOutPkmn	1590	{B_TRAINER2_CLASS} {B_TRAINER2_NAME}{B_TXT_EUNNEUN}\n{B_BUFF1}{B_TXT_EULREUL} 내보냈다!	{B_TRAINER2_NAME_WITH_CLASS} sent out {B_BUFF1}!	{B_TRAINER2_NAME_WITH_CLASS} sent out {B_BUFF1}!
+sText_TwoTrainersWantToBattle	1591	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_WAGWA}\n{B_TRAINER2_CLASS} {B_TRAINER2_NAME}{B_TXT_IGA}\l승부를 걸어왔다!\p	You are challenged by {B_TRAINER1_NAME_WITH_CLASS} and {B_TRAINER2_NAME_WITH_CLASS}!\p	You are challenged by {B_TRAINER1_NAME_WITH_CLASS} and {B_TRAINER2_NAME_WITH_CLASS}!\p
+sText_InGamePartnerSentOutZGoN	1592	{B_PARTNER_CLASS} {B_PARTNER_NAME}{B_TXT_EUNNEUN}\n{B_PLAYER_MON2_NAME}{B_TXT_EULREUL} 내보냈다!\l가랏! {B_PLAYER_MON1_NAME}!	{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON2_NAME}! Go, {B_PLAYER_MON1_NAME}!	{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON2_NAME}! Go, {B_PLAYER_MON1_NAME}!
+sText_InGamePartnerSentOutNGoZ	1593	{B_PARTNER_CLASS} {B_PARTNER_NAME}{B_TXT_EUNNEUN}\n{B_PLAYER_MON1_NAME}{B_TXT_EULREUL} 내보냈다!\l가랏! {B_PLAYER_MON2_NAME}!	{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON1_NAME}! Go, {B_PLAYER_MON2_NAME}!	{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON1_NAME}! Go, {B_PLAYER_MON2_NAME}!
+sText_InGamePartnerSentOutPkmn1	1594	{B_PARTNER_NAME_WITH_CLASS}{B_TXT_EUNNEUN}\n{B_PLAYER_MON1_NAME}{B_TXT_EULREUL} 내보냈다!	{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON1_NAME}!	{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON1_NAME}!
+sText_InGamePartnerSentOutPkmn2	1595	{B_PARTNER_NAME_WITH_CLASS}{B_TXT_EUNNEUN}\n{B_PLAYER_MON2_NAME}{B_TXT_EULREUL} 내보냈다!	{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON2_NAME}!	{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON2_NAME}!
+sText_InGamePartnerWithdrewPkmn1	1596	{B_PARTNER_NAME_WITH_CLASS}{B_TXT_EUNNEUN}\n{B_PLAYER_MON1_NAME}{B_TXT_EULREUL} 넣어버렸다!	{B_PARTNER_NAME_WITH_CLASS} withdrew {B_PLAYER_MON1_NAME}!	{B_PARTNER_NAME_WITH_CLASS} withdrew {B_PLAYER_MON1_NAME}!
+sText_InGamePartnerWithdrewPkmn2	1597	{B_PARTNER_NAME_WITH_CLASS}{B_TXT_EUNNEUN}\n{B_PLAYER_MON2_NAME}{B_TXT_EULREUL} 넣어버렸다!	{B_PARTNER_NAME_WITH_CLASS} withdrew {B_PLAYER_MON2_NAME}!	{B_PARTNER_NAME_WITH_CLASS} withdrew {B_PLAYER_MON2_NAME}!
+gRefereeStringsTable[B_MSG_REF_NOTHING_IS_DECIDED]	1609	심판: 앞으로 3턴 뒤에 결착이\n나지 않으면 판정을 하게 됩니다!	REFEREE: If nothing is decided in 3 turns, we will go to judging!	REFEREE: If nothing is decided in 3 turns, we will go to judging!
+gRefereeStringsTable[B_MSG_REF_THATS_IT]	1610	심판: 거기까지---!\n이 대결은 판정을 하겠습니다!	REFEREE: That's it! We will now go to judging to determine the winner!	REFEREE: That's it! We will now go to judging to determine the winner!
+gRefereeStringsTable[B_MSG_REF_JUDGE_MIND]	1611	심판: 첫 번째 판정! “마음”!\n공격할 마음을 보여주었는가!\p	REFEREE: Judging category 1, Mind! The POKéMON showing the most guts!\p	REFEREE: Judging category 1, Mind! The POKéMON showing the most guts!\p
+gRefereeStringsTable[B_MSG_REF_JUDGE_SKILL]	1612	심판: 두 번째 판정! “기술”!\n제대로 기술을 썼는가!\p	REFEREE: Judging category 2, Skill! The POKéMON using moves the best!\p	REFEREE: Judging category 2, Skill! The POKéMON using moves the best!\p
+gRefereeStringsTable[B_MSG_REF_JUDGE_BODY]	1613	심판: 세 번째 판정! “몸”!\n넘치는 체력을 가졌는가!\p	REFEREE: Judging category 3, Body! The POKéMON with the most vitality!\p	REFEREE: Judging category 3, Body! The POKéMON with the most vitality!\p
+gRefereeStringsTable[B_MSG_REF_PLAYER_WON]	1614	심판: 판정 {B_BUFF1} 대 {B_BUFF2}\n승자! {B_PLAYER_NAME}의 {B_PLAYER_MON1_NAME}!\p	REFEREE: Judgment: {B_BUFF1} to {B_BUFF2}! The winner is {B_PLAYER_NAME}'s {B_PLAYER_MON1_NAME}!\p	REFEREE: Judgment: {B_BUFF1} to {B_BUFF2}! The winner is {B_PLAYER_NAME}'s {B_PLAYER_MON1_NAME}!\p
+gRefereeStringsTable[B_MSG_REF_OPPONENT_WON]	1615	심판: 판정 {B_BUFF1} 대 {B_BUFF2}\n승자! {B_TRAINER1_NAME}의 {B_OPPONENT_MON1_NAME}!\p	REFEREE: Judgment: {B_BUFF1} to {B_BUFF2}! The winner is {B_TRAINER1_NAME}'s {B_OPPONENT_MON1_NAME}!\p	REFEREE: Judgment: {B_BUFF1} to {B_BUFF2}! The winner is {B_TRAINER1_NAME}'s {B_OPPONENT_MON1_NAME}!\p
+gRefereeStringsTable[B_MSG_REF_DRAW]	1616	심판: 판정 3 대 3!\n무승부---!\p	REFEREE: Judgment: 3 to 3! We have a draw!\p	REFEREE: Judgment: 3 to 3! We have a draw!\p
+gRefereeStringsTable[B_MSG_REF_COMMENCE_BATTLE]	1617	심판: {B_PLAYER_MON1_NAME} VS {B_OPPONENT_MON1_NAME}\n승부! 시작---!!	REFEREE: {B_PLAYER_MON1_NAME} VS {B_OPPONENT_MON1_NAME}! Commence battling!	REFEREE: {B_PLAYER_MON1_NAME} VS {B_OPPONENT_MON1_NAME}! Commence battling!
+sText_Trainer1Fled	1620	{PLAY_SE SE_FLEE}{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_EUNNEUN}\n도망쳤다!	{PLAY_SE SE_FLEE}{B_TRAINER1_NAME_WITH_CLASS} fled!	{PLAY_SE SE_FLEE}{B_TRAINER1_NAME_WITH_CLASS} fled!
+sText_PlayerLostAgainstTrainer1	1621	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_WAGWA}의\n승부에서 졌다!	You lost to {B_TRAINER1_NAME_WITH_CLASS}!	You lost to {B_TRAINER1_NAME_WITH_CLASS}!
+sText_PlayerBattledToDrawTrainer1	1622	{B_TRAINER1_CLASS} {B_TRAINER1_NAME}{B_TXT_WAGWA}의\n승부에서 비겼다!	You battled to a draw against {B_TRAINER1_NAME_WITH_CLASS}!	You battled to a draw against {B_TRAINER1_NAME_WITH_CLASS}!
+gText_RecordBattleToPass	1623	지금의 배틀을 프런티어패스에\n기록하겠습니까?	Would you like to record your battle\non your Frontier Pass?	Would you like to record your battle\non your Frontier Pass?
+gText_BattleRecordedOnPass	1624	{B_PLAYER_NAME}의 배틀이\n프런티어패스에 기록되었다!	{B_PLAYER_NAME}'s battle result was recorded\non the Frontier Pass.	{B_PLAYER_NAME}'s battle result was recorded\non the Frontier Pass.
+sText_LinkTrainerWantsToBattlePause	1625	{B_LINK_OPPONENT1_NAME}{B_TXT_IGA}\n승부를 걸어왔다!{PAUSE 49}	You are challenged by {B_LINK_OPPONENT1_NAME}!\p	You are challenged by {B_LINK_OPPONENT1_NAME}!\p
+sText_TwoLinkTrainersWantToBattlePause	1626	{B_LINK_OPPONENT1_NAME}{B_TXT_WAGWA} {B_LINK_OPPONENT2_NAME}{B_TXT_IGA}\n승부를 걸어왔다!{PAUSE 49}	You are challenged by {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!\p	You are challenged by {B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!\p
+sText_Your1	1627	우리 편	Your	Your
+sText_Opposing1	1628	상대	The opposing	The opposing
+sText_Your2	1629	우리 편	your	your
+sText_Opposing2	1630	상대	the opposing	the opposing
+sText_EmptyStatus	1631	$$$$$$$	$$$$$$$	$$$$$$$

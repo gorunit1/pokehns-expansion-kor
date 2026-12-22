@@ -1,0 +1,3369 @@
+## gItemsInfo | src/data/items.h:6164
+KO: 보스로라가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6178
+KO: 요가램나이트
+
+## gItemsInfo | src/data/items.h:6181
+KO: 요가램이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6195
+KO: 썬더볼트나이트
+
+## gItemsInfo | src/data/items.h:6198
+KO: 썬더볼트가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6212
+KO: 샤크니아나이트
+
+## gItemsInfo | src/data/items.h:6215
+KO: 샤크니아가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6229
+KO: 폭타나이트
+
+## gItemsInfo | src/data/items.h:6232
+KO: 폭타가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6246
+KO: 파비코리나이트
+
+## gItemsInfo | src/data/items.h:6249
+KO: 파비코리가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6263
+KO: 다크펫나이트
+
+## gItemsInfo | src/data/items.h:6266
+KO: 다크펫이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6280
+KO: 앱솔나이트
+
+## gItemsInfo | src/data/items.h:6283
+KO: 앱솔이 메가진화할 수 있게\n되는 도구. (메가앱솔)
+
+## gItemsInfo | src/data/items.h:6297
+KO: 얼음귀신나이트
+
+## gItemsInfo | src/data/items.h:6300
+KO: 얼음귀신이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6314
+KO: 보만다나이트
+
+## gItemsInfo | src/data/items.h:6317
+KO: 보만다가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6331
+KO: 메타그로스나이트
+
+## gItemsInfo | src/data/items.h:6334
+KO: 메타그로스가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6348
+KO: 라티아스나이트
+
+## gItemsInfo | src/data/items.h:6351
+KO: 라티아스가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6365
+KO: 라티오스나이트
+
+## gItemsInfo | src/data/items.h:6368
+KO: 라티오스가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6382
+KO: 이어롭나이트
+
+## gItemsInfo | src/data/items.h:6385
+KO: 이어롭이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6399
+KO: 한카리아스나이트
+
+## gItemsInfo | src/data/items.h:6402
+KO: 한카리아스가 지니면\n배틀 중 메가한카리아스로\n메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:6417
+KO: 루카리오나이트
+
+## gItemsInfo | src/data/items.h:6420
+KO: 루카리오가 지니면\n배틀 중 메가루카리오로\n메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:6435
+KO: 눈설왕나이트
+
+## gItemsInfo | src/data/items.h:6438
+KO: 눈설왕이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6452
+KO: 엘레이드나이트
+
+## gItemsInfo | src/data/items.h:6455
+KO: 엘레이드가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6469
+KO: 다부니나이트
+
+## gItemsInfo | src/data/items.h:6472
+KO: 다부니가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6486
+KO: 디안시나이트
+
+## gItemsInfo | src/data/items.h:6489
+KO: 디안시가 지니면\n배틀 중 메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:6503
+KO: 픽시나이트
+
+## gItemsInfo | src/data/items.h:6506
+KO: 픽시가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6520
+KO: 우츠보트나이트
+
+## gItemsInfo | src/data/items.h:6523
+KO: 우츠보트가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6537
+KO: 아쿠스타나이트
+
+## gItemsInfo | src/data/items.h:6540
+KO: 아쿠스타가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6554
+KO: 망나뇽나이트
+
+## gItemsInfo | src/data/items.h:6557
+KO: 망나뇽이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6571
+KO: 메가니움나이트
+
+## gItemsInfo | src/data/items.h:6574
+KO: 메가니움이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6588
+KO: 장크로다일나이트
+
+## gItemsInfo | src/data/items.h:6591
+KO: 장크로다일이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6605
+KO: 무장조나이트
+
+## gItemsInfo | src/data/items.h:6608
+KO: 무장조가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6622
+KO: 눈여아나이트
+
+## gItemsInfo | src/data/items.h:6625
+KO: 눈여아가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6639
+KO: 염무왕나이트
+
+## gItemsInfo | src/data/items.h:6642
+KO: 염무왕이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6656
+KO: 몰드류나이트
+
+## gItemsInfo | src/data/items.h:6659
+KO: 몰드류가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6673
+KO: 펜드라나이트
+
+## gItemsInfo | src/data/items.h:6676
+KO: 펜드라가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6690
+KO: 곤율거니나이트
+
+## gItemsInfo | src/data/items.h:6693
+KO: 곤율거니가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6707
+KO: 저리더프나이트
+
+## gItemsInfo | src/data/items.h:6710
+KO: 저리더프가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6724
+KO: 샹델라나이트
+
+## gItemsInfo | src/data/items.h:6727
+KO: 샹델라가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6741
+KO: 브리가론나이트
+
+## gItemsInfo | src/data/items.h:6744
+KO: 브리가론이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6758
+KO: 마폭시나이트
+
+## gItemsInfo | src/data/items.h:6761
+KO: 마폭시가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6775
+KO: 개굴닌자나이트
+
+## gItemsInfo | src/data/items.h:6778
+KO: 개굴닌자가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6792
+KO: 화염레오나이트
+
+## gItemsInfo | src/data/items.h:6795
+KO: 화염레오가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6809
+KO: 플라엣테나이트
+
+## gItemsInfo | src/data/items.h:6812
+KO: 플라엣테(영원의 꽃)가\n메가진화할 수 있게\n되는 도구.
+
+## gItemsInfo | src/data/items.h:6827
+KO: 칼라마네로나이트
+
+## gItemsInfo | src/data/items.h:6830
+KO: 칼라마네로가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6844
+KO: 거북손데스나이트
+
+## gItemsInfo | src/data/items.h:6847
+KO: 거북손데스가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6861
+KO: 드래캄나이트
+
+## gItemsInfo | src/data/items.h:6864
+KO: 드래캄이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6878
+KO: 루차불나이트
+
+## gItemsInfo | src/data/items.h:6881
+KO: 루차불이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6895
+KO: 지가르데나이트
+
+## gItemsInfo | src/data/items.h:6898
+KO: 지가르데가 지니면\n배틀 중 퍼펙트폼에서\n메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:6913
+KO: 할비롱나이트
+
+## gItemsInfo | src/data/items.h:6916
+KO: 할비롱이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6930
+KO: 대여르나이트
+
+## gItemsInfo | src/data/items.h:6933
+KO: 대여르가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6947
+KO: 히드런나이트
+
+## gItemsInfo | src/data/items.h:6950
+KO: 히드런이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6964
+KO: 다크라이나이트
+
+## gItemsInfo | src/data/items.h:6967
+KO: 다크라이가 지니면\n배틀 중 메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:6981
+KO: 제라오라나이트
+
+## gItemsInfo | src/data/items.h:6984
+KO: 제라오라가 지니면\n배틀 중 메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:6998
+KO: 라이츄나이트X
+
+## gItemsInfo | src/data/items.h:7001
+KO: 라이츄가 지니고 배틀하면\n메가라이츄X가 될 수 있다.\n알로라의 모습은 효과 없다.
+
+## gItemsInfo | src/data/items.h:7016
+KO: 라이츄나이트Y
+
+## gItemsInfo | src/data/items.h:7019
+KO: 라이츄가 지니고 배틀하면\n메가라이츄Y가 될 수 있다.\n알로라의 모습은 효과 없다.
+
+## gItemsInfo | src/data/items.h:7034
+KO: 치렁나이트
+
+## gItemsInfo | src/data/items.h:7037
+KO: 치렁이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:7051
+KO: 앱솔나이트Z
+
+## gItemsInfo | src/data/items.h:7054
+KO: 앱솔이 메가진화할 수 있게\n되는 도구. (메가앱솔Z)
+
+## gItemsInfo | src/data/items.h:7068
+KO: 찌르호크나이트
+
+## gItemsInfo | src/data/items.h:7071
+KO: 찌르호크가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:7085
+KO: 한카리아스나이트Z
+
+## gItemsInfo | src/data/items.h:7088
+KO: 한카리아스가 지니면\n배틀 중 메가한카리아스Z로\n메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:7103
+KO: 루카리오나이트Z
+
+## gItemsInfo | src/data/items.h:7106
+KO: 루카리오가 지니면\n배틀 중 메가루카리오Z로\n메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:7121
+KO: 골루그나이트
+
+## gItemsInfo | src/data/items.h:7124
+KO: 골루그가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:7138
+KO: 냐오닉스나이트
+
+## gItemsInfo | src/data/items.h:7141
+KO: 냐오닉스가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:7155
+KO: 모단단게나이트
+
+## gItemsInfo | src/data/items.h:7158
+KO: 모단단게가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:7172
+KO: 갑주무사나이트
+
+## gItemsInfo | src/data/items.h:7175
+KO: 갑주무사가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:7189
+KO: 마기아나이트
+
+## gItemsInfo | src/data/items.h:7192
+KO: 마기아나가 지니면\n배틀 중 메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:7206
+KO: 스코빌런나이트
+
+## gItemsInfo | src/data/items.h:7209
+KO: 스코빌런이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:7223
+KO: 드닐레이브나이트
+
+## gItemsInfo | src/data/items.h:7226
+KO: 드닐레이브가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:7240
+KO: 싸리용나이트
+
+## gItemsInfo | src/data/items.h:7243
+KO: 싸리용이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:7257
+KO: 킬라플로르나이트
+
+## gItemsInfo | src/data/items.h:7260
+KO: 킬라플로르가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:7275
+KO: GB플레이어
+
+## gItemsInfo | src/data/items.h:7277
+KO: 그리운 곡을 들을 수 있는\n음악 플레이어. 스위치\n하나로 전환할 수 있다.
+
+## gItemsInfo | src/data/items.h:7300
+KO: 노말주얼
+
+## gItemsInfo | src/data/items.h:7304
+KO: 노말타입의 주얼.\n지니게 하면 한 번만 노말\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7319
+KO: 불꽃주얼
+
+## gItemsInfo | src/data/items.h:7323
+KO: 불꽃타입의 주얼.\n지니게 하면 한 번만 불꽃\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7338
+KO: 물주얼
+
+## gItemsInfo | src/data/items.h:7342
+KO: 물타입의 주얼.\n지니게 하면 한 번만 물\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7357
+KO: 전기주얼
+
+## gItemsInfo | src/data/items.h:7361
+KO: 전기타입의 주얼.\n지니게 하면 한 번만 전기\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7376
+KO: 풀주얼
+
+## gItemsInfo | src/data/items.h:7380
+KO: 풀타입의 주얼.\n지니게 하면 한 번만 풀\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7395
+KO: 얼음주얼
+
+## gItemsInfo | src/data/items.h:7399
+KO: 얼음타입의 주얼.\n지니게 하면 한 번만 얼음\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7414
+KO: 격투주얼
+
+## gItemsInfo | src/data/items.h:7418
+KO: 격투타입의 주얼.\n지니게 하면 한 번만 격투\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7433
+KO: 독주얼
+
+## gItemsInfo | src/data/items.h:7437
+KO: 독타입의 주얼.\n지니게 하면 한 번만 독\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7452
+KO: 땅주얼
+
+## gItemsInfo | src/data/items.h:7456
+KO: 땅타입의 주얼.\n지니게 하면 한 번만 땅\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7471
+KO: 비행주얼
+
+## gItemsInfo | src/data/items.h:7475
+KO: 비행타입의 주얼.\n지니게 하면 한 번만 비행\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7490
+KO: 에스퍼주얼
+
+## gItemsInfo | src/data/items.h:7494
+KO: 에스퍼타입의 주얼.\n지니게 하면 한 번만 에스퍼\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7509
+KO: 벌레주얼
+
+## gItemsInfo | src/data/items.h:7513
+KO: 벌레타입의 주얼.\n지니게 하면 한 번만 벌레\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7528
+KO: 바위주얼
+
+## gItemsInfo | src/data/items.h:7532
+KO: 바위타입의 주얼.\n지니게 하면 한 번만 바위\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7547
+KO: 고스트주얼
+
+## gItemsInfo | src/data/items.h:7551
+KO: 고스트타입의 주얼.\n지니게 하면 한 번만 고스트\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7566
+KO: 드래곤주얼
+
+## gItemsInfo | src/data/items.h:7570
+KO: 드래곤타입의 주얼.\n지니게 하면 한 번만 드래곤\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7585
+KO: 악주얼
+
+## gItemsInfo | src/data/items.h:7589
+KO: 악타입의 주얼.\n지니게 하면 한 번만 악\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7604
+KO: 강철주얼
+
+## gItemsInfo | src/data/items.h:7608
+KO: 강철타입의 주얼.\n지니게 하면 한 번만 강철\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7623
+KO: 페어리주얼
+
+## gItemsInfo | src/data/items.h:7627
+KO: 페어리타입의 주얼.\n지니게 하면 한 번만 페어리\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:7644
+KO: 노말Z
+
+## gItemsInfo | src/data/items.h:7662
+KO: 불꽃Z
+
+## gItemsInfo | src/data/items.h:7680
+KO: 물Z
+
+## gItemsInfo | src/data/items.h:7698
+KO: 전기Z
+
+## gItemsInfo | src/data/items.h:7716
+KO: 풀Z
+
+## gItemsInfo | src/data/items.h:7734
+KO: 얼음Z
+
+## gItemsInfo | src/data/items.h:7752
+KO: 격투Z
+
+## gItemsInfo | src/data/items.h:7770
+KO: 독Z
+
+## gItemsInfo | src/data/items.h:7788
+KO: 땅Z
+
+## gItemsInfo | src/data/items.h:7806
+KO: 비행Z
+
+## gItemsInfo | src/data/items.h:7824
+KO: 에스퍼Z
+
+## gItemsInfo | src/data/items.h:7842
+KO: 벌레Z
+
+## gItemsInfo | src/data/items.h:7860
+KO: 바위Z
+
+## gItemsInfo | src/data/items.h:7878
+KO: 고스트Z
+
+## gItemsInfo | src/data/items.h:7896
+KO: 드래곤Z
+
+## gItemsInfo | src/data/items.h:7914
+KO: 악Z
+
+## gItemsInfo | src/data/items.h:7932
+KO: 강철Z
+
+## gItemsInfo | src/data/items.h:7950
+KO: 페어리Z
+
+## gItemsInfo | src/data/items.h:7968
+KO: 피카츄Z
+
+## gItemsInfo | src/data/items.h:7986
+KO: 이브이Z
+
+## gItemsInfo | src/data/items.h:8004
+KO: 잠만보Z
+
+## gItemsInfo | src/data/items.h:8022
+KO: 뮤Z
+
+## gItemsInfo | src/data/items.h:8040
+KO: 모크나이퍼Z
+
+## gItemsInfo | src/data/items.h:8058
+KO: 어흥염Z
+
+## gItemsInfo | src/data/items.h:8076
+KO: 누리레느Z
+
+## gItemsInfo | src/data/items.h:8094
+KO: 루가루암Z
+
+## gItemsInfo | src/data/items.h:8112
+KO: 따라큐Z
+
+## gItemsInfo | src/data/items.h:8130
+KO: 짜랑고우거Z
+
+## gItemsInfo | src/data/items.h:8148
+KO: 카푸Z
+
+## gItemsInfo | src/data/items.h:8166
+KO: 솔가레오Z
+
+## gItemsInfo | src/data/items.h:8184
+KO: 루나아라Z
+
+## gItemsInfo | src/data/items.h:8202
+KO: 마샤도Z
+
+## gItemsInfo | src/data/items.h:8220
+KO: 알로라이Z
+
+## gItemsInfo | src/data/items.h:8238
+KO: 지우피카Z
+
+## gItemsInfo | src/data/items.h:8256
+KO: 울트라네크로Z
+
+## gItemsInfo | src/data/items.h:8276
+KO: 전기구슬
+
+## gItemsInfo | src/data/items.h:8279
+KO: 피카츄에게 지니게 하면\n공격과 특수공격이\n올라가는 이상한 구슬.
+
+## gItemsInfo | src/data/items.h:8300
+KO: 대파
+
+## gItemsInfo | src/data/items.h:8303
+KO: 파오리나 창파나이트에게\n지니게 하면 기술이\n급소에 맞기 쉬워진다.
+
+## gItemsInfo | src/data/items.h:8324
+KO: 굵은뼈
+
+## gItemsInfo | src/data/items.h:8327
+KO: 무언가의 단단한 뼈. 탕구리\n혹은 텅구리에게 지니게\n하면 공격이 올라간다.
+
+## gItemsInfo | src/data/items.h:8342
+KO: 럭키펀치
+
+## gItemsInfo | src/data/items.h:8343
+KO: 럭키펀치
+
+## gItemsInfo | src/data/items.h:8346
+KO: 럭키에게 지니게 하면\n급소를 맞추기 쉽게된다.
+
+## gItemsInfo | src/data/items.h:8360
+KO: 금속파우더
+
+## gItemsInfo | src/data/items.h:8363
+KO: 메타몽에게 지니게 하면\n방어가 올라가는 이상한\n가루. 매우 잘고 단단하다.
+
+## gItemsInfo | src/data/items.h:8378
+KO: 스피드파우더
+
+## gItemsInfo | src/data/items.h:8381
+KO: 메타몽에게 지니게 하면\n스피드가 올라가는 이상한\n가루. 매우 잘고 단단하다.
+
+## gItemsInfo | src/data/items.h:8396
+KO: 심해의비늘
+
+## gItemsInfo | src/data/items.h:8399
+KO: 진주몽에게 지니게 하면\n특수방어가 올라가는 비늘.\n연한 분홍색으로 빛난다.
+
+## gItemsInfo | src/data/items.h:8415
+KO: 심해의이빨
+
+## gItemsInfo | src/data/items.h:8416
+KO: 심해의이빨
+
+## gItemsInfo | src/data/items.h:8419
+KO: 진주몽에게 지니게 하면\n특수공격이 올라가는 이빨.\n날카롭고 은색으로 빛난다.
+
+## gItemsInfo | src/data/items.h:8435
+KO: 마음의물방울
+
+## gItemsInfo | src/data/items.h:8439
+KO: 라티오스나 라티아스에게\n지니게 하면 에스퍼와\n드래곤 기술이 강해진다.
+
+## gItemsInfo | src/data/items.h:8460
+KO: 금강옥
+
+## gItemsInfo | src/data/items.h:8464
+KO: 디아루가에게 지니게 하면\n드래곤과 강철 기술의\n위력이 올라가는 구슬.
+
+## gItemsInfo | src/data/items.h:8479
+KO: 백옥
+
+## gItemsInfo | src/data/items.h:8483
+KO: 펄기아에게 지니게 하면\n드래곤과 물 기술의\n위력이 올라가는 구슬.
+
+## gItemsInfo | src/data/items.h:8498
+KO: 백금옥
+
+## gItemsInfo | src/data/items.h:8502
+KO: 기라티나에게 지니게 하면\n드래곤과 고스트 기술의\n위력이 올라가는 구슬.
+
+## gItemsInfo | src/data/items.h:8519
+KO: 바닷물향로
+
+## gItemsInfo | src/data/items.h:8524
+KO: 이상한 향기의 향로.\n지니게 하면 물타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:8546
+KO: 무사태평향로
+
+## gItemsInfo | src/data/items.h:8551
+KO: 지니게 하면 이상한 향기로\n상대의 기술이\n명중하기 어려워진다.
+
+## gItemsInfo | src/data/items.h:8573
+KO: 괴상한향로
+
+## gItemsInfo | src/data/items.h:8577
+KO: 이상한 향기의 향로.\n지니게 하면 에스퍼타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:8593
+KO: 암석향로
+
+## gItemsInfo | src/data/items.h:8597
+KO: 이상한 향기의 향로.\n지니게 하면 바위타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:8613
+KO: 만복향로
+
+## gItemsInfo | src/data/items.h:8617
+KO: 이상한 향기의 향로.\n지니게 한 포켓몬은 여느\n때보다 행동이 느려진다.
+
+## gItemsInfo | src/data/items.h:8632
+KO: 잔물결향로
+
+## gItemsInfo | src/data/items.h:8636
+KO: 이상한 향기의 향로.\n지니게 하면 물타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:8652
+KO: 꽃향로
+
+## gItemsInfo | src/data/items.h:8656
+KO: 이상한 향기의 향로.\n지니게 하면 풀타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:8672
+KO: 행운의향로
+
+## gItemsInfo | src/data/items.h:8675
+KO: 지닌 포켓몬이 가지고\n있으면 배틀에서 받는\n돈이 2배가 된다.
+
+## gItemsInfo | src/data/items.h:8690
+KO: 순결의향로
+
+## gItemsInfo | src/data/items.h:8693
+KO: 맨 앞의 포켓몬에게\n지니게 하면 야생 포켓몬이\n나타날 확률이 낮아진다.
+
+## gItemsInfo | src/data/items.h:8710
+KO: 빨강밴드
+
+## gItemsInfo | src/data/items.h:8711
+KO: 빨강밴드
+
+## gItemsInfo | src/data/items.h:8713
+KO: 지니게 하여 콘테스트에\n참가하면 그 포켓몬은 여느\n때보다 근사하게 보인다.
+
+## gItemsInfo | src/data/items.h:8728
+KO: 파랑밴드
+
+## gItemsInfo | src/data/items.h:8729
+KO: 파랑밴드
+
+## gItemsInfo | src/data/items.h:8731
+KO: 지니게 하여 콘테스트에\n참가하면 그 포켓몬은 여느\n때보다 아름답게 보인다.
+
+## gItemsInfo | src/data/items.h:8746
+KO: 분홍밴드
+
+## gItemsInfo | src/data/items.h:8747
+KO: 분홍밴드
+
+## gItemsInfo | src/data/items.h:8749
+KO: 지니게 하여 콘테스트에\n참가하면 그 포켓몬은 여느\n때보다 귀엽게 보인다.
+
+## gItemsInfo | src/data/items.h:8764
+KO: 초록밴드
+
+## gItemsInfo | src/data/items.h:8765
+KO: 초록밴드
+
+## gItemsInfo | src/data/items.h:8767
+KO: 지니게 하여 콘테스트에\n참가하면 그 포켓몬은 여느\n때보다 슬기롭게 보인다.
+
+## gItemsInfo | src/data/items.h:8782
+KO: 노랑밴드
+
+## gItemsInfo | src/data/items.h:8783
+KO: 노랑밴드
+
+## gItemsInfo | src/data/items.h:8785
+KO: 지니게 하여 콘테스트에\n참가하면 그 포켓몬은 여느\n때보다 강인하게 보인다.
+
+## gItemsInfo | src/data/items.h:8802
+KO: 교정깁스
+
+## gItemsInfo | src/data/items.h:8805
+KO: 지니게 하면 배틀 중\n스피드는 떨어지지만 강하게\n키우기 쉬운 무거운 깁스.
+
+## gItemsInfo | src/data/items.h:8820
+KO: 파워웨이트
+
+## gItemsInfo | src/data/items.h:8824
+KO: 지니게 하면 스피드가\n낮아지지만 HP 기초\n포인트가 잘 오른다.
+
+## gItemsInfo | src/data/items.h:8840
+KO: 파워리스트
+
+## gItemsInfo | src/data/items.h:8844
+KO: 지니게 하면 스피드가\n낮아지지만 공격 기초\n포인트가 잘 오른다.
+
+## gItemsInfo | src/data/items.h:8860
+KO: 파워벨트
+
+## gItemsInfo | src/data/items.h:8864
+KO: 지니게 하면 스피드가\n낮아지지만 방어 기초\n포인트가 잘 오른다.
+
+## gItemsInfo | src/data/items.h:8880
+KO: 파워렌즈
+
+## gItemsInfo | src/data/items.h:8881
+KO: 파워렌즈
+
+## gItemsInfo | src/data/items.h:8885
+KO: 지니게 하면 스피드가\n낮아지지만 특수공격\n기초 포인트가 잘 오른다.
+
+## gItemsInfo | src/data/items.h:8901
+KO: 파워밴드
+
+## gItemsInfo | src/data/items.h:8905
+KO: 지니게 하면 스피드가\n낮아지지만 특수방어\n기초 포인트가 잘 오른다.
+
+## gItemsInfo | src/data/items.h:8921
+KO: 파워앵클릿
+
+## gItemsInfo | src/data/items.h:8925
+KO: 지니게 하면 스피드가\n낮아지지만 스피드 기초\n포인트가 잘 오른다.
+
+## gItemsInfo | src/data/items.h:8950
+KO: 실크스카프
+
+## gItemsInfo | src/data/items.h:8951
+KO: 실크스카프
+
+## gItemsInfo | src/data/items.h:8955
+KO: 감촉이 좋은 스카프.\n지니게 하면 노말타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:8971
+KO: 목탄
+
+## gItemsInfo | src/data/items.h:8981
+KO: 물건을 태우는 연료.\n지니게 하면 불꽃타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:8997
+KO: 신비의물방울
+
+## gItemsInfo | src/data/items.h:9001
+KO: 물방울 모양의 보석.\n지니게 하면 물타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9017
+KO: 자석
+
+## gItemsInfo | src/data/items.h:9021
+KO: 강력한 자석.\n지니게 하면 전기타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9037
+KO: 기적의씨
+
+## gItemsInfo | src/data/items.h:9041
+KO: 생명이 깃든 씨앗.\n지니게 하면 풀타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9057
+KO: 녹지않는얼음
+
+## gItemsInfo | src/data/items.h:9061
+KO: 열을 가까이하지 않게 하는\n얼음. 지니게 하면 얼음타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9077
+KO: 검은띠
+
+## gItemsInfo | src/data/items.h:9081
+KO: 마음을 긴장시키는 띠.\n지니게 하면 격투타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9097
+KO: 독바늘
+
+## gItemsInfo | src/data/items.h:9101
+KO: 독이 있는 작은 침.\n지니게 하면 독타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9117
+KO: 부드러운모래
+
+## gItemsInfo | src/data/items.h:9118
+KO: 부드러운모래
+
+## gItemsInfo | src/data/items.h:9122
+KO: 만지면 보슬보슬한 모래.\n지니게 하면 땅타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9138
+KO: 예리한부리
+
+## gItemsInfo | src/data/items.h:9142
+KO: 길고 뾰족한 부리.\n지니게 하면 비행타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9158
+KO: 휘어진스푼
+
+## gItemsInfo | src/data/items.h:9162
+KO: 염동력을 담은 숟가락.\n지니게 하면 에스퍼타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9178
+KO: 은빛가루
+
+## gItemsInfo | src/data/items.h:9182
+KO: 은색으로 반짝이는 가루.\n지니게 하면 벌레타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9198
+KO: 딱딱한돌
+
+## gItemsInfo | src/data/items.h:9202
+KO: 절대 깨지지 않는 돌.\n지니게 하면 바위타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9218
+KO: 저주의부적
+
+## gItemsInfo | src/data/items.h:9222
+KO: 괴상하고 으스스한 부적.\n지니게 하면 고스트타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9238
+KO: 용의이빨
+
+## gItemsInfo | src/data/items.h:9242
+KO: 단단하고 날카로운 이빨.\n지니게 하면 드래곤타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9258
+KO: 검은안경
+
+## gItemsInfo | src/data/items.h:9259
+KO: 검은안경
+
+## gItemsInfo | src/data/items.h:9263
+KO: 괴상하게 보이는 안경.\n지니게 하면 악타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9279
+KO: 금속코트
+
+## gItemsInfo | src/data/items.h:9290
+KO: 특수한 금속 장막.\n지니게 하면 강철타입\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:9309
+KO: 구애머리띠
+
+## gItemsInfo | src/data/items.h:9318
+KO: 지니게 하면 공격이\n올라가지만 같은 기술밖에\n쓸 수 없는 머리띠.
+
+## gItemsInfo | src/data/items.h:9333
+KO: 구애안경
+
+## gItemsInfo | src/data/items.h:9334
+KO: 구애안경
+
+## gItemsInfo | src/data/items.h:9343
+KO: 지니게 하면 특수공격이\n올라가지만 같은 기술밖에\n쓸 수 없는 안경.
+
+## gItemsInfo | src/data/items.h:9358
+KO: 구애스카프
+
+## gItemsInfo | src/data/items.h:9359
+KO: 구애스카프
+
+## gItemsInfo | src/data/items.h:9368
+KO: 지니게 하면 스피드가\n올라가지만 같은 기술밖에\n쓸 수 없는 스카프.
+
+## gItemsInfo | src/data/items.h:9385
+KO: 화염구슬
+
+## gItemsInfo | src/data/items.h:9394
+KO: 만지면 열을 내는 이상한\n구슬. 지니게 하면 배틀\n중에 화상 상태가 된다.
+
+## gItemsInfo | src/data/items.h:9409
+KO: 맹독구슬
+
+## gItemsInfo | src/data/items.h:9418
+KO: 만지면 독을 발산하는\n이상한 구슬. 지니게 하면\n배틀 중에 맹독 상태가 된다.
+
+## gItemsInfo | src/data/items.h:9435
+KO: 축축한바위
+
+## gItemsInfo | src/data/items.h:9444
+KO: 지니게 한 포켓몬이 날씨를\n비로 만들면 여느 때보다\n비의 지속 시간이 길어진다.
+
+## gItemsInfo | src/data/items.h:9459
+KO: 뜨거운바위
+
+## gItemsInfo | src/data/items.h:9468
+KO: 지니게 한 포켓몬이\n날씨를 쾌청으로 만들면\n지속 시간이 길어진다.
+
+## gItemsInfo | src/data/items.h:9483
+KO: 보송보송바위
+
+## gItemsInfo | src/data/items.h:9492
+KO: 지니게 한 포켓몬이 날씨를\n모래바람으로 만들면\n지속 시간이 길어진다.
+
+## gItemsInfo | src/data/items.h:9507
+KO: 차가운바위
+
+## gItemsInfo | src/data/items.h:9527
+KO: 지니게 한 포켓몬이\n싸라기눈이나 눈을 내리면\n지속 시간이 길어진다.
+
+## gItemsInfo | src/data/items.h:9545
+KO: 일렉트릭시드
+
+## gItemsInfo | src/data/items.h:9549
+KO: 포켓몬에게 지니게 하면\n일렉트릭필드일 때 사용하여\n방어가 올라간다.
+
+## gItemsInfo | src/data/items.h:9564
+KO: 사이코시드
+
+## gItemsInfo | src/data/items.h:9568
+KO: 포켓몬에게 지니게 하면\n사이코필드일 때 사용하여\n특수방어가 올라간다.
+
+## gItemsInfo | src/data/items.h:9583
+KO: 미스트시드
+
+## gItemsInfo | src/data/items.h:9587
+KO: 포켓몬에게 지니게 하면\n미스트필드일 때 사용하여\n특수방어가 올라간다.
+
+## gItemsInfo | src/data/items.h:9602
+KO: 그래스시드
+
+## gItemsInfo | src/data/items.h:9606
+KO: 포켓몬에게 지니게 하면\n그래스필드일 때 사용하여\n방어가 올라간다.
+
+## gItemsInfo | src/data/items.h:9623
+KO: 구근
+
+## gItemsInfo | src/data/items.h:9633
+KO: 물 기술에 데미지를\n받으면 특수공격이\n올라간다. 쓰면 없어진다.
+
+## gItemsInfo | src/data/items.h:9648
+KO: 충전지
+
+## gItemsInfo | src/data/items.h:9649
+KO: 충전지
+
+## gItemsInfo | src/data/items.h:9659
+KO: 전기 기술에 데미지를\n받으면 공격이 올라간다.\n쓰면 없어진다.
+
+## gItemsInfo | src/data/items.h:9674
+KO: 빛이끼
+
+## gItemsInfo | src/data/items.h:9675
+KO: 빛이끼
+
+## gItemsInfo | src/data/items.h:9685
+KO: 물 기술에 데미지를\n받으면 특수방어가\n올라간다. 쓰면 없어진다.
+
+## gItemsInfo | src/data/items.h:9700
+KO: 눈덩이
+
+## gItemsInfo | src/data/items.h:9710
+KO: 얼음 기술에 데미지를\n받으면 공격이 올라간다.\n쓰면 없어진다.
+
+## gItemsInfo | src/data/items.h:9727
+KO: 반짝가루
+
+## gItemsInfo | src/data/items.h:9737
+KO: 자신에게 상대가\n사용하는 기술의\n명중률이 0.9배가 된다.
+
+## gItemsInfo | src/data/items.h:9752
+KO: 하양허브
+
+## gItemsInfo | src/data/items.h:9761
+KO: 지니게 한 포켓몬의 능력이\n떨어졌을 때 한 번만 원래\n상태로 돌아온다.
+
+## gItemsInfo | src/data/items.h:9776
+KO: 학습장치
+
+## gItemsInfo | src/data/items.h:9779
+KO: 스위치를 켜면\n지닌 포켓몬 모두가\n경험치를 받을 수 있는 장치.
+
+## gItemsInfo | src/data/items.h:9804
+KO: 선제공격손톱
+
+## gItemsInfo | src/data/items.h:9814
+KO: 가볍고 날카로운 손톱.\n지니게 하면 상대보다 먼저\n행동할 수도 있다.
+
+## gItemsInfo | src/data/items.h:9829
+KO: 평온의방울
+
+## gItemsInfo | src/data/items.h:9838
+KO: 기분 좋은 소리의 방울.\n지니게 하면 마음이 편해져\n친밀해지기 쉬워진다.
+
+## gItemsInfo | src/data/items.h:9853
+KO: 멘탈허브
+
+## gItemsInfo | src/data/items.h:9862
+KO: 지니게 하면 헤롱헤롱이나\n기술을 제한하는\n효과를 한 번 회복한다.
+
+## gItemsInfo | src/data/items.h:9883
+KO: 왕의징표석
+
+## gItemsInfo | src/data/items.h:9893
+KO: 지니게 하면\n공격해서 데미지를 줄 때\n상대를 풀죽이기도 한다.
+
+## gItemsInfo | src/data/items.h:9909
+KO: 부적금화
+
+## gItemsInfo | src/data/items.h:9918
+KO: 지니게 한 포켓몬이\n배틀에 나가지 않아도\n받는 돈이 2배가 된다.
+
+## gItemsInfo | src/data/items.h:9933
+KO: 순결의부적
+
+## gItemsInfo | src/data/items.h:9936
+KO: 맨 앞의 포켓몬에게\n지니게 하면 야생 포켓몬이\n나타날 확률이 낮아진다.
+
+## gItemsInfo | src/data/items.h:9951
+KO: 연막탄
+
+## gItemsInfo | src/data/items.h:9960
+KO: 지니게 한 포켓몬은\n야생 포켓몬과의 배틀에서\n반드시 도망칠 수 있다.
+
+## gItemsInfo | src/data/items.h:9975
+KO: 기합의머리띠
+
+## gItemsInfo | src/data/items.h:9985
+KO: 지니게 하면 기절할 듯한\n기술로 공격받아도 HP를\n1 남겨서 견디기도 한다.
+
+## gItemsInfo | src/data/items.h:10000
+KO: 행복의알
+
+## gItemsInfo | src/data/items.h:10003
+KO: 행복이 가득한 알. 지니게\n한 포켓몬은 받을 수 있는\n경험치가 조금 늘어난다.
+
+## gItemsInfo | src/data/items.h:10018
+KO: 초점렌즈
+
+## gItemsInfo | src/data/items.h:10019
+KO: 초점렌즈
+
+## gItemsInfo | src/data/items.h:10028
+KO: 약점이 보이는 렌즈.\n지니게 한 포켓몬의 기술이\n급소에 맞기 쉬워진다.
+
+## gItemsInfo | src/data/items.h:10043
+KO: 먹다남은음식
+
+## gItemsInfo | src/data/items.h:10044
+KO: 먹다남은음식
+
+## gItemsInfo | src/data/items.h:10054
+KO: 지니게 하면 포켓몬의 HP가\n배틀을 하는 동안 조금씩\n회복된다.
+
+## gItemsInfo | src/data/items.h:10069
+KO: 조개껍질방울
+
+## gItemsInfo | src/data/items.h:10079
+KO: 기술로 데미지를 주었을 때\n그 데미지의 1/8만큼\n자신의 HP를 회복한다.
+
+## gItemsInfo | src/data/items.h:10094
+KO: 광각렌즈
+
+## gItemsInfo | src/data/items.h:10095
+KO: 광각렌즈
+
+## gItemsInfo | src/data/items.h:10105
+KO: 물건이 크게 보이는\n렌즈. 지니게 하면 기술의\n명중률이 조금 올라간다.
+
+## gItemsInfo | src/data/items.h:10120
+KO: 힘의머리띠
+
+## gItemsInfo | src/data/items.h:10130
+KO: 힘이 끓어오르는 머리띠.\n지니게 하면 물리 기술의\n위력이 조금 올라간다.
+
+## gItemsInfo | src/data/items.h:10145
+KO: 박식안경
+
+## gItemsInfo | src/data/items.h:10146
+KO: 박식안경
+
+## gItemsInfo | src/data/items.h:10156
+KO: 두꺼운 렌즈를 붙인 안경.\n지니게 하면 특수 기술의\n위력이 조금 올라간다.
+
+## gItemsInfo | src/data/items.h:10171
+KO: 달인의띠
+
+## gItemsInfo | src/data/items.h:10181
+KO: 지니게 하면 효과가\n뛰어난 기술의 위력이\n조금 올라가는 띠.
+
+## gItemsInfo | src/data/items.h:10196
+KO: 빛의점토
+
+## gItemsInfo | src/data/items.h:10205
+KO: 지니게 한 포켓몬의\n빛의장막과 리플렉터가\n오래 지속된다.
+
+## gItemsInfo | src/data/items.h:10220
+KO: 생명의구슬
+
+## gItemsInfo | src/data/items.h:10229
+KO: 지니게 하면 공격할 때마다\nHP가 조금씩 줄지만\n기술의 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:10244
+KO: 파워풀허브
+
+## gItemsInfo | src/data/items.h:10253
+KO: 지니게 한 포켓몬은 한 번만\n1턴째에 힘을 모으는 기술을\n바로 사용할 수가 있다.
+
+## gItemsInfo | src/data/items.h:10268
+KO: 기합의띠
+
+## gItemsInfo | src/data/items.h:10269
+KO: 기합의띠
+
+## gItemsInfo | src/data/items.h:10278
+KO: HP가 꽉 차 있을 때\n기절할 공격을 받아도\n한 번은 HP 1로 견딘다.
+
+## gItemsInfo | src/data/items.h:10293
+KO: 포커스렌즈
+
+## gItemsInfo | src/data/items.h:10294
+KO: 포커스렌즈
+
+## gItemsInfo | src/data/items.h:10304
+KO: 상대보다 행동 순서가\n늦으면 기술의 명중률이\n1.2배가 된다.
+
+## gItemsInfo | src/data/items.h:10319
+KO: 메트로놈
+
+## gItemsInfo | src/data/items.h:10329
+KO: 지니게 하면 같은\n기술을 연속해서 쓸\n때마다 위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:10344
+KO: 검은철구
+
+## gItemsInfo | src/data/items.h:10353
+KO: 스피드가 떨어진다.\n비행타입과 부유포켓몬도\n땅 기술에 맞는다.
+
+## gItemsInfo | src/data/items.h:10368
+KO: 느림보꼬리
+
+## gItemsInfo | src/data/items.h:10377
+KO: 매우 무거운 무언가의 꼬리.\n지니게 하면 여느 때보다\n행동이 느려진다.
+
+## gItemsInfo | src/data/items.h:10392
+KO: 빨간실
+
+## gItemsInfo | src/data/items.h:10401
+KO: 가늘고 긴 새빨간 실.\n지니면 헤롱헤롱해졌을 때\n상대도 헤롱헤롱해진다.
+
+## gItemsInfo | src/data/items.h:10416
+KO: 검은오물
+
+## gItemsInfo | src/data/items.h:10425
+KO: 지니게 하면 독타입은\nHP를 회복하고 다른\n타입은 HP가 줄어든다.
+
+## gItemsInfo | src/data/items.h:10440
+KO: 끈기갈고리손톱
+
+## gItemsInfo | src/data/items.h:10449
+KO: 조이기나 김밥말이\n등 데미지가 계속되는\n기술의 턴 수가 늘어난다.
+
+## gItemsInfo | src/data/items.h:10464
+KO: 끈적끈적바늘
+
+## gItemsInfo | src/data/items.h:10473
+KO: 지니게 하면 매 턴 데미지를\n입는다. 자신에게 접촉해 온\n상대에게 들러붙기도 한다.
+
+## gItemsInfo | src/data/items.h:10488
+KO: 아름다운허물
+
+## gItemsInfo | src/data/items.h:10497
+KO: 지니게 하면 교대\n포켓몬과 반드시 교체할\n수 있는 단단한 허물.
+
+## gItemsInfo | src/data/items.h:10512
+KO: 큰뿌리
+
+## gItemsInfo | src/data/items.h:10522
+KO: 지니게 하면 HP를\n흡수하는 기술로 더 많은\nHP를 회복할 수 있다.
+
+## gItemsInfo | src/data/items.h:10537
+KO: 예리한손톱
+
+## gItemsInfo | src/data/items.h:10546
+KO: 날카롭고 뾰족한 손톱.\n지니게 하면 기술이\n급소에 맞기 쉬워진다.
+
+## gItemsInfo | src/data/items.h:10562
+KO: 예리한이빨
+
+## gItemsInfo | src/data/items.h:10572
+KO: 날카롭고 뾰족한 이빨.\n지니게 하면 데미지를 줬을\n때 풀죽게 하기도 한다.
+
+## gItemsInfo | src/data/items.h:10588
+KO: 진화의휘석
+
+## gItemsInfo | src/data/items.h:10598
+KO: 진화할 수 있는 포켓몬에게\n지니게 하면 방어와\n특수방어가 올라간다.
+
+## gItemsInfo | src/data/items.h:10613
+KO: 가벼운돌
+
+## gItemsInfo | src/data/items.h:10622
+KO: 매우 가벼운 돌.\n지니게 하면 포켓몬의\n체중이 가벼워진다.
+
+## gItemsInfo | src/data/items.h:10637
+KO: 울퉁불퉁멧
+
+## gItemsInfo | src/data/items.h:10647
+KO: 포켓몬에게 지니게 하면\n자신과 접촉한 상대에게\n데미지를 준다.
+
+## gItemsInfo | src/data/items.h:10662
+KO: 풍선
+
+## gItemsInfo | src/data/items.h:10672
+KO: 포켓몬에게 지니게 하면\n포켓몬이 허공에 뜬다.\n공격을 받으면 터져 버린다.
+
+## gItemsInfo | src/data/items.h:10687
+KO: 레드카드
+
+## gItemsInfo | src/data/items.h:10697
+KO: 이상한 힘이 있는 카드.\n지니게 하면 데미지를 준\n상대를 퇴장시킬 수 있다.
+
+## gItemsInfo | src/data/items.h:10712
+KO: 겨냥표적
+
+## gItemsInfo | src/data/items.h:10722
+KO: 포켓몬 타입의 상성 때문에\n무효였던 기술이\n맞게 되어 버린다.
+
+## gItemsInfo | src/data/items.h:10737
+KO: 조임밴드
+
+## gItemsInfo | src/data/items.h:10746
+KO: 조이기 기술을 보조하는\n밴드. 지니게 하면 조이기\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:10761
+KO: 탈출버튼
+
+## gItemsInfo | src/data/items.h:10771
+KO: 지니게 하고 공격받으면\n배틀에서 탈출해서 지닌\n포켓몬과 교체한다.
+
+## gItemsInfo | src/data/items.h:10786
+KO: 약점보험
+
+## gItemsInfo | src/data/items.h:10787
+KO: 약점보험
+
+## gItemsInfo | src/data/items.h:10791
+KO: 약점을 공격당했을 때\n공격과 특수공격이\n각각 크게 올라간다.
+
+## gItemsInfo | src/data/items.h:10806
+KO: 돌격조끼
+
+## gItemsInfo | src/data/items.h:10810
+KO: 지니게 하면 특수방어가\n올라가지만 변화 기술을\n쓸 수 없게 되는 조끼.
+
+## gItemsInfo | src/data/items.h:10825
+KO: 방진고글
+
+## gItemsInfo | src/data/items.h:10826
+KO: 방진고글
+
+## gItemsInfo | src/data/items.h:10835
+KO: 모래바람에 데미지를 받지\n않고, 가루나 포자의 영향도\n받지 않게 해 주는 고글.
+
+## gItemsInfo | src/data/items.h:10850
+KO: 주눅구슬
+
+## gItemsInfo | src/data/items.h:10859
+KO: 포켓몬에게 지니게 하면\n위협을 받았을 때\n스피드가 올라간다.
+
+## gItemsInfo | src/data/items.h:10874
+KO: 그라운드코트
+
+## gItemsInfo | src/data/items.h:10877
+KO: 지니게 한 포켓몬이\n기술이나 특성으로 만든\n필드가 오래 지속된다.
+
+## gItemsInfo | src/data/items.h:10892
+KO: 방호패드
+
+## gItemsInfo | src/data/items.h:10893
+KO: 방호패드
+
+## gItemsInfo | src/data/items.h:10896
+KO: 공격하는 상대와\n접촉해서 받게 되는\n효과를 받지 않게 한다.
+
+## gItemsInfo | src/data/items.h:10911
+KO: 목스프레이
+
+## gItemsInfo | src/data/items.h:10914
+KO: 소리 기술을 사용하면\n특수공격이 올라간다.
+
+## gItemsInfo | src/data/items.h:10928
+KO: 탈출팩
+
+## gItemsInfo | src/data/items.h:10931
+KO: 지니게 한 포켓몬의\n능력이 떨어지면\n지닌 포켓몬과 교체한다.
+
+## gItemsInfo | src/data/items.h:10946
+KO: 통굽부츠
+
+## gItemsInfo | src/data/items.h:10947
+KO: 통굽부츠
+
+## gItemsInfo | src/data/items.h:10950
+KO: 발밑에 설치된 함정 등의\n영향을 받지 않게 된다.
+
+## gItemsInfo | src/data/items.h:10964
+KO: 허탕보험
+
+## gItemsInfo | src/data/items.h:10965
+KO: 허탕보험
+
+## gItemsInfo | src/data/items.h:10968
+KO: 명중률에 의해\n기술이 빗나갔을 때\n스피드가 크게 올라간다.
+
+## gItemsInfo | src/data/items.h:10983
+KO: 룸서비스
+
+## gItemsInfo | src/data/items.h:10986
+KO: 포켓몬에게 지니게 하면\n트릭룸일 때 사용하여\n스피드가 떨어진다.
+
+## gItemsInfo | src/data/items.h:11001
+KO: 만능우산
+
+## gItemsInfo | src/data/items.h:11004
+KO: 지니게 한 포켓몬은\n비와 햇살이 강할 때의\n영향을 받지 않게 된다.
+
+## gItemsInfo | src/data/items.h:11021
+KO: 버치열매
+
+## gItemsInfo | src/data/items.h:11022
+KO: 버치열매
+
+## gItemsInfo | src/data/items.h:11025
+KO: 포켓몬에게 지니게 하면\n마비를 회복한다.
+
+## gItemsInfo | src/data/items.h:11040
+KO: 유루열매
+
+## gItemsInfo | src/data/items.h:11041
+KO: 유루열매
+
+## gItemsInfo | src/data/items.h:11044
+KO: 포켓몬에게 지니게 하면\n잠듦을 회복한다.
+
+## gItemsInfo | src/data/items.h:11059
+KO: 복슝열매
+
+## gItemsInfo | src/data/items.h:11060
+KO: 복슝열매
+
+## gItemsInfo | src/data/items.h:11063
+KO: 포켓몬에게 지니게 하면\n독을 회복한다.
+
+## gItemsInfo | src/data/items.h:11078
+KO: 복분열매
+
+## gItemsInfo | src/data/items.h:11079
+KO: 복분열매
+
+## gItemsInfo | src/data/items.h:11082
+KO: 포켓몬에게 지니게 하면\n화상을 회복한다.
+
+## gItemsInfo | src/data/items.h:11097
+KO: 배리열매
+
+## gItemsInfo | src/data/items.h:11098
+KO: 배리열매
+
+## gItemsInfo | src/data/items.h:11101
+KO: 포켓몬에게 지니게 하면\n얼음을 회복한다.
+
+## gItemsInfo | src/data/items.h:11123
+KO: 과사열매
+
+## gItemsInfo | src/data/items.h:11124
+KO: 과사열매
+
+## gItemsInfo | src/data/items.h:11128
+KO: 포켓몬에게 지니게 하면\nPP를 10만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:11143
+KO: 오랭열매
+
+## gItemsInfo | src/data/items.h:11144
+KO: 오랭열매
+
+## gItemsInfo | src/data/items.h:11148
+KO: 포켓몬에게 지니게 하면\nHP를 10만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:11163
+KO: 시몬열매
+
+## gItemsInfo | src/data/items.h:11164
+KO: 시몬열매
+
+## gItemsInfo | src/data/items.h:11167
+KO: 포켓몬에게 지니게 하면\n혼란을 회복한다.
+
+## gItemsInfo | src/data/items.h:11182
+KO: 리샘열매
+
+## gItemsInfo | src/data/items.h:11183
+KO: 리샘열매
+
+## gItemsInfo | src/data/items.h:11186
+KO: 포켓몬에게 지니게 하면\n모든 상태 이상을\n회복한다.
+
+## gItemsInfo | src/data/items.h:11202
+KO: 자뭉열매
+
+## gItemsInfo | src/data/items.h:11203
+KO: 자뭉열매
+
+## gItemsInfo | src/data/items.h:11208
+KO: 포켓몬에게 지니게 하면\nHP를 조금 회복한다.
+
+## gItemsInfo | src/data/items.h:11231
+KO: 무화열매
+
+## gItemsInfo | src/data/items.h:11232
+KO: 무화열매
+
+## gItemsInfo | src/data/items.h:11237
+KO: 지니게 하면 HP를\n회복하지만 싫어하는\n맛이라면 혼란에 빠진다.
+
+## gItemsInfo | src/data/items.h:11251
+KO: 위키열매
+
+## gItemsInfo | src/data/items.h:11252
+KO: 위키열매
+
+## gItemsInfo | src/data/items.h:11257
+KO: 지니게 하면 HP를\n회복하지만 싫어하는\n맛이라면 혼란에 빠진다.
+
+## gItemsInfo | src/data/items.h:11271
+KO: 마고열매
+
+## gItemsInfo | src/data/items.h:11272
+KO: 마고열매
+
+## gItemsInfo | src/data/items.h:11277
+KO: 지니게 하면 HP를\n회복하지만 싫어하는\n맛이라면 혼란에 빠진다.
+
+## gItemsInfo | src/data/items.h:11291
+KO: 아바열매
+
+## gItemsInfo | src/data/items.h:11292
+KO: 아바열매
+
+## gItemsInfo | src/data/items.h:11297
+KO: 지니게 하면 HP를\n회복하지만 싫어하는\n맛이라면 혼란에 빠진다.
+
+## gItemsInfo | src/data/items.h:11311
+KO: 파야열매
+
+## gItemsInfo | src/data/items.h:11312
+KO: 파야열매
+
+## gItemsInfo | src/data/items.h:11317
+KO: 지니게 하면 HP를\n회복하지만 싫어하는\n맛이라면 혼란에 빠진다.
+
+## gItemsInfo | src/data/items.h:11331
+KO: 라즈열매
+
+## gItemsInfo | src/data/items.h:11332
+KO: 라즈열매
+
+## gItemsInfo | src/data/items.h:11334
+KO: 포켓몬스낵을 만드는\n재료. 푹신푹신한 땅에\n심으면 라즈열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11348
+KO: 블리열매
+
+## gItemsInfo | src/data/items.h:11349
+KO: 블리열매
+
+## gItemsInfo | src/data/items.h:11351
+KO: 포켓몬스낵을 만드는\n재료. 푹신푹신한 땅에\n심으면 블리열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11365
+KO: 나나열매
+
+## gItemsInfo | src/data/items.h:11366
+KO: 나나열매
+
+## gItemsInfo | src/data/items.h:11368
+KO: 포켓몬스낵을 만드는\n재료. 푹신푹신한 땅에\n심으면 나나열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11382
+KO: 서배열매
+
+## gItemsInfo | src/data/items.h:11383
+KO: 서배열매
+
+## gItemsInfo | src/data/items.h:11385
+KO: 포켓몬스낵을 만드는\n재료. 푹신푹신한 땅에\n심으면 서배열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11399
+KO: 파인열매
+
+## gItemsInfo | src/data/items.h:11400
+KO: 파인열매
+
+## gItemsInfo | src/data/items.h:11402
+KO: 포켓몬스낵을 만드는\n재료. 푹신푹신한 땅에\n심으면 파인열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11416
+KO: 유석열매
+
+## gItemsInfo | src/data/items.h:11417
+KO: 유석열매
+
+## gItemsInfo | src/data/items.h:11419
+KO: 포켓몬에게 주면\n친밀해지지만 HP 기초\n포인트는 내려간다.
+
+## gItemsInfo | src/data/items.h:11434
+KO: 시마열매
+
+## gItemsInfo | src/data/items.h:11435
+KO: 시마열매
+
+## gItemsInfo | src/data/items.h:11437
+KO: 포켓몬에게 주면\n친밀해지지만 공격 기초\n포인트는 내려간다.
+
+## gItemsInfo | src/data/items.h:11452
+KO: 파비열매
+
+## gItemsInfo | src/data/items.h:11453
+KO: 파비열매
+
+## gItemsInfo | src/data/items.h:11455
+KO: 포켓몬에게 주면\n친밀해지지만 방어 기초\n포인트는 내려간다.
+
+## gItemsInfo | src/data/items.h:11470
+KO: 로매열매
+
+## gItemsInfo | src/data/items.h:11471
+KO: 로매열매
+
+## gItemsInfo | src/data/items.h:11473
+KO: 포켓몬에게 주면\n친밀해지지만 특수공격\n기초 포인트는 내려간다.
+
+## gItemsInfo | src/data/items.h:11488
+KO: 또뽀열매
+
+## gItemsInfo | src/data/items.h:11489
+KO: 또뽀열매
+
+## gItemsInfo | src/data/items.h:11491
+KO: 포켓몬에게 주면\n친밀해지지만 특수방어\n기초 포인트는 내려간다.
+
+## gItemsInfo | src/data/items.h:11506
+KO: 토망열매
+
+## gItemsInfo | src/data/items.h:11507
+KO: 토망열매
+
+## gItemsInfo | src/data/items.h:11509
+KO: 포켓몬에게 주면\n친밀해지지만 스피드\n기초 포인트는 내려간다.
+
+## gItemsInfo | src/data/items.h:11524
+KO: 수숙열매
+
+## gItemsInfo | src/data/items.h:11525
+KO: 수숙열매
+
+## gItemsInfo | src/data/items.h:11527
+KO: 포켓몬스낵을 만드는\n재료. 푹신푹신한 땅에\n심으면 수숙열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11541
+KO: 고스티열매
+
+## gItemsInfo | src/data/items.h:11542
+KO: 고스티열매
+
+## gItemsInfo | src/data/items.h:11544
+KO: 포켓몬스낵을 만드는 재료.\n푹신푹신한 땅에 심으면\n고스티열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11558
+KO: 라부탐열매
+
+## gItemsInfo | src/data/items.h:11559
+KO: 라부탐열매
+
+## gItemsInfo | src/data/items.h:11561
+KO: 포켓몬스낵을 만드는 재료.\n푹신푹신한 땅에 심으면\n라부탐열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11575
+KO: 노멜열매
+
+## gItemsInfo | src/data/items.h:11576
+KO: 노멜열매
+
+## gItemsInfo | src/data/items.h:11578
+KO: 포켓몬스낵을 만드는\n재료. 푹신푹신한 땅에\n심으면 노멜열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11592
+KO: 메호키열매
+
+## gItemsInfo | src/data/items.h:11593
+KO: 메호키열매
+
+## gItemsInfo | src/data/items.h:11595
+KO: 포켓몬스낵을 만드는 재료.\n푹신푹신한 땅에 심으면\n메호키열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11609
+KO: 자야열매
+
+## gItemsInfo | src/data/items.h:11610
+KO: 자야열매
+
+## gItemsInfo | src/data/items.h:11612
+KO: 포켓몬스낵을 만드는\n재료. 푹신푹신한 땅에\n심으면 자야열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11626
+KO: 슈박열매
+
+## gItemsInfo | src/data/items.h:11627
+KO: 슈박열매
+
+## gItemsInfo | src/data/items.h:11629
+KO: 포켓몬스낵을 만드는\n재료. 푹신푹신한 땅에\n심으면 슈박열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11643
+KO: 두리열매
+
+## gItemsInfo | src/data/items.h:11644
+KO: 두리열매
+
+## gItemsInfo | src/data/items.h:11646
+KO: 포켓몬스낵을 만드는\n재료. 푹신푹신한 땅에\n심으면 두리열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11660
+KO: 루베열매
+
+## gItemsInfo | src/data/items.h:11661
+KO: 루베열매
+
+## gItemsInfo | src/data/items.h:11663
+KO: 포켓몬스낵을 만드는\n재료. 푹신푹신한 땅에\n심으면 루베열매가 자란다.
+
+## gItemsInfo | src/data/items.h:11677
+KO: 카리열매
+
+## gItemsInfo | src/data/items.h:11678
+KO: 카리열매
+
+## gItemsInfo | src/data/items.h:11682
+KO: 포켓몬에게 지니게 하면\n노말 기술로 공격받았을 때\n위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11696
+KO: 오카열매
+
+## gItemsInfo | src/data/items.h:11697
+KO: 오카열매
+
+## gItemsInfo | src/data/items.h:11701
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 불꽃 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11715
+KO: 꼬시개열매
+
+## gItemsInfo | src/data/items.h:11716
+KO: 꼬시개열매
+
+## gItemsInfo | src/data/items.h:11720
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 물 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11734
+KO: 초나열매
+
+## gItemsInfo | src/data/items.h:11735
+KO: 초나열매
+
+## gItemsInfo | src/data/items.h:11739
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 전기 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11753
+KO: 린드열매
+
+## gItemsInfo | src/data/items.h:11754
+KO: 린드열매
+
+## gItemsInfo | src/data/items.h:11758
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 풀 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11772
+KO: 플카열매
+
+## gItemsInfo | src/data/items.h:11773
+KO: 플카열매
+
+## gItemsInfo | src/data/items.h:11777
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 얼음 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11791
+KO: 로플열매
+
+## gItemsInfo | src/data/items.h:11792
+KO: 로플열매
+
+## gItemsInfo | src/data/items.h:11796
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 격투 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11810
+KO: 으름열매
+
+## gItemsInfo | src/data/items.h:11811
+KO: 으름열매
+
+## gItemsInfo | src/data/items.h:11815
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 독 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11829
+KO: 슈캐열매
+
+## gItemsInfo | src/data/items.h:11830
+KO: 슈캐열매
+
+## gItemsInfo | src/data/items.h:11834
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 땅 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11848
+KO: 바코열매
+
+## gItemsInfo | src/data/items.h:11849
+KO: 바코열매
+
+## gItemsInfo | src/data/items.h:11853
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 비행 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11867
+KO: 야파열매
+
+## gItemsInfo | src/data/items.h:11868
+KO: 야파열매
+
+## gItemsInfo | src/data/items.h:11872
+KO: 지니게 하면 효과가 뛰어난\n에스퍼 기술로 공격받았을\n때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11886
+KO: 리체열매
+
+## gItemsInfo | src/data/items.h:11887
+KO: 리체열매
+
+## gItemsInfo | src/data/items.h:11891
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 벌레 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11905
+KO: 루미열매
+
+## gItemsInfo | src/data/items.h:11906
+KO: 루미열매
+
+## gItemsInfo | src/data/items.h:11910
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 바위 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11924
+KO: 수불열매
+
+## gItemsInfo | src/data/items.h:11925
+KO: 수불열매
+
+## gItemsInfo | src/data/items.h:11929
+KO: 지니게 하면 효과가 뛰어난\n고스트 기술로 공격받았을\n때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11943
+KO: 하반열매
+
+## gItemsInfo | src/data/items.h:11944
+KO: 하반열매
+
+## gItemsInfo | src/data/items.h:11948
+KO: 지니게 하면 효과가 뛰어난\n드래곤 기술로 공격받았을\n때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11962
+KO: 마코열매
+
+## gItemsInfo | src/data/items.h:11963
+KO: 마코열매
+
+## gItemsInfo | src/data/items.h:11967
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 악 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:11981
+KO: 바리비열매
+
+## gItemsInfo | src/data/items.h:11982
+KO: 바리비열매
+
+## gItemsInfo | src/data/items.h:11986
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 강철 기술을\n당했을 때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:12000
+KO: 로셀열매
+
+## gItemsInfo | src/data/items.h:12001
+KO: 로셀열매
+
+## gItemsInfo | src/data/items.h:12005
+KO: 지니게 하면 효과가 뛰어난\n페어리 기술로 공격받았을\n때 위력이 약해진다.
+
+## gItemsInfo | src/data/items.h:12019
+KO: 치리열매
+
+## gItemsInfo | src/data/items.h:12020
+KO: 치리열매
+
+## gItemsInfo | src/data/items.h:12024
+KO: 포켓몬에게 지니게 하면\n위급할 때 자신의\n공격이 올라간다.
+
+## gItemsInfo | src/data/items.h:12038
+KO: 용아열매
+
+## gItemsInfo | src/data/items.h:12039
+KO: 용아열매
+
+## gItemsInfo | src/data/items.h:12043
+KO: 포켓몬에게 지니게 하면\n위급할 때 자신의\n방어가 올라간다.
+
+## gItemsInfo | src/data/items.h:12057
+KO: 캄라열매
+
+## gItemsInfo | src/data/items.h:12058
+KO: 캄라열매
+
+## gItemsInfo | src/data/items.h:12062
+KO: 포켓몬에게 지니게 하면\n위급할 때 자신의\n스피드가 올라간다.
+
+## gItemsInfo | src/data/items.h:12076
+KO: 야타비열매
+
+## gItemsInfo | src/data/items.h:12077
+KO: 야타비열매
+
+## gItemsInfo | src/data/items.h:12081
+KO: 포켓몬에게 지니게 하면\n위급할 때 자신의\n특수공격이 올라간다.
+
+## gItemsInfo | src/data/items.h:12095
+KO: 규살열매
+
+## gItemsInfo | src/data/items.h:12096
+KO: 규살열매
+
+## gItemsInfo | src/data/items.h:12100
+KO: 포켓몬에게 지니게 하면\n위급할 때 자신의\n특수방어가 올라간다.
+
+## gItemsInfo | src/data/items.h:12114
+KO: 랑사열매
+
+## gItemsInfo | src/data/items.h:12115
+KO: 랑사열매
+
+## gItemsInfo | src/data/items.h:12119
+KO: 포켓몬에게 지니게 하면\n위급할 때 공격이\n급소를 맞히기 쉬워진다.
+
+## gItemsInfo | src/data/items.h:12133
+KO: 스타열매
+
+## gItemsInfo | src/data/items.h:12134
+KO: 스타열매
+
+## gItemsInfo | src/data/items.h:12138
+KO: 포켓몬에게 지니게 하면\n위급할 때 능력 중의 하나가\n크게 올라간다.
+
+## gItemsInfo | src/data/items.h:12152
+KO: 의문열매
+
+## gItemsInfo | src/data/items.h:12153
+KO: 의문열매
+
+## gItemsInfo | src/data/items.h:12156
+KO: 포켓몬에게 지니게 하면\n효과가 뛰어난 공격을\n받았을 때 HP를 회복한다.
+
+## gItemsInfo | src/data/items.h:12170
+KO: 미클열매
+
+## gItemsInfo | src/data/items.h:12171
+KO: 미클열매
+
+## gItemsInfo | src/data/items.h:12175
+KO: 포켓몬에게 지니게 하면\n위급할 때 한 번만\n기술의 명중률이 올라간다.
+
+## gItemsInfo | src/data/items.h:12189
+KO: 애슈열매
+
+## gItemsInfo | src/data/items.h:12190
+KO: 애슈열매
+
+## gItemsInfo | src/data/items.h:12194
+KO: 포켓몬에게 지니게 하면\n위급할 때 한 번만\n행동이 빨라진다.
+
+## gItemsInfo | src/data/items.h:12208
+KO: 자보열매
+
+## gItemsInfo | src/data/items.h:12209
+KO: 자보열매
+
+## gItemsInfo | src/data/items.h:12212
+KO: 포켓몬에게 지니게 하면\n물리 기술로 공격받았을 때\n상대에게도 데미지를 준다.
+
+## gItemsInfo | src/data/items.h:12226
+KO: 애터열매
+
+## gItemsInfo | src/data/items.h:12227
+KO: 애터열매
+
+## gItemsInfo | src/data/items.h:12230
+KO: 포켓몬에게 지니게 하면\n특수 기술로 공격받았을 때\n상대에게도 데미지를 준다.
+
+## gItemsInfo | src/data/items.h:12244
+KO: 악키열매
+
+## gItemsInfo | src/data/items.h:12245
+KO: 악키열매
+
+## gItemsInfo | src/data/items.h:12248
+KO: 포켓몬에게 지니게 하면\n물리 기술로 공격받았을 때\n자신의 방어가 올라간다.
+
+## gItemsInfo | src/data/items.h:12262
+KO: 타라프열매
+
+## gItemsInfo | src/data/items.h:12263
+KO: 타라프열매
+
+## gItemsInfo | src/data/items.h:12266
+KO: 지니게 하면 특수 기술로\n공격받았을 때 자신의\n특수방어가 올라간다.
+
+## gItemsInfo | src/data/items.h:12280
+KO: 의문열매
+
+## gItemsInfo | src/data/items.h:12281
+KO: 의문열매
+
+## gItemsInfo | src/data/items.h:12300
+KO: 기술머신01
+
+## gItemsInfo | src/data/items.h:12302
+KO: 집중해 공격한다. 공격 전에\n데미지를 받으면 실패한다.
+
+## gItemsInfo | src/data/items.h:12313
+KO: 기술머신02
+
+## gItemsInfo | src/data/items.h:12315
+KO: 날카롭고 거대한 발톱으로\n상대를 베어 공격한다.
+
+## gItemsInfo | src/data/items.h:12326
+KO: 기술머신03
+
+## gItemsInfo | src/data/items.h:12328
+KO: 20% 확률로 상대를\n혼란 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12339
+KO: 기술머신04
+
+## gItemsInfo | src/data/items.h:12341
+KO: 자신의 특수공격,\n특수방어를 1단계 올린다.
+
+## gItemsInfo | src/data/items.h:12352
+KO: 기술머신05
+
+## gItemsInfo | src/data/items.h:12354
+KO: 상대를 무작위로\n교체시킨다. 야생\n포켓몬은 도망간다.
+
+## gItemsInfo | src/data/items.h:12366
+KO: 기술머신06
+
+## gItemsInfo | src/data/items.h:12368
+KO: 상대를 맹독 상태로\n만든다. 독타입이\n쓰면 반드시 명중한다.
+
+## gItemsInfo | src/data/items.h:12380
+KO: 기술머신07
+
+## gItemsInfo | src/data/items.h:12382
+KO: 5턴 동안 싸라기눈을\n내려 얼음타입 이외에\n데미지를 준다.
+
+## gItemsInfo | src/data/items.h:12400
+KO: 기술머신08
+
+## gItemsInfo | src/data/items.h:12402
+KO: 자신의 공격, 방어를\n1단계 올린다.
+
+## gItemsInfo | src/data/items.h:12413
+KO: 기술머신09
+
+## gItemsInfo | src/data/items.h:12415
+KO: 2~5회 연속으로 공격한다.
+
+## gItemsInfo | src/data/items.h:12426
+KO: 기술머신10
+
+## gItemsInfo | src/data/items.h:12428
+KO: 기술을 쓴 포켓몬에 따라\n기술의 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:12439
+KO: 기술머신11
+
+## gItemsInfo | src/data/items.h:12441
+KO: 5턴 동안 쾌청\n상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12452
+KO: 기술머신12
+
+## gItemsInfo | src/data/items.h:12454
+KO: 상대를 도발 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12472
+KO: 기술머신13
+
+## gItemsInfo | src/data/items.h:12474
+KO: 10% 확률로 상대를\n얼음 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12490
+KO: 기술머신14
+
+## gItemsInfo | src/data/items.h:12492
+KO: 10% 확률로 얼음\n상태로 만든다. 눈이\n내리면 반드시 명중한다.
+
+## gItemsInfo | src/data/items.h:12510
+KO: 기술머신15
+
+## gItemsInfo | src/data/items.h:12512
+KO: 사용한 다음 턴에 자신은\n반동 상태가 된다.
+
+## gItemsInfo | src/data/items.h:12529
+KO: 기술머신16
+
+## gItemsInfo | src/data/items.h:12531
+KO: 5턴 동안 같은 편이\n받는 특수공격의\n데미지를 줄인다.
+
+## gItemsInfo | src/data/items.h:12543
+KO: 기술머신17
+
+## gItemsInfo | src/data/items.h:12545
+KO: 한 턴 동안 상대의\n기술을 막는다. 연속\n사용하면 실패하기 쉽다.
+
+## gItemsInfo | src/data/items.h:12557
+KO: 기술머신18
+
+## gItemsInfo | src/data/items.h:12559
+KO: 5턴 동안 비 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12570
+KO: 기술머신19
+
+## gItemsInfo | src/data/items.h:12572
+KO: 준 데미지의 절반만큼\nHP를 회복한다.
+
+## gItemsInfo | src/data/items.h:12583
+KO: 기술머신20
+
+## gItemsInfo | src/data/items.h:12585
+KO: 5턴 동안 같은 편 필드를\n신비의부적 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12596
+KO: 기술머신21
+
+## gItemsInfo | src/data/items.h:12598
+KO: 친밀하지 않을수록\n위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:12609
+KO: 기술머신22
+
+## gItemsInfo | src/data/items.h:12611
+KO: 1턴 모아 공격한다.\n쾌청이면 즉시, 다른\n날씨엔 위력 반감.
+
+## gItemsInfo | src/data/items.h:12623
+KO: 기술머신23
+
+## gItemsInfo | src/data/items.h:12625
+KO: 30% 확률로 상대의\n방어를 1단계 떨어뜨린다.
+
+## gItemsInfo | src/data/items.h:12636
+KO: 기술머신24
+
+## gItemsInfo | src/data/items.h:12638
+KO: 10% 확률로 상대를\n마비 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12649
+KO: 기술머신25
+
+## gItemsInfo | src/data/items.h:12651
+KO: 30% 확률로 마비시킨다.\n비엔 필중, 공중에도 맞는다.
+
+## gItemsInfo | src/data/items.h:12662
+KO: 기술머신26
+
+## gItemsInfo | src/data/items.h:12664
+KO: 주위 모두를 공격한다.\n지중에 2배,\n그래스필드에 반감.
+
+## gItemsInfo | src/data/items.h:12676
+KO: 기술머신27
+
+## gItemsInfo | src/data/items.h:12678
+KO: 친밀할수록\n위력이 올라간다.
+
+## gItemsInfo | src/data/items.h:12689
+KO: 기술머신28
+
+## gItemsInfo | src/data/items.h:12691
+KO: 사용한 턴에 지중 상태가\n되어 다음 턴에 공격한다.
+
+## gItemsInfo | src/data/items.h:12702
+KO: 기술머신29
+
+## gItemsInfo | src/data/items.h:12704
+KO: 10% 확률로\n상대의 특수방어를\n1단계 떨어뜨린다.
+
+## gItemsInfo | src/data/items.h:12716
+KO: 기술머신30
+
+## gItemsInfo | src/data/items.h:12718
+KO: 20% 확률로\n상대의 특수방어를\n1단계 떨어뜨린다.
+
+## gItemsInfo | src/data/items.h:12730
+KO: 기술머신31
+
+## gItemsInfo | src/data/items.h:12732
+KO: 빛의장막·리플렉터·\n오로라베일을\n부수고 공격한다.
+
+## gItemsInfo | src/data/items.h:12744
+KO: 기술머신32
+
+## gItemsInfo | src/data/items.h:12746
+KO: 자신의 회피율을\n1단계 올린다.
+
+## gItemsInfo | src/data/items.h:12757
+KO: 기술머신33
+
+## gItemsInfo | src/data/items.h:12759
+KO: 5턴 동안 같은 편이\n받는 물리공격의\n데미지를 줄인다.
+
+## gItemsInfo | src/data/items.h:12771
+KO: 기술머신34
+
+## gItemsInfo | src/data/items.h:12773
+KO: 전격을 재빠르게\n상대에게 날린다.\n공격은 반드시 명중한다.
+
+## gItemsInfo | src/data/items.h:12785
+KO: 기술머신35
+
+## gItemsInfo | src/data/items.h:12787
+KO: 10% 확률로 상대를\n화상 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12798
+KO: 기술머신36
+
+## gItemsInfo | src/data/items.h:12800
+KO: 30% 확률로 상대를\n독 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12811
+KO: 기술머신37
+
+## gItemsInfo | src/data/items.h:12813
+KO: 5턴 동안 모래바람\n상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12824
+KO: 기술머신38
+
+## gItemsInfo | src/data/items.h:12826
+KO: 10% 확률로 상대를\n화상 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12837
+KO: 기술머신39
+
+## gItemsInfo | src/data/items.h:12839
+KO: 상대의 스피드를\n1단계 떨어뜨린다.
+
+## gItemsInfo | src/data/items.h:12850
+KO: 기술머신40
+
+## gItemsInfo | src/data/items.h:12852
+KO: 상대에게 반드시 명중한다.
+
+## gItemsInfo | src/data/items.h:12863
+KO: 기술머신41
+
+## gItemsInfo | src/data/items.h:12865
+KO: 상대를 연속 불가\n상태로 만든다.
+
+## gItemsInfo | src/data/items.h:12876
+KO: 기술머신42
+
+## gItemsInfo | src/data/items.h:12878
+KO: 독·마비·화상이면\n위력 2배. 화상의\n위력 감소는 무시한다.
+
+## gItemsInfo | src/data/items.h:12890
+KO: 기술머신43
+
+## gItemsInfo | src/data/items.h:12892
+KO: 사용하는 장소에 따라 추가\n효과가 변화하는 공격이다.
+
+## gItemsInfo | src/data/items.h:12903
+KO: 기술머신44
+
+## gItemsInfo | src/data/items.h:12905
+KO: HP와 상태 이상을 회복한다.\n2턴 동안 잠듦 상태가 된다.
+
+## gItemsInfo | src/data/items.h:12916
+KO: 기술머신45
+
+## gItemsInfo | src/data/items.h:12918
+KO: 이성인 상대를\n헤롱헤롱 상태로 만들어\n공격을 어렵게 한다.
+
+## gItemsInfo | src/data/items.h:12930
+KO: 기술머신46
+
+## gItemsInfo | src/data/items.h:12932
+KO: 자신이 도구를 지니고\n있지 않은 경우 상대의\n도구를 빼앗는다.
+
+## gItemsInfo | src/data/items.h:12944
+KO: 기술머신47
+
+## gItemsInfo | src/data/items.h:12946
+KO: 10% 확률로 자신의\n방어를 1단계 올린다.
+
+## gItemsInfo | src/data/items.h:12957
+KO: 기술머신48
+
+## gItemsInfo | src/data/items.h:12959
+KO: 자신과 상대의\n특성을 바꾼다.
+
+## gItemsInfo | src/data/items.h:12970
+KO: 기술머신49
+
+## gItemsInfo | src/data/items.h:12972
+KO: 상대가 쓰는 회복이나\n능력 변화 기술을\n가로채 자신에게 쓴다.
+
+## gItemsInfo | src/data/items.h:12984
+KO: 기술머신50
+
+## gItemsInfo | src/data/items.h:12986
+KO: 자신의 특수공격을\n2단계 떨어뜨린다.
+
+## gItemsInfo | src/data/items.h:12997
+KO: 기술머신51
+
+## gItemsInfo | src/data/items.h:12999
+KO: 최대 HP의 절반을\n회복한다. 그 턴은\n비행타입이 없어진다.
+
+## gItemsInfo | src/data/items.h:13011
+KO: 기술머신52
+
+## gItemsInfo | src/data/items.h:13013
+KO: 10% 확률로\n상대의 특수방어를\n1단계 떨어뜨린다.
+
+## gItemsInfo | src/data/items.h:13025
+KO: 기술머신53
+
+## gItemsInfo | src/data/items.h:13027
+KO: 10% 확률로\n상대의 특수방어를\n1단계 떨어뜨린다.
+
+## gItemsInfo | src/data/items.h:13039
+KO: 기술머신54
+
+## gItemsInfo | src/data/items.h:13041
+KO: 상대의 HP가 반드시 1만\n남도록 조절하여 공격한다.
+
+## gItemsInfo | src/data/items.h:13052
+KO: 기술머신55
+
+## gItemsInfo | src/data/items.h:13054
+KO: 상대의 남은 HP가 절반\n이하면 위력이 2배가 된다.
+
+## gItemsInfo | src/data/items.h:13065
+KO: 기술머신56
+
+## gItemsInfo | src/data/items.h:13067
+KO: 지닌 도구를 던진다.\n도구에 따라 위력과\n효과가 달라진다.
+
+## gItemsInfo | src/data/items.h:13079
+KO: 기술머신57
+
+## gItemsInfo | src/data/items.h:13081
+KO: 70% 확률로 자신의\n특수공격을 1단계 올린다.
+
+## gItemsInfo | src/data/items.h:13092
+KO: 기술머신58
+
+## gItemsInfo | src/data/items.h:13094
+KO: 한 턴 동안 HP를 1\n남겨 버틴다. 연속\n사용하면 실패하기 쉽다.
+
+## gItemsInfo | src/data/items.h:13106
+KO: 기술머신59
+
+## gItemsInfo | src/data/items.h:13108
+KO: 큰 입으로 충격파를\n일으켜서 상대를 공격한다.
+
+## gItemsInfo | src/data/items.h:13119
+KO: 기술머신60
+
+## gItemsInfo | src/data/items.h:13121
+KO: 준 데미지의 절반만큼\nHP를 회복한다.
+
+## gItemsInfo | src/data/items.h:13132
+KO: 기술머신61
+
+## gItemsInfo | src/data/items.h:13134
+KO: 상대를 화상 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:13145
+KO: 기술머신62
+
+## gItemsInfo | src/data/items.h:13147
+KO: 10% 확률로 공격·방어·\n특공·특방·스피드를\n1단계 올린다.
+
+## gItemsInfo | src/data/items.h:13159
+KO: 기술머신63
+
+## gItemsInfo | src/data/items.h:13161
+KO: 5턴 동안 상대의 지닌\n도구와 트레이너의\n도구 사용을 막는다.
+
+## gItemsInfo | src/data/items.h:13173
+KO: 기술머신64
+
+## gItemsInfo | src/data/items.h:13175
+KO: 사용하면 자신은\n기절하게 된다.
+
+## gItemsInfo | src/data/items.h:13186
+KO: 기술머신65
+
+## gItemsInfo | src/data/items.h:13188
+KO: 급소업+1로 공격한다.
+
+## gItemsInfo | src/data/items.h:13199
+KO: 기술머신66
+
+## gItemsInfo | src/data/items.h:13201
+KO: 상대보다 나중에 공격하면\n위력이 2배가 된다.
+
+## gItemsInfo | src/data/items.h:13212
+KO: 기술머신67
+
+## gItemsInfo | src/data/items.h:13214
+KO: 자신이 마지막으로 소비한\n도구를 복구해 다시 지닌다.
+
+## gItemsInfo | src/data/items.h:13225
+KO: 기술머신68
+
+## gItemsInfo | src/data/items.h:13227
+KO: 사용한 다음 턴에 자신은\n반동 상태가 된다.
+
+## gItemsInfo | src/data/items.h:13238
+KO: 기술머신69
+
+## gItemsInfo | src/data/items.h:13240
+KO: 자신의 스피드를\n2단계 올린다.
+
+## gItemsInfo | src/data/items.h:13252
+KO: 기술머신70
+
+## gItemsInfo | src/data/items.h:13254
+KO: 상대를 혼란시킬 때가 있다.
+
+## gItemsInfo | src/data/items.h:13280
+KO: 기술머신71
+
+## gItemsInfo | src/data/items.h:13282
+KO: 급소업+1로 공격한다.
+
+## gItemsInfo | src/data/items.h:13293
+KO: 기술머신72
+
+## gItemsInfo | src/data/items.h:13295
+KO: 같은 턴에 그 상대에게\n맞으면 위력이 2배가 된다.
+
+## gItemsInfo | src/data/items.h:13306
+KO: 기술머신73
+
+## gItemsInfo | src/data/items.h:13308
+KO: 상대를 마비 상태로\n만든다. 땅타입\n포켓몬에게는 효과가 없다.
+
+## gItemsInfo | src/data/items.h:13320
+KO: 기술머신74
+
+## gItemsInfo | src/data/items.h:13322
+KO: 상대보다 스피드가 느릴수록\n위력이 올라가는 공격이다.
+
+## gItemsInfo | src/data/items.h:13333
+KO: 기술머신75
+
+## gItemsInfo | src/data/items.h:13335
+KO: 자신의 공격을\n2단계 올린다.
+
+## gItemsInfo | src/data/items.h:13346
+KO: 기술머신76
+
+## gItemsInfo | src/data/items.h:13348
+KO: 상대 필드를 스텔스록\n상태로 만든다.
+
+## gItemsInfo | src/data/items.h:13359
+KO: 기술머신77
+
+## gItemsInfo | src/data/items.h:13361
+KO: 상대의 능력 변화를\n자신도 똑같이 만든다.
+
+## gItemsInfo | src/data/items.h:13372
+KO: 기술머신78
+
+## gItemsInfo | src/data/items.h:13374
+KO: 이성인 상대를\n유혹해 특수공격을\n2단계 떨어뜨린다.
+
+## gItemsInfo | src/data/items.h:13386
+KO: 기술머신79
+
+## gItemsInfo | src/data/items.h:13388
+KO: 20% 확률로 상대를\n풀죽게 한다.
+
+## gItemsInfo | src/data/items.h:13399
+KO: 기술머신80
+
+## gItemsInfo | src/data/items.h:13401
+KO: 30% 확률로 상대를\n풀죽게 한다.
+
+## gItemsInfo | src/data/items.h:13412
+KO: 기술머신81
+
+## gItemsInfo | src/data/items.h:13414
+KO: 낫이나 발톱을\n가위처럼 교차시키면서\n상대를 베어 가른다.
+
+## gItemsInfo | src/data/items.h:13426
+KO: 기술머신82
+
+## gItemsInfo | src/data/items.h:13428
+KO: 잠들었을 때 자신이\n배운 다른 기술\n하나를 무작위로 쓴다.
+
+## gItemsInfo | src/data/items.h:13440
+KO: 기술머신83
+
+## gItemsInfo | src/data/items.h:13442
+KO: 지니게 한 나무열매에\n따라 기술의 타입과\n위력이 바뀐다.
+
+## gItemsInfo | src/data/items.h:13454
+KO: 기술머신84
+
+## gItemsInfo | src/data/items.h:13456
+KO: 30% 확률로 상대를\n독 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:13467
+KO: 기술머신85
+
+## gItemsInfo | src/data/items.h:13469
+KO: 잠든 상대의 꿈을\n먹는다. 준 데미지의\n절반만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:13481
+KO: 기술머신86
+
+## gItemsInfo | src/data/items.h:13483
+KO: 상대가 무거울수록\n위력이 올라간다.\n(위력은 20~120)
+
+## gItemsInfo | src/data/items.h:13495
+KO: 기술머신87
+
+## gItemsInfo | src/data/items.h:13497
+KO: 상대의 공격을 2단계\n올리고 혼란 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:13508
+KO: 기술머신88
+
+## gItemsInfo | src/data/items.h:13510
+KO: 상대가 지닌 나무열매를\n먹고 자신이 그\n효과를 받는다.
+
+## gItemsInfo | src/data/items.h:13522
+KO: 기술머신89
+
+## gItemsInfo | src/data/items.h:13524
+KO: 공격한 다음 다른 지닌\n포켓몬과 교체한다.
+
+## gItemsInfo | src/data/items.h:13535
+KO: 기술머신90
+
+## gItemsInfo | src/data/items.h:13537
+KO: 최대 HP의 1/4을 써서\n자신 대신 공격받는\n대타를 만든다.
+
+## gItemsInfo | src/data/items.h:13549
+KO: 기술머신91
+
+## gItemsInfo | src/data/items.h:13551
+KO: 10% 확률로\n상대의 특수방어를\n1단계 떨어뜨린다.
+
+## gItemsInfo | src/data/items.h:13563
+KO: 기술머신92
+
+## gItemsInfo | src/data/items.h:13565
+KO: 5턴 동안 전체 필드를\n트릭룸 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:13576
+KO: 기술머신93
+
+## gItemsInfo | src/data/items.h:13587
+KO: 기술머신94
+
+## gItemsInfo | src/data/items.h:13598
+KO: 기술머신95
+
+## gItemsInfo | src/data/items.h:13609
+KO: 기술머신96
+
+## gItemsInfo | src/data/items.h:13620
+KO: 기술머신97
+
+## gItemsInfo | src/data/items.h:13631
+KO: 기술머신98
+
+## gItemsInfo | src/data/items.h:13642
+KO: 기술머신99
+
+## gItemsInfo | src/data/items.h:13653
+KO: 기술머신100
+
+## gItemsInfo | src/data/items.h:13664
+KO: 비전머신01
+
+## gItemsInfo | src/data/items.h:13666
+KO: 낫이나 발톱 등으로\n상대를 베어 공격한다.
+
+## gItemsInfo | src/data/items.h:13677
+KO: 비전머신02
+
+## gItemsInfo | src/data/items.h:13679
+KO: 사용한 턴에 공중 상태가\n되어 다음 턴에 공격한다.
+
+## gItemsInfo | src/data/items.h:13690
+KO: 비전머신03
+
+## gItemsInfo | src/data/items.h:13692
+KO: 수중 상태인 상대에게는\n위력이 2배가 된다.
+
+## gItemsInfo | src/data/items.h:13708
+KO: 비전머신04
+
+## gItemsInfo | src/data/items.h:13710
+KO: 혼신의 힘으로 상대를\n세게 때려서 공격한다.
+
+## gItemsInfo | src/data/items.h:13721
+KO: 비전머신05
+
+## gItemsInfo | src/data/items.h:13723
+KO: 눈이 부신 빛으로 상대의\n명중률을 떨어뜨린다.
+
+## gItemsInfo | src/data/items.h:13734
+KO: 비전머신06
+
+## gItemsInfo | src/data/items.h:13736
+KO: 펀치로 공격한다. 상대의\n방어를 떨어뜨릴 때가 있다.
+
+## gItemsInfo | src/data/items.h:13747
+KO: 비전머신07
+
+## gItemsInfo | src/data/items.h:13749
+KO: 20% 확률로 상대를\n풀죽게 한다.
+
+## gItemsInfo | src/data/items.h:13767
+KO: 비전머신08
+
+## gItemsInfo | src/data/items.h:13769
+KO: 4~5턴 동안 상대를\n바인드 상태로 만든다.
+
+## gItemsInfo | src/data/items.h:13797
+KO: 둥근부적
+
+## gItemsInfo | src/data/items.h:13800
+KO: 지니고 있으면 피크닉에서\n알을 발견하기 쉬워지는\n이상하고 매우 둥근 부적.
+
+## gItemsInfo | src/data/items.h:13813
+KO: 빛나는부적
+
+## gItemsInfo | src/data/items.h:13816
+KO: 지니고 있으면 색이\n다른 포켓몬을 만나기\n쉬워지는 부적.
+
+## gItemsInfo | src/data/items.h:13829
+KO: 흔들림없는부적
+
+## gItemsInfo | src/data/items.h:13845
+KO: 경험부적
+
+## gItemsInfo | src/data/items.h:13863
+KO: 로토무카탈로그
+
+## gItemsInfo | src/data/items.h:13879
+KO: 그라시데아꽃
+
+## gItemsInfo | src/data/items.h:13895
+KO: 비추는거울
+
+## gItemsInfo | src/data/items.h:13896
+KO: 비추는거울
+
+## gItemsInfo | src/data/items.h:13912
+KO: 유전자쐐기
+
+## gItemsInfo | src/data/items.h:13913
+KO: 유전자쐐기
+
+## gItemsInfo | src/data/items.h:13929
+KO: 지가르데큐브
+
+## gItemsInfo | src/data/items.h:13944
+KO: 굴레의항아리
+
+## gItemsInfo | src/data/items.h:13960
+KO: 네크로플러스솔
+
+## gItemsInfo | src/data/items.h:13976
+KO: 네크로플러스루나
+
+## gItemsInfo | src/data/items.h:13992
+KO: 유대의고삐
+
+## gItemsInfo | src/data/items.h:13993
+KO: 유대의고삐
+
+## gItemsInfo | src/data/items.h:14011
+KO: 메가링
+
+## gItemsInfo | src/data/items.h:14027
+KO: Z파워링
+
+## gItemsInfo | src/data/items.h:14043
+KO: 다이맥스 밴드
+
+## gItemsInfo | src/data/items.h:14061
+KO: 자전거
+
+## gItemsInfo | src/data/items.h:14063
+KO: 접이식 자전거. 멈춘\n상태에서 R 버튼을 누르면\n속도를 바꿀 수 있다.
+
+## gItemsInfo | src/data/items.h:14078
+KO: 마하자전거
+
+## gItemsInfo | src/data/items.h:14095
+KO: 더트자전거
+
+## gItemsInfo | src/data/items.h:14112
+KO: 낡은낚싯대
+
+## gItemsInfo | src/data/items.h:14114
+KO: 낡고 조잡한 낚싯대. 물이\n있는 장소에서 사용하면\n포켓몬을 낚을 수 있다.
+
+## gItemsInfo | src/data/items.h:14129
+KO: 좋은낚싯대
+
+## gItemsInfo | src/data/items.h:14131
+KO: 새로 나온 좋은 낚싯대. 물이\n있는 장소에서 사용하면\n포켓몬을 낚을 수 있다.
+
+## gItemsInfo | src/data/items.h:14146
+KO: 대단한낚싯대
+
+## gItemsInfo | src/data/items.h:14148
+KO: 최신식의 대단한 낚싯대.\n물이 있는 장소에서 사용하면\n포켓몬을 낚을 수 있다.
+
+## gItemsInfo | src/data/items.h:14163
+KO: 다우징머신
+
+## gItemsInfo | src/data/items.h:14165
+KO: 보이지 않는 도구가 있으면\n소리로 알려 주는 기계.
+
+## gItemsInfo | src/data/items.h:14178
+KO: 타운맵
+
+## gItemsInfo | src/data/items.h:14194
+KO: 배틀서처
+
+## gItemsInfo | src/data/items.h:14214
+KO: 기술머신케이스
+
+## gItemsInfo | src/data/items.h:14230
+KO: 열매주머니
+
+## gItemsInfo | src/data/items.h:14231
+KO: 열매주머니
+
+## gItemsInfo | src/data/items.h:14247
+KO: {PKMN} 박스링크
+
+## gItemsInfo | src/data/items.h:14263
+KO: 동전케이스
+
+## gItemsInfo | src/data/items.h:14265
+KO: 게임코너에서 손에 넣은\n동전을 9999개까지\n넣을 수 있는 케이스.
+
+## gItemsInfo | src/data/items.h:14279
+KO: 가루상자
+
+## gItemsInfo | src/data/items.h:14295
+KO: 고래왕자물뿌리개
+
+## gItemsInfo | src/data/items.h:14311
+KO: 포켓트레
+
+## gItemsInfo | src/data/items.h:14327
+KO: 포켓몬스낵케이스
+
+## gItemsInfo | src/data/items.h:14329
+KO: 나무열매블렌더로\n만든 포켓몬스낵을\n저장하는 용기.
+
+## gItemsInfo | src/data/items.h:14343
+KO: 재주머니
+
+## gItemsInfo | src/data/items.h:14359
+KO: 포켓몬피리
+
+## gItemsInfo | src/data/items.h:14376
+KO: 보이스체커
+
+## gItemsInfo | src/data/items.h:14392
+KO: 가르침TV
+
+## gItemsInfo | src/data/items.h:14410
+KO: 승선티켓
+
+## gItemsInfo | src/data/items.h:14412
+KO: 쾌속선 아쿠아호에 탈\n때 필요한 승선티켓.\n배 그림이 그려져 있다.
+
+## gItemsInfo | src/data/items.h:14426
+KO: 무한티켓
+
+## gItemsInfo | src/data/items.h:14428
+KO: 남쪽의 외딴섬으로 가는\n배의 승선티켓.
+
+## gItemsInfo | src/data/items.h:14442
+KO: 신비의티켓
+
+## gItemsInfo | src/data/items.h:14458
+KO: 오로라티켓
+
+## gItemsInfo | src/data/items.h:14460
+KO: 탄생의 섬으로\n가기 위해 필요한\n승선티켓.
+
+## gItemsInfo | src/data/items.h:14474
+KO: 고대해도
+
+## gItemsInfo | src/data/items.h:14476
+KO: 어느 섬으로의 해도가\n표시되어 있는\n낡은 바다의 지도.
+
+## gItemsInfo | src/data/items.h:14490
+KO: 성호에게줄편지
+
+## gItemsInfo | src/data/items.h:14506
+KO: 데봉화물
+
+## gItemsInfo | src/data/items.h:14507
+KO: 데봉화물
+
+## gItemsInfo | src/data/items.h:14523
+KO: 고고고글
+
+## gItemsInfo | src/data/items.h:14524
+KO: 고고고글
+
+## gItemsInfo | src/data/items.h:14540
+KO: 데봉스코프
+
+## gItemsInfo | src/data/items.h:14556
+KO: 지하열쇠
+
+## gItemsInfo | src/data/items.h:14559
+KO: 금빛지하통로에 있는\n문을 여는 열쇠.
+
+## gItemsInfo | src/data/items.h:14578
+KO: 탐지기
+
+## gItemsInfo | src/data/items.h:14594
+KO: 창고열쇠
+
+## gItemsInfo | src/data/items.h:14610
+KO: 1호실열쇠
+
+## gItemsInfo | src/data/items.h:14611
+KO: 1호실열쇠
+
+## gItemsInfo | src/data/items.h:14627
+KO: 2호실열쇠
+
+## gItemsInfo | src/data/items.h:14628
+KO: 2호실열쇠
+
+## gItemsInfo | src/data/items.h:14644
+KO: 4호실열쇠
+
+## gItemsInfo | src/data/items.h:14645
+KO: 4호실열쇠
+
+## gItemsInfo | src/data/items.h:14661
+KO: 6호실열쇠
+
+## gItemsInfo | src/data/items.h:14662
+KO: 6호실열쇠
+
+## gItemsInfo | src/data/items.h:14678
+KO: 운석
+
+## gItemsInfo | src/data/items.h:14681
+KO: 탄생의 섬에서 발견된 운석.
+
+## gItemsInfo | src/data/items.h:14699
+KO: 마그마단엠블럼
+
+## gItemsInfo | src/data/items.h:14715
+KO: 콘테스트패스
+
+## gItemsInfo | src/data/items.h:14716
+KO: 콘테스트패스
+
+## gItemsInfo | src/data/items.h:14718
+KO: 포켓몬콘테스트에\n참가할 수 있는 패스.
+
+## gItemsInfo | src/data/items.h:14731
+KO: 전해줄물건
+
+## gItemsInfo | src/data/items.h:14747
+KO: 비밀의열쇠
+
+## gItemsInfo | src/data/items.h:14763
+KO: 교환권
+
+## gItemsInfo | src/data/items.h:14779
+KO: 금틀니
+
+## gItemsInfo | src/data/items.h:14780
+KO: 금틀니
+
+## gItemsInfo | src/data/items.h:14796
+KO: 카드키
+
+## gItemsInfo | src/data/items.h:14799
+KO: 라디오타워의 셔터를\n여는 카드식 열쇠.
+
+## gItemsInfo | src/data/items.h:14818
+KO: 엘리베이터열쇠
+
+## gItemsInfo | src/data/items.h:14834
+KO: 실프스코프
+
+## gItemsInfo | src/data/items.h:14850
+KO: 트라이패스
+
+## gItemsInfo | src/data/items.h:14851
+KO: 트라이패스
+
+## gItemsInfo | src/data/items.h:14867
+KO: 레인보우패스
+
+## gItemsInfo | src/data/items.h:14868
+KO: 레인보우패스
+
+## gItemsInfo | src/data/items.h:14884
+KO: 차
+
+## gItemsInfo | src/data/items.h:14885
+KO: 차
+
+## gItemsInfo | src/data/items.h:14901
+KO: 루비
+
+## gItemsInfo | src/data/items.h:14902
+KO: 루비
+
+## gItemsInfo | src/data/items.h:14918
+KO: 사파이어
+
+## gItemsInfo | src/data/items.h:14936
+KO: 특성가드
+
+## gItemsInfo | src/data/items.h:14939
+KO: 귀엽고 개성적인 방패.\n지니게 하면 상대에 의해\n특성이 바뀌지 않는다.
+
+## gItemsInfo | src/data/items.h:14954
+KO: 클리어참
+
+## gItemsInfo | src/data/items.h:14957
+KO: 지니게 하면 상대의\n기술이나 특성으로 능력이\n떨어지는 것을 막는다.
+
+## gItemsInfo | src/data/items.h:14972
+KO: 펀치글러브
+
+## gItemsInfo | src/data/items.h:14975
+KO: 지니게 하면 펀치 기술의\n위력이 올라가고 상대에게\n접촉하지 않게 된다.
+
+## gItemsInfo | src/data/items.h:14990
+KO: 은밀망토
+
+## gItemsInfo | src/data/items.h:14993
+KO: 지니게 하면 상대 기술의\n추가 효과를 받지 않게\n해 주는 후드 달린 망토.
+
+## gItemsInfo | src/data/items.h:15008
+KO: 속임수주사위
+
+## gItemsInfo | src/data/items.h:15009
+KO: 속임수주사위
+
+## gItemsInfo | src/data/items.h:15012
+KO: 지니게 하면 연속\n기술의 공격 횟수가\n많아지는 속임수 주사위.
+
+## gItemsInfo | src/data/items.h:15027
+KO: 축복받은갑옷
+
+## gItemsInfo | src/data/items.h:15029
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 갑옷.\n축복의 감정이 담겨 있다.
+
+## gItemsInfo | src/data/items.h:15045
+KO: 부스트에너지
+
+## gItemsInfo | src/data/items.h:15046
+KO: 부스트에너지
+
+## gItemsInfo | src/data/items.h:15049
+KO: 특정 특성을 가진 포켓몬의\n능력을 상승시키는\n에너지가 든 캡슐.
+
+## gItemsInfo | src/data/items.h:15064
+KO: 큰죽순
+
+## gItemsInfo | src/data/items.h:15066
+KO: 크고 진귀한 죽순.\n일부 미식가 사이에서는\n매우 인기가 높다.
+
+## gItemsInfo | src/data/items.h:15081
+KO: 모으령의코인
+
+## gItemsInfo | src/data/items.h:15083
+KO: 포켓몬이 우연히 떨어뜨린\n유실물. 모으령이\n소중하게 모으고 있다.
+
+## gItemsInfo | src/data/items.h:15097
+KO: 대장의징표
+
+## gItemsInfo | src/data/items.h:15099
+KO: 오래된 날붙이 조각.\n자망칼 무리를 통솔하는\n절각참만이 가지고 있다.
+
+## gItemsInfo | src/data/items.h:15113
+KO: 저주받은갑옷
+
+## gItemsInfo | src/data/items.h:15115
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 갑옷.\n저주의 감정이 담겨 있다.
+
+## gItemsInfo | src/data/items.h:15131
+KO: 흉내허브
+
+## gItemsInfo | src/data/items.h:15134
+KO: 지니게 하면 상대의 능력이\n올라갔을 때 한 번만\n똑같이 능력을 올린다.
+
+## gItemsInfo | src/data/items.h:15149
+KO: 악의 족자
+
+## gItemsInfo | src/data/items.h:15150
+KO: 악의 족자
+
+## gItemsInfo | src/data/items.h:15168
+KO: 물의 족자
+
+## gItemsInfo | src/data/items.h:15169
+KO: 물의 족자
+
+## gItemsInfo | src/data/items.h:15187
+KO: 테라스탈오브
+
+## gItemsInfo | src/data/items.h:15203
+KO: 작은죽순
+
+## gItemsInfo | src/data/items.h:15205
+KO: 작고 진귀한 죽순.\n일부 미식가 사이에서는\n매우 인기가 높다.
+
+## gItemsInfo | src/data/items.h:15220
+KO: 테라피스 벌레
+
+## gItemsInfo | src/data/items.h:15236
+KO: 테라피스 악
+
+## gItemsInfo | src/data/items.h:15252
+KO: 테라피스 드래곤
+
+## gItemsInfo | src/data/items.h:15268
+KO: 테라피스 전기
+
+## gItemsInfo | src/data/items.h:15284
+KO: 테라피스 페어리
+
+## gItemsInfo | src/data/items.h:15300
+KO: 테라피스 격투
+
+## gItemsInfo | src/data/items.h:15316
+KO: 테라피스 불꽃
+
+## gItemsInfo | src/data/items.h:15332
+KO: 테라피스 비행
+
+## gItemsInfo | src/data/items.h:15348
+KO: 테라피스 고스트
+
+## gItemsInfo | src/data/items.h:15364
+KO: 테라피스 풀
+
+## gItemsInfo | src/data/items.h:15380
+KO: 테라피스 땅
+
+## gItemsInfo | src/data/items.h:15396
+KO: 테라피스 얼음
+
+## gItemsInfo | src/data/items.h:15412
+KO: 테라피스 노말
+
+## gItemsInfo | src/data/items.h:15428
+KO: 테라피스 독
+
+## gItemsInfo | src/data/items.h:15444
+KO: 테라피스 에스퍼
+
+## gItemsInfo | src/data/items.h:15460
+KO: 테라피스 바위
+
+## gItemsInfo | src/data/items.h:15476
+KO: 테라피스 강철
+
+## gItemsInfo | src/data/items.h:15492
+KO: 테라피스 물
+
+## gItemsInfo | src/data/items.h:15508
+KO: 큰금강옥
+
+## gItemsInfo | src/data/items.h:15527
+KO: 큰백금옥
+
+## gItemsInfo | src/data/items.h:15546
+KO: 큰백옥
+
+## gItemsInfo | src/data/items.h:15565
+KO: 검은휘석
+
+## gItemsInfo | src/data/items.h:15567
+KO: 깨면 예리한 날이 서는\n유리 같은 검은 돌. 어떤\n포켓몬이 좋아한다.
+
+## gItemsInfo | src/data/items.h:15583
+KO: 연결의끈
+
+## gItemsInfo | src/data/items.h:15601
+KO: 피트블록
+
+## gItemsInfo | src/data/items.h:15603
+KO: 진흙 같은 석탄 덩어리.\n말리면 연료로 쓸 수 있다.\n어떤 포켓몬이 좋아한다.
+
+## gItemsInfo | src/data/items.h:15619
+KO: 분노의유전자
+
+## gItemsInfo | src/data/items.h:15637
+KO: 요정의깃털
+
+## gItemsInfo | src/data/items.h:15657
+KO: 꿀맛사과
+
+## gItemsInfo | src/data/items.h:15675
+KO: 범작찻잔
+
+## gItemsInfo | src/data/items.h:15693
+KO: 걸작찻잔
+
+## gItemsInfo | src/data/items.h:15711
+KO: 주춧돌의가면
+
+## gItemsInfo | src/data/items.h:15729
+KO: 우물의가면
+
+## gItemsInfo | src/data/items.h:15747
+KO: 화덕의가면
+
+## gItemsInfo | src/data/items.h:15765
+KO: 체력떡
+
+## gItemsInfo | src/data/items.h:15766
+KO: 체력떡
+
+## gItemsInfo | src/data/items.h:15783
+KO: 근력떡
+
+## gItemsInfo | src/data/items.h:15784
+KO: 근력떡
+
+## gItemsInfo | src/data/items.h:15802
+KO: 저항력떡
+
+## gItemsInfo | src/data/items.h:15803
+KO: 저항력떡
+
+## gItemsInfo | src/data/items.h:15821
+KO: 지력떡
+
+## gItemsInfo | src/data/items.h:15822
+KO: 지력떡
+
+## gItemsInfo | src/data/items.h:15840
+KO: 정신력떡
+
+## gItemsInfo | src/data/items.h:15841
+KO: 정신력떡
+
+## gItemsInfo | src/data/items.h:15859
+KO: 순발력떡
+
+## gItemsInfo | src/data/items.h:15860
+KO: 순발력떡
+
+## gItemsInfo | src/data/items.h:15878
+KO: 새출발경단
+
+## gItemsInfo | src/data/items.h:15879
+KO: 새출발경단
+
+## gItemsInfo | src/data/items.h:15897
+KO: 반짝이는부적
+
+## gItemsInfo | src/data/items.h:15913
+KO: 복합금속
+
+## gItemsInfo | src/data/items.h:15930
+KO: 테라피스 스텔라
+
+## gItemsInfo | src/data/items.h:15946
+KO: 축복시티머핀
+
+## gItemsInfo | src/data/items.h:15965
+KO: 회복약
+
+## gItemsInfo | src/data/items.h:15966
+KO: 회복약
+
+## gItemsInfo | src/data/items.h:15985
+KO: 좋은회복약
+
+## gItemsInfo | src/data/items.h:15986
+KO: 좋은회복약
+
+## gItemsInfo | src/data/items.h:16009
+KO: 최고회복약
+
+## gItemsInfo | src/data/items.h:16010
+KO: 최고회복약
+
+## gItemsInfo | src/data/items.h:16033
+KO: 회피의비약
+
+## gItemsInfo | src/data/items.h:16056
+KO: 방어의비약
+
+## gItemsInfo | src/data/items.h:16080
+KO: 공격의비약
+
+## gItemsInfo | src/data/items.h:16104
+KO: 공격방어의비약
+
+## gItemsInfo | src/data/items.h:16128
+KO: 선택만두
+
+## gItemsInfo | src/data/items.h:16142
+KO: 교환사탕
+
+## gItemsInfo | src/data/items.h:16156
+KO: 두번양념무
+
+## gItemsInfo | src/data/items.h:16157
+KO: 두번양념무
+
+## gItemsInfo | src/data/items.h:16171
+KO: 포켓시인형
+
+## gItemsInfo | src/data/items.h:16189
+KO: GS볼
+
+## gItemsInfo | src/data/items.h:16191
+KO: 금색과 은색 무늬가\n있는 이상한 몬스터볼.
+
+## gItemsInfo | src/data/items.h:16205
+KO: 무럭무럭비료
+
+## gItemsInfo | src/data/items.h:16220
+KO: 학습장치S
+
+## gItemsInfo | src/data/items.h:16223
+KO: 지니고 있는 것만으로도\n경험치를 나누어\n받을 수 있다.
+
+## gItemsInfo | src/data/items.h:16236
+KO: 힐링하트
+
+## gItemsInfo | src/data/items.h:16253
+KO: 무한스프레이
+
+## gItemsInfo | src/data/items.h:16269
+KO: 이상한사탕상자
+
+## gItemsInfo | src/data/items.h:16271
+KO: 이상한사탕을 아무리 꺼내도\n줄어들지 않는 상자.
+
+## gItemsInfo | src/data/items.h:16284
+KO: 크리스탈방울
+
+## gItemsInfo | src/data/items.h:16286
+KO: 마음이 편안해지는 음색이\n들리는 아주 고풍스런 방울.
+
+## gItemsInfo | src/data/items.h:16299
+KO: 분실물
+
+## gItemsInfo | src/data/items.h:16301
+KO: 흉내내기 아가씨가\n잃어버린 삐삐인형.
+
+## gItemsInfo | src/data/items.h:16314
+KO: 기계부품
+
+## gItemsInfo | src/data/items.h:16316
+KO: 발전소에서 도둑맞은\n발전기의 중요한 부품.
+
+## gItemsInfo | src/data/items.h:16329
+KO: 이상한알
+
+## gItemsInfo | src/data/items.h:16331
+KO: 포켓몬 할아버지로부터\n받은 이상한 모양의 알.\n어떤 알인지 모른다.
+
+## gItemsInfo | src/data/items.h:16345
+KO: 리니어패스
+
+## gItemsInfo | src/data/items.h:16347
+KO: 리니어 기차에 탈 때\n필요한 티켓. 언제든지\n무제한으로 이용 가능.
+
+## gItemsInfo | src/data/items.h:16361
+KO: 무지갯빛날개
+
+## gItemsInfo | src/data/items.h:16363
+KO: 무지갯빛으로\n빛나는 이상한 날개.
+
+## gItemsInfo | src/data/items.h:16376
+KO: 빨간비늘
+
+## gItemsInfo | src/data/items.h:16378
+KO: 분노의 호수에 나타난\n빨간 갸라도스의 비늘.\n불꽃처럼 빨갛게 빛난다.
+
+## gItemsInfo | src/data/items.h:16392
+KO: 비전신약
+
+## gItemsInfo | src/data/items.h:16394
+KO: 진청시티의 약국에서 받은\n어떤 포켓몬이라도 금방\n건강해지는 대단한 약.
+
+## gItemsInfo | src/data/items.h:16408
+KO: 은빛날개
+
+## gItemsInfo | src/data/items.h:16410
+KO: 은빛으로 빛나는 신비한 날개.
+
+## gItemsInfo | src/data/items.h:16422
+KO: 해명의방울
+
+## gItemsInfo | src/data/items.h:16424
+KO: 마음이 편안해지는 음색이\n들리는 아주 고풍스런 방울.
+
+## gItemsInfo | src/data/items.h:16437
+KO: 라디오
+
+## gItemsInfo | src/data/items.h:16453
+KO: 꼬부기물뿌리개
+
+## gItemsInfo | src/data/items.h:16455
+KO: 식물이나 꼬지모에게 물을\n주는 데 쓰는 물뿌리개.
+
+## gItemsInfo | src/data/items.h:16468
+KO: 1호실열쇠
+
+## gItemsInfo | src/data/items.h:16484
+KO: 2호실열쇠
+
+## gItemsInfo | src/data/items.h:16500
+KO: 4호실열쇠
+
+## gItemsInfo | src/data/items.h:16516
+KO: 6호실열쇠
+
+## gItemsInfo | src/data/items.h:16532
+KO: 자뭉열매
+
+## gItemsInfo | src/data/items.h:16577
+KO: 천계의피리
+
+## gItemsInfo | src/data/items.h:16579
+KO: 이 세상 것이 아닌 듯한\n음색의 피리. 언제 누가\n만들었는지 모른다.
+

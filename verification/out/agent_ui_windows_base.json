@@ -1,0 +1,6483 @@
+{
+ "src/apprentice.c": {
+  "winTemplate": [
+   {
+    "bg": "CreateWindowTemplate(0, left + 1, top + 1, width, height, 15, 100);\n    windowId = AddWindow(&winTemplate);\n    PutWindowTilemap(windowId);\n    CopyWindowToVram(windowId, COPYWIN_FULL);\n    return windowId;\n}\nstatic void RemoveAndHideWindow(u8 windowId)\n{\n    ClearStdWindowAndFrameToTransparent(windowId, 1);\n    RemoveWindow(windowId);\n}\nstatic void CreateChooseAnswerTask(bool8 noBButton",
+    "tilemapLeft": "u8 answers",
+    "tilemapTop": "u8 windowId)\n{\n    u8 taskId = CreateTask(Task_ChooseAnswer, 80);\n    gTasks[taskId].data[4] = noBButton;\n    if (answers > 3)\n        gTasks[taskId].data[5] = 1;\n    else\n        gTasks[taskId].data[5] = 0;\n    gTasks[taskId].data[6] = windowId;\n}\nvoid CallApprenticeFunction(void)\n{\n    sApprenticeFunctions[gSpecialVar_0x8004]();\n}\nstatic void Script_ResetPlayerApprentice(void)\n{\n    u8 i;\n    SetApprenticeId();\n    gSaveBlock2Ptr->playerApprentice.lvlMode = 0;\n    gSaveBlock2Ptr->playerApprentice.questionsAnswered = 0;\n    gSaveBlock2Ptr->playerApprentice.leadMonId = 0;\n    gSaveBlock2Ptr->playerApprentice.party = 0;\n    for (i = 0; i < (6 / 2); i++)\n        gSaveBlock2Ptr->playerApprentice.speciesIds[i] = 0;\n    for (i = 0; i < 9; i++)\n    {\n        gSaveBlock2Ptr->playerApprentice.questions[i].questionId = 0;\n        gSaveBlock2Ptr->playerApprentice.questions[i].monId = 0;\n        gSaveBlock2Ptr->playerApprentice.questions[i].moveSlot = 0;\n        gSaveBlock2Ptr->playerApprentice.questions[i].suggestedChange = 0;\n        gSaveBlock2Ptr->playerApprentice.questions[i].data = 0;\n    }"
+   }
+  ]
+ },
+ "src/battle_bg.c": {
+  "sStandardBattleWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 144,
+    "idx": "0"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 35,
+    "width": 14,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 448,
+    "idx": "1"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 17,
+    "tilemapTop": 35,
+    "width": 12,
+    "height": 4,
+    "paletteNum": 5,
+    "baseBlock": 400,
+    "idx": "2"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 55,
+    "width": 16,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 768,
+    "idx": "3"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 55,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 792,
+    "idx": "4"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 57,
+    "width": 16,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 808,
+    "idx": "5"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 57,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 832,
+    "idx": "6"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 55,
+    "width": 4,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 656,
+    "idx": "7"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 57,
+    "width": 0,
+    "height": 0,
+    "paletteNum": 5,
+    "baseBlock": 664,
+    "idx": "8"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 25,
+    "tilemapTop": 55,
+    "width": 4,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 664,
+    "idx": "9"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 57,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 672,
+    "idx": "10"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 55,
+    "width": 8,
+    "height": 4,
+    "paletteNum": 5,
+    "baseBlock": 688,
+    "idx": "11"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 26,
+    "tilemapTop": 9,
+    "width": 3,
+    "height": 4,
+    "paletteNum": 5,
+    "baseBlock": 256,
+    "idx": "12"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 19,
+    "tilemapTop": 8,
+    "width": 10,
+    "height": 11,
+    "paletteNum": 5,
+    "baseBlock": 256,
+    "idx": "13"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 18,
+    "tilemapTop": 0,
+    "width": 12,
+    "height": 3,
+    "paletteNum": 6,
+    "baseBlock": 366,
+    "idx": "14"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 3,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 32,
+    "idx": "15"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 2,
+    "tilemapTop": 3,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 64,
+    "idx": "16"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 2,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 32,
+    "idx": "17"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 2,
+    "tilemapTop": 2,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 64,
+    "idx": "18"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 6,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 96,
+    "idx": "19"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 2,
+    "tilemapTop": 6,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 128,
+    "idx": "20"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 2,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 160,
+    "idx": "21"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 4,
+    "tilemapTop": 2,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 160,
+    "idx": "22"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 19,
+    "tilemapTop": 2,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 176,
+    "idx": "23"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 47,
+    "width": 18,
+    "height": 6,
+    "paletteNum": 5,
+    "baseBlock": 848,
+    "idx": "24"
+   },
+   {
+    "bg": 255,
+    "idx": 25
+   }
+  ],
+  "sKantoTutorialBattleWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 144,
+    "idx": "0"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 35,
+    "width": 14,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 448,
+    "idx": "1"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 17,
+    "tilemapTop": 35,
+    "width": 12,
+    "height": 4,
+    "paletteNum": 5,
+    "baseBlock": 400,
+    "idx": "2"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 55,
+    "width": 16,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 768,
+    "idx": "3"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 55,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 792,
+    "idx": "4"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 57,
+    "width": 16,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 808,
+    "idx": "5"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 57,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 832,
+    "idx": "6"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 55,
+    "width": 4,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 656,
+    "idx": "7"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 57,
+    "width": 0,
+    "height": 0,
+    "paletteNum": 5,
+    "baseBlock": 664,
+    "idx": "8"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 25,
+    "tilemapTop": 55,
+    "width": 4,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 664,
+    "idx": "9"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 57,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 672,
+    "idx": "10"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 55,
+    "width": 8,
+    "height": 4,
+    "paletteNum": 5,
+    "baseBlock": 688,
+    "idx": "11"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 26,
+    "tilemapTop": 9,
+    "width": 3,
+    "height": 4,
+    "paletteNum": 5,
+    "baseBlock": 256,
+    "idx": "12"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 19,
+    "tilemapTop": 8,
+    "width": 10,
+    "height": 11,
+    "paletteNum": 5,
+    "baseBlock": 256,
+    "idx": "13"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 18,
+    "tilemapTop": 0,
+    "width": 12,
+    "height": 3,
+    "paletteNum": 6,
+    "baseBlock": 366,
+    "idx": "14"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 3,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 32,
+    "idx": "15"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 2,
+    "tilemapTop": 3,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 64,
+    "idx": "16"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 2,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 32,
+    "idx": "17"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 2,
+    "tilemapTop": 2,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 64,
+    "idx": "18"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 6,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 96,
+    "idx": "19"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 2,
+    "tilemapTop": 6,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 128,
+    "idx": "20"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 2,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 160,
+    "idx": "21"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 4,
+    "tilemapTop": 2,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 160,
+    "idx": "22"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 19,
+    "tilemapTop": 2,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 176,
+    "idx": "23"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 47,
+    "width": 18,
+    "height": 6,
+    "paletteNum": 5,
+    "baseBlock": 848,
+    "idx": "24"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 7,
+    "baseBlock": 144,
+    "idx": "25"
+   },
+   {
+    "bg": 255,
+    "idx": 26
+   }
+  ],
+  "sBattleArenaWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 144,
+    "idx": "0"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 35,
+    "width": 14,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 448,
+    "idx": "1"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 17,
+    "tilemapTop": 35,
+    "width": 12,
+    "height": 4,
+    "paletteNum": 5,
+    "baseBlock": 400,
+    "idx": "2"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 55,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 768,
+    "idx": "3"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 55,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 784,
+    "idx": "4"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 57,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 800,
+    "idx": "5"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 57,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 816,
+    "idx": "6"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 55,
+    "width": 4,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 656,
+    "idx": "7"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 57,
+    "width": 0,
+    "height": 0,
+    "paletteNum": 5,
+    "baseBlock": 664,
+    "idx": "8"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 25,
+    "tilemapTop": 55,
+    "width": 4,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 664,
+    "idx": "9"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 57,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 672,
+    "idx": "10"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 55,
+    "width": 8,
+    "height": 4,
+    "paletteNum": 5,
+    "baseBlock": 688,
+    "idx": "11"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 26,
+    "tilemapTop": 9,
+    "width": 3,
+    "height": 4,
+    "paletteNum": 5,
+    "baseBlock": 256,
+    "idx": "12"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 19,
+    "tilemapTop": 8,
+    "width": 10,
+    "height": 11,
+    "paletteNum": 5,
+    "baseBlock": 256,
+    "idx": "13"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 18,
+    "tilemapTop": 0,
+    "width": 12,
+    "height": 3,
+    "paletteNum": 6,
+    "baseBlock": 366,
+    "idx": "14"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 6,
+    "tilemapTop": 1,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 256,
+    "idx": "15"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 14,
+    "tilemapTop": 1,
+    "width": 2,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 272,
+    "idx": "16"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 16,
+    "tilemapTop": 1,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 276,
+    "idx": "17"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 4,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 292,
+    "idx": "18"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 6,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 304,
+    "idx": "19"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 8,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 316,
+    "idx": "20"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 8,
+    "tilemapTop": 11,
+    "width": 14,
+    "height": 2,
+    "paletteNum": 5,
+    "baseBlock": 328,
+    "idx": "21"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 7,
+    "baseBlock": 144,
+    "idx": "22"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 47,
+    "width": 18,
+    "height": 6,
+    "paletteNum": 5,
+    "baseBlock": 848,
+    "idx": "24"
+   },
+   {
+    "bg": 255,
+    "idx": 24
+   }
+  ]
+ },
+ "src/battle_debug.c": {
+  "sMainListWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 3,
+    "width": 9,
+    "height": 12,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ],
+  "sSecondaryListWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 3,
+    "width": 20,
+    "height": 16,
+    "paletteNum": 15,
+    "baseBlock": 109
+   }
+  ],
+  "sModifyWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 25,
+    "tilemapTop": 2,
+    "width": 4,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 429
+   }
+  ],
+  "sBattlerWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 10,
+    "tilemapTop": 0,
+    "width": 14,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 437
+   }
+  ]
+ },
+ "src/battle_dome.c": {
+  "sTourneyTreeWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 3,
+    "width": 8,
+    "height": 16,
+    "paletteNum": 15,
+    "baseBlock": 16,
+    "idx": "TOURNEYWIN_NAMES_LEFT"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 3,
+    "width": 8,
+    "height": 16,
+    "paletteNum": 15,
+    "baseBlock": 144,
+    "idx": "TOURNEYWIN_NAMES_RIGHT"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 8,
+    "tilemapTop": 1,
+    "width": 14,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 272,
+    "idx": "TOURNEYWIN_TITLE"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ],
+  "sInfoCardWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 2,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_TRAINER_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 16,
+    "tilemapTop": 5,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 53,
+    "idx": "WIN_TRAINER_MON1_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 19,
+    "tilemapTop": 7,
+    "width": 9,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 69,
+    "idx": "WIN_TRAINER_MON2_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 16,
+    "tilemapTop": 10,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 96,
+    "idx": "WIN_TRAINER_MON3_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 12,
+    "width": 26,
+    "height": 7,
+    "paletteNum": 15,
+    "baseBlock": 112,
+    "idx": "WIN_TRAINER_FLAVOR_TEXT"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 5,
+    "tilemapTop": 2,
+    "width": 23,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 294,
+    "idx": "WIN_MATCH_NUMBER"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 5,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 340,
+    "idx": "WIN_MATCH_TRAINER_NAME_LEFT"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 20,
+    "tilemapTop": 5,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 356,
+    "idx": "WIN_MATCH_TRAINER_NAME_RIGHT"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 16,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 372,
+    "idx": "WIN_MATCH_WIN_TEXT"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 2,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_TRAINER_NAME + NUM_INFO_CARD_WINDOWS"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 16,
+    "tilemapTop": 5,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 53,
+    "idx": "WIN_TRAINER_MON1_NAME + NUM_INFO_CARD_WINDOWS"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 19,
+    "tilemapTop": 7,
+    "width": 9,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 69,
+    "idx": "WIN_TRAINER_MON2_NAME + NUM_INFO_CARD_WINDOWS"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 16,
+    "tilemapTop": 10,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 96,
+    "idx": "WIN_TRAINER_MON3_NAME + NUM_INFO_CARD_WINDOWS"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 12,
+    "width": 26,
+    "height": 7,
+    "paletteNum": 15,
+    "baseBlock": 112,
+    "idx": "WIN_TRAINER_FLAVOR_TEXT + NUM_INFO_CARD_WINDOWS"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 5,
+    "tilemapTop": 2,
+    "width": 23,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 294,
+    "idx": "WIN_MATCH_NUMBER + NUM_INFO_CARD_WINDOWS"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 5,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 340,
+    "idx": "WIN_MATCH_TRAINER_NAME_LEFT + NUM_INFO_CARD_WINDOWS"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 20,
+    "tilemapTop": 5,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 356,
+    "idx": "WIN_MATCH_TRAINER_NAME_RIGHT + NUM_INFO_CARD_WINDOWS"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 16,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 372,
+    "idx": "WIN_MATCH_WIN_TEXT + NUM_INFO_CARD_WINDOWS"
+   },
+   {
+    "bg": 255,
+    "idx": 18
+   }
+  ]
+ },
+ "src/battle_factory_screen.c": {
+  "sSelect_WindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 2,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "SELECT_WIN_TITLE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 19,
+    "tilemapTop": 2,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 14,
+    "baseBlock": 25,
+    "idx": "SELECT_WIN_SPECIES"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 15,
+    "width": 20,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 47,
+    "idx": "SELECT_WIN_INFO"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 14,
+    "width": 8,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 107,
+    "idx": "SELECT_WIN_OPTIONS"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 14,
+    "width": 8,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 155,
+    "idx": "SELECT_WIN_YES_NO"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 15,
+    "tilemapTop": 0,
+    "width": 15,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 187,
+    "idx": "SELECT_WIN_MON_CATEGORY"
+   },
+   {
+    "bg": 255,
+    "idx": 6
+   }
+  ],
+  "sSwap_WindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 2,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "SWAP_WIN_TITLE"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 19,
+    "tilemapTop": 2,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 14,
+    "baseBlock": 25,
+    "idx": "SWAP_WIN_SPECIES"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 15,
+    "width": 20,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 47,
+    "idx": "SWAP_WIN_INFO"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 14,
+    "width": 9,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 107,
+    "idx": "SWAP_WIN_OPTIONS"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 14,
+    "width": 8,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 161,
+    "idx": "SWAP_WIN_YES_NO"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 21,
+    "tilemapTop": 15,
+    "width": 9,
+    "height": 5,
+    "paletteNum": 14,
+    "baseBlock": 107,
+    "idx": "SWAP_WIN_ACTION_FADE"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 10,
+    "tilemapTop": 2,
+    "width": 4,
+    "height": 2,
+    "paletteNum": 14,
+    "baseBlock": 193,
+    "idx": "SWAP_WIN_UNUSED"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 19,
+    "tilemapTop": 2,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 201,
+    "idx": "SWAP_WIN_SPECIES_AT_FADE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 15,
+    "tilemapTop": 0,
+    "width": 15,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 223,
+    "idx": "SWAP_WIN_MON_CATEGORY"
+   },
+   {
+    "bg": 255,
+    "idx": 9
+   }
+  ]
+ },
+ "src/battle_interface.c": {
+  "sHealthboxWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 0
+   }
+  ],
+  "winTemplate": [
+   {
+    "bg": 0
+   }
+  ]
+ },
+ "src/battle_pyramid_bag.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 14,
+    "tilemapTop": 2,
+    "width": 15,
+    "height": 16,
+    "paletteNum": 15,
+    "baseBlock": 30,
+    "idx": "WIN_LIST"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 13,
+    "width": 14,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 270,
+    "idx": "WIN_INFO"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 354,
+    "idx": "WIN_MSG"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 24,
+    "tilemapTop": 17,
+    "width": 5,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 462,
+    "idx": "WIN_TOSS_NUM"
+   },
+   {
+    "bg": 255,
+    "idx": 4
+   }
+  ],
+  "sWindowTemplates_MenuActions": [
+   {
+    "bg": 1,
+    "tilemapLeft": 22,
+    "tilemapTop": 17,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 472,
+    "idx": "MENU_WIN_1x1"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 22,
+    "tilemapTop": 15,
+    "width": 7,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 472,
+    "idx": "MENU_WIN_1x2"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 15,
+    "tilemapTop": 15,
+    "width": 14,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 472,
+    "idx": "MENU_WIN_2x2"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 15,
+    "tilemapTop": 13,
+    "width": 14,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 472,
+    "idx": "MENU_WIN_2x3"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 24,
+    "tilemapTop": 15,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 472,
+    "idx": "MENU_WIN_YESNO"
+   }
+  ]
+ },
+ "src/battle_records.c": {
+  "sTrainerHillRecordsWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 1,
+    "width": 26,
+    "height": 18,
+    "paletteNum": 15,
+    "baseBlock": 20,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ],
+  "sLinkBattleRecordsWindow": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 1,
+    "width": 26,
+    "height": 17,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ]
+ },
+ "src/battle_script_commands.c": {
+  "sUnusedWinTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 3,
+    "width": 7,
+    "height": 15,
+    "paletteNum": 31,
+    "baseBlock": 63
+   }
+  ]
+ },
+ "src/berry_blender.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 6,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 14,
+    "baseBlock": 40,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 6,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 14,
+    "baseBlock": 54,
+    "idx": 1
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 12,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 14,
+    "baseBlock": 68,
+    "idx": 2
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 12,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 14,
+    "baseBlock": 82,
+    "idx": 3
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 96,
+    "idx": "WIN_MSG"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 5,
+    "tilemapTop": 3,
+    "width": 21,
+    "height": 14,
+    "paletteNum": 14,
+    "baseBlock": 96,
+    "idx": "WIN_RESULTS"
+   },
+   {
+    "bg": 255,
+    "idx": 6
+   }
+  ],
+  "sYesNoWindowTemplate_ContinuePlaying": [
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 9,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 204
+   }
+  ],
+  "sBlenderRecordWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 6,
+    "tilemapTop": 4,
+    "width": 18,
+    "height": 11,
+    "paletteNum": 15,
+    "baseBlock": 8
+   }
+  ]
+ },
+ "src/berry_crush.c": {
+  "sWindowTemplate_Rankings": [
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 4,
+    "width": 24,
+    "height": 13,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ],
+  "sWindowTemplates_PlayerNames": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 8,
+    "baseBlock": 1005,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 3,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 8,
+    "baseBlock": 987,
+    "idx": 1
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 6,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 8,
+    "baseBlock": 969,
+    "idx": 2
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 3,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 8,
+    "baseBlock": 951,
+    "idx": 3
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 6,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 8,
+    "baseBlock": 933,
+    "idx": 4
+   },
+   {
+    "bg": 255,
+    "idx": 5
+   }
+  ],
+  "sWindowTemplates_Results": [
+   {
+    "bg": 0,
+    "tilemapLeft": 5,
+    "tilemapTop": 2,
+    "width": 20,
+    "height": 16,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "STATE_RESULTS_PRESSES - STATE_RESULTS_PRESSES"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 5,
+    "tilemapTop": 2,
+    "width": 20,
+    "height": 16,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "STATE_RESULTS_RANDOM - STATE_RESULTS_PRESSES"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 4,
+    "tilemapTop": 2,
+    "width": 22,
+    "height": 16,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "STATE_RESULTS_CRUSHING - STATE_RESULTS_PRESSES"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ]
+ },
+ "src/berry_fix_program.c": {
+  "sBerryFixWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 4,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_TITLE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 11,
+    "width": 28,
+    "height": 8,
+    "paletteNum": 15,
+    "baseBlock": 53,
+    "idx": "WIN_MSG_BODY"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 8,
+    "width": 30,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 277,
+    "idx": "WIN_GAME_NAMES"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 8,
+    "tilemapTop": 0,
+    "width": 14,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 337,
+    "idx": "WIN_TURN_OFF_TITLE"
+   },
+   {
+    "bg": 255,
+    "idx": 4
+   }
+  ]
+ },
+ "src/berry_tag_screen.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 11,
+    "tilemapTop": 4,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 69,
+    "idx": "WIN_BERRY_NAME"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 11,
+    "tilemapTop": 7,
+    "width": 18,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 85,
+    "idx": "WIN_SIZE_FIRM"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 4,
+    "tilemapTop": 14,
+    "width": 25,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 157,
+    "idx": "WIN_DESC"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 0,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 257,
+    "idx": "WIN_BERRY_TAG"
+   },
+   {
+    "bg": 255,
+    "idx": 4
+   }
+  ]
+ },
+ "src/cable_club.c": {
+  "sWindowTemplate_LinkPlayerCount": [
+   {
+    "bg": 0,
+    "tilemapLeft": 16,
+    "tilemapTop": 11,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 293
+   }
+  ]
+ },
+ "src/challenge_menu.c": {
+  "sWinTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 30,
+    "height": 2,
+    "paletteNum": 1,
+    "baseBlock": 2,
+    "idx": "WIN_TOPBAR"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 3,
+    "width": 26,
+    "height": 10,
+    "paletteNum": 1,
+    "baseBlock": 62,
+    "idx": "WIN_OPTIONS"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 1,
+    "baseBlock": 500,
+    "idx": "WIN_DESCRIPTION"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 20,
+    "height": 4,
+    "paletteNum": 1,
+    "baseBlock": 604,
+    "idx": "WIN_CONFIRM_MSG"
+   },
+   {
+    "bg": 255,
+    "idx": 4
+   }
+  ],
+  "sConfirmSaveYesNoTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 24,
+    "tilemapTop": 15,
+    "width": 4,
+    "height": 4,
+    "paletteNum": 1,
+    "baseBlock": 688
+   }
+  ]
+ },
+ "src/clear_save_data_screen.c": {
+  "sClearSaveTextWindow": [
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 11,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ],
+  "sClearSaveYesNo": [
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 2,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 115,
+    "idx": 0
+   }
+  ]
+ },
+ "src/contest.c": {
+  "sContestWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 0,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 512,
+    "idx": "WIN_CONTESTANT0_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 5,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 536,
+    "idx": "WIN_CONTESTANT1_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 10,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 560,
+    "idx": "WIN_CONTESTANT2_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 15,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 584,
+    "idx": "WIN_CONTESTANT3_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 17,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 608,
+    "idx": "WIN_GENERAL_TEXT"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 31,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 676,
+    "idx": "WIN_MOVE0"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 33,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 694,
+    "idx": "WIN_MOVE1"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 35,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 712,
+    "idx": "WIN_MOVE2"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 37,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 730,
+    "idx": "WIN_MOVE3"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 16,
+    "tilemapTop": 31,
+    "width": 1,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 748,
+    "idx": "WIN_SLASH"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 35,
+    "width": 18,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 750,
+    "idx": "WIN_MOVE_DESCRIPTION"
+   },
+   {
+    "bg": 255,
+    "idx": 11
+   }
+  ]
+ },
+ "src/contest_painting.c": {
+  "sWindowTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 14,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ]
+ },
+ "src/contest_util.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 7,
+    "tilemapTop": 4,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 770,
+    "idx": 0
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 7,
+    "tilemapTop": 7,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 794,
+    "idx": 1
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 7,
+    "tilemapTop": 10,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 818,
+    "idx": 2
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 7,
+    "tilemapTop": 13,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 842,
+    "idx": 3
+   },
+   {
+    "bg": 255,
+    "idx": 4
+   }
+  ]
+ },
+ "src/credits_hns.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 9,
+    "width": 30,
+    "height": 12,
+    "paletteNum": 8,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ]
+ },
+ "src/daycare.c": {
+  "sDaycareLevelMenuWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 15,
+    "tilemapTop": 1,
+    "width": 14,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 8
+   }
+  ]
+ },
+ "src/decoration.c": {
+  "sDecorationWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 18,
+    "height": "2 * (size_t)(sizeof(sDecorationMainMenuActions) / sizeof((sDecorationMainMenuActions)[0]))",
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 13,
+    "height": 18,
+    "paletteNum": 13,
+    "baseBlock": 145,
+    "idx": 1
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 17,
+    "tilemapTop": 1,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 379,
+    "idx": 2
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 16,
+    "tilemapTop": 13,
+    "width": 13,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 403,
+    "idx": 3
+   }
+  ]
+ },
+ "src/dexnav.c": {
+  "sDexNavGuiWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 5,
+    "width": 9,
+    "height": 15,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WINDOW_INFO"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 4,
+    "tilemapTop": 0,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 200,
+    "idx": "WINDOW_REGISTERED"
+   },
+   {
+    "bg": 255,
+    "idx": 2
+   }
+  ]
+ },
+ "src/diploma.c": {
+  "sDiplomaWinTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 5,
+    "tilemapTop": 2,
+    "width": 20,
+    "height": 16,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ]
+ },
+ "src/dodrio_berry_picking.c": {
+  "sWindowTemplates_Records": [
+   {
+    "bg": 0,
+    "tilemapLeft": 5,
+    "tilemapTop": 1,
+    "width": 20,
+    "height": 11,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ],
+  "sWindowTemplate_Dummy": [
+   {
+    "bg": 255
+   }
+  ],
+  "sWindowTemplates_Results": [
+   {
+    "bg": "BG_INTERFACE",
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 28,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 19,
+    "idx": 0
+   },
+   {
+    "bg": "BG_INTERFACE",
+    "tilemapLeft": 1,
+    "tilemapTop": 5,
+    "width": 28,
+    "height": 14,
+    "paletteNum": 13,
+    "baseBlock": 75,
+    "idx": 1
+   }
+  ],
+  "sWindowTemplate_Prize": [
+   {
+    "bg": "BG_INTERFACE",
+    "tilemapLeft": 1,
+    "tilemapTop": 5,
+    "width": 28,
+    "height": 7,
+    "paletteNum": 13,
+    "baseBlock": 75
+   }
+  ],
+  "sWindowTemplates_PlayAgain": [
+   {
+    "bg": "BG_INTERFACE",
+    "tilemapLeft": 1,
+    "tilemapTop": 8,
+    "width": 19,
+    "height": 3,
+    "paletteNum": 13,
+    "baseBlock": 19,
+    "idx": "WIN_PLAY_AGAIN"
+   },
+   {
+    "bg": "BG_INTERFACE",
+    "tilemapLeft": 22,
+    "tilemapTop": 7,
+    "width": 6,
+    "height": 4,
+    "paletteNum": 13,
+    "baseBlock": 76,
+    "idx": "WIN_YES_NO"
+   }
+  ],
+  "sWindowTemplate_DroppedOut": [
+   {
+    "bg": "BG_INTERFACE",
+    "tilemapLeft": 4,
+    "tilemapTop": 6,
+    "width": 22,
+    "height": 5,
+    "paletteNum": 13,
+    "baseBlock": 19
+   }
+  ],
+  "sWindowTemplate_CommStandby": [
+   {
+    "bg": "BG_INTERFACE",
+    "tilemapLeft": 5,
+    "tilemapTop": 8,
+    "width": 19,
+    "height": 3,
+    "paletteNum": 13,
+    "baseBlock": 19
+   }
+  ]
+ },
+ "src/easy_chat.c": {
+  "sEasyChatWindowTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 6,
+    "tilemapTop": 0,
+    "width": 18,
+    "height": 2,
+    "paletteNum": 10,
+    "baseBlock": 16,
+    "idx": "WIN_TITLE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 15,
+    "width": 24,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 10,
+    "idx": "WIN_MSG"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 0,
+    "width": 28,
+    "height": 32,
+    "paletteNum": 3,
+    "baseBlock": 0,
+    "idx": "WIN_INPUT_SELECT"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ],
+  "sEasyChatYesNoWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 9,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 106
+   }
+  ]
+ },
+ "src/egg_hatch.c": {
+  "sWinTemplates_EggHatch": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 64,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ],
+  "sYesNoWinTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 9,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 424
+   }
+  ]
+ },
+ "src/field_name_box.c": {
+  "template": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 13,
+    "width": "winWidth",
+    "height": 2,
+    "paletteNum": "matchCall ? 14 : 15",
+    "baseBlock": "tileNum"
+   }
+  ]
+ },
+ "src/field_region_map.c": {
+  "sFieldRegionMapWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 17,
+    "tilemapTop": 17,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_MAPSEC_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 1,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 25,
+    "idx": "WIN_TITLE"
+   },
+   {
+    "bg": 255,
+    "idx": 2
+   }
+  ]
+ },
+ "src/field_screen_effect.c": {
+  "sWindowTemplate_WhiteoutText": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 5,
+    "width": 30,
+    "height": 11,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ]
+ },
+ "src/field_specials.c": {
+  "sWindowTemplate_ElevatorFloor": [
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 1,
+    "width": 8,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 8
+   }
+  ],
+  "sBattlePoints_WindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 8
+   }
+  ],
+  "sFrontierExchangeCorner_ItemIconWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 9,
+    "width": 4,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 20
+   }
+  ],
+  "sBattleFrontierTutor_WindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 7,
+    "width": 12,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 28
+   }
+  ],
+  "sElevatorCurrentFloorWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 1,
+    "width": 7,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 8
+   }
+  ]
+ },
+ "src/frontier_pass.c": {
+  "sPassWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 3,
+    "width": 12,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WINDOW_EARNED_SYMBOLS"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 10,
+    "width": 12,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 38,
+    "idx": "WINDOW_BATTLE_RECORD"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 13,
+    "width": 12,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 75,
+    "idx": "WINDOW_BATTLE_POINTS"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 18,
+    "width": 30,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 124,
+    "idx": "WINDOW_DESCRIPTION"
+   },
+   {
+    "bg": 255,
+    "idx": 4
+   }
+  ],
+  "sMapWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 1,
+    "width": 15,
+    "height": 5,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "MAP_WINDOW_UNUSED"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 20,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 14,
+    "paletteNum": 15,
+    "baseBlock": 77,
+    "idx": "MAP_WINDOW_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 16,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 218,
+    "idx": "MAP_WINDOW_DESCRIPTION"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ]
+ },
+ "src/frontier_util.c": {
+  "sFrontierResultsWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 28,
+    "height": 18,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ],
+  "sLinkContestResultsWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 2,
+    "width": 26,
+    "height": 15,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ],
+  "sRankingHallRecordsWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 1,
+    "width": 26,
+    "height": 17,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ],
+  "sBannedSpeciesWindowTemplateMain": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 12,
+    "height": 12,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ]
+ },
+ "src/hall_of_fame.c": {
+  "sHof_WindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 2,
+    "width": 14,
+    "height": 6,
+    "paletteNum": 14,
+    "baseBlock": 1
+   }
+  ]
+ },
+ "src/hall_of_fame_frlg.c": {
+  "sWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 2,
+    "width": 17,
+    "height": 6,
+    "paletteNum": 13,
+    "baseBlock": 1
+   }
+  ]
+ },
+ "src/help_window.c": {
+  "sHelpWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 3,
+    "width": 26,
+    "height": 14,
+    "paletteNum": 15,
+    "baseBlock": 8
+   }
+  ]
+ },
+ "src/intro_frlg.c": {
+  "sWindowTemplates": [
+   {
+    "bg": "BG_GF_TEXT_LOGO",
+    "tilemapLeft": 6,
+    "tilemapTop": 4,
+    "width": 18,
+    "height": 9,
+    "paletteNum": 13,
+    "baseBlock": 0,
+    "idx": "WIN_GF_TEXT_LOGO"
+   },
+   {
+    "bg": 255,
+    "idx": "WIN_COUNT"
+   }
+  ]
+ },
+ "src/intro_hns.c": {
+  "sWindowTemplates": [
+   {
+    "bg": "BG_GF_TEXT_LOGO",
+    "tilemapLeft": 6,
+    "tilemapTop": 4,
+    "width": 18,
+    "height": 9,
+    "paletteNum": 13,
+    "baseBlock": 0,
+    "idx": "WIN_GF_TEXT_LOGO"
+   },
+   {
+    "bg": 255,
+    "idx": "WIN_COUNT"
+   }
+  ]
+ },
+ "src/item_menu.c": {
+  "sDefaultBagWindows": [
+   {
+    "bg": 0,
+    "tilemapLeft": 14,
+    "tilemapTop": 2,
+    "width": 15,
+    "height": 16,
+    "paletteNum": 1,
+    "baseBlock": 39,
+    "idx": "WIN_ITEM_LIST"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 13,
+    "width": 14,
+    "height": 6,
+    "paletteNum": 1,
+    "baseBlock": 279,
+    "idx": "WIN_DESCRIPTION"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 4,
+    "tilemapTop": 1,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 1,
+    "baseBlock": 417,
+    "idx": "WIN_POCKET_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 13,
+    "width": 5,
+    "height": 6,
+    "paletteNum": 12,
+    "baseBlock": 363,
+    "idx": "WIN_TMHM_INFO_ICONS"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 7,
+    "tilemapTop": 13,
+    "width": 4,
+    "height": 6,
+    "paletteNum": 12,
+    "baseBlock": 393,
+    "idx": "WIN_TMHM_INFO"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 433,
+    "idx": "WIN_MESSAGE"
+   },
+   {
+    "bg": 255,
+    "idx": 6
+   }
+  ],
+  "sContextMenuWindowTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 22,
+    "tilemapTop": 17,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 541,
+    "idx": "ITEMWIN_1x1"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 22,
+    "tilemapTop": 15,
+    "width": 7,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 541,
+    "idx": "ITEMWIN_1x2"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 15,
+    "tilemapTop": 15,
+    "width": 14,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 541,
+    "idx": "ITEMWIN_2x2"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 15,
+    "tilemapTop": 13,
+    "width": 14,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 541,
+    "idx": "ITEMWIN_2x3"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 433,
+    "idx": "ITEMWIN_MESSAGE"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 24,
+    "tilemapTop": 15,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 541,
+    "idx": "ITEMWIN_YESNO_LOW"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 21,
+    "tilemapTop": 9,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 541,
+    "idx": "ITEMWIN_YESNO_HIGH"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 24,
+    "tilemapTop": 17,
+    "width": 5,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 541,
+    "idx": "ITEMWIN_QUANTITY"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 18,
+    "tilemapTop": 11,
+    "width": 10,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 581,
+    "idx": "ITEMWIN_QUANTITY_WIDE"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 561,
+    "idx": "ITEMWIN_MONEY"
+   }
+  ],
+  "window": [
+   {
+    "bg": 0
+   }
+  ]
+ },
+ "src/link.c": {
+  "sLinkErrorWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 30,
+    "height": 5,
+    "paletteNum": 15,
+    "baseBlock": 2,
+    "idx": "WIN_LINK_ERROR_TOP"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 6,
+    "width": 30,
+    "height": 7,
+    "paletteNum": 15,
+    "baseBlock": 152,
+    "idx": "WIN_LINK_ERROR_MID"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 13,
+    "width": 30,
+    "height": 7,
+    "paletteNum": 15,
+    "baseBlock": 362,
+    "idx": "WIN_LINK_ERROR_BOTTOM"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ]
+ },
+ "src/mail.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 3,
+    "width": 26,
+    "height": 15,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ]
+ },
+ "src/main_menu.c": {
+  "sWindowTemplates_MainMenu": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 1,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 5,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 53,
+    "idx": 1
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 1,
+    "width": 26,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": 2
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 9,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 157,
+    "idx": 3
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 13,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 209,
+    "idx": 4
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 17,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 261,
+    "idx": 5
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 21,
+    "width": 26,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 313,
+    "idx": 6
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 365,
+    "idx": 7
+   },
+   {
+    "bg": 255,
+    "idx": 8
+   }
+  ],
+  "sNewGameBirchSpeechTextWindows": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 5,
+    "width": 6,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 109,
+    "idx": 1
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 2,
+    "width": 9,
+    "height": 10,
+    "paletteNum": 15,
+    "baseBlock": 133,
+    "idx": 2
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ],
+  "template": [
+   {
+    "bg": "CreateWindowTemplate(0, x + 1, y + 1, 5, 4, winPalNum, baseBlock);\n    CreateYesNoMenu(&template, baseTileNum, yesNoPalNum, 0);\n}\nstatic void Task_NewGameBirchSpeech_ReturnFromNamingScreenShowTextbox(u8 taskId)\n{\n    if (gTasks[taskId].data[7]-- <= 0)\n    {\n        DrawDialogFrameWithCustomTile(0, 1, 0xFC);\n        gTasks[taskId].func = Task_NewGameBirchSpeech_SoItsPlayerName;\n    }"
+   }
+  ]
+ },
+ "src/match_call.c": {
+  "sMatchCallTextWindow": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 28,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 512
+   }
+  ]
+ },
+ "src/menu.c": {
+  "sStandardTextBox_WindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 404,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ],
+  "sYesNo_WindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 9,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 293
+   }
+  ]
+ },
+ "src/menu_specialized.c": {
+  "sWindowTemplates_MailboxMenu": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 8,
+    "idx": "MAILBOXWIN_TITLE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 1,
+    "width": 8,
+    "height": 18,
+    "paletteNum": 15,
+    "baseBlock": 24,
+    "idx": "MAILBOXWIN_LIST"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 11,
+    "height": 8,
+    "paletteNum": 15,
+    "baseBlock": 24,
+    "idx": "MAILBOXWIN_OPTIONS"
+   }
+  ],
+  "sMoveRelearnerWindowTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 16,
+    "height": 12,
+    "paletteNum": 15,
+    "baseBlock": 10,
+    "idx": "RELEARNERWIN_DESC_BATTLE"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 16,
+    "height": 12,
+    "paletteNum": 15,
+    "baseBlock": 202,
+    "idx": "RELEARNERWIN_DESC_CONTEST"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 19,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 12,
+    "paletteNum": 15,
+    "baseBlock": 394,
+    "idx": "RELEARNERWIN_MOVE_LIST"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 4,
+    "tilemapTop": 15,
+    "width": 22,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 514,
+    "idx": "RELEARNERWIN_MSG"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 8,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 602,
+    "idx": "RELEARNERWIN_YESNO"
+   },
+   {
+    "bg": 255,
+    "idx": 5
+   }
+  ],
+  "sMoveRelearnerYesNoMenuTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 8,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 602
+   }
+  ],
+  "template": [
+   {
+    "bg": "sWindowTemplates_MailboxMenu[windowIdx];\n            template.width = GetMaxWidthInMenuTable(&gMailboxMailOptions[0], 4);\n            sMailboxWindowIds[windowIdx] = AddWindow(&template);\n        }\n        else\n        {\n            sMailboxWindowIds[windowIdx] = AddWindow(&sWindowTemplates_MailboxMenu[windowIdx]);\n        }\n        SetStandardWindowBorderStyle(sMailboxWindowIds[windowIdx]",
+    "tilemapLeft": "0);\n    }\n    return sMailboxWindowIds[windowIdx];\n}\nvoid MailboxMenu_RemoveWindow(u8 windowIdx)\n{\n    ClearStdWindowAndFrameToTransparent(sMailboxWindowIds[windowIdx], 0);\n    ClearWindowTilemap(sMailboxWindowIds[windowIdx]);\n    RemoveWindow(sMailboxWindowIds[windowIdx]);\n    sMailboxWindowIds[windowIdx] = 0xFF;\n}\nstatic u8 __attribute__((unused)) MailboxMenu_GetWindowId(u8 windowIdx)\n{\n    return sMailboxWindowIds[windowIdx];\n}\nstatic void MailboxMenu_ItemPrintFunc(u8 windowId, u32 itemId, u8 y)\n{\n    u8 buffer[30];\n    u16 length;\n    if (itemId == -2)\n        return;\n    StringCopy(buffer, gSaveBlock1Ptr->mail[6 + itemId].playerName);\n    ConvertInternationalPlayerName(buffer);\n    length = StringLength(buffer);\n    if (length < 7 - 1)\n        ConvertInternationalString(buffer, LANGUAGE_JAPANESE);\n    AddTextPrinterParameterized4(windowId, FONT_NORMAL, 8, y, 0, 0, sPlayerNameTextColors, 0xFF, buffer);\n}\nu8 MailboxMenu_CreateList(struct PlayerPCItemPageStruct *page)\n{\n    u16 i;\n    for (i = 0; i < page->count; i++)\n    {\n        sMailboxList[i].name = sEmptyItemName;\n        sMailboxList[i].id = i;\n    }\n    sMailboxList[i].name = gText_Cancel2;\n    sMailboxList[i].id = -2;\n    gMultiuseListMenuTemplate.items = sMailboxList;\n    gMultiuseListMenuTemplate.totalItems = page->count + 1;\n    gMultiuseListMenuTemplate.windowId = sMailboxWindowIds[MAILBOXWIN_LIST];\n    gMultiuseListMenuTemplate.header_X = 0;\n    gMultiuseListMenuTemplate.item_X = 8;\n    gMultiuseListMenuTemplate.cursor_X = 0;\n    gMultiuseListMenuTemplate.maxShowed = 8;\n    gMultiuseListMenuTemplate.upText_Y = 9;\n    gMultiuseListMenuTemplate.cursorPal = 2;\n    gMultiuseListMenuTemplate.fillValue = 1;\n    gMultiuseListMenuTemplate.cursorShadowPal = 3;\n    gMultiuseListMenuTemplate.moveCursorFunc = MailboxMenu_MoveCursorFunc;\n    gMultiuseListMenuTemplate.itemPrintFunc = MailboxMenu_ItemPrintFunc;\n    gMultiuseListMenuTemplate.fontId = FONT_NORMAL;\n    gMultiuseListMenuTemplate.cursorKind = CURSOR_BLACK_ARROW;\n    gMultiuseListMenuTemplate.lettersSpacing = 0;\n    gMultiuseListMenuTemplate.itemVerticalPadding = 0;\n    gMultiuseListMenuTemplate.scrollMultiple = LIST_NO_MULTIPLE_SCROLL;\n    return ListMenuInit(&gMultiuseListMenuTemplate, page->itemsAbove, page->cursorPos);\n}\nstatic void MailboxMenu_MoveCursorFunc(s32 itemIndex, bool8 onInit, struct ListMenu *list)\n{\n    if (onInit != 1)\n        PlaySE(5);\n}\nvoid MailboxMenu_AddScrollArrows(struct PlayerPCItemPageStruct *page)\n{\n    page->scrollIndicatorTaskId = AddScrollIndicatorArrowPairParameterized(2, 0xC8, 12, 0x94, page->count - page->pageItems + 1, 0x6E, 0x6E, &page->itemsAbove);\n}\nvoid MailboxMenu_Free(void)\n{\n    Free(sMailboxList);\n}\nvoid ConditionGraph_Init(struct ConditionGraph *graph)\n{\n    u8 i, j;\n    for (j = 0; j < CONDITION_COUNT; j++)\n    {\n        for (i = 0; i < 10; i++)\n        {\n            graph->newPositions[i][j].x = 0;\n            graph->newPositions[i][j].y = 0;\n        }\n        for (i = 0; i < 4; i++)\n        {\n            graph->conditions[i][j] = 0;\n            graph->savedPositions[i][j].x = 155;\n            graph->savedPositions[i][j].y = ((121 + 56) / 2 + 3);\n        }\n        graph->curPositions[j].x = 0;\n        graph->curPositions[j].y = 0;\n    }\n    graph->needsDraw = 0;\n    graph->updateCounter = 0;\n}\nvoid ConditionGraph_SetNewPositions(struct ConditionGraph *graph, struct UCoords16 *old, struct UCoords16 *new)\n{\n    u16 i, j;\n    s32 coord, increment;\n    for (i = 0; i < CONDITION_COUNT; i++)\n    {\n        coord = old[i].x << 8;\n        increment = ((new[i].x - old[i].x) << 8) / 10;\n        for (j = 0; j < 10 - 1; j++)\n        {\n            graph->newPositions[j][i].x = (((coord) >> (8)) + (((coord) >> ((8) - 1)) & 1));\n            coord += increment;\n        }\n        graph->newPositions[j][i].x = new[i].x;\n        coord = old[i].y << 8;\n        increment = ((new[i].y - old[i].y) << 8) / 10;\n        for (j = 0; j < 10 - 1; j++)\n        {\n            graph->newPositions[j][i].y = (((coord) >> (8)) + (((coord) >> ((8) - 1)) & 1));\n            coord += increment;\n        }\n        graph->newPositions[j][i].y = new[i].y;\n    }\n    graph->updateCounter = 0;\n}\nbool8 ConditionGraph_TryUpdate(struct ConditionGraph *graph)\n{\n    if (graph->updateCounter < 10)\n    {\n        ConditionGraph_Update(graph);\n        return (++graph->updateCounter != 10);\n    }\n    else\n    {\n        return 0;\n    }\n}\nvoid ConditionGraph_InitResetScanline(struct ConditionGraph *graph)\n{\n    graph->scanlineResetState = 0;\n}\nbool8 ConditionGraph_ResetScanline(struct ConditionGraph *graph)\n{\n    struct ScanlineEffectParams params;\n    switch (graph->scanlineResetState)\n    {\n    case 0:\n        ScanlineEffect_Clear();\n        graph->scanlineResetState++;\n        return 1;\n    case 1:\n        params = sConditionGraphScanline;\n        ScanlineEffect_SetParams(params);\n        graph->scanlineResetState++;\n        return 0;\n    default:\n        return 0;\n    }\n}\nvoid ConditionGraph_Draw(struct ConditionGraph *graph)\n{\n    u16 i;\n    if (!graph->needsDraw)\n        return;\n    ConditionGraph_CalcRightHalf(graph);\n    ConditionGraph_CalcLeftHalf(graph);\n    for (i = 0; i < (121 - 56 + 1); i++)\n    {\n        gScanlineEffectRegBuffers[1][(i + 56 - 1) * 2 + 0] =\n        gScanlineEffectRegBuffers[0][(i + 56 - 1) * 2 + 0] = (graph->scanlineRight[i][0] << 8) | (graph->scanlineRight[i][1]);\n        gScanlineEffectRegBuffers[1][(i + 56 - 1) * 2 + 1] =\n        gScanlineEffectRegBuffers[0][(i + 56 - 1) * 2 + 1] = (graph->scanlineLeft[i][0] << 8) | (graph->scanlineLeft[i][1]);\n    }\n    graph->needsDraw = 0;\n}\nvoid ConditionGraph_InitWindow(u8 bg)\n{\n    u32 flags;\n    if (bg >= 4)\n        bg = 0;\n    flags = (((1 << 0) | (1 << 1) | (1 << 2) | (1 << 3)) | (1 << 4)) & ~(1 << bg);\n    SetGpuReg(0x40, (((0) << 8) | (240)));\n    SetGpuReg(0x42, (((0) << 8) | (155)));\n    SetGpuReg(0x44, (((56) << 8) | (121)));\n    SetGpuReg(0x46, (((56) << 8) | (121)));\n    SetGpuReg(0x48, ((1 << 0) | (1 << 1) | (1 << 2) | (1 << 3)) | (1 << 4) | (1 << 5) | ((1 << 8) | (1 << 9) | (1 << 10) | (1 << 11)) | (1 << 12) | (1 << 13));\n    SetGpuReg(0x4a, flags);\n}\nvoid ConditionGraph_Update(struct ConditionGraph *graph)\n{\n    u16 i;\n    for (i = 0; i < CONDITION_COUNT; i++)\n        graph->curPositions[i] = graph->newPositions[graph->updateCounter][i];\n    graph->needsDraw = 1;\n}\nstatic void ConditionGraph_CalcLine(struct ConditionGraph *graph, u16 *scanline, struct UCoords16 *pos1, struct UCoords16 *pos2, bool8 dir, u16 *overflowScanline)\n{\n    u16 i, height, top, bottom, x2;\n    u16 *ptr;\n    s32 x, xIncrement = 0;\n    if (pos1->y < pos2->y)\n    {\n        top = pos1->y;\n        bottom = pos2->y;\n        x = pos1->x << 10;\n        x2 = pos2->x;\n        height = bottom - top;\n        if (height != 0)\n            xIncrement = ((x2 - pos1->x) << 10) / height;\n    }\n    else\n    {\n        bottom = pos1->y;\n        top = pos2->y;\n        x = pos2->x << 10;\n        x2 = pos1->x;\n        height = bottom - top;\n        if (height != 0)\n            xIncrement = ((x2 - pos2->x) << 10) / height;\n    }\n    height++;\n    if (overflowScanline == ((void *)0))\n    {\n        scanline += (top - 56) * 2;\n        for (i = 0; i < height; i++)\n        {\n            scanline[dir] = (((x) >> (10)) + (((x) >> ((10) - 1)) & 1)) + dir;\n            x += xIncrement;\n            scanline += 2;\n        }\n        ptr = scanline - 2;\n    }\n    else if (xIncrement > 0)\n    {\n        overflowScanline += (top - 56) * 2;\n        for (i = 0; i < height; overflowScanline[dir] = (((x) >> (10)) + (((x) >> ((10) - 1)) & 1)) + dir",
+    "tilemapTop": "x += xIncrement",
+    "width": "overflowScanline += 2",
+    "height": "i++)\n        {\n            if (x >= (155 << 10))\n                break;\n        }\n        graph->bottom = top + i;\n        scanline += (graph->bottom - 56) * 2;\n        for (; i < height; i++)\n        {\n            scanline[dir] = (((x) >> (10)) + (((x) >> ((10) - 1)) & 1)) + dir;\n            x += xIncrement;\n            scanline += 2;\n        }\n        ptr = scanline - 2;\n    }\n    else if (xIncrement < 0)\n    {\n        scanline += (top - 56) * 2;\n        for (i = 0; i < height; i++)\n        {\n            scanline[dir] = (((x) >> (10)) + (((x) >> ((10) - 1)) & 1)) + dir;\n            if (x < (155 << 10))\n            {\n                scanline[dir] = 155;\n                break;\n            }"
+   }
+  ]
+ },
+ "src/mom_savings.c": {
+  "sMomInputWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 30,
+    "idx": "WIN_MOM_MONEY"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 19,
+    "tilemapTop": 11,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 398,
+    "idx": "WIN_MOM_INPUT"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 418,
+    "idx": "WIN_MOM_MESSAGE"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ]
+ },
+ "src/mystery_event_menu.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 4,
+    "tilemapTop": 15,
+    "width": 22,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 20,
+    "idx": "WIN_MSG"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 7,
+    "tilemapTop": 6,
+    "width": 16,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 108,
+    "idx": "WIN_LOADING"
+   },
+   {
+    "bg": 255,
+    "idx": 2
+   }
+  ]
+ },
+ "src/mystery_gift_menu.c": {
+  "sMainWindows": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 30,
+    "height": 2,
+    "paletteNum": 12,
+    "baseBlock": 19,
+    "idx": "WIN_HEADER"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 28,
+    "height": 4,
+    "paletteNum": 12,
+    "baseBlock": 79,
+    "idx": "WIN_MSG"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 15,
+    "width": 30,
+    "height": 5,
+    "paletteNum": 13,
+    "baseBlock": 79,
+    "idx": "WIN_UNK"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ],
+  "sWindowTemplate_YesNoMsg_Wide": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 28,
+    "height": 4,
+    "paletteNum": 12,
+    "baseBlock": 229
+   }
+  ],
+  "sWindowTemplate_YesNoMsg": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 20,
+    "height": 4,
+    "paletteNum": 12,
+    "baseBlock": 229
+   }
+  ],
+  "sWindowTemplate_GiftSelect": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 19,
+    "height": 4,
+    "paletteNum": 12,
+    "baseBlock": 229
+   }
+  ],
+  "sWindowTemplate_ThreeOptions": [
+   {
+    "bg": 0,
+    "tilemapLeft": 8,
+    "tilemapTop": 6,
+    "width": 14,
+    "height": 6,
+    "paletteNum": 12,
+    "baseBlock": 341
+   }
+  ],
+  "sWindowTemplate_YesNoBox": [
+   {
+    "bg": 0,
+    "tilemapLeft": 23,
+    "tilemapTop": 15,
+    "width": 6,
+    "height": 4,
+    "paletteNum": 12,
+    "baseBlock": 341
+   }
+  ],
+  "sWindowTemplate_GiftSelect_3Options": [
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 11,
+    "width": 7,
+    "height": 8,
+    "paletteNum": 12,
+    "baseBlock": 341
+   }
+  ],
+  "sWindowTemplate_GiftSelect_2Options": [
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 13,
+    "width": 7,
+    "height": 6,
+    "paletteNum": 12,
+    "baseBlock": 341
+   }
+  ],
+  "sWindowTemplate_GiftSelect_1Option": [
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 15,
+    "width": 7,
+    "height": 4,
+    "paletteNum": 12,
+    "baseBlock": 341
+   }
+  ],
+  "windowTemplate": [
+   {
+    "bg": "sWindowTemplate_ThreeOptions;\n    s32 width;\n    s32 response;\n    if (whichMenu == 0)\n        listMenuTemplate.items = sListMenuItems_CardsOrNews;\n    else\n        listMenuTemplate.items = sListMenuItems_WirelessOrFriend;\n    width = Intl_GetListMenuWidth(&listMenuTemplate);\n    if (width & 1)\n        width++;\n    windowTemplate.width = width;\n    if (width < (240 / 8))\n        windowTemplate.tilemapLeft = ((240 / 8) - width) / 2;\n    else\n        windowTemplate.tilemapLeft = 0;\n    response = DoMysteryGiftListMenu(&windowTemplate, &listMenuTemplate, 1, 10, (0x000 + ((14) * 16)));\n    if (response != -1)\n    {\n        ClearWindowTilemap(WIN_UNK);\n        CopyWindowToVram(WIN_UNK, COPYWIN_MAP);\n    }"
+   }
+  ]
+ },
+ "src/mystery_gift_view.c": {
+  "sCard_WindowTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 25,
+    "height": 4,
+    "paletteNum": 2,
+    "baseBlock": 668,
+    "idx": "CARD_WIN_HEADER"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 6,
+    "width": 28,
+    "height": 8,
+    "paletteNum": 2,
+    "baseBlock": 444,
+    "idx": "CARD_WIN_BODY"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 14,
+    "width": 28,
+    "height": 5,
+    "paletteNum": 2,
+    "baseBlock": 304,
+    "idx": "CARD_WIN_FOOTER"
+   }
+  ],
+  "sNews_WindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 0,
+    "width": 28,
+    "height": 3,
+    "paletteNum": 2,
+    "baseBlock": 684,
+    "idx": "NEWS_WIN_TITLE"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 3,
+    "width": 28,
+    "height": 20,
+    "paletteNum": 2,
+    "baseBlock": 124,
+    "idx": "NEWS_WIN_BODY"
+   }
+  ]
+ },
+ "src/naming_screen.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 3,
+    "tilemapTop": 10,
+    "width": 19,
+    "height": 8,
+    "paletteNum": 10,
+    "baseBlock": 48,
+    "idx": "WIN_KB_PAGE_1"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 3,
+    "tilemapTop": 10,
+    "width": 19,
+    "height": 8,
+    "paletteNum": 10,
+    "baseBlock": 200,
+    "idx": "WIN_KB_PAGE_2"
+   },
+   {
+    "bg": 3,
+    "tilemapLeft": 8,
+    "tilemapTop": 6,
+    "width": 17,
+    "height": 2,
+    "paletteNum": 10,
+    "baseBlock": 48,
+    "idx": "WIN_TEXT_ENTRY"
+   },
+   {
+    "bg": 3,
+    "tilemapLeft": 8,
+    "tilemapTop": 4,
+    "width": 17,
+    "height": 2,
+    "paletteNum": 10,
+    "baseBlock": 82,
+    "idx": "WIN_TEXT_ENTRY_BOX"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 30,
+    "height": 2,
+    "paletteNum": 11,
+    "baseBlock": 116,
+    "idx": "WIN_BANNER"
+   },
+   {
+    "bg": 255,
+    "idx": 5
+   }
+  ]
+ },
+ "src/oak_speech_hns.c": {
+  "sNewGameHnsSpeechTextWindows": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 5,
+    "width": 6,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 109,
+    "idx": 1
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 2,
+    "width": 9,
+    "height": 10,
+    "paletteNum": 15,
+    "baseBlock": 133,
+    "idx": 2
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ]
+ },
+ "src/option_menu.c": {
+  "sWinTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 30,
+    "height": 2,
+    "paletteNum": 1,
+    "baseBlock": 2,
+    "idx": "WIN_TOPBAR"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 3,
+    "width": 26,
+    "height": 10,
+    "paletteNum": 1,
+    "baseBlock": 62,
+    "idx": "WIN_OPTIONS"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 1,
+    "baseBlock": 500,
+    "idx": "WIN_DESCRIPTION"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ]
+ },
+ "src/party_menu.c": {
+  "sSinglePartyMenuWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 3,
+    "width": 10,
+    "height": 7,
+    "paletteNum": 3,
+    "baseBlock": 99,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 1,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 4,
+    "baseBlock": 169,
+    "idx": 1
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 4,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 5,
+    "baseBlock": 223,
+    "idx": 2
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 7,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 6,
+    "baseBlock": 277,
+    "idx": 3
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 10,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 7,
+    "baseBlock": 331,
+    "idx": 4
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 13,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 8,
+    "baseBlock": 385,
+    "idx": 5
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 28,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 479,
+    "idx": "WIN_MSG"
+   },
+   {
+    "bg": 255,
+    "idx": 7
+   }
+  ],
+  "sDoublePartyMenuWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 7,
+    "paletteNum": 3,
+    "baseBlock": 99,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 8,
+    "width": 10,
+    "height": 7,
+    "paletteNum": 4,
+    "baseBlock": 169,
+    "idx": 1
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 1,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 5,
+    "baseBlock": 239,
+    "idx": 2
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 5,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 6,
+    "baseBlock": 293,
+    "idx": 3
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 9,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 7,
+    "baseBlock": 347,
+    "idx": 4
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 13,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 8,
+    "baseBlock": 401,
+    "idx": 5
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 28,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 479,
+    "idx": "WIN_MSG"
+   },
+   {
+    "bg": 255,
+    "idx": 7
+   }
+  ],
+  "sMultiPartyMenuWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 7,
+    "paletteNum": 3,
+    "baseBlock": 99,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 8,
+    "width": 10,
+    "height": 7,
+    "paletteNum": 4,
+    "baseBlock": 169,
+    "idx": 1
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 2,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 5,
+    "baseBlock": 239,
+    "idx": 2
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 5,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 6,
+    "baseBlock": 293,
+    "idx": 3
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 9,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 7,
+    "baseBlock": 347,
+    "idx": 4
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 12,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 8,
+    "baseBlock": 401,
+    "idx": 5
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 28,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 479,
+    "idx": "WIN_MSG"
+   },
+   {
+    "bg": 255,
+    "idx": 7
+   }
+  ],
+  "sShowcaseMultiPartyMenuWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 2,
+    "width": 10,
+    "height": 7,
+    "paletteNum": 3,
+    "baseBlock": 99,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 3,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 5,
+    "baseBlock": 169,
+    "idx": 1
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 6,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 6,
+    "baseBlock": 223,
+    "idx": 2
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 11,
+    "width": 10,
+    "height": 7,
+    "paletteNum": 4,
+    "baseBlock": 277,
+    "idx": 3
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 12,
+    "tilemapTop": 12,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 7,
+    "baseBlock": 363,
+    "idx": 4
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 12,
+    "tilemapTop": 15,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 8,
+    "baseBlock": 417,
+    "idx": 5
+   },
+   {
+    "bg": 255,
+    "idx": 6
+   }
+  ],
+  "sCancelButtonWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 24,
+    "tilemapTop": 17,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 3,
+    "baseBlock": 455
+   }
+  ],
+  "sMultiCancelButtonWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 24,
+    "tilemapTop": 18,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 3,
+    "baseBlock": 455
+   }
+  ],
+  "sConfirmButtonWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 24,
+    "tilemapTop": 16,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 3,
+    "baseBlock": 467
+   }
+  ],
+  "sDefaultPartyMsgWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 17,
+    "width": 21,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 591
+   }
+  ],
+  "sDoWhatWithMonMsgWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 17,
+    "width": 16,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 633
+   }
+  ],
+  "sDoWhatWithItemMsgWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 17,
+    "width": 20,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 665
+   }
+  ],
+  "sDoWhatWithMailMsgWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 17,
+    "width": 18,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 665
+   }
+  ],
+  "sWhichMoveMsgWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 17,
+    "width": 16,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 665
+   }
+  ],
+  "sAlreadyHoldingOneMsgWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 20,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 665
+   }
+  ],
+  "sOrderWhichApplianceMsgWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 14,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 665
+   }
+  ],
+  "sItemGiveTakeWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 23,
+    "tilemapTop": 11,
+    "width": 6,
+    "height": 8,
+    "paletteNum": 14,
+    "baseBlock": 925
+   }
+  ],
+  "sMailReadTakeWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 21,
+    "tilemapTop": 13,
+    "width": 8,
+    "height": 6,
+    "paletteNum": 14,
+    "baseBlock": 925
+   }
+  ],
+  "sMoveSelectWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 19,
+    "tilemapTop": 11,
+    "width": 10,
+    "height": 8,
+    "paletteNum": 14,
+    "baseBlock": 745
+   }
+  ],
+  "sCatalogSelectWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 17,
+    "tilemapTop": 5,
+    "width": 12,
+    "height": 14,
+    "paletteNum": 14,
+    "baseBlock": 745
+   }
+  ],
+  "sZygardeCubeSelectWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 18,
+    "tilemapTop": 13,
+    "width": 11,
+    "height": 6,
+    "paletteNum": 14,
+    "baseBlock": 745
+   }
+  ],
+  "sPartyMenuYesNoWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 21,
+    "tilemapTop": 9,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 745
+   }
+  ],
+  "sLevelUpStatsWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 19,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 11,
+    "paletteNum": 14,
+    "baseBlock": 745
+   }
+  ],
+  "sWindowTemplate_FirstBattleOakVoiceover": [
+   {
+    "bg": 2,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 479
+   }
+  ],
+  "sUnusedWindowTemplate2": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 13,
+    "width": 18,
+    "height": 3,
+    "paletteNum": 12,
+    "baseBlock": 925
+   }
+  ]
+ },
+ "src/player_pc.c": {
+  "sWindowTemplates_MainMenus": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 9,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_MAIN_MENU"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 9,
+    "height": 8,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_MAIN_MENU_BEDROOM"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 8,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_ITEM_STORAGE_MENU"
+   }
+  ],
+  "sWindowTemplates_ItemStorage": [
+   {
+    "bg": 0,
+    "tilemapLeft": 16,
+    "tilemapTop": 1,
+    "width": 13,
+    "height": 18,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "ITEMPC_WIN_LIST"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 13,
+    "width": 13,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 235,
+    "idx": "ITEMPC_WIN_MESSAGE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 8,
+    "width": 3,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 339,
+    "idx": "ITEMPC_WIN_ICON"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 13,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 313,
+    "idx": "ITEMPC_WIN_TITLE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 8,
+    "tilemapTop": 9,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 348,
+    "idx": "ITEMPC_WIN_QUANTITY"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 9,
+    "tilemapTop": 7,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 360,
+    "idx": "ITEMPC_WIN_YESNO"
+   }
+  ]
+ },
+ "src/pokeblock.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 1,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 30,
+    "idx": "WIN_TITLE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 15,
+    "tilemapTop": 1,
+    "width": 14,
+    "height": 18,
+    "paletteNum": 15,
+    "baseBlock": 48,
+    "idx": "WIN_LIST"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 13,
+    "width": 5,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 300,
+    "idx": "WIN_SPICY"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 5,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 310,
+    "idx": "WIN_DRY"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 17,
+    "width": 5,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 320,
+    "idx": "WIN_SWEET"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 8,
+    "tilemapTop": 13,
+    "width": 5,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 330,
+    "idx": "WIN_BITTER"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 8,
+    "tilemapTop": 15,
+    "width": 5,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 340,
+    "idx": "WIN_SOUR"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 17,
+    "width": 2,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 350,
+    "idx": "WIN_FEEL"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 7,
+    "tilemapTop": 5,
+    "width": 6,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 354,
+    "idx": "WIN_ACTIONS_TALL"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 7,
+    "tilemapTop": 7,
+    "width": 6,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 390,
+    "idx": "WIN_ACTIONS"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 414,
+    "idx": "WIN_TOSS_MSG"
+   },
+   {
+    "bg": 255,
+    "idx": 11
+   }
+  ],
+  "sTossPkblockWindowTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 21,
+    "tilemapTop": 9,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 522
+   }
+  ]
+ },
+ "src/pokeblock_feed.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 28,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 10,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ]
+ },
+ "src/pokedex.c": {
+  "sPokemonList_WindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 32,
+    "height": 32,
+    "paletteNum": 0,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ],
+  "sInfoScreen_WindowTemplates": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 32,
+    "height": 20,
+    "paletteNum": 0,
+    "baseBlock": 1,
+    "idx": "WIN_INFO"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 25,
+    "tilemapTop": 8,
+    "width": 2,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 641,
+    "idx": "WIN_FOOTPRINT"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 12,
+    "width": 32,
+    "height": 7,
+    "paletteNum": 8,
+    "baseBlock": 645,
+    "idx": "WIN_CRY_WAVE"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 18,
+    "tilemapTop": 3,
+    "width": 10,
+    "height": 8,
+    "paletteNum": 9,
+    "baseBlock": 869,
+    "idx": "WIN_VU_METER"
+   },
+   {
+    "bg": 255,
+    "idx": 4
+   }
+  ],
+  "sNewEntryInfoScreen_WindowTemplates": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 32,
+    "height": 20,
+    "paletteNum": 0,
+    "baseBlock": 1,
+    "idx": "WIN_INFO"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 25,
+    "tilemapTop": 8,
+    "width": 2,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 641,
+    "idx": "WIN_FOOTPRINT"
+   },
+   {
+    "bg": 255,
+    "idx": 2
+   }
+  ],
+  "sSearchMenu_WindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 32,
+    "height": 20,
+    "paletteNum": 0,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ]
+ },
+ "src/pokedex_area_screen.c": {
+  "sTimeOfDayWindowLabelTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 22,
+    "tilemapTop": 18,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 364,
+    "idx": "DEX_AREA_LABEL_TIME_OF_DAY"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 12,
+    "tilemapTop": 18,
+    "width": 10,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 576,
+    "idx": "DEX_AREA_LABEL_AREA_UNKNOWN"
+   }
+  ]
+ },
+ "src/pokedex_plus_hgss.c": {
+  "sPokemonList_WindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 32,
+    "height": 32,
+    "paletteNum": 0,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ],
+  "sInfoScreen_WindowTemplates": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 32,
+    "height": 20,
+    "paletteNum": 0,
+    "baseBlock": 1,
+    "idx": "0"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 15,
+    "tilemapTop": 7,
+    "width": 2,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 641,
+    "idx": "1"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 12,
+    "width": 32,
+    "height": 7,
+    "paletteNum": 8,
+    "baseBlock": 645,
+    "idx": "2"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 18,
+    "tilemapTop": 3,
+    "width": 10,
+    "height": 8,
+    "paletteNum": 9,
+    "baseBlock": 869,
+    "idx": "3"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 18,
+    "width": 20,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 641,
+    "idx": "4"
+   },
+   {
+    "bg": 255,
+    "idx": 5
+   }
+  ],
+  "sStatsScreen_WindowTemplates": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 30,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 1,
+    "idx": "0"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 30,
+    "tilemapTop": 0,
+    "width": 2,
+    "height": 20,
+    "paletteNum": 0,
+    "baseBlock": 61,
+    "idx": "1"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 2,
+    "width": 12,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 101,
+    "idx": "2"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 6,
+    "width": 12,
+    "height": 8,
+    "paletteNum": 0,
+    "baseBlock": 149,
+    "idx": "3"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 18,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 245,
+    "idx": "4"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 12,
+    "tilemapTop": 2,
+    "width": 18,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 269,
+    "idx": "5"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 12,
+    "tilemapTop": 6,
+    "width": 18,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 341,
+    "idx": "7"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 12,
+    "tilemapTop": 10,
+    "width": 18,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 413,
+    "idx": "8"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 12,
+    "tilemapTop": 12,
+    "width": 18,
+    "height": 8,
+    "paletteNum": 0,
+    "baseBlock": 449,
+    "idx": "9"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 14,
+    "width": 12,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 593,
+    "idx": "10"
+   },
+   {
+    "bg": 255,
+    "idx": 10
+   }
+  ],
+  "sNewEntryInfoScreen_WindowTemplates": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 32,
+    "height": 20,
+    "paletteNum": 0,
+    "baseBlock": 1,
+    "idx": "0"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 15,
+    "tilemapTop": 7,
+    "width": 2,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 641,
+    "idx": "1"
+   },
+   {
+    "bg": 255,
+    "idx": 2
+   }
+  ],
+  "sSearchMenu_WindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 32,
+    "height": 20,
+    "paletteNum": 0,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ]
+ },
+ "src/pokemon_jump.c": {
+  "sWindowTemplates": [
+   {
+    "bg": "BG_INTERFACE",
+    "tilemapLeft": 19,
+    "tilemapTop": 0,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 2,
+    "baseBlock": 19,
+    "idx": "WIN_POINTS"
+   },
+   {
+    "bg": "BG_INTERFACE",
+    "tilemapLeft": 8,
+    "tilemapTop": 0,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 2,
+    "baseBlock": 31,
+    "idx": "WIN_TIMES"
+   },
+   {
+    "bg": 255,
+    "idx": 2
+   }
+  ],
+  "sWindowTemplate_Records": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 28,
+    "height": 9,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ]
+ },
+ "src/pokemon_sprite_visualizer.c": {
+  "sPokemonSpriteVisualizerWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 15,
+    "tilemapTop": 12,
+    "width": 15,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "0"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 15,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 31,
+    "idx": "1"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 14,
+    "width": 6,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 91,
+    "idx": "2"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 7,
+    "tilemapTop": 14,
+    "width": 24,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 127,
+    "idx": "3"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 27,
+    "tilemapTop": 14,
+    "width": 2,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 271,
+    "idx": "4"
+   },
+   {
+    "bg": 255,
+    "idx": 5
+   }
+  ]
+ },
+ "src/pokemon_storage_system.c": {
+  "sWindowTemplate_MainMenu": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 17,
+    "height": 10,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ],
+  "sWindowTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 0,
+    "tilemapTop": 11,
+    "width": 9,
+    "height": 7,
+    "paletteNum": 3,
+    "baseBlock": 192,
+    "idx": "WIN_DISPLAY_INFO"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 17,
+    "width": 18,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 20,
+    "idx": "WIN_MESSAGE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 13,
+    "width": 21,
+    "height": 7,
+    "paletteNum": 15,
+    "baseBlock": 20,
+    "idx": "WIN_ITEM_DESC"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ],
+  "sYesNoWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 24,
+    "tilemapTop": 11,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 92
+   }
+  ],
+  "winTemplate": [
+   {
+    "bg": 0
+   }
+  ],
+  "template": [
+   {
+    "bg": "sWindowTemplate_MainMenu;\n    template.width = GetMaxWidthInMenuTable((void *)sMainMenuTexts, OPTIONS_COUNT);\n    windowId = AddWindow(&template);\n    DrawStdWindowFrame(windowId, 0);\n    PrintMenuTable(windowId, OPTIONS_COUNT, (void *)sMainMenuTexts);\n    InitMenuInUpperLeftCornerNormal(windowId, OPTIONS_COUNT, whichMenu);\n    *windowIdPtr = windowId;\n}\nstatic void CB2_ExitPokeStorage(void)\n{\n    sPreviousBoxOption = GetCurrentBoxOption();\n    gFieldCallback = FieldTask_ReturnToPcMenu;\n    SetMainCallback2(CB2_ReturnToField);\n}\nstatic s16 __attribute__((unused)) StorageSystemGetNextMonIndex(struct BoxPokemon *box",
+    "tilemapLeft": "s8 startIdx",
+    "tilemapTop": "u8 stopIdx",
+    "width": "u8 mode)\n{\n    s16 i;\n    s16 direction;\n    if (mode == 0 || mode == 1)\n    {\n        direction = 1;\n    }"
+   }
+  ],
+  "sWindowTemplate_MultiMove": [
+   {
+    "bg": 0,
+    "tilemapLeft": 10,
+    "tilemapTop": 3,
+    "width": 20,
+    "height": 18,
+    "paletteNum": 9,
+    "baseBlock": 10
+   }
+  ]
+ },
+ "src/pokemon_summary_screen.c": {
+  "sSummaryTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 1,
+    "idx": "0"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 23,
+    "idx": "1"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 45,
+    "idx": "2"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 67,
+    "idx": "3"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 0,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 7,
+    "baseBlock": 89,
+    "idx": "4"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 0,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 7,
+    "baseBlock": 105,
+    "idx": "5"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 0,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 7,
+    "baseBlock": 121,
+    "idx": "6"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 4,
+    "width": 0,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 137,
+    "idx": "7"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 4,
+    "width": 18,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 137,
+    "idx": "8"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 6,
+    "width": 18,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 173,
+    "idx": "9"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 10,
+    "tilemapTop": 7,
+    "width": 6,
+    "height": 6,
+    "paletteNum": 6,
+    "baseBlock": 209,
+    "idx": "10"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 7,
+    "width": 5,
+    "height": 6,
+    "paletteNum": 6,
+    "baseBlock": 245,
+    "idx": "11"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 10,
+    "tilemapTop": 14,
+    "width": 11,
+    "height": 4,
+    "paletteNum": 6,
+    "baseBlock": 275,
+    "idx": "12"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 18,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 319,
+    "idx": "13"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 9,
+    "height": 4,
+    "paletteNum": 6,
+    "baseBlock": 331,
+    "idx": "14"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 15,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 6,
+    "baseBlock": 367,
+    "idx": "15"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": "(0) ? 18 : 22",
+    "tilemapTop": 2,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 800,
+    "idx": "16"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 2,
+    "width": 5,
+    "height": 2,
+    "paletteNum": 7,
+    "baseBlock": 403,
+    "idx": "17"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 12,
+    "width": 9,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 413,
+    "idx": "18"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 14,
+    "width": 9,
+    "height": 4,
+    "paletteNum": 6,
+    "baseBlock": 431,
+    "idx": "19"
+   },
+   {
+    "bg": 255,
+    "idx": "20"
+   }
+  ],
+  "sPageInfoTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 4,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 467,
+    "idx": "0"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 4,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 489,
+    "idx": "1"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 9,
+    "width": 18,
+    "height": 4,
+    "paletteNum": 6,
+    "baseBlock": 503,
+    "idx": "2"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 11,
+    "tilemapTop": 14,
+    "width": 18,
+    "height": 6,
+    "paletteNum": 6,
+    "baseBlock": 575,
+    "idx": "3"
+   }
+  ],
+  "sPageSkillsTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 10,
+    "tilemapTop": 4,
+    "width": 10,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 467,
+    "idx": "0"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 20,
+    "tilemapTop": 4,
+    "width": 10,
+    "height": 2,
+    "paletteNum": 6,
+    "baseBlock": 487,
+    "idx": "1"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 16,
+    "tilemapTop": 7,
+    "width": 6,
+    "height": 6,
+    "paletteNum": 6,
+    "baseBlock": 507,
+    "idx": "2"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 27,
+    "tilemapTop": 7,
+    "width": 3,
+    "height": 6,
+    "paletteNum": 6,
+    "baseBlock": 543,
+    "idx": "3"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 24,
+    "tilemapTop": 14,
+    "width": 6,
+    "height": 4,
+    "paletteNum": 6,
+    "baseBlock": 561,
+    "idx": "4"
+   }
+  ],
+  "sPageMovesTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 15,
+    "tilemapTop": 4,
+    "width": 9,
+    "height": 10,
+    "paletteNum": 6,
+    "baseBlock": 467,
+    "idx": "0"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 24,
+    "tilemapTop": 4,
+    "width": 6,
+    "height": 10,
+    "paletteNum": 8,
+    "baseBlock": 557,
+    "idx": "1"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 10,
+    "tilemapTop": 15,
+    "width": 20,
+    "height": 4,
+    "paletteNum": 6,
+    "baseBlock": 617,
+    "idx": "2"
+   }
+  ]
+ },
+ "src/pokenav_conditions_gfx.c": {
+  "sMonNameGenderWindowTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 13,
+    "tilemapTop": 1,
+    "width": 13,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 2
+   }
+  ],
+  "sListIndexWindowTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 6,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 54
+   }
+  ],
+  "sUnusedWindowTemplate1": [
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 28,
+    "width": 5,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 68
+   }
+  ],
+  "sUnusedWindowTemplate2": [
+   {
+    "bg": 1,
+    "tilemapLeft": 13,
+    "tilemapTop": 28,
+    "width": 3,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 68
+   }
+  ]
+ },
+ "src/pokenav_conditions_search_results.c": {
+  "sSearchResultListMenuWindowTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 6,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 1,
+    "baseBlock": 20
+   }
+  ]
+ },
+ "src/pokenav_main_menu.c": {
+  "sHelpBarWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 22,
+    "width": 16,
+    "height": 2,
+    "paletteNum": 0,
+    "baseBlock": 54,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ]
+ },
+ "src/pokenav_match_call_gfx.c": {
+  "sMatchCallLocationWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 5,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 2,
+    "baseBlock": 16
+   }
+  ],
+  "sMatchCallInfoBoxWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 0,
+    "tilemapTop": 9,
+    "width": 11,
+    "height": 8,
+    "paletteNum": 2,
+    "baseBlock": 38
+   }
+  ],
+  "sCallMsgBoxWindowTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 12,
+    "width": 28,
+    "height": 4,
+    "paletteNum": 1,
+    "baseBlock": 10
+   }
+  ]
+ },
+ "src/pokenav_menu_handler_gfx.c": {
+  "sOptionDescWindowTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 3,
+    "tilemapTop": 17,
+    "width": 24,
+    "height": 2,
+    "paletteNum": 1,
+    "baseBlock": 8
+   }
+  ]
+ },
+ "src/pokenav_radio.c": {
+  "sStationNameWindowTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 6,
+    "tilemapTop": 8,
+    "width": 19,
+    "height": 4,
+    "paletteNum": 2,
+    "baseBlock": 200
+   }
+  ],
+  "sRadioTextWindowTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 13,
+    "width": 28,
+    "height": 4,
+    "paletteNum": 5,
+    "baseBlock": 1
+   }
+  ]
+ },
+ "src/pokenav_region_map.c": {
+  "sMapSecInfoWindowTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 17,
+    "tilemapTop": 4,
+    "width": 12,
+    "height": 13,
+    "paletteNum": 1,
+    "baseBlock": 76
+   }
+  ],
+  "sMapSecInfoWindowTemplate_Right": [
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 4,
+    "width": 12,
+    "height": 13,
+    "paletteNum": 1,
+    "baseBlock": 76
+   }
+  ]
+ },
+ "src/pokenav_ribbons_list.c": {
+  "sRibbonsMonListWindowTemplate": [
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 6,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 1,
+    "baseBlock": 20
+   }
+  ]
+ },
+ "src/pokenav_ribbons_summary.c": {
+  "sRibbonCountWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 12,
+    "tilemapTop": 13,
+    "width": 16,
+    "height": 4,
+    "paletteNum": 1,
+    "baseBlock": 20
+   }
+  ],
+  "sRibbonSummaryMonNameWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 14,
+    "tilemapTop": 1,
+    "width": 13,
+    "height": 2,
+    "paletteNum": 10,
+    "baseBlock": 84
+   }
+  ],
+  "sRibbonMonListIndexWindowTemplate": [
+   {
+    "bg": 2,
+    "tilemapLeft": 1,
+    "tilemapTop": 5,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 1,
+    "baseBlock": 110,
+    "idx": 0
+   },
+   {
+    "idx": 1
+   }
+  ]
+ },
+ "src/reset_rtc_screen.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 19,
+    "height": 9,
+    "paletteNum": 15,
+    "baseBlock": 341,
+    "idx": "WIN_TIME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 233,
+    "idx": "WIN_MSG"
+   },
+   {
+    "bg": 255,
+    "idx": 2
+   }
+  ],
+  "sInputTimeWindow": [
+   {
+    "bg": 0,
+    "tilemapLeft": 4,
+    "tilemapTop": 9,
+    "width": 21,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 191
+   }
+  ]
+ },
+ "src/roulette.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 15,
+    "width": 24,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 197,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ]
+ },
+ "src/save_failed_screen.c": {
+  "sDummyWindowTemplate": [
+   {
+    "bg": 255,
+    "idx": 0
+   }
+  ],
+  "sWindowTemplate_Text": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 13,
+    "width": 28,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": 0
+   }
+  ],
+  "sWindowTemplate_Clock": [
+   {
+    "bg": 0,
+    "tilemapLeft": 14,
+    "tilemapTop": 9,
+    "width": 2,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 169,
+    "idx": 0
+   }
+  ],
+  "textWin": [
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 2,
+    "width": 24,
+    "height": 16,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": 0
+   }
+  ]
+ },
+ "src/script_menu.c": {
+  "auxTemplate": [
+   {
+    "bg": "CreateWindowTemplate(0, template->tilemapLeft + template->width + 2, template->tilemapTop, 4, 4, 15, baseBlock);\n    u32 auxWindowId = AddWindow(&auxTemplate);\n    SetStandardWindowBorderStyle(auxWindowId, 0);\n    FillWindowPixelBuffer(auxWindowId, 0x11);\n    CopyWindowToVram(auxWindowId, COPYWIN_FULL);\n    sDynamicMenuEventScratchPad[0] = auxWindowId;\n    sDynamicMenuEventScratchPad[1] = 64;\n}\nstatic void MultichoiceDynamicEventShowItem_OnSelectionChanged(struct DynamicListMenuEventArgs *eventArgs)\n{\n    struct WindowTemplate *template = &gWindows[eventArgs->windowId].window;\n    u32 x = template->tilemapLeft * 8 + template->width * 8 + 36;\n    u32 y = template->tilemapTop * 8 + 20;\n    if (sDynamicMenuEventScratchPad[1] != 64)\n    {\n        FreeSpriteTilesByTag(3000);\n        FreeSpritePaletteByTag(3000);\n        DestroySprite(&gSprites[sDynamicMenuEventScratchPad[1]]);\n    }"
+   }
+  ],
+  "template": [
+   {
+    "bg": "CreateWindowTemplate(0, x + 1, y + 1, width, height, 15, 100);\n    u8 windowId = AddWindow(&template);\n    PutWindowTilemap(windowId);\n    return windowId;\n}\nvoid ClearToTransparentAndRemoveWindow(u8 windowId)\n{\n    ClearStdWindowAndFrameToTransparent(windowId, 1);\n    RemoveWindow(windowId);\n}\nstatic void DrawLinkServicesMultichoiceMenu(u8 multichoiceId)\n{\n    switch (multichoiceId)\n    {\n    case 77:\n        FillWindowPixelBuffer(0, ((1) | ((1) << 4)));\n        AddTextPrinterParameterized2(0, FONT_NORMAL, sWirelessOptionsNoBerryCrush[Menu_GetCursorPos()], 0, ((void *)0), 0x2, 0x1, 0x3);\n        break;\n    case 76:\n        FillWindowPixelBuffer(0, ((1) | ((1) << 4)));\n        AddTextPrinterParameterized2(0, FONT_NORMAL, sCableClubOptions_WithRecordMix[Menu_GetCursorPos()], 0, ((void *)0), 0x2, 0x1, 0x3);\n        break;\n    case 78:\n        FillWindowPixelBuffer(0, ((1) | ((1) << 4)));\n        AddTextPrinterParameterized2(0, FONT_NORMAL, sWirelessOptions_NoRecordMix[Menu_GetCursorPos()], 0, ((void *)0), 0x2, 0x1, 0x3);\n        break;\n    case 79:\n        FillWindowPixelBuffer(0, ((1) | ((1) << 4)));\n        AddTextPrinterParameterized2(0, FONT_NORMAL, sWirelessOptions_AllServices[Menu_GetCursorPos()], 0, ((void *)0), 0x2, 0x1, 0x3);\n        break;\n    case 75:\n        FillWindowPixelBuffer(0, ((1) | ((1) << 4)));\n        AddTextPrinterParameterized2(0, FONT_NORMAL, sWirelessOptions_NoRecordMixBerryCrush[Menu_GetCursorPos()], 0, ((void *)0), 0x2, 0x1, 0x3);\n        break;\n    case 74:\n        FillWindowPixelBuffer(0, ((1) | ((1) << 4)));\n        AddTextPrinterParameterized2(0, FONT_NORMAL, sCableClubOptions_NoRecordMix[Menu_GetCursorPos()], 0, ((void *)0), 0x2, 0x1, 0x3);\n        break;\n    }"
+   }
+  ]
+ },
+ "src/secret_base.c": {
+  "sRegistryWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 1,
+    "width": 11,
+    "height": 18,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 1,
+    "width": 28,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 199,
+    "idx": 1
+   }
+  ]
+ },
+ "src/shop.c": {
+  "sShopMenuWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 1,
+    "width": 9,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 8,
+    "idx": "WIN_BUY_SELL_QUIT"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 1,
+    "width": 9,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 8,
+    "idx": "WIN_BUY_QUIT"
+   }
+  ],
+  "sShopBuyMenuWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 30,
+    "idx": "WIN_MONEY"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 14,
+    "tilemapTop": 2,
+    "width": 15,
+    "height": 16,
+    "paletteNum": 15,
+    "baseBlock": 50,
+    "idx": "WIN_ITEM_LIST"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 13,
+    "width": 14,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 290,
+    "idx": "WIN_ITEM_DESCRIPTION"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 11,
+    "width": 12,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 374,
+    "idx": "WIN_QUANTITY_IN_BAG"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 11,
+    "width": 10,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 398,
+    "idx": "WIN_QUANTITY_PRICE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 418,
+    "idx": "WIN_MESSAGE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 546,
+    "idx": "WIN_BERRIES"
+   },
+   {
+    "bg": 255,
+    "idx": 7
+   }
+  ],
+  "sShopBuyMenuYesNoWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 9,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 526
+   }
+  ],
+  "winTemplate": [
+   {
+    "bg": "sShopMenuWindowTemplates[WIN_BUY_QUIT];\n        winTemplate.width = GetMaxWidthInMenuTable(sShopMenuActions_BuyQuit, (size_t)(sizeof(sShopMenuActions_BuyQuit) / sizeof((sShopMenuActions_BuyQuit)[0])));\n        sMartInfo.windowId = AddWindow(&winTemplate);\n        sMartInfo.menuActions = sShopMenuActions_BuyQuit;\n        numMenuItems = (size_t)(sizeof(sShopMenuActions_BuyQuit) / sizeof((sShopMenuActions_BuyQuit)[0]));\n    }\n    SetStandardWindowBorderStyle(sMartInfo.windowId",
+    "tilemapLeft": "0);\n    PrintMenuTable(sMartInfo.windowId",
+    "tilemapTop": "numMenuItems",
+    "width": "sMartInfo.menuActions);\n    InitMenuInUpperLeftCornerNormal(sMartInfo.windowId",
+    "height": "numMenuItems",
+    "paletteNum": "0);\n    PutWindowTilemap(sMartInfo.windowId);\n    CopyWindowToVram(sMartInfo.windowId",
+    "baseBlock": "COPYWIN_MAP);\n    return CreateTask(Task_ShopMenu"
+   }
+  ]
+ },
+ "src/sliding_puzzle.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 30,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 1,
+    "idx": "WIN_INSTRUCTIONS_BAR"
+   },
+   {
+    "bg": 255,
+    "idx": "WIN_DUMMY"
+   }
+  ]
+ },
+ "src/slot_machine.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 404,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ],
+  "sWindowTemplate_InfoBox": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 3,
+    "width": 20,
+    "height": 13,
+    "paletteNum": 13,
+    "baseBlock": 1
+   }
+  ]
+ },
+ "src/start_menu.c": {
+  "sWindowTemplate_SafariBalls": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 5,
+    "width": 9,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 8
+   }
+  ],
+  "sWindowTemplate_StartClock": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 48
+   }
+  ],
+  "sWindowTemplate_PyramidFloor": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 8
+   }
+  ],
+  "sWindowTemplate_PyramidPeak": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 12,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 8
+   }
+  ],
+  "sWindowTemplates_LinkBattleSave": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 404,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ],
+  "sSaveInfoWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 14,
+    "height": 10,
+    "paletteNum": 15,
+    "baseBlock": 8
+   }
+  ],
+  "saveInfoWindow": [
+   {
+    "bg": "sSaveInfoWindowTemplate;\n    enum Gender gender;\n    u8 color;\n    u32 xOffset;\n    u32 yOffset;\n    if (!FlagGet((0x860 + 0x31)))\n    {\n        saveInfoWindow.height -= 2;\n    }"
+   }
+  ]
+ },
+ "src/starter_choose.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 15,
+    "width": 24,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 512,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ],
+  "sWindowTemplate_ConfirmStarter": [
+   {
+    "bg": 0,
+    "tilemapLeft": 24,
+    "tilemapTop": 9,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 608
+   }
+  ],
+  "sWindowTemplate_StarterLabel": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 13,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 628
+   }
+  ]
+ },
+ "src/trade.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 4,
+    "tilemapTop": 7,
+    "width": 22,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 30,
+    "idx": 0
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 19,
+    "tilemapTop": 15,
+    "width": 10,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 118,
+    "idx": 1
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 5,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 158,
+    "idx": 2
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 7,
+    "tilemapTop": 5,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 174,
+    "idx": 3
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 10,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 190,
+    "idx": 4
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 7,
+    "tilemapTop": 10,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 206,
+    "idx": 5
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 15,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 222,
+    "idx": 6
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 7,
+    "tilemapTop": 15,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 238,
+    "idx": 7
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 15,
+    "tilemapTop": 5,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 254,
+    "idx": 8
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 5,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 270,
+    "idx": 9
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 15,
+    "tilemapTop": 10,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 286,
+    "idx": 10
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 10,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 302,
+    "idx": 11
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 15,
+    "tilemapTop": 15,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 318,
+    "idx": 12
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 22,
+    "tilemapTop": 15,
+    "width": 8,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 334,
+    "idx": 13
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 5,
+    "width": 14,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 350,
+    "idx": 14
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 8,
+    "width": 11,
+    "height": 8,
+    "paletteNum": 15,
+    "baseBlock": 378,
+    "idx": 15
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 17,
+    "tilemapTop": 5,
+    "width": 14,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 466,
+    "idx": 16
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 8,
+    "width": 11,
+    "height": 8,
+    "paletteNum": 15,
+    "baseBlock": 494,
+    "idx": 17
+   },
+   {
+    "bg": 255,
+    "idx": 18
+   }
+  ],
+  "sTradeYesNoWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 23,
+    "tilemapTop": 13,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 582
+   }
+  ],
+  "sTradeSequenceWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 26,
+    "height": 4,
+    "paletteNum": 0,
+    "baseBlock": 64,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ],
+  "gTradeEvolutionSceneYesNoWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 21,
+    "tilemapTop": 9,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 188
+   }
+  ]
+ },
+ "src/trader.c": {
+  "windowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 10,
+    "height": 10,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ]
+ },
+ "src/trainer_card.c": {
+  "sTrainerCardWindowTemplates": [
+   {
+    "bg": 1,
+    "tilemapLeft": 2,
+    "tilemapTop": 15,
+    "width": 27,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 595,
+    "idx": "WIN_MSG"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 28,
+    "height": 18,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_CARD_TEXT"
+   },
+   {
+    "bg": 3,
+    "tilemapLeft": 19,
+    "tilemapTop": 5,
+    "width": 9,
+    "height": 10,
+    "paletteNum": 8,
+    "baseBlock": 336,
+    "idx": "WIN_TRAINER_PIC"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ]
+ },
+ "src/trainer_tower.c": {
+  "sTimeBoardWindowTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 1,
+    "width": 27,
+    "height": 18,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ]
+ },
+ "src/union_room.c": {
+  "sWindowTemplate_BButtonCancel": [
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 0,
+    "width": 30,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 8
+   }
+  ],
+  "sWindowTemplate_PlayerList": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 3,
+    "width": 13,
+    "height": 8,
+    "paletteNum": 15,
+    "baseBlock": 68
+   }
+  ],
+  "sWindowTemplate_5PlayerList": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 3,
+    "width": 13,
+    "height": 10,
+    "paletteNum": 15,
+    "baseBlock": 68
+   }
+  ],
+  "sWindowTemplate_NumPlayerMode": [
+   {
+    "bg": 0,
+    "tilemapLeft": 16,
+    "tilemapTop": 3,
+    "width": 7,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 198
+   }
+  ],
+  "sWindowTemplate_GroupList": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 3,
+    "width": 17,
+    "height": 10,
+    "paletteNum": 15,
+    "baseBlock": 68
+   }
+  ],
+  "sWindowTemplate_PlayerNameAndId": [
+   {
+    "bg": 0,
+    "tilemapLeft": 20,
+    "tilemapTop": 3,
+    "width": 7,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 238
+   }
+  ],
+  "sWindowTemplate_InviteToActivity": [
+   {
+    "bg": 0,
+    "tilemapLeft": 20,
+    "tilemapTop": 5,
+    "width": 16,
+    "height": 8,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ],
+  "sWindowTemplate_RegisterForTrade": [
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 7,
+    "width": 16,
+    "height": 6,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ],
+  "sWindowTemplate_TradingBoardRequestType": [
+   {
+    "bg": 0,
+    "tilemapLeft": 20,
+    "tilemapTop": 1,
+    "width": 16,
+    "height": 12,
+    "paletteNum": 15,
+    "baseBlock": 1
+   }
+  ],
+  "sWindowTemplate_TradingBoardHeader": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 1,
+    "width": 28,
+    "height": 2,
+    "paletteNum": 13,
+    "baseBlock": 1
+   }
+  ],
+  "sWindowTemplate_TradingBoardMain": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 5,
+    "width": 28,
+    "height": 12,
+    "paletteNum": 13,
+    "baseBlock": 57
+   }
+  ],
+  "sWindowTemplate_Unused": [
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 5,
+    "width": 28,
+    "height": 12,
+    "paletteNum": 13,
+    "baseBlock": 57
+   }
+  ]
+ },
+ "src/union_room_battle.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 15,
+    "width": 24,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 20,
+    "idx": 0
+   },
+   {
+    "bg": 255,
+    "idx": 1
+   }
+  ]
+ },
+ "src/union_room_chat.c": {
+  "sWinTemplates": [
+   {
+    "bg": 3,
+    "tilemapLeft": 8,
+    "tilemapTop": 1,
+    "width": 21,
+    "height": 19,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_CHAT_HISTORY"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 9,
+    "tilemapTop": 18,
+    "width": 15,
+    "height": 2,
+    "paletteNum": 12,
+    "baseBlock": 122,
+    "idx": "WIN_TEXT_ENTRY"
+   },
+   {
+    "bg": 1,
+    "tilemapLeft": 0,
+    "tilemapTop": 2,
+    "width": 6,
+    "height": 15,
+    "paletteNum": 7,
+    "baseBlock": 32,
+    "idx": "WIN_KEYBOARD"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 2,
+    "width": 7,
+    "height": 9,
+    "paletteNum": 14,
+    "baseBlock": 19,
+    "idx": "WIN_SWAP_MENU"
+   },
+   {
+    "bg": 255,
+    "idx": 4
+   }
+  ]
+ },
+ "src/use_pokeblock.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 13,
+    "tilemapTop": 1,
+    "width": 13,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_NAME"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 0,
+    "tilemapTop": 14,
+    "width": 11,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 53,
+    "idx": "WIN_NATURE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 1,
+    "tilemapTop": 17,
+    "width": 28,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 75,
+    "idx": "WIN_TEXT"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ],
+  "sUsePokeblockYesNoWinTemplate": [
+   {
+    "bg": 0,
+    "tilemapLeft": 24,
+    "tilemapTop": 11,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 15,
+    "baseBlock": 131
+   }
+  ]
+ },
+ "src/voltorb_flip.c": {
+  "sVoltorbFlipWinTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 1,
+    "width": 3,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_INFO_RED_X"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 4,
+    "width": 3,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 10,
+    "idx": "WIN_INFO_GREEN_X"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 7,
+    "width": 3,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 19,
+    "idx": "WIN_INFO_YELLOW_X"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 10,
+    "width": 3,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 28,
+    "idx": "WIN_INFO_BLUE_X"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 18,
+    "tilemapTop": 13,
+    "width": 3,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 37,
+    "idx": "WIN_INFO_PURPLE_X"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 16,
+    "width": 3,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 46,
+    "idx": "WIN_INFO_RED_Y"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 6,
+    "tilemapTop": 16,
+    "width": 3,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 55,
+    "idx": "WIN_INFO_GREEN_Y"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 9,
+    "tilemapTop": 16,
+    "width": 3,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 64,
+    "idx": "WIN_INFO_YELLOW_Y"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 12,
+    "tilemapTop": 16,
+    "width": 3,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 73,
+    "idx": "WIN_INFO_BLUE_Y"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 15,
+    "tilemapTop": 16,
+    "width": 3,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 82,
+    "idx": "WIN_INFO_PURPLE_Y"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 23,
+    "tilemapTop": 7,
+    "width": 7,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 91,
+    "idx": "WIN_LEVEL_DISPLAY"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 6,
+    "tilemapTop": 5,
+    "width": 10,
+    "height": 2,
+    "paletteNum": 15,
+    "baseBlock": 400,
+    "idx": "WIN_QUIT_MESSAGE"
+   },
+   {
+    "bg": 255,
+    "idx": "WIN_COUNT"
+   }
+  ]
+ },
+ "src/wallclock.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 17,
+    "width": 24,
+    "height": 2,
+    "paletteNum": 14,
+    "baseBlock": 512,
+    "idx": "WIN_MSG"
+   },
+   {
+    "bg": 2,
+    "tilemapLeft": 24,
+    "tilemapTop": 16,
+    "width": 6,
+    "height": 2,
+    "paletteNum": 12,
+    "baseBlock": 560,
+    "idx": "WIN_BUTTON_LABEL"
+   },
+   {
+    "bg": 255,
+    "idx": 2
+   }
+  ],
+  "sWindowTemplate_ConfirmYesNo": [
+   {
+    "bg": 0,
+    "tilemapLeft": 24,
+    "tilemapTop": 9,
+    "width": 5,
+    "height": 4,
+    "paletteNum": 14,
+    "baseBlock": 572
+   }
+  ]
+ },
+ "src/window.c": {
+  "sDummyWindowTemplate": [
+   {
+    "bg": 255
+   }
+  ],
+  "window": [
+   {
+    "bg": "gWindows[windowId].window;\n    func(window.bg, window.tilemapLeft, window.tilemapTop, window.width, window.height, window.paletteNum);\n}\nbool32 SetWindowAttribute(u32 windowId",
+    "tilemapLeft": "u32 attributeId",
+    "tilemapTop": "u32 value)\n{\n    switch (attributeId)\n    {\n    case WINDOW_TILEMAP_LEFT:\n        gWindows[windowId].window.tilemapLeft = value;\n        return 0;\n    case WINDOW_TILEMAP_TOP:\n        gWindows[windowId].window.tilemapTop = value;\n        return 0;\n    case WINDOW_PALETTE_NUM:\n        gWindows[windowId].window.paletteNum = value;\n        return 0;\n    case WINDOW_BASE_BLOCK:\n        gWindows[windowId].window.baseBlock = value;\n        return 0;\n    case WINDOW_TILE_DATA:\n        gWindows[windowId].tileData = (u8 *)(value);\n        return 1;\n    case WINDOW_BG:\n    case WINDOW_WIDTH:\n    case WINDOW_HEIGHT:\n    default:\n        return 1;\n    }"
+   }
+  ]
+ },
+ "src/wireless_communication_status_screen.c": {
+  "sWindowTemplates": [
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 0,
+    "width": 24,
+    "height": 3,
+    "paletteNum": 15,
+    "baseBlock": 1,
+    "idx": "WIN_TITLE"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 3,
+    "tilemapTop": 4,
+    "width": 21,
+    "height": 15,
+    "paletteNum": 15,
+    "baseBlock": 73,
+    "idx": "WIN_GROUP_NAMES"
+   },
+   {
+    "bg": 0,
+    "tilemapLeft": 24,
+    "tilemapTop": 4,
+    "width": 3,
+    "height": 15,
+    "paletteNum": 15,
+    "baseBlock": 388,
+    "idx": "WIN_GROUP_COUNTS"
+   },
+   {
+    "bg": 255,
+    "idx": 3
+   }
+  ]
+ }
+}

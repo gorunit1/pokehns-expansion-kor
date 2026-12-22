@@ -1,0 +1,3987 @@
+## gApprentices | src/data/battle_frontier/apprentice.h:300
+KO: 알란
+
+## gApprentices | src/data/battle_frontier/apprentice.h:308
+KO: 리오넬
+
+## gApprentices | src/data/battle_frontier/apprentice.h:316
+KO: 소니
+
+## gApprentices | src/data/battle_frontier/apprentice.h:324
+KO: 레일라
+
+## gApprentices | src/data/battle_frontier/apprentice.h:332
+KO: 메이시
+
+## gApprentices | src/data/battle_frontier/apprentice.h:340
+KO: 돈테
+
+## gApprentices | src/data/battle_frontier/apprentice.h:348
+KO: 아미라
+
+## gApprentices | src/data/battle_frontier/apprentice.h:356
+KO: 칼리
+
+## gApprentices | src/data/battle_frontier/apprentice.h:364
+KO: 애니
+
+## gApprentices | src/data/battle_frontier/apprentice.h:372
+KO: 딜렌
+
+## gApprentices | src/data/battle_frontier/apprentice.h:380
+KO: 달라스
+
+## gApprentices | src/data/battle_frontier/apprentice.h:388
+KO: 프랭크
+
+## gApprentices | src/data/battle_frontier/apprentice.h:396
+KO: 라몬트
+
+## gApprentices | src/data/battle_frontier/apprentice.h:404
+KO: 타이리
+
+## gApprentices | src/data/battle_frontier/apprentice.h:412
+KO: 단테
+
+## gApprentices | src/data/battle_frontier/apprentice.h:420
+KO: 아르투
+
+## MoveSelectionDisplayMoveDescription | src/battle_controller_player.c:1771
+KO: 분류: 
+
+## MoveSelectionDisplayMoveDescription | src/battle_controller_player.c:1772
+KO: 위력: 
+
+## MoveSelectionDisplayMoveDescription | src/battle_controller_player.c:1773
+KO: 명중률: 
+
+## HandleChooseActionAfterDma3 | src/battle_controller_player.c:1993
+KO: 프레임 동안 계산\n
+
+## HandleChooseActionAfterDma3 | src/battle_controller_player.c:1994
+KO: 사이클
+
+## PlayerHandleChooseAction | src/battle_controller_player.c:2029
+KO: 파트너가 사용할 기술:\n
+
+## sBattleDomePotentialTexts | src/battle_dome.c:861
+KO: 이번 대회의 우승 후보 1순위!
+
+## sBattleDomePotentialTexts | src/battle_dome.c:862
+KO: 결승 진출이 확실한 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:863
+KO: 3위 안에 들 실력을 지닌 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:864
+KO: 이번 대회의 우승 후보 중 한 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:865
+KO: 최상위권의 실력을 갖춘 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:866
+KO: 이번 대회의 주목받는 다크호스!
+
+## sBattleDomePotentialTexts | src/battle_dome.c:867
+KO: 평균보다 조금 강한 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:868
+KO: 이번 대회의 평균적인 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:869
+KO: 평균 수준의 실력을 지닌 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:870
+KO: 평균보다 조금 약한 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:871
+KO: 우선 1승이 목표인 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:872
+KO: 1승만 해도 좋은 성과인 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:873
+KO: 전체적으로 실력이 낮은 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:874
+KO: 실력이 상당히 낮은 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:875
+KO: 우승하기 상당히 어려운 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:876
+KO: 우승에서 가장 먼 팀.
+
+## sBattleDomePotentialTexts | src/battle_dome.c:877
+KO: 완전 무적의 슈퍼스타!!
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:883
+KO: 때로는 위험을 감수하며 싸운다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:884
+KO: 장기전에서 버티는 데 매우 능하다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:885
+KO: 상대에 맞춰 다양한 기술로 싸운다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:886
+KO: 자신의 승리 패턴에 들어가면 강하다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:887
+KO: 소수의 포켓몬만 레벨업으로 배우는 기술을 여럿 쓴다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:888
+KO: 소수의 포켓몬만 레벨업으로 배우는 기술을 쓴다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:889
+KO: 항상 HP에 신경 쓰며 싸운다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:890
+KO: 힘을 모아 단숨에 공격하는 데 능하다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:891
+KO: 상대의 힘을 떨어뜨리는 데 능하다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:892
+KO: 운에 맡기는 싸움을 선호한다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:893
+KO: 강자의 품격이 느껴지는 공격을 한다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:894
+KO: PP가 적은 강력한 기술로 승부한다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:895
+KO: 상대를 약화시킨 뒤 공격하는 데 능하다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:896
+KO: 온갖 공격을 버티며 싸운다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:897
+KO: 상대의 마음을 흔드는 데 능하다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:898
+KO: 강하고 다루기 쉬운 기술을 사용한다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:899
+KO: 강력한 기술로 거세게 밀어붙인다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:900
+KO: 공격을 능숙하게 피하면서 싸운다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:901
+KO: 상대가 싫어하는 전법에 능하다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:902
+KO: 인기 있는 기술을 많이 사용한다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:903
+KO: 강력한 콤보가 되는 기술을 지녔다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:904
+KO: 명중률이 높은 기술로 착실히 공격한다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:905
+KO: 화려한 기술로 거세게 밀어붙인다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:906
+KO: 방어보다 공격을 중시한다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:907
+KO: 공격보다 방어를 중시한다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:908
+KO: 강한 기술로 빠르게 승부를 본다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:909
+KO: 추가 효과가 있는 기술을 자주 사용한다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:910
+KO: 여러 기술을 균형 있게 사용한다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:911
+KO: 더미 메시지 1입니다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:912
+KO: 더미 메시지 2입니다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:913
+KO: 더미 메시지 3입니다.
+
+## sBattleDomeOpponentStyleTexts | src/battle_dome.c:914
+KO: 더미 메시지 4입니다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:920
+KO: HP와 공격을 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:921
+KO: HP와 방어를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:922
+KO: HP와 스피드를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:923
+KO: HP와 특수공격을 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:924
+KO: HP와 특수방어를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:925
+KO: 공격과 방어를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:926
+KO: 공격과 스피드를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:927
+KO: 공격과 특수공격을 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:928
+KO: 공격과 특수방어를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:929
+KO: 방어와 스피드를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:930
+KO: 방어와 특수공격을 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:931
+KO: 방어와 특수방어를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:932
+KO: 스피드와 특수공격을 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:933
+KO: 스피드와 특수방어를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:934
+KO: 특수공격과 특수방어를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:935
+KO: HP를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:936
+KO: 공격을 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:937
+KO: 방어를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:938
+KO: 스피드를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:939
+KO: 특수공격을 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:940
+KO: 특수방어를 중시한다.
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:941
+KO: HP와 공격은 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:942
+KO: HP와 방어는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:943
+KO: HP와 스피드는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:944
+KO: HP와 특수공격은 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:945
+KO: HP와 특수방어는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:946
+KO: 공격과 방어는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:947
+KO: 공격과 스피드는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:948
+KO: 공격과 특수공격은 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:949
+KO: 공격과 특수방어는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:950
+KO: 방어와 스피드는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:951
+KO: 방어와 특수공격은 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:952
+KO: 방어와 특수방어는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:953
+KO: 스피드와 특수공격은 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:954
+KO: 스피드와 특수방어는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:955
+KO: 특수공격과 특수방어는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:956
+KO: HP는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:957
+KO: 공격은 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:958
+KO: 방어는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:959
+KO: 스피드는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:960
+KO: 특수공격은 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:961
+KO: 특수방어는 중시하지 않는다!
+
+## sBattleDomeOpponentStatsTexts | src/battle_dome.c:962
+KO: 포켓몬을 균형 있게 키우고 있다.
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:982
+KO: 1회전 제1시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:983
+KO: 1회전 제2시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:984
+KO: 1회전 제3시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:985
+KO: 1회전 제4시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:986
+KO: 1회전 제5시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:987
+KO: 1회전 제6시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:988
+KO: 1회전 제7시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:989
+KO: 1회전 제8시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:990
+KO: 2회전 제1시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:991
+KO: 2회전 제2시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:992
+KO: 2회전 제3시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:993
+KO: 2회전 제4시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:994
+KO: 준결승 제1시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:995
+KO: 준결승 제2시합
+
+## sBattleDomeMatchNumberTexts | src/battle_dome.c:996
+KO: 결승전
+
+## sBattleDomeWinTexts | src/battle_dome.c:1001
+KO: 지금부터 대결 시작!
+
+## sBattleDomeWinTexts | src/battle_dome.c:1002
+KO: {STR_VAR_2}{K_EU}로 {STR_VAR_1}의 승리!
+
+## sBattleDomeWinTexts | src/battle_dome.c:1003
+KO: {STR_VAR_2}{K_EU}로 {STR_VAR_1}의 우승!
+
+## sBattleDomeWinTexts | src/battle_dome.c:1004
+KO: 상대의 기권으로 {STR_VAR_1}의 승리!
+
+## sBattleDomeWinTexts | src/battle_dome.c:1005
+KO: 상대의 기권으로 {STR_VAR_1}의 우승!
+
+## sBattleDomeWinTexts | src/battle_dome.c:1006
+KO: 기술을 쓰지 않고 {STR_VAR_1}의 승리!
+
+## sBattleDomeWinTexts | src/battle_dome.c:1007
+KO: 기술을 쓰지 않고 {STR_VAR_1}의 우승!
+
+## PrintBattlerOnAbilityPopUp | src/battle_interface.c:2817
+KO: 의
+
+## gTrainerClasses | src/battle_main.c:305
+KO: 등산가
+
+## gTrainerClasses | src/battle_main.c:307
+KO: 포켓몬 브리더
+
+## gTrainerClasses | src/battle_main.c:308
+KO: 엘리트 트레이너
+
+## gTrainerClasses | src/battle_main.c:309
+KO: 새 조련사
+
+## gTrainerClasses | src/battle_main.c:310
+KO: 포켓몬 컬렉터
+
+## gTrainerClasses | src/battle_main.c:311
+KO: 수영팬티소년
+
+## gTrainerClasses | src/battle_main.c:313
+KO: 달인
+
+## gTrainerClasses | src/battle_main.c:315
+KO: 태권왕
+
+## gTrainerClasses | src/battle_main.c:317
+KO: 오컬트마니아
+
+## gTrainerClasses | src/battle_main.c:318
+KO: 아로마 아가씨
+
+## gTrainerClasses | src/battle_main.c:319
+KO: 유적마니아
+
+## gTrainerClasses | src/battle_main.c:321
+KO: 튜브걸
+
+## gTrainerClasses | src/battle_main.c:322
+KO: 튜브보이
+
+## gTrainerClasses | src/battle_main.c:323
+KO: 아기씨
+
+## gTrainerClasses | src/battle_main.c:324
+KO: 아가씨
+
+## gTrainerClasses | src/battle_main.c:325
+KO: 도련님
+
+## gTrainerClasses | src/battle_main.c:326
+KO: 포켓몬 매니아
+
+## gTrainerClasses | src/battle_main.c:327
+KO: 기타리스트
+
+## gTrainerClasses | src/battle_main.c:328
+KO: 캠프파이어
+
+## gTrainerClasses | src/battle_main.c:329
+KO: 캠프보이
+
+## gTrainerClasses | src/battle_main.c:330
+KO: 피크닉걸
+
+## gTrainerClasses | src/battle_main.c:331
+KO: 곤충마니아
+
+## gTrainerClasses | src/battle_main.c:332
+KO: 초능력자
+
+## gTrainerClasses | src/battle_main.c:333
+KO: 신사
+
+## gTrainerClasses | src/battle_main.c:336
+KO: 학원 끝난 아이
+
+## gTrainerClasses | src/battle_main.c:339
+KO: 애호가클럽
+
+## gTrainerClasses | src/battle_main.c:340
+KO: 반바지 꼬마
+
+## gTrainerClasses | src/battle_main.c:342
+KO: 낚시꾼
+
+## gTrainerClasses | src/battle_main.c:343
+KO: 트라이애슬리트
+
+## gTrainerClasses | src/battle_main.c:344
+KO: 드래곤 조련사
+
+## gTrainerClasses | src/battle_main.c:345
+KO: 닌자놀이
+
+## gTrainerClasses | src/battle_main.c:346
+KO: 배틀걸
+
+## gTrainerClasses | src/battle_main.c:347
+KO: 파라솔 아가씨
+
+## gTrainerClasses | src/battle_main.c:348
+KO: 비키니 아가씨
+
+## gTrainerClasses | src/battle_main.c:350
+KO: 선원
+
+## gTrainerClasses | src/battle_main.c:353
+KO: 포켓몬 트레이너
+
+## gTrainerClasses | src/battle_main.c:354
+KO: 곤충채집소년
+
+## gTrainerClasses | src/battle_main.c:355
+KO: 포켓몬 레인저
+
+## gTrainerClasses | src/battle_main.c:357
+KO: 짧은 치마
+
+## gTrainerClasses | src/battle_main.c:422
+KO: 아레나캡틴
+
+## gTrainerClasses | src/battle_main.c:423
+KO: 배틀걸
+
+## gTrainerClasses | src/battle_main.c:424
+KO: 아가씨
+
+## gTrainerClasses | src/battle_main.c:425
+KO: 폭주족
+
+## gTrainerClasses | src/battle_main.c:426
+KO: 새 조련사
+
+## gTrainerClasses | src/battle_main.c:427
+KO: 태권왕
+
+## gTrainerClasses | src/battle_main.c:428
+KO: 곤충채집소년
+
+## gTrainerClasses | src/battle_main.c:429
+KO: 불난집 전문털이범
+
+## gTrainerClasses | src/battle_main.c:430
+KO: 캠프보이
+
+## gTrainerClasses | src/battle_main.c:431
+KO: 챔피언
+
+## gTrainerClasses | src/battle_main.c:432
+KO: 포켓몬 컬렉터
+
+## gTrainerClasses | src/battle_main.c:433
+KO: 엘리트 트레이너
+
+## gTrainerClasses | src/battle_main.c:434
+KO: 돔슈퍼스타
+
+## gTrainerClasses | src/battle_main.c:435
+KO: 드래곤 조련사
+
+## gTrainerClasses | src/battle_main.c:436
+KO: 사천왕
+
+## gTrainerClasses | src/battle_main.c:437
+KO: 달인
+
+## gTrainerClasses | src/battle_main.c:438
+KO: 팩토리책임자
+
+## gTrainerClasses | src/battle_main.c:439
+KO: 불놀이꾼
+
+## gTrainerClasses | src/battle_main.c:440
+KO: 낚시꾼
+
+## gTrainerClasses | src/battle_main.c:441
+KO: 신사
+
+## gTrainerClasses | src/battle_main.c:442
+KO: 기타리스트
+
+## gTrainerClasses | src/battle_main.c:443
+KO: 오컬트마니아
+
+## gTrainerClasses | src/battle_main.c:444
+KO: 등산가
+
+## gTrainerClasses | src/battle_main.c:445
+KO: 저글러
+
+## gTrainerClasses | src/battle_main.c:446
+KO: 전통무용수
+
+## gTrainerClasses | src/battle_main.c:447
+KO: 짧은 치마
+
+## gTrainerClasses | src/battle_main.c:448
+KO: 체육관 관장
+
+## gTrainerClasses | src/battle_main.c:449
+KO: 체육관 관장
+
+## gTrainerClasses | src/battle_main.c:450
+KO: 수수께끼의 청년
+
+## gTrainerClasses | src/battle_main.c:451
+KO: 경찰관
+
+## gTrainerClasses | src/battle_main.c:452
+KO: 팰리스가디언
+
+## gTrainerClasses | src/battle_main.c:453
+KO: 파라솔 아가씨
+
+## gTrainerClasses | src/battle_main.c:454
+KO: 피크닉걸
+
+## gTrainerClasses | src/battle_main.c:455
+KO: 튜브퀸
+
+## gTrainerClasses | src/battle_main.c:456
+KO: 포켓몬 트레이너
+
+## gTrainerClasses | src/battle_main.c:457
+KO: 애호가클럽
+
+## gTrainerClasses | src/battle_main.c:458
+KO: 포켓몬 매니아
+
+## gTrainerClasses | src/battle_main.c:459
+KO: 초능력자
+
+## gTrainerClasses | src/battle_main.c:460
+KO: 초능력자
+
+## gTrainerClasses | src/battle_main.c:461
+KO: 라이벌
+
+## gTrainerClasses | src/battle_main.c:462
+KO: 로켓단간부
+
+## gTrainerClasses | src/battle_main.c:463
+KO: 수행자
+
+## gTrainerClasses | src/battle_main.c:464
+KO: 선원
+
+## gTrainerClasses | src/battle_main.c:465
+KO: 타워타이쿤
+
+## gTrainerClasses | src/battle_main.c:466
+KO: 학원 끝난 아이
+
+## gTrainerClasses | src/battle_main.c:467
+KO: 스키선수
+
+## gTrainerClasses | src/battle_main.c:468
+KO: 이과계의 남자
+
+## gTrainerClasses | src/battle_main.c:469
+KO: 비키니 아가씨
+
+## gTrainerClasses | src/battle_main.c:470
+KO: 수영팬티소년
+
+## gTrainerClasses | src/battle_main.c:471
+KO: 로켓단
+
+## gTrainerClasses | src/battle_main.c:472
+KO: 쌍둥이
+
+## gTrainerClasses | src/battle_main.c:473
+KO: 러브러브커플
+
+## gTrainerClasses | src/battle_main.c:474
+KO: 반바지 꼬마
+
+## gTrainerClasses | src/battle_main.c:475
+KO: 포켓몬 박사
+
+## gTrainerClasses | src/battle_main.c:477
+KO: 피라미드킹
+
+## gTrainerClasses | src/battle_main.c:479
+KO: 괴짜 연구원
+
+## gTrainerClasses | src/battle_main.c:480
+KO: 선생님
+
+## gTrainerClasses | src/battle_main.c:481
+KO: 무당
+
+## gTrainerClasses | src/battle_main.c:482
+KO: 보더
+
+## gTrainerClasses | src/battle_main.c:483
+KO: 장로
+
+## gTrainerClasses | src/battle_main.c:484
+KO: 로켓단보스
+
+## gTrainerClasses | src/battle_main.c:485
+KO: 더블팀
+
+## gBattlePartners | src/data/battle_partners.party:47
+KO: 목호
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:5
+KO: 브래디
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:13
+KO: 코너
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:21
+KO: 브래들
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:29
+KO: 승희
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:37
+KO: 로데트
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:45
+KO: 페기
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:53
+KO: 키스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:61
+KO: 그레이
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:69
+KO: 글렌
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:77
+KO: 릴리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:85
+KO: 엘리스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:93
+KO: 조이
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:101
+KO: 마누엘
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:109
+KO: 형희
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:117
+KO: 더스틴
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:125
+KO: 티나
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:133
+KO: 희안
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:141
+KO: 조에
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:149
+KO: 첸
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:157
+KO: 알
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:165
+KO: 미치
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:173
+KO: 주련
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:181
+KO: 탁이
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:189
+KO: 로런
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:197
+KO: 훈현
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:205
+KO: 제이슨
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:213
+KO: 존
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:221
+KO: 앤
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:229
+KO: 아일린
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:237
+KO: 송유
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:245
+KO: 고든
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:253
+KO: 강성
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:261
+KO: 마르코
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:269
+KO: 시에라
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:277
+KO: 마시
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:285
+KO: 캐시
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:293
+KO: 양윤
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:301
+KO: 줄리안
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:309
+KO: 청양
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:317
+KO: 미록
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:325
+KO: 아만다
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:333
+KO: 스테시
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:342
+KO: 라파엘
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:350
+KO: 올리버
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:358
+KO: 일화
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:366
+KO: 파멜라
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:374
+KO: 엘리자
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:382
+KO: 마리사
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:390
+KO: 루이스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:398
+KO: 요시
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:406
+KO: 데스틴
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:414
+KO: 키온
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:422
+KO: 스튜
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:430
+KO: 네스터
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:438
+KO: 데릭
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:446
+KO: 브라이
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:454
+KO: 클레이
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:462
+KO: 트렌턴
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:470
+KO: 젠슨
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:478
+KO: 가빈
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:486
+KO: 안톤
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:494
+KO: 로슨
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:502
+KO: 새미
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:511
+KO: 아니
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:519
+KO: 에이드
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:527
+KO: 삼열
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:535
+KO: 현희
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:543
+KO: 라일리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:551
+KO: 첼시
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:560
+KO: 다넬라
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:568
+KO: 리즈
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:576
+KO: 아멜
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:584
+KO: 질리언
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:592
+KO: 향연
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:600
+KO: 브리나
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:608
+KO: 토니오
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:616
+KO: 제이든
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:624
+KO: 덕배
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:632
+KO: 브레이
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:640
+KO: 명근
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:648
+KO: 트레빈
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:656
+KO: 만석
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:664
+KO: 규혁
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:672
+KO: 맥스웰
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:680
+KO: 대릴
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:688
+KO: 케네스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:696
+KO: 리치
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:704
+KO: 케이든
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:712
+KO: 말론
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:720
+KO: 내시
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:728
+KO: 로비
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:736
+KO: 리스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:744
+KO: 캐서린
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:752
+KO: 엘렌
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:760
+KO: 리호
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:768
+KO: 아서
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:776
+KO: 알론
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:784
+KO: 아드리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:792
+KO: 말릭
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:800
+KO: 질
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:808
+KO: 병민
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:816
+KO: 두나
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:824
+KO: 자말
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:832
+KO: 레슬리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:840
+KO: 데이브
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:848
+KO: 카를로
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:856
+KO: 지향
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:864
+KO: 달리아
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:872
+KO: 동건
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:880
+KO: 리카도
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:888
+KO: 시즈카
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:896
+KO: 조아나
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:904
+KO: 켈리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:912
+KO: 레이나
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:920
+KO: 에반
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:928
+KO: 조던
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:936
+KO: 조엘
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:944
+KO: 크리스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:952
+KO: 예경
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:960
+KO: 클로이
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:968
+KO: 예승
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:976
+KO: 루카스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:984
+KO: 잭
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:992
+KO: 오연
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1000
+KO: 브리애
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1008
+KO: 켄드라
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1016
+KO: 몰리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1024
+KO: 재즈민
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1032
+KO: 켈시
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1040
+KO: 제일런
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1048
+KO: 그리펜
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1056
+KO: 잰더
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1064
+KO: 마빈
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1072
+KO: 브레넌
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1080
+KO: 철윤
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1088
+KO: 영현
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1096
+KO: 예성
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1104
+KO: 에밀리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1112
+KO: 조딘
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1120
+KO: 소피아
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1128
+KO: 브래든
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1136
+KO: 민홍
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1144
+KO: 쿠퍼
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1152
+KO: 줄리아
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1160
+KO: 아마라
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1168
+KO: 린
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1176
+KO: 조반
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1184
+KO: 도미닉
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1192
+KO: 니콜라
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1200
+KO: 발레아
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1208
+KO: 델라니
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1216
+KO: 의연
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1224
+KO: 로베토
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1232
+KO: 수길
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1240
+KO: 브로디
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1248
+KO: 세민
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1256
+KO: 이훈
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1264
+KO: 선아
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1272
+KO: 상훈
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1280
+KO: 새라
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1288
+KO: 재커리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1296
+KO: 요한
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1304
+KO: 보영
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1312
+KO: 카일라
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1320
+KO: 아이자
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1328
+KO: 병준
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1336
+KO: 헤일리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1344
+KO: 메건
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1352
+KO: 아이작
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1360
+KO: 퀸턴
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1368
+KO: 별하
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1376
+KO: 앤슬리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1384
+KO: 홀든
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1392
+KO: 루카
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1400
+KO: 제이미
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1408
+KO: 민창
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1416
+KO: 문환
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1424
+KO: 피어스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1432
+KO: 려원
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1440
+KO: 앨리슨
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1448
+KO: 행크
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1456
+KO: 얼
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1464
+KO: 라미로
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1472
+KO: 헌터
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1480
+KO: 에이든
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1488
+KO: 제이비
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1496
+KO: 클린턴
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1504
+KO: 제시
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1512
+KO: 에두아
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1520
+KO: 시인
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1528
+KO: 순림
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1536
+KO: 수윤
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1544
+KO: 재럿
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1552
+KO: 아랑
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1560
+KO: 아윤
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1568
+KO: 양섭
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1576
+KO: 이진
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1584
+KO: 알프도
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1592
+KO: 루벤
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1600
+KO: 라마
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1608
+KO: 잭슨
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1616
+KO: 로건
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1624
+KO: 이유
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1632
+KO: 조시
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1640
+KO: 양군
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1648
+KO: 연지
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1656
+KO: 루스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1664
+KO: 멜로디
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1672
+KO: 페드로
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1680
+KO: 에릭
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1688
+KO: 일레인
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1696
+KO: 예희
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1704
+KO: 토드
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1712
+KO: 옥규
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1720
+KO: 완서
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1728
+KO: 에스더
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1736
+KO: 오스카
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1744
+KO: 윌슨
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1752
+KO: 클레어
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1760
+KO: 테스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1768
+KO: 레온
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1776
+KO: 알론조
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1784
+KO: 빈스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1792
+KO: 영두
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1800
+KO: 에이바
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1808
+KO: 호양
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1816
+KO: 캐리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1824
+KO: 한희
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1832
+KO: 타일러
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1840
+KO: 원구
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1848
+KO: 넬슨
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1856
+KO: 샤니아
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1864
+KO: 스텔라
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1872
+KO: 도린
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1880
+KO: 영택
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1888
+KO: 용빈
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1896
+KO: 트레본
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1904
+KO: 마테오
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1912
+KO: 브렛
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1920
+KO: 라울
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1928
+KO: 케이
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1936
+KO: 엘레나
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1944
+KO: 알라나
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1952
+KO: 유신
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1960
+KO: 웨스턴
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1968
+KO: 재스퍼
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1976
+KO: 나디아
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1984
+KO: 미란다
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:1992
+KO: 엠마
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2000
+KO: 롤란도
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2008
+KO: 스탠리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2016
+KO: 다리오
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2024
+KO: 삼화
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2032
+KO: 유경
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2040
+KO: 도아
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2048
+KO: 딜라라
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2056
+KO: 칼리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2064
+KO: 윤주
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2072
+KO: 밀러
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2080
+KO: 마브
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2088
+KO: 동욱
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2096
+KO: 브룩스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2104
+KO: 그레고
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2112
+KO: 마현
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2120
+KO: 메이슨
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2128
+KO: 토비
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2136
+KO: 도로시
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2144
+KO: 파이퍼
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2152
+KO: 핀
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2160
+KO: 사미르
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2168
+KO: 피오나
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2176
+KO: 글로아
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2184
+KO: 니코
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2192
+KO: 제러미
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2200
+KO: 케이틀
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2208
+KO: 리나
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2216
+KO: 에이버
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2224
+KO: 진윤
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2232
+KO: 테오
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2240
+KO: 베일리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2248
+KO: 휴고
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2256
+KO: 브라스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2264
+KO: 이결
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2272
+KO: 트리스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2280
+KO: 찰스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2288
+KO: 레이몬
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2296
+KO: 더크
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2304
+KO: 해럴드
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2312
+KO: 오마르
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2320
+KO: 피터
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2328
+KO: 익진
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2336
+KO: 코리
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2344
+KO: 앙드레
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2352
+KO: 페리스
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2360
+KO: 알리비
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2368
+KO: 페이지
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2376
+KO: 안야
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2384
+KO: 던
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2392
+KO: 애비
+
+## gBattleFrontierTrainers | src/data/battle_frontier/battle_frontier_trainers.h:2400
+KO: 그레텔
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:514
+KO: 졸리
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:522
+KO: 말라키
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:530
+KO: 켈시
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:538
+KO: 데본
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:546
+KO: 글렌다
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:554
+KO: 헬레나
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:562
+KO: 로돌포
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:570
+KO: 데비온
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:578
+KO: 켄달
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:586
+KO: 콜튼
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:594
+KO: 어빈
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:602
+KO: 숀
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:610
+KO: 카일러
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:618
+KO: 매기
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:626
+KO: 스테폰
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:634
+KO: 레베카
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:642
+KO: 레지
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:650
+KO: 제나
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:658
+KO: 케이든
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:666
+KO: 커스틴
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:674
+KO: 커티스
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:682
+KO: 스테판
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:690
+KO: 에이버
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:698
+KO: 드웨인
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:706
+KO: 맥케나
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:714
+KO: 캠린
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:722
+KO: 나타샤
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:730
+KO: 오스틴
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:738
+KO: 도노반
+
+## gSlateportBattleTentTrainers | src/data/battle_frontier/battle_tent.h:746
+KO: 타미아
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1637
+KO: 브레나
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1645
+KO: 딜런
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1653
+KO: 엘리아
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1661
+KO: 마커스
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1669
+KO: 케이린
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1677
+KO: 데지레
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1685
+KO: 로널드
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1693
+KO: 애슈턴
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1701
+KO: 제라드
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1709
+KO: 브래드
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1717
+KO: 데니스
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1725
+KO: 프레스
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1733
+KO: 에르네
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1741
+KO: 날라
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1749
+KO: 다넬
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1757
+KO: 애슐린
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1765
+KO: 애디슨
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1773
+KO: 저스틴
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1781
+KO: 타이슨
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1789
+KO: 라일라
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1797
+KO: 워렌
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1805
+KO: 토비아
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1813
+KO: 조시아
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1821
+KO: 디온
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1829
+KO: 켄지
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1837
+KO: 릴리언
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1845
+KO: 레슬리
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1853
+KO: 마퀴스
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1861
+KO: 프레디
+
+## gVerdanturfBattleTentTrainers | src/data/battle_frontier/battle_tent.h:1869
+KO: 세실리
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2563
+KO: 앰버
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2571
+KO: 하비에
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2579
+KO: 나탈리
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2587
+KO: 트레브
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2595
+KO: 아리아
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2603
+KO: 제이든
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2611
+KO: 제라르
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2619
+KO: 존
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2627
+KO: 에스테
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2635
+KO: 제임슨
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2643
+KO: 알론조
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2651
+KO: 하워드
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2659
+KO: 콘래드
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2667
+KO: 마케나
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2675
+KO: 브라얀
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2683
+KO: 마리아
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2691
+KO: 셸던
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2699
+KO: 지아나
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2707
+KO: 야히르
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2715
+KO: 브리트
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2723
+KO: 헥터
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2731
+KO: 태너
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2739
+KO: 벤지
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2747
+KO: 로리
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2755
+KO: 엘레나
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2763
+KO: 에블린
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2771
+KO: 아리엘
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2779
+KO: 코너
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2787
+KO: 모리스
+
+## gFallarborBattleTentTrainers | src/data/battle_frontier/battle_tent.h:2795
+KO: 키아나
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:4
+KO: 상성
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:10
+KO: 가라
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:16
+KO: 최고
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:22
+KO: 각오
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:28
+KO: 이기게 해줘
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:34
+KO: 승
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:40
+KO: 이긴다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:46
+KO: 이겼다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:52
+KO: 이기면
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:58
+KO: 이겨서
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:64
+KO: 이길 수 없다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:70
+KO: 이길 수 있다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:76
+KO: 못 당한다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:82
+KO: 기합
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:88
+KO: 정했다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:94
+KO: 히든카드
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:100
+KO: 받아라
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:106
+KO: 오너라!
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:112
+KO: 공격
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:118
+KO: 항복
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:124
+KO: 근성
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:130
+KO: 재능
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:136
+KO: 작전
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:142
+KO: 심판
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:148
+KO: 승부
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:154
+KO: 승리
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:160
+KO: 공세
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:166
+KO: 센스
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:172
+KO: 대전
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:178
+KO: 싸움
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:184
+KO: 힘
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:190
+KO: 도전
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:196
+KO: 강하다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:202
+KO: 너무 강하다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:208
+KO: 쉬엄쉬엄
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:214
+KO: 상대방
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:220
+KO: 천재
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:226
+KO: 전설
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:232
+KO: 도망
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:238
+KO: 노린다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:244
+KO: 배틀
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:250
+KO: 파이트
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:256
+KO: 부활
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:262
+KO: 포인트
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:268
+KO: 진심
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:274
+KO: 졌다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:280
+KO: 패배
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:286
+KO: 지면
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:292
+KO: 져서
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:298
+KO: 진다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:304
+KO: 보호
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:310
+KO: 우리 편
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:316
+KO: 인정 못 한다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:322
+KO: 인정한다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:328
+KO: 무적
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:334
+KO: 받았다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:340
+KO: 쉽다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:346
+KO: 약하다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:352
+KO: 너무 약하다
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:358
+KO: 낙승
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:364
+KO: 리더
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:370
+KO: 룰
+
+## gEasyChatGroup_Battle | src/data/easy_chat/easy_chat_group_battle.h:376
+KO: 기술
+
+## gAbilitiesInfo | src/data/abilities.h:6
+KO: 특성이 없다.
+
+## gAbilitiesInfo | src/data/abilities.h:14
+KO: 악취
+
+## gAbilitiesInfo | src/data/abilities.h:15
+KO: 공격했을 때 상대가 풀죽을 때가 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:21
+KO: 잔비
+
+## gAbilitiesInfo | src/data/abilities.h:22
+KO: 등장 시 날씨를 비로 만든다.
+
+## gAbilitiesInfo | src/data/abilities.h:28
+KO: 가속
+
+## gAbilitiesInfo | src/data/abilities.h:29
+KO: 매 턴 스피드가 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:35
+KO: 전투무장
+
+## gAbilitiesInfo | src/data/abilities.h:36
+KO: 상대의 공격이 급소에 맞지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:43
+KO: 옹골참
+
+## gAbilitiesInfo | src/data/abilities.h:44
+KO: HP 최대면 1로 버팀. 일격필살 무효.
+
+## gAbilitiesInfo | src/data/abilities.h:51
+KO: 습기
+
+## gAbilitiesInfo | src/data/abilities.h:52
+KO: 폭발 기술과 특성이 발동하지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:59
+KO: 유연
+
+## gAbilitiesInfo | src/data/abilities.h:60
+KO: 마비 상태가 되지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:67
+KO: 모래숨기
+
+## gAbilitiesInfo | src/data/abilities.h:68
+KO: 모래바람일 때 회피율이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:75
+KO: 정전기
+
+## gAbilitiesInfo | src/data/abilities.h:76
+KO: 접촉한 상대를 마비시킬 때가 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:82
+KO: 축전
+
+## gAbilitiesInfo | src/data/abilities.h:83
+KO: 전기 기술을 받으면 HP가 회복된다.
+
+## gAbilitiesInfo | src/data/abilities.h:90
+KO: 저수
+
+## gAbilitiesInfo | src/data/abilities.h:91
+KO: 물 기술을 받으면 HP가 회복된다.
+
+## gAbilitiesInfo | src/data/abilities.h:98
+KO: 둔감
+
+## gAbilitiesInfo | src/data/abilities.h:99
+KO: 헤롱헤롱, 도발, 위협 효과를 무시한다.
+
+## gAbilitiesInfo | src/data/abilities.h:111
+KO: 날씨부정
+
+## gAbilitiesInfo | src/data/abilities.h:112
+KO: 모든 날씨의 영향을 없앤다.
+
+## gAbilitiesInfo | src/data/abilities.h:118
+KO: 복안
+
+## gAbilitiesInfo | src/data/abilities.h:119
+KO: 기술의 명중률이 1.3배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:125
+KO: 불면
+
+## gAbilitiesInfo | src/data/abilities.h:126
+KO: 잠듦, 졸음 상태가 되지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:133
+KO: 변색
+
+## gAbilitiesInfo | src/data/abilities.h:134
+KO: 받은 기술의 타입으로 변화한다.
+
+## gAbilitiesInfo | src/data/abilities.h:140
+KO: 면역
+
+## gAbilitiesInfo | src/data/abilities.h:141
+KO: 독, 맹독 상태가 되지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:148
+KO: 타오르는불꽃
+
+## gAbilitiesInfo | src/data/abilities.h:149
+KO: 불꽃 기술 받으면 불꽃 기술 위력 상승.
+
+## gAbilitiesInfo | src/data/abilities.h:156
+KO: 인분
+
+## gAbilitiesInfo | src/data/abilities.h:157
+KO: 기술의 추가 효과를 받지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:164
+KO: 마이페이스
+
+## gAbilitiesInfo | src/data/abilities.h:165
+KO: 혼란, 위협의 효과를 받지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:172
+KO: 흡반
+
+## gAbilitiesInfo | src/data/abilities.h:173
+KO: 상대의 강제 교체 효과를 받지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:180
+KO: 위협
+
+## gAbilitiesInfo | src/data/abilities.h:181
+KO: 등장 시 상대의 공격을 떨어뜨린다.
+
+## gAbilitiesInfo | src/data/abilities.h:187
+KO: 그림자밟기
+
+## gAbilitiesInfo | src/data/abilities.h:188
+KO: 상대는 교체할 수 없게 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:194
+KO: 까칠한피부
+
+## gAbilitiesInfo | src/data/abilities.h:195
+KO: 접촉 기술을 받으면 데미지를 준다.
+
+## gAbilitiesInfo | src/data/abilities.h:201
+KO: 불가사의부적
+
+## gAbilitiesInfo | src/data/abilities.h:202
+KO: 효과가 굉장한 기술만 맞는다.
+
+## gAbilitiesInfo | src/data/abilities.h:211
+KO: 부유
+
+## gAbilitiesInfo | src/data/abilities.h:212
+KO: 땅 기술의 효과를 받지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:219
+KO: 포자
+
+## gAbilitiesInfo | src/data/abilities.h:220
+KO: 접촉 시 독, 마비, 잠듦이 될 때가 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:226
+KO: 싱크로
+
+## gAbilitiesInfo | src/data/abilities.h:227
+KO: 독, 마비, 화상을 상대에게 옮긴다.
+
+## gAbilitiesInfo | src/data/abilities.h:233
+KO: 클리어바디
+
+## gAbilitiesInfo | src/data/abilities.h:234
+KO: 상대에 의해 능력이 떨어지지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:241
+KO: 자연회복
+
+## gAbilitiesInfo | src/data/abilities.h:242
+KO: 돌아오면 상태 이상이 회복된다.
+
+## gAbilitiesInfo | src/data/abilities.h:248
+KO: 피뢰침
+
+## gAbilitiesInfo | src/data/abilities.h:249
+KO: 전기 기술을 모아 특수공격을 올린다.
+
+## gAbilitiesInfo | src/data/abilities.h:261
+KO: 하늘의은총
+
+## gAbilitiesInfo | src/data/abilities.h:262
+KO: 기술의 추가 효과가 나오기 쉬워진다.
+
+## gAbilitiesInfo | src/data/abilities.h:268
+KO: 쓱쓱
+
+## gAbilitiesInfo | src/data/abilities.h:269
+KO: 날씨가 비일 때 스피드가 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:275
+KO: 엽록소
+
+## gAbilitiesInfo | src/data/abilities.h:276
+KO: 쾌청일 때 스피드가 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:282
+KO: 발광
+
+## gAbilitiesInfo | src/data/abilities.h:285
+KO: 회피율 변화 무시, 명중률도 유지된다.
+
+## gAbilitiesInfo | src/data/abilities.h:295
+KO: 트레이스
+
+## gAbilitiesInfo | src/data/abilities.h:296
+KO: 등장 시 상대와 같은 특성이 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:304
+KO: 천하장사
+
+## gAbilitiesInfo | src/data/abilities.h:305
+KO: 물리 기술의 위력이 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:311
+KO: 독가시
+
+## gAbilitiesInfo | src/data/abilities.h:312
+KO: 접촉 시 독 상태로 만들 때가 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:318
+KO: 정신력
+
+## gAbilitiesInfo | src/data/abilities.h:319
+KO: 풀죽지 않고 위협 효과를 받지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:326
+KO: 마그마의무장
+
+## gAbilitiesInfo | src/data/abilities.h:327
+KO: 얼음 상태가 되지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:339
+KO: 수의베일
+
+## gAbilitiesInfo | src/data/abilities.h:340
+KO: 화상 상태가 되지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:347
+KO: 자력
+
+## gAbilitiesInfo | src/data/abilities.h:348
+KO: 강철 포켓몬을 도망칠 수 없게 한다.
+
+## gAbilitiesInfo | src/data/abilities.h:354
+KO: 방음
+
+## gAbilitiesInfo | src/data/abilities.h:355
+KO: 소리 기술의 효과를 받지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:362
+KO: 젖은접시
+
+## gAbilitiesInfo | src/data/abilities.h:363
+KO: 날씨가 비일 때 매 턴 HP를 회복한다.
+
+## gAbilitiesInfo | src/data/abilities.h:369
+KO: 모래날림
+
+## gAbilitiesInfo | src/data/abilities.h:370
+KO: 등장 시 날씨를 모래바람으로 만든다.
+
+## gAbilitiesInfo | src/data/abilities.h:376
+KO: 프레셔
+
+## gAbilitiesInfo | src/data/abilities.h:377
+KO: 상대 기술의 PP를 추가로 줄인다.
+
+## gAbilitiesInfo | src/data/abilities.h:383
+KO: 두꺼운지방
+
+## gAbilitiesInfo | src/data/abilities.h:384
+KO: 불꽃, 얼음 기술의 데미지가 반감된다.
+
+## gAbilitiesInfo | src/data/abilities.h:391
+KO: 일찍기상
+
+## gAbilitiesInfo | src/data/abilities.h:392
+KO: 잠듦 상태에서 2배 빠르게 깨어난다.
+
+## gAbilitiesInfo | src/data/abilities.h:398
+KO: 불꽃몸
+
+## gAbilitiesInfo | src/data/abilities.h:399
+KO: 접촉 시 화상 상태로 만들 때가 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:405
+KO: 도주
+
+## gAbilitiesInfo | src/data/abilities.h:406
+KO: 교체를 방해하는 효과를 무시한다.
+
+## gAbilitiesInfo | src/data/abilities.h:412
+KO: 날카로운눈
+
+## gAbilitiesInfo | src/data/abilities.h:413
+KO: 명중률 하락 방지. 상대 회피 변화 무시.
+
+## gAbilitiesInfo | src/data/abilities.h:420
+KO: 괴력집게
+
+## gAbilitiesInfo | src/data/abilities.h:421
+KO: 상대에 의해 공격이 떨어지지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:428
+KO: 픽업
+
+## gAbilitiesInfo | src/data/abilities.h:429
+KO: 상대가 사용한 도구를 주워 온다.
+
+## gAbilitiesInfo | src/data/abilities.h:435
+KO: 게으름
+
+## gAbilitiesInfo | src/data/abilities.h:436
+KO: 기술을 사용하면 다음 턴은 쉰다.
+
+## gAbilitiesInfo | src/data/abilities.h:443
+KO: 의욕
+
+## gAbilitiesInfo | src/data/abilities.h:444
+KO: 공격 1.5배, 물리 기술 명중률 0.8배.
+
+## gAbilitiesInfo | src/data/abilities.h:450
+KO: 헤롱헤롱바디
+
+## gAbilitiesInfo | src/data/abilities.h:451
+KO: 접촉 시 상대를 헤롱헤롱하게 만든다.
+
+## gAbilitiesInfo | src/data/abilities.h:457
+KO: 플러스
+
+## gAbilitiesInfo | src/data/abilities.h:460
+KO: 플러스나 마이너스가 있으면 강해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:469
+KO: 마이너스
+
+## gAbilitiesInfo | src/data/abilities.h:472
+KO: 플러스나 마이너스가 있으면 강해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:481
+KO: 기분파
+
+## gAbilitiesInfo | src/data/abilities.h:482
+KO: 날씨에 따라 모습과 타입이 변화한다.
+
+## gAbilitiesInfo | src/data/abilities.h:491
+KO: 점착
+
+## gAbilitiesInfo | src/data/abilities.h:492
+KO: 지닌 도구를 빼앗기지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:499
+KO: 탈피
+
+## gAbilitiesInfo | src/data/abilities.h:500
+KO: 상태 이상을 회복할 때가 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:506
+KO: 근성
+
+## gAbilitiesInfo | src/data/abilities.h:507
+KO: 상태 이상일 때 공격이 1.5배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:513
+KO: 이상한비늘
+
+## gAbilitiesInfo | src/data/abilities.h:514
+KO: 상태 이상일 때 방어가 1.5배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:521
+KO: 해감액
+
+## gAbilitiesInfo | src/data/abilities.h:522
+KO: HP 흡수 기술을 받으면 데미지를 준다.
+
+## gAbilitiesInfo | src/data/abilities.h:528
+KO: 심록
+
+## gAbilitiesInfo | src/data/abilities.h:529
+KO: HP가 줄면 풀 기술 위력이 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:535
+KO: 맹화
+
+## gAbilitiesInfo | src/data/abilities.h:536
+KO: HP가 줄면 불꽃 기술 위력이 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:542
+KO: 급류
+
+## gAbilitiesInfo | src/data/abilities.h:543
+KO: HP가 줄면 물 기술 위력이 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:549
+KO: 벌레의알림
+
+## gAbilitiesInfo | src/data/abilities.h:550
+KO: HP가 줄면 벌레 기술 위력이 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:556
+KO: 돌머리
+
+## gAbilitiesInfo | src/data/abilities.h:557
+KO: 반동 데미지를 받지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:563
+KO: 가뭄
+
+## gAbilitiesInfo | src/data/abilities.h:564
+KO: 등장 시 날씨를 쾌청으로 만든다.
+
+## gAbilitiesInfo | src/data/abilities.h:570
+KO: 개미지옥
+
+## gAbilitiesInfo | src/data/abilities.h:571
+KO: 배틀에서 상대를 도망칠 수 없게 한다.
+
+## gAbilitiesInfo | src/data/abilities.h:577
+KO: 의기양양
+
+## gAbilitiesInfo | src/data/abilities.h:578
+KO: 잠듦, 졸음 상태가 되지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:585
+KO: 하얀연기
+
+## gAbilitiesInfo | src/data/abilities.h:586
+KO: 상대에 의해 능력이 떨어지지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:593
+KO: 순수한힘
+
+## gAbilitiesInfo | src/data/abilities.h:594
+KO: 물리 기술의 위력이 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:600
+KO: 조가비갑옷
+
+## gAbilitiesInfo | src/data/abilities.h:601
+KO: 상대의 공격이 급소에 맞지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:608
+KO: 에어록
+
+## gAbilitiesInfo | src/data/abilities.h:609
+KO: 모든 날씨의 영향을 없앤다.
+
+## gAbilitiesInfo | src/data/abilities.h:615
+KO: 갈지자걸음
+
+## gAbilitiesInfo | src/data/abilities.h:616
+KO: 혼란 상태일 때 회피율이 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:623
+KO: 전기엔진
+
+## gAbilitiesInfo | src/data/abilities.h:624
+KO: 전기 기술을 받으면 스피드가 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:631
+KO: 투쟁심
+
+## gAbilitiesInfo | src/data/abilities.h:632
+KO: 성별에 따라 기술의 위력이 변한다.
+
+## gAbilitiesInfo | src/data/abilities.h:638
+KO: 불굴의마음
+
+## gAbilitiesInfo | src/data/abilities.h:639
+KO: 풀이 죽으면 스피드가 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:645
+KO: 눈숨기
+
+## gAbilitiesInfo | src/data/abilities.h:646
+KO: 눈·싸라기눈일 때 회피율이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:660
+KO: 먹보
+
+## gAbilitiesInfo | src/data/abilities.h:661
+KO: 나무열매를 HP가 절반일 때 먹는다.
+
+## gAbilitiesInfo | src/data/abilities.h:667
+KO: 분노의경혈
+
+## gAbilitiesInfo | src/data/abilities.h:668
+KO: 급소에 맞으면 공격이 최대로 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:674
+KO: 곡예
+
+## gAbilitiesInfo | src/data/abilities.h:675
+KO: 도구가 없어지면 스피드가 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:681
+KO: 내열
+
+## gAbilitiesInfo | src/data/abilities.h:682
+KO: 불꽃 기술과 화상의 데미지가 반감된다.
+
+## gAbilitiesInfo | src/data/abilities.h:689
+KO: 단순
+
+## gAbilitiesInfo | src/data/abilities.h:690
+KO: 능력 변화가 평소의 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:697
+KO: 건조피부
+
+## gAbilitiesInfo | src/data/abilities.h:698
+KO: 물 기술·비 회복. 불꽃 취약·쾌청 피해.
+
+## gAbilitiesInfo | src/data/abilities.h:705
+KO: 다운로드
+
+## gAbilitiesInfo | src/data/abilities.h:706
+KO: 방어와 특수방어에 따라 능력을 올린다.
+
+## gAbilitiesInfo | src/data/abilities.h:712
+KO: 철주먹
+
+## gAbilitiesInfo | src/data/abilities.h:713
+KO: 펀치 기술의 위력이 1.2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:719
+KO: 포이즌힐
+
+## gAbilitiesInfo | src/data/abilities.h:720
+KO: 독, 맹독 상태일 때 HP를 회복한다.
+
+## gAbilitiesInfo | src/data/abilities.h:726
+KO: 적응력
+
+## gAbilitiesInfo | src/data/abilities.h:727
+KO: 같은 타입 기술의 위력이 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:733
+KO: 스킬링크
+
+## gAbilitiesInfo | src/data/abilities.h:734
+KO: 연속 기술을 최고 횟수로 사용한다.
+
+## gAbilitiesInfo | src/data/abilities.h:740
+KO: 촉촉바디
+
+## gAbilitiesInfo | src/data/abilities.h:741
+KO: 날씨가 비일 때 상태 이상이 회복된다.
+
+## gAbilitiesInfo | src/data/abilities.h:747
+KO: 선파워
+
+## gAbilitiesInfo | src/data/abilities.h:748
+KO: 쾌청일 때 강해지지만 HP가 줄어든다.
+
+## gAbilitiesInfo | src/data/abilities.h:754
+KO: 속보
+
+## gAbilitiesInfo | src/data/abilities.h:755
+KO: 상태 이상이면 스피드가 1.5배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:761
+KO: 노말스킨
+
+## gAbilitiesInfo | src/data/abilities.h:762
+KO: 기술이 노말타입이 되고 강해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:768
+KO: 스나이퍼
+
+## gAbilitiesInfo | src/data/abilities.h:769
+KO: 급소에 맞혔을 때 위력이 더 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:775
+KO: 매직가드
+
+## gAbilitiesInfo | src/data/abilities.h:776
+KO: 공격 기술 외에 데미지를 입지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:782
+KO: 노가드
+
+## gAbilitiesInfo | src/data/abilities.h:783
+KO: 서로 사용하는 기술이 반드시 명중한다.
+
+## gAbilitiesInfo | src/data/abilities.h:789
+KO: 시간벌기
+
+## gAbilitiesInfo | src/data/abilities.h:790
+KO: 기술 사용 순서가 마지막이 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:796
+KO: 테크니션
+
+## gAbilitiesInfo | src/data/abilities.h:797
+KO: 위력 60 이하 기술이 1.5배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:803
+KO: 리프가드
+
+## gAbilitiesInfo | src/data/abilities.h:804
+KO: 쾌청일 때 상태 이상이 되지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:811
+KO: 서투름
+
+## gAbilitiesInfo | src/data/abilities.h:812
+KO: 지니고 있는 도구를 쓸 수 없다.
+
+## gAbilitiesInfo | src/data/abilities.h:818
+KO: 틀깨기
+
+## gAbilitiesInfo | src/data/abilities.h:819
+KO: 상대의 특성을 무시하고 기술을 쓴다.
+
+## gAbilitiesInfo | src/data/abilities.h:825
+KO: 대운
+
+## gAbilitiesInfo | src/data/abilities.h:826
+KO: 상대의 급소에 공격이 맞기 쉽다.
+
+## gAbilitiesInfo | src/data/abilities.h:832
+KO: 유폭
+
+## gAbilitiesInfo | src/data/abilities.h:833
+KO: 기절했을 때 접촉 시 데미지를 준다.
+
+## gAbilitiesInfo | src/data/abilities.h:839
+KO: 위험예지
+
+## gAbilitiesInfo | src/data/abilities.h:840
+KO: 상대의 위험한 기술을 감지한다.
+
+## gAbilitiesInfo | src/data/abilities.h:846
+KO: 예지몽
+
+## gAbilitiesInfo | src/data/abilities.h:847
+KO: 등장 시 상대의 기술을 하나 간파한다.
+
+## gAbilitiesInfo | src/data/abilities.h:853
+KO: 천진
+
+## gAbilitiesInfo | src/data/abilities.h:854
+KO: 상대의 능력 변화를 무시한다.
+
+## gAbilitiesInfo | src/data/abilities.h:861
+KO: 색안경
+
+## gAbilitiesInfo | src/data/abilities.h:862
+KO: 효과가 별로인 기술의 위력이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:868
+KO: 필터
+
+## gAbilitiesInfo | src/data/abilities.h:869
+KO: 효과가 굉장한 데미지가 줄어든다.
+
+## gAbilitiesInfo | src/data/abilities.h:876
+KO: 슬로스타트
+
+## gAbilitiesInfo | src/data/abilities.h:877
+KO: 5턴 동안 공격과 스피드가 절반이 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:883
+KO: 배짱
+
+## gAbilitiesInfo | src/data/abilities.h:884
+KO: 고스트타입의 무효 상성과 위협 무시.
+
+## gAbilitiesInfo | src/data/abilities.h:890
+KO: 마중물
+
+## gAbilitiesInfo | src/data/abilities.h:891
+KO: 물 기술을 모아 특수공격을 올린다.
+
+## gAbilitiesInfo | src/data/abilities.h:903
+KO: 아이스바디
+
+## gAbilitiesInfo | src/data/abilities.h:904
+KO: 눈·싸라기눈에 매 턴 HP를 회복한다.
+
+## gAbilitiesInfo | src/data/abilities.h:917
+KO: 하드록
+
+## gAbilitiesInfo | src/data/abilities.h:918
+KO: 효과가 굉장한 공격의 위력이 약해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:925
+KO: 눈퍼뜨리기
+
+## gAbilitiesInfo | src/data/abilities.h:927
+KO: 등장했을 때 날씨를 눈으로 만든다.
+
+## gAbilitiesInfo | src/data/abilities.h:936
+KO: 꿀모으기
+
+## gAbilitiesInfo | src/data/abilities.h:937
+KO: 달콤한꿀을 주울 때가 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:943
+KO: 통찰
+
+## gAbilitiesInfo | src/data/abilities.h:944
+KO: 등장 시 상대가 지닌 도구를 통찰한다.
+
+## gAbilitiesInfo | src/data/abilities.h:950
+KO: 이판사판
+
+## gAbilitiesInfo | src/data/abilities.h:951
+KO: 반동 기술의 위력이 1.2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:957
+KO: 멀티타입
+
+## gAbilitiesInfo | src/data/abilities.h:958
+KO: 지닌 플레이트에 따라 타입이 변한다.
+
+## gAbilitiesInfo | src/data/abilities.h:970
+KO: 플라워기프트
+
+## gAbilitiesInfo | src/data/abilities.h:971
+KO: 쾌청일 때 같은 편의 능력이 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:980
+KO: 나이트메어
+
+## gAbilitiesInfo | src/data/abilities.h:981
+KO: 잠듦 상태의 상대에게 데미지를 준다.
+
+## gAbilitiesInfo | src/data/abilities.h:987
+KO: 나쁜손버릇
+
+## gAbilitiesInfo | src/data/abilities.h:988
+KO: 자신에게 접촉한 상대의 도구를 훔친다.
+
+## gAbilitiesInfo | src/data/abilities.h:994
+KO: 우격다짐
+
+## gAbilitiesInfo | src/data/abilities.h:995
+KO: 기술의 추가 효과 대신 위력이 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:1001
+KO: 심술꾸러기
+
+## gAbilitiesInfo | src/data/abilities.h:1002
+KO: 능력 변화의 상승과 하락이 역전한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1009
+KO: 긴장감
+
+## gAbilitiesInfo | src/data/abilities.h:1010
+KO: 상대가 나무열매를 먹지 못하게 한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1016
+KO: 오기
+
+## gAbilitiesInfo | src/data/abilities.h:1017
+KO: 상대가 능력을 낮추면 공격 상승.
+
+## gAbilitiesInfo | src/data/abilities.h:1023
+KO: 무기력
+
+## gAbilitiesInfo | src/data/abilities.h:1024
+KO: HP가 절반 이하면 공격·특수공격 반감.
+
+## gAbilitiesInfo | src/data/abilities.h:1030
+KO: 저주받은바디
+
+## gAbilitiesInfo | src/data/abilities.h:1031
+KO: 공격을 받으면 사슬묶기할 때가 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:1037
+KO: 치유의마음
+
+## gAbilitiesInfo | src/data/abilities.h:1038
+KO: 같은 편의 상태 이상을 가끔 회복한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1044
+KO: 프렌드가드
+
+## gAbilitiesInfo | src/data/abilities.h:1045
+KO: 같은 편이 입는 데미지가 3/4이 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1052
+KO: 깨어진갑옷
+
+## gAbilitiesInfo | src/data/abilities.h:1053
+KO: 물리 피격 시 방어 -1, 스피드 +2단계.
+
+## gAbilitiesInfo | src/data/abilities.h:1059
+KO: 헤비메탈
+
+## gAbilitiesInfo | src/data/abilities.h:1060
+KO: 자신의 무게가 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1067
+KO: 라이트메탈
+
+## gAbilitiesInfo | src/data/abilities.h:1068
+KO: 자신의 무게가 1/2이 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1075
+KO: 멀티스케일
+
+## gAbilitiesInfo | src/data/abilities.h:1076
+KO: HP가 꽉 찼을 때 데미지가 반감된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1083
+KO: 독폭주
+
+## gAbilitiesInfo | src/data/abilities.h:1084
+KO: 독 상태면 물리 기술이 강해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:1090
+KO: 열폭주
+
+## gAbilitiesInfo | src/data/abilities.h:1091
+KO: 화상 상태면 특수 기술이 강해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:1097
+KO: 수확
+
+## gAbilitiesInfo | src/data/abilities.h:1098
+KO: 사용한 나무열매를 만들어 낼 수 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:1104
+KO: 텔레파시
+
+## gAbilitiesInfo | src/data/abilities.h:1105
+KO: 같은 편의 공격을 회피한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1112
+KO: 변덕쟁이
+
+## gAbilitiesInfo | src/data/abilities.h:1113
+KO: 매 턴 능력 하나 +2·다른 하나 -1단계.
+
+## gAbilitiesInfo | src/data/abilities.h:1119
+KO: 방진
+
+## gAbilitiesInfo | src/data/abilities.h:1120
+KO: 모래바람과 가루 기술을 받지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:1132
+KO: 독수
+
+## gAbilitiesInfo | src/data/abilities.h:1133
+KO: 접촉 시 독 상태로 만들 때가 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:1139
+KO: 재생력
+
+## gAbilitiesInfo | src/data/abilities.h:1140
+KO: 돌아오면 HP를 조금 회복한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1146
+KO: 부풀린가슴
+
+## gAbilitiesInfo | src/data/abilities.h:1147
+KO: 상대에 의해 방어가 떨어지지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:1154
+KO: 모래헤치기
+
+## gAbilitiesInfo | src/data/abilities.h:1155
+KO: 모래바람일 때 스피드가 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1161
+KO: 미라클스킨
+
+## gAbilitiesInfo | src/data/abilities.h:1162
+KO: 변화 기술의 기본 명중률은 최대 50.
+
+## gAbilitiesInfo | src/data/abilities.h:1169
+KO: 애널라이즈
+
+## gAbilitiesInfo | src/data/abilities.h:1170
+KO: 마지막에 기술을 쓰면 위력이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1176
+KO: 일루전
+
+## gAbilitiesInfo | src/data/abilities.h:1177
+KO: 제일 뒤의 포켓몬으로 둔갑하여 나온다.
+
+## gAbilitiesInfo | src/data/abilities.h:1186
+KO: 괴짜
+
+## gAbilitiesInfo | src/data/abilities.h:1187
+KO: 눈앞의 포켓몬으로 변신한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1195
+KO: 틈새포착
+
+## gAbilitiesInfo | src/data/abilities.h:1196
+KO: 상대의 벽이나 대타를 뚫고 공격한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1202
+KO: 미라
+
+## gAbilitiesInfo | src/data/abilities.h:1203
+KO: 접촉 시 상대 특성이 자신과 같아진다.
+
+## gAbilitiesInfo | src/data/abilities.h:1209
+KO: 자기과신
+
+## gAbilitiesInfo | src/data/abilities.h:1210
+KO: 상대를 쓰러뜨리면 공격이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1216
+KO: 정의의마음
+
+## gAbilitiesInfo | src/data/abilities.h:1217
+KO: 악타입 기술을 받으면 공격이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1223
+KO: 주눅
+
+## gAbilitiesInfo | src/data/abilities.h:1224
+KO: 악, 고스트, 벌레, 위협에 스피드 상승.
+
+## gAbilitiesInfo | src/data/abilities.h:1230
+KO: 매직미러
+
+## gAbilitiesInfo | src/data/abilities.h:1231
+KO: 상대의 변화 기술을 되받아친다.
+
+## gAbilitiesInfo | src/data/abilities.h:1238
+KO: 초식
+
+## gAbilitiesInfo | src/data/abilities.h:1239
+KO: 풀타입 기술을 받으면 공격이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1246
+KO: 짓궂은마음
+
+## gAbilitiesInfo | src/data/abilities.h:1247
+KO: 변화 기술을 먼저 쓸 수 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:1253
+KO: 모래의힘
+
+## gAbilitiesInfo | src/data/abilities.h:1254
+KO: 모래바람 시 바위, 땅, 강철 기술 강화.
+
+## gAbilitiesInfo | src/data/abilities.h:1260
+KO: 철가시
+
+## gAbilitiesInfo | src/data/abilities.h:1261
+KO: 접촉한 상대에게 데미지를 준다.
+
+## gAbilitiesInfo | src/data/abilities.h:1267
+KO: 달마모드
+
+## gAbilitiesInfo | src/data/abilities.h:1268
+KO: HP가 절반 이하일 때 모습이 변한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1280
+KO: 승리의별
+
+## gAbilitiesInfo | src/data/abilities.h:1281
+KO: 자신과 같은 편의 명중률이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1287
+KO: 터보블레이즈
+
+## gAbilitiesInfo | src/data/abilities.h:1288
+KO: 상대 특성에 상관없이 기술을 사용한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1294
+KO: 테라볼티지
+
+## gAbilitiesInfo | src/data/abilities.h:1295
+KO: 상대 특성에 상관없이 기술을 사용한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1301
+KO: 아로마베일
+
+## gAbilitiesInfo | src/data/abilities.h:1302
+KO: 같은 편의 기술 방해 효과를 막는다.
+
+## gAbilitiesInfo | src/data/abilities.h:1309
+KO: 플라워베일
+
+## gAbilitiesInfo | src/data/abilities.h:1310
+KO: 풀 타입의 능력 하락과 상태이상 방어.
+
+## gAbilitiesInfo | src/data/abilities.h:1317
+KO: 볼주머니
+
+## gAbilitiesInfo | src/data/abilities.h:1318
+KO: 나무열매를 먹으면 HP를 더 회복한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1324
+KO: 변환자재
+
+## gAbilitiesInfo | src/data/abilities.h:1325
+KO: 한 번 기술과 같은 타입으로 변화한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1331
+KO: 퍼코트
+
+## gAbilitiesInfo | src/data/abilities.h:1332
+KO: 물리 기술로 입는 데미지가 반감된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1339
+KO: 매지션
+
+## gAbilitiesInfo | src/data/abilities.h:1340
+KO: 기술을 맞은 상대의 도구를 빼앗는다.
+
+## gAbilitiesInfo | src/data/abilities.h:1346
+KO: 방탄
+
+## gAbilitiesInfo | src/data/abilities.h:1347
+KO: 구슬/폭탄 기술의 효과를 받지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:1354
+KO: 승기
+
+## gAbilitiesInfo | src/data/abilities.h:1355
+KO: 상대가 능력을 낮추면 특수공격 상승.
+
+## gAbilitiesInfo | src/data/abilities.h:1361
+KO: 옹골찬턱
+
+## gAbilitiesInfo | src/data/abilities.h:1362
+KO: 무는 기술의 위력이 1.5배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1368
+KO: 프리즈스킨
+
+## gAbilitiesInfo | src/data/abilities.h:1369
+KO: 노말 기술이 얼음이 되고 강해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:1375
+KO: 스위트베일
+
+## gAbilitiesInfo | src/data/abilities.h:1376
+KO: 같은 편의 잠듦, 졸음 상태를 막는다.
+
+## gAbilitiesInfo | src/data/abilities.h:1383
+KO: 배틀스위치
+
+## gAbilitiesInfo | src/data/abilities.h:1384
+KO: 사용한 기술에 따라 모습이 변한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1396
+KO: 질풍날개
+
+## gAbilitiesInfo | src/data/abilities.h:1397
+KO: HP가 꽉 차면 비행 기술을 먼저 쓴다.
+
+## gAbilitiesInfo | src/data/abilities.h:1403
+KO: 메가런처
+
+## gAbilitiesInfo | src/data/abilities.h:1404
+KO: 파동 기술의 위력이 1.5배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1410
+KO: 풀모피
+
+## gAbilitiesInfo | src/data/abilities.h:1411
+KO: 그래스필드에서 방어가 1.5배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1418
+KO: 공생
+
+## gAbilitiesInfo | src/data/abilities.h:1419
+KO: 같은 편이 도구를 쓰면 도구를 건넨다.
+
+## gAbilitiesInfo | src/data/abilities.h:1425
+KO: 단단한발톱
+
+## gAbilitiesInfo | src/data/abilities.h:1426
+KO: 접촉 기술의 위력이 1.3배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1432
+KO: 페어리스킨
+
+## gAbilitiesInfo | src/data/abilities.h:1433
+KO: 노말 기술이 페어리가 되고 강해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:1439
+KO: 미끈미끈
+
+## gAbilitiesInfo | src/data/abilities.h:1440
+KO: 접촉한 상대의 스피드를 떨어뜨린다.
+
+## gAbilitiesInfo | src/data/abilities.h:1446
+KO: 스카이스킨
+
+## gAbilitiesInfo | src/data/abilities.h:1447
+KO: 노말 기술이 비행이 되고 강해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:1453
+KO: 부자유친
+
+## gAbilitiesInfo | src/data/abilities.h:1454
+KO: 부모와 자식이 각각 1번씩 공격한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1460
+KO: 다크오라
+
+## gAbilitiesInfo | src/data/abilities.h:1461
+KO: 악 기술의 위력이 약 1.33배.
+
+## gAbilitiesInfo | src/data/abilities.h:1468
+KO: 페어리오라
+
+## gAbilitiesInfo | src/data/abilities.h:1469
+KO: 페어리 기술의 위력이 약 1.33배.
+
+## gAbilitiesInfo | src/data/abilities.h:1476
+KO: 오라브레이크
+
+## gAbilitiesInfo | src/data/abilities.h:1477
+KO: 오라의 효과를 역전시켜 위력을 낮춘다.
+
+## gAbilitiesInfo | src/data/abilities.h:1484
+KO: 시작의바다
+
+## gAbilitiesInfo | src/data/abilities.h:1485
+KO: 불꽃 기술이 맞지 않는 날씨로 만든다.
+
+## gAbilitiesInfo | src/data/abilities.h:1491
+KO: 끝의대지
+
+## gAbilitiesInfo | src/data/abilities.h:1492
+KO: 물 기술이 맞지 않는 날씨로 만든다.
+
+## gAbilitiesInfo | src/data/abilities.h:1498
+KO: 델타스트림
+
+## gAbilitiesInfo | src/data/abilities.h:1499
+KO: 비행의 약점이 없어지는 날씨로 만든다.
+
+## gAbilitiesInfo | src/data/abilities.h:1505
+KO: 지구력
+
+## gAbilitiesInfo | src/data/abilities.h:1506
+KO: 공격을 받으면 방어가 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1512
+KO: 도망태세
+
+## gAbilitiesInfo | src/data/abilities.h:1513
+KO: HP가 절반이 되면 돌아간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1519
+KO: 위기회피
+
+## gAbilitiesInfo | src/data/abilities.h:1520
+KO: HP가 절반이 되면 돌아간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1526
+KO: 꾸덕꾸덕굳기
+
+## gAbilitiesInfo | src/data/abilities.h:1527
+KO: 물 기술을 받으면 방어가 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1533
+KO: 무도한행동
+
+## gAbilitiesInfo | src/data/abilities.h:1534
+KO: 독, 맹독 상태인 상대의 급소를 맞춘다.
+
+## gAbilitiesInfo | src/data/abilities.h:1540
+KO: 리밋실드
+
+## gAbilitiesInfo | src/data/abilities.h:1541
+KO: HP가 절반이 되면 모습이 변한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1553
+KO: 잠복
+
+## gAbilitiesInfo | src/data/abilities.h:1554
+KO: 교체된 상대에게 2배 데미지를 준다.
+
+## gAbilitiesInfo | src/data/abilities.h:1560
+KO: 수포
+
+## gAbilitiesInfo | src/data/abilities.h:1561
+KO: 물 기술 2배. 불꽃 반감. 화상 방지.
+
+## gAbilitiesInfo | src/data/abilities.h:1568
+KO: 강철술사
+
+## gAbilitiesInfo | src/data/abilities.h:1569
+KO: 강철 기술의 위력이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1575
+KO: 발끈
+
+## gAbilitiesInfo | src/data/abilities.h:1576
+KO: HP가 절반이 되면 특수공격이 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:1582
+KO: 눈치우기
+
+## gAbilitiesInfo | src/data/abilities.h:1583
+KO: 눈·싸라기눈에 스피드가 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1596
+KO: 원격
+
+## gAbilitiesInfo | src/data/abilities.h:1597
+KO: 사용 기술이 접촉 기술이 아니게 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1603
+KO: 촉촉보이스
+
+## gAbilitiesInfo | src/data/abilities.h:1604
+KO: 소리 기술이 물타입이 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1610
+KO: 힐링시프트
+
+## gAbilitiesInfo | src/data/abilities.h:1611
+KO: 회복 기술을 먼저 사용할 수 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:1617
+KO: 일렉트릭스킨
+
+## gAbilitiesInfo | src/data/abilities.h:1618
+KO: 노말 기술이 전기가 되고 강해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:1624
+KO: 서핑테일
+
+## gAbilitiesInfo | src/data/abilities.h:1625
+KO: 일렉트릭필드 시 스피드가 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1631
+KO: 어군
+
+## gAbilitiesInfo | src/data/abilities.h:1632
+KO: HP가 많을 때 무리 지어 강해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:1644
+KO: 탈
+
+## gAbilitiesInfo | src/data/abilities.h:1645
+KO: 탈로 1번 공격을 막을 수 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:1658
+KO: 유대변화
+
+## gAbilitiesInfo | src/data/abilities.h:1659
+KO: 격파로 공격·특수공격·스피드 1회 상승.
+
+## gAbilitiesInfo | src/data/abilities.h:1671
+KO: 스웜체인지
+
+## gAbilitiesInfo | src/data/abilities.h:1672
+KO: HP가 절반이 되면 퍼펙트폼이 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1684
+KO: 부식
+
+## gAbilitiesInfo | src/data/abilities.h:1685
+KO: 강철타입, 독타입도 독 상태로 만든다.
+
+## gAbilitiesInfo | src/data/abilities.h:1691
+KO: 절대안깸
+
+## gAbilitiesInfo | src/data/abilities.h:1692
+KO: 비몽사몽 상태로 절대 깨지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:1703
+KO: 여왕의위엄
+
+## gAbilitiesInfo | src/data/abilities.h:1704
+KO: 같은 편에게 선제 기술을 쓸 수 없다.
+
+## gAbilitiesInfo | src/data/abilities.h:1711
+KO: 내용물분출
+
+## gAbilitiesInfo | src/data/abilities.h:1712
+KO: 기절 시 남은 HP만큼 데미지를 준다.
+
+## gAbilitiesInfo | src/data/abilities.h:1718
+KO: 무희
+
+## gAbilitiesInfo | src/data/abilities.h:1719
+KO: 다른 포켓몬의 춤 기술을 따라 한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1725
+KO: 배터리
+
+## gAbilitiesInfo | src/data/abilities.h:1726
+KO: 같은 편 특수 기술의 위력을 올린다.
+
+## gAbilitiesInfo | src/data/abilities.h:1732
+KO: 복슬복슬
+
+## gAbilitiesInfo | src/data/abilities.h:1733
+KO: 접촉 기술 데미지가 반감, 불꽃은 2배.
+
+## gAbilitiesInfo | src/data/abilities.h:1740
+KO: 비비드바디
+
+## gAbilitiesInfo | src/data/abilities.h:1741
+KO: 같은 편에게 선제 기술을 쓸 수 없다.
+
+## gAbilitiesInfo | src/data/abilities.h:1748
+KO: 소울하트
+
+## gAbilitiesInfo | src/data/abilities.h:1749
+KO: 포켓몬이 기절 시 특수공격이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1755
+KO: 컬리헤어
+
+## gAbilitiesInfo | src/data/abilities.h:1756
+KO: 접촉한 상대의 스피드를 떨어뜨린다.
+
+## gAbilitiesInfo | src/data/abilities.h:1762
+KO: 리시버
+
+## gAbilitiesInfo | src/data/abilities.h:1763
+KO: 쓰러진 같은 편과 같은 특성이 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1771
+KO: 화학의힘
+
+## gAbilitiesInfo | src/data/abilities.h:1772
+KO: 쓰러진 같은 편과 같은 특성이 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1780
+KO: 비스트부스트
+
+## gAbilitiesInfo | src/data/abilities.h:1781
+KO: 상대를 쓰러뜨리면 최고 능력이 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:1787
+KO: AR시스템
+
+## gAbilitiesInfo | src/data/abilities.h:1788
+KO: 지닌 메모리에 따라 타입이 변한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1800
+KO: 일렉트릭메이커
+
+## gAbilitiesInfo | src/data/abilities.h:1801
+KO: 등장했을 때 일렉트릭필드를 사용한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1807
+KO: 사이코메이커
+
+## gAbilitiesInfo | src/data/abilities.h:1808
+KO: 등장했을 때 사이코필드를 사용한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1814
+KO: 미스트메이커
+
+## gAbilitiesInfo | src/data/abilities.h:1815
+KO: 등장했을 때 미스트필드를 사용한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1821
+KO: 그래스메이커
+
+## gAbilitiesInfo | src/data/abilities.h:1822
+KO: 등장했을 때 그래스필드를 사용한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1828
+KO: 메탈프로텍트
+
+## gAbilitiesInfo | src/data/abilities.h:1829
+KO: 상대에 의해 능력이 떨어지지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:1835
+KO: 스펙터가드
+
+## gAbilitiesInfo | src/data/abilities.h:1836
+KO: HP가 꽉 찼을 때 데미지가 반감된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1842
+KO: 프리즘아머
+
+## gAbilitiesInfo | src/data/abilities.h:1843
+KO: 효과가 굉장한 기술의 위력이 약해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:1849
+KO: 브레인포스
+
+## gAbilitiesInfo | src/data/abilities.h:1850
+KO: 효과가 굉장한 기술의 위력이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1856
+KO: 불요의검
+
+## gAbilitiesInfo | src/data/abilities.h:1857
+KO: 처음 등장했을 때 공격이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1868
+KO: 불굴의방패
+
+## gAbilitiesInfo | src/data/abilities.h:1869
+KO: 처음 등장했을 때 방어가 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:1880
+KO: 리베로
+
+## gAbilitiesInfo | src/data/abilities.h:1881
+KO: 한 번 기술과 같은 타입으로 변화한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1886
+KO: 볼줍기
+
+## gAbilitiesInfo | src/data/abilities.h:1887
+KO: 처음 던져서 실패한 볼을 주워 온다.
+
+## gAbilitiesInfo | src/data/abilities.h:1893
+KO: 솜털
+
+## gAbilitiesInfo | src/data/abilities.h:1894
+KO: 공격받으면 자신 제외 스피드 하락.
+
+## gAbilitiesInfo | src/data/abilities.h:1900
+KO: 스크루지느러미
+
+## gAbilitiesInfo | src/data/abilities.h:1901
+KO: 기술을 끌어모으는 효과를 무시한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1907
+KO: 미러아머
+
+## gAbilitiesInfo | src/data/abilities.h:1908
+KO: 능력을 떨어뜨리는 효과를 되받아친다.
+
+## gAbilitiesInfo | src/data/abilities.h:1915
+KO: 그대로꿀꺽미사일
+
+## gAbilitiesInfo | src/data/abilities.h:1916
+KO: 파도타기, 다이빙 후 맞으면 먹이 토함.
+
+## gAbilitiesInfo | src/data/abilities.h:1928
+KO: 굳건한신념
+
+## gAbilitiesInfo | src/data/abilities.h:1929
+KO: 기술을 끌어모으는 효과를 무시한다.
+
+## gAbilitiesInfo | src/data/abilities.h:1935
+KO: 증기기관
+
+## gAbilitiesInfo | src/data/abilities.h:1936
+KO: 물, 불꽃 기술을 받으면 스피드 상승.
+
+## gAbilitiesInfo | src/data/abilities.h:1942
+KO: 펑크록
+
+## gAbilitiesInfo | src/data/abilities.h:1943
+KO: 소리 기술의 위력 상승, 데미지 반감.
+
+## gAbilitiesInfo | src/data/abilities.h:1950
+KO: 모래뿜기
+
+## gAbilitiesInfo | src/data/abilities.h:1951
+KO: 공격을 받으면 모래바람을 일으킨다.
+
+## gAbilitiesInfo | src/data/abilities.h:1957
+KO: 얼음인분
+
+## gAbilitiesInfo | src/data/abilities.h:1958
+KO: 특수 기술로 받는 데미지가 반감된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1965
+KO: 숙성
+
+## gAbilitiesInfo | src/data/abilities.h:1966
+KO: 먹는 나무열매의 효과가 2배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:1972
+KO: 아이스페이스
+
+## gAbilitiesInfo | src/data/abilities.h:1973
+KO: 물리공격을 머리의 얼음이 1번 막는다.
+
+## gAbilitiesInfo | src/data/abilities.h:1993
+KO: 파워스폿
+
+## gAbilitiesInfo | src/data/abilities.h:1994
+KO: 옆에 있으면 기술의 위력이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2000
+KO: 의태
+
+## gAbilitiesInfo | src/data/abilities.h:2001
+KO: 필드에 따라 타입이 바뀐다.
+
+## gAbilitiesInfo | src/data/abilities.h:2007
+KO: 배리어프리
+
+## gAbilitiesInfo | src/data/abilities.h:2008
+KO: 등장했을 때 벽의 효과가 사라진다.
+
+## gAbilitiesInfo | src/data/abilities.h:2014
+KO: 강철정신
+
+## gAbilitiesInfo | src/data/abilities.h:2015
+KO: 같은 편의 강철 기술의 위력이 상승.
+
+## gAbilitiesInfo | src/data/abilities.h:2021
+KO: 멸망의바디
+
+## gAbilitiesInfo | src/data/abilities.h:2022
+KO: 접촉 시 3턴 후에 양쪽 모두 기절한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2028
+KO: 떠도는영혼
+
+## gAbilitiesInfo | src/data/abilities.h:2029
+KO: 접촉 시 상대와 특성을 바꾼다.
+
+## gAbilitiesInfo | src/data/abilities.h:2035
+KO: 무아지경
+
+## gAbilitiesInfo | src/data/abilities.h:2036
+KO: 공격이 오르지만 같은 기술만 사용한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2042
+KO: 화학변화가스
+
+## gAbilitiesInfo | src/data/abilities.h:2043
+KO: 모든 포켓몬의 특성의 효과가 사라진다.
+
+## gAbilitiesInfo | src/data/abilities.h:2053
+KO: 파스텔베일
+
+## gAbilitiesInfo | src/data/abilities.h:2054
+KO: 같은 편은 독 상태가 되지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:2061
+KO: 꼬르륵스위치
+
+## gAbilitiesInfo | src/data/abilities.h:2062
+KO: 턴 종료 시 번갈아 가며 모습을 바꾼다.
+
+## gAbilitiesInfo | src/data/abilities.h:2072
+KO: 퀵드로
+
+## gAbilitiesInfo | src/data/abilities.h:2073
+KO: 상대보다 먼저 행동할 수도 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:2079
+KO: 보이지않는주먹
+
+## gAbilitiesInfo | src/data/abilities.h:2080
+KO: 접촉 기술이 방어 효과를 무시한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2086
+KO: 기묘한약
+
+## gAbilitiesInfo | src/data/abilities.h:2087
+KO: 등장 시 같은 편의 능력 변화를 없앤다.
+
+## gAbilitiesInfo | src/data/abilities.h:2093
+KO: 트랜지스터
+
+## gAbilitiesInfo | src/data/abilities.h:2094
+KO: 전기 기술의 위력이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2100
+KO: 용의턱
+
+## gAbilitiesInfo | src/data/abilities.h:2101
+KO: 드래곤 기술의 위력이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2107
+KO: 백의울음
+
+## gAbilitiesInfo | src/data/abilities.h:2108
+KO: 상대를 쓰러뜨리면 공격이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2114
+KO: 흑의울음
+
+## gAbilitiesInfo | src/data/abilities.h:2115
+KO: 상대를 쓰러뜨리면 특수공격이 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:2121
+KO: 혼연일체
+
+## gAbilitiesInfo | src/data/abilities.h:2122
+KO: 긴장감과 백의울음의 효과를 가진다.
+
+## gAbilitiesInfo | src/data/abilities.h:2133
+KO: 혼연일체
+
+## gAbilitiesInfo | src/data/abilities.h:2134
+KO: 긴장감과 흑의울음의 효과를 가진다.
+
+## gAbilitiesInfo | src/data/abilities.h:2145
+KO: 가시지않는향기
+
+## gAbilitiesInfo | src/data/abilities.h:2146
+KO: 접촉 시 상대 특성이 자신과 같아진다.
+
+## gAbilitiesInfo | src/data/abilities.h:2152
+KO: 넘치는씨
+
+## gAbilitiesInfo | src/data/abilities.h:2153
+KO: 공격을 받으면 그래스필드를 사용한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2159
+KO: 열교환
+
+## gAbilitiesInfo | src/data/abilities.h:2160
+KO: 불꽃 기술을 받으면 공격이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2167
+KO: 분노의껍질
+
+## gAbilitiesInfo | src/data/abilities.h:2168
+KO: HP가 절반이 되면 능력이 변화한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2174
+KO: 정화의소금
+
+## gAbilitiesInfo | src/data/abilities.h:2175
+KO: 상태 이상 방어, 고스트 데미지 반감.
+
+## gAbilitiesInfo | src/data/abilities.h:2182
+KO: 노릇노릇바디
+
+## gAbilitiesInfo | src/data/abilities.h:2183
+KO: 불꽃 기술을 받으면 방어가 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2190
+KO: 바람타기
+
+## gAbilitiesInfo | src/data/abilities.h:2191
+KO: 순풍, 바람 기술을 받으면 공격 상승.
+
+## gAbilitiesInfo | src/data/abilities.h:2198
+KO: 파수견
+
+## gAbilitiesInfo | src/data/abilities.h:2199
+KO: 위협 시 공격 상승, 교체 효과 방어.
+
+## gAbilitiesInfo | src/data/abilities.h:2206
+KO: 바위나르기
+
+## gAbilitiesInfo | src/data/abilities.h:2207
+KO: 바위 기술의 위력이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2213
+KO: 풍력발전
+
+## gAbilitiesInfo | src/data/abilities.h:2214
+KO: 바람 기술을 받으면 충전 상태가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:2220
+KO: 마이티체인지
+
+## gAbilitiesInfo | src/data/abilities.h:2221
+KO: 돌아오면 마이티폼으로 변화한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2233
+KO: 사령탑
+
+## gAbilitiesInfo | src/data/abilities.h:2234
+KO: 싸리용이 어써러셔의 입속에 들어간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2243
+KO: 전기로바꾸기
+
+## gAbilitiesInfo | src/data/abilities.h:2244
+KO: 데미지를 받으면 충전 상태가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:2250
+KO: 고대활성
+
+## gAbilitiesInfo | src/data/abilities.h:2251
+KO: 쾌청일 때 최고 능력이 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:2261
+KO: 쿼크차지
+
+## gAbilitiesInfo | src/data/abilities.h:2262
+KO: 일렉트릭필드에서 최고 능력이 오른다.
+
+## gAbilitiesInfo | src/data/abilities.h:2272
+KO: 황금몸
+
+## gAbilitiesInfo | src/data/abilities.h:2273
+KO: 상대의 변화 기술 효과를 받지 않는다.
+
+## gAbilitiesInfo | src/data/abilities.h:2280
+KO: 재앙의그릇
+
+## gAbilitiesInfo | src/data/abilities.h:2281
+KO: 다른 포켓몬의 특수공격을 떨어뜨린다.
+
+## gAbilitiesInfo | src/data/abilities.h:2288
+KO: 재앙의검
+
+## gAbilitiesInfo | src/data/abilities.h:2289
+KO: 다른 포켓몬의 방어를 떨어뜨린다.
+
+## gAbilitiesInfo | src/data/abilities.h:2296
+KO: 재앙의목간
+
+## gAbilitiesInfo | src/data/abilities.h:2297
+KO: 다른 포켓몬의 공격을 떨어뜨린다.
+
+## gAbilitiesInfo | src/data/abilities.h:2304
+KO: 재앙의구슬
+
+## gAbilitiesInfo | src/data/abilities.h:2305
+KO: 다른 포켓몬의 특수방어를 떨어뜨린다.
+
+## gAbilitiesInfo | src/data/abilities.h:2312
+KO: 진홍빛고동
+
+## gAbilitiesInfo | src/data/abilities.h:2313
+KO: 등장 시 쾌청으로 만들고 공격 상승.
+
+## gAbilitiesInfo | src/data/abilities.h:2319
+KO: 하드론엔진
+
+## gAbilitiesInfo | src/data/abilities.h:2320
+KO: 등장 시 일렉트릭필드, 특수공격 상승.
+
+## gAbilitiesInfo | src/data/abilities.h:2326
+KO: 편승
+
+## gAbilitiesInfo | src/data/abilities.h:2327
+KO: 상대의 능력이 오르면 똑같이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2333
+KO: 되새김질
+
+## gAbilitiesInfo | src/data/abilities.h:2334
+KO: 나무열매를 다음 턴에 한 번 더 먹는다.
+
+## gAbilitiesInfo | src/data/abilities.h:2340
+KO: 예리함
+
+## gAbilitiesInfo | src/data/abilities.h:2341
+KO: 베는 기술의 위력이 1.5배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:2347
+KO: 총대장
+
+## gAbilitiesInfo | src/data/abilities.h:2348
+KO: 쓰러진 포켓몬 수만큼 기술 위력 상승.
+
+## gAbilitiesInfo | src/data/abilities.h:2354
+KO: 협연
+
+## gAbilitiesInfo | src/data/abilities.h:2355
+KO: 같은 편의 능력 변화를 복사한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2361
+KO: 독치장
+
+## gAbilitiesInfo | src/data/abilities.h:2362
+KO: 물리 데미지를 받으면 독압정을 뿌린다.
+
+## gAbilitiesInfo | src/data/abilities.h:2368
+KO: 테일아머
+
+## gAbilitiesInfo | src/data/abilities.h:2369
+KO: 같은 편에게 선제 기술을 쓸 수 없다.
+
+## gAbilitiesInfo | src/data/abilities.h:2376
+KO: 흙먹기
+
+## gAbilitiesInfo | src/data/abilities.h:2377
+KO: 땅타입 기술을 받지 않고 회복한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2384
+KO: 균사의힘
+
+## gAbilitiesInfo | src/data/abilities.h:2385
+KO: 변화 기술은 늦지만 특성을 무시한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2391
+KO: 대접
+
+## gAbilitiesInfo | src/data/abilities.h:2392
+KO: 등장 시 같은 편의 HP를 회복한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2398
+KO: 심안
+
+## gAbilitiesInfo | src/data/abilities.h:2399
+KO: 위협 뺀 배짱·날카로운눈의 배틀 효과.
+
+## gAbilitiesInfo | src/data/abilities.h:2406
+KO: 초상투영
+
+## gAbilitiesInfo | src/data/abilities.h:2407
+KO: 테라스탈 시 스피드가 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2417
+KO: 초상투영
+
+## gAbilitiesInfo | src/data/abilities.h:2418
+KO: 테라스탈 시 공격이 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2428
+KO: 초상투영
+
+## gAbilitiesInfo | src/data/abilities.h:2429
+KO: 테라스탈 시 특수방어가 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2439
+KO: 초상투영
+
+## gAbilitiesInfo | src/data/abilities.h:2440
+KO: 테라스탈 시 방어가 올라간다.
+
+## gAbilitiesInfo | src/data/abilities.h:2450
+KO: 독사슬
+
+## gAbilitiesInfo | src/data/abilities.h:2451
+KO: 공격 시 맹독 상태로 만들 때가 있다.
+
+## gAbilitiesInfo | src/data/abilities.h:2457
+KO: 감미로운꿀
+
+## gAbilitiesInfo | src/data/abilities.h:2458
+KO: 등장 시 상대의 회피율을 떨어뜨린다.
+
+## gAbilitiesInfo | src/data/abilities.h:2464
+KO: 테라체인지
+
+## gAbilitiesInfo | src/data/abilities.h:2465
+KO: 등장 시 테라스탈폼으로 변화한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2477
+KO: 테라셸
+
+## gAbilitiesInfo | src/data/abilities.h:2478
+KO: HP 최대면 받는 공격은 효과가 별로다.
+
+## gAbilitiesInfo | src/data/abilities.h:2488
+KO: 제로포밍
+
+## gAbilitiesInfo | src/data/abilities.h:2489
+KO: 테라스탈 시 날씨와 필드를 없앤다.
+
+## gAbilitiesInfo | src/data/abilities.h:2498
+KO: 독조종
+
+## gAbilitiesInfo | src/data/abilities.h:2499
+KO: 독에 빠뜨린 상대를 혼란시킨다.
+
+## gAbilitiesInfo | src/data/abilities.h:2508
+KO: 관통드릴
+
+## gAbilitiesInfo | src/data/abilities.h:2509
+KO: 접촉 기술이 방어 효과를 무시한다.
+
+## gAbilitiesInfo | src/data/abilities.h:2514
+KO: 드래곤스킨
+
+## gAbilitiesInfo | src/data/abilities.h:2515
+KO: 노말 기술이 드래곤이 되고 강해진다.
+
+## gAbilitiesInfo | src/data/abilities.h:2520
+KO: 천정부지
+
+## gAbilitiesInfo | src/data/abilities.h:2521
+KO: 부유와 비스트부스트의 효과를 가진다.
+
+## gAbilitiesInfo | src/data/abilities.h:2527
+KO: 특성이 없다.
+
+## gAbilitiesInfo | src/data/abilities.h:2532
+KO: 메가솔라
+
+## gAbilitiesInfo | src/data/abilities.h:2533
+KO: 쾌청이 아니어도 쾌청처럼 기술을 쓴다.
+
+## gAbilitiesInfo | src/data/abilities.h:2538
+KO: 불꽃의갈기
+
+## gAbilitiesInfo | src/data/abilities.h:2539
+KO: 불꽃 기술의 위력이 1.5배가 된다.
+
+## gAbilitiesInfo | src/data/abilities.h:2545
+KO: 특성이 없다.
+
+## gAbilitiesInfo | src/data/abilities.h:2550
+KO: 하바네로분출
+
+## gAbilitiesInfo | src/data/abilities.h:2551
+KO: 공격을 받으면 화상 상태로 만든다.
+
+## gAbilitiesInfo | src/data/abilities.h:2556
+KO: 파동의방호
+
+## gAbilitiesInfo | src/data/abilities.h:2557
+KO: 접촉 기술로 입는 데미지가 반감된다.
+

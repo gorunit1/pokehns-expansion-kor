@@ -1,0 +1,26 @@
+## src/data/trainers_hns.party: 4ea995b104 n=651  HEAD n=651  same_order=True
+ only in A: []
+ only in B: []
+ common=651 name_changed=49 nonname_diff_trainers=0 fieldstat={}
+ NON-ASCII party line TRAINER_CHUCK_POSTOBC_HNS Sirfetch’d @ Leek
+ names >10 bytes: [('TRAINER_RIVAL_CHIKORITA_2_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_CHIKORITA_3_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_CHIKORITA_4_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_CHIKORITA_5_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_CHIKORITA_6_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_CHIKORITA_7_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_CYNDAQUIL_2_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_CYNDAQUIL_3_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_CYNDAQUIL_4_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_CYNDAQUIL_5_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_CYNDAQUIL_6_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_CYNDAQUIL_7_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_TOTODILE_2_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_TOTODILE_3_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_TOTODILE_4_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_TOTODILE_5_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_TOTODILE_6_HNS', '{B_RIVAL_NAME}', 14), ('TRAINER_RIVAL_TOTODILE_7_HNS', '{B_RIVAL_NAME}', 14)]
+## src/data/trainers.party: 4ea995b104 n=855  HEAD n=855  same_order=True
+ only in A: []
+ only in B: []
+ common=855 name_changed=0 nonname_diff_trainers=0 fieldstat={}
+ names >10 bytes: []
+## src/data/battle_partners.party: 4ea995b104 n=6  HEAD n=6  same_order=True
+ only in A: []
+ only in B: []
+ common=6 name_changed=1 nonname_diff_trainers=0 fieldstat={}
+ names >10 bytes: [('PARTNER_SILVER_MEGANIUM_HNS', '{B_RIVAL_NAME}', 14), ('PARTNER_SILVER_TYPHLOSION_HNS', '{B_RIVAL_NAME}', 14), ('PARTNER_SILVER_FERALIGATR_HNS', '{B_RIVAL_NAME}', 14)]
+## src/data/trainers_frlg.party: 4ea995b104 n=624  HEAD n=624  same_order=True
+ only in A: []
+ only in B: []
+ common=624 name_changed=0 nonname_diff_trainers=0 fieldstat={}
+ names >10 bytes: []
+## src/data/debug_trainers.party: 4ea995b104 n=2  HEAD n=2  same_order=True
+ only in A: []
+ only in B: []
+ common=2 name_changed=0 nonname_diff_trainers=0 fieldstat={}
+ names >10 bytes: []

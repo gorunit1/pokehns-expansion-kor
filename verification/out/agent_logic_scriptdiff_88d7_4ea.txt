@@ -1,0 +1,828 @@
+# non-text script diff 88d72d436e -> 4ea995b104
+# files A=1565 B=1566 onlyA=1 onlyB=2
+ONLY_A data/text/mart_clerk.inc
+ONLY_B data/scripts/mart_clerk.inc
+ONLY_B data/scripts/wild_encounter.inc
+=== data/event_scripts.s (16 lines, 2 non-mechanical)
+  [gSpecialVars]
+  + .purgem def_special
+  + .set ALLOCATE_SPECIAL_TABLE, 1
+=== data/maps/AkalaIsle_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/AncientTomb/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/AzaleaTown_KurtsHouse_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleArenaLobby/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleArenaLobby_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleDomeLobby/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleDomeLobby_hns/scripts.inc (9 lines, 8 non-mechanical)
+  [BattleFrontier_BattleDomeLobby_EventScript_SinglesAttendant_hnsWalkToDoor_hns]
+  - applymovement LOCALID_DOME_ATTENDANT_SINGLES, BattleFrontier_BattleDomeLobby_Movement_WalkToDoor_hns
+  + applymovement LOCALID_DOME_ATTENDANT_SINGLES_HNS, BattleFrontier_BattleDomeLobby_Movement_WalkToDoor_hns
+  [BattleFrontier_BattleDomeLobby_EventScript_DoublesAttendant_hnsWalkToDoor_hns]
+  - applymovement LOCALID_DOME_ATTENDANT_DOUBLES, BattleFrontier_BattleDomeLobby_Movement_WalkToDoor_hns
+  + applymovement LOCALID_DOME_ATTENDANT_DOUBLES_HNS, BattleFrontier_BattleDomeLobby_Movement_WalkToDoor_hns
+  [BattleFrontier_BattleDomeLobby_EventScript_SinglesAttendant_hnsEnterDoor_hns]
+  - applymovement LOCALID_DOME_ATTENDANT_SINGLES, BattleFrontier_BattleDomeLobby_Movement_AttendantEnterDoor_hns
+  + applymovement LOCALID_DOME_ATTENDANT_SINGLES_HNS, BattleFrontier_BattleDomeLobby_Movement_AttendantEnterDoor_hns
+  [BattleFrontier_BattleDomeLobby_EventScript_DoublesAttendant_hnsEnterDoor_hns]
+  - applymovement LOCALID_DOME_ATTENDANT_DOUBLES, BattleFrontier_BattleDomeLobby_Movement_AttendantEnterDoor_hns
+  + applymovement LOCALID_DOME_ATTENDANT_DOUBLES_HNS, BattleFrontier_BattleDomeLobby_Movement_AttendantEnterDoor_hns
+=== data/maps/BattleFrontier_BattleDomePreBattleRoom/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleDomePreBattleRoom_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleFactoryBattleRoom/scripts.inc (2 lines, 2 non-mechanical)
+  [BattleFrontier_BattleFactoryBattleRoom_EventScript_IncrementBattleNum]
+  - case 7, BattleFrontier_BattleFactoryBattleRoom_EventScript_WarpToLobbyWon
+  + case FRONTIER_STAGES_PER_CHALLENGE, BattleFrontier_BattleFactoryBattleRoom_EventScript_WarpToLobbyWon
+=== data/maps/BattleFrontier_BattlePalaceLobby/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattlePalaceLobby_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattlePikeLobby/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattlePikeLobby_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattlePyramidLobby/scripts.inc (3 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattlePyramidLobby_hns/scripts.inc (3 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleTowerBattleRoom/scripts.inc (2 lines, 2 non-mechanical)
+  [BattleFrontier_BattleTowerBattleRoom_EventScript_DefeatedOpponent]
+  - case 7, BattleFrontier_BattleTowerBattleRoom_EventScript_WarpToLobbyWon
+  + case FRONTIER_STAGES_PER_CHALLENGE, BattleFrontier_BattleTowerBattleRoom_EventScript_WarpToLobbyWon
+=== data/maps/BattleFrontier_BattleTowerElevator/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleTowerElevator_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleTowerLobby/scripts.inc (7 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleTowerLobby_hns/scripts.inc (15 lines, 8 non-mechanical)
+  [BattleFrontier_BattleTowerLobby_EventScript_TalkedToSinglesAttendant_hns]
+  - setvar VAR_LAST_TALKED, LOCALID_TOWER_ATTENDANT_SINGLES
+  + setvar VAR_LAST_TALKED, LOCALID_TOWER_ATTENDANT_SINGLES_HNS
+  [BattleFrontier_BattleTowerLobby_EventScript_TalkedToDoublesAttendant_hns]
+  - setvar VAR_LAST_TALKED, LOCALID_TOWER_ATTENDANT_DOUBLES
+  + setvar VAR_LAST_TALKED, LOCALID_TOWER_ATTENDANT_DOUBLES_HNS
+  [BattleFrontier_BattleTowerLobby_EventScript_TalkedToMultisAttendant_hns]
+  - setvar VAR_LAST_TALKED, LOCALID_TOWER_ATTENDANT_MULTIS
+  + setvar VAR_LAST_TALKED, LOCALID_TOWER_ATTENDANT_MULTIS_HNS
+  [BattleFrontier_BattleTowerLobby_EventScript_TalkedToLinkMultisAttendant_hns]
+  - setvar VAR_LAST_TALKED, LOCALID_TOWER_ATTENDANT_LINK_MULTIS
+  + setvar VAR_LAST_TALKED, LOCALID_TOWER_ATTENDANT_LINK_MULTIS_HNS
+=== data/maps/BattleFrontier_BattleTowerMultiBattleRoom/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleTowerMultiBattleRoom_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_BattleTowerMultiPartnerRoom/scripts.inc (4 lines, 4 non-mechanical)
+  [BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_MoveToElevatorWest]
+  - applymovement LOCALID_PLAYER, BattleFrontier_BattleTowerMultiPartnerRoom_Movement_PlayerEneterElevatorWest
+  + applymovement LOCALID_PLAYER, BattleFrontier_BattleTowerMultiPartnerRoom_Movement_PlayerEnterElevatorWest
+  [BattleFrontier_BattleTowerMultiPartnerRoom_Movement_PlayerEneterElevatorWest]
+  - BattleFrontier_BattleTowerMultiPartnerRoom_Movement_PlayerEneterElevatorWest:
+  [BattleFrontier_BattleTowerMultiPartnerRoom_Movement_PlayerEnterElevatorWest]
+  + BattleFrontier_BattleTowerMultiPartnerRoom_Movement_PlayerEnterElevatorWest:
+=== data/maps/BattleFrontier_ExchangeServiceCorner/scripts.inc (5 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_ExchangeServiceCorner_hns/scripts.inc (7 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_Lounge7/scripts.inc (4 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_Lounge7_hns/scripts.inc (6 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_OutsideEast/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_OutsideEast_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_ReceptionGate/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/BirthIsland_Exterior/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/BirthIsland_Exterior_Frlg/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/BirthIsland_Exterior_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/BlackthornCity_House3_hns/scripts.inc (6 lines, 4 non-mechanical)
+  [BlackthornCity_MoveRelearnersHouse_EventScript_ChooseMon]
+  - special HasMovesToRelearn
+  + special Special_HasMoveToRelearn
+  [BlackthornCity_MoveRelearnersHouse_EventScript_ChooseMove]
+  - goto_if_eq VAR_0x8004, 0, BlackthornCity_MoveRelearnersHouse_EventScript_ChooseMon
+  + goto_if_eq VAR_RESULT, FALSE, BlackthornCity_MoveRelearnersHouse_EventScript_ChooseMon
+=== data/maps/CeladonCity_Condominiums_3F_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/CeladonCity_GameCorner_Frlg/scripts.inc (6 lines, 0 non-mechanical)
+=== data/maps/CeladonCity_GameCorner_PrizeRoom_Frlg/scripts.inc (18 lines, 0 non-mechanical)
+=== data/maps/CeruleanCave_B1F_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/CeruleanCave_B2F_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/CeruleanCity_House1_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/CeruleanCity_House5_Frlg/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/CinnabarIsland_PokemonLab_Lounge_Frlg/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/DesertRuins/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/EcruteakCity_Theater_hns/scripts.inc (32 lines, 32 non-mechanical)
+  [EcruteakCity_Theater_EventScript_LegendaryCutscene]
+  + setvar VAR_ECRUTEAK_CITY_THEATER, 6
+  [EcruteakCity_Theater_EventScript_ZukiBattle]
+  + EcruteakCity_Theater_EventScript_ZukiBattle::
+  + msgbox EcruteakCity_Theater_Text_ZukiSeenAgain, MSGBOX_YESNO
+  + goto_if_eq VAR_RESULT, FALSE, EcruteakCity_Theater_EventScript_LegendaryDenied
+  + closemessage
+  + call_if_eq VAR_FACING, DIR_SOUTH, EcruteakCity_Theater_Movement_SouthCorrection
+  + call_if_eq VAR_FACING, DIR_WEST, EcruteakCity_Theater_Movement_WestCorrection
+  + call_if_eq VAR_FACING, DIR_EAST, EcruteakCity_Theater_Movement_EastCorrection
+  + playbgm MUS_HG_ENCOUNTER_KIMONO_GIRL, FALSE
+  [EcruteakCity_Theater_EventScript_LegendaryCutscene]
+  - setvar VAR_ECRUTEAK_CITY_THEATER, 6
+  [EcruteakCity_Theater_EventScript_ZukiBattle]
+  - EcruteakCity_Theater_EventScript_ZukiBattle::
+  - msgbox EcruteakCity_Theater_Text_ZukiSeenAgain, MSGBOX_YESNO
+  - goto_if_eq VAR_RESULT, FALSE, EcruteakCity_Theater_EventScript_LegendaryDenied
+  - call_if_eq VAR_FACING, DIR_SOUTH, EcruteakCity_Theater_Movement_SouthCorrection
+  - call_if_eq VAR_FACING, DIR_WEST, EcruteakCity_Theater_Movement_WestCorrection
+  - call_if_eq VAR_FACING, DIR_EAST, EcruteakCity_Theater_Movement_EastCorrection
+  + msgbox EcruteakCity_Theater_Text_ZukiBattleStart, MSGBOX_DEFAULT
+  - trainerbattle_no_intro TRAINER_ZUKI_HNS, EcruteakCity_Theater_Text_KimonoGirlBeaten
+  + trainerbattle_no_intro TRAINER_ZUKI_HNS, EcruteakCity_Theater_Text_KimonoGirlBeaten, NO_MUSIC
+  [EcruteakCity_Theater_EventScript_NaokoBattle]
+  + playbgm MUS_HG_ENCOUNTER_KIMONO_GIRL, FALSE
+  - trainerbattle_no_intro TRAINER_NAOKO_HNS, EcruteakCity_Theater_Text_KimonoGirlBeaten
+  + trainerbattle_no_intro TRAINER_NAOKO_HNS, EcruteakCity_Theater_Text_KimonoGirlBeaten, NO_MUSIC
+  [EcruteakCity_Theater_EventScript_MikiBattle]
+  + playbgm MUS_HG_ENCOUNTER_KIMONO_GIRL, FALSE
+  - trainerbattle_no_intro TRAINER_MIKI_HNS, EcruteakCity_Theater_Text_KimonoGirlBeaten
+  + trainerbattle_no_intro TRAINER_MIKI_HNS, EcruteakCity_Theater_Text_KimonoGirlBeaten, NO_MUSIC
+  [EcruteakCity_Theater_EventScript_SayoBattle]
+  + playbgm MUS_HG_ENCOUNTER_KIMONO_GIRL, FALSE
+  - trainerbattle_no_intro TRAINER_SAYO_HNS, EcruteakCity_Theater_Text_KimonoGirlBeaten
+  + trainerbattle_no_intro TRAINER_SAYO_HNS, EcruteakCity_Theater_Text_KimonoGirlBeaten, NO_MUSIC
+  [EcruteakCity_Theater_EventScript_KuniBattle]
+  + playbgm MUS_HG_ENCOUNTER_KIMONO_GIRL, FALSE
+  - trainerbattle_no_intro TRAINER_KUNI_HNS, EcruteakCity_Theater_Text_KimonoGirlBeaten
+  + trainerbattle_no_intro TRAINER_KUNI_HNS, EcruteakCity_Theater_Text_KimonoGirlBeaten, NO_MUSIC
+  [EcruteakCity_Theater_Text_ZukiBattleStart]
+  + EcruteakCity_Theater_Text_ZukiBattleStart:
+=== data/maps/EmbeddedTower_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/EverGrandeCity_HallOfFame/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/FallarborTown_BattleTentLobby/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/FallarborTown_BattleTentLobby_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/FallarborTown_MoveRelearnersHouse/scripts.inc (5 lines, 4 non-mechanical)
+  [FallarborTown_MoveRelearnersHouse_EventScript_ChooseMon]
+  - special HasMovesToRelearn
+  + special Special_HasMoveToRelearn
+  [FallarborTown_MoveRelearnersHouse_EventScript_ChooseMove]
+  - goto_if_eq VAR_0x8004, 0, FallarborTown_MoveRelearnersHouse_EventScript_ChooseMon
+  + goto_if_eq VAR_RESULT, FALSE, FallarborTown_MoveRelearnersHouse_EventScript_ChooseMon
+=== data/maps/FarawayIsland_Interior/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/FarawayIsland_Interior_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/FourIsland_PokemonDayCare_Frlg/scripts.inc (5 lines, 2 non-mechanical)
+  [FourIsland_PokemonDayCare_CostPrompt]
+  - special GetDaycareCost
+  + special GetDaycareCostAndPrepareString
+=== data/maps/FuchsiaCity_House3_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/FuchsiaCity_SafariZoneEntrance_hns/scripts.inc (6 lines, 0 non-mechanical)
+=== data/maps/GoldenrodCity_GameCorner_hns/scripts.inc (61 lines, 0 non-mechanical)
+=== data/maps/GoldenrodCity_House1_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/GoldenrodCity_PokemonCenter_hns/scripts.inc (4 lines, 0 non-mechanical)
+=== data/maps/GoldenrodCity_RadioTower_2F_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/GoldenrodCity_UndergroundTunnel_hns/scripts.inc (10 lines, 4 non-mechanical)
+  [GoldenrodUnderground_EventScript_Haircut1]
+  - checkmoney 500, 0
+  + checkmoney 500
+  [GoldenrodUnderground_EventScript_Haircut2]
+  - checkmoney 300, 0
+  + checkmoney 300
+=== data/maps/GoldenrodCity_hns/scripts.inc (1 lines, 1 non-mechanical)
+  [GoldenrodCity_Trigger_Music]
+  - fadenewbgm MUS_HG_ROCKET_TAKEOVER
+=== data/maps/IcePath_B3F_hns/scripts.inc (4 lines, 2 non-mechanical)
+  [IcePath_B3F_EventScript_Swinub]
+  + goto_if_eq VAR_ITEM_ID, ITEM_NONE, IcePath_B3F_EventScript_SwinubDislikedBerry
+  [IcePath_B3F_EventScript_Delibird]
+  + goto_if_eq VAR_ITEM_ID, ITEM_NONE, IcePath_B3F_EventScript_DelibirdDislikedBerry
+=== data/maps/IlexForest_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/IslandCave/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/LakeOfRage_House2_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/LavaridgeTown_Gym_1F/scripts.inc (17 lines, 17 non-mechanical)
+  [LavaridgeTown_Gym_1F_EventScript_Cole]
+  - trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT, LOCALID_COLE, TRAINER_COLE, LavaridgeTown_Gym_1F_Text_ColeIntro, LavaridgeTown_Gym_1F_Text_ColeDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript, OBJ_ID_NONE, TRAINER_NONE, NULL, NULL, NULL, NULL, NULL, FALSE, TRUE, FALSE, FALSE
+  - msgbox LavaridgeTown_Gym_1F_Text_ColePostBattle, MSGBOX_AUTOCLOSE
+  + trainerbattle_lavaridge LOCALID_COLE, TRAINER_COLE, LavaridgeTown_Gym_1F_Text_ColeIntro, LavaridgeTown_Gym_1F_Text_ColeDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
+  [LavaridgeTown_Gym_1F_EventScript_Axle]
+  - trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT, LOCALID_AXLE, TRAINER_AXLE, LavaridgeTown_Gym_1F_Text_AxleIntro, LavaridgeTown_Gym_1F_Text_AxleDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript, OBJ_ID_NONE, TRAINER_NONE, NULL, NULL, NULL, NULL, NULL, FALSE, TRUE, FALSE, FALSE
+  + trainerbattle_lavaridge LOCALID_AXLE, TRAINER_AXLE, LavaridgeTown_Gym_1F_Text_AxleIntro, LavaridgeTown_Gym_1F_Text_AxleDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
+  [LavaridgeTown_Gym_B1F_EventScript_Keegan]
+  - trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT, LOCALID_KEEGAN, TRAINER_KEEGAN, LavaridgeTown_Gym_B1F_Text_KeeganIntro, LavaridgeTown_Gym_B1F_Text_KeeganDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript, OBJ_ID_NONE, TRAINER_NONE, NULL, NULL, NULL, NULL, NULL, FALSE, TRUE, FALSE, FALSE
+  + trainerbattle_lavaridge LOCALID_KEEGAN, TRAINER_KEEGAN, LavaridgeTown_Gym_B1F_Text_KeeganIntro, LavaridgeTown_Gym_B1F_Text_KeeganDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
+  [LavaridgeTown_Gym_1F_EventScript_Danielle]
+  - trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT, LOCALID_DANIELLE, TRAINER_DANIELLE, LavaridgeTown_Gym_1F_Text_DanielleIntro, LavaridgeTown_Gym_1F_Text_DanielleDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript, OBJ_ID_NONE, TRAINER_NONE, NULL, NULL, NULL, NULL, NULL, FALSE, TRUE, FALSE, FALSE
+  + trainerbattle_lavaridge LOCALID_DANIELLE, TRAINER_DANIELLE, LavaridgeTown_Gym_1F_Text_DanielleIntro, LavaridgeTown_Gym_1F_Text_DanielleDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
+  [LavaridgeTown_Gym_1F_EventScript_Gerald]
+  - trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT, LOCALID_GERALD, TRAINER_GERALD, LavaridgeTown_Gym_1F_Text_GeraldIntro, LavaridgeTown_Gym_1F_Text_GeraldDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript, OBJ_ID_NONE, TRAINER_NONE, NULL, NULL, NULL, NULL, NULL, FALSE, TRUE, FALSE, FALSE
+  + trainerbattle_lavaridge LOCALID_GERALD, TRAINER_GERALD, LavaridgeTown_Gym_1F_Text_GeraldIntro, LavaridgeTown_Gym_1F_Text_GeraldDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
+  [LavaridgeTown_Gym_B1F_EventScript_Jace]
+  - trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT, LOCALID_JACE, TRAINER_JACE, LavaridgeTown_Gym_B1F_Text_JaceIntro, LavaridgeTown_Gym_B1F_Text_JaceDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript, OBJ_ID_NONE, TRAINER_NONE, NULL, NULL, NULL, NULL, NULL, FALSE, TRUE, FALSE, FALSE
+  + trainerbattle_lavaridge LOCALID_JACE, TRAINER_JACE, LavaridgeTown_Gym_B1F_Text_JaceIntro, LavaridgeTown_Gym_B1F_Text_JaceDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
+  [LavaridgeTown_Gym_B1F_EventScript_Jeff]
+  - trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT, LOCALID_JEFF, TRAINER_JEFF, LavaridgeTown_Gym_B1F_Text_JeffIntro, LavaridgeTown_Gym_B1F_Text_JeffDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript, OBJ_ID_NONE, TRAINER_NONE, NULL, NULL, NULL, NULL, NULL, FALSE, TRUE, FALSE, FALSE
+  + trainerbattle_lavaridge LOCALID_JEFF, TRAINER_JEFF, LavaridgeTown_Gym_B1F_Text_JeffIntro, LavaridgeTown_Gym_B1F_Text_JeffDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
+  [LavaridgeTown_Gym_B1F_EventScript_Eli]
+  - trainerbattle TRAINER_BATTLE_CONTINUE_SCRIPT, LOCALID_ELI, TRAINER_ELI, LavaridgeTown_Gym_B1F_Text_EliIntro, LavaridgeTown_Gym_B1F_Text_EliDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript, OBJ_ID_NONE, TRAINER_NONE, NULL, NULL, NULL, NULL, NULL, FALSE, TRUE, FALSE, FALSE
+  + trainerbattle_lavaridge LOCALID_ELI, TRAINER_ELI, LavaridgeTown_Gym_B1F_Text_EliIntro, LavaridgeTown_Gym_B1F_Text_EliDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
+=== data/maps/LavenderTown_House2_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/LilycoveCity/scripts.inc (4 lines, 4 non-mechanical)
+  [LilycoveCity_EventScript_BerryGentleman]
+  - random 10
+  - addvar VAR_RESULT, FIRST_BERRY_INDEX
+  - giveitem VAR_RESULT
+  + giverandomberry BERRY_ID_CHERI, BERRY_ID_SITRUS
+=== data/maps/LilycoveCity_ContestLobby/scripts.inc (9 lines, 0 non-mechanical)
+=== data/maps/LilycoveCity_ContestLobby_hns/scripts.inc (9 lines, 0 non-mechanical)
+=== data/maps/LilycoveCity_CoveLilyMotel_2F/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/LilycoveCity_DepartmentStoreElevator/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/LilycoveCity_Harbor/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/LilycoveCity_PokemonTrainerFanClub/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/LittlerootTown_BrendansHouse_2F/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/LittlerootTown_MaysHouse_2F/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/MagmaHideout_4F/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/Mahoganytown_hns/scripts.inc (8 lines, 4 non-mechanical)
+  [MahoganyTown_EventScript_MerchantTrigger]
+  - checkmoney 300, 0
+  + checkmoney 300
+  [MahoganyTown_EventScript_Merchant]
+  - checkmoney 300, 0
+  + checkmoney 300
+=== data/maps/MarineCave_End/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/MauvilleCity_GameCorner/scripts.inc (62 lines, 0 non-mechanical)
+=== data/maps/MelemeleIsle_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/Melemele_House_hns/scripts.inc (3 lines, 0 non-mechanical)
+=== data/maps/MirageTower_4F/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/MossdeepCity_SpaceCenter_2F/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/MtChimney/scripts.inc (4 lines, 4 non-mechanical)
+  [MtChimney_EventScript_MachineOn]
+  - msgbox MtChimney_Text_MetoriteFittedOnMachine, MSGBOX_DEFAULT
+  + msgbox MtChimney_Text_MeteoriteFittedOnMachine, MSGBOX_DEFAULT
+  [MtChimney_Text_MetoriteFittedOnMachine]
+  - MtChimney_Text_MetoriteFittedOnMachine:
+  [MtChimney_Text_MeteoriteFittedOnMachine]
+  + MtChimney_Text_MeteoriteFittedOnMachine:
+=== data/maps/MtChimney_CableCarStation/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/MtEmber_Summit_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/MtMoon_Outside_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/MtSilver_1F_MoltresRoom_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/MtSilver_SummitDay_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/NavelRock_Base_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/NavelRock_Bottom/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/NavelRock_Summit_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/NavelRock_Top/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/NewBarkTown_Lab_hns/scripts.inc (10 lines, 9 non-mechanical)
+  [NewBarkTown_Lab_EventScript_Elm]
+  + callnative HnsCheckPlayerHasTogepiEgg
+  + goto_if_eq VAR_RESULT, TRUE, NewBarkTown_Lab_EventScript_Elm_Check_WhereIsEgg
+  + goto NewBarkTown_Lab_EventScript_Elm_ThoughtEggHatched
+  [NewBarkTown_Lab_EventScript_Elm_AfterEggCheck]
+  - goto_if_ge VAR_GOLDENROD_CITY_STATE, 1, NewBarkTown_Lab_EventScript_Elm_Check_WhereIsEgg
+  [NewBarkTown_Lab_EventScript_Elm_Check_WhereIsEgg]
+  + closemessage
+  + release
+  + end
+  [NewBarkTown_Lab_EventScript_Elm_ThoughtEggHatched]
+  + NewBarkTown_Lab_EventScript_Elm_ThoughtEggHatched::
+  + msgbox NewBarkTown_Lab_Text_ElmThoughtEggHatched, MSGBOX_DEFAULT
+=== data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/NewBarkTown_PlayersHouse_2F_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/NewSinjoh_hns/scripts.inc (4 lines, 2 non-mechanical)
+  [NewSinjoh_EventScript_MilkMan_BuyMilk]
+  - checkmoney 500, 0
+  + checkmoney 500
+=== data/maps/OlivineCity_Gym_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/PalletTown_House2_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/PalletTown_RivalsHouse_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/PetalburgCity/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/PetalburgCity_Gym/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/PokemonLeague_ChampionsRoom_hns/scripts.inc (2 lines, 2 non-mechanical)
+  [PokemonLeague_WillsRoom_EventScript_LanceOnDefeatJohto]
+  + playbgm MUS_HG_ENCOUNTER_GIRL_1, FALSE
+  [PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto]
+  + playbgm MUS_HG_ENCOUNTER_GIRL_1, FALSE
+=== data/maps/PokemonLeague_HallOfFame_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/PoniIsle_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/PowerPlant_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/RocketHideout_B2F_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/Route101/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/Route104_PrettyPetalFlowerShop/scripts.inc (4 lines, 4 non-mechanical)
+  [Route104_PrettyPetalFlowerShop_EventScript_RandomBerryGirl]
+  - random 8
+  - addvar VAR_RESULT, FIRST_BERRY_INDEX
+  - giveitem VAR_RESULT
+  + giverandomberry BERRY_ID_CHERI, BERRY_ID_PERSIM
+=== data/maps/Route10_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/Route111/scripts.inc (4 lines, 0 non-mechanical)
+=== data/maps/Route112_CableCarStation/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/Route113_GlassWorkshop/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/Route114/scripts.inc (5 lines, 5 non-mechanical)
+  [Route114_EventScript_Man]
+  - random NUM_ROUTE_114_MAN_BERRIES
+  - addvar VAR_RESULT, NUM_ROUTE_114_MAN_BERRIES_SKIPPED
+  - addvar VAR_RESULT, FIRST_BERRY_INDEX
+  - giveitem VAR_RESULT
+  + giverandomberry BERRY_ID_RAZZ, BERRY_ID_PINAP
+=== data/maps/Route123_BerryMastersHouse/scripts.inc (14 lines, 14 non-mechanical)
+  [Route123_BerryMastersHouse_EventScript_BerryMaster]
+  - random NUM_BERRY_MASTER_BERRIES
+  - addvar VAR_RESULT, NUM_BERRY_MASTER_BERRIES_SKIPPED
+  - addvar VAR_RESULT, FIRST_BERRY_INDEX
+  - giveitem VAR_RESULT
+  + giverandomberry BERRY_ID_POMEG, BERRY_ID_NOMEL
+  - random NUM_BERRY_MASTER_BERRIES
+  - addvar VAR_RESULT, NUM_BERRY_MASTER_BERRIES_SKIPPED
+  - addvar VAR_RESULT, FIRST_BERRY_INDEX
+  - giveitem VAR_RESULT
+  + giverandomberry BERRY_ID_POMEG, BERRY_ID_NOMEL
+  [Route123_BerryMastersHouse_EventScript_GiveNormalBerry]
+  - random NUM_BERRY_MASTER_WIFE_BERRIES
+  - addvar VAR_RESULT, FIRST_BERRY_INDEX
+  - giveitem VAR_RESULT
+  + giverandomberry BERRY_ID_CHERI, BERRY_ID_SITRUS
+=== data/maps/Route12_FishingHouse_Frlg/scripts.inc (17 lines, 16 non-mechanical)
+  [Route12_FishingHouse_EventScript_NotRecordMagikarp]
+  - msgbox Route12_FishingHouse_Text_HmmXInchesDoesntMeasureUp
+  + msgbox Route12_FishingHouse_Text_HmmXSizeDoesntMeasureUp
+  [Route12_FishingHouse_EventScript_TieRecordMagikarp]
+  - msgbox Route12_FishingHouse_Text_HuhXInchesSameSizeAsLast
+  + msgbox Route12_FishingHouse_Text_HuhXSizeSameSizeAsLast
+  [Route12_FishingHouse_EventScript_NewRecordMagikarp]
+  - msgbox Route12_FishingHouse_Text_WhoaXInchesTakeThis
+  + msgbox Route12_FishingHouse_Text_WhoaXSizeTakeThis
+  [Route12_FishingHouse_EventScript_MagikarpRecordSignRecordSet]
+  - msgbox Route12_FishingHouse_Text_MostGiganticMagikarpXInches
+  + msgbox Route12_FishingHouse_Text_MostGiganticMagikarpXSize
+  [Route12_FishingHouse_Text_WhoaXInchesTakeThis]
+  - Route12_FishingHouse_Text_WhoaXInchesTakeThis::
+  [Route12_FishingHouse_Text_WhoaXSizeTakeThis]
+  + Route12_FishingHouse_Text_WhoaXSizeTakeThis::
+  [Route12_FishingHouse_Text_HuhXInchesSameSizeAsLast]
+  - Route12_FishingHouse_Text_HuhXInchesSameSizeAsLast::
+  [Route12_FishingHouse_Text_HmmXInchesDoesntMeasureUp]
+  - Route12_FishingHouse_Text_HmmXInchesDoesntMeasureUp::
+  [Route12_FishingHouse_Text_HuhXSizeSameSizeAsLast]
+  + Route12_FishingHouse_Text_HuhXSizeSameSizeAsLast::
+  [Route12_FishingHouse_Text_HmmXSizeDoesntMeasureUp]
+  + Route12_FishingHouse_Text_HmmXSizeDoesntMeasureUp::
+  [Route12_FishingHouse_Text_MostGiganticMagikarpXInches]
+  - Route12_FishingHouse_Text_MostGiganticMagikarpXInches::
+  [Route12_FishingHouse_Text_MostGiganticMagikarpXSize]
+  + Route12_FishingHouse_Text_MostGiganticMagikarpXSize::
+=== data/maps/Route14_hns/scripts.inc (2 lines, 1 non-mechanical)
+  [Route14_EventScript_Pidgeotto]
+  + goto_if_eq VAR_ITEM_ID, ITEM_NONE, Route14_EventScript_PidgeottoDislikedBerry
+=== data/maps/Route19_Cave_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/Route25_BillsHouse_hns/scripts.inc (5 lines, 0 non-mechanical)
+=== data/maps/Route25_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/Route34_DayCare_hns/scripts.inc (4 lines, 2 non-mechanical)
+  [Route34_DayCare_EventScript_CostPrompt]
+  - special GetDaycareCost
+  + special GetDaycareCostAndPrepareString
+=== data/maps/Route39_FarmHouse_hns/scripts.inc (4 lines, 2 non-mechanical)
+  [Route39_FarmHouse_EventScript_FarmerMBuyMilk]
+  - checkmoney 500, 0
+  + checkmoney 500
+=== data/maps/Route4_PokemonCenter_1F_Frlg/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/RuinsOfAlph_PuzzleAndRewardChambers_hns/scripts.inc (8 lines, 0 non-mechanical)
+=== data/maps/RustboroCity/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/RustboroCity_Flat1_2F/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SSTidalCorridor/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SafariZoneGate_SafariZoneEntrance_hns/scripts.inc (4 lines, 0 non-mechanical)
+=== data/maps/SaffronCity_FightingDojo_hns/scripts.inc (5 lines, 4 non-mechanical)
+  [SaffronCity_FightingDojo_Ability_CheckMoney]
+  - checkmoney 25000, 0
+  + checkmoney 25000
+  [SaffronCity_FightingDojo_Ability_Finish]
+  - removemoney 25000, 0
+  + removemoney 25000
+=== data/maps/SeafloorCavern_Room9/scripts.inc (3 lines, 0 non-mechanical)
+=== data/maps/SeafoamIslands_B1F_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SeafoamIslands_B4F_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SeafoamIslands_SecretCave_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SealedChamber_InnerRoom/scripts.inc (4 lines, 0 non-mechanical)
+=== data/maps/SevenIsland_House_Room1_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SevenIsland_House_Room2_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SilphCo_Elevator_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SinjohRuins_ArceusRoom_hns/scripts.inc (6 lines, 6 non-mechanical)
+  [SinjohRuins_ArceusRoom_TriggerScene]
+  - special FadeOutOrbEffect
+  + callnative FadeOutOrbEffect
+  [SinjohRuins_ArceusRoom_EventScript_Arceus]
+  - special BattleSetup_StartLegendaryBattle
+  + callnative BattleSetup_StartLegendaryBattle
+  [SinjohRuins_ArceusRoom_EventScript_ArceusPhase2]
+  - special BattleSetup_StartLegendaryBattle
+  + callnative BattleSetup_StartLegendaryBattle
+=== data/maps/SinjohRuins_House1_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SinjohRuins_RegiceRoom_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SinjohRuins_RegidracoRoom_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SinjohRuins_RegielekiRoom_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SinjohRuins_RegigigasRoom_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SinjohRuins_RegirockRoom_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SinjohRuins_RegisteelRoom_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SixIsland_WaterPath_House1_Frlg/scripts.inc (17 lines, 16 non-mechanical)
+  [SixIsland_WaterPath_House1_EventScript_ShownSmallHeracross]
+  - msgbox SixIsland_WaterPath_House1_Text_ItsXInchesYInchesWasBiggest
+  + msgbox SixIsland_WaterPath_House1_Text_ItsXSizeYSizeWasBiggest
+  [SixIsland_WaterPath_House1_EventScript_ShownTiedHeracross]
+  - msgbox SixIsland_WaterPath_House1_Text_ItsXInchesSameAsBefore
+  + msgbox SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore
+  [SixIsland_WaterPath_House1_EventScript_ShownBigHeracross]
+  - msgbox SixIsland_WaterPath_House1_Text_ItsXInchesDeserveReward
+  + msgbox SixIsland_WaterPath_House1_Text_ItsXSizeDeserveReward
+  [SixIsland_WaterPath_House1_EventScript_SizeRecordNonEmpty]
+  - msgbox SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXInches
+  + msgbox SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXSize
+  [SixIsland_WaterPath_House1_Text_ItsXInchesDeserveReward]
+  - SixIsland_WaterPath_House1_Text_ItsXInchesDeserveReward::
+  [SixIsland_WaterPath_House1_Text_ItsXSizeDeserveReward]
+  + SixIsland_WaterPath_House1_Text_ItsXSizeDeserveReward::
+  [SixIsland_WaterPath_House1_Text_ItsXInchesSameAsBefore]
+  - SixIsland_WaterPath_House1_Text_ItsXInchesSameAsBefore::
+  [SixIsland_WaterPath_House1_Text_ItsXInchesYInchesWasBiggest]
+  - SixIsland_WaterPath_House1_Text_ItsXInchesYInchesWasBiggest::
+  [SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore]
+  + SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore::
+  [SixIsland_WaterPath_House1_Text_ItsXSizeYSizeWasBiggest]
+  + SixIsland_WaterPath_House1_Text_ItsXSizeYSizeWasBiggest::
+  [SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXInches]
+  - SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXInches::
+  [SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXSize]
+  + SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXSize::
+=== data/maps/SkyPillar_Outside/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SkyPillar_Top/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SlateportCity/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/SlateportCity_BattleTentCorridor_hns/scripts.inc (1 lines, 1 non-mechanical)
+  [SlateportCity_BattleTentCorridor_hns_EventScript_ResumeChallenge]
+  + special CalculatePlayerPartyCount
+=== data/maps/SootopolisCity/scripts.inc (11 lines, 5 non-mechanical)
+  [SootopolisCity_EventScript_KiriGiveBerry]
+  - random NUM_KIRI_BERRIES
+  - addvar VAR_RESULT, NUM_KIRI_BERRIES_SKIPPED
+  - addvar VAR_RESULT, FIRST_BERRY_INDEX
+  - giveitem VAR_RESULT
+  + giverandomberry BERRY_ID_POMEG, BERRY_ID_NOMEL
+=== data/maps/SootopolisCity_LotadAndSeedotHouse/scripts.inc (12 lines, 12 non-mechanical)
+  [SootopolisCity_LotadAndSeedotHouse_EventScript_SeedotBrother]
+  - goto_if_eq VAR_RESULT, 1, SootopolisCity_LotadAndSeedotHouse_EventScript_NotSeedot
+  - goto_if_eq VAR_RESULT, 2, SootopolisCity_LotadAndSeedotHouse_EventScript_SmallSeedot
+  - goto_if_eq VAR_RESULT, 3, SootopolisCity_LotadAndSeedotHouse_EventScript_BigSeedot
+  + goto_if_eq VAR_RESULT, COMPARE_SIZE_INCORRECT_SPECIES, SootopolisCity_LotadAndSeedotHouse_EventScript_NotSeedot
+  + goto_if_eq VAR_RESULT, COMPARE_SIZE_SMALLER, SootopolisCity_LotadAndSeedotHouse_EventScript_SmallSeedot
+  + goto_if_eq VAR_RESULT, COMPARE_SIZE_LARGER, SootopolisCity_LotadAndSeedotHouse_EventScript_BigSeedot
+  [SootopolisCity_LotadAndSeedotHouse_EventScript_LotadBrother]
+  - goto_if_eq VAR_RESULT, 1, SootopolisCity_LotadAndSeedotHouse_EventScript_NotLotad
+  - goto_if_eq VAR_RESULT, 2, SootopolisCity_LotadAndSeedotHouse_EventScript_SmallLotad
+  - goto_if_eq VAR_RESULT, 3, SootopolisCity_LotadAndSeedotHouse_EventScript_BigLotad
+  + goto_if_eq VAR_RESULT, COMPARE_SIZE_INCORRECT_SPECIES, SootopolisCity_LotadAndSeedotHouse_EventScript_NotLotad
+  + goto_if_eq VAR_RESULT, COMPARE_SIZE_SMALLER, SootopolisCity_LotadAndSeedotHouse_EventScript_SmallLotad
+  + goto_if_eq VAR_RESULT, COMPARE_SIZE_LARGER, SootopolisCity_LotadAndSeedotHouse_EventScript_BigLotad
+=== data/maps/SootopolisCity_MysteryEventsHouse_1F/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SootopolisCity_MysteryEventsHouse_B1F/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SouthernIsland_Interior/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/SouthernIsland_Interior_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/TerraCave_End/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/TinTower_RoofDay_hns/scripts.inc (13 lines, 11 non-mechanical)
+  [TinTower_RoofDay_hns_MapScripts]
+  + map_script MAP_SCRIPT_ON_FRAME_TABLE, TinTower_Roof_OnFrame
+  [TinTower_Roof_OnFrame]
+  + TinTower_Roof_OnFrame::
+  + map_script_2 VAR_TEMP_TINTOWER_RESUME_WIND_SE, 0, TinTower_Roof_Wind
+  + .2byte 0
+  [TinTower_Roof_Wind]
+  + TinTower_Roof_Wind::
+  + playse SE_M_BLIZZARD
+  + setvar VAR_TEMP_TINTOWER_RESUME_WIND_SE, 1
+  + end
+  [TinTower_RoofDay_EventScript_HoOh]
+  - waitse
+  + setvar VAR_TEMP_TINTOWER_RESUME_WIND_SE, 0
+  [TinTower_RoofDay_EventScript_HoOhPostgame]
+  + setvar VAR_TEMP_TINTOWER_RESUME_WIND_SE, 0
+=== data/maps/TinTower_RoofNight_hns/scripts.inc (1 lines, 1 non-mechanical)
+  [TinTower_RoofNight_hns_MapScripts]
+  + map_script MAP_SCRIPT_ON_FRAME_TABLE, TinTower_Roof_OnFrame
+=== data/maps/TrainerHill_Courtyard_hns/scripts.inc (6 lines, 0 non-mechanical)
+=== data/maps/TrainerHill_Elevator/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/TrainerHill_Elevator_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/TrainerHill_Entrance/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/TrainerHill_Entrance_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/TrainerTower_Lobby_Frlg/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/TwoIsland_House_Frlg/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/UlaUla_Forest_hns/scripts.inc (1 lines, 0 non-mechanical)
+=== data/maps/VerdanturfTown_BattleTentLobby/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/VerdanturfTown_BattleTentLobby_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/maps/WhirlIslands_LugiaChamber_hns/scripts.inc (2 lines, 0 non-mechanical)
+=== data/scripts/berry_blender.inc (5 lines, 0 non-mechanical)
+=== data/scripts/berry_tree.inc (2 lines, 0 non-mechanical)
+=== data/scripts/bug_contest.inc (1 lines, 0 non-mechanical)
+=== data/scripts/cable_club.inc (37 lines, 0 non-mechanical)
+=== data/scripts/cable_club_frlg.inc (35 lines, 4 non-mechanical)
+  [CableClub_EventScript_EnterColosseum_Frlg]
+  - warp MAP_BATTLE_COLOSSEUM_2P, 6, 8
+  + warp MAP_BATTLE_COLOSSEUM_2P_FRLG, 6, 8
+  [CableClub_EventScript_WarpTo4PColosseum_Frlg]
+  - warp MAP_BATTLE_COLOSSEUM_4P, 5, 8
+  + warp MAP_BATTLE_COLOSSEUM_4P_FRLG, 5, 8
+=== data/scripts/cave_hole.inc (1 lines, 0 non-mechanical)
+=== data/scripts/contest_hall.inc (1 lines, 0 non-mechanical)
+=== data/scripts/day_care.inc (5 lines, 2 non-mechanical)
+  [Route117_PokemonDayCare_EventScript_CostPrompt]
+  - special GetDaycareCost
+  + special GetDaycareCostAndPrepareString
+=== data/scripts/day_care_frlg.inc (1 lines, 0 non-mechanical)
+=== data/scripts/debug.inc (31 lines, 16 non-mechanical)
+  [Debug_CheatStart]
+  + givemon SPECIES_WAILMER, 20, ITEM_NONE, move1 = MOVE_SURF, move2 = MOVE_WATERFALL, move3 = MOVE_DIVE, move4 = MOVE_STRENGTH
+  + givemon SPECIES_TROPIUS, 20, ITEM_NONE, move1 = MOVE_FLY, move2 = MOVE_CUT, move3 = MOVE_ROCK_SMASH, move4 = MOVE_FLASH
+  [Debug_CheatStartFrlg]
+  + givemon SPECIES_PSYDUCK, 20, ITEM_NONE, move1 = MOVE_SURF, move2 = MOVE_WATERFALL, move3 = MOVE_STRENGTH, move4 = MOVE_ROCK_SMASH
+  + givemon SPECIES_FARFETCHD, 20, ITEM_NONE, move1 = MOVE_FLY, move2 = MOVE_CUT, move3 = MOVE_FLASH, move4 = MOVE_FURY_ATTACK
+  [Debug_EventScript_SetAbility]
+  + goto_if_ge VAR_0x8004, PARTY_SIZE, Debug_EventScript_SetAbilityClose
+  [Debug_EventScript_TellTheTime]
+  - waitmessage
+  - closemessage
+  + releaseall
+  [Debug_EventScript_PrintTimeOfDay]
+  - waitmessage
+  - closemessage
+  + releaseall
+  [Debug_EventScript_FakeRTCNotEnabled]
+  - waitmessage
+  - closemessage
+  - return
+  + releaseall
+  + end
+=== data/scripts/field_poison.inc (5 lines, 0 non-mechanical)
+=== data/scripts/lilycove_lady.inc (6 lines, 0 non-mechanical)
+=== data/scripts/mart_clerk.inc (12 lines, 12 non-mechanical)
+  [gText_HowMayIServeYou]
+  + gText_HowMayIServeYou::
+  [gText_PleaseComeAgain]
+  + gText_PleaseComeAgain::
+  [gText_PlayerWhatCanIDoForYou]
+  + gText_PlayerWhatCanIDoForYou::
+  [Pokemart_DefaultItemList]
+  + Pokemart_DefaultItemList::
+  + .2byte ITEM_ULTRA_BALL
+  + .2byte ITEM_HYPER_POTION
+  + .2byte ITEM_MAX_POTION
+  + .2byte ITEM_FULL_RESTORE
+  + .2byte ITEM_FULL_HEAL
+  + .2byte ITEM_REVIVE
+  + .2byte ITEM_MAX_REPEL
+  + pokemartlistend
+=== data/scripts/mauville_man.inc (3 lines, 0 non-mechanical)
+=== data/scripts/move_relearner.inc (9 lines, 8 non-mechanical)
+  [Common_EventScript_MoveRelearnerDynMultiChoice]
+  - .if P_ENABLE_MOVE_RELEARNERS == TRUE
+  - .else
+  - call_if_set P_FLAG_EGG_MOVES, MoveRelearner_EventScript_PushEggMoves
+  - istmrelearneractive MoveRelearner_EventScript_PushTMMoves
+  - call_if_set P_FLAG_TUTOR_MOVES, MoveRelearner_EventScript_PushTutorMoves
+  - .endif
+  [MoveRelearner_EventScript_TeachMove]
+  - special HasMovesToRelearn
+  + special Special_HasMoveToRelearn
+=== data/scripts/move_tutors.inc (1 lines, 0 non-mechanical)
+=== data/scripts/move_tutors_frlg.inc (1 lines, 0 non-mechanical)
+=== data/scripts/new_game.inc (236 lines, 0 non-mechanical)
+=== data/scripts/pc.inc (9 lines, 0 non-mechanical)
+=== data/scripts/pc_transfer.inc (1 lines, 0 non-mechanical)
+=== data/scripts/pkmn_center_nurse.inc (2 lines, 2 non-mechanical)
+  [Common_EventScript_PkmnCenterNurse]
+  + .if !IS_FRLG
+  + .endif
+=== data/scripts/players_house.inc (2 lines, 0 non-mechanical)
+=== data/scripts/record_mix.inc (1 lines, 0 non-mechanical)
+=== data/scripts/roulette.inc (1 lines, 0 non-mechanical)
+=== data/scripts/safari_zone.inc (1 lines, 0 non-mechanical)
+=== data/scripts/secret_base.inc (2 lines, 0 non-mechanical)
+=== data/scripts/std_msgbox.inc (3 lines, 2 non-mechanical)
+  [Std_ReceivedItem]
+  - message 0x0
+  + message NULL
+=== data/scripts/trainer_battle.inc (67 lines, 64 non-mechanical)
+  [Std_MsgboxAutoclose]
+  + Std_MsgboxAutoclose::
+  + message NULL
+  + waitmessage
+  + waitbuttonpress
+  + release
+  + return
+  [EventScript_DoTrainerBattle]
+  - specialvar VAR_RESULT, GetTrainerBattleMode
+  - goto_if_eq VAR_RESULT, TRAINER_BATTLE_SINGLE, EventScript_EndTrainerBattle
+  - goto_if_eq VAR_RESULT, TRAINER_BATTLE_CONTINUE_SCRIPT, EventScript_EndTrainerBattle
+  - goto_if_eq VAR_RESULT, TRAINER_BATTLE_CONTINUE_SCRIPT_NO_MUSIC, EventScript_EndTrainerBattle
+  - goto_if_eq VAR_RESULT, TRAINER_BATTLE_CONTINUE_SCRIPT_DOUBLE, EventScript_EndTrainerBattle
+  - goto_if_eq VAR_RESULT, TRAINER_BATTLE_CONTINUE_SCRIPT_DOUBLE_NO_MUSIC, EventScript_EndTrainerBattle
+  [Std_MsgboxAutoclose]
+  - Std_MsgboxAutoclose::
+  - message NULL
+  [EventSnippet_Lock]
+  + EventSnippet_Lock::
+  + lock
+  + setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+  + return
+  [EventSnippet_FacePlayer]
+  + EventSnippet_FacePlayer::
+  + faceplayer
+  + return
+  [EventSnippet_StartTrainerApproach]
+  + EventSnippet_StartTrainerApproach::
+  + selectapproachingtrainer
+  + lockfortrainer
+  + return
+  [EventSnippet_TrainerApproach]
+  + EventSnippet_TrainerApproach::
+  + special DoTrainerApproach
+  + return
+  [EventSnippet_RevealTrainer]
+  + EventSnippet_RevealTrainer::
+  + applymovement VAR_LAST_TALKED, Movement_RevealTrainer
+  + waitmovement 0
+  + clearflag FLAG_SAFE_FOLLOWER_MOVEMENT
+  + return
+  [EventSnippet_PlayTrainerEncounterMusic]
+  + EventSnippet_PlayTrainerEncounterMusic::
+  + special PlayTrainerEncounterMusic
+  + return
+  [EventSnippet_SetTrainerFacingDirection]
+  + EventSnippet_SetTrainerFacingDirection::
+  + special SetTrainerFacingDirection
+  + return
+  [EventSnippet_ShowTrainerIntroMsg]
+  + EventSnippet_ShowTrainerIntroMsg::
+  + special ShowTrainerIntroSpeech
+  + waitmessage
+  + waitbuttonpress
+  + return
+  [EventSnippet_PrepareSecondTrainerApproach]
+  + EventSnippet_PrepareSecondTrainerApproach::
+  + special PrepareSecondApproachingTrainer
+  + return
+  [EventSnippet_GotoPostBattleScript]
+  + EventSnippet_GotoPostBattleScript::
+  + gotopostbattlescript
+  + return
+  [EventSnippet_DoTrainerBattle]
+  + EventSnippet_DoTrainerBattle::
+  + dotrainerbattle
+  + return
+  [EventSnippet_DoRematchTrainerBattle]
+  + EventSnippet_DoRematchTrainerBattle::
+  + special BattleSetup_StartRematchBattle
+  + return
+  [EventSnippet_EndTrainerBattle]
+  + EventSnippet_EndTrainerBattle::
+  + gotobeatenscript
+  + releaseall
+  + end
+  [EventSnippet_NotEnoughMonsForDoubleBattle]
+  + EventSnippet_NotEnoughMonsForDoubleBattle::
+  + special ShowTrainerCantBattleSpeech
+  [Std_MsgboxAutoclose]
+  - return
+  [EventSnippet_NotEnoughMonsForDoubleBattle]
+  + end
+=== data/scripts/trainer_script.inc (1 lines, 0 non-mechanical)
+=== data/scripts/tv.inc (7 lines, 7 non-mechanical)
+  [EventScript_TryDoTVShow]
+  - specialvar VAR_RESULT, GetNextActiveShowIfMassOutbreak
+  - goto_if_eq VAR_RESULT, 255, EventScript_MomDadMightLikeThis2
+  - copyvar VAR_0x8004, VAR_RESULT
+  - specialvar VAR_RESULT, GetSelectedTVShow
+  - goto_if_ne VAR_RESULT, 0, EventScript_DoTVShow
+  + specialvar VAR_0x8004, GetSelectedTVShow
+  + goto_if_ne VAR_0x8004, 0, EventScript_DoTVShow
+=== data/scripts/wild_encounter.inc (11 lines, 10 non-mechanical)
+  [InteractWithOverworldWildEncounter]
+  + InteractWithOverworldWildEncounter::
+  + lock
+  + overworldwildencounterapproach
+  + applymovement VAR_LAST_TALKED, Common_Movement_ExclamationMark
+  + facetogether
+  + getoverworldwildencounterspecies VAR_0x8005
+  + playmoncry VAR_0x8005, CRY_MODE_DOUBLES
+  + waitmoncry
+  + tryoverworldwildencounter
+  + end
+=== data/text/mart_clerk.inc (3 lines, 3 non-mechanical)
+  [gText_HowMayIServeYou]
+  - gText_HowMayIServeYou::
+  [gText_PleaseComeAgain]
+  - gText_PleaseComeAgain::
+  [gText_PlayerWhatCanIDoForYou]
+  - gText_PlayerWhatCanIDoForYou::
+=== data/text/match_call.inc (64 lines, 64 non-mechanical)
+  [MatchCall_Text_Roxanne1]
+  - MatchCall_Text_Roxanne1::
+  [MatchCall_Text_Roxanne2]
+  - MatchCall_Text_Roxanne2::
+  [MatchCall_Text_Roxanne3]
+  - MatchCall_Text_Roxanne3::
+  [MatchCall_Text_Roxanne4]
+  - MatchCall_Text_Roxanne4::
+  [MatchCall_Text_Brawly1]
+  - MatchCall_Text_Brawly1::
+  [MatchCall_Text_Brawly2]
+  - MatchCall_Text_Brawly2::
+  [MatchCall_Text_Brawly3]
+  - MatchCall_Text_Brawly3::
+  [MatchCall_Text_Brawly4]
+  - MatchCall_Text_Brawly4::
+  [MatchCall_Text_Wattson1]
+  - MatchCall_Text_Wattson1::
+  [MatchCall_Text_Wattson2]
+  - MatchCall_Text_Wattson2::
+  [MatchCall_Text_Wattson3]
+  - MatchCall_Text_Wattson3::
+  [MatchCall_Text_Wattson4]
+  - MatchCall_Text_Wattson4::
+  [MatchCall_Text_Flannery1]
+  - MatchCall_Text_Flannery1::
+  [MatchCall_Text_Flannery2]
+  - MatchCall_Text_Flannery2::
+  [MatchCall_Text_Flannery3]
+  - MatchCall_Text_Flannery3::
+  [MatchCall_Text_Flannery4]
+  - MatchCall_Text_Flannery4::
+  [MatchCall_Text_Winona1]
+  - MatchCall_Text_Winona1::
+  [MatchCall_Text_Winona2]
+  - MatchCall_Text_Winona2::
+  [MatchCall_Text_Winona3]
+  - MatchCall_Text_Winona3::
+  [MatchCall_Text_Winona4]
+  - MatchCall_Text_Winona4::
+  [MatchCall_Text_TateLiza1]
+  - MatchCall_Text_TateLiza1::
+  [MatchCall_Text_TateLiza2]
+  - MatchCall_Text_TateLiza2::
+  [MatchCall_Text_TateLiza3]
+  - MatchCall_Text_TateLiza3::
+  [MatchCall_Text_TateLiza4]
+  - MatchCall_Text_TateLiza4::
+  [MatchCall_Text_Juan1]
+  - MatchCall_Text_Juan1::
+  [MatchCall_Text_Juan2]
+  - MatchCall_Text_Juan2::
+  [MatchCall_Text_Juan3]
+  - MatchCall_Text_Juan3::
+  [MatchCall_Text_Juan4]
+  - MatchCall_Text_Juan4::
+  [MatchCall_Text_Roxanne_Preparing]
+  + MatchCall_Text_Roxanne_Preparing::
+  [MatchCall_Text_Roxanne_PreparingPostGame]
+  + MatchCall_Text_Roxanne_PreparingPostGame::
+  [MatchCall_Text_Roxanne_RematchReady]
+  + MatchCall_Text_Roxanne_RematchReady::
+  [MatchCall_Text_Roxanne_PostRematch]
+  + MatchCall_Text_Roxanne_PostRematch::
+  [MatchCall_Text_Brawly_Preparing]
+  + MatchCall_Text_Brawly_Preparing::
+  [MatchCall_Text_Brawly_PreparingPostGame]
+  + MatchCall_Text_Brawly_PreparingPostGame::
+  [MatchCall_Text_Brawly_RematchReady]
+  + MatchCall_Text_Brawly_RematchReady::
+  [MatchCall_Text_Brawly_PostRematch]
+  + MatchCall_Text_Brawly_PostRematch::
+  [MatchCall_Text_Wattson_Preparing]
+  + MatchCall_Text_Wattson_Preparing::
+  [MatchCall_Text_Wattson_PreparingPostGame]
+  + MatchCall_Text_Wattson_PreparingPostGame::
+  [MatchCall_Text_Wattson_RematchReady]
+  + MatchCall_Text_Wattson_RematchReady::
+  [MatchCall_Text_Wattson_PostRematch]
+  + MatchCall_Text_Wattson_PostRematch::
+  [MatchCall_Text_Flannery_Preparing]
+  + MatchCall_Text_Flannery_Preparing::
+  [MatchCall_Text_Flannery_PreparingPostGame]
+  + MatchCall_Text_Flannery_PreparingPostGame::
+  [MatchCall_Text_Flannery_RematchReady]
+  + MatchCall_Text_Flannery_RematchReady::
+  [MatchCall_Text_Flannery_PostRematch]
+  + MatchCall_Text_Flannery_PostRematch::
+  [MatchCall_Text_Winona_Preparing]
+  + MatchCall_Text_Winona_Preparing::
+  [MatchCall_Text_Winona_PreparingPostGame]
+  + MatchCall_Text_Winona_PreparingPostGame::
+  [MatchCall_Text_Winona_RematchReady]
+  + MatchCall_Text_Winona_RematchReady::
+  [MatchCall_Text_Winona_PostRematch]
+  + MatchCall_Text_Winona_PostRematch::
+  [MatchCall_Text_TateLiza_Preparing]
+  + MatchCall_Text_TateLiza_Preparing::
+  [MatchCall_Text_TateLiza_PreparingPostGame]
+  + MatchCall_Text_TateLiza_PreparingPostGame::
+  [MatchCall_Text_TateLiza_RematchReady]
+  + MatchCall_Text_TateLiza_RematchReady::
+  [MatchCall_Text_TateLiza_PostRematch]
+  + MatchCall_Text_TateLiza_PostRematch::
+  [MatchCall_Text_Juan_Preparing]
+  + MatchCall_Text_Juan_Preparing::
+  [MatchCall_Text_Juan_PreparingPostGame]
+  + MatchCall_Text_Juan_PreparingPostGame::
+  [MatchCall_Text_Juan_RematchReady]
+  + MatchCall_Text_Juan_RematchReady::
+  [MatchCall_Text_Juan_PostRematch]
+  + MatchCall_Text_Juan_PostRematch::
+  [MatchCall_Text_Norman6]
+  - MatchCall_Text_Norman6::
+  [MatchCall_Text_Norman7]
+  - MatchCall_Text_Norman7::
+  [MatchCall_Text_Norman8]
+  - MatchCall_Text_Norman8::
+  [MatchCall_Text_Norman9]
+  - MatchCall_Text_Norman9::
+  [MatchCall_Text_Norman_Preparing]
+  + MatchCall_Text_Norman_Preparing::
+  [MatchCall_Text_Norman_PreparingPostGame]
+  + MatchCall_Text_Norman_PreparingPostGame::
+  [MatchCall_Text_Norman_RematchReady]
+  + MatchCall_Text_Norman_RematchReady::
+  [MatchCall_Text_Norman_PostRematch]
+  + MatchCall_Text_Norman_PostRematch::
+# totals {'mech': 821, 'non': 411, 'files': 209, 'files_nontext': 206}

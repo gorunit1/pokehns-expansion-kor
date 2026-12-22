@@ -1,0 +1,8 @@
+src/pokenav_match_call_gfx.c	127			gText_NumberRegistered	'등록한 수'
+src/pokenav_match_call_gfx.c	128			gText_NumberOfBattles	'대전 횟수'
+src/pokenav_match_call_gfx.c	129			gText_TrainerCloseBy	'근처에 있는 것 같으니\\n직접 만나서 이야기하자!'
+src/pokenav_match_call_gfx.c	130			gText_Unknown	'현재 위치 불명'
+src/pokenav_match_call_gfx.c	207	MATCH_CALL_OPTION_CALL		sMatchCallOptionTexts	'전화를 건다'
+src/pokenav_match_call_gfx.c	208	MATCH_CALL_OPTION_CHECK		sMatchCallOptionTexts	'상세'
+src/pokenav_match_call_gfx.c	209	MATCH_CALL_OPTION_CANCEL		sMatchCallOptionTexts	'취소'
+src/pokenav_match_call_gfx.c	213	MATCH_CALL_OPTION_CANCEL		sText_CallingDots	'·{PAUSE 4}·{PAUSE 4}·{PAUSE 4}·{PAUSE 4}·\\p'

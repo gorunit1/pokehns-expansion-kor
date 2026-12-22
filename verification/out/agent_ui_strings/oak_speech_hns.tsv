@@ -1,0 +1,3 @@
+src/oak_speech_hns.c	248		baseTile	sMalePresetNames	'심향'
+src/oak_speech_hns.c	252		baseTile	sFemalePresetNames	'금선'
+src/oak_speech_hns.c	732	i	x	sText_Disclaimer	'먼저 어느 정도의 도전을\\n원하는지 알려주십시오.\\p{COLOR RED}챌린지 설정은 게임을 시작한 뒤\\nPC에서 언제든 변경할 수 있습니다.\\p단, 게임 시작 이후에는\\n너즐록, 랜더마이저, 난이도, 챌린지 설정의\\l강도를 더 낮출 수만 있으며\\l더 높일 수는 없습니다.'

@@ -1,0 +1,1393 @@
+status	class	file	line	symbol	text
+kept	ENG	src/data/battle_frontier/apprentice.h	300	gApprentices	ALAIN
+kept	ENG	src/data/battle_frontier/apprentice.h	300	gApprentices	ADELFO
+kept	ENG	src/data/battle_frontier/apprentice.h	300	gApprentices	CLAUS
+kept	ENG	src/data/battle_frontier/apprentice.h	300	gApprentices	TEO
+kept	ENG	src/data/battle_frontier/apprentice.h	308	gApprentices	LIONEL
+kept	ENG	src/data/battle_frontier/apprentice.h	308	gApprentices	CAIO
+kept	ENG	src/data/battle_frontier/apprentice.h	308	gApprentices	LUDWIG
+kept	ENG	src/data/battle_frontier/apprentice.h	308	gApprentices	LEO
+kept	ENG	src/data/battle_frontier/apprentice.h	316	gApprentices	HERVE
+kept	ENG	src/data/battle_frontier/apprentice.h	316	gApprentices	FEDRO
+kept	ENG	src/data/battle_frontier/apprentice.h	316	gApprentices	WENZEL
+kept	ENG	src/data/battle_frontier/apprentice.h	316	gApprentices	SANTI
+kept	ENG	src/data/battle_frontier/apprentice.h	324	gApprentices	LAYLA
+kept	ENG	src/data/battle_frontier/apprentice.h	324	gApprentices	ASTRID
+kept	ENG	src/data/battle_frontier/apprentice.h	324	gApprentices	SONJA
+kept	ENG	src/data/battle_frontier/apprentice.h	324	gApprentices	LOLA
+kept	ENG	src/data/battle_frontier/apprentice.h	332	gApprentices	AMELIE
+kept	ENG	src/data/battle_frontier/apprentice.h	332	gApprentices	CLEO
+kept	ENG	src/data/battle_frontier/apprentice.h	332	gApprentices	MARIA
+kept	ENG	src/data/battle_frontier/apprentice.h	332	gApprentices	ELISA
+kept	ENG	src/data/battle_frontier/apprentice.h	340	gApprentices	BRAHIM
+kept	ENG	src/data/battle_frontier/apprentice.h	340	gApprentices	GLAUCO
+kept	ENG	src/data/battle_frontier/apprentice.h	340	gApprentices	JOSEF
+kept	ENG	src/data/battle_frontier/apprentice.h	340	gApprentices	ROQUE
+kept	ENG	src/data/battle_frontier/apprentice.h	348	gApprentices	LAURE
+kept	ENG	src/data/battle_frontier/apprentice.h	348	gApprentices	DAFNE
+kept	ENG	src/data/battle_frontier/apprentice.h	348	gApprentices	AMELIE
+kept	ENG	src/data/battle_frontier/apprentice.h	348	gApprentices	LARA
+kept	ENG	src/data/battle_frontier/apprentice.h	356	gApprentices	JODIE
+kept	ENG	src/data/battle_frontier/apprentice.h	356	gApprentices	ILENIA
+kept	ENG	src/data/battle_frontier/apprentice.h	356	gApprentices	KARO
+kept	ENG	src/data/battle_frontier/apprentice.h	356	gApprentices	ELSA
+kept	ENG	src/data/battle_frontier/apprentice.h	364	gApprentices	ANNIE
+kept	ENG	src/data/battle_frontier/apprentice.h	364	gApprentices	IMELDA
+kept	ENG	src/data/battle_frontier/apprentice.h	364	gApprentices	INES
+kept	ENG	src/data/battle_frontier/apprentice.h	364	gApprentices	ROSA
+kept	ENG	src/data/battle_frontier/apprentice.h	372	gApprentices	RENE
+kept	ENG	src/data/battle_frontier/apprentice.h	372	gApprentices	INDRO
+kept	ENG	src/data/battle_frontier/apprentice.h	372	gApprentices	DETLEF
+kept	ENG	src/data/battle_frontier/apprentice.h	372	gApprentices	PEDRO
+kept	ENG	src/data/battle_frontier/apprentice.h	380	gApprentices	BRUNO
+kept	ENG	src/data/battle_frontier/apprentice.h	380	gApprentices	LEARCO
+kept	ENG	src/data/battle_frontier/apprentice.h	380	gApprentices	ANSGAR
+kept	ENG	src/data/battle_frontier/apprentice.h	380	gApprentices	MANOLO
+kept	ENG	src/data/battle_frontier/apprentice.h	388	gApprentices	FRANK
+kept	ENG	src/data/battle_frontier/apprentice.h	388	gApprentices	OLINDO
+kept	ENG	src/data/battle_frontier/apprentice.h	388	gApprentices	FRANK
+kept	ENG	src/data/battle_frontier/apprentice.h	388	gApprentices	MAURO
+kept	ENG	src/data/battle_frontier/apprentice.h	396	gApprentices	XAV
+kept	ENG	src/data/battle_frontier/apprentice.h	396	gApprentices	ORFEO
+kept	ENG	src/data/battle_frontier/apprentice.h	396	gApprentices	JÜRGEN
+kept	ENG	src/data/battle_frontier/apprentice.h	396	gApprentices	JORGE
+kept	ENG	src/data/battle_frontier/apprentice.h	404	gApprentices	ANDY
+kept	ENG	src/data/battle_frontier/apprentice.h	404	gApprentices	PARIDE
+kept	ENG	src/data/battle_frontier/apprentice.h	404	gApprentices	DAVID
+kept	ENG	src/data/battle_frontier/apprentice.h	404	gApprentices	CHICHO
+kept	ENG	src/data/battle_frontier/apprentice.h	412	gApprentices	DANTE
+kept	ENG	src/data/battle_frontier/apprentice.h	412	gApprentices	RAOUL
+kept	ENG	src/data/battle_frontier/apprentice.h	412	gApprentices	LOTHAR
+kept	ENG	src/data/battle_frontier/apprentice.h	412	gApprentices	PABLO
+kept	ENG	src/data/battle_frontier/apprentice.h	420	gApprentices	ARTURO
+kept	ENG	src/data/battle_frontier/apprentice.h	420	gApprentices	ROMOLO
+kept	ENG	src/data/battle_frontier/apprentice.h	420	gApprentices	BRIAN
+kept	ENG	src/data/battle_frontier/apprentice.h	420	gApprentices	ARTURO
+kept	ENG	src/data/battle_environment.h	72	gBattleEnvironmentInfo	Grass
+kept	ENG	src/data/battle_environment.h	92	gBattleEnvironmentInfo	Long Grass
+kept	ENG	src/data/battle_environment.h	112	gBattleEnvironmentInfo	Sand
+kept	ENG	src/data/battle_environment.h	126	gBattleEnvironmentInfo	Underwater
+kept	ENG	src/data/battle_environment.h	140	gBattleEnvironmentInfo	Water
+kept	ENG	src/data/battle_environment.h	154	gBattleEnvironmentInfo	Pond
+kept	ENG	src/data/battle_environment.h	168	gBattleEnvironmentInfo	Mountain
+kept	ENG	src/data/battle_environment.h	194	gBattleEnvironmentInfo	Cave
+kept	ENG	src/data/battle_environment.h	208	gBattleEnvironmentInfo	Building
+kept	ENG	src/data/battle_environment.h	222	gBattleEnvironmentInfo	Plain
+kept	ENG	src/data/battle_environment.h	236	gBattleEnvironmentInfo	Frontier
+kept	ENG	src/data/battle_environment.h	249	gBattleEnvironmentInfo	Gym
+kept	ENG	src/data/battle_environment.h	262	gBattleEnvironmentInfo	Leader
+kept	ENG	src/data/battle_environment.h	275	gBattleEnvironmentInfo	Magma
+kept	ENG	src/data/battle_environment.h	288	gBattleEnvironmentInfo	Aqua
+kept	ENG	src/data/battle_environment.h	301	gBattleEnvironmentInfo	Sidney
+kept	ENG	src/data/battle_environment.h	314	gBattleEnvironmentInfo	Phoebe
+kept	ENG	src/data/battle_environment.h	327	gBattleEnvironmentInfo	Glacia
+kept	ENG	src/data/battle_environment.h	340	gBattleEnvironmentInfo	Drake
+kept	ENG	src/data/battle_environment.h	353	gBattleEnvironmentInfo	Champion
+kept	ENG	src/data/battle_environment.h	366	gBattleEnvironmentInfo	Groudon
+kept	ENG	src/data/battle_environment.h	380	gBattleEnvironmentInfo	Kyogre
+kept	ENG	src/data/battle_environment.h	394	gBattleEnvironmentInfo	Rayquaza
+kept	ENG	src/data/battle_environment.h	408	gBattleEnvironmentInfo	Blue Building
+kept	ENG	src/data/battle_environment.h	422	gBattleEnvironmentInfo	Gray Cave
+kept	ENG	src/data/battle_environment.h	436	gBattleEnvironmentInfo	Cave Water
+kept	ENG	src/data/battle_environment.h	450	gBattleEnvironmentInfo	Gray Cave Water
+kept	ENG	src/data/battle_environment.h	464	gBattleEnvironmentInfo	Will
+kept	ENG	src/data/battle_environment.h	477	gBattleEnvironmentInfo	Koga
+kept	ENG	src/data/battle_environment.h	490	gBattleEnvironmentInfo	Bruno
+kept	ENG	src/data/battle_environment.h	503	gBattleEnvironmentInfo	Karen
+kept	ENG	src/data/battle_environment.h	516	gBattleEnvironmentInfo	Rock Snow
+kept	ENG	src/data/battle_environment.h	542	gBattleEnvironmentInfo	Mountain Snow
+kept	ENG	src/data/battle_environment.h	568	gBattleEnvironmentInfo	Volcano Cave
+kept	ENG	src/data/battle_environment.h	582	gBattleEnvironmentInfo	Snow Cave
+kept	ENG	src/data/battle_environment.h	596	gBattleEnvironmentInfo	Soaring
+kept	ENG	src/data/battle_environment.h	606	gBattleEnvironmentInfo	Sky Pillar
+kept	ENG	src/data/battle_environment.h	616	gBattleEnvironmentInfo	Burial Ground
+kept	ENG	src/data/battle_environment.h	626	gBattleEnvironmentInfo	Puddle
+kept	ENG	src/data/battle_environment.h	636	gBattleEnvironmentInfo	Marsh
+kept	ENG	src/data/battle_environment.h	646	gBattleEnvironmentInfo	Swamp
+kept	ENG	src/data/battle_environment.h	656	gBattleEnvironmentInfo	Snow
+kept	ENG	src/data/battle_environment.h	672	gBattleEnvironmentInfo	Ice
+kept	ENG	src/data/battle_environment.h	682	gBattleEnvironmentInfo	Volcano
+kept	ENG	src/data/battle_environment.h	692	gBattleEnvironmentInfo	Distortion World
+kept	ENG	src/data/battle_environment.h	702	gBattleEnvironmentInfo	Space
+kept	ENG	src/data/battle_environment.h	712	gBattleEnvironmentInfo	Ultra Space
+kept	ENG	src/battle_controller_oak_old_man.c	52	sText_ForPetesSake	OAK: Oh, for Pete's sake…\nSo pushy, as always.\p{B_PLAYER_NAME}.\pYou've never had a POKéMON battle\nbefore, have you?\pA POKéMON battle is when TRAINERS\npit their POKéMON against each\lother.\p
+kept	ENG	src/battle_controller_oak_old_man.c	53	sText_HowDissapointing	OAK: Hm…\nHow disappointing…\pIf you win, you earn prize money,\nand your POKéMON grow.\pBut if you lose, {B_PLAYER_NAME}, you end\nup paying prize money…\pHowever, since you had no warning\nthis time, I'll pay for you.\pBut things won't be this way once\nyou step outside these doors.\pThat's why you must strengthen your\nPOKéMON by battling wild POKéMON.\p
+kept	ENG	src/battle_controller_oak_old_man.c	57	sText_OakNoRunningFromATrainer	OAK: No! There's no running away\nfrom a TRAINER POKéMON battle!\p
+kept	ENG	src/battle_controller_oak_old_man.c	58	sText_TheTrainerThat	The TRAINER that makes the other\nTRAINER's POKéMON faint by lowering\ltheir HP to “0,” wins.\p
+kept	ENG	src/battle_controller_oak_old_man.c	59	sText_TryBattling	But rather than talking about it,\nyou'll learn more from experience.\pTry battling and see for yourself.\p
+kept	ENG	src/battle_controller_oak_old_man.c	60	sText_WinEarnsPrizeMoney	OAK: Hm! Excellent!\pIf you win, you earn prize money,\nand your POKéMON will grow!\pBattle other TRAINERS and make\nyour POKéMON strong!\p
+kept	ENG	src/battle_controller_oak_old_man.c	61	gText_WhatWillOldManDo	What will the\nold man do?
+kept	ENG	src/battle_debug.c	235	sText_Ability	Ability
+kept	ENG	src/battle_debug.c	236	sText_HeldItem	Held Item
+kept	ENG	src/battle_debug.c	237	sText_HoldEffect	Hold Effect
+kept	ENG	src/battle_debug.c	1436	sTextAll	All
+kept	ENG	src/battle_main.c	303	gTrainerClasses	{PKMN} TRAINER
+kept	ENG	src/battle_main.c	304	gTrainerClasses	{PKMN} TRAINER
+kept	ENG	src/battle_main.c	306	gTrainerClasses	TEAM AQUA
+kept	ENG	src/battle_main.c	312	gTrainerClasses	TEAM MAGMA
+kept	ENG	src/battle_main.c	314	gTrainerClasses	AQUA ADMIN
+kept	ENG	src/battle_main.c	316	gTrainerClasses	AQUA LEADER
+kept	ENG	src/battle_main.c	320	gTrainerClasses	INTERVIEWER
+kept	ENG	src/battle_main.c	334	gTrainerClasses	ELITE FOUR
+kept	ENG	src/battle_main.c	335	gTrainerClasses	LEADER
+kept	ENG	src/battle_main.c	337	gTrainerClasses	SR. AND JR.
+kept	ENG	src/battle_main.c	338	gTrainerClasses	WINSTRATE
+kept	ENG	src/battle_main.c	341	gTrainerClasses	CHAMPION
+kept	ENG	src/battle_main.c	349	gTrainerClasses	TWINS
+kept	ENG	src/battle_main.c	351	gTrainerClasses	COOLTRAINER
+kept	ENG	src/battle_main.c	352	gTrainerClasses	MAGMA ADMIN
+kept	ENG	src/battle_main.c	356	gTrainerClasses	MAGMA LEADER
+kept	ENG	src/battle_main.c	358	gTrainerClasses	YOUNG COUPLE
+kept	ENG	src/battle_main.c	359	gTrainerClasses	OLD COUPLE
+kept	ENG	src/battle_main.c	360	gTrainerClasses	SIS AND BRO
+kept	ENG	src/battle_main.c	361	gTrainerClasses	SALON MAIDEN
+kept	ENG	src/battle_main.c	362	gTrainerClasses	DOME ACE
+kept	ENG	src/battle_main.c	363	gTrainerClasses	PALACE MAVEN
+kept	ENG	src/battle_main.c	364	gTrainerClasses	ARENA TYCOON
+kept	ENG	src/battle_main.c	365	gTrainerClasses	FACTORY HEAD
+kept	ENG	src/battle_main.c	366	gTrainerClasses	PIKE QUEEN
+kept	ENG	src/battle_main.c	367	gTrainerClasses	PYRAMID KING
+kept	ENG	src/battle_main.c	368	gTrainerClasses	{PKMN} TRAINER
+kept	ENG	src/battle_main.c	370	gTrainerClasses	YOUNGSTER
+kept	ENG	src/battle_main.c	371	gTrainerClasses	BUG CATCHER
+kept	ENG	src/battle_main.c	372	gTrainerClasses	LASS
+kept	ENG	src/battle_main.c	373	gTrainerClasses	SAILOR
+kept	ENG	src/battle_main.c	374	gTrainerClasses	CAMPER
+kept	ENG	src/battle_main.c	375	gTrainerClasses	PICNICKER
+kept	ENG	src/battle_main.c	376	gTrainerClasses	POKéMANIAC
+kept	ENG	src/battle_main.c	377	gTrainerClasses	SUPER NERD
+kept	ENG	src/battle_main.c	378	gTrainerClasses	HIKER
+kept	ENG	src/battle_main.c	379	gTrainerClasses	BIKER
+kept	ENG	src/battle_main.c	380	gTrainerClasses	BURGLAR
+kept	ENG	src/battle_main.c	381	gTrainerClasses	ENGINEER
+kept	ENG	src/battle_main.c	382	gTrainerClasses	FISHERMAN
+kept	ENG	src/battle_main.c	383	gTrainerClasses	SWIMMER♂
+kept	ENG	src/battle_main.c	384	gTrainerClasses	CUE BALL
+kept	ENG	src/battle_main.c	385	gTrainerClasses	GAMER
+kept	ENG	src/battle_main.c	386	gTrainerClasses	BEAUTY
+kept	ENG	src/battle_main.c	387	gTrainerClasses	SWIMMER♀
+kept	ENG	src/battle_main.c	388	gTrainerClasses	PSYCHIC
+kept	ENG	src/battle_main.c	389	gTrainerClasses	ROCKER
+kept	ENG	src/battle_main.c	390	gTrainerClasses	JUGGLER
+kept	ENG	src/battle_main.c	391	gTrainerClasses	TAMER
+kept	ENG	src/battle_main.c	392	gTrainerClasses	BIRD KEEPER
+kept	ENG	src/battle_main.c	393	gTrainerClasses	BLACK BELT
+kept	ENG	src/battle_main.c	394	gTrainerClasses	RIVAL
+kept	ENG	src/battle_main.c	395	gTrainerClasses	SCIENTIST
+kept	ENG	src/battle_main.c	396	gTrainerClasses	BOSS
+kept	ENG	src/battle_main.c	397	gTrainerClasses	LEADER
+kept	ENG	src/battle_main.c	398	gTrainerClasses	TEAM ROCKET
+kept	ENG	src/battle_main.c	399	gTrainerClasses	COOLTRAINER
+kept	ENG	src/battle_main.c	400	gTrainerClasses	ELITE FOUR
+kept	ENG	src/battle_main.c	401	gTrainerClasses	GENTLEMAN
+kept	ENG	src/battle_main.c	402	gTrainerClasses	RIVAL
+kept	ENG	src/battle_main.c	403	gTrainerClasses	CHAMPION
+kept	ENG	src/battle_main.c	404	gTrainerClasses	CHANNELER
+kept	ENG	src/battle_main.c	405	gTrainerClasses	TWINS
+kept	ENG	src/battle_main.c	406	gTrainerClasses	COOL COUPLE
+kept	ENG	src/battle_main.c	407	gTrainerClasses	YOUNG COUPLE
+kept	ENG	src/battle_main.c	408	gTrainerClasses	CRUSH KIN
+kept	ENG	src/battle_main.c	409	gTrainerClasses	SIS AND BRO
+kept	ENG	src/battle_main.c	410	gTrainerClasses	{PKMN} PROF.
+kept	ENG	src/battle_main.c	411	gTrainerClasses	{PKMN} TRAINER
+kept	ENG	src/battle_main.c	412	gTrainerClasses	CRUSH GIRL
+kept	ENG	src/battle_main.c	413	gTrainerClasses	TUBER
+kept	ENG	src/battle_main.c	414	gTrainerClasses	{PKMN} BREEDER
+kept	ENG	src/battle_main.c	415	gTrainerClasses	{PKMN} RANGER
+kept	ENG	src/battle_main.c	416	gTrainerClasses	AROMA LADY
+kept	ENG	src/battle_main.c	417	gTrainerClasses	RUIN MANIAC
+kept	ENG	src/battle_main.c	418	gTrainerClasses	LADY
+kept	ENG	src/battle_main.c	419	gTrainerClasses	PAINTER
+kept	ENG	src/battle_main.c	476	gTrainerClasses	DEVELOPER
+kept	ENG	src/battle_message.c	98	sText_GhostAppearedCantId	The GHOST appeared!\pDarn!\nThe GHOST can't be ID'd!\p
+kept	ENG	src/battle_message.c	99	sText_TheGhostAppeared	The GHOST appeared!\p
+kept	ENG	src/battle_message.c	121	sText_BeCarefulPkmn	Be careful, {B_PLAYER_MON1_NAME}!
+kept	ENG	src/battle_message.c	156	sText_HP	HP
+kept	ENG	src/battle_message.c	1532	gText_MoveInterfacePP	PP 
+kept	ENG	src/battle_message.c	1537	gText_BattleCatchOrNot	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}Catch\nDon't catch
+kept	ENG	src/battle_message.c	1583	gText_Vs	vs
+kept	ENG	src/data/battle_partners.party	9	gBattlePartners	STEVEN
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2408	gBattleFrontierTrainers	BROCK
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2416	gBattleFrontierTrainers	CHUCK
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2424	gBattleFrontierTrainers	LTSURGE
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2432	gBattleFrontierTrainers	BLAINE
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2440	gBattleFrontierTrainers	WHITNEY
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2448	gBattleFrontierTrainers	FALKNER
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2456	gBattleFrontierTrainers	SABRINA
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2464	gBattleFrontierTrainers	JANINE
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2472	gBattleFrontierTrainers	MISTY
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2480	gBattleFrontierTrainers	BUGSY
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2488	gBattleFrontierTrainers	JASMINE
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2496	gBattleFrontierTrainers	RED
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2504	gBattleFrontierTrainers	LEAF
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2512	gBattleFrontierTrainers	BLUE
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2520	gBattleFrontierTrainers	ERIKA
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2528	gBattleFrontierTrainers	PRYCE
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2536	gBattleFrontierTrainers	MORTY
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2544	gBattleFrontierTrainers	CLAIR
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2552	gBattleFrontierTrainers	LANCE
+kept	ENG	src/data/battle_frontier/battle_frontier_trainers.h	2560	gBattleFrontierTrainers	STEVEN
+kept	ENG	src/battle_z_move.c	97	sText_ResetStats	Reset Lowered Stats
+kept	ENG	src/battle_z_move.c	98	sText_StatsPlus	+ All Stats
+kept	ENG	src/battle_z_move.c	99	sText_StatsPlus2	++ All Stats
+kept	ENG	src/battle_z_move.c	100	sText_CritHitsPlus	+ Critical Hit Chance
+kept	ENG	src/battle_z_move.c	101	sText_FollowMe	Follow Me
+kept	ENG	src/battle_z_move.c	102	sText_RecoverHP	Recover HP
+kept	ENG	src/battle_z_move.c	103	sText_HealAllyHP	Heal Replacement HP
+kept	ENG	src/battle_z_move.c	104	sText_PowerColon	Power: 
+kept	ENG	src/berry_blender.c	288	sText_RPM	 rpm
+kept	ENG	src/berry_fix_program.c	38	sText_BerryProgramUpdate	Berry Program Update
+kept	ENG	src/berry_fix_program.c	39	sText_RubySapphire	Ruby/Sapphire
+kept	ENG	src/berry_fix_program.c	40	sText_Emerald	Emerald
+kept	MIXED	src/berry_tag_screen.c	185	sText_WatmelDesc2_Metric	50cm를 넘는 것도 발견된다.
+kept	ENG	src/data/contest_opponents.h	205	gDefaultContestWinners	LOUDED
+kept	ENG	src/data/contest_opponents.h	206	gDefaultContestWinners	BRYANT
+kept	ENG	src/data/contest_opponents.h	214	gDefaultContestWinners	KITSY
+kept	ENG	src/data/contest_opponents.h	215	gDefaultContestWinners	OMAR
+kept	ENG	src/data/credits_hns.h	72	sCreditsText_PkmnHnS	POKéMON HEART & SOUL
+kept	ENG	src/data/credits_hns.h	74	sCreditsText_LilDill	LIL DILL
+kept	ENG	src/data/credits_hns.h	77	sCreditsText_InfiniteBacon42	InfiniteBacon42
+kept	ENG	src/data/credits_hns.h	78	sCreditsText_Exclsior	Exclsior
+kept	ENG	src/data/credits_hns.h	79	sCreditsText_TixoRebel	TixoRebel
+kept	ENG	src/data/credits_hns.h	80	sCreditsText_Phantonomy	Phantonomy
+kept	ENG	src/data/credits_hns.h	81	sCreditsText_DaniRainbow	DaniRainbow
+kept	ENG	src/data/credits_hns.h	82	sCreditsText_Resetes	Resetes
+kept	ENG	src/data/credits_hns.h	83	sCreditsText_Jozuno	Jozuno
+kept	ENG	src/data/credits_hns.h	84	sCreditsText_Skeletonkey	Skeletonkey36
+kept	ENG	src/data/credits_hns.h	85	sCreditsText_Pinny	Pinny
+kept	ENG	src/data/credits_hns.h	86	sCreditsText_Grintoul	Grintoul
+kept	ENG	src/data/credits_hns.h	90	sCreditsText_MearaTheDigger	MearaTheDigger
+kept	ENG	src/data/credits_hns.h	91	sCreditsText_Kingofrocks	Kingofrocks
+kept	ENG	src/data/credits_hns.h	92	sCreditsText_Ferropexola	Ferropexola
+kept	ENG	src/data/credits_hns.h	93	sCreditsText_ScarredHealer13	Scarred-Healer13
+kept	ENG	src/data/credits_hns.h	94	sCreditsText_ShigyNinja	ShigyNinja
+kept	ENG	src/data/credits_hns.h	95	sCreditsText_LiquidJustice	Liquid Justice
+kept	ENG	src/data/credits_hns.h	96	sCreditsText_Aktatertot	aktatertot
+kept	ENG	src/data/credits_hns.h	97	sCreditsText_Faintful	Faintful
+kept	ENG	src/data/credits_hns.h	98	sCreditsText_Piobrando	piobrando
+kept	ENG	src/data/credits_hns.h	99	sCreditsText_Shortino	Shortino
+kept	ENG	src/data/credits_hns.h	100	sCreditsText_Chronotakular	Chronotakular
+kept	ENG	src/data/credits_hns.h	101	sCreditsText_NoVaXCerberuS	NoVa x CerberuS
+kept	ENG	src/data/credits_hns.h	102	sCreditsText_Czarwardy	Czarwardy
+kept	ENG	src/data/credits_hns.h	103	sCreditsText_TeggyDave	TeggyDave
+kept	ENG	src/data/credits_hns.h	104	sCreditsText_HenryChess	HenryChess
+kept	ENG	src/data/credits_hns.h	105	sCreditsText_InnerRhymes	Inner Rhymes
+kept	ENG	src/data/credits_hns.h	106	sCreditsText_Astralaria	Astralaria
+kept	ENG	src/data/credits_hns.h	107	sCreditsText_GPie	GPie
+kept	ENG	src/data/credits_hns.h	108	sCreditsText_BillyNaing	BillyNaing
+kept	ENG	src/data/credits_hns.h	109	sCreditsText_Penkachu	Penkachu
+kept	ENG	src/data/credits_hns.h	110	sCreditsText_EmmaM	Emma M
+kept	ENG	src/data/credits_hns.h	111	sCreditsText_Casper	Casper
+kept	ENG	src/data/credits_hns.h	112	sCreditsText_Marzi	Marzi
+kept	ENG	src/data/credits_hns.h	113	sCreditsText_Leob	leob0505
+kept	ENG	src/data/credits_hns.h	114	sCreditsText_Sayu	Sayu
+kept	ENG	src/data/credits_hns.h	115	sCreditsText_RavePossum	RavePossum
+kept	ENG	src/data/credits_hns.h	116	sCreditsText_Brick	Brick
+kept	ENG	src/data/credits_hns.h	117	sCreditsText_KinoKuma	KinoKuma
+kept	ENG	src/data/credits_hns.h	118	sCreditsText_BlackBeltJiraiya	BlackBelt Jiraiya
+kept	ENG	src/data/credits_hns.h	121	sCreditsText_Aveontrainer	AveonTrainer
+kept	ENG	src/data/credits_hns.h	122	sCreditsText_PurpleZaffre	PurpleZaffre
+kept	ENG	src/data/credits_hns.h	123	sCreditsText_Cesare_CBass	Cesare CBass
+kept	ENG	src/data/credits_hns.h	124	sCreditsText_Batima	BatimaTheBat
+kept	ENG	src/data/credits_hns.h	125	sCreditsText_ShinyDragonHunter	ShinyDragonHunter
+kept	ENG	src/data/credits_hns.h	126	sCreditsText_TamamushiErika	Tamamushi Erika
+kept	ENG	src/data/credits_hns.h	127	sCreditsText_Beliot419	Beliot419
+kept	ENG	src/data/credits_hns.h	128	sCreditsText_shiningstar5022	shiningstar5022
+kept	ENG	src/data/credits_hns.h	129	sCreditsText_Nettorizo	Nettorizo
+kept	ENG	src/data/credits_hns.h	132	sCreditsText_Pret	pokeemerald - Pret
+kept	ENG	src/data/credits_hns.h	133	sCreditsText_Resetes12	Modern Emerald - Resetes12
+kept	ENG	src/data/credits_hns.h	134	sCreditsText_PokeemeraldExpansion	Pokeemerald Expansion
+kept	ENG	src/data/credits_hns.h	137	sCreditsText_Kertra	Crystal Advance - Kertra
+kept	ENG	src/data/credits_hns.h	138	sCreditsText_BlackFragrant	Fire Gold - blackfragrant
+kept	ENG	src/data/credits_hns.h	139	sCreditsText_SkidMarc25	SkidMarc25
+kept	ENG	src/data/credits_hns.h	142	sCreditsText_KertraTiles	Crystal advance - Kertra
+kept	ENG	src/data/credits_hns.h	143	sCreditsText_Ekat99	Ekat99
+kept	ENG	src/data/credits_hns.h	144	sCreditsText_TheDeadHeroAlistair	TheDeadHeroAlistair
+kept	ENG	src/data/credits_hns.h	145	sCreditsText_JohtoRedrawn	Johto Redrawn Team
+kept	ENG	src/data/credits_hns.h	146	sCreditsText_Zatavares852	zatavares852
+kept	ENG	src/data/credits_hns.h	147	sCreditsText_lbsbezerra	lbsbezerra
+kept	ENG	src/data/credits_hns.h	148	sCreditsText_WesleyFG	WesleyFG
+kept	ENG	src/data/credits_hns.h	149	sCreditsText_Kalarie	Kalarie
+kept	ENG	src/data/credits_hns.h	152	sCreditsText_TheSmithPlaysGameplay	Crystal Legacy - TSP
+kept	ENG	src/data/credits_hns.h	158	sCreditsText_slawter666	slawter666
+kept	ENG	src/data/credits_hns.h	159	sCreditsText_wally217	wally-217
+kept	ENG	src/data/credits_hns.h	162	sCreditsText_andyshrew	andyshrew
+kept	ENG	src/data/credits_hns.h	163	sCreditsText_nettletOn	nettletOn
+kept	ENG	src/data/credits_hns.h	164	sCreditsText_tasty	tasty
+kept	ENG	src/data/credits_hns.h	165	sCreditsText_BasedTuxedoMask	BasedTuxedoMask
+kept	ENG	src/data/credits_hns.h	166	sCreditsText_Johnna	Johnna
+kept	ENG	src/data/credits_hns.h	167	sCreditsText_GoodVibez420	GoodVibez420
+kept	ENG	src/data/credits_hns.h	168	sCreditsText_Dante	Dante
+kept	ENG	src/data/credits_hns.h	169	sCreditsText_Bee	Bee
+kept	ENG	src/data/credits_hns.h	170	sCreditsText_stingrayanne	stingrayanne
+kept	ENG	src/data/credits_hns.h	171	sCreditsText_Dragon121	Dragon121
+kept	ENG	src/data/credits_hns.h	172	sCreditsText_goldy	Goldy
+kept	ENG	src/data/credits_hns.h	173	sCreditsText_JonTheMoron	JonTheMoron
+kept	ENG	src/data/credits_hns.h	174	sCreditsText_l1ghtt	l1ghtt
+kept	ENG	src/data/credits_hns.h	191	sCreditsText_BandoCalrissian	Bando Calrissian
+kept	ENG	src/data/credits_hns.h	192	sCreditsText_blandsoup	blandsoup
+kept	ENG	src/data/credits_hns.h	193	sCreditsText_Boxer	Boxer
+kept	ENG	src/data/credits_hns.h	194	sCreditsText_CodyCrankZ	CodyCrankZ
+kept	ENG	src/data/credits_hns.h	195	sCreditsText_d3n_ar	d3n_ar
+kept	ENG	src/data/credits_hns.h	196	sCreditsText_Dan	Dan
+kept	ENG	src/data/credits_hns.h	197	sCreditsText_darkblue29	darkblue29
+kept	ENG	src/data/credits_hns.h	198	sCreditsText_devoobin	devoobin
+kept	ENG	src/data/credits_hns.h	199	sCreditsText_Doodles	Doodles
+kept	ENG	src/data/credits_hns.h	200	sCreditsText_dude	dude
+kept	ENG	src/data/credits_hns.h	201	sCreditsText_Elli	Elli
+kept	ENG	src/data/credits_hns.h	202	sCreditsText_Galaxy	Galaxy
+kept	ENG	src/data/credits_hns.h	203	sCreditsText_headlocker03	headlocker03
+kept	ENG	src/data/credits_hns.h	204	sCreditsText_irongold125	irongold125
+kept	ENG	src/data/credits_hns.h	205	sCreditsText_Joey	Joey
+kept	ENG	src/data/credits_hns.h	206	sCreditsText_JoseTheAlolachu	JoseTheAlolachu
+kept	ENG	src/data/credits_hns.h	207	sCreditsText_jpx95	jpx95
+kept	ENG	src/data/credits_hns.h	208	sCreditsText_Juskut	Juskut
+kept	ENG	src/data/credits_hns.h	209	sCreditsText_KevinK_23	KevinK_23
+kept	ENG	src/data/credits_hns.h	210	sCreditsText_Kigga	Kigga
+kept	ENG	src/data/credits_hns.h	211	sCreditsText_lema	lema
+kept	ENG	src/data/credits_hns.h	212	sCreditsText_Levi	Levi
+kept	ENG	src/data/credits_hns.h	213	sCreditsText_Mayu	Mayu
+kept	ENG	src/data/credits_hns.h	214	sCreditsText_MG2123	MG2123
+kept	ENG	src/data/credits_hns.h	215	sCreditsText_MisterFox	Mister Fox
+kept	ENG	src/data/credits_hns.h	216	sCreditsText_Moonglowsnow	Moonglowsnow
+kept	ENG	src/data/credits_hns.h	217	sCreditsText_ninjaawsome21	ninjaawsome21
+kept	ENG	src/data/credits_hns.h	218	sCreditsText_Pwapy	Pwapy
+kept	ENG	src/data/credits_hns.h	219	sCreditsText_SatoXian	SatoXian
+kept	ENG	src/data/credits_hns.h	220	sCreditsText_senko	senko
+kept	ENG	src/data/credits_hns.h	221	sCreditsText_skizofenic	skizofenic
+kept	ENG	src/data/credits_hns.h	222	sCreditsText_Snorlaxe	Snorlaxe
+kept	ENG	src/data/credits_hns.h	223	sCreditsText_Tom	Tom
+kept	ENG	src/data/credits_hns.h	224	sCreditsText_tailoredfiend	tailoredfiend
+kept	ENG	src/data/credits_hns.h	225	sCreditsText_tavares1607	tavares1607
+kept	ENG	src/data/credits_hns.h	226	sCreditsText_tfergii88	tfergii88
+kept	ENG	src/data/credits_hns.h	227	sCreditsText_TheSupremeKing	The Supreme King
+kept	ENG	src/data/credits_hns.h	228	sCreditsText_TheRatKing335	TheRatKing335
+kept	ENG	src/data/credits_hns.h	229	sCreditsText_Tim	Tim
+kept	ENG	src/data/credits_hns.h	230	sCreditsText_TJ	TJ
+kept	ENG	src/data/credits_hns.h	231	sCreditsText_ToxicNights	ToxicNights
+kept	ENG	src/data/credits_hns.h	232	sCreditsText_Ubly	Ubly
+kept	ENG	src/data/credits_hns.h	233	sCreditsText_Westrah	Westrah
+kept	ENG	src/data/credits_hns.h	234	sCreditsText_wise_hummingbird	wise_hummingbird
+kept	ENG	src/data/credits_hns.h	235	sCreditsText_YuEatMaRice	YuEatMaRice
+kept	ENG	src/data/credits_hns.h	236	sCreditsText_ZenGarden550	ZenGarden550
+kept	ENG	src/data/credits_hns.h	237	sCreditsText_Zero	Zero
+kept	ENG	src/data/credits_hns.h	289	sCreditsText_PkmnEmeraldVersion	POKéMON EMERALD VERSION
+kept	ENG	src/data/credits_hns.h	327	sCreditsText_SatoshiTajiri	Satoshi Tajiri
+kept	ENG	src/data/credits_hns.h	329	sCreditsText_KenSugimori	Ken Sugimori
+kept	ENG	src/data/credits_hns.h	330	sCreditsText_ShigekiMorimoto	Shigeki Morimoto
+kept	ENG	src/data/credits_hns.h	332	sCreditsText_HisashiSogabe	Hisashi Sogabe
+kept	ENG	src/data/credits_hns.h	333	sCreditsText_SosukeTamada	Sosuke Tamada
+kept	ENG	src/data/credits_hns.h	334	sCreditsText_AkitoMori	Akito Mori
+kept	ENG	src/data/credits_hns.h	337	sCreditsText_HiroyukiNakamura	Hiroyuki Nakamura
+kept	ENG	src/data/credits_hns.h	343	sCreditsText_HironobuYoshida	Hironobu Yoshida
+kept	ENG	src/data/credits_hns.h	344	sCreditsText_MotofumiFujiwara	Motofumi Fujiwara
+kept	ENG	src/data/credits_hns.h	345	sCreditsText_SatoshiOhta	Satoshi Ohta
+kept	ENG	src/data/credits_hns.h	346	sCreditsText_AsukaIwashita	Asuka Iwashita
+kept	ENG	src/data/credits_hns.h	347	sCreditsText_AimiTomita	Aimi Tomita
+kept	ENG	src/data/credits_hns.h	348	sCreditsText_TakaoUnno	Takao Unno
+kept	ENG	src/data/credits_hns.h	349	sCreditsText_KanakoEo	Kanako Eo
+kept	ENG	src/data/credits_hns.h	350	sCreditsText_JunOkutani	Jun Okutani
+kept	ENG	src/data/credits_hns.h	351	sCreditsText_AtsukoNishida	Atsuko Nishida
+kept	ENG	src/data/credits_hns.h	352	sCreditsText_MuneoSaito	Muneo Saito
+kept	ENG	src/data/credits_hns.h	353	sCreditsText_RenaYoshikawa	Rena Yoshikawa
+kept	ENG	src/data/credits_hns.h	357	sCreditsText_KenjiMatsushima	Kenji Matsushima
+kept	ENG	src/data/credits_hns.h	386	sCreditsText_HiroNakamura	Hiro Nakamura
+kept	ENG	src/data/credits_hns.h	388	sCreditsText_TerukiMurakawa	Teruki Murakawa
+kept	ENG	src/data/credits_hns.h	389	sCreditsText_AkiraKinashi	Akira Kinashi
+kept	ENG	src/data/credits_hns.h	394	sCreditsText_GakujiNomoto	Gakuji Nomoto
+kept	ENG	src/data/credits_hns.h	396	sCreditsText_HitoshiYamagami	Hitoshi Yamagami
+kept	ENG	src/data/credits_hns.h	399	sCreditsText_HiroyukiJinnai	Hiroyuki Jinnai
+kept	ENG	src/data/credits_hns.h	400	sCreditsText_HiroakiTsuru	Hiroaki Tsuru
+kept	ENG	src/data/credits_hns.h	401	sCreditsText_TsunekazIshihara	Tsunekaz Ishihara
+kept	ENG	src/data/credits_hns.h	402	sCreditsText_SatoruIwata	Satoru Iwata
+kept	ENG	src/data/credits_hns.h	404	sCreditsText_SatoshiMitsuhara	Satoshi Mitsuhara
+kept	ENG	src/data/credits_hns.h	408	sCreditsText_DaisukeHoshino	Daisuke Hoshino
+kept	ENG	src/data/credits_hns.h	416	sCreditsText_AzusaTajima	Azusa Tajima
+kept	ENG	src/data/credits_hns.h	417	sCreditsText_ShusakuEgami	Shusaku Egami
+kept	MIXED	src/data/credits_hns.h	424	sCreditsText_NOAProductTesting	NOA 제품 테스트
+kept	ENG	src/data/credits_hns.h	430	sCreditsText_SethMcMahill	Seth McMahill
+kept	ENG	src/data/credits_hns.h	433	sCreditsText_KimikoNakamichi	Kimiko Nakamichi
+kept	ENG	src/data/credits_hns.h	434	sCreditsText_SouichiYamamoto	Souichi Yamamoto
+kept	ENG	src/data/credits_hns.h	435	sCreditsText_YuichiroIto	Yuichiro Ito
+kept	ENG	src/data/credits_hns.h	436	sCreditsText_ThomasHertzog	Thomas Hertzog
+kept	ENG	src/data/credits_hns.h	437	sCreditsText_MikaKurosawa	Mika Kurosawa
+kept	ENG	src/data/credits_hns.h	446	sCreditsText_ErikJohnson	Erik Johnson
+kept	ENG	src/data/trainers_hns.party	4	gTrainers	SAWYER
+kept	ENG	src/data/trainers_hns.party	1174	gTrainers	ERICK
+kept	ENG	src/data/trainers_hns.party	1195	gTrainers	ANDY
+kept	ENG	src/data/trainers_hns.party	1216	gTrainers	TYLER
+kept	ENG	src/data/trainers_hns.party	1283	gTrainers	STEVE
+kept	ENG	src/data/trainers_hns.party	1746	gTrainers	JULIE
+kept	ENG	src/data/trainers_hns.party	1759	gTrainers	JACLYN
+kept	ENG	src/data/trainers_hns.party	1772	gTrainers	BRENDA
+kept	ENG	src/data/trainers_hns.party	1802	gTrainers	CAROLINE
+kept	ENG	src/data/trainers_hns.party	1823	gTrainers	CARLENE
+kept	ENG	src/data/trainers_hns.party	1836	gTrainers	JESSICA
+kept	ENG	src/data/trainers_hns.party	1849	gTrainers	RACHAEL
+kept	ENG	src/data/trainers_hns.party	1862	gTrainers	ANGELICA
+kept	ENG	src/data/trainers_hns.party	1875	gTrainers	KENDRA
+kept	ENG	src/data/trainers_hns.party	1888	gTrainers	VERONICA
+kept	ENG	src/data/trainers_hns.party	1922	gTrainers	THERESA
+kept	ENG	src/data/trainers_hns.party	2161	gTrainers	GRUNT
+kept	ENG	src/data/trainers_hns.party	2573	gTrainers	GRUNT
+kept	ENG	src/data/trainers_hns.party	2602	gTrainers	GRUNT
+kept	ENG	src/data/trainers_hns.party	2703	gTrainers	GRUNT
+kept	ENG	src/data/trainers_hns.party	2731	gTrainers	GRUNT
+kept	ENG	src/data/trainers_hns.party	2881	gTrainers	VIRGIL
+kept	ENG	src/data/trainers_hns.party	3594	gTrainers	HAL
+kept	ENG	src/data/trainers_hns.party	3615	gTrainers	PATON
+kept	ENG	src/data/trainers_hns.party	3632	gTrainers	DARYL
+kept	ENG	src/data/trainers_hns.party	3653	gTrainers	WALTER
+kept	ENG	src/data/trainers_hns.party	3674	gTrainers	TONY
+kept	ENG	src/data/trainers_hns.party	3733	gTrainers	RICK
+kept	ENG	src/data/trainers_hns.party	3788	gTrainers	JAMES
+kept	ENG	src/data/trainers_hns.party	3809	gTrainers	LEWIS
+kept	ENG	src/data/trainers_hns.party	3966	gTrainers	LISA
+kept	ENG	src/data/trainers_hns.party	3979	gTrainers	JILL
+kept	ENG	src/data/trainers_hns.party	3992	gTrainers	MARY
+kept	ENG	src/data/trainers_hns.party	4005	gTrainers	KATIE
+kept	ENG	src/data/trainers_hns.party	4031	gTrainers	TARA
+kept	ENG	src/data/trainers_hns.party	4078	gTrainers	JODY
+kept	ENG	src/data/trainers_hns.party	4358	gTrainers	GREGG
+kept	ENG	src/data/trainers_hns.party	4379	gTrainers	JAY
+kept	ENG	src/data/trainers_hns.party	4396	gTrainers	DAVE
+kept	ENG	src/data/trainers_hns.party	4464	gTrainers	SHAWN
+kept	ENG	src/data/trainers_hns.party	4506	gTrainers	RUSS
+kept	ENG	src/data/trainers_hns.party	4527	gTrainers	NORTON
+kept	ENG	src/data/trainers_hns.party	4937	gTrainers	KAZU
+kept	ENG	src/data/trainers_hns.party	5196	gTrainers	DICK
+kept	ENG	src/data/trainers_hns.party	5209	gTrainers	NED
+kept	ENG	src/data/trainers_hns.party	5700	gTrainers	RODNEY
+kept	ENG	src/data/trainers_hns.party	6058	gTrainers	HARVEY
+kept	ENG	src/data/trainers_hns.party	6071	gTrainers	DALE
+kept	ENG	src/data/trainers_hns.party	6105	gTrainers	THOMAS
+kept	ENG	src/data/trainers_hns.party	6130	gTrainers	LEROY
+kept	ENG	src/data/trainers_hns.party	6155	gTrainers	DAVID
+kept	ENG	src/data/trainers_hns.party	6180	gTrainers	JOHN
+kept	ENG	src/data/trainers_hns.party	6447	gTrainers	GAKU
+kept	ENG	src/data/trainers_hns.party	6468	gTrainers	MASA
+kept	ENG	src/data/trainers_hns.party	6489	gTrainers	KOJI
+kept	ENG	src/data/trainers_hns.party	6546	gTrainers	BETHANY
+kept	ENG	src/data/trainers_hns.party	6559	gTrainers	MARGRET
+kept	ENG	src/data/trainers_hns.party	6572	gTrainers	ETHEL
+kept	ENG	src/data/trainers_hns.party	6799	gTrainers	JEREMY
+kept	ENG	src/data/trainers_hns.party	7093	gTrainers	GEORGIA
+kept	ENG	src/data/trainers_hns.party	8780	gTrainers	BLUE
+kept	ENG	src/data/trainers_hns.party	9397	gTrainers	LANCE
+kept	ENG	src/data/trainers_hns.party	9430	gTrainers	CLAIR
+kept	ENG	src/data/trainers_hns.party	10700	gTrainers	ARCHER
+kept	ENG	src/data/trainers_hns.party	10735	gTrainers	ARCHER
+kept	ENG	src/data/trainers_hns.party	10786	gTrainers	ARCHER
+kept	ENG	src/data/trainers_hns.party	13536	gTrainers	PHANTONOMY
+kept	ENG	src/debug.c	474	sDebugText_True	TRUE
+kept	ENG	src/debug.c	475	sDebugText_False	FALSE
+kept	ENG	src/debug.c	482	sDebugText_Util_WarpToMap_SelectMapGroup	Group: {STR_VAR_1}{CLEAR_TO 90}\n{CLEAR_TO 90}\n\n{STR_VAR_3}{CLEAR_TO 90}
+kept	ENG	src/debug.c	483	sDebugText_Util_WarpToMap_SelectMap	Map: {STR_VAR_1}{CLEAR_TO 90}\nMapSec:{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}\n{STR_VAR_3}{CLEAR_TO 90}
+kept	ENG	src/debug.c	484	sDebugText_Util_WarpToMap_SelectWarp	Warp:{CLEAR_TO 90}\n{STR_VAR_1}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{STR_VAR_3}{CLEAR_TO 90}
+kept	ENG	src/debug.c	486	sDebugText_Util_Weather_ID	Weather ID: {STR_VAR_3}\n{STR_VAR_1}\n{STR_VAR_2}
+kept	ENG	src/debug.c	520	sDebugText_FlagsVars_Variable	Var: {STR_VAR_1}{CLEAR_TO 90}\nVal: {STR_VAR_3}{CLEAR_TO 90}\n{STR_VAR_2}
+kept	ENG	src/debug.c	521	sDebugText_FlagsVars_VariableValueSet	Var: {STR_VAR_1}{CLEAR_TO 90}\nVal: {STR_VAR_3}{CLEAR_TO 90}\n{STR_VAR_2}
+kept	ENG	src/debug.c	523	sDebugText_PokemonShiny	Shiny:{CLEAR_TO 90}\n   {STR_VAR_2}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{CLEAR_TO 90}
+kept	ENG	src/debug.c	524	sDebugText_IVs	IV {STR_VAR_1}:{CLEAR_TO 90}\n    {STR_VAR_3}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	525	sDebugText_EVs	EV {STR_VAR_1}:{CLEAR_TO 90}\n    {STR_VAR_3}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	527	sDebugText_Sound_SFX_ID	SFX ID: {STR_VAR_3}   {START_BUTTON} Stop\n{STR_VAR_1}    \n{STR_VAR_2}  {SELECT_BUTTON} GBS Off
+kept	ENG	src/debug.c	528	sDebugText_Sound_SFX_ID_Gbs	SFX ID: {STR_VAR_3}   {START_BUTTON} Stop\n{STR_VAR_1}    \n{STR_VAR_2}  {SELECT_BUTTON} GBS On
+kept	ENG	src/debug.c	529	sDebugText_Sound_Music_ID	Music ID: {STR_VAR_3}   {START_BUTTON} Stop\n{STR_VAR_1}    \n{STR_VAR_2}  {SELECT_BUTTON} GBS Off
+kept	ENG	src/debug.c	530	sDebugText_Sound_Music_ID_Gbs	Music ID: {STR_VAR_3}   {START_BUTTON} Stop\n{STR_VAR_1}    \n{STR_VAR_2}  {SELECT_BUTTON} GBS On
+kept	ENG	src/debug.c	2002	BufferExpansionVersion	\nRelease Build
+kept	ENG	src/debug.c	2003	BufferExpansionVersion	\nDevelopment Build
+kept	ENG	src/debug.c	5798	sSongNamePrefix_MUS	MUS_
+kept	ENG	src/debug.c	5799	sSongNamePrefix_SE	SE_
+kept	ENG	src/debug.c	5812	FindSong	SE_
+kept	ENG	src/debug.c	5813	FindSong	MUS_
+kept	ENG	src/data/debug_trainers.party	15	sDebugTrainers	Player
+kept	ENG	src/data/debug_trainers.party	42	sDebugTrainers	Debugger
+kept	ENG	src/data/decoration/header.h	591	gDecorations	TV
+kept	MIXED	src/data/decoration/header.h	604	gDecorations	둥근 TV
+kept	MIXED	src/data/decoration/header.h	617	gDecorations	귀여운 TV
+kept	MIXED	src/data/decoration/header.h	669	gDecorations	음표매트CL
+kept	MIXED	src/data/decoration/header.h	760	gDecorations	음표매트CH
+kept	ENG	src/dexnav.c	192	sText_EggMove	MOVE: {STR_VAR_1}
+unknown_fn	ENG	src/field_region_map.c	237	PrintTitleWindowText	{R_BUTTON} FLY
+kept	ENG	src/field_screen_effect.c	64	sText_PlayerScurriedToCenter	{PLAYER} scurried to a POKéMON CENTER,\nprotecting the exhausted and fainted\nPOKéMON from further harm…\p
+kept	ENG	src/field_screen_effect.c	65	sText_PlayerScurriedBackHome	{PLAYER} scurried back home, protecting\nthe exhausted and fainted POKéMON from\nfurther harm…\p
+kept	ENG	src/field_screen_effect.c	66	sText_PlayerRegroupCenter	{PLAYER} scurried to a POKéMON CENTER,\nto regroup and reconsider the battle\nstrategy…\p
+kept	ENG	src/field_screen_effect.c	67	sText_PlayerRegroupHome	{PLAYER} scurried back home, to regroup\nand reconsider the battle strategy…\p
+kept	ENG	src/field_specials.c	176	sText_BigGuy	Big guy
+kept	ENG	src/field_specials.c	177	sText_BigGirl	Big girl
+kept	ENG	src/field_specials.c	178	sText_Son	son
+kept	ENG	src/field_specials.c	179	sText_Daughter	daughter
+kept	ENG	src/field_specials.c	180	sText_99TimesPlus	99 times +
+kept	ENG	src/field_specials.c	181	sText_1MinutePlus	1 minute +
+kept	ENG	src/field_specials.c	182	sText_SpaceSeconds	 seconds
+kept	ENG	src/field_specials.c	183	sText_SpaceTimes	 time(s)
+kept	ENG	src/field_specials.c	185	sText_Wallace	WALLACE
+kept	ENG	src/field_specials.c	186	sText_Steven	STEVEN
+kept	ENG	src/field_specials.c	187	sText_Brawly	BRAWLY
+kept	ENG	src/field_specials.c	188	sText_Winona	WINONA
+kept	ENG	src/field_specials.c	189	sText_Phoebe	PHOEBE
+kept	ENG	src/field_specials.c	190	sText_Glacia	GLACIA
+kept	ENG	src/field_specials.c	4698	GetCodeFeedback	SampleCode
+kept	ENG	src/field_specials.c	5447	sText_NowOn	Now on:
+kept	ENG	src/field_weather.c	1204	sWeatherNames	NONE
+kept	ENG	src/field_weather.c	1205	sWeatherNames	SUNNY CLOUDS
+kept	ENG	src/field_weather.c	1206	sWeatherNames	SUNNY
+kept	ENG	src/field_weather.c	1208	sWeatherNames	SNOW
+kept	ENG	src/field_weather.c	1209	sWeatherNames	RAIN THUNDERSTORM
+kept	ENG	src/field_weather.c	1210	sWeatherNames	FOG HORIZONTAL
+kept	ENG	src/field_weather.c	1211	sWeatherNames	VOLCANIC ASH
+kept	ENG	src/field_weather.c	1212	sWeatherNames	SANDSTORM
+kept	ENG	src/field_weather.c	1213	sWeatherNames	FOG DIAGONAL
+kept	ENG	src/field_weather.c	1214	sWeatherNames	UNDERWATER
+kept	ENG	src/field_weather.c	1215	sWeatherNames	SHADE
+kept	ENG	src/field_weather.c	1216	sWeatherNames	DROUGHT
+kept	ENG	src/field_weather.c	1217	sWeatherNames	DOWNPOUR
+kept	ENG	src/field_weather.c	1218	sWeatherNames	UNDERWATER BUBBLES
+kept	ENG	src/field_weather.c	1219	sWeatherNames	ABNORMAL(NOT WORKING)
+kept	ENG	src/field_weather.c	1220	sWeatherNames	ROUTE119 CYCLE
+kept	ENG	src/field_weather.c	1221	sWeatherNames	ROUTE123 CYCLE
+kept	ENG	src/field_weather.c	1223	sWeatherNames	LEAVES
+kept	ENG	src/field_weather.c	1226	sDebugText_WeatherNotDefined	NOT DEFINED!!!
+kept	MIXED	src/data/items.h	994	gItemsInfo	PP에이드
+kept	MIXED	src/data/items.h	1014	gItemsInfo	PP회복
+kept	MIXED	src/data/items.h	1034	gItemsInfo	PP에이더
+kept	MIXED	src/data/items.h	1054	gItemsInfo	PP맥스
+kept	MIXED	src/data/items.h	2018	gItemsInfo	경험사탕XS
+kept	MIXED	src/data/items.h	2019	gItemsInfo	경험사탕XS
+kept	MIXED	src/data/items.h	2098	gItemsInfo	경험사탕XL
+kept	MIXED	src/data/items.h	2099	gItemsInfo	경험사탕XL
+kept	MIXED	src/data/items.h	7275	gItemsInfo	GB플레이어
+kept	MIXED	src/data/items.h	14392	gItemsInfo	가르침TV
+kept	MIXED	src/data/items.h	16189	gItemsInfo	GS볼
+kept	MIXED	src/item_menu.c	229	sText_CantStoreImportantItems	중요한 물건은\nPC에 맡길 수 없습니다!
+kept	MIXED	src/item_menu.c	338	sText_RegisterHow	이 도구를 SELECT 버튼에\n어떻게 등록하겠습니까?
+kept	ENG	src/mystery_gift_scripts.c	6	sText_CanceledReadingCard	Canceled reading\nthe Card.
+kept	ENG	src/naming_screen.c	320	sKeyboardChars	abcdefghij
+kept	ENG	src/naming_screen.c	321	sKeyboardChars	klmnopqrst
+kept	ENG	src/naming_screen.c	322	sKeyboardChars	uvwxyz♂♀-·
+kept	ENG	src/naming_screen.c	332	sKeyboardChars	ABCDEFGHIJ
+kept	ENG	src/naming_screen.c	333	sKeyboardChars	KLMNOPQRST
+kept	ENG	src/naming_screen.c	334	sKeyboardChars	UVWXYZ‘'“”
+kept	MIXED	src/oak_speech_hns.c	732	Task_NewGameHnsSpeech_ChallengeDisclaimer	먼저 어느 정도의 도전을\n원하는지 알려주십시오.\p{COLOR RED}챌린지 설정은 게임을 시작한 뒤\nPC에서 언제든 변경할 수 있습니다.\p단, 게임 시작 이후에는\n너즐록, 랜더마이저, 난이도, 챌린지 설정의\l강도를 더 낮출 수만 있으며\l더 높일 수는 없습니다.
+unknown_fn	ENG	src/pokedex_area_screen.c	652	GetTimeOfDayTextWithButton	{DPAD_UPDOWN} MORNING
+unknown_fn	ENG	src/pokedex_area_screen.c	654	GetTimeOfDayTextWithButton	{DPAD_UPDOWN} EVENING
+kept	MIXED	src/data/abilities.h	1787	gAbilitiesInfo	AR시스템
+kept	ENG	src/data/pokemon/species_info.h	106	gSpeciesInfo	Unknown
+kept	ENG	src/data/pokemon/species_info/gen_3_families.h	13400	gSpeciesInfo	DNA
+kept	ENG	src/data/pokemon/species_info/gen_3_families.h	13480	gSpeciesInfo	DNA
+kept	ENG	src/data/pokemon/species_info/gen_3_families.h	13559	gSpeciesInfo	DNA
+kept	ENG	src/data/pokemon/species_info/gen_3_families.h	13639	gSpeciesInfo	DNA
+unknown_fn	ENG	src/pokemon_sprite_visualizer.c	1108	UpdateYPosOffsetText	const val:
+unknown_fn	ENG	src/pokemon_sprite_visualizer.c	1109	UpdateYPosOffsetText	new val:
+kept	ENG	src/pokemon_summary_screen.c	780	sText_Relearn	{START_BUTTON} RELEARN
+kept	ENG	src/pokenav_conditions_gfx.c	33	gText_Number2	No. 
+kept	ENG	src/pokenav_conditions_search_results.c	25	gText_NumberIndex	No. {DYNAMIC 0}
+kept	ENG	src/pokenav_match_call_data.c	295	gText_MayBrendanMatchCallDesc	RAD NEIGHBOR
+kept	ENG	src/pokenav_match_call_data.c	514	gText_EliteFourMatchCallDesc	ELITE FOUR
+kept	ENG	src/pokenav_match_call_data.c	1085	gText_MatchCallSteven_Strategy	Attack the weak points!
+kept	ENG	src/pokenav_match_call_data.c	1086	gText_MatchCallSteven_Pokemon	Ultimate STEEL POKéMON.
+kept	ENG	src/pokenav_match_call_data.c	1088	gText_MatchCallBrendan_Strategy	Battle with knowledge!
+kept	ENG	src/pokenav_match_call_data.c	1089	gText_MatchCallBrendan_Pokemon	I will use various POKéMON.
+kept	ENG	src/pokenav_match_call_data.c	1090	gText_MatchCallBrendan_Intro1	I'll be a better POKéMON
+kept	ENG	src/pokenav_match_call_data.c	1091	gText_MatchCallBrendan_Intro2	prof than my father is!
+kept	ENG	src/pokenav_match_call_data.c	1093	gText_MatchCallMay_Strategy	I'm not so good at battles.
+kept	ENG	src/pokenav_match_call_data.c	1094	gText_MatchCallMay_Pokemon	I'll use any POKéMON!
+kept	ENG	src/pokenav_match_call_data.c	1095	gText_MatchCallMay_Intro1	My POKéMON and I help
+kept	ENG	src/pokenav_match_call_data.c	1096	gText_MatchCallMay_Intro2	my father's research.
+kept	MIXED	src/data/text/radio_strings.h	133	sRadioText_BenIntro	준화: DJ 준화의
+kept	MIXED	src/data/text/radio_strings.h	136	sRadioText_FernIntro2	DJ 펀과 함께!
+kept	MIXED	src/data/text/radio_strings.h	165	sRadioText_PnP_Intro2	DJ 릴리가 맡았습니다!
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	1	gGiftRibbonDescriptionPart1_2003RegionalTourney	2003 REGIONAL TOURNEY
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	2	gGiftRibbonDescriptionPart2_Champion	CHAMPION RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	3	gGiftRibbonDescriptionPart1_2003NationalTourney	2003 NATIONAL TOURNEY
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	4	gGiftRibbonDescriptionPart1_2003GlobalCup	2003 GLOBAL CUP
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	5	gGiftRibbonDescriptionPart2_RunnerUp	Runner-up RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	6	gGiftRibbonDescriptionPart2_Semifinalist	Semifinalist RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	7	gGiftRibbonDescriptionPart1_2004RegionalTourney	2004 REGIONAL TOURNEY
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	8	gGiftRibbonDescriptionPart1_2004NationalTourney	2004 NATIONAL TOURNEY
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	9	gGiftRibbonDescriptionPart1_2004GlobalCup	2004 GLOBAL CUP
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	10	gGiftRibbonDescriptionPart1_2005RegionalTourney	2005 REGIONAL TOURNEY
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	11	gGiftRibbonDescriptionPart1_2005NationalTourney	2005 NATIONAL TOURNEY
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	12	gGiftRibbonDescriptionPart1_2005GlobalCup	2005 GLOBAL CUP
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	13	gGiftRibbonDescriptionPart1_PokemonBattleCup	POKéMON BATTLE CUP
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	14	gGiftRibbonDescriptionPart2_Participation	Participation RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	15	gGiftRibbonDescriptionPart1_PokemonLeague	POKéMON LEAGUE
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	16	gGiftRibbonDescriptionPart1_AdvanceCup	ADVANCE CUP
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	17	gGiftRibbonDescriptionPart1_PokemonTournament	POKéMON Tournament
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	18	gGiftRibbonDescriptionPart2_Participation2	Participation RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	19	gGiftRibbonDescriptionPart1_PokemonEvent	POKéMON Event
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	20	gGiftRibbonDescriptionPart1_PokemonFestival	POKéMON Festival
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	21	gGiftRibbonDescriptionPart1_DifficultyClearing	Difficulty-clearing
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	22	gGiftRibbonDescriptionPart2_Commemorative	Commemorative RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	23	gGiftRibbonDescriptionPart1_ClearingAllChallenges	RIBBON awarded for
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	24	gGiftRibbonDescriptionPart2_ClearingAllChallenges	clearing all challenges.
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	25	gGiftRibbonDescriptionPart1_100StraightWin	100-straight Win
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	26	gGiftRibbonDescriptionPart1_DarknessTower	DARKNESS TOWER Clear
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	27	gGiftRibbonDescriptionPart1_RedTower	RED TOWER Clear
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	28	gGiftRibbonDescriptionPart1_BlackironTower	BLACKIRON TOWER Clear
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	29	gGiftRibbonDescriptionPart1_FinalTower	FINAL TOWER Clear
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	30	gGiftRibbonDescriptionPart1_LegendMaking	Legend-making
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	31	gGiftRibbonDescriptionPart1_PokemonCenterTokyo	POKéMON CENTER TOKYO
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	32	gGiftRibbonDescriptionPart1_PokemonCenterOsaka	POKéMON CENTER OSAKA
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	33	gGiftRibbonDescriptionPart1_PokemonCenterNagoya	POKéMON CENTER NAGOYA
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	34	gGiftRibbonDescriptionPart1_PokemonCenterNY	POKéMON CENTER NY
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	35	gGiftRibbonDescriptionPart1_SummerHolidays	Summer Holidays RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	37	gGiftRibbonDescriptionPart1_WinterHolidays	Winter Holidays RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	38	gGiftRibbonDescriptionPart1_SpringHolidays	Spring Holidays RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	39	gGiftRibbonDescriptionPart1_Evergreen	Evergreen RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	40	gGiftRibbonDescriptionPart1_SpecialHoliday	Special Holiday RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	41	gGiftRibbonDescriptionPart1_HardWorker	Hard Worker RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	42	gGiftRibbonDescriptionPart1_LotsOfFriends	Lots of Friends RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	43	gGiftRibbonDescriptionPart1_FullOfEnergy	Full of Energy RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	44	gGiftRibbonDescriptionPart1_LovedPokemon	A commemorative RIBBON
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	45	gGiftRibbonDescriptionPart2_LovedPokemon	for a loved POKéMON.
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	46	gGiftRibbonDescriptionPart1_LoveForPokemon	RIBBON that shows
+kept	ENG	src/data/text/gift_ribbon_descriptions.h	47	gGiftRibbonDescriptionPart2_LoveForPokemon	love for POKéMON.
+kept	ENG	src/scrcmd.c	1497	ScrCmd_removenamedmon	KENYA
+kept	ENG	src/scrcmd.c	1498	ScrCmd_removenamedmon	SHUCKIE
+kept	ENG	src/scrcmd.c	1753	sOddEggShinyNameList	DYLAN
+kept	ENG	src/scrcmd.c	1754	sOddEggShinyNameList	Zee
+kept	ENG	src/scrcmd.c	1755	sOddEggShinyNameList	Meara
+kept	ENG	src/scrcmd.c	1756	sOddEggShinyNameList	Anthony
+kept	ENG	src/scrcmd.c	1757	sOddEggShinyNameList	RAINBOW
+kept	ENG	src/scrcmd.c	1758	sOddEggShinyNameList	FERRO
+kept	ENG	src/scrcmd.c	1759	sOddEggShinyNameList	Kris
+kept	ENG	src/scrcmd.c	1760	sOddEggShinyNameList	Chad
+kept	ENG	src/scrcmd.c	1761	sOddEggShinyNameList	Bacon
+kept	ENG	src/scrcmd.c	1762	sOddEggShinyNameList	Excl
+kept	ENG	src/scrcmd.c	1763	sOddEggShinyNameList	Liquid
+kept	ENG	src/scrcmd.c	1764	sOddEggShinyNameList	Dyn
+kept	ENG	src/scrcmd.c	1765	sOddEggShinyNameList	Fabian
+kept	ENG	src/scrcmd.c	1766	sOddEggShinyNameList	peepy
+kept	ENG	src/scrcmd.c	1767	sOddEggShinyNameList	Cameron
+kept	ENG	src/scrcmd.c	1768	sOddEggShinyNameList	Joe
+kept	ENG	src/scrcmd.c	1769	sOddEggShinyNameList	Andrew
+kept	ENG	src/scrcmd.c	1770	sOddEggShinyNameList	Nova
+kept	ENG	src/scrcmd.c	1771	sOddEggShinyNameList	Cromlnt
+kept	ENG	src/scrcmd.c	1772	sOddEggShinyNameList	Phant
+kept	ENG	src/scrcmd.c	1773	sOddEggShinyNameList	Papito
+kept	ENG	src/scrcmd.c	1774	sOddEggShinyNameList	Casper
+kept	ENG	src/scrcmd.c	1775	sOddEggShinyNameList	ELLI
+kept	ENG	src/scrcmd.c	1776	sOddEggShinyNameList	Grey
+kept	ENG	src/scrcmd.c	1777	sOddEggShinyNameList	Necro
+kept	ENG	src/scrcmd.c	1778	sOddEggShinyNameList	Penka
+kept	ENG	src/scrcmd.c	1779	sOddEggShinyNameList	Emmam
+kept	ENG	src/scrcmd.c	1780	sOddEggShinyNameList	Casper
+kept	ENG	src/scrcmd.c	1781	sOddEggShinyNameList	MARZ
+kept	ENG	src/scrcmd.c	1782	sOddEggShinyNameList	leob050
+kept	ENG	src/scrcmd.c	1783	sOddEggShinyNameList	Sayu
+kept	ENG	src/scrcmd.c	1784	sOddEggShinyNameList	Brick
+kept	ENG	src/scrcmd.c	1785	sOddEggShinyNameList	Kino
+kept	ENG	src/scrcmd.c	1786	sOddEggShinyNameList	JIRAIYA
+kept	ENG	src/data/script_menu.h	863	gText_SeviiIslands	SEVII ISLANDS
+kept	ENG	src/data/script_menu.h	864	gText_OneIsland	ONE ISLAND
+kept	ENG	src/data/script_menu.h	865	gText_TwoIsland	TWO ISLAND
+kept	ENG	src/data/script_menu.h	866	gText_ThreeIsland	THREE ISLAND
+kept	ENG	src/data/script_menu.h	938	sText_NoThanks	NO THANKS
+kept	ENG	src/data/script_menu.h	1004	sText_FreshWater	FRESH WATER
+kept	ENG	src/data/script_menu.h	1005	sText_SodaPop	SODA POP
+kept	ENG	src/data/script_menu.h	1006	sText_Lemonade	LEMONADE
+kept	ENG	src/data/script_menu.h	1055	sText_HelixFossil	HELIX FOSSIL
+kept	ENG	src/data/script_menu.h	1056	sText_DomeFossil	DOME FOSSIL
+kept	ENG	src/data/script_menu.h	1057	sText_OldAmber	OLD AMBER
+kept	ENG	src/data/script_menu.h	1112	sText_Eggs	EGGS
+kept	ENG	src/data/script_menu.h	1113	sText_Victories	VICTORIES
+kept	MIXED	src/slot_machine.c	657	sText_ReelTimeHelp	   BD 타임\n   차분히 노리면 어느 마크든\n   멈출 수 있는 찬스 게임!\n   물론 뽑은 횟수만큼\n   BD 타임을 즐길 수 있어!\n   빅 보너스가 나오면 종료
+kept	ENG	src/start_menu.c	206	sText_MenuDebug	DEBUG
+kept	ENG	src/strings.c	66	gText_UnkWeight	????.? lbs.
+kept	ENG	src/strings.c	67	gText_UnkWeightMetric	???.? kg.
+kept	ENG	src/strings.c	103	gText_DexSearchAlphaABC	ABC
+kept	ENG	src/strings.c	104	gText_DexSearchAlphaDEF	DEF
+kept	ENG	src/strings.c	105	gText_DexSearchAlphaGHI	GHI
+kept	ENG	src/strings.c	106	gText_DexSearchAlphaJKL	JKL
+kept	ENG	src/strings.c	107	gText_DexSearchAlphaMNO	MNO
+kept	ENG	src/strings.c	108	gText_DexSearchAlphaPQR	PQR
+kept	ENG	src/strings.c	109	gText_DexSearchAlphaSTU	STU
+kept	ENG	src/strings.c	110	gText_DexSearchAlphaVWX	VWX
+kept	ENG	src/strings.c	111	gText_DexSearchAlphaYZ	YZ
+kept	ENG	src/strings.c	152	gText_Number	No. 
+kept	ENG	src/strings.c	153	gText_Level	Lv. 
+kept	ENG	src/strings.c	156	gText_IDNumber	IDNo.
+kept	MIXED	src/strings.c	211	gText_ThePC	PC로
+kept	MIXED	src/strings.c	267	gText_Var1AndYouWantedVar2BP	{STR_VAR_1} {STR_VAR_2}개로군요\n총 {STR_VAR_3}BP입니다.
+kept	MIXED	src/strings.c	270	gText_YouWantedVar1ThatllBeVar2BP	{STR_VAR_1} 말이죠!\n{STR_VAR_2}BP인데 사실래요?
+kept	MIXED	src/strings.c	272	gText_ThankYouIllSendItHome	감사합니다!\n집의 PC로 전송해 드리겠습니다.
+kept	MIXED	src/strings.c	273	gText_ThanksIllSendItHome	감사합니다!\n집의 PC로 전송해 드리겠습니다.
+kept	MIXED	src/strings.c	275	gText_YouDontHaveEnoughBP	BP가 부족하시군요!{PAUSE_UNTIL_PRESS}
+kept	MIXED	src/strings.c	309	gText_SendMailToPC	받은 메일을 PC로\n전송하겠습니까?
+kept	MIXED	src/strings.c	310	gText_MailSentToPC	메일을 PC에\n전송하였습니다.{PAUSE_UNTIL_PRESS}
+kept	MIXED	src/strings.c	311	gText_PCMailboxFull	PC의 메일박스가\n가득 찼습니다!{PAUSE_UNTIL_PRESS}
+kept	MIXED	src/strings.c	339	gText_PPWasRestored	PP를 회복했다!{PAUSE_UNTIL_PRESS}
+kept	MIXED	src/strings.c	342	gText_MovesPPIncreased	{STR_VAR_1}의\nPP가 늘었다!{PAUSE_UNTIL_PRESS}
+kept	ENG	src/strings.c	424	gText_HP4	HP
+kept	MIXED	src/strings.c	476	gText_StoreChosenDecorInPC	선택한 굿즈를 PC로 되돌립니다!
+kept	MIXED	src/strings.c	502	gText_ReturnDecorationToPC	이 굿즈를 PC로 되돌리겠습니까?
+kept	MIXED	src/strings.c	503	gText_DecorationReturnedToPC	굿즈를 PC로 되돌렸습니다!
+kept	ENG	src/strings.c	531	gText_Lv50	LV. 50
+kept	MIXED	src/strings.c	548	gText_SomeonesPC	누군가의 PC
+kept	MIXED	src/strings.c	549	gText_LanettesPC	유미의 PC
+kept	MIXED	src/strings.c	550	gText_BillsPc	이수재 PC
+kept	MIXED	src/strings.c	551	gText_PlayersPC	{PLAYER}의 PC
+kept	ENG	src/strings.c	602	gText_BP	BP
+kept	MIXED	src/strings.c	712	gText_ResetRTCConfirmCancel	RTC를 리셋합니다.\nA 버튼: 결정  B 버튼: 취소
+kept	ENG	src/strings.c	728	gText_Knockout	KNOCKOUT
+kept	ENG	src/strings.c	729	gText_Mixed	MIXED
+kept	ENG	src/strings.c	741	gText_TrainerCardIDNo	IDNo.
+kept	ENG	src/strings.c	763	gText_NumBP	{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BP
+kept	ENG	src/strings.c	794	gText_Upper	ABC
+kept	ENG	src/strings.c	795	gText_Lower	abc
+kept	ENG	src/strings.c	820	gText_Ok	OK!
+kept	MIXED	src/strings.c	918	gText_ExcellentsInARow	연속 EXCELLENT
+kept	MIXED	src/strings.c	1047	gText_PokedexDiploma	플레이어 {CLEAR 16}{COLOR RED}{SHADOW LIGHT_RED}{PLAYER}님\n\n{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}{STR_VAR_1} 포켓몬 도감을\n훌륭히 완성시킨\n위대한 공적을 기려서\n이에 증명합니다\n\n{CLEAR_TO 66}{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK
+kept	MIXED	src/strings.c	1061	gText_MaxHP	최대HP
+kept	ENG	src/strings.c	1214	gText_MoveRelearnerPP	PP/
+kept	MIXED	src/strings.c	1265	gText_GBPlayerOn	GB플레이어의 전원을\n켰다!{PAUSE_UNTIL_PRESS}
+kept	MIXED	src/strings.c	1266	gText_GBPlayerOff	GB플레이어의 전원을\n껐다!{PAUSE_UNTIL_PRESS}
+kept	ENG	src/text_input_strings.c	24	gText_UnionRoomChatKeyboard_ABCDE	ABCDE
+kept	ENG	src/text_input_strings.c	25	gText_UnionRoomChatKeyboard_FGHIJ	FGHIJ
+kept	ENG	src/text_input_strings.c	26	gText_UnionRoomChatKeyboard_KLMNO	KLMNO
+kept	ENG	src/text_input_strings.c	27	gText_UnionRoomChatKeyboard_PQRST	PQRST
+kept	ENG	src/text_input_strings.c	28	gText_UnionRoomChatKeyboard_UVWXY	UVWXY
+kept	ENG	src/text_input_strings.c	34	gText_UnionRoomChatKeyboard_abcde	abcde
+kept	ENG	src/text_input_strings.c	35	gText_UnionRoomChatKeyboard_fghij	fghij
+kept	ENG	src/text_input_strings.c	36	gText_UnionRoomChatKeyboard_klmno	klmno
+kept	ENG	src/text_input_strings.c	37	gText_UnionRoomChatKeyboard_pqrst	pqrst
+kept	ENG	src/text_input_strings.c	38	gText_UnionRoomChatKeyboard_uvwxy	uvwxy
+kept	ENG	src/data/trade.h	973	sIngameTrades	DOTS
+kept	ENG	src/data/trade.h	982	sIngameTrades	KOBE
+kept	ENG	src/data/trade.h	989	sIngameTrades	PLUSES
+kept	ENG	src/data/trade.h	998	sIngameTrades	ROMAN
+kept	ENG	src/data/trade.h	1005	sIngameTrades	SEASOR
+kept	ENG	src/data/trade.h	1014	sIngameTrades	SKYLAR
+kept	ENG	src/data/trade.h	1121	sIngameTrades	VOLTY
+kept	ENG	src/data/trade.h	1130	sIngameTrades	SURGE
+kept	ENG	src/data/trade.h	1201	sIngameTrades	ZYNX
+kept	ENG	src/data/trade.h	1210	sIngameTrades	DONTAE
+kept	ENG	src/data/trade.h	1280	sIngameTrades	MR. NIDO
+kept	ENG	src/data/trade.h	1289	sIngameTrades	SAIGE
+kept	ENG	src/data/trade.h	1297	sIngameTrades	CH'DING
+kept	ENG	src/data/trade.h	1306	sIngameTrades	ELYSSA
+kept	ENG	src/data/trade.h	1328	sIngameTrades	NINO
+kept	ENG	src/data/trade.h	1337	sIngameTrades	TURNER
+kept	ENG	src/data/trade.h	1345	sIngameTrades	MARC
+kept	ENG	src/data/trade.h	1354	sIngameTrades	HADEN
+kept	ENG	src/data/trade.h	1365	sIngameTrades	ESPHERE
+kept	ENG	src/data/trade.h	1374	sIngameTrades	CLIFTON
+kept	ENG	src/data/trade.h	1381	sIngameTrades	TANGENY
+kept	ENG	src/data/trade.h	1390	sIngameTrades	NORMA
+kept	ENG	src/data/trade.h	1397	sIngameTrades	SEELOR
+kept	ENG	src/data/trade.h	1406	sIngameTrades	GARETT
+kept	ENG	src/trainer_fan_club.c	275	sText_LtSurge	LT. SURGE
+kept	ENG	src/trainer_fan_club.c	276	sText_Koga	KOGA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	376	sFloors_Normal	SABINE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	401	sFloors_Normal	GIRAFARIG
+kept	ENG	src/data/battle_frontier/trainer_hill.h	421	sFloors_Normal	GRUMPIG
+kept	ENG	src/data/battle_frontier/trainer_hill.h	441	sFloors_Normal	DUSCLOPS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	461	sFloors_Normal	GARDEVOIR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	481	sFloors_Normal	BANETTE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	502	sFloors_Normal	SOLROCK
+kept	ENG	src/data/battle_frontier/trainer_hill.h	509	sFloors_Normal	RYDER
+kept	ENG	src/data/battle_frontier/trainer_hill.h	534	sFloors_Normal	ELECTRODE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	554	sFloors_Normal	STARMIE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	574	sFloors_Normal	NINJASK
+kept	ENG	src/data/battle_frontier/trainer_hill.h	594	sFloors_Normal	CROBAT
+kept	ENG	src/data/battle_frontier/trainer_hill.h	614	sFloors_Normal	MANECTRIC
+kept	ENG	src/data/battle_frontier/trainer_hill.h	634	sFloors_Normal	SCEPTILE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	656	sFloors_Normal	DAICHI
+kept	ENG	src/data/battle_frontier/trainer_hill.h	681	sFloors_Normal	HITMONLEE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	701	sFloors_Normal	HARIYAMA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	721	sFloors_Normal	MEDICHAM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	741	sFloors_Normal	MACHOP
+kept	ENG	src/data/battle_frontier/trainer_hill.h	761	sFloors_Normal	HITMONTOP
+kept	ENG	src/data/battle_frontier/trainer_hill.h	781	sFloors_Normal	BRELOOM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	788	sFloors_Normal	MIRANDA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	813	sFloors_Normal	CLEFAIRY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	833	sFloors_Normal	CASTFORM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	853	sFloors_Normal	MILTANK
+kept	ENG	src/data/battle_frontier/trainer_hill.h	873	sFloors_Normal	ILLUMISE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	893	sFloors_Normal	VOLBEAT
+kept	ENG	src/data/battle_frontier/trainer_hill.h	913	sFloors_Normal	AZURILL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	935	sFloors_Normal	TANNER
+kept	ENG	src/data/battle_frontier/trainer_hill.h	960	sFloors_Normal	GOREBYSS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	980	sFloors_Normal	PERSIAN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1000	sFloors_Normal	CLOYSTER
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1020	sFloors_Normal	WIGGLYTUFF
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1040	sFloors_Normal	SLOWBRO
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1060	sFloors_Normal	ZANGOOSE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1067	sFloors_Normal	LENORA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1091	sFloors_Normal	SKITTY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1111	sFloors_Normal	HITMONLEE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1131	sFloors_Normal	FARIGIRAF
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1151	sFloors_Normal	NIDOKING
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1171	sFloors_Normal	NINETALES
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1191	sFloors_Normal	TYPHLOSION
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1213	sFloors_Normal	MARLIN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1238	sFloors_Normal	HYPNO
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1258	sFloors_Normal	SLOWKING
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1277	sFloors_Normal	FARIGIRAF
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1297	sFloors_Normal	XATU
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1317	sFloors_Normal	METANG
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1337	sFloors_Normal	CHIMECHO
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1344	sFloors_Normal	LILIAN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1369	sFloors_Normal	BELLOSSOM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1389	sFloors_Normal	VILEPLUME
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1409	sFloors_Normal	ROSERADE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1429	sFloors_Normal	BRELOOM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1449	sFloors_Normal	TROPIUS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1469	sFloors_Normal	SUNFLORA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1502	sFloors_Variety	REGINALD
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1527	sFloors_Variety	MR. MIME
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1547	sFloors_Variety	WOBBUFFET
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1567	sFloors_Variety	SMEARGLE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1587	sFloors_Variety	LUDICOLO
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1607	sFloors_Variety	GRANBULL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1627	sFloors_Variety	TOGEKISS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1634	sFloors_Variety	MARTINA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1659	sFloors_Variety	MILTANK
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1679	sFloors_Variety	GIRAFARIG
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1699	sFloors_Variety	CHIMECHO
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1719	sFloors_Variety	CLAYDOL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1739	sFloors_Variety	ALTARIA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1759	sFloors_Variety	GARDEVOIR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1782	sFloors_Variety	FELICIA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1810	sFloors_Variety	BELLOSSOM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1833	sFloors_Variety	POLITOED
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1856	sFloors_Variety	CLEFABLE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1879	sFloors_Variety	LANTURN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1902	sFloors_Variety	VILEPLUME
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1925	sFloors_Variety	TOGETIC
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1932	sFloors_Variety	GILES
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1957	sFloors_Variety	LOUDRED
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1977	sFloors_Variety	MR. MIME
+kept	ENG	src/data/battle_frontier/trainer_hill.h	1997	sFloors_Variety	LICKILICKY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2017	sFloors_Variety	NOCTOWL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2037	sFloors_Variety	WIGGLYTUFF
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2057	sFloors_Variety	XATU
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2080	sFloors_Variety	PRESTON
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2105	sFloors_Variety	GROWLITHE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2125	sFloors_Variety	ELECTRIKE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2145	sFloors_Variety	MEOWTH
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2165	sFloors_Variety	BALTOY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2185	sFloors_Variety	PERSIAN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2205	sFloors_Variety	CASTFORM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2212	sFloors_Variety	CLARISSA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2237	sFloors_Variety	MAGNEMITE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2257	sFloors_Variety	LUVDISC
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2277	sFloors_Variety	BEAUTIFLY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2297	sFloors_Variety	MASQUERAIN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2317	sFloors_Variety	RAICHU
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2337	sFloors_Variety	VILEPLUME
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2359	sFloors_Variety	HENRY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2383	sFloors_Variety	UNOWN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2402	sFloors_Variety	UNOWN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2421	sFloors_Variety	UNOWN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2441	sFloors_Variety	AERODACTYL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2461	sFloors_Variety	CRADILY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2481	sFloors_Variety	ARMALDO
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2488	sFloors_Variety	ENRIC
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2513	sFloors_Variety	AERODACTYL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2533	sFloors_Variety	KABUTOPS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2553	sFloors_Variety	OMASTAR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2572	sFloors_Variety	UNOWN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2591	sFloors_Variety	UNOWN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2610	sFloors_Variety	UNOWN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2643	sFloors_Unique	CORNELIA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2668	sFloors_Unique	EXEGGUTOR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2688	sFloors_Unique	ARCANINE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2708	sFloors_Unique	GYARADOS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2728	sFloors_Unique	BRELOOM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2748	sFloors_Unique	PELIPPER
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2768	sFloors_Unique	SUICUNE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2775	sFloors_Unique	IGNIS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2800	sFloors_Unique	CAMERUPT
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2820	sFloors_Unique	MAGMORTAR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2840	sFloors_Unique	HOUNDOOM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2860	sFloors_Unique	OCTILLERY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2880	sFloors_Unique	TORKOAL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2900	sFloors_Unique	ENTEI
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2922	sFloors_Unique	ABRAHAM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2947	sFloors_Unique	SMEARGLE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2967	sFloors_Unique	SMEARGLE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	2987	sFloors_Unique	SMEARGLE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3007	sFloors_Unique	SMEARGLE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3027	sFloors_Unique	SMEARGLE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3047	sFloors_Unique	SMEARGLE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3054	sFloors_Unique	LUCAS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3079	sFloors_Unique	GIRAFARIG
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3099	sFloors_Unique	MAWILE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3119	sFloors_Unique	SHIFTRY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3139	sFloors_Unique	MAGNETON
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3159	sFloors_Unique	CACTURNE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3179	sFloors_Unique	ARBOK
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3202	sFloors_Unique	BREYDEN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3227	sFloors_Unique	CHARMELEON
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3246	sFloors_Unique	WARTORTLE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3266	sFloors_Unique	IVYSAUR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3286	sFloors_Unique	GROVYLE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3306	sFloors_Unique	MARSHTOMP
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3326	sFloors_Unique	COMBUSKEN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3333	sFloors_Unique	ANITA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3358	sFloors_Unique	TOGEPI
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3378	sFloors_Unique	PICHU
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3398	sFloors_Unique	WAILMER
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3418	sFloors_Unique	SNUBBULL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3438	sFloors_Unique	SKITTY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3458	sFloors_Unique	CORSOLA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3480	sFloors_Unique	JOHN DOE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3504	sFloors_Unique	NOCTOWL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3524	sFloors_Unique	PELIPPER
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3543	sFloors_Unique	ALTARIA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3562	sFloors_Unique	FEAROW
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3582	sFloors_Unique	REGISTEEL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3601	sFloors_Unique	REGICE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3609	sFloors_Unique	LUCIANA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3633	sFloors_Unique	HITMONTOP
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3653	sFloors_Unique	CLAYDOL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3672	sFloors_Unique	MANECTRIC
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3691	sFloors_Unique	TORKOAL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3710	sFloors_Unique	REGIROCK
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3729	sFloors_Unique	REGIELEKI
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3762	sFloors_Expert	DEAN
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3787	sFloors_Expert	AGGRON
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3807	sFloors_Expert	GOLEM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3827	sFloors_Expert	MACHAMP
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3847	sFloors_Expert	CAMERUPT
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3867	sFloors_Expert	METAGROSS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3887	sFloors_Expert	URSALUNA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3894	sFloors_Expert	SABER
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3919	sFloors_Expert	SLOWKING
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3939	sFloors_Expert	GARDEVOIR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3959	sFloors_Expert	METAGROSS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3979	sFloors_Expert	WYRDEER
+kept	ENG	src/data/battle_frontier/trainer_hill.h	3999	sFloors_Expert	ESPEON
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4019	sFloors_Expert	ALAKAZAM
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4041	sFloors_Expert	GUTS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4066	sFloors_Expert	ANNIHILAPE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4086	sFloors_Expert	DUDUNSPARC
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4106	sFloors_Expert	URSALUNA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4126	sFloors_Expert	KINGLER
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4146	sFloors_Expert	TYRANITAR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4166	sFloors_Expert	DRAGONITE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4173	sFloors_Expert	ALICE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4198	sFloors_Expert	PROBOPASS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4218	sFloors_Expert	CROBAT
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4238	sFloors_Expert	STARMIE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4258	sFloors_Expert	DUSKNOIR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4278	sFloors_Expert	BLISSEY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4298	sFloors_Expert	HONCHKROW
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4320	sFloors_Expert	TERRY
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4345	sFloors_Expert	SHUCKLE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4365	sFloors_Expert	EXPLOUD
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4385	sFloors_Expert	ELECTIVIRE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4405	sFloors_Expert	SANDSLASH
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4425	sFloors_Expert	ROSERADE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4445	sFloors_Expert	HYPNO
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4452	sFloors_Expert	CARLA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4477	sFloors_Expert	LAPRAS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4497	sFloors_Expert	ABSOL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4517	sFloors_Expert	ALTARIA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4537	sFloors_Expert	DEWGONG
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4557	sFloors_Expert	POLITOED
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4577	sFloors_Expert	MAROWAK
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4599	sFloors_Expert	NORI
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4624	sFloors_Expert	FERALIGATR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4644	sFloors_Expert	ABSOL
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4664	sFloors_Expert	ALTARIA
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4684	sFloors_Expert	SEAKING
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4704	sFloors_Expert	SYLVEON
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4724	sFloors_Expert	GLISCOR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4732	sFloors_Expert	GAVITE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4756	sFloors_Expert	SALAMENCE
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4776	sFloors_Expert	STEELIX
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4795	sFloors_Expert	GYARADOS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4814	sFloors_Expert	GENGAR
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4834	sFloors_Expert	TOGEKISS
+kept	ENG	src/data/battle_frontier/trainer_hill.h	4854	sFloors_Expert	MISMAGIUS
+kept	ENG	src/trainer_tower_sets.c	109	sTrainerTowerFloor_Single_4	COLE
+kept	ENG	src/trainer_tower_sets.c	137	sTrainerTowerFloor_Single_4	RATICATE
+kept	ENG	src/trainer_tower_sets.c	159	sTrainerTowerFloor_Single_4	MAGMAR
+kept	ENG	src/trainer_tower_sets.c	181	sTrainerTowerFloor_Single_4	MAGCARGO
+kept	ENG	src/trainer_tower_sets.c	203	sTrainerTowerFloor_Single_4	PRIMEAPE
+kept	ENG	src/trainer_tower_sets.c	225	sTrainerTowerFloor_Single_4	GOLBAT
+kept	ENG	src/trainer_tower_sets.c	247	sTrainerTowerFloor_Single_4	SLOWBRO
+kept	ENG	src/trainer_tower_sets.c	267	sTrainerTowerFloor_Single_7	JAC
+kept	ENG	src/trainer_tower_sets.c	295	sTrainerTowerFloor_Single_7	MEOWTH
+kept	ENG	src/trainer_tower_sets.c	317	sTrainerTowerFloor_Single_7	FLAREON
+kept	ENG	src/trainer_tower_sets.c	339	sTrainerTowerFloor_Single_7	PORYGON
+kept	ENG	src/trainer_tower_sets.c	361	sTrainerTowerFloor_Single_7	CHANSEY
+kept	ENG	src/trainer_tower_sets.c	383	sTrainerTowerFloor_Single_7	FARFETCH'D
+kept	ENG	src/trainer_tower_sets.c	405	sTrainerTowerFloor_Single_7	MR. MIME
+kept	ENG	src/trainer_tower_sets.c	582	sTrainerTowerFloor_Double_5	JOS & ANNE
+kept	ENG	src/trainer_tower_sets.c	610	sTrainerTowerFloor_Double_5	RAPIDASH
+kept	ENG	src/trainer_tower_sets.c	632	sTrainerTowerFloor_Double_5	NINETALES
+kept	ENG	src/trainer_tower_sets.c	654	sTrainerTowerFloor_Double_5	MISDREAVUS
+kept	ENG	src/trainer_tower_sets.c	676	sTrainerTowerFloor_Double_5	ALAKAZAM
+kept	ENG	src/trainer_tower_sets.c	698	sTrainerTowerFloor_Double_5	BLISSEY
+kept	ENG	src/trainer_tower_sets.c	720	sTrainerTowerFloor_Double_5	CROBAT
+kept	ENG	src/trainer_tower_sets.c	726	sTrainerTowerFloor_Double_5	JOS & ANNE
+kept	ENG	src/trainer_tower_sets.c	754	sTrainerTowerFloor_Double_5	HOUNDOOM
+kept	ENG	src/trainer_tower_sets.c	776	sTrainerTowerFloor_Double_5	AERODACTYL
+kept	ENG	src/trainer_tower_sets.c	798	sTrainerTowerFloor_Double_5	ARCANINE
+kept	ENG	src/trainer_tower_sets.c	820	sTrainerTowerFloor_Double_5	WEEZING
+kept	ENG	src/trainer_tower_sets.c	842	sTrainerTowerFloor_Double_5	CHARIZARD
+kept	ENG	src/trainer_tower_sets.c	864	sTrainerTowerFloor_Double_5	GENGAR
+kept	ENG	src/trainer_tower_sets.c	882	sTrainerTowerFloor_Double_6	EMY & ALEK
+kept	ENG	src/trainer_tower_sets.c	910	sTrainerTowerFloor_Double_6	TAUROS
+kept	ENG	src/trainer_tower_sets.c	932	sTrainerTowerFloor_Double_6	KANGASKHAN
+kept	ENG	src/trainer_tower_sets.c	954	sTrainerTowerFloor_Double_6	FEAROW
+kept	ENG	src/trainer_tower_sets.c	976	sTrainerTowerFloor_Double_6	TOGETIC
+kept	ENG	src/trainer_tower_sets.c	998	sTrainerTowerFloor_Double_6	PIDGEOT
+kept	ENG	src/trainer_tower_sets.c	1020	sTrainerTowerFloor_Double_6	URSARING
+kept	ENG	src/trainer_tower_sets.c	1026	sTrainerTowerFloor_Double_6	EMY & ALEK
+kept	ENG	src/trainer_tower_sets.c	1054	sTrainerTowerFloor_Double_6	LICKITUNG
+kept	ENG	src/trainer_tower_sets.c	1076	sTrainerTowerFloor_Double_6	NOCTOWL
+kept	ENG	src/trainer_tower_sets.c	1098	sTrainerTowerFloor_Double_6	FURRET
+kept	ENG	src/trainer_tower_sets.c	1120	sTrainerTowerFloor_Double_6	RATICATE
+kept	ENG	src/trainer_tower_sets.c	1142	sTrainerTowerFloor_Double_6	WIGGLYTUFF
+kept	ENG	src/trainer_tower_sets.c	1164	sTrainerTowerFloor_Double_6	PORYGON2
+kept	ENG	src/trainer_tower_sets.c	1182	sTrainerTowerFloor_Double_2	JO & HALEY
+kept	ENG	src/trainer_tower_sets.c	1210	sTrainerTowerFloor_Double_2	SNEASEL
+kept	ENG	src/trainer_tower_sets.c	1232	sTrainerTowerFloor_Double_2	ALAKAZAM
+kept	ENG	src/trainer_tower_sets.c	1254	sTrainerTowerFloor_Double_2	HITMONTOP
+kept	ENG	src/trainer_tower_sets.c	1276	sTrainerTowerFloor_Double_2	GIRAFARIG
+kept	ENG	src/trainer_tower_sets.c	1298	sTrainerTowerFloor_Double_2	XATU
+kept	ENG	src/trainer_tower_sets.c	1320	sTrainerTowerFloor_Double_2	MR. MIME
+kept	ENG	src/trainer_tower_sets.c	1326	sTrainerTowerFloor_Double_2	JO & HALEY
+kept	ENG	src/trainer_tower_sets.c	1354	sTrainerTowerFloor_Double_2	HYPNO
+kept	ENG	src/trainer_tower_sets.c	1376	sTrainerTowerFloor_Double_2	HITMONCHAN
+kept	ENG	src/trainer_tower_sets.c	1398	sTrainerTowerFloor_Double_2	MACHAMP
+kept	ENG	src/trainer_tower_sets.c	1420	sTrainerTowerFloor_Double_2	HOUNDOOM
+kept	ENG	src/trainer_tower_sets.c	1442	sTrainerTowerFloor_Double_2	PRIMEAPE
+kept	ENG	src/trainer_tower_sets.c	1464	sTrainerTowerFloor_Double_2	HERACROSS
+kept	ENG	src/trainer_tower_sets.c	1482	sTrainerTowerFloor_Knockout_1	JORDY
+kept	ENG	src/trainer_tower_sets.c	1510	sTrainerTowerFloor_Knockout_1	MAGBY
+kept	ENG	src/trainer_tower_sets.c	1532	sTrainerTowerFloor_Knockout_1	CLEFFA
+kept	ENG	src/trainer_tower_sets.c	1554	sTrainerTowerFloor_Knockout_1	IGGLYBUFF
+kept	ENG	src/trainer_tower_sets.c	1576	sTrainerTowerFloor_Knockout_1	SMOOCHUM
+kept	ENG	src/trainer_tower_sets.c	1598	sTrainerTowerFloor_Knockout_1	TOGEPI
+kept	ENG	src/trainer_tower_sets.c	1620	sTrainerTowerFloor_Knockout_1	PICHU
+kept	ENG	src/trainer_tower_sets.c	1626	sTrainerTowerFloor_Knockout_1	ERNEST
+kept	ENG	src/trainer_tower_sets.c	1654	sTrainerTowerFloor_Knockout_1	CLEFFA
+kept	ENG	src/trainer_tower_sets.c	1676	sTrainerTowerFloor_Knockout_1	MAGBY
+kept	ENG	src/trainer_tower_sets.c	1698	sTrainerTowerFloor_Knockout_1	TOGEPI
+kept	ENG	src/trainer_tower_sets.c	1720	sTrainerTowerFloor_Knockout_1	SMOOCHUM
+kept	ENG	src/trainer_tower_sets.c	1742	sTrainerTowerFloor_Knockout_1	IGGLYBUFF
+kept	ENG	src/trainer_tower_sets.c	1764	sTrainerTowerFloor_Knockout_1	PICHU
+kept	ENG	src/trainer_tower_sets.c	1770	sTrainerTowerFloor_Knockout_1	GABRIEL
+kept	ENG	src/trainer_tower_sets.c	1798	sTrainerTowerFloor_Knockout_1	PICHU
+kept	ENG	src/trainer_tower_sets.c	1820	sTrainerTowerFloor_Knockout_1	TOGEPI
+kept	ENG	src/trainer_tower_sets.c	1842	sTrainerTowerFloor_Knockout_1	CLEFFA
+kept	ENG	src/trainer_tower_sets.c	1864	sTrainerTowerFloor_Knockout_1	IGGLYBUFF
+kept	ENG	src/trainer_tower_sets.c	1886	sTrainerTowerFloor_Knockout_1	SMOOCHUM
+kept	ENG	src/trainer_tower_sets.c	1908	sTrainerTowerFloor_Knockout_1	MAGBY
+kept	ENG	src/trainer_tower_sets.c	1925	sTrainerTowerFloor_Knockout_2	MIKE
+kept	ENG	src/trainer_tower_sets.c	1953	sTrainerTowerFloor_Knockout_2	PINSIR
+kept	ENG	src/trainer_tower_sets.c	1975	sTrainerTowerFloor_Knockout_2	CHARIZARD
+kept	ENG	src/trainer_tower_sets.c	1997	sTrainerTowerFloor_Knockout_2	RHYDON
+kept	ENG	src/trainer_tower_sets.c	2019	sTrainerTowerFloor_Knockout_2	ARCANINE
+kept	ENG	src/trainer_tower_sets.c	2041	sTrainerTowerFloor_Knockout_2	GOLEM
+kept	ENG	src/trainer_tower_sets.c	2063	sTrainerTowerFloor_Knockout_2	HOUNDOOM
+kept	ENG	src/trainer_tower_sets.c	2069	sTrainerTowerFloor_Knockout_2	REBECCA
+kept	ENG	src/trainer_tower_sets.c	2097	sTrainerTowerFloor_Knockout_2	SANDSLASH
+kept	ENG	src/trainer_tower_sets.c	2119	sTrainerTowerFloor_Knockout_2	DRAGONAIR
+kept	ENG	src/trainer_tower_sets.c	2141	sTrainerTowerFloor_Knockout_2	RAPIDASH
+kept	ENG	src/trainer_tower_sets.c	2163	sTrainerTowerFloor_Knockout_2	FLAREON
+kept	ENG	src/trainer_tower_sets.c	2185	sTrainerTowerFloor_Knockout_2	NIDOQUEEN
+kept	ENG	src/trainer_tower_sets.c	2207	sTrainerTowerFloor_Knockout_2	PERSIAN
+kept	ENG	src/trainer_tower_sets.c	2213	sTrainerTowerFloor_Knockout_2	NICOLAS
+kept	ENG	src/trainer_tower_sets.c	2241	sTrainerTowerFloor_Knockout_2	HITMONLEE
+kept	ENG	src/trainer_tower_sets.c	2263	sTrainerTowerFloor_Knockout_2	SCYTHER
+kept	ENG	src/trainer_tower_sets.c	2285	sTrainerTowerFloor_Knockout_2	MAGMAR
+kept	ENG	src/trainer_tower_sets.c	2307	sTrainerTowerFloor_Knockout_2	MACHAMP
+kept	ENG	src/trainer_tower_sets.c	2329	sTrainerTowerFloor_Knockout_2	PRIMEAPE
+kept	ENG	src/trainer_tower_sets.c	2351	sTrainerTowerFloor_Knockout_2	POLIWRATH
+kept	ENG	src/trainer_tower_sets.c	2368	sTrainerTowerFloor_Single_5	JOEY
+kept	ENG	src/trainer_tower_sets.c	2396	sTrainerTowerFloor_Single_5	MURKROW
+kept	ENG	src/trainer_tower_sets.c	2418	sTrainerTowerFloor_Single_5	TAUROS
+kept	ENG	src/trainer_tower_sets.c	2440	sTrainerTowerFloor_Single_5	SLOWBRO
+kept	ENG	src/trainer_tower_sets.c	2462	sTrainerTowerFloor_Single_5	ARBOK
+kept	ENG	src/trainer_tower_sets.c	2484	sTrainerTowerFloor_Single_5	NIDOKING
+kept	ENG	src/trainer_tower_sets.c	2506	sTrainerTowerFloor_Single_5	RAPIDASH
+kept	ENG	src/trainer_tower_sets.c	2525	sTrainerTowerFloor_Single_8	LILY
+kept	ENG	src/trainer_tower_sets.c	2553	sTrainerTowerFloor_Single_8	CLEFAIRY
+kept	ENG	src/trainer_tower_sets.c	2575	sTrainerTowerFloor_Single_8	TOGEPI
+kept	ENG	src/trainer_tower_sets.c	2597	sTrainerTowerFloor_Single_8	MEOWTH
+kept	ENG	src/trainer_tower_sets.c	2619	sTrainerTowerFloor_Single_8	JIGGLYPUFF
+kept	ENG	src/trainer_tower_sets.c	2641	sTrainerTowerFloor_Single_8	SNORLAX
+kept	ENG	src/trainer_tower_sets.c	2663	sTrainerTowerFloor_Single_8	SNUBBULL
+kept	ENG	src/trainer_tower_sets.c	2682	sTrainerTowerFloor_Single_2	BRANDON
+kept	ENG	src/trainer_tower_sets.c	2710	sTrainerTowerFloor_Single_2	BUTTERFREE
+kept	ENG	src/trainer_tower_sets.c	2732	sTrainerTowerFloor_Single_2	BEEDRILL
+kept	ENG	src/trainer_tower_sets.c	2754	sTrainerTowerFloor_Single_2	PARASECT
+kept	ENG	src/trainer_tower_sets.c	2776	sTrainerTowerFloor_Single_2	YANMA
+kept	ENG	src/trainer_tower_sets.c	2798	sTrainerTowerFloor_Single_2	SHUCKLE
+kept	ENG	src/trainer_tower_sets.c	2820	sTrainerTowerFloor_Single_2	FORRETRESS
+kept	ENG	src/trainer_tower_sets.c	2839	sTrainerTowerFloor_Double_3	RIC & RENE
+kept	ENG	src/trainer_tower_sets.c	2867	sTrainerTowerFloor_Double_3	HITMONLEE
+kept	ENG	src/trainer_tower_sets.c	2889	sTrainerTowerFloor_Double_3	RHYDON
+kept	ENG	src/trainer_tower_sets.c	2911	sTrainerTowerFloor_Double_3	GOLEM
+kept	ENG	src/trainer_tower_sets.c	2933	sTrainerTowerFloor_Double_3	MAGMAR
+kept	ENG	src/trainer_tower_sets.c	2955	sTrainerTowerFloor_Double_3	HERACROSS
+kept	ENG	src/trainer_tower_sets.c	2977	sTrainerTowerFloor_Double_3	POLIWRATH
+kept	ENG	src/trainer_tower_sets.c	2983	sTrainerTowerFloor_Double_3	RIC & RENE
+kept	ENG	src/trainer_tower_sets.c	3011	sTrainerTowerFloor_Double_3	MACHAMP
+kept	ENG	src/trainer_tower_sets.c	3033	sTrainerTowerFloor_Double_3	PINSIR
+kept	ENG	src/trainer_tower_sets.c	3055	sTrainerTowerFloor_Double_3	MAROWAK
+kept	ENG	src/trainer_tower_sets.c	3077	sTrainerTowerFloor_Double_3	HITMONCHAN
+kept	ENG	src/trainer_tower_sets.c	3099	sTrainerTowerFloor_Double_3	ELECTABUZZ
+kept	ENG	src/trainer_tower_sets.c	3121	sTrainerTowerFloor_Double_3	POLIWRATH
+kept	ENG	src/trainer_tower_sets.c	3139	sTrainerTowerFloor_Double_1	JEN & KIRA
+kept	ENG	src/trainer_tower_sets.c	3167	sTrainerTowerFloor_Double_1	JOLTEON
+kept	ENG	src/trainer_tower_sets.c	3189	sTrainerTowerFloor_Double_1	ESPEON
+kept	ENG	src/trainer_tower_sets.c	3211	sTrainerTowerFloor_Double_1	FLAREON
+kept	ENG	src/trainer_tower_sets.c	3233	sTrainerTowerFloor_Double_1	VAPOREON
+kept	ENG	src/trainer_tower_sets.c	3255	sTrainerTowerFloor_Double_1	EEVEE
+kept	ENG	src/trainer_tower_sets.c	3277	sTrainerTowerFloor_Double_1	UMBREON
+kept	ENG	src/trainer_tower_sets.c	3283	sTrainerTowerFloor_Double_1	JEN & KIRA
+kept	ENG	src/trainer_tower_sets.c	3311	sTrainerTowerFloor_Double_1	JOLTEON
+kept	ENG	src/trainer_tower_sets.c	3333	sTrainerTowerFloor_Double_1	ESPEON
+kept	ENG	src/trainer_tower_sets.c	3355	sTrainerTowerFloor_Double_1	FLAREON
+kept	ENG	src/trainer_tower_sets.c	3377	sTrainerTowerFloor_Double_1	VAPOREON
+kept	ENG	src/trainer_tower_sets.c	3399	sTrainerTowerFloor_Double_1	EEVEE
+kept	ENG	src/trainer_tower_sets.c	3421	sTrainerTowerFloor_Double_1	UMBREON
+kept	ENG	src/trainer_tower_sets.c	3439	sTrainerTowerFloor_Double_4	ISAC & MAG
+kept	ENG	src/trainer_tower_sets.c	3467	sTrainerTowerFloor_Double_4	NIDOKING
+kept	ENG	src/trainer_tower_sets.c	3489	sTrainerTowerFloor_Double_4	GLIGAR
+kept	ENG	src/trainer_tower_sets.c	3511	sTrainerTowerFloor_Double_4	QUAGSIRE
+kept	ENG	src/trainer_tower_sets.c	3533	sTrainerTowerFloor_Double_4	PILOSWINE
+kept	ENG	src/trainer_tower_sets.c	3555	sTrainerTowerFloor_Double_4	GOLEM
+kept	ENG	src/trainer_tower_sets.c	3577	sTrainerTowerFloor_Double_4	STEELIX
+kept	ENG	src/trainer_tower_sets.c	3583	sTrainerTowerFloor_Double_4	ISAC & MAG
+kept	ENG	src/trainer_tower_sets.c	3611	sTrainerTowerFloor_Double_4	SKARMORY
+kept	ENG	src/trainer_tower_sets.c	3633	sTrainerTowerFloor_Double_4	MANTINE
+kept	ENG	src/trainer_tower_sets.c	3655	sTrainerTowerFloor_Double_4	JUMPLUFF
+kept	ENG	src/trainer_tower_sets.c	3677	sTrainerTowerFloor_Double_4	GENGAR
+kept	ENG	src/trainer_tower_sets.c	3699	sTrainerTowerFloor_Double_4	CROBAT
+kept	ENG	src/trainer_tower_sets.c	3721	sTrainerTowerFloor_Double_4	XATU
+kept	ENG	src/trainer_tower_sets.c	3739	sTrainerTowerFloor_Knockout_8	CHELSEA
+kept	ENG	src/trainer_tower_sets.c	3767	sTrainerTowerFloor_Knockout_8	VILEPLUME
+kept	ENG	src/trainer_tower_sets.c	3789	sTrainerTowerFloor_Knockout_8	STARMIE
+kept	ENG	src/trainer_tower_sets.c	3811	sTrainerTowerFloor_Knockout_8	URSARING
+kept	ENG	src/trainer_tower_sets.c	3833	sTrainerTowerFloor_Knockout_8	NOCTOWL
+kept	ENG	src/trainer_tower_sets.c	3855	sTrainerTowerFloor_Knockout_8	NINETALES
+kept	ENG	src/trainer_tower_sets.c	3877	sTrainerTowerFloor_Knockout_8	LEDIAN
+kept	ENG	src/trainer_tower_sets.c	3883	sTrainerTowerFloor_Knockout_8	TRENTON
+kept	ENG	src/trainer_tower_sets.c	3911	sTrainerTowerFloor_Knockout_8	GYARADOS
+kept	ENG	src/trainer_tower_sets.c	3933	sTrainerTowerFloor_Knockout_8	VICTREEBEL
+kept	ENG	src/trainer_tower_sets.c	3955	sTrainerTowerFloor_Knockout_8	DONPHAN
+kept	ENG	src/trainer_tower_sets.c	3977	sTrainerTowerFloor_Knockout_8	FEAROW
+kept	ENG	src/trainer_tower_sets.c	3999	sTrainerTowerFloor_Knockout_8	ARCANINE
+kept	ENG	src/trainer_tower_sets.c	4021	sTrainerTowerFloor_Knockout_8	ARIADOS
+kept	ENG	src/trainer_tower_sets.c	4027	sTrainerTowerFloor_Knockout_8	ALBERT
+kept	ENG	src/trainer_tower_sets.c	4055	sTrainerTowerFloor_Knockout_8	KINGDRA
+kept	ENG	src/trainer_tower_sets.c	4077	sTrainerTowerFloor_Knockout_8	GOLEM
+kept	ENG	src/trainer_tower_sets.c	4099	sTrainerTowerFloor_Knockout_8	DRAGONITE
+kept	ENG	src/trainer_tower_sets.c	4121	sTrainerTowerFloor_Knockout_8	TYRANITAR
+kept	ENG	src/trainer_tower_sets.c	4143	sTrainerTowerFloor_Knockout_8	AMPHAROS
+kept	ENG	src/trainer_tower_sets.c	4165	sTrainerTowerFloor_Knockout_8	VENUSAUR
+kept	ENG	src/trainer_tower_sets.c	4182	sTrainerTowerFloor_Knockout_3	CAMRYN
+kept	ENG	src/trainer_tower_sets.c	4210	sTrainerTowerFloor_Knockout_3	MURKROW
+kept	ENG	src/trainer_tower_sets.c	4232	sTrainerTowerFloor_Knockout_3	RAPIDASH
+kept	ENG	src/trainer_tower_sets.c	4254	sTrainerTowerFloor_Knockout_3	MILTANK
+kept	ENG	src/trainer_tower_sets.c	4276	sTrainerTowerFloor_Knockout_3	GOLDUCK
+kept	ENG	src/trainer_tower_sets.c	4298	sTrainerTowerFloor_Knockout_3	SANDSLASH
+kept	ENG	src/trainer_tower_sets.c	4320	sTrainerTowerFloor_Knockout_3	NIDOQUEEN
+kept	ENG	src/trainer_tower_sets.c	4326	sTrainerTowerFloor_Knockout_3	NATALIA
+kept	ENG	src/trainer_tower_sets.c	4354	sTrainerTowerFloor_Knockout_3	BELLOSSOM
+kept	ENG	src/trainer_tower_sets.c	4376	sTrainerTowerFloor_Knockout_3	VICTREEBEL
+kept	ENG	src/trainer_tower_sets.c	4398	sTrainerTowerFloor_Knockout_3	PARASECT
+kept	ENG	src/trainer_tower_sets.c	4420	sTrainerTowerFloor_Knockout_3	VILEPLUME
+kept	ENG	src/trainer_tower_sets.c	4442	sTrainerTowerFloor_Knockout_3	VENUSAUR
+kept	ENG	src/trainer_tower_sets.c	4464	sTrainerTowerFloor_Knockout_3	MEGANIUM
+kept	ENG	src/trainer_tower_sets.c	4470	sTrainerTowerFloor_Knockout_3	KATHLEEN
+kept	ENG	src/trainer_tower_sets.c	4498	sTrainerTowerFloor_Knockout_3	MAROWAK
+kept	ENG	src/trainer_tower_sets.c	4520	sTrainerTowerFloor_Knockout_3	LAPRAS
+kept	ENG	src/trainer_tower_sets.c	4542	sTrainerTowerFloor_Knockout_3	ARCANINE
+kept	ENG	src/trainer_tower_sets.c	4564	sTrainerTowerFloor_Knockout_3	RAICHU
+kept	ENG	src/trainer_tower_sets.c	4586	sTrainerTowerFloor_Knockout_3	TOGETIC
+kept	ENG	src/trainer_tower_sets.c	4608	sTrainerTowerFloor_Knockout_3	SNORLAX
+kept	ENG	src/trainer_tower_sets.c	4625	sTrainerTowerFloor_Single_6	BRADEN
+kept	ENG	src/trainer_tower_sets.c	4653	sTrainerTowerFloor_Single_6	VAPOREON
+kept	ENG	src/trainer_tower_sets.c	4675	sTrainerTowerFloor_Single_6	SLOWBRO
+kept	ENG	src/trainer_tower_sets.c	4697	sTrainerTowerFloor_Single_6	POLITOED
+kept	ENG	src/trainer_tower_sets.c	4719	sTrainerTowerFloor_Single_6	TENTACRUEL
+kept	ENG	src/trainer_tower_sets.c	4741	sTrainerTowerFloor_Single_6	RATICATE
+kept	ENG	src/trainer_tower_sets.c	4763	sTrainerTowerFloor_Single_6	DUNSPARCE
+kept	ENG	src/trainer_tower_sets.c	4782	sTrainerTowerFloor_Mixed_1	ALLYSON
+kept	ENG	src/trainer_tower_sets.c	4810	sTrainerTowerFloor_Mixed_1	STARMIE
+kept	ENG	src/trainer_tower_sets.c	4832	sTrainerTowerFloor_Mixed_1	BLASTOISE
+kept	ENG	src/trainer_tower_sets.c	4854	sTrainerTowerFloor_Mixed_1	KINGDRA
+kept	ENG	src/trainer_tower_sets.c	4876	sTrainerTowerFloor_Mixed_1	QUAGSIRE
+kept	ENG	src/trainer_tower_sets.c	4898	sTrainerTowerFloor_Mixed_1	LAPRAS
+kept	ENG	src/trainer_tower_sets.c	4920	sTrainerTowerFloor_Mixed_1	DRAGONITE
+kept	ENG	src/trainer_tower_sets.c	4939	sTrainerTowerFloor_Single_1	ALBERTO
+kept	ENG	src/trainer_tower_sets.c	4967	sTrainerTowerFloor_Single_1	FERALIGATR
+kept	ENG	src/trainer_tower_sets.c	4989	sTrainerTowerFloor_Single_1	POLIWRATH
+kept	ENG	src/trainer_tower_sets.c	5011	sTrainerTowerFloor_Single_1	KANGASKHAN
+kept	ENG	src/trainer_tower_sets.c	5033	sTrainerTowerFloor_Single_1	MILTANK
+kept	ENG	src/trainer_tower_sets.c	5055	sTrainerTowerFloor_Single_1	GOLDUCK
+kept	ENG	src/trainer_tower_sets.c	5077	sTrainerTowerFloor_Single_1	GRANBULL
+kept	ENG	src/trainer_tower_sets.c	5096	sTrainerTowerFloor_Mixed_5	KAT & KIPP
+kept	ENG	src/trainer_tower_sets.c	5124	sTrainerTowerFloor_Mixed_5	SNEASEL
+kept	ENG	src/trainer_tower_sets.c	5146	sTrainerTowerFloor_Mixed_5	OMASTAR
+kept	ENG	src/trainer_tower_sets.c	5168	sTrainerTowerFloor_Mixed_5	DEWGONG
+kept	ENG	src/trainer_tower_sets.c	5190	sTrainerTowerFloor_Mixed_5	QUAGSIRE
+kept	ENG	src/trainer_tower_sets.c	5212	sTrainerTowerFloor_Mixed_5	CORSOLA
+kept	ENG	src/trainer_tower_sets.c	5234	sTrainerTowerFloor_Mixed_5	SANDSLASH
+kept	ENG	src/trainer_tower_sets.c	5240	sTrainerTowerFloor_Mixed_5	KAT & KIPP
+kept	ENG	src/trainer_tower_sets.c	5268	sTrainerTowerFloor_Mixed_5	FURRET
+kept	ENG	src/trainer_tower_sets.c	5290	sTrainerTowerFloor_Mixed_5	AZUMARILL
+kept	ENG	src/trainer_tower_sets.c	5312	sTrainerTowerFloor_Mixed_5	KINGLER
+kept	ENG	src/trainer_tower_sets.c	5334	sTrainerTowerFloor_Mixed_5	CLOYSTER
+kept	ENG	src/trainer_tower_sets.c	5356	sTrainerTowerFloor_Mixed_5	QUAGSIRE
+kept	ENG	src/trainer_tower_sets.c	5378	sTrainerTowerFloor_Mixed_5	KABUTOPS
+kept	ENG	src/trainer_tower_sets.c	5396	sTrainerTowerFloor_Double_8	GEB&MEGAN
+kept	ENG	src/trainer_tower_sets.c	5424	sTrainerTowerFloor_Double_8	POLITOED
+kept	ENG	src/trainer_tower_sets.c	5446	sTrainerTowerFloor_Double_8	GYARADOS
+kept	ENG	src/trainer_tower_sets.c	5468	sTrainerTowerFloor_Double_8	LAPRAS
+kept	ENG	src/trainer_tower_sets.c	5490	sTrainerTowerFloor_Double_8	NIDOQUEEN
+kept	ENG	src/trainer_tower_sets.c	5512	sTrainerTowerFloor_Double_8	JYNX
+kept	ENG	src/trainer_tower_sets.c	5534	sTrainerTowerFloor_Double_8	GIRAFARIG
+kept	ENG	src/trainer_tower_sets.c	5540	sTrainerTowerFloor_Double_8	GEB&MEGAN
+kept	ENG	src/trainer_tower_sets.c	5568	sTrainerTowerFloor_Double_8	MAROWAK
+kept	ENG	src/trainer_tower_sets.c	5590	sTrainerTowerFloor_Double_8	URSARING
+kept	ENG	src/trainer_tower_sets.c	5612	sTrainerTowerFloor_Double_8	SLOWKING
+kept	ENG	src/trainer_tower_sets.c	5634	sTrainerTowerFloor_Double_8	ALAKAZAM
+kept	ENG	src/trainer_tower_sets.c	5656	sTrainerTowerFloor_Double_8	NIDOKING
+kept	ENG	src/trainer_tower_sets.c	5678	sTrainerTowerFloor_Double_8	RHYDON
+kept	ENG	src/trainer_tower_sets.c	5996	sTrainerTowerFloor_Knockout_7	PRISCILLA
+kept	ENG	src/trainer_tower_sets.c	6024	sTrainerTowerFloor_Knockout_7	GOLDEEN
+kept	ENG	src/trainer_tower_sets.c	6046	sTrainerTowerFloor_Knockout_7	SEAKING
+kept	ENG	src/trainer_tower_sets.c	6068	sTrainerTowerFloor_Knockout_7	LANTURN
+kept	ENG	src/trainer_tower_sets.c	6090	sTrainerTowerFloor_Knockout_7	LANTURN
+kept	ENG	src/trainer_tower_sets.c	6112	sTrainerTowerFloor_Knockout_7	GOLDEEN
+kept	ENG	src/trainer_tower_sets.c	6134	sTrainerTowerFloor_Knockout_7	SEAKING
+kept	ENG	src/trainer_tower_sets.c	6140	sTrainerTowerFloor_Knockout_7	CHARLOTTE
+kept	ENG	src/trainer_tower_sets.c	6168	sTrainerTowerFloor_Knockout_7	OCTILLERY
+kept	ENG	src/trainer_tower_sets.c	6190	sTrainerTowerFloor_Knockout_7	QWILFISH
+kept	ENG	src/trainer_tower_sets.c	6212	sTrainerTowerFloor_Knockout_7	REMORAID
+kept	ENG	src/trainer_tower_sets.c	6234	sTrainerTowerFloor_Knockout_7	REMORAID
+kept	ENG	src/trainer_tower_sets.c	6256	sTrainerTowerFloor_Knockout_7	OCTILLERY
+kept	ENG	src/trainer_tower_sets.c	6278	sTrainerTowerFloor_Knockout_7	QWILFISH
+kept	ENG	src/trainer_tower_sets.c	6284	sTrainerTowerFloor_Knockout_7	SHANIA
+kept	ENG	src/trainer_tower_sets.c	6312	sTrainerTowerFloor_Knockout_7	MANTINE
+kept	ENG	src/trainer_tower_sets.c	6334	sTrainerTowerFloor_Knockout_7	MAGIKARP
+kept	ENG	src/trainer_tower_sets.c	6356	sTrainerTowerFloor_Knockout_7	MANTINE
+kept	ENG	src/trainer_tower_sets.c	6378	sTrainerTowerFloor_Knockout_7	GYARADOS
+kept	ENG	src/trainer_tower_sets.c	6400	sTrainerTowerFloor_Knockout_7	MAGIKARP
+kept	ENG	src/trainer_tower_sets.c	6422	sTrainerTowerFloor_Knockout_7	GYARADOS
+kept	ENG	src/trainer_tower_sets.c	6439	sTrainerTowerFloor_Knockout_4	BRENNAN
+kept	ENG	src/trainer_tower_sets.c	6467	sTrainerTowerFloor_Knockout_4	LAPRAS
+kept	ENG	src/trainer_tower_sets.c	6489	sTrainerTowerFloor_Knockout_4	KINGDRA
+kept	ENG	src/trainer_tower_sets.c	6511	sTrainerTowerFloor_Knockout_4	MACHAMP
+kept	ENG	src/trainer_tower_sets.c	6533	sTrainerTowerFloor_Knockout_4	CHANSEY
+kept	ENG	src/trainer_tower_sets.c	6555	sTrainerTowerFloor_Knockout_4	TAUROS
+kept	ENG	src/trainer_tower_sets.c	6577	sTrainerTowerFloor_Knockout_4	SNORLAX
+kept	ENG	src/trainer_tower_sets.c	6583	sTrainerTowerFloor_Knockout_4	KADEN
+kept	ENG	src/trainer_tower_sets.c	6611	sTrainerTowerFloor_Knockout_4	CHINCHOU
+kept	ENG	src/trainer_tower_sets.c	6633	sTrainerTowerFloor_Knockout_4	DRATINI
+kept	ENG	src/trainer_tower_sets.c	6655	sTrainerTowerFloor_Knockout_4	SLOWPOKE
+kept	ENG	src/trainer_tower_sets.c	6677	sTrainerTowerFloor_Knockout_4	MAGIKARP
+kept	ENG	src/trainer_tower_sets.c	6699	sTrainerTowerFloor_Knockout_4	SEAKING
+kept	ENG	src/trainer_tower_sets.c	6721	sTrainerTowerFloor_Knockout_4	TENTACRUEL
+kept	ENG	src/trainer_tower_sets.c	6727	sTrainerTowerFloor_Knockout_4	EMANUEL
+kept	ENG	src/trainer_tower_sets.c	6755	sTrainerTowerFloor_Knockout_4	VAPOREON
+kept	ENG	src/trainer_tower_sets.c	6777	sTrainerTowerFloor_Knockout_4	ESPEON
+kept	ENG	src/trainer_tower_sets.c	6799	sTrainerTowerFloor_Knockout_4	BLISSEY
+kept	ENG	src/trainer_tower_sets.c	6821	sTrainerTowerFloor_Knockout_4	STARMIE
+kept	ENG	src/trainer_tower_sets.c	6843	sTrainerTowerFloor_Knockout_4	PERSIAN
+kept	ENG	src/trainer_tower_sets.c	6865	sTrainerTowerFloor_Knockout_4	AZUMARILL
+kept	ENG	src/trainer_tower_sets.c	6882	sTrainerTowerFloor_Single_3	JARRETT
+kept	ENG	src/trainer_tower_sets.c	6910	sTrainerTowerFloor_Single_3	ELECTRODE
+kept	ENG	src/trainer_tower_sets.c	6932	sTrainerTowerFloor_Single_3	VOLTORB
+kept	ENG	src/trainer_tower_sets.c	6954	sTrainerTowerFloor_Single_3	WEEZING
+kept	ENG	src/trainer_tower_sets.c	6976	sTrainerTowerFloor_Single_3	GOLEM
+kept	ENG	src/trainer_tower_sets.c	6998	sTrainerTowerFloor_Single_3	EXEGGCUTE
+kept	ENG	src/trainer_tower_sets.c	7020	sTrainerTowerFloor_Single_3	FORRETRESS
+kept	ENG	src/trainer_tower_sets.c	7039	sTrainerTowerFloor_Mixed_3	OWEN
+kept	ENG	src/trainer_tower_sets.c	7067	sTrainerTowerFloor_Mixed_3	MAGNETON
+kept	ENG	src/trainer_tower_sets.c	7089	sTrainerTowerFloor_Mixed_3	PIKACHU
+kept	ENG	src/trainer_tower_sets.c	7111	sTrainerTowerFloor_Mixed_3	JOLTEON
+kept	ENG	src/trainer_tower_sets.c	7133	sTrainerTowerFloor_Mixed_3	BLISSEY
+kept	ENG	src/trainer_tower_sets.c	7155	sTrainerTowerFloor_Mixed_3	PORYGON2
+kept	ENG	src/trainer_tower_sets.c	7177	sTrainerTowerFloor_Mixed_3	PORYGON
+kept	ENG	src/trainer_tower_sets.c	7196	sTrainerTowerFloor_Mixed_2	LORENZO
+kept	ENG	src/trainer_tower_sets.c	7224	sTrainerTowerFloor_Mixed_2	MR. MIME
+kept	ENG	src/trainer_tower_sets.c	7246	sTrainerTowerFloor_Mixed_2	HYPNO
+kept	ENG	src/trainer_tower_sets.c	7268	sTrainerTowerFloor_Mixed_2	ALAKAZAM
+kept	ENG	src/trainer_tower_sets.c	7290	sTrainerTowerFloor_Mixed_2	GENGAR
+kept	ENG	src/trainer_tower_sets.c	7312	sTrainerTowerFloor_Mixed_2	GIRAFARIG
+kept	ENG	src/trainer_tower_sets.c	7334	sTrainerTowerFloor_Mixed_2	STARMIE
+kept	ENG	src/trainer_tower_sets.c	7653	sTrainerTowerFloor_Double_7	AXE & REN
+kept	ENG	src/trainer_tower_sets.c	7681	sTrainerTowerFloor_Double_7	LANTURN
+kept	ENG	src/trainer_tower_sets.c	7703	sTrainerTowerFloor_Double_7	MANTINE
+kept	ENG	src/trainer_tower_sets.c	7725	sTrainerTowerFloor_Double_7	DEWGONG
+kept	ENG	src/trainer_tower_sets.c	7747	sTrainerTowerFloor_Double_7	CLOYSTER
+kept	ENG	src/trainer_tower_sets.c	7769	sTrainerTowerFloor_Double_7	TENTACRUEL
+kept	ENG	src/trainer_tower_sets.c	7791	sTrainerTowerFloor_Double_7	GYARADOS
+kept	ENG	src/trainer_tower_sets.c	7797	sTrainerTowerFloor_Double_7	AXE & REN
+kept	ENG	src/trainer_tower_sets.c	7825	sTrainerTowerFloor_Double_7	ELECTABUZZ
+kept	ENG	src/trainer_tower_sets.c	7847	sTrainerTowerFloor_Double_7	MAGNETON
+kept	ENG	src/trainer_tower_sets.c	7869	sTrainerTowerFloor_Double_7	PORYGON
+kept	ENG	src/trainer_tower_sets.c	7891	sTrainerTowerFloor_Double_7	DRAGONAIR
+kept	ENG	src/trainer_tower_sets.c	7913	sTrainerTowerFloor_Double_7	PERSIAN
+kept	ENG	src/trainer_tower_sets.c	7935	sTrainerTowerFloor_Double_7	STARMIE
+kept	ENG	src/trainer_tower_sets.c	8253	sTrainerTowerFloor_Knockout_6	BEN
+kept	ENG	src/trainer_tower_sets.c	8281	sTrainerTowerFloor_Knockout_6	ELECTRODE
+kept	ENG	src/trainer_tower_sets.c	8303	sTrainerTowerFloor_Knockout_6	ELECTABUZZ
+kept	ENG	src/trainer_tower_sets.c	8325	sTrainerTowerFloor_Knockout_6	LANTURN
+kept	ENG	src/trainer_tower_sets.c	8347	sTrainerTowerFloor_Knockout_6	MAGNETON
+kept	ENG	src/trainer_tower_sets.c	8369	sTrainerTowerFloor_Knockout_6	RAICHU
+kept	ENG	src/trainer_tower_sets.c	8391	sTrainerTowerFloor_Knockout_6	AMPHAROS
+kept	ENG	src/trainer_tower_sets.c	8397	sTrainerTowerFloor_Knockout_6	CAMDEN
+kept	ENG	src/trainer_tower_sets.c	8425	sTrainerTowerFloor_Knockout_6	GRANBULL
+kept	ENG	src/trainer_tower_sets.c	8447	sTrainerTowerFloor_Knockout_6	PERSIAN
+kept	ENG	src/trainer_tower_sets.c	8469	sTrainerTowerFloor_Knockout_6	LICKITUNG
+kept	ENG	src/trainer_tower_sets.c	8491	sTrainerTowerFloor_Knockout_6	RATICATE
+kept	ENG	src/trainer_tower_sets.c	8513	sTrainerTowerFloor_Knockout_6	PRIMEAPE
+kept	ENG	src/trainer_tower_sets.c	8535	sTrainerTowerFloor_Knockout_6	KANGASKHAN
+kept	ENG	src/trainer_tower_sets.c	8541	sTrainerTowerFloor_Knockout_6	ZACKERY
+kept	ENG	src/trainer_tower_sets.c	8569	sTrainerTowerFloor_Knockout_6	WEEZING
+kept	ENG	src/trainer_tower_sets.c	8591	sTrainerTowerFloor_Knockout_6	MUK
+kept	ENG	src/trainer_tower_sets.c	8613	sTrainerTowerFloor_Knockout_6	GENGAR
+kept	ENG	src/trainer_tower_sets.c	8635	sTrainerTowerFloor_Knockout_6	MISDREAVUS
+kept	ENG	src/trainer_tower_sets.c	8657	sTrainerTowerFloor_Knockout_6	CROBAT
+kept	ENG	src/trainer_tower_sets.c	8679	sTrainerTowerFloor_Knockout_6	HAUNTER
+kept	ENG	src/trainer_tower_sets.c	8696	sTrainerTowerFloor_Knockout_5	MAURA
+kept	ENG	src/trainer_tower_sets.c	8724	sTrainerTowerFloor_Knockout_5	PICHU
+kept	ENG	src/trainer_tower_sets.c	8746	sTrainerTowerFloor_Knockout_5	MAREEP
+kept	ENG	src/trainer_tower_sets.c	8768	sTrainerTowerFloor_Knockout_5	IGGLYBUFF
+kept	ENG	src/trainer_tower_sets.c	8790	sTrainerTowerFloor_Knockout_5	CLEFFA
+kept	ENG	src/trainer_tower_sets.c	8812	sTrainerTowerFloor_Knockout_5	NIDORAN♀
+kept	ENG	src/trainer_tower_sets.c	8834	sTrainerTowerFloor_Knockout_5	NIDORAN♂
+kept	ENG	src/trainer_tower_sets.c	8840	sTrainerTowerFloor_Knockout_5	MIKAELA
+kept	ENG	src/trainer_tower_sets.c	8868	sTrainerTowerFloor_Knockout_5	NIDORINO
+kept	ENG	src/trainer_tower_sets.c	8890	sTrainerTowerFloor_Knockout_5	NIDORINA
+kept	ENG	src/trainer_tower_sets.c	8912	sTrainerTowerFloor_Knockout_5	PIKACHU
+kept	ENG	src/trainer_tower_sets.c	8934	sTrainerTowerFloor_Knockout_5	FLAAFFY
+kept	ENG	src/trainer_tower_sets.c	8956	sTrainerTowerFloor_Knockout_5	JIGGLYPUFF
+kept	ENG	src/trainer_tower_sets.c	8978	sTrainerTowerFloor_Knockout_5	CLEFAIRY
+kept	ENG	src/trainer_tower_sets.c	8984	sTrainerTowerFloor_Knockout_5	FLINT
+kept	ENG	src/trainer_tower_sets.c	9012	sTrainerTowerFloor_Knockout_5	WIGGLYTUFF
+kept	ENG	src/trainer_tower_sets.c	9034	sTrainerTowerFloor_Knockout_5	CLEFABLE
+kept	ENG	src/trainer_tower_sets.c	9056	sTrainerTowerFloor_Knockout_5	NIDOQUEEN
+kept	ENG	src/trainer_tower_sets.c	9078	sTrainerTowerFloor_Knockout_5	NIDOKING
+kept	ENG	src/trainer_tower_sets.c	9100	sTrainerTowerFloor_Knockout_5	RAICHU
+kept	ENG	src/trainer_tower_sets.c	9122	sTrainerTowerFloor_Knockout_5	AMPHAROS
+kept	ENG	src/tv.c	181	sText_Good	Good
+kept	ENG	src/tv.c	182	sText_VeryGood	Very good
+kept	ENG	src/tv.c	183	sText_Excellent	Excellent
+kept	ENG	src/tv.c	184	sText_SoSo	So-so
+kept	ENG	src/tv.c	185	sText_Bad	Bad
+kept	ENG	src/tv.c	186	sText_TheWorst	The worst
+kept	ENG	src/tv.c	188	sText_Slots	SLOTS
+kept	ENG	src/tv.c	189	sText_Roulette	ROULETTE
+kept	ENG	src/tv.c	190	sText_Jackpot	jackpot
+kept	MIXED	src/data/union_room.h	8	sText_AwaitingLinkPressStart	{STR_VAR_1}! 연락 대기!\n인원수가 모이면 START 버튼
+kept	MIXED	src/data/union_room.h	95	sText_AnOKWasSentToPlayer	{STR_VAR_1}에게 OK라고\n대답했습니다.
+kept	MIXED	src/data/union_room.h	114	sText_PlayerSentBackOK	{STR_VAR_1}에게서 OK라는\n대답이 있었습니다!
+kept	MIXED	src/data/union_room.h	115	sText_PlayerOKdRegistration	{STR_VAR_1}에게서 멤버 등록\nOK라는 연락이 왔습니다!
+kept	MIXED	src/data/union_room.h	116	sText_PlayerRepliedNo	{STR_VAR_1}에게서 NG라는\n연락이 왔습니다...\p
+kept	MIXED	src/data/union_room.h	137	sText_PlayerRepliedNo2	{STR_VAR_1}에게서 NG라는\n대답이 왔습니다...
+kept	MIXED	src/data/union_room.h	226	sText_OfferToTradeMon	등록했던\nLV{DYNAMIC 0}인 {DYNAMIC 1}{K_WAGWA}\pLV{DYNAMIC 2}인 {DYNAMIC 3}의\n교환 신청이 들어왔습니다.\p교환하겠습니까?
+kept	ENG	src/voltorb_flip.c	150	sText_Level	Lv.

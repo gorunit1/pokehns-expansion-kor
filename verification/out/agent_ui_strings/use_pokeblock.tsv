@@ -1,0 +1,6 @@
+src/use_pokeblock.c	159			sText_GetsAPokeBlockQuestion	'에게 포켓몬스낵을 주겠습니까?'
+src/use_pokeblock.c	160			sText_WasEnhanced	'이 올랐다!'
+src/use_pokeblock.c	161			sText_NothingChanged	'변함이 없다!'
+src/use_pokeblock.c	162			sText_WontEatAnymore	'더 이상 먹지 않는다...'
+src/use_pokeblock.c	163			sText_NatureSlash	'성격'
+src/use_pokeblock.c	1392	i	helperState	selectionIconSpriteIds	' '

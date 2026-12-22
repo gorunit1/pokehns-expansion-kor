@@ -1,0 +1,2176 @@
+## BattleFrontier_OutsideEast_Text_HeardPrettyGirlAtBattleArena_hns | data/maps/BattleFrontier_OutsideEast_hns/scripts.inc:334 | px=104
+KO: 배틀아레나에 엄청나게\n예쁜 애가 있다고 들어서\l여기까지 힘내서 왔는데-에!\p땀 냄새나고 숨막히는\n격투가밖에 없었어!$
+EN: It wasn't easy getting here,\nbut I'd heard about this knockout\lpretty girl at the BATTLE ARENA.\pInstead of her, do you know what\nI found?\pA whole teeming mob of sweaty,\nstinky, and primitive martial artists!$
+
+## BattleFrontier_OutsideEast_Text_SometimesImportantOldManInThere_hns | data/maps/BattleFrontier_OutsideEast_hns/scripts.inc:341 | px=124
+KO: 두근거리네- 이 건물에\n엄청 강해 보이는 포켓몬을 데리고\l엄청 대단해 보이지만\l꽤 상냥해 보이는\l할아버지가 들어갔어!$
+EN: I sometimes see this really important-\nlooking old man going in there.\pHe has these really awesome POKéMON.\nHe seems really nice, though.$
+
+## BattleFrontier_OutsideEast_Text_LegendOfBattlePyramid_hns | data/maps/BattleFrontier_OutsideEast_hns/scripts.inc:348 | px=116
+KO: 넌 알고 있어!?\n배틀피라미드의 전설을!!\p넘치는 용기를 가진 트레이너\n금자탑의 정상을 향할 때\l사나이 중의 사나이가 나타난다.\p...어때? 모르겠지-!\n그럴 게 이거 방금 내가\l생각해 낸 거니까!\p뭐? 무슨 의미냐고?\n크크!! 그건 알려줄 수 없지!$
+EN: Do you know it?\nThe legend of the BATTLE PYRAMID?\pWhen there comes a confident TRAINER\nreaching for the golden pinnacle,\lthere shall appear a man among men.\pDon't know that legend?\nWell, of course not!\lI just made it up!\pWhat's it supposed to mean?\nThat, my friend, I can't say!$
+
+## BattleFrontier_OutsideEast_Text_GotWipedOut_hns | data/maps/BattleFrontier_OutsideEast_hns/scripts.inc:360 | px=97
+KO: 젠장!\p지금까지 누구에게 한 번도\n진 적이 없는 내가\l손도 발도 못 쓰고\l게다가 재능이 없다고!?\p젠장! 젠장! 젠장!$
+EN: Man! Oh man!\nI've never lost once before!\pBut I got wiped out with no saving\ngrace at all!\pAnd then I'm told I don't have any\ntalent?! Man!$
+
+## BattleFrontier_OutsideEast_Text_ToughTrainerInBattleTower_hns | data/maps/BattleFrontier_OutsideEast_hns/scripts.inc:368 | px=102
+KO: 이 사람 배틀타워에\n도전하고 있을 때\l엄청나게 강한 트레이너하고\l배틀했었나 봐...\p당신도 배틀타워에\n도전할 때는 조심해...$
+EN: This guy ran into a horribly tough\nTRAINER while he was on the BATTLE\lTOWER challenge.\pNow look at him…\pYou need to be cautious if you ever\ndecide to go to the BATTLE TOWER.$
+
+## BattleFrontier_OutsideEast_Text_EnoughBattlePointsForDoll_hns | data/maps/BattleFrontier_OutsideEast_hns/scripts.inc:376 | px=94
+KO: 자! 배틀포인트도 모았고!\n또 거대한 봉제인형이라도\l모으러 가볼까!$
+EN: Yes!\nI've finally got enough Battle Points!\pI guess I'll trade for another giant\nplush DOLL!$
+
+## BattleFrontier_OutsideEast_Text_LikeToHaveNameRecordedHere_hns | data/maps/BattleFrontier_OutsideEast_hns/scripts.inc:381 | px=108
+KO: 우하하하-앗!\n여기가 랭킹홀이군요-!\p저도 여기에 이름을 남길 만한\n최고의 슈퍼 챔피언이\l빨리 되고 싶네요!$
+EN: Oh, yeah, okay!\nSo this is the RANKING HALL!\pI'd like to go down in history as\na super champ and have my name\lrecorded here for posterity.$
+
+## BattleFrontier_OutsideEast_Text_CanDoAnythingWithYou_hns | data/maps/BattleFrontier_OutsideEast_hns/scripts.inc:388 | px=85
+KO: 네가 옆에 있어준다면\n난 뭐든지 할 수 있어...$
+EN: With you by my side, I can do anything.$
+
+## BattleFrontier_OutsideEast_Text_PowerOfOurLoveWillOvercome_hns | data/maps/BattleFrontier_OutsideEast_hns/scripts.inc:392 | px=121
+KO: 아앙 역시 달링은 멋 지 다 니 까!\p...... ...아-!\n정말-! 나 이제 못 참겠어!!\p지금 당장 둘이서 멀티배틀룸으로\n돌격하자고-!!\p배틀살롱에 같이 선다면\n둘의 러브파워로\l이놈이든 저놈이든 한 방이야!\l그치- 달링!!$
+EN: Ooh, darling, you are so wonderful!\pOoh, I just can't wait anymore!\pLet's go to a MULTI BATTLE ROOM\nright this instant!\pIf we get together in the BATTLE SALON,\nthe power of our love will overcome\leveryone we meet.\pWhy, before us, darling, everything\nwill topple like dominoes!$
+
+## BattleFrontier_OutsideEast_Text_FrontierNotExclusivelyForToughTrainers_hns | data/maps/BattleFrontier_OutsideEast_hns/scripts.inc:403 | px=119
+KO: 배틀프런티어에는\n강한 트레이너뿐만이 아니라\l별난 힘을 가진 사람들도\l초대받은 거 같아...\p...금작화라고 하는 남자...\p실은 뭔가 큰 목적이\n있어서 여기를 만든 걸지도 몰라.$
+EN: The BATTLE FRONTIER isn't exclusively\nfor tough TRAINERS.\pMany people with special abilities\nhave been invited, it seems.\pThat man SCOTT…\pHe may have built this place to serve\na bigger objective…$
+
+## BattleFrontier_OutsideWest_Text_BattleDomeSign_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:259 | px=94
+KO: 여기는 배틀돔!\n노려라! 무적의 슈퍼스타!$
+EN: This is the BATTLE DOME!\nYour path to the invincible superstar!$
+
+## BattleFrontier_OutsideWest_Text_BattleFactorySign_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:263 | px=74
+KO: 여기는 배틀팩토리!\n찾아라! 최강 포켓몬$
+EN: This is the BATTLE FACTORY!\nSeek out the toughest POKéMON!$
+
+## BattleFrontier_OutsideWest_Text_BattlePikeSign_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:267 | px=76
+KO: 여기는 배틀튜브!\n선택하라! 3개의 길!$
+EN: This is the BATTLE PIKE!\nChoose one of three paths!$
+
+## BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:307 | px=93
+KO: 나 친구들 중에서는\n제일 강했는데\l여기에 오니까 완전 안돼!$
+EN: I'm the best out of all my friends.\nBut here…\lI've been useless!$
+
+## BattleFrontier_OutsideWest_Text_GotSeasickOnWayHere_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:318 | px=116
+KO: 바로 도전하고 싶은데\n오는 도중에 뱃멀미가 나버렸어.\p우웁...$
+EN: I wanted to take a challenge as soon\nas I arrived here.\pBut on the way, I got seasick…\nUrrrrp…$
+
+## BattleFrontier_OutsideWest_Text_OnlyToughTrainersBroughtHere_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:323 | px=108
+KO: 여기에는 누구나\n올 수 있는 게 아냐.\p강함을 인정받은 트레이너가\n올 수 있는 곳이라고!\p그래서... 배틀프런티어를\n모르는 트레이너도 많은 거지.$
+EN: It's not as if just anyone can come\nhere, you know?\pOnly those TRAINERS who've been\nrecognized as tough are brought here.\pThat's why many TRAINERS don't even\nknow about the BATTLE FRONTIER.$
+
+## BattleFrontier_OutsideWest_Text_SureWeCanChallengeWithNoMons_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:331 | px=113
+KO: 있잖아 형...\p정말로 자신의 포켓몬이 없어도\n도전할 수 있어? 괜찮은 거야?$
+EN: Hey, bro…\pAre you sure we can make challenges\neven if we don't have any POKéMON?$
+
+## BattleFrontier_OutsideWest_Text_BigGuySaidIllLendYouMons_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:336 | px=99
+KO: 괘 괜찮을 거야!\p분명...\p뭔가 무서운 아저씨였는데\n“포켓몬을 빌려주마!”라고\l말했거든...$
+EN: Uh…\nI'm sure it'll be okay.\pI think…\pBut remember that big scary guy?\nHe said, “I'll lend you POKéMON!”$
+
+## BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:343 | px=112
+KO: 저기에 있는 건 배틀팩토리\n강한 포켓몬을 대여할 수 있어!\p근데 대여 포켓몬은\n대체 누가 키우고 있는 걸까?$
+EN: That's the BATTLE FACTORY.\nYou can rent strong POKéMON there.\pBut it makes me wonder.\nWho's raising those rental POKéMON?$
+
+## BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:349 | px=115
+KO: 세비퍼가 무서워서\n배틀튜브에 못 들어가겠어...\p하 하지만 모처럼 왔으니까\n힘내서 제패해야지...! 부들부들$
+EN: I'm scared of going into the BATTLE\nPIKE because of SEVIPER…\pB-but I came all the way here, so I will\ntry to conquer everything!\l…Shudder…$
+
+## BattleFrontier_OutsideWest_Text_LetsPlayRockPaperScissors_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:355 | px=113
+KO: 저기! 나하고 가위바위보 하자!\n가위 바위 보!\p...... ...... ......$
+EN: Let's play rock, paper, scissors!\nOne, two, three!\p… … … … … …$
+
+## BattleFrontier_OutsideWest_Text_WonIllTakePikeChallenge_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:360 | px=106
+KO: 와아 이겼다!\n좋아 배틀튜브에 도전해야지!$
+EN: Yay! I won!\nI will take the BATTLE PIKE challenge!$
+
+## BattleFrontier_OutsideWest_Text_LostIllPutOffPikeChallenge_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:364 | px=97
+KO: 아-아 져버렸다...\p지금은 운이 나쁜가봐\n배틀튜브는 내일 가야겠다.$
+EN: Oh, no…\nI lost.\pI guess I'm not very lucky today.\nI'll put off my BATTLE PIKE challenge\luntil tomorrow.$
+
+## BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:369 | px=107
+KO: 이 근처에서 어째선가 낚시를\n하려고 하는 사람은\l나밖에 없는 거겠지!\p... 에 아무것도 안 잡힌다고?\n실망이야.$
+EN: I believe I'm the only person here who,\nfor some unknown reason, would choose\lfishing over battling.\pHuh? You can't catch anything here?\nThat's disappointing…$
+
+## BattleFrontier_OutsideWest_Text_KeepBattlingUntilIGetSymbol_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:376 | px=117
+KO: 오늘은 심볼을 받을 때까지\n절대로 포기하지 않고 힘내야지!$
+EN: Today, I'm going to keep battling, no\nmatter what, until I get a Symbol.$
+
+## BattleFrontier_OutsideWest_Text_YoureOffToChallengeDome_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:380 | px=92
+KO: 어라... 배틀돔에\n도전하려고요?\p그럼 서로 이겨서\n만날 수 있도록 힘냅시다.$
+EN: Oh? You're off to challenge\nthe BATTLE DOME?\pI'll wish you the best of luck.\nLet us both win our way up and meet\lin challenges.$
+
+## BattleFrontier_OutsideWest_Text_WontLetGentlemenBeatMe_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:391 | px=109
+KO: 허허 여기가 배틀돔인가...\n좋아 신사에게는 지지 않겠다!\p...근데 입구는 어디에 있지?$
+EN: Ah, so this here is the BATTLE DOME?\nI won't let GENTLEMEN beat me!\pBut where is the entrance?$
+
+## BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:396 | px=111
+KO: 얼마 전까지는\n아무것도 없었던 토지였는데...\p굉-장한 곳이 되어버렸네!\n다음엔 엄마도 데리고 올까$
+EN: There used to be nothing here not all\nthat long ago.\pBut, now look at this place! Amazing!\nI'll bring my mother out to see this.$
+
+## BattleFrontier_OutsideWest_Text_FinallyArrivedAtFrontier_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:402 | px=106
+KO: 드디어 배틀프런티어에 왔어!\p모두 내 강함과 아름다움에\n꼼짝도 못하게 될 거야!$
+EN: I've finally arrived at the BATTLE\nFRONTIER!\pI'm sure to grab attention with\nmy looks and ability!$
+
+## BattleFrontier_OutsideWest_Text_SquareFilledWithToughPeople_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:407 | px=114
+KO: 우물 우물\p이 광장에는\n강한 사람이 많이 있는 것 같네.\l우물 우물$
+EN: Munch, munch…\pIt looks like this square's filled with\ntough people.\pMunch, munch…$
+
+## BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:413 | px=137
+KO: 와구 와구\p지난번에 배틀튜브에서\n눈매가 나빠서 무서워 보이는\l누님을 만났어.\l와구 와구\p그러더니 “언제까지 먹을 거야!”라고\n화내서 엉망진창으로 당해버렸어.\p이야 무서웠지-\p와구 와구$
+EN: Crunch, munch…\pA while back, I met this older girl\nat the BATTLE PIKE.\pShe had these eyes that were scary\nin a real ornery way.\pCrunch, munch…\pShe got all furious: “Will you quit\neating!” Then she whaled on me.\pIt was a hair-raising kind of\nscary experience, sure enough.\pCrunch, munch…$
+
+## BattleFrontier_OutsideWest_Text_LastTimeOurEyesMet_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:424 | px=104
+KO: 뭐!?\n너 무슨 소릴 하는 거야?\p나 왠지\n지난번에 응원하고 있을 때\l찌-릿하고 눈이 맞았다니까!$
+EN: Huh? Will you listen to yourself?\nThat's nothing!\pWhy, the last time I cheered for him,\nour eyes met and sparks flew!$
+
+## BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:431 | px=88
+KO: 뭐라고-!?\p그건 옆에 내가\n있어서 그런 거잖아!\p그 사람은 내 응원을\n듣고 쳐다본 거라고-오!$
+EN: Whaaaaaat?!\nPfft!\pThat only happened because\nI happened to be sitting next to you!\pThe DOME ACE only looked our way\nbecause my cheering was so loud!$
+
+## BattleFrontier_OutsideWest_Text_DomeAceIsMine_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:438 | px=102
+KO: 아아 시끄러워! 시끄러워!\p너희 같은 애들은\n어딘가의 체육관 관장이나\l응원하라고!!\p돔슈퍼스타는 나만의!\n나만의 아이돌이란 말이다!!$
+EN: Oh, shush!\nKeep that racket down!\pYou fair-weather fans should stick\nto cheering for some GYM LEADER!\pThe DOME ACE is mine!\nThe only idol for me!$
+
+## BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:446 | px=121
+KO: 저기서 싸우고 있는 사람들...\p저래 봬도 원래는 엄청 강하고\n유명한 트레이너였어.\p하지만 배틀토너먼트에서\n어떤 트레이너에게 엉망으로 져서\l모두 그 트레이너의\l엄청난 팬이 되어버렸지.\p지금은 매일 도전하지도 않고\n배틀돔에 응원하러 다니고 있어.$
+EN: Those people squabbling over there…\pIt's hard to believe, but they once\nwere TRAINERS, and good ones, too.\pThey used to be incredibly tough,\nand they were famous, too.\pBut they were obliterated by this\ncertain TRAINER at a tournament.\pThey were so thoroughly whipped,\nthey became smitten by the TRAINER.\pNow they're just fans of the TRAINER.\nThey go cheer for their idol at the\lBATTLE DOME every day now.$
+
+## BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier_hns | data/maps/BattleFrontier_OutsideWest_hns/scripts.inc:457 | px=125
+KO: 배틀프런티어의 어딘가에서\n엄청 꼬리가 긴 포켓몬을\l봤다고 들었어-!\p아아 귀여운 포켓몬일 거야 분명...\p정말이지 도전보다도\n그 애를 찾으러 가고 싶네-$
+EN: I heard a rumor that someone saw\na POKéMON with an unusually long tail\lsomewhere in the BATTLE FRONTIER.\pIt must be adorable. I'm sure of it…\pOh, challenges can wait. I feel driven\nto find the delightful creature!$
+
+## BattleFrontier_PokemonCenter_1F_Text_NeverSeenPokemon_hns | data/maps/BattleFrontier_PokemonCenter_1F_hns/scripts.inc:40 | px=81
+KO: 본 적이 없는 포켓몬을\n쓰는 사람이 있었어!\p트레이너스쿨에서도\n알려준 적이 없었는데\l어디서 잡은 걸까!$
+EN: There was someone here using a \nPOKéMON I've never seen before.\pI never learned about it at\nTRAINER'S SCHOOL at least.\pI wonder where you can catch POKéMON\nlike that.$
+
+## BattleFrontier_PokemonCenter_1F_Text_NextStopBattleArena_hns | data/maps/BattleFrontier_PokemonCenter_1F_hns/scripts.inc:47 | px=102
+KO: 좋아! 다음은 배틀아레나다!\n그 포켓몬과 그 포켓몬을\lPC에서 데리고 가자!$
+EN: Okay! Next stop, the BATTLE ARENA!\nI'd better get the right POKéMON from\lthe PC Storage System.$
+
+## BattleFrontier_PokemonCenter_1F_Text_GoingThroughEveryChallenge_hns | data/maps/BattleFrontier_PokemonCenter_1F_hns/scripts.inc:52 | px=112
+KO: 우후 저는 전부\n이 아이와 함께 도전할 거예요!$
+EN: Giggle… I'm going to go through every\nchallenge with just this baby!$
+
+## BattleFrontier_PokemonCenter_1F_Text_Skitty_hns | data/maps/BattleFrontier_PokemonCenter_1F_hns/scripts.inc:56 | px=83
+KO: 에나비: 미야 미야-앗!$
+EN: SKITTY: Mya myaaah!$
+
+## BattleFrontier_RankingHall_Text_ExplainRankingHall_hns | data/maps/BattleFrontier_RankingHall_hns/scripts.inc:103 | px=102
+KO: 여기는 랭킹홀\p배틀프런티어에 도전한\n트레이너들의 위대한 기록을\l기리는 장소입니다.$
+EN: This is the RANKING HALL.\pThis is where we recognize the immortal\nTRAINERS who left great records in\lBATTLE FRONTIER events.$
+
+## BattleFrontier_RankingHall_Text_DomePikeFactoryRecords_hns | data/maps/BattleFrontier_RankingHall_hns/scripts.inc:109 | px=94
+KO: 배틀돔 배틀튜브\n배틀팩토리의 기록은 이쪽$
+EN: BATTLE DOME, BATTLE PIKE,\nand BATTLE FACTORY Records$
+
+## BattleFrontier_RankingHall_Text_PalaceArenaPyramidRecords_hns | data/maps/BattleFrontier_RankingHall_hns/scripts.inc:113 | px=102
+KO: 배틀팰리스 배틀아레나\n배틀피라미드의 기록은 이쪽$
+EN: BATTLE PALACE, BATTLE ARENA,\nand BATTLE PYRAMID Records$
+
+## BattleFrontier_RankingHall_Text_IsYourNameOnThisList_hns | data/maps/BattleFrontier_RankingHall_hns/scripts.inc:117 | px=68
+KO: 저기 네 이름\n여기에 적혀 있어?$
+EN: Hi, is your name on this list?$
+
+## BattleFrontier_RankingHall_Text_WowThatsSuper_hns | data/maps/BattleFrontier_RankingHall_hns/scripts.inc:121 | px=74
+KO: 헤- 굉장하다!\n나도 열심히 해야지!$
+EN: Wow, that's super!\nI'll have to try harder, too!$
+
+## BattleFrontier_RankingHall_Text_WorkHarderIfYouSawFriendsName_hns | data/maps/BattleFrontier_RankingHall_hns/scripts.inc:125 | px=124
+KO: 그렇구나...\p하지만 친구의 이름을 여기서 보면\n더 열심히 하고 싶어지지!$
+EN: Oh, is that right?\pIf you saw your friend's name up here,\nI bet it would make you work harder!$
+
+## BattleFrontier_RankingHall_Text_MyNamesNotUpThere_hns | data/maps/BattleFrontier_RankingHall_hns/scripts.inc:130 | px=129
+KO: 음 내 이름\n적혀 있지 않네...\p아직 어디에도 도전하지 않았으니까\n당연한 건가...$
+EN: Hmm…\nMy name's not up there…\pWell, it's only natural since I haven't\ntaken any challenges yet.$
+
+## BattleFrontier_ReceptionGate_Text_FirstTimeHereThisWay_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:298 | px=71
+KO: 첫 방문이시군요!\n이쪽으로 와주세요!$
+EN: Is it your first time here?\nPlease step this way!$
+
+## BattleFrontier_ReceptionGate_Text_WelcomeToBattleFrontier_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:302 | px=106
+KO: 포켓몬 배틀의 최전선!\n배틀프런티어에 어서 오세요!$
+EN: The front lines of POKéMON battling!\nWelcome to the BATTLE FRONTIER!$
+
+## BattleFrontier_ReceptionGate_Text_IssueFrontierPass_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:306 | px=102
+KO: 첫 방문이신 손님께\n배틀프런티어 안에서\l이용 가능한 프런티어패스를\l발행해 드립니다!\p부디 받아주세요!$
+EN: For a first-time visitor, we issue\nthe FRONTIER PASS.\pIt's for use at all the facilities\nin the BATTLE FRONTIER.\pHere you are!$
+
+## BattleFrontier_ReceptionGate_Text_ObtainedFrontierPass_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:313 | px=87
+KO: {PLAYER}{K_EUNNEUN}\n프런티어패스를 받았다!$
+EN: {PLAYER} obtained\nthe FRONTIER PASS.$
+
+## BattleFrontier_ReceptionGate_Text_PlacedTrainerCardInFrontierPass_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:317 | px=109
+KO: {PLAYER}{K_EUNNEUN} 트레이너카드를\n프런티어패스에 넣었다!$
+EN: {PLAYER} placed the TRAINER CARD\nin the FRONTIER PASS.$
+
+## BattleFrontier_ReceptionGate_Text_EnjoyBattleFrontier_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:321 | px=82
+KO: 그럼 배틀프런티어를\n마음껏 즐겨 주십시오!$
+EN: We hope you enjoy all that the BATTLE\nFRONTIER has to offer!$
+
+## BattleFrontier_ReceptionGate_Text_IfItIsntPlayerYouCame_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:325 | px=78
+KO: ???: 여어 와줬구나.\n{PLAYER}{K_AYA}!$
+EN: ???: Well, if it isn't {PLAYER}{KUN}!\nYou came out here!$
+
+## BattleFrontier_ReceptionGate_Text_OhMrScottGoodDay_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:329 | px=77
+KO: 접수원: 앗 금작화님!\n안녕하십니까!$
+EN: GUIDE: Oh! MR. SCOTT, sir!\nGood day to you, sir!$
+
+## BattleFrontier_ReceptionGate_Text_ScottGreatToSeeYouHere_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:333 | px=97
+KO: 금작화: 여기서 만나니\n정말로 반갑구나!\p천천히 구석구석\n둘러보았으면 좋겠어.\p물론 배틀의 진수도\n마음껏 경험해 보렴.\p나도 이곳에 지내고 있으니\n시간이 나면 찾아오너라.$
+EN: SCOTT: It's great to see you here,\nit really is!\pI hope you'll take your time and\nexplore everywhere.\pNaturally, I hope you'll also experience\nthe pure essence of battling.\pI also have my quarters here, so feel\nfree to visit if you have time.$
+
+## BattleFrontier_ReceptionGate_Text_YourGuideToFacilities_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:343 | px=118
+KO: 이쪽에서는 배틀프런티어에 있는\n여러 시설의\l안내를 하고 있습니다!$
+EN: I'm your guide to the various facilities\nhere in the BATTLE FRONTIER.$
+
+## BattleFrontier_ReceptionGate_Text_LearnAboutWhich2_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:348 | px=57
+KO: 어느 쪽에 대해\n알고 싶은가요?$
+EN: Which would you like to learn about?$
+
+## BattleFrontier_ReceptionGate_Text_BattleTowerInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:352 | px=107
+KO: 배틀프런티어의 상징이라고도\n할 수 있는 거대한 탑입니다.\p이쪽의 건물에서는 싱글\n더블 멀티 통신멀티\l4개의 배틀룸에서 배틀을\l즐길 수 있습니다!$
+EN: It is the gigantic tower considered\nto be the BATTLE FRONTIER's symbol.\pThere are four kinds of BATTLE ROOMS\nin the tower for SINGLE, DOUBLE, MULTI,\land LINK MULTI BATTLES.$
+
+## BattleFrontier_ReceptionGate_Text_BattleDomeInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:360 | px=126
+KO: 배틀돔은 알 모양을\n한 커다란 건물입니다.\p이쪽에서는 배틀토너먼트라고 하는\n이벤트가 개최되고 있습니다.\p또한 배틀토너먼트에는\n싱글배틀용 더블배틀용\l2개의 코스가 있습니다!$
+EN: The BATTLE DOME is the large building\nshaped like a huge egg.\pEvents named Battle Tourneys are held\nin this facility.\pThe Battle Tourneys are offered in\ntwo courses--for SINGLE and DOUBLE\lBATTLES.$
+
+## BattleFrontier_ReceptionGate_Text_BattlePalaceInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:369 | px=127
+KO: 배틀팰리스는 배틀프런티어의\n우측 하단에 있는 붉은 건물입니다.\p이쪽의 건물에서는\n싱글 더블 2개의\l배틀홀 도전이 가능합니다.$
+EN: The BATTLE PALACE is the red building\non the right of the BATTLE FRONTIER.\pThere are two kinds of BATTLE HALLS\nfor SINGLE and DOUBLE BATTLES.$
+
+## BattleFrontier_ReceptionGate_Text_BattleArenaInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:376 | px=126
+KO: 배틀아레나는 배틀프런티어의\n중앙에서 오른쪽에 위치한\l도장과 닮은 건물입니다.\p이쪽에서는 연승팀배틀이라고 하는\n이벤트가 개최되고 있습니다!$
+EN: The BATTLE ARENA is the dojo-like\nbuilding at the center-right of\lthe BATTLE FRONTIER.\pAn event called the Set KO Tourney\ntakes place at the BATTLE ARENA.$
+
+## BattleFrontier_ReceptionGate_Text_BattleFactoryInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:383 | px=126
+KO: 배틀팩토리는 이곳을 나가서 가장\n가까이에 있는 커다란 빌딩입니다.\p이쪽에서는 배틀트레이드라고 하는\n이벤트가 개최되고 있습니다.\p또한 배틀트레이드에는\n싱글배틀용 더블배틀용\l2개의 코스가 준비되어 있습니다!$
+EN: The BATTLE FACTORY is the large\nbuilding that is the closest to us.\pAn event called the Battle Swap\nis conducted there.\pThe Battle Swap event is offered in\ntwo courses for SINGLE and DOUBLE\lBATTLES.$
+
+## BattleFrontier_ReceptionGate_Text_BattlePikeInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:392 | px=118
+KO: 배틀튜브는 배틀프런티어의\n중앙에서 왼쪽에 위치한\l포켓몬 모양의 건물입니다.\p이쪽에서는 배틀게임이라고 하는\n이벤트가 개최되고 있습니다!$
+EN: The BATTLE PIKE is the building shaped\nlike a POKéMON at the center-left of\lthe BATTLE FRONTIER.\pAn event called the Battle Choice\nis conducted there.$
+
+## BattleFrontier_ReceptionGate_Text_BattlePyramidInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:399 | px=126
+KO: 배틀피라미드는 거대한\n피라미드 모양의 건물입니다.\p이쪽에서는 배틀어드벤처라고 하는\n이벤트가 개최되고 있습니다!$
+EN: The BATTLE PYRAMID is the enormous\npyramid.\pAn event called the Battle Quest\nis conducted there.$
+
+## BattleFrontier_ReceptionGate_Text_RankingHallInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:405 | px=107
+KO: 랭킹홀은\n배틀타워 근처에 있습니다.\p이쪽에서는 배틀프런티어에서\n배틀한 트레이너의\l가장 뛰어난 기록을\l볼 수 있습니다.$
+EN: The RANKING HALL is located near\nthe BATTLE TOWER.\pThere, you may see the most fantastic\nrecords left by the TRAINERS that\ltook on the many challenges of\lthe BATTLE FRONTIER.$
+
+## BattleFrontier_ReceptionGate_Text_ExchangeCornerInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:413 | px=110
+KO: 포인트 교환 코너는\n배틀타워 가까이에 있습니다.\p배틀프런티어에서 모으신\n배틀포인트를 호화로운 경품과\l교환하실 수 있습니다.$
+EN: The EXCHANGE SERVICE CORNER is near\nthe BATTLE TOWER.\pThe Battle Points you have earned in\nthe BATTLE FRONTIER may be exchanged\lfor fabulous prizes there.$
+
+## BattleFrontier_ReceptionGate_Text_YourGuideToRules_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:420 | px=118
+KO: 이쪽에서는 배틀프런티어에 있는\n모든 시설에서 공통된\l도전을 위해 기본적인\l규칙을 설명합니다!$
+EN: I'm your guide to the basic rules that\nare common to all the challenges\loffered by the facilities in the BATTLE\lFRONTIER.$
+
+## BattleFrontier_ReceptionGate_Text_LearnAboutWhat_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:426 | px=57
+KO: 어느 쪽에 대해\n알고 싶은가요?$
+EN: What would you like to learn about?$
+
+## BattleFrontier_ReceptionGate_Text_LevelModeInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:430 | px=116
+KO: 배틀프런티어에 있는\n모든 시설의 도전은\l크게 레벨 50의 코스와\l오픈 레벨의 코스로 나눠집니다.$
+EN: All the challenges at the BATTLE\nFRONTIER's facilities come in\ltwo courses--Level 50 and Open Level.$
+
+## BattleFrontier_ReceptionGate_Text_Level50Info_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:436 | px=117
+KO: 레벨50 코스에는\n레벨100 이하의 포켓몬으로\l도전할 수 있습니다.\p다만 상대 트레이너의 포켓몬은\n레벨50이므로 주의해 주십시오.\p이 코스는 배틀프런티어에서\n배틀의 기본이 되는 코스입니다.\p처음에는 이 코스에\n도전해 보시는 것을 추천합니다.$
+EN: The Level 50 course is open to POKéMON\nup to and including Level 50.\pPlease keep in mind, however, that\nno TRAINER you face will have any\lPOKéMON below Level 50.\pThis course is the entry level for\nbattles at the BATTLE FRONTIER.\pTo begin, we hope you will challenge\nthis course.$
+
+## BattleFrontier_ReceptionGate_Text_OpenLevelInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:447 | px=121
+KO: 오픈 레벨의 코스에는\n도전에 참가하는 포켓몬의\l레벨 제한이 없습니다.\p당신의 포켓몬의 레벨에 맞춰\n대전하는 트레이너의 포켓몬의\l레벨이 바뀝니다.\p다만 레벨 60보다 낮은 레벨의\n포켓몬을 데리고 있는 트레이너가\l등장하는 일은 없습니다.$
+EN: The Open Level course places no limit\non the levels of POKéMON entering\lchallenges.\pThe levels of your opponents will\nbe adjusted to match the levels of\lyour POKéMON.\pHowever, no TRAINER you face will\nhave any POKéMON below Level 60.$
+
+## BattleFrontier_ReceptionGate_Text_MonEntryInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:458 | px=125
+KO: 알을 제외한 대부분의 포켓몬이\n각 시설에 도전할 수 있습니다.\p일부 포켓몬의 참가 제한은\n설정에 따라 달라집니다.\p도전에 필요한 포켓몬의 수는\n시설에 따라 다릅니다.\p다만 어느 시설에서도\n같은 종류의 포켓몬을\l2마리 이상 참가시킬 수 없습니다.$
+EN: Virtually any kind of POKéMON may take\non the challenges at all facilities.\pEGGS and certain kinds of POKéMON,\nhowever, are not permitted.\pThe numbers of POKéMON required for\nchallenges will depend on the facility.\pAt all facilities, however, two or more\nof the same kind of POKéMON are not\lpermitted.$
+
+## BattleFrontier_ReceptionGate_Text_HoldItemsInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:469 | px=111
+KO: 배틀프런티어의 시설에\n포켓몬을 참가시킬 때\p각각의 포켓몬은\n같은 도구를 지닐 수 없습니다.\p참가시킬 포켓몬이\n모두 다른 도구를\l지니도록 해주십시오.$
+EN: When entering a challenge at a BATTLE\nFRONTIER facility, POKéMON may not\lbe holding the same kind of item.\pPlease make sure that all POKéMON\nentering a challenge are holding\ldifferent items.$
+
+## BattleFrontier_ReceptionGate_Text_YourGuideToFrontierPass_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:478 | px=99
+KO: 이쪽에서는 프런티어패스의\n설명을 하고 있습니다!$
+EN: I'm your guide to the FRONTIER PASS.$
+
+## BattleFrontier_ReceptionGate_Text_LearnAboutWhich1_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:482 | px=57
+KO: 어느 쪽에 대해\n알고 싶은가요?$
+EN: Which would you like to learn about?$
+
+## BattleFrontier_ReceptionGate_Text_SymbolsInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:486 | px=116
+KO: 배틀프런티어의 7개의 시설에서\n강함을 인정받은 트레이너가\l각각의 시설의 심볼을\l받는 경우가 있습니다.\p심볼을 받기 위해서는\n계속 트레이너를 이겨나가거나\l계속 제패하거나...\p꽤나 힘든 조건이지만\n부디 힘내주세요!$
+EN: There are seven facilities at\nthe BATTLE FRONTIER.\pTRAINERS who gain recognition for\ntheir abilities may be rewarded with\lsymbols from each of the facilities.\pTo earn a symbol, TRAINERS may need\nto defeat other TRAINERS in a row,\land may need to win events repeatedly.\pIt's certainly not easy to win symbols.\nI wish you the best of luck!$
+
+## BattleFrontier_ReceptionGate_Text_RecordedBattleInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:497 | px=110
+KO: 당신의 대전을 하나만\n패스에 기록할 수 있습니다.\p친구와의 대전이나\n배틀튜브 배틀피라미드 이외의\l배틀프런티어에서의\l대전을 기록할 수 있습니다.\p대전이 끝났을 때\n기록 여부를 결정합니다.$
+EN: It is possible to record one battle\non your FRONTIER PASS.\pYou may record a battle you had with\na friend or friends.\pOr you may record a battle conducted\nat the BATTLE FRONTIER excluding\lmatches at the BATTLE PIKE or\lthe BATTLE PYRAMID.\pYou may choose to record your match\nat the end of a battle.$
+
+## BattleFrontier_ReceptionGate_Text_BattlePointsInfo_hns | data/maps/BattleFrontier_ReceptionGate_hns/scripts.inc:507 | px=121
+KO: 배틀포인트는 배틀프런티어에서\n뛰어난 실력으로 싸운\l트레이너에게 주어지는 상입니다.\p포인트 교환 코너에서\n배틀포인트를 경품과\l교환하실 수 있습니다.$
+EN: Battle Points are rewards given to\nTRAINERS who battled outstandingly\lat the BATTLE FRONTIER.\pYou may trade in your Battle Points\nfor prizes at the EXCHANGE SERVICE\lCORNER.$
+
+## BattleFrontier_ScottsHouse_Text_WelcomeToBattleFrontier_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:212 | px=100
+KO: 금작화: 어서 와! 반갑구나!\n하하… 방이 좁아서 미안해.\p아무튼 {PLAYER}{KUN}!\n배틀프런티어에 온 것을\l정식으로 환영하마!\p여기는 내가 꿈꾸던 곳이야.\n오랜 세월이 걸렸지만\l드디어 내 꿈을 이루었지.$
+EN: SCOTT: Well, hello and welcome!\nHeheh… Sorry about the cramped space.\pAnyway, {PLAYER}{KUN}, let me formally\nwelcome you to the BATTLE FRONTIER.\pThis is my dream come true.\nIt took me years and years, but I've\lfinally given shape to my dream.$
+
+## BattleFrontier_ScottsHouse_Text_HowMuchEffortItTookToMakeReal_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:222 | px=114
+KO: 생각해 보면 긴 여정이었어...\n강한 트레이너를 찾아서\l혼자서 여행하고...\l여기까지 오는 데에 얼마나\l많은 노력과 시간을 들였는지...$
+EN: On reflection, it was a terribly long\njourney…\pI left home alone on a quest to find\nstrong TRAINERS.\pNo one can imagine how much effort\nor time it took to make this real.$
+
+## BattleFrontier_ScottsHouse_Text_HaveThisAsMementoOfOurPathsCrossing_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:229 | px=112
+KO: 아니 이런 옛날 이야기를\n하고 있을 때가 아닌데 말이지!\p어쨌든 마음 가는 대로\n포켓몬 승부를 즐겨줘!\p이건 나와 {PLAYER}{K_IGA}\n여행하면서 몇 번이고 만났던\l기념으로 줄게!$
+EN: But that's all in the past.\nNo point dwelling on that!\pAll I want for you is to enjoy battling\nto your heart's content here.\p{PLAYER}{KUN}, I want you to have this\nas a memento for all the time our\lpaths crossed on our journeys.$
+
+## BattleFrontier_ScottsHouse_Text_ObtainedXBattlePoints_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:238 | px=51
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_1}BP를 받았다!$
+EN: {PLAYER} obtained\n{STR_VAR_1} Battle Point(s).$
+
+## BattleFrontier_ScottsHouse_Text_ExplainBattlePoints_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:242 | px=124
+KO: 금작화: 배틀포인트는\n프런티어패스에서 확인할 수 있어.\p배틀프런티어에서 활약할수록\n배틀포인트가 쌓이지.\p아이템으로 교환하는 등\n네가 원하는 곳에 사용하렴.$
+EN: SCOTT: You can check your Battle\nPoints on your FRONTIER PASS.\pThe more success you have here at\nthe BATTLE FRONTIER, the more Battle\lPoints you will collect.\pUse your Battle Points the way you\nsee fit, like trading them for items.$
+
+## BattleFrontier_ScottsHouse_Text_ExpectingGreatThings_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:250 | px=74
+KO: 네 활약을\n많이 기대하고 있어!$
+EN: I'm expecting great things from you!$
+
+## BattleFrontier_ScottsHouse_Text_WhyIGoSeekingTrainers_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:254 | px=124
+KO: 금작화: 트레이너들은 모두\n저마다의 삶을 살고 있어.\p하지만 배틀할 때만큼은\n그들이 누구인지는 중요하지 않지.\p모두가 평등해!\p나는 모두가 평등해지는\n순수한 배틀이 정말 좋아.\p그래서 여기저기 돌아다니며\n배틀에 진지하게 임하는\l트레이너들을 찾아 초대하는 거야.$
+EN: SCOTT: Every TRAINER is an individual.\nThey all lead lives of their own.\pBut when they're in a battle,\nit doesn't matter who they are.\pThey're all the same!\pI love the purity of battle,\nwhere everyone is equal.\pThat's why I go everywhere seeking\nTRAINERS who are serious about\lbattling, and invite them here.$
+
+## BattleFrontier_ScottsHouse_Text_HaveYouMetFrontierBrain_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:266 | px=113
+KO: 금작화: 프런티어브레인을\n만나 본 적 있니?\p아니 벌써 그들에게서\n심볼을 받았을지도 모르겠구나.\p내가 각지에서 직접 찾아낸\n최강의 트레이너들이지.\p하지만 너의 실력을 보면\n그들도 깜짝 놀랄 거야!$
+EN: SCOTT: Have you met any of\nthe FRONTIER BRAINS?\pBetter yet, have you obtained any\nsymbols from them?\pI handpicked the FRONTIER BRAINS\nas the toughest TRAINERS anywhere.\pBut I'm sure that seeing how tough\nyou are will startle even them!$
+
+## BattleFrontier_ScottsHouse_Text_MayFindWildMonsInFrontier_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:276 | px=109
+KO: 금작화: 너는 분명\n승부에서 그치지 않고\l포켓몬 도감도 모으고 있었지!\p어쩌면 배틀프런티어에도\n포켓몬과 만날 수 있는 장소가\l있을지도 모르겠다? 우후후...$
+EN: SCOTT: You don't just train for battle,\nright?\pI think I remember you working on\na POKéDEX as well.\pWell, guess what?\pYou may run into wild POKéMON in\nthe BATTLE FRONTIER somewhere…\lFufufu!$
+
+## BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:284 | px=115
+KO: 금작화: 배틀프런티어에서\n재미있게 지내고 있니?\p…잠깐만…\n어라!\p네 프런티어패스!\n은색 심볼을 모두 모았구나!\p정말 대단해!\n내가 생각했던 대로 강하구나!\p평소라면 이러지 않겠지만\n이번은 특별한 경우야!\p이걸 받아주렴.\n너라면 잘 활용할 수 있을 거야!$
+EN: SCOTT: Are you enjoying things in\nthe BATTLE FRONTIER?\p…Wait a second…\nOh!\pYour FRONTIER PASS!\nYou've collected the full set\lof silver symbols!\pThat's more than impressive!\nYou are tough, just as I suspected!\pNormally, I wouldn't do something\nlike this, but this is a special time!\pI want you to have this.\nI'm sure you can put it to proper use.$
+
+## BattleFrontier_ScottsHouse_Text_YouveCollectedAllGoldSymbols_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:298 | px=115
+KO: 금작화: 배틀프런티어에서\n마음껏 즐기고 있니?\p…잠깐만…\n이게 대체 무슨 일이야!\p네 프런티어패스!\n금색 심볼을 모두 모았구나!\p정말 굉장해!\n역시 너는 대단한 트레이너야!\p…… …… ……\p{PLAYER}! 꼭 이걸 받아주렴!\p너라면 내 선물의 가치를\n알아줄 거라고 생각해!$
+EN: SCOTT: I hope you're enjoying\neverything in the BATTLE FRONTIER.\p…Wait a second…\nOh, my disbelieving eyes!\pYour FRONTIER PASS!\nYou've gathered up the full set\lof gold symbols!\pThat's more than stupendous!\nYou're incredible, just as I suspected!\p… … … … … …\p{PLAYER}, you've got to accept this!\pI think you will be able to\nappreciate the value of my gift!$
+
+## BattleFrontier_ScottsHouse_Text_SoGladIBroughtYouHere_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:312 | px=125
+KO: 이야- 내가 생각해도\n난 트레이너를 보는 눈이 있나 봐-\l널 초대하길 정말 잘했어!\l하하하$
+EN: I must say I have the gift of knowing\na good TRAINER when I see one.\pI'm so glad I had the foresight to\nbring you here!$
+
+## BattleFrontier_ScottsHouse_Text_BerryPocketStuffed_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:318 | px=124
+KO: 나무열매 포켓이 가득찬 모양이네.$
+EN: Your BERRY POCKET seems to\nbe stuffed.$
+
+## BattleFrontier_ScottsHouse_Text_Beat50TrainersInARow_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:321 | px=95
+KO: 금작화: 오옷 들었어!\n배틀타워에서 활약했다며!\l50연승을 달성한 거지?\p굉장한걸 기념으로\n이걸 받아줘!$
+EN: SCOTT: Oh, I heard about you!\nHow you ruled the BATTLE TOWER!\lYou beat over 50 TRAINERS in a row?\pThat's fantastic!\nI want you to have this!$
+
+## BattleFrontier_ScottsHouse_Text_Beat100TrainersInARow_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:328 | px=101
+KO: 금작화: 오옷 들었어!\n배틀타워에서 활약했다며!\l100연승을 달성한 거지?\p엄청 대단한데-!\n부디 이걸 기념으로 받아줘!$
+EN: SCOTT: Oh, my! I heard about you!\nHow you overwhelmed the BATTLE TOWER!\lYou beat over 100 TRAINERS in a row?\pThat's ridiculously spectacular!\nYou've got to have this!$
+
+## BattleFrontier_ScottsHouse_Text_ExpectingToHearEvenGreaterThings_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:335 | px=63
+KO: 앞으로도 더욱더\n기대하고 있을게!$
+EN: I'll be expecting to hear even greater\nthings about you now!$
+
+## BattleFrontier_ScottsHouse_Text_ComeBackForThisLater_hns | data/maps/BattleFrontier_ScottsHouse_hns/scripts.inc:339 | px=114
+KO: ...잠깐 지닌 물건이 가득하다면\n정리하고 나서 다시 와줘!$
+EN: Oops, well, if you have too much\nstuff, come back for this later.$
+
+## BellchimeTrail_Text_Morty | data/maps/BellchimeTrail_hns/scripts.inc:18 | px=111
+KO: 유빈: 나는 전설의\n포켓몬에게 선택받지 못했어...\p하지만 그렇다고 내 미래가\n사라져 없어진 것은 아니야.\p새로운 미래가 보일 때까지\n나는 수행을 계속하겠어.\p다시 승부하고 싶다면\n격투 도장으로 찾아와.$
+EN: MORTY: The legendary POKéMON\ndid not choose me...\pBut that does not mean that I\nhave lost out on my future.\pI will continue my training until I\nI discover a new future for me.\pIf you seek another battle, find\nme at the FIGHTING DOJO.$
+
+## BlackthornGym_Text_ClairIntroText | data/maps/BlackthornCity_Gym_hns/scripts.inc:235 | px=92
+KO: 이향: 내가 이향!\n세계 제일의\l드래곤 조련사지.\p실력도 포켓몬리그\n사천왕한테도\l지지 않아!\l어때 그래도 싸울 거야?\p...그래 알았어\n그럼 시작하자!\p나도 트레이너\n어떤 상대이건\l전력을 다해 싸워 주겠어.$
+EN: I am CLAIR.\pThe world's best dragon master.\pI can hold my own against even the\nPOKéMON LEAGUE's ELITE FOUR.\pDo you still want to take me on?\p…Fine. Let's do it!\pAs a GYM LEADER, I will use my full\npower against any opponent!$
+
+## BlackthornGym_Text_ClairWinText | data/maps/BlackthornCity_Gym_hns/scripts.inc:249 | px=71
+KO: 내가 지다니...\p믿을 수 없어\n뭔가 잘못된 거야...$
+EN: I lost?\pI don't believe it. There must be\nsome mistake…$
+
+## BlackthornGym_Text_ClairText_GoToDragonsDen | data/maps/BlackthornCity_Gym_hns/scripts.inc:254 | px=111
+KO: 이향: 나는 인정할 수 없어.\p져 놓고 말하는 건 좀 그렇지만\n네 사고방식으로는\l포켓몬리그 도전은\l당연히 무리야\p...그래!\p이 포켓몬체육관 뒤에\n용의 굴이라고 불리는\l장소가 있어.\p중앙에 사당이 있으니까\n거기에 가보라고.\p만일 그곳에서 너의\n생각을 인정받는다면\p나도 네가\n체육관 배지를 받기에 걸맞은\l트레이너라고 인정하겠어!$
+EN: I won't admit this.\pI may have lost, but you're still\nnot ready for the POKéMON LEAGUE.\pI know. You should take the dragon-\nuser challenge.\pBehind this GYM is a place called\nDRAGON'S DEN.\pThere is a small shrine at its\ncenter. Go there.\pIf you can prove that you've lost\nyour lazy ideals, I will recognize\lyou as a trainer worthy of a GYM\lBADGE!$
+
+## BlackthornGym_Text_ClairText_TooMuchToExpect | data/maps/BlackthornCity_Gym_hns/scripts.inc:272 | px=92
+KO: 이향: 왜 그러는 거야?\p역시 너한테는 무리인가?$
+EN: What's the matter?\pIs it too much to expect of you?$
+
+## BlackthornGym_Text_ClairText_League | data/maps/BlackthornCity_Gym_hns/scripts.inc:284 | px=119
+KO: 왜 그러니?\p포켓몬리그로 가는 거 아니었어?\p어디 있는지 몰라?\p여기서 연두마을로 돌아가서\n동쪽으로 파도타기를 하면 돼.\l그 길은 아주 험하다고.\p포켓몬리그에서 지면\n용서하지 않을 거야!\p그렇지 않으면 패배한 내가\n더 한심해지잖아!\p온 힘을 다해!$
+EN: What's the matter?\pAren't you headed to the POKéMON\nLEAGUE?\pDon't you know where it is?\pFrom here, go to NEW BARK TOWN.\pThen SURF east. The route there is\nvery tough.\pDon't you dare lose at the POKéMON\nLEAGUE!\pIf you do, I'll feel even worse\nabout having lost to you!\pGive it everything you've got.$
+
+## BlackthornGym_Text_ClairAfterLeague | data/maps/BlackthornCity_Gym_hns/scripts.inc:297 | px=100
+KO: 해냈구나?\p이제 네가 성도 챔피언이야.$
+EN: You did it, huh?\pYou are now the JOHTO CHAMP.$
+
+## BlackthornGym_Text_CooltrainermCodySeenText | data/maps/BlackthornCity_Gym_hns/scripts.inc:317 | px=96
+KO: 나도 드디어 드래곤타입\n포켓몬을 쓸 수 있게 됐어!$
+EN: I just got access to use DRAGON-\ntype POKéMON!$
+
+## BlackthornGym_Text_CooltrainermCodyBeatenText | data/maps/BlackthornCity_Gym_hns/scripts.inc:321 | px=94
+KO: 제길! 망나뇽만 있었어도!$
+EN: Rats! If only I had a DRAGONITE!$
+
+## BlackthornGym_Text_CooltrainermCodyAfterBattleText | data/maps/BlackthornCity_Gym_hns/scripts.inc:324 | px=100
+KO: 우리 드래곤 조련사 일족은\n장로님의 허락을 받아야\l드래곤포켓몬을 쓸 수 있지.$
+EN: Members of our dragon-user clan\ncan use dragon POKéMON only after\lour MASTER allows it.$
+
+## BlackthornGym_Text_CooltrainerfFranSeenText | data/maps/BlackthornCity_Gym_hns/scripts.inc:329 | px=86
+KO: 이름도 없는 트레이너를\n지나가게 둘 수는 없어!\p그랬다가는 이향님이\n불같이 화내실 테니까!$
+EN: I can't allow a nameless trainer\npast me!\pCLAIR would be livid if I did!$
+
+## BlackthornGym_Text_CooltrainerfFranBeatenText | data/maps/BlackthornCity_Gym_hns/scripts.inc:335 | px=72
+KO: 아아... 져 버렸어...$
+EN: Awww… I lost…$
+
+## BlackthornGym_Text_CooltrainerfFranAfterBattleText | data/maps/BlackthornCity_Gym_hns/scripts.inc:338 | px=68
+KO: 이런... 이향님한테\n혼나겠어...$
+EN: Uh-oh… CLAIR is going to be mad…$
+
+## BlackthornGym_Text_CooltrainermPaulSeenText | data/maps/BlackthornCity_Gym_hns/scripts.inc:342 | px=120
+KO: 처음 싸우는 드래곤 조련사의\n강함을 새겨두는 것이 좋을 거다!$
+EN: Your first battle against dragons?\pI'll show you how tough they are!$
+
+## BlackthornGym_Text_CooltrainermPaulBeatenText | data/maps/BlackthornCity_Gym_hns/scripts.inc:346 | px=100
+KO: 내 드래곤포켓몬이 졌다고?$
+EN: My dragon POKéMON lost?$
+
+## BlackthornGym_Text_CooltrainermPaulAfterBattleText | data/maps/BlackthornCity_Gym_hns/scripts.inc:349 | px=103
+KO: 목호님이 너와\n다시 만나고 싶다고 하셨어?\p그럴 리 없어!$
+EN: LANCE told you that he'd like to\nsee you again?\pNot a chance!$
+
+## BlackthornGym_Text_CooltrainermMikeSeenText | data/maps/BlackthornCity_Gym_hns/scripts.inc:354 | px=84
+KO: 내가 질 거란 예상 따윈\n1퍼센트도 없어!$
+EN: My chance of losing? Not even one\npercent!$
+
+## BlackthornGym_Text_CooltrainermMikeBeatenText | data/maps/BlackthornCity_Gym_hns/scripts.inc:358 | px=41
+KO: 이상한데...$
+EN: That's odd.$
+
+## BlackthornGym_Text_CooltrainermMikeAfterBattleText | data/maps/BlackthornCity_Gym_hns/scripts.inc:361 | px=94
+KO: 자신의 미숙함을 깨달았다\n그것을 가르쳐 준\l너에게 감사한다!$
+EN: I know my short-comings now.\pThanks for showing me!$
+
+## BlackthornGym_Text_CooltrainerfLolaSeenText | data/maps/BlackthornCity_Gym_hns/scripts.inc:366 | px=123
+KO: 드래곤은 성스러운 생명체\n생명력이 넘치는 포켓몬\l전력을 다해야 쓰러뜨릴 수 있어! $
+EN: Dragons are sacred POKéMON.\pThey are full of life energy.\pIf you're not serious, you won't\nbe able to beat them.$
+
+## BlackthornGym_Text_CooltrainerfLolaBeatenText | data/maps/BlackthornCity_Gym_hns/scripts.inc:371 | px=47
+KO: 제법 하는데!$
+EN: Way to go!$
+
+## BlackthornGym_Text_CooltrainerfLolaAfterBattleText | data/maps/BlackthornCity_Gym_hns/scripts.inc:374 | px=86
+KO: 그래 드래곤의 약점은\n드래곤타입의 기술이야.$
+EN: Dragons are weak against DRAGON-\ntype moves.$
+
+## BlackthornGym_Text_GuideText | data/maps/BlackthornCity_Gym_hns/scripts.inc:398 | px=116
+KO: 여어! 미래의 챔피언!\p긴 여정이었지만\n이제 거의 다 왔어! 나만 믿어!\p이향은 드래곤 조련사 목호를\n동경하지만 바다의 드래곤들로\l자신만의 팀을 만들었지.\p보통 드래곤은 얼음타입 기술에\n약하다고 하지.\p하지만 여기서 이기려면\n너도 드래곤타입이나\l페어리타입 기술을 준비해야 해.$You got this!$
+EN: Yo! CHAMP in making!\pIt's been a long journey, but we\nare almost done! Count on me!\pWhile CLAIR looks up to the Dragon\nMaster, LANCE, she's managed to\lcreate her own identity with a\lteam consisting of dragons from\lthe sea.\pDragons are supposed to be\nweak against ICE-type moves,\lbut you'll need some DRAGON-type\lor FAIRY-type moves of your own if\lyou want to win.$You got this!$
+
+## BlackthornGym_Text_GuideGotoDragonsDen | data/maps/BlackthornCity_Gym_hns/scripts.inc:411 | px=108
+KO: 이향을 이기다니 대단했어!\p하지만 지는 걸\n잘 인정하지 못하는 아이거든.\p체육관 배지를 받고 싶으면\n용의굴에 가야 할 것 같구나!$
+EN: You were great to beat CLAIR!\pShe can be a bit of a sore loser,\nthough\pSounds like you need to head to the\nDRAGON'S DEN if you want that GYM BADGE!$
+
+## BlackthornGym_Text_GuideWinText | data/maps/BlackthornCity_Gym_hns/scripts.inc:418 | px=98
+KO: 이향을 이기다니 대단했어!\p이제 남은 건\n포켓몬리그 도전뿐이야.\p포켓몬 챔피언을 향해\n나아가고 있구나!$
+EN: You were great to beat CLAIR!\pAll that's left is the POKéMON\nLEAGUE challenge.\pYou're on the way to becoming the\nPOKéMON CHAMPION!$
+
+## BlackthornGym_Text_GymStatue | data/maps/BlackthornCity_Gym_hns/scripts.inc:440 | px=91
+KO: 검은먹시티 포켓몬체육관$
+EN: BLACKTHORN CITY POKéMON GYM$
+
+## BlackthornGym_Text_GymStatueCertified | data/maps/BlackthornCity_Gym_hns/scripts.inc:443 | px=91
+KO: 검은먹시티 포켓몬체육관\p체육관 관장 이향\n인정 트레이너!\l{PLAYER}$
+EN: BLACKTHORN CITY POKéMON GYM\pCLAIR'S CERTIFIED TRAINERS:\n{PLAYER}$
+
+## BlackthornCity_House1_Text_Granny | data/maps/BlackthornCity_House1_hns/scripts.inc:18 | px=102
+KO: 이 검은먹시티에는\n드래곤을 자유자재로 다루는\l일족이 살고 있단다.\p그래서인지 이 마을에는\n드래곤에 얽힌 전설이\l많이 남아 있단다.$
+EN: A clan of trainers who can freely\ncommand dragons live right here in\lBLACKTHORN.\pAs a result, there are many legends\nabout dragons in this town.$
+
+## BlackthornCity_House1_Text_Dratini | data/maps/BlackthornCity_House1_hns/scripts.inc:26 | px=36
+KO: 미뇽: 뇽-$
+EN: DRATINI: Draa!$
+
+## BlackthornCity_House2_Text_YouWillTradeWontYou | data/maps/BlackthornCity_House2_hns/scripts.inc:29 | px=84
+KO: 나 포켓몬 모으고 있어.\n너 {STR_VAR_1} 가지고 있어?\p내 {STR_VAR_2}{K_WAGWA}\n교환할래?$
+EN: I collect POKéMON!\nDo you have a {STR_VAR_1}?\pWant to trade it for my\n{STR_VAR_2}?$
+
+## BlackthornCity_House2_Text_MonYouTakeCare | data/maps/BlackthornCity_House2_hns/scripts.inc:35 | px=62
+KO: 야호! {STR_VAR_1}{K_EULREUL} 받았다!\p마임맨 잘 가!$
+EN: Yay! I got myself {STR_VAR_1}!\p{STR_VAR_2}, you take care!$
+
+## BlackthornCity_House2_Text_ThisIsntAMon | data/maps/BlackthornCity_House2_hns/scripts.inc:39 | px=46
+KO: 아니 그거\n{STR_VAR_1}{K_IGA} 아니잖아.$
+EN: Uh, no, I don't think so.\nThat isn't a {STR_VAR_1}.$
+
+## BlackthornCity_House2_Text_YouWontTradeMe | data/maps/BlackthornCity_House2_hns/scripts.inc:43 | px=76
+KO: 바꿔주지 않는 거야?\n쳇 실망했어...$
+EN: You don't want to trade? Aww...$
+
+## BlackthornCity_House2_Text_After | data/maps/BlackthornCity_House2_hns/scripts.inc:47 | px=62
+KO: 야아!\n나랑 바꾼 마임맨\l잘 지내?$
+EN: Hi, how's my old MR MIME doing?$
+
+## BlackthornCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove | data/maps/BlackthornCity_House3_hns/scripts.inc:68 | px=97
+KO: 그러니까...\n그렇지 나는 깜빡할아버지.\p포켓몬의 기술을\n잊게 만들 수 있다네!\p기술을 잊게 할 텐가?$
+EN: Uh…\nOh, yes, I'm the MOVE DELETER.\pI can make POKéMON forget their moves.\pWould you like me to do that?$
+
+## BlackthornCity_MoveDeletersHouse_Text_WhichMonShouldForget | data/maps/BlackthornCity_House3_hns/scripts.inc:75 | px=95
+KO: 어떤 포켓몬으로 할 거니?$
+EN: Which POKéMON should forget a move?$
+
+## BlackthornCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten | data/maps/BlackthornCity_House3_hns/scripts.inc:78 | px=87
+KO: 어느 기술을 잊게 할까?$
+EN: Which move should be forgotten?$
+
+## BlackthornCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove | data/maps/BlackthornCity_House3_hns/scripts.inc:81 | px=86
+KO: {STR_VAR_1}{K_EUNNEUN} 기술을\n하나밖에 익히지 않아서\l잊게 할 수 없구나...$
+EN: {STR_VAR_1} knows only one move\nso it can't be forgotten…$
+
+## BlackthornCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten | data/maps/BlackthornCity_House3_hns/scripts.inc:86 | px=33
+KO: 으음!\n{STR_VAR_1}의\l{STR_VAR_2} 말이지?$
+EN: Hm! {STR_VAR_1}'s {STR_VAR_2}?\nThat move should be forgotten?$
+
+## BlackthornCity_MoveDeletersHouse_Text_MonHasForgottenMove | data/maps/BlackthornCity_House3_hns/scripts.inc:91 | px=44
+KO: 대성공이군!\p{STR_VAR_1}{K_EUNNEUN}\n{STR_VAR_2}{K_EULREUL}\l잊어버렸네!$
+EN: It worked to perfection!\p{STR_VAR_1} has forgotten\n{STR_VAR_2} completely.$
+
+## BlackthornCity_MoveDeletersHouse_Text_ComeAgain | data/maps/BlackthornCity_House3_hns/scripts.inc:97 | px=97
+KO: 기술을 잊게 하고 싶어지면\n나를 기억해 주렴!$
+EN: Come again if there are moves that\nneed to be forgotten.$
+
+## BlackthornCity_MoveDeletersHouse_Text_EggCantForgetMoves | data/maps/BlackthornCity_House3_hns/scripts.inc:101 | px=114
+KO: 뭐야? 그건 알이니까\n아무런 기술도 익히지 않았다...$
+EN: What?\nNo EGG should know any moves.$
+
+## BlackthornCity_MoveDeletersHouse_Text_CantForgetSurf | data/maps/BlackthornCity_House3_hns/scripts.inc:105 | px=96
+KO: 으음!\p{STR_VAR_1}{K_EUNNEUN} 파도타기를\n잊고 싶지 않은 것 같구먼!$
+EN: Hm!\pYour {STR_VAR_1} doesn't seem willing\nto forget SURF.$
+
+## BlackthornCity_MoveRelearnersHouse_Text_SorryCantHelp | data/maps/BlackthornCity_House3_hns/scripts.inc:174 | px=100
+KO: 미안하지만 도와줄 수 없네.$
+EN: Sorry, I can't help you.$
+
+## BlackthornCity_MoveRelearnersHouse_Text_ImTheMoveTutor | data/maps/BlackthornCity_House3_hns/scripts.inc:177 | px=109
+KO: 난 포켓몬 기술마니아.\p포켓몬이 성장해서 배우는\n기술을 모두 알고 있어서\l포켓몬에게 가르쳐줄 수 있어!\p지금 내가 모으고 있는\n하트비늘을 주면\l알고 있는 기술을 가르쳐줄게!$
+EN: I'm the MOVE TUTOR.\pI know all the moves that POKéMON\nlearn--every one of them--and I can\lteach POKéMON those moves.\pI can teach a move to a POKéMON\nof yours if you'd like.\pI'll do it for a HEART SCALE.\nI'm collecting those now.$
+
+## BlackthornCity_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove | data/maps/BlackthornCity_House3_hns/scripts.inc:186 | px=122
+KO: 띠-옹!\n그것은 하트비늘!\p기술을 떠올리게 해도 되는 거지?$
+EN: Oh! That's it! That's an honest to\ngoodness HEART SCALE!\pLet me guess, you want me to teach\na move?$
+
+## BlackthornCity_MoveRelearnersHouse_Text_TutorWhichMon | data/maps/BlackthornCity_House3_hns/scripts.inc:191 | px=84
+KO: 어느 포켓몬으로 할래?$
+EN: Which POKéMON needs tutoring?$
+
+## BlackthornCity_MoveRelearnersHouse_Text_TeachWhichMove | data/maps/BlackthornCity_House3_hns/scripts.inc:194 | px=49
+KO: 어느 기술을\n가르쳐 줄까?$
+EN: Which move should I teach?$
+
+## BlackthornCity_MoveRelearnersHouse_Text_DontHaveMoveToTeachPokemon | data/maps/BlackthornCity_House3_hns/scripts.inc:198 | px=122
+KO: 미안해...\p내가 그 포켓몬에게\n가르쳐줄 수 있는 기술은 없나 봐.$
+EN: Sorry…\pIt doesn't appear as if I have any move\nI can teach that POKéMON.$
+
+## BlackthornCity_MoveRelearnersHouse_Text_HandedOverHeartScale | data/maps/BlackthornCity_House3_hns/scripts.inc:203 | px=88
+KO: {PLAYER}{K_EUNNEUN} 보답으로\n하트비늘을 1장 주었다!$
+EN: {PLAYER} handed over one HEART SCALE\nin exchange.$
+
+## BlackthornCity_MoveRelearnersHouse_Text_ComeBackWithHeartScale | data/maps/BlackthornCity_House3_hns/scripts.inc:207 | px=124
+KO: 떠올리게 하고 싶은 기술이 있으면\n하트비늘을 가지고 와!$
+EN: If your POKéMON need to learn a move,\ncome back with a HEART SCALE.$
+
+## BlackthornCity_MoveRelearnersHouse_Text_CantTeachEgg | data/maps/BlackthornCity_House3_hns/scripts.inc:211 | px=108
+KO: 엥?\n알에게 가르쳐줄 기술은 없어.$
+EN: Hunh? There isn't a single move that\nI can teach an EGG.$
+
+## BlackthornMart_Text_CooltrainerM | data/maps/BlackthornCity_Mart_hns/scripts.inc:12 | px=114
+KO: 프렌들리숍에서 살 수 없지만\n기력의덩어리를 주면\l기절한 포켓몬도 부활한다!\p단지 파워포인트는\n회복되지 않으니까 주의하도록!$
+EN: You can't buy MAX REVIVE, but it\nfully restores a fainted POKéMON.\pBeware--it won't restore PP, the\nPOWER POINTS needed for moves.$
+
+## BlackthornMart_Text_BlackBelt | data/maps/BlackthornCity_Mart_hns/scripts.inc:19 | px=132
+KO: 골드스프레이는\n약한 포켓몬이 접근하지 못하게 하지\p여러 스프레이 중에서도\n제일 오래 효과가 유지된다!$
+EN: MAX REPEL keeps weak POKéMON away\nfrom you.\pIt's the longest lasting of the\nREPEL sprays.$
+
+## BlackthornCity_PokemonCenter1FGentlemanText | data/maps/BlackthornCity_PokemonCenter_hns/scripts.inc:18 | px=110
+KO: 멀리 떨어진 석영고원의\n저편에 있다는 포켓몬리그에는\p전국에서 실력이 있는\n트레이너가 모여든다고 한다.$
+EN: Deep inside far-off INDIGO\nPLATEAU is the POKéMON LEAGUE.\pI hear the best trainers gather\nthere from around the country.$
+
+## BlackthornCity_PokemonCenter1FTwinText | data/maps/BlackthornCity_PokemonCenter_hns/scripts.inc:24 | px=106
+KO: 어떻게든 배우게 하고 싶은 \n기술이 있어서\l깜빡아저씨한테 부탁해서\l비전기술을 잊어버리게 했어!$
+EN: There was this move I just had\nto teach my POKéMON.\pSo I got the MOVE DELETER to make\nit forget an HM move.$
+
+## BlackthornCity_Text_ElmName | data/maps/BlackthornCity_hns/scripts.inc:38 | px=24
+KO: 공박사$
+EN: PROF.ELM$
+
+## BlackthornCity_Text_BaobaCall | data/maps/BlackthornCity_hns/scripts.inc:41 | px=98
+KO: 바오바 원장: {PLAYER}!\p나 바오바 원장일세.\p사파리존이 확장되었다는\n소식을 전하려고 전화했네!\p꼭 놀러 오게나!$
+EN: WARDEN BAOBA: {PLAYER}!\pThis is WARDEN BAOBA.\pI'm calling to tell you that\nthe SAFARI ZONE has expanded!\pPlease come visit!$
+
+## BlackthornCity_Text_ElmCall | data/maps/BlackthornCity_hns/scripts.inc:48 | px=121
+KO: 공박사: 여보세요 {PLAYER}{K_AYA}?\p건네줄 물건이 있단다.\n잠깐 연구소에 와주지 않겠느냐.\p그럼 부탁한다!$
+EN: PROF.ELM: Hello, {PLAYER}?\pI have something here for you.\nCould you swing by my LAB?\pSee you later!$
+
+## BlackthornCity_Text_ClairNotReady | data/maps/BlackthornCity_hns/scripts.inc:181 | px=102
+KO: 우리 체육관 관장 이향님은\n네가 성장하는 모습을\l지켜보고 계셔.\p하지만 배지를 7개 모은\n트레이너하고만 승부하시지.$
+EN: CLAIR, our GYM LEADER, has been\nfollowing your progress.\pHowever, she only battles trainers\nwho already have 7 badges.$
+
+## BlackthornCity_Text_ClairIsIn | data/maps/BlackthornCity_hns/scripts.inc:188 | px=86
+KO: 체육관 관장인 이향님이\n기다리고 계십니다.\p그러나 보통 실력으로는\n이길 수 없을 겁니다.$
+EN: CLAIR, our GYM LEADER, is waiting\nfor you.\pHowever, it would be impossible for\na run-of-the-mill trainer to win.$
+
+## BlackthornCity_Text_ClairIsBeaten | data/maps/BlackthornCity_hns/scripts.inc:194 | px=112
+KO: 이향님에게 이기신 건가요!\n그거 대단하군요...\p목호님 외의 분에게\n지신 것을 본 것은 처음입니다!$
+EN: You defeated CLAIR?\pThat's amazing!\pI've never heard of her losing to\nanyone other than LANCE.$
+
+## BlackthornGrampsRefusesEntryText | data/maps/BlackthornCity_hns/scripts.inc:200 | px=110
+KO: 여기는 선택된 트레이너에게만\n수행이 허락되는 장소\l돌아가 주십시오.$
+EN: No. Only chosen trainers may train\nhere.\pPlease leave.$
+
+## BlackthornGrampsGrantsEntryText | data/maps/BlackthornCity_hns/scripts.inc:205 | px=81
+KO: 손녀인 이향님이\n허락하셨다면\p장로님도\n분명 허락하실 테지...\p자 지나가도 좋습니다.$
+EN: If CLAIR allows it, her grand-\nfather--our MASTER--will also.\pYou may enter.$
+
+## BlackBeltText_VoicesInMyHead | data/maps/BlackthornCity_hns/scripts.inc:212 | px=77
+KO: 우오-옷\n전파 찌릿찌릿이군-!\p응?\n라디오 듣고 있지.$
+EN: Arooo! Voices in my head!\pHuh? I'm listening to my radio!$
+
+## BlackthornCooltrainerF1Text | data/maps/BlackthornCity_hns/scripts.inc:218 | px=95
+KO: 포켓몬의 기술을\n다시 떠올리게 하러 왔니?$
+EN: Are you going to make your POKéMON\nremember some moves?$
+
+## BlackthornYoungsterText | data/maps/BlackthornCity_hns/scripts.inc:222 | px=97
+KO: 드래곤 조련사들은 모두\n이곳 검은먹시티 출신이야.$
+EN: Dragon masters all come from the city\nof BLACKTHORN.$
+
+## BlackthornCity_MeetSantosText | data/maps/BlackthornCity_hns/scripts.inc:226 | px=87
+KO: 토영: ... ... ...\p난 요일남매의 토영...\p어느 요일인지 맞혀봐...$
+EN: SANTOS: …\pI'm SANTOS of the weekday family.\pTake a guess.$
+
+## BlackthornCity_SantosGivesGiftText | data/maps/BlackthornCity_hns/scripts.inc:231 | px=44
+KO: 이걸 줄게...$
+EN: You can have this…$
+
+## BlackthornCity_SantosGaveGiftText | data/maps/BlackthornCity_hns/scripts.inc:234 | px=111
+KO: 토영: ... ... ...\p저주의부적...\p고스트타입 기술이 강해진다...\n네가 놀랄 정도로...$
+EN: SANTOS: …\pSPELL TAG…\pGHOST-type moves get stronger…\pIt will frighten you…$
+
+## BlackthornCity_SantosSaturdayText | data/maps/BlackthornCity_hns/scripts.inc:240 | px=82
+KO: 토영: ... ... ...\p다음 토요일에\n다시 만나자...\p더 줄 선물은 없지만...$
+EN: SANTOS: …\pSee you again on another Saturday…\pI won't have any more gifts…$
+
+## BlackthornCity_SantosNopeText | data/maps/BlackthornCity_hns/scripts.inc:246 | px=49
+KO: 토영: 아니야.$
+EN: SANTOS: No.$
+
+## BlackthornCooltrainerF2Text | data/maps/BlackthornCity_hns/scripts.inc:249 | px=124
+KO: 흠!\n얼음샛길을 지나온 거니!\p너 포켓몬 트레이너로서\n제법 좋은 실력을 갖추고 있구나!!$
+EN: Wow, you came through the ICE PATH?\pYou must be a real hotshot trainer!$
+
+## BlackthornCitySignText | data/maps/BlackthornCity_hns/scripts.inc:255 | px=78
+KO: 여기는 검은먹시티\n조용한 산골짜기 마을$
+EN: BLACKTHORN CITY\pA Quiet Mountain Retreat$
+
+## BlackthornGymSignText | data/maps/BlackthornCity_hns/scripts.inc:259 | px=110
+KO: 검은먹시티 포켓몬체육관\n관장 이향\l성스러운 드래곤포켓몬 조련사$
+EN: BLACKTHORN CITY POKéMON GYM\nLEADER: CLAIR\pThe Blessed User of Dragon POKéMON$
+
+## BlackthornCity_Text_MoveDeletersHouseSign | data/maps/BlackthornCity_hns/scripts.inc:264 | px=54
+KO: 기술 형제의 집$
+EN: MOVE BROS' HOUSE$
+
+## BlackthornCity_Text_DragonDenSign | data/maps/BlackthornCity_hns/scripts.inc:267 | px=57
+KO: 이 앞은 용의 굴$
+EN: DRAGON'S DEN AHEAD$
+
+## BurnedTower_1FEusineIntroText | data/maps/BurnedTower_1F_hns/scripts.inc:51 | px=113
+KO: 수호: 나는 수호라고 해.\p스이쿤이라는 포켓몬을\n찾아 여행하고 있어.\p너는...?\p{PLAYER}{K_I}라고 하는구나.\n잘 부탁해!\p여기는 스이쿤이 있다고 들어서\n왔는데...\p대체 어디 있는 걸까?$
+EN: EUSINE: My name's EUSINE.\pI'm on the trail of a POKéMON\ncalled SUICUNE.\pAnd you are...?\p{PLAYER}? Glad to meet you!\pI heard SUICUNE might be in\nthis BURNED TOWER, so I came\lto check it out.\pBut where exactly could it be?$
+
+## BurnedTower_1FEusineText | data/maps/BurnedTower_1F_hns/scripts.inc:86 | px=86
+KO: 수호: 이 불탄탑에\n스이쿤이 있다고 들어서\l조사하러 왔어.\p대체 어디 있는 걸까?$
+EN: EUSINE: I heard SUICUNE might\nbe in this BURNED TOWER, so I\lcame to check it out.\pBut where exactly could it be?$
+
+## BurnedTower_1FMortyText | data/maps/BurnedTower_1F_hns/scripts.inc:92 | px=100
+KO: 유빈: 인주의 체육관 관장은\n스이쿤 앤테이 라이코라는\l전설의 포켓몬에 대해\l알아두지 않으면 안 돼.\p수호가 여기 와 있어서\n같이 이 탑을\l조사하기로 했어.$
+EN: MORTY: ECRUTEAK's GYM LEADER\nhas to study what are said to\lbe the legendary POKéMON--\lSUICUNE, ENTEI and RAIKOU.\pEUSINE is here, so I've\ndecided to investigate the\lTOWER with him.$
+
+## BurnedTowerSilver_BeforeText | data/maps/BurnedTower_1F_hns/scripts.inc:153 | px=97
+KO: ..............................\p...아 너냐.\p여기에 전설의 포켓몬이\n산다길래 찾아왔는데.\p아무것도 없잖아!\p이런 곳까지 힘들게 왔는데\n아무것도 없다니\l말도 안 돼!\p전부 네 탓이야!$
+EN: ..............................\p...Oh, it's you.\pI came looking for some\nlegendary POKéMON they say\lroost here.\pBut there's nothing here!\pNothing, after all the effort\nof coming to this dump?\lNo way!\pIt's all your fault!$
+
+## BurnedTowerSilver_WinText | data/maps/BurnedTower_1F_hns/scripts.inc:164 | px=105
+KO: ...흥!\p내가 진 건 포켓몬이\n터무니없이 약하기 때문이야.\p한심하군.$
+EN: ...Humph!\pI only lost because my\nPOKéMON are incredibly weak.\pHow pathetic.$
+
+## BurnedTowerSilver_AfterText1 | data/maps/BurnedTower_1F_hns/scripts.inc:170 | px=94
+KO: {RIVAL}: 뭐 상관없어.\p너한테 전설의 포켓몬이\n잡힐 리가 없으니까$
+EN: ...Aw, whatever.\pYou'd never be able to catch\na legendary POKéMON anyway.$
+
+## BurnedTowerSilver_AfterText2 | data/maps/BurnedTower_1F_hns/scripts.inc:180 | px=113
+KO: 흥!\p구멍에 빠지다니\n대체 뭘 하는 거냐? 바보 같군!\p꼴좋다!$
+EN: Humph!\pWhat are you doing falling\ninto a hole? Some genius!\pServes you right!$
+
+## BurnedTower_Text_NardSeen | data/maps/BurnedTower_1F_hns/scripts.inc:196 | px=94
+KO: 걱정하지마!\n우리 불놀이꾼은\l누구보다도 불의 무서움을\l잘 알고 있지!$
+EN: Don't worry!\pWe fire-breathers know the true\npower of fire better than anyone!$
+
+## BurnedTower_Text_NardBeaten | data/maps/BurnedTower_1F_hns/scripts.inc:201 | px=73
+KO: 뜨거운 승부 고맙다.$
+EN: Thanks for such a heated battle!$
+
+## BurnedTower_Text_NardAfter | data/maps/BurnedTower_1F_hns/scripts.inc:203 | px=73
+KO: 이 탑이 불탄 건\n번개 때문이지.\p내가 뿜는 불꽃 따윈\n작고 하찮은 거야...$
+EN: The reason this tower's burned is\nthat it was hit by lightning.\pThe fire I'm breathing is tiny\nin comparison...$
+
+## BurnedTower_Text_RichardoSeen | data/maps/BurnedTower_1F_hns/scripts.inc:209 | px=104
+KO: 불탄탑에서\n도둑질 연습을 하고 있어!\p착한 아이는 흉내내지 말 것!$
+EN: I'm practicing my stealing in the\nBURNED TOWER! Don't try\lthis at home!$
+
+## BurnedTower_Text_RichardoBeaten | data/maps/BurnedTower_1F_hns/scripts.inc:213 | px=49
+KO: 푸우우우우...$
+EN: Pfffffffffffffff.$
+
+## BurnedTower_Text_RichardoAfter | data/maps/BurnedTower_1F_hns/scripts.inc:215 | px=78
+KO: 범죄자의 삶은 나한테\n맞지 않는 걸지도...$
+EN: Maybe a life of crime isn't for\nme...$
+
+## BurnedTowerB1FEusineText | data/maps/BurnedTower_B1F_hns/scripts.inc:186 | px=133
+KO: 수호: 놀랐어!\p엄청난 기세로\n스이쿤이 눈앞을 지나갔어!\p10년 가까이 스이쿤을 쫓아다녔지만\n이렇게 가까이서\l스이쿤을 본 건 처음이야!\p감동인걸!\p{PLAYER}{K_AYA}\n모두 네 덕분이야!\p고마워!\p인주의 전설의 포켓몬들은\n선택한 사람을 가까이 오게 해서\l시험한다고 들었어.\p나는 스이쿤을 쫓아가겠어.\p{PLAYER}{K_AYA}\n또 만나자!\p그럼 안녕!$
+EN: EUSINE: I'm shocked!\pSUICUNE raced by like a blur,\nright in front of my eyes!\pFor ten years I chased\nSUICUNE, and I finally got to\lsee it.\pI'm all choked up!\p{PLAYER}, I owe this all to you!\pThank you!\pI heard that the legendary\nPOKéMON of ECRUTEAK test\lchosen humans by allowing them\lto get close.\pI'm going to track SUICUNE.\p{PLAYER}, let's meet again!\pFarewell!$
+
+## CeladonMansion_Text_Manager | data/maps/CeladonCity_Apartments_1F_hns/scripts.inc:12 | px=94
+KO: 포켓몬에 둘러싸여 있으면\n혼자 살아도...\l쓸쓸하지 않아...\p우리 집 나옹이는...\n가끔씩 돈을 주워온단다!$
+EN: My dear POKéMON keep me company,\nso I don't ever feel lonely.\pMEOWTH even brings money home.$
+
+## CeladonMansion_Text_ManagersSuiteSign | data/maps/CeladonCity_Apartments_1F_hns/scripts.inc:19 | px=44
+KO: 무지개맨션\n... 관리인실$
+EN: CELADON MANSION MANAGER'S SUITE$
+
+## GameFreak_Text_GraphicArtist | data/maps/CeladonCity_Apartments_3F_hns/scripts.inc:39 | px=85
+KO: 나는 그래픽 디자이너!\n너를 그린 것은 나란다!$
+EN: I'm the GRAPHIC ARTIST.\pI drew you!$
+
+## GameFreak_Text_Programmer | data/maps/CeladonCity_Apartments_3F_hns/scripts.inc:57 | px=110
+KO: 나?\n프로그래머다! 슬롯머신 하자!$
+EN: Who, me? I'm the PROGRAMMER.\pPlay the slot machines!$
+
+## GameFreak_Text_CharacterDesigner | data/maps/CeladonCity_Apartments_3F_hns/scripts.inc:61 | px=58
+KO: 쌍둥이 귀엽지!\p규리씨도 크-!\p참지 못 하겠어!$
+EN: Aren't the TWINS adorable?\pJASMINE's pretty too.\pOh, I love them!$
+
+## CeladonMansion3F_Text_DevRoomSign | data/maps/CeladonCity_Apartments_3F_hns/scripts.inc:66 | px=84
+KO: GAME FREAK 개발실$
+EN: GAME FREAK DEVELOPMENT ROOM$
+
+## CeladonMansion3F_Text_Drawing | data/maps/CeladonCity_Apartments_3F_hns/scripts.inc:69 | px=105
+KO: 아름다운 그림이 그려져 있다\n...매력적인 여자아이다!$
+EN: It's a detailed drawing of a\npretty girl.$
+
+## CeladonMansion3F_Text_GameProgram | data/maps/CeladonCity_Apartments_3F_hns/scripts.inc:73 | px=101
+KO: 게임 프로그램이다!\n망가지니까 건드리면 안 돼!$
+EN: It's the game program. Messing\nwith it could put a bug in the\ngame!$
+
+## CeladonMansionRoof_Text_Fisher | data/maps/CeladonCity_Apartments_RoofDay_hns/scripts.inc:26 | px=108
+KO: 나 높은 곳 아주 좋아해!\p이렇게 높은 곳을 좋아하는 건\n나와 연기 정도일까-$
+EN: High places--I do love them so!\pI'd say the only thing that loves\nheights as much as me is smoke!$
+
+## CeladonMansionRoof_Text_Graffiti | data/maps/CeladonCity_Apartments_RoofDay_hns/scripts.inc:31 | px=90
+KO: 벽에 낙서가 되어 있다...\p{PLAYER}{K_EUNNEUN}\n콧수염을 그려 넣었다!$
+EN: There's graffiti on the wall…\p{PLAYER} added a moustache!$
+
+## CeladonMansionRoofHouse_Text_PharmacistIntro | data/maps/CeladonCity_Apartments_RoofHouse_hns/scripts.inc:30 | px=109
+KO: 내가 지금까지 아껴 놓은\n무서-운 이야기를 들려주지...$
+EN: Let me recount a terrifying tale…$
+
+## CeladonMansionRoofHouse_Text_PharmacistNotNight | data/maps/CeladonCity_Apartments_RoofHouse_hns/scripts.inc:34 | px=81
+KO: ...어이쿠!\n밝을 때 이야기를 하면\l전혀 재미없잖아!\p태양이 지면 와!$
+EN: Then again, it's not as scary\nwhile it's still light outside.\pCome back after sunset, OK?$
+
+## CeladonMansionRoofHouse_Text_PharmacistStory | data/maps/CeladonCity_Apartments_RoofHouse_hns/scripts.inc:40 | px=98
+KO: 어떤 남자아이가 새\n자전거를 선물 받았다...\p남자아이는 기뻐서\n바로 놀러 갔다...\p정신을 차리고 보니\n주변은 깜깜한 어둠...\p자전거에 열중해서\n날이 저무는 것도\l전혀 눈치채지 못했다...\p그런데 갑자기!\p자전거의 스피드가\n덜컥 느려졌다!\l페달이 무거워졌다!\p페달을 멈추자\n자전거가 뒤로 미끄러졌다!\p그것은 마치\n저주의 자전거가\l남자아이를 지옥 끝으로\l데려가려고 하는 것처럼...\p...... ...... ......\p꺄-----악!!\p그곳은 사이클링 로드의\n오르막이었다!\p...자!\n내 이야기는 여기까지!\p이야기를 들어준 너에게\n이걸 줄게! 기술머신82!$
+EN: Once upon a time, there was a\nlittle boy who was given a new\lBICYCLE…\pHe wanted to try it right away…\pHe was having so much fun that\nhe didn't notice the sun had set…\pWhile riding home in the pitch-\nblack night, the bike suddenly\lslowed!\pThe pedals became heavy!\pWhen he stopped pedaling, the\nbike began slipping backwards!\pIt was as if the bike were cursed\nand trying to drag him into\loblivion!\p…\p…\pSHRIEEEEK!\pThe boy had been riding uphill on\nCYCLING ROAD!\p…\nBa-dum ba-dum!\pFor listening so patiently, you\nmay take this--TM82!$
+
+## CeladonMansionRoofHouse_Text_PharmacistCurse | data/maps/CeladonCity_Apartments_RoofHouse_hns/scripts.inc:69 | px=132
+KO: 기술머신82는 잠꼬대!\p잠들어 있을 때\n아무 기술이나 하나 사용할 수 있지.\p하지만 그 무서운 이야기를 들었으니\n잠이 잘 올지는 모르겠구나!$
+EN: TM82 is SLEEP TALK.\pIt will allow your POKéMON to use\na random move while asleep.\pBut good luck sleeping after that\nterrifying tale!$
+
+## CeladonDeptStore_Text_1FReceptionist | data/maps/CeladonCity_DepartmentStore_1F_hns/scripts.inc:21 | px=114
+KO: 어서 오세요!\n무지개백화점에 잘 오셨습니다!\p각 플로어 안내는\n벽의 보드를 봐 주십시오!$
+EN: Hello! Welcome to CELADON DEPT.\nSTORE!\pThe directory is on the wall.$
+
+## CeladonDeptStore_Text_1FGentleman | data/maps/CeladonCity_DepartmentStore_1F_hns/scripts.inc:27 | px=81
+KO: 자매점\n금빛백화점에 맞추어\l이 백화점도\l새로 단장한 듯하구나.$
+EN: This DEPT.STORE is part of the same\nchain as the one in GOLDENROD CITY.\pThey were both renovated at the same\ntime.$
+
+## CeladonDeptStore_Text_1FTeacher | data/maps/CeladonCity_DepartmentStore_1F_hns/scripts.inc:33 | px=52
+KO: 처음 왔지만...\n아주 커서\l헤맬 것 같아!$
+EN: This is my first time here.\pIt's so big…\pI'm afraid I'll get lost.$
+
+## CeladonDeptStore_Text_1FDirectory | data/maps/CeladonCity_DepartmentStore_1F_hns/scripts.inc:38 | px=79
+KO: 1층: 서비스 카운터\n2층: 트레이너숍\l3층: 기술머신숍\l4층: 와이즈맨 기프트\l5층: 드럭스토어\l6층: 휴식의 장$
+EN: 1F: SERVICE COUNTER\p2F: TRAINER'S MARKET\p3F: TM SHOP\p4F: WISEMAN GIFTS\p5F: DRUG STORE\p6F: ROOFTOP SQUARE$
+
+## CeladonDeptStore2F_Text_PokefanM | data/maps/CeladonCity_DepartmentStore_2F_hns/scripts.inc:17 | px=76
+KO: 이 나이에\n아들의 영향을 받아\l트레이너가 됐는데...\p편리한 도구가\n많이 있구나-$
+EN: I just recently became a trainer.\pMy son encouraged me to do it.\pI'm impressed by the selection of\nconvenient items.$
+
+## CeladonDeptStore2F_Text_Youngster | data/maps/CeladonCity_DepartmentStore_2F_hns/scripts.inc:24 | px=97
+KO: 아빠는 좀처럼\n도구의 이름과 쓰는 방법을\l외우지 않아-$
+EN: My dad's having a hard time\nlearning the names of items and\lhow they are supposed to be used…$
+
+## CeladonDeptStore2F_Text_Directory | data/maps/CeladonCity_DepartmentStore_2F_hns/scripts.inc:29 | px=82
+KO: 트레이너 상품이 가득!\n2층: 트레이너숍$
+EN: Top Grade Items for Trainers!\p2F: TRAINER'S MARKET$
+
+## CeladonDeptStore3F_Text_Youngster | data/maps/CeladonCity_DepartmentStore_3F_hns/scripts.inc:45 | px=68
+KO: 어느 포켓몬에게\n기술머신을 쓸까...\l우- 망설여져-$
+EN: I can't decide which POKéMON I\nshould use this TM on…$
+
+## CeladonDeptStore3F_Text_GameboyKid1 | data/maps/CeladonCity_DepartmentStore_3F_hns/scripts.inc:50 | px=105
+KO: 얼라리!\n업그레이드를 지니게 한 채로\l교환해 버렸어!$
+EN: Uh-oh! I traded my POKéMON without\nremoving the UPGRADE from it.$
+
+## CeladonDeptStore3F_Text_GameboyKid2 | data/maps/CeladonCity_DepartmentStore_3F_hns/scripts.inc:55 | px=112
+KO: 신난다-!\n드디어 폴리곤을 받을 수 있어!\p나 슬롯머신이 서투니까\n동전이 모이지 않았어...\p...아?\p전송된 폴리곤이\n다른 포켓몬으로!?$
+EN: Yeah! I'm finally getting a\nPORYGON!\pI'm no good at the slots, so I\ncould never get enough coins…\p…Huh?\pThe traded PORYGON turned into a\ndifferent POKéMON!$
+
+## CeladonDeptStore3F_Text_SuperNerd | data/maps/CeladonCity_DepartmentStore_3F_hns/scripts.inc:64 | px=90
+KO: 기술머신숍에서는\n희귀-한 것을 팔고 있어.$
+EN: The TM SHOP sells some rare moves.$
+
+## CeladonDeptStore3F_Text_Directory | data/maps/CeladonCity_DepartmentStore_3F_hns/scripts.inc:68 | px=117
+KO: 3층: 기술머신 숍\p당신의 포켓몬을 강하게 만들자!$
+EN: 3F: TM SHOP\pMake Your POKéMON Stronger!$
+
+## CeladonDeptStore4F_Text_SuperNerd | data/maps/CeladonCity_DepartmentStore_4F_hns/scripts.inc:15 | px=110
+KO: 여자친구에게 메일을 보내려고\n파도타기 메일을 사러 왔어.\p뭐 품절이라고?$
+EN: I'm here to buy SURF MAIL to send\nto my girlfriend.\pWait, they're out of stock?$
+
+## CeladonDeptStore4F_Text_Youngster | data/maps/CeladonCity_DepartmentStore_4F_hns/scripts.inc:20 | px=89
+KO: 러브리 메일은\n이곳에서만 살 수 있지!\p적어도 전에는 그랬어.\n지금은 품절이라고 하네.$
+EN: This is the only place where you\ncan buy LOVELY MAIL.\pAt least it was. They are saying\nthey are out of stock.$
+
+## CeladonDeptStore4F_Text_Directory | data/maps/CeladonCity_DepartmentStore_4F_hns/scripts.inc:26 | px=79
+KO: 정성을 담은 선물\n4층: 와이즈맨 기프트$
+EN: Express Yourself With Gifts!\p4F: WISEMAN GIFTS$
+
+## CeladonDeptStore_Text_5FReceptionistOhYourMon | data/maps/CeladonCity_DepartmentStore_5F_hns/scripts.inc:32 | px=63
+KO: 어서오세요!\p어머 네 포켓몬...$
+EN: Hello. Oh, your POKéMON…$
+
+## CeladonDeptStore_Text_5FReceptionistWait | data/maps/CeladonCity_DepartmentStore_5F_hns/scripts.inc:36 | px=70
+KO: 잠깐 그 기술머신은\n이미 줬잖아!$
+EN: Wait, I already gave you that TM!$
+
+## CeladonDeptStore_Text_5FReceptionistPutInSomeMoreEffort | data/maps/CeladonCity_DepartmentStore_5F_hns/scripts.inc:40 | px=122
+KO: 흐음...\n나쁘지는 않지만 좋지도 않군요...\p어버이 트레이너인 당신의\n노력이 필요하겠습니다!$
+EN: Hmm…\nIt's not bad, but it's also not good.\pYou, as the TRAINER, need to put in\nsome more effort.$
+
+## CeladonDeptStore_Text_5FReceptionistItLooksEvilHowAboutThisTM | data/maps/CeladonCity_DepartmentStore_5F_hns/scripts.inc:46 | px=89
+KO: 어쩐지 눈빛이 나쁘구나.\n그런 포켓몬에게는\l이 기술머신 어떨까?$
+EN: It looks evil. How about this TM\nfor it?$
+
+## CeladonDeptStore5_Text_Falkner | data/maps/CeladonCity_DepartmentStore_5F_hns/scripts.inc:77 | px=97
+KO: 비상: {PLAYER}.\n여기서 만날 줄은 몰랐어.\p새포켓몬에게 줄\n도구를 고르고 있어.\p다시 승부하고 싶으면\n노랑시티 격투도장으로 와.$
+EN: {PLAYER}. I didn't expect to see\nyou here.\pI'm picking up gear for my\nbird POKéMON.\pIf you want to face me again, I'll\nbe at the DOJO in SAFFRON CITY.$
+
+## CeladonDeptStore5F_Text_Gentleman | data/maps/CeladonCity_DepartmentStore_5F_hns/scripts.inc:85 | px=86
+KO: 포켓몬의 능력을 높이는\n도구를 사고 싶은데...\l으음... 돈이 부족해!$
+EN: I want to buy some items that\nraise POKéMON stats, but I don't\lhave enough money…$
+
+## CeladonDeptStore5F_Text_Sailor | data/maps/CeladonCity_DepartmentStore_5F_hns/scripts.inc:90 | px=113
+KO: 기술 포인트의 최대치를 높이는\n포인트업을 가지고 싶은데\l가게에서는 팔지 않아.\l도구 어쩌구 하면서!$
+EN: I want PP UP, so I can raise the\nPP of moves. But you can't buy it…$
+
+## CeladonDeptStore5F_Text_Teacher | data/maps/CeladonCity_DepartmentStore_5F_hns/scripts.inc:96 | px=95
+KO: 도구를 쓰면\n포켓몬이 기뻐해!\l싫어하는 도구도 있지만...$
+EN: Using items on them makes POKéMON\nhappy.\pThey hate certain items, though…$
+
+## CeladonDeptStore5F_Text_Directory | data/maps/CeladonCity_DepartmentStore_5F_hns/scripts.inc:101 | px=63
+KO: 5층: 약품 스토어$
+EN: 5F: DRUG STORE$
+
+## CeladonDeptStore6F_Text_SuperNerd | data/maps/CeladonCity_DepartmentStore_RoofDay_hns/scripts.inc:42 | px=122
+KO: 경품 추첨이 있는 자동판매기라...\p요즘은 좀처럼\n보기 힘들지.$
+EN: A vending machine with a prize\nroulette…\pYou never see those anymore.$
+
+## CeladonDeptStore6F_Text_Youngster | data/maps/CeladonCity_DepartmentStore_RoofDay_hns/scripts.inc:47 | px=106
+KO: 저기- 들어봐-!\n여기 게임이 없어-\l나 게임 하면서 놀고 싶은데-$
+EN: Aww! There's no games here!\pI wanted to play…$
+
+## CeladonDeptStore6F_Text_Directory | data/maps/CeladonCity_DepartmentStore_RoofDay_hns/scripts.inc:52 | px=94
+KO: 6층: 휴식의 장\n자동판매기에서 잠시 쉬기$
+EN: 6F: ROOFTOP SQUARE VENDING\nMACHINES$
+
+## CeladonGameCorner_Text_PokefanM | data/maps/CeladonCity_GameCorner_hns/scripts.inc:88 | px=120
+KO: 이곳의 슬롯머신은 전부\n최신형이란다!\l진짜 재미있어서 참을 수 없단다!$
+EN: The slot machines are all state\nof the art.$
+
+## CeladonGameCorner_Text_Teacher | data/maps/CeladonCity_GameCorner_hns/scripts.inc:93 | px=70
+KO: 이거야 이 기계.\p어제 전혀 동전을\n내지 않았기 때문에\l오늘은 꼭 될 거야!$
+EN: It's this machine I want.\pIt cleaned me out yesterday, so it\nshould pay out today.$
+
+## CeladonGameCorner_Text_Fisher1 | data/maps/CeladonCity_GameCorner_hns/scripts.inc:104 | px=114
+KO: 으하하하!\p코인이 끊임없이 쏟아지는구나!\p응? 왜 그러니 꼬마야?\n너도 하고 싶으냐?\p내 행운을 나누어 주마!$
+EN: Gahahaha!\pThe coins just keep coming in!\pHm? What, kid? You want to play?\pI'll share my luck with you!$
+
+## CeladonGameCorner_Text_Fisher2 | data/maps/CeladonCity_GameCorner_hns/scripts.inc:111 | px=105
+KO: 캬하핫!\p다른 사람에게 친절을 베풀면\n기분이 좋단다-!$
+EN: Gahahaha!\pIt makes me feel good to do nice\nthings for other people!$
+
+## CeladonGameCorner_Text_GymGuide | data/maps/CeladonCity_GameCorner_hns/scripts.inc:116 | px=111
+KO: 오오!\n미래의 챔피언!\l슬롯머신을 할 거니?\p나도 경품의 포켓몬을\n노리고 있지만...\l어찌 잘 동전이 모이질 않아서.$
+EN: Hey! CHAMP in making!\pAre you playing the slots too?\pI'm trying to get enough coins for\na prize POKéMON.\pBut I don't have enough coins yet…$
+
+## CeladonGameCorner_Text_PokefanF | data/maps/CeladonCity_GameCorner_hns/scripts.inc:124 | px=113
+KO: 룰렛이라…\p슬롯보다 확률을 따지기 쉬워서\n나는 룰렛이 더 좋아.\p하지만 배당은 훨씬 적지.$
+EN: Roulette…\pI prefer it over the slots because\nit's easier to figure the odds.\pBut the payout is much lower.$
+
+## CeladonGameCorner_Text_Gramps | data/maps/CeladonCity_GameCorner_hns/scripts.inc:130 | px=87
+KO: 음… 파란색에 전부 걸면\n확률은 더 좋겠지만…\l어떻게 할까?$
+EN: Hmmm… The odds are surely\nbetter putting it all on blue,\lbut… what to do?$
+
+## CeladonGameCorner_Text_Woman | data/maps/CeladonCity_GameCorner_hns/scripts.inc:135 | px=74
+KO: 계속 이기기만 하네!$
+EN: I can't stop winning!$
+
+## CeladonCity_Gym_Text_ErikaBeforeBattle | data/maps/CeladonCity_Gym_hns/scripts.inc:33 | px=93
+KO: 민화: 안-녕...\n오늘도 좋은 날씨네요.\p무심코 꾸벅꾸벅\n잠들어 버릴 것 같아요...\p저는 무지개체육관의\n민화랍니다.\p...어머\n당신 성도 분이세요?\l처음 뵙겠습니다!\p저와 시합을 하고 싶군요.\p좋아요.\n하지만 저는 지지 않아요!$
+EN: ERIKA: Hello… Lovely weather,\nisn't it? It's so pleasant…\p…I'm afraid I may doze off…\pMy name is ERIKA. I am the LEADER\nof CELADON GYM.\p…Oh? All the way from JOHTO, you\nsay? How nice…\pOh. I'm sorry, I didn't realize\nthat you wished to challenge me.\pVery well, but I shall not lose.$
+
+## CeladonCity_Gym_Text_ErikaBeaten | data/maps/CeladonCity_Gym_hns/scripts.inc:47 | px=59
+KO: 민화: 졌네요\n강하시군요...\p이 무지개배지를\n드리겠어요.$
+EN: ERIKA: Oh! I concede defeat…\pYou are remarkably strong…\pI shall give you RAINBOWBADGE…$
+
+## CeladonCity_Gym_Text_PlayerReceivedRainbowBadge | data/maps/CeladonCity_Gym_hns/scripts.inc:53 | px=79
+KO: {PLAYER}{K_EUNNEUN}\n무지개배지를 받았다!$
+EN: {PLAYER} received RAINBOWBADGE.$
+
+## CeladonCity_Gym_Text_Erika_GiveTM | data/maps/CeladonCity_Gym_hns/scripts.inc:57 | px=116
+KO: 민화: 멋있는 시합이었어요.\n저 아주 감동했어요.\p특별히 이 기술머신을 드리지요.$
+EN: ERIKA: That was a delightful\nmatch.\pI felt inspired. Please, I wish\nyou to have this TM.$
+
+## CeladonCity_Gym_Text_Erika_ExplainTM | data/maps/CeladonCity_Gym_hns/scripts.inc:62 | px=113
+KO: 기가드레인이라고 하는\n매우 무서운 기술이랍니다!\p상대에게 입힌 데미지의 절반을\n자신의 체력과 바꾼답니다.\p괜찮으시다면 사용해 보세요…$
+EN: It is GIGA DRAIN.\pIt is a wonderful move that\ndrains half the damage it inflicts\lto heal your POKéMON.\pPlease use it if it pleases you…$
+
+## CeladonCity_Gym_Text_ErikaAfterBattle | data/maps/CeladonCity_Gym_hns/scripts.inc:69 | px=89
+KO: 민화: 진다는 건\n분하군요...\p그래도 강한 분이 계셔서\n자극이 된답니다.$
+EN: ERIKA: Losing leaves a bitter\naftertaste…\pBut knowing that there are strong\ntrainers spurs me to do better…$
+
+## CeladonCity_Gym_Text_LassMichelleSeen | data/maps/CeladonCity_Gym_hns/scripts.inc:95 | px=78
+KO: 뭐야 당신?\n여자만 있는 체육관이\l그렇게 신기해?$
+EN: Do you think a girls-only GYM is\nrare?$
+
+## CeladonCity_Gym_Text_LassMichelleBeaten | data/maps/CeladonCity_Gym_hns/scripts.inc:100 | px=39
+KO: 아앙 분해!$
+EN: Oh, bleah!$
+
+## CeladonCity_Gym_Text_LassMichelleAfter | data/maps/CeladonCity_Gym_hns/scripts.inc:103 | px=82
+KO: 잠깐 방심했을 뿐이야!$
+EN: I just got careless, that's all!$
+
+## CeladonCity_Gym_Text_PicnickerTanyaSeen | data/maps/CeladonCity_Gym_hns/scripts.inc:112 | px=74
+KO: 어머 대결이야?\n조금 무섭지만 좋아!$
+EN: Oh, a battle? That's kind of scary,\nbut OK!$
+
+## CeladonCity_Gym_Text_PicnickerTanyaBeaten | data/maps/CeladonCity_Gym_hns/scripts.inc:116 | px=63
+KO: 어머, 이게 다야?$
+EN: Oh, that's it?$
+
+## CeladonCity_Gym_Text_PicnickerTanyaAfter | data/maps/CeladonCity_Gym_hns/scripts.inc:119 | px=108
+KO: 엣 그렇게 많이 배지를 가지고\n있다면 이길 수 없지.$
+EN: Oh, look at all your BADGES. No\nwonder I couldn't win!$
+
+## CeladonCity_Gym_Text_BeautyJuliaSeen | data/maps/CeladonCity_Gym_hns/scripts.inc:128 | px=114
+KO: 엥? 꽃이랑 나\n어느 쪽을 정신없이 보고 있니?$
+EN: Were you looking at these flowers\nor at me?$
+
+## CeladonCity_Gym_Text_BeautyJuliaBeaten | data/maps/CeladonCity_Gym_hns/scripts.inc:132 | px=28
+KO: 에에엥!$
+EN: How annoying!$
+
+## CeladonCity_Gym_Text_BeautyJuliaAfter | data/maps/CeladonCity_Gym_hns/scripts.inc:135 | px=90
+KO: 어떻게 해야 민화님같이\n품위 있게 될 수 있을까?$
+EN: How do I go about becoming\nladylike like ERIKA?$
+
+## CeladonCity_Gym_Text_TwinsJoAndZoe1Seen | data/maps/CeladonCity_Gym_hns/scripts.inc:150 | px=90
+KO: 민화님께 배운\n포켓몬 기술을 보여줄게!$
+EN: We'll show you POKéMON moves that\nERIKA taught us!$
+
+## CeladonCity_Gym_Text_TwinsJoAndZoe1Beaten | data/maps/CeladonCity_Gym_hns/scripts.inc:154 | px=39
+KO: 어머 졌네!$
+EN: Oh… We lost…$
+
+## CeladonCity_Gym_Text_TwinsJoAndZoe1After | data/maps/CeladonCity_Gym_hns/scripts.inc:157 | px=66
+KO: 민화 언니가\n복수를 할 거예요!$
+EN: ERIKA will get you back for us!$
+
+## CeladonCity_Gym_Text_TwinsJoAndZoe2Seen | data/maps/CeladonCity_Gym_hns/scripts.inc:161 | px=62
+KO: 마미: 민화언니는\n우리가 지켜요!$
+EN: We're going to protect ERIKA!$
+
+## CeladonCity_Gym_Text_TwinsJoAndZoe2Beaten | data/maps/CeladonCity_Gym_hns/scripts.inc:165 | px=82
+KO: 으-음 이길 수가 없어.$
+EN: We couldn't win…$
+
+## CeladonCity_Gym_Text_TwinsJoAndZoe2After | data/maps/CeladonCity_Gym_hns/scripts.inc:168 | px=43
+KO: 민화 언니는\n더 강해요!$
+EN: ERIKA is much, much stronger!$
+
+## CeladonCity_Gym_Text_GymStatue | data/maps/CeladonCity_Gym_hns/scripts.inc:184 | px=91
+KO: 무지개시티 포켓몬체육관\p체육관 관장 민화\n인정 트레이너!\l그린 레드$
+EN: CELADON POKéMON GYM\nLEADER: ERIKA\pWINNING TRAINERS:\n{RIVAL}$CELADON POKéMON GYM\nLEADER: ERIKA\pWINNING TRAINERS:\nBLUE, RED$
+
+## CeladonCity_Gym_Text_GymStatuePlayerWon | data/maps/CeladonCity_Gym_hns/scripts.inc:190 | px=91
+KO: 무지개시티 포켓몬체육관\n체육관 관장 민화\p인정 트레이너!\n그린, 레드, {PLAYER}$
+EN: CELADON POKéMON GYM\nLEADER: ERIKA\pWINNING TRAINERS:\n{RIVAL}, {PLAYER}$CELADON POKéMON GYM\nLEADER: ERIKA\pWINNING TRAINERS:\nBLUE, RED, {PLAYER}$
+
+## CeladonCity_House1_Text_ChefEatathon | data/maps/CeladonCity_House1_hns/scripts.inc:56 | px=100
+KO: 어서 오세요-!\p...라고 말하고 싶지만\n지금 대식가콘테스트를\l하는 중이야.\p괜찮으면 선수들이\n먹는 모습을 견학하고 가렴.$
+EN: Hi!\pWe're holding an eatathon contest.\pWe can't serve you right now.\nSorry.$
+
+## CeladonCity_House1_Text_Fisher1Snarfle | data/maps/CeladonCity_House1_hns/scripts.inc:64 | px=45
+KO: 와구와구...!$
+EN: …Snarfle, chew…$
+
+## CeladonCity_House1_Text_Fisher1Concentration | data/maps/CeladonCity_House1_hns/scripts.inc:67 | px=47
+KO: 말 걸지 마!\n김 빠지잖아!$
+EN: Don't talk to me!\pYou'll break my concentration!$
+
+## CeladonCity_House1_Text_Fisher2GulpChew | data/maps/CeladonCity_House1_hns/scripts.inc:71 | px=45
+KO: 우걱우걱...!$
+EN: …Gulp… Chew…$
+
+## CeladonCity_House1_Text_Fisher2Quantity | data/maps/CeladonCity_House1_hns/scripts.inc:74 | px=101
+KO: 밥이란 맛보다는 양이 최고!\n배가 띵띵하면 만족이다!$
+EN: I take quantity over quality!\pI'm happy when I'm full!$
+
+## CeladonCity_House1_Text_Fisher3MunchMunch | data/maps/CeladonCity_House1_hns/scripts.inc:78 | px=29
+KO: 쩝쩝...!$
+EN: Munch, munch…$
+
+## CeladonCity_House1_Text_Fisher3GoldenrodIsBest | data/maps/CeladonCity_House1_hns/scripts.inc:81 | px=71
+KO: 이곳도 맛있지만\n역시 음식은\l금빛시티가 최고야!$
+EN: The food is good here, but\nGOLDENROD has the best food\lanywhere.$
+
+## CeladonCity_House1_Text_TeacherCrunchCrunch | data/maps/CeladonCity_House1_hns/scripts.inc:86 | px=45
+KO: 열심열심...!$
+EN: Crunch… Crunch…$
+
+## CeladonCity_House1_Text_TeacherNoCoinCase | data/maps/CeladonCity_House1_hns/scripts.inc:89 | px=86
+KO: 이 가게에 동전케이스를\n주는 사람은 없어.\l성도에서 찾아봐.$
+EN: Nobody here will give you a COIN\nCASE. You should look in JOHTO.$
+
+## CeladonCity_House1_Text_TeacherKeepEating | data/maps/CeladonCity_House1_hns/scripts.inc:94 | px=81
+KO: 우걱우걱...!\p아직 먹을 수 있어!\p더 줘요! 주인 아저씨!$
+EN: Crunch… Crunch…\pI can keep eating!\pMore, CHEF!$
+
+## CeladonCity_House1_Text_EatathonContestPoster | data/maps/CeladonCity_House1_hns/scripts.inc:99 | px=99
+KO: 대식가콘테스트!\n시간 무제한!\l끝이 없는 배틀!\l1등 한 사람은 공짜랍니다!$
+EN: Eatathon Contest! No time limit!\pA battle without end! The biggest\nmuncher gets it all for free!$
+
+## CeladonCity_PokemonCenter1F_Text_CooltrainerF | data/maps/CeladonCity_PokemonCenter_hns/scripts.inc:21 | px=61
+KO: 민화님은\n풀포켓몬을 써!\p깔보면\n큰코다칠 거야-!$
+EN: ERIKA is a master of grass\nPOKéMON.\pShe'll make you pay if you don't\nwatch yourself.$
+
+## CeladonCity_PokemonCenter1F_Text_Pharmacist | data/maps/CeladonCity_PokemonCenter_hns/scripts.inc:27 | px=80
+KO: 게임코너의 지하에는\n로켓단의 아지트가...\p앗참!\n이것은 오래전\l3년 전의 이야기란다!$
+EN: TEAM ROCKET's hideout is in the\nbasement of the GAME CORNER.\pOh, wait. That was three years\nago.$
+
+## Celadon_Text_Eusine1 | data/maps/CeladonCity_PokemonCenter_hns/scripts.inc:34 | px=89
+KO: 수호: 안녕!\p고향에 들르러 돌아왔어.\p정말 오랜만이야.$
+EN: EUSINE: Hi!\pI'm back visiting my hometown.\pIt's been quite a while.$
+
+## CeladonCity_Text_Erika | data/maps/CeladonCity_hns/scripts.inc:22 | px=97
+KO: 민화: 어머 {PLAYER}님.\n오늘도 분수가 아름답네요.\p다시 승부하고 싶으시다면\n격투도장으로 와 주세요.$
+EN: Oh, {PLAYER}.\nIsn't the fountain lovely today?\pIf you wish for another battle,\nI'll be at the FIGHTING DOJO.$
+
+## CeladonCity_Text_Fisher | data/maps/CeladonCity_hns/scripts.inc:73 | px=81
+KO: 이 녀석은 나의 파트너\n강챙이!\p이 녀석도 언젠가는\n개구리포켓몬이 될까?$
+EN: This POLIWRATH is my partner.\pI wonder if it'll ever evolve\ninto a frog POKéMON.$
+
+## CeladonCity_Text_Poliwrath | data/maps/CeladonCity_hns/scripts.inc:79 | px=50
+KO: 강챙이: 개굴!$
+EN: POLIWRATH: Ribi ribit!$POLIWRATH: Croak!$
+
+## CeladonCity_Text_Teacher1 | data/maps/CeladonCity_hns/scripts.inc:82 | px=95
+KO: 아잉!\n슬롯머신에서 또 잃었다!\p최근엔 여자들도\n슬롯머신에 푹 빠졌단다!\l너도 한번 해보지 그러니?$
+EN: I lost at the slot machines again…\pWe girls also play the slots now.\pYou should check them out too.$
+
+## CeladonCity_Text_Gramps1 | data/maps/CeladonCity_hns/scripts.inc:89 | px=81
+KO: 요즘 들어 질퍽이가\n출몰하게 되었단다.\p저기 집 앞의 연못에도\n질퍽이가 있잖니!\p어디서 왔을까?\n곤란하구나...$
+EN: GRIMER have been appearing lately.\pSee that pond out in front of the\nhouse? GRIMER live there now.\pWhere did they come from? This is\na serious problem…$
+
+## CeladonCity_Text_Gramps2 | data/maps/CeladonCity_hns/scripts.inc:97 | px=113
+KO: 으하하! 여기 체육관은 좋구나!\n여자아이들만 있어서!$
+EN: Nihihi! This GYM is great! Only\ngirls are allowed here!$
+
+## CeladonCity_Text_Youngster1 | data/maps/CeladonCity_hns/scripts.inc:101 | px=101
+KO: 내 비밀 가르쳐줄게.\p사실은 무지개맨션에\n비밀의 숨겨진 문이 있단다!$
+EN: Want to know a secret?\pCELADON MANSION has a hidden back\ndoor.$
+
+## CeladonCity_Text_Youngster2 | data/maps/CeladonCity_hns/scripts.inc:106 | px=106
+KO: 그 식당에서\n많이 먹기 대회를 한다는데...\l보는 것만으로도 배불러...!$
+EN: They're holding an eating contest\nat the restaurant.\pJust watching them go at it makes\nme feel bloated…$
+
+## CeladonCity_Text_Teacher2 | data/maps/CeladonCity_hns/scripts.inc:111 | px=123
+KO: 무지개 백화점은\n상품 구색이 넘버원이야!\l원하는 것은 무엇이든 살 수 있어!\p...엣 내가\n판매사원처럼 보이잖아!$
+EN: CELADON DEPT.STORE has the biggest\nand best selection of merchandise.\pIf you can't get it there, you\ncan't get it anywhere.\pGee… I sound like a sales clerk.$
+
+## CeladonCity_Text_Lass | data/maps/CeladonCity_hns/scripts.inc:118 | px=102
+KO: ... 도로의 모양을\n계속 주시하면서 걸어가니까\l눈이 따끔따끔해졌어!$
+EN: Looking at the ground while I was\nwalking made me dizzy.$
+
+## CeladonCity_Text_Sign | data/maps/CeladonCity_hns/scripts.inc:147 | px=70
+KO: 여기는 무지개시티\n무지개색의 큰 마을$
+EN: CELADON CITY\pThe City of Rainbow Dreams$
+
+## CeladonGym_Text_Sign | data/maps/CeladonCity_hns/scripts.inc:151 | px=91
+KO: 무지개시티 포켓몬체육관\n관장 민화\l자연을 사랑하는 아기씨$
+EN: CELADON CITY POKéMON GYM LEADER:\nERIKA\pThe Nature-Loving Princess$
+
+## CeladonCity_Text_DeptStoreSign | data/maps/CeladonCity_hns/scripts.inc:156 | px=104
+KO: 갖고 싶은 것은 모두 여기에!\n무지개백화점$
+EN: Find what you need at the\nCELADON DEPT. STORE!$Find What You Need at CELADON\nDEPT.STORE!$
+
+## CeladonCity_Text_MansionSign | data/maps/CeladonCity_hns/scripts.inc:160 | px=40
+KO: 무지개맨션$
+EN: CELADON MANSION$CELADON MANSION$
+
+## CeladonCity_Text_GameCornerSign | data/maps/CeladonCity_hns/scripts.inc:163 | px=86
+KO: 이곳은 모두의 놀이장소\n무지개 게임코너$
+EN: ROCKET GAME CORNER\nThe playground for grown-ups!$The Playground for Everybody--\nCELADON GAME CORNER$
+
+## CeladonCity_Text_TrainerTips | data/maps/CeladonCity_hns/scripts.inc:167 | px=102
+KO: 정보 나눔 게시판!\p이펙트가드는\n배틀 중 5턴 동안\l포켓몬의 능력을\l떨어뜨리지 않게 합니다!\p편리한 도구를 구입하시려면\n무지개백화점으로 오세요!$
+EN: TRAINER TIPS\pGUARD SPEC. protects POKéMON\nagainst SPECIAL attacks such as\nfire and water.\pGet your items at CELADON DEPT.\nSTORE!$
+
+## CeruleanCity_Gym_Text_GymStatue | data/maps/CeruleanCity_Gym_hns/scripts.inc:162 | px=83
+KO: 블루시티 포켓몬체육관\p체육관 관장 이슬\n인정 트레이너!\l그린 레드$
+EN: CERULEAN POKéMON GYM\nLEADER: MISTY\pWINNING TRAINERS:\n{RIVAL}$CERULEAN POKéMON GYM\nLEADER: MISTY\pWINNING TRAINERS:\nBLUE, RED$
+
+## CeruleanCity_Gym_Text_GymStatuePlayerWon | data/maps/CeruleanCity_Gym_hns/scripts.inc:168 | px=86
+KO: 블루시티 포켓몬체육관\n체육관 관장 이슬\p인정 트레이너!\n그린, 레드, {PLAYER}$
+EN: CERULEAN POKéMON GYM\nLEADER: MISTY\pWINNING TRAINERS:\n{RIVAL}, {PLAYER}$CERULEAN POKéMON GYM\nLEADER: MISTY\pWINNING TRAINERS:\nBLUE, RED, {PLAYER}$
+
+## CeruleanGym_Text_GruntIntro | data/maps/CeruleanCity_Gym_hns/scripts.inc:216 | px=82
+KO: 오-! 쏘리!\n유 상처 낫씽입니까-?\l나는 베리 비지해요!\l유랑 천천히 토킹\l할 수 없어-요!\l누군가에게 발견되면\l난 곤란하니까-요!$
+EN: Oops! I so sorry! You not hurt,\nokay?\pI very busy. No time for talking\nwith you. Not good for me if\lseen by somebody.$
+
+## CeruleanGym_Text_GruntBigMistake | data/maps/CeruleanCity_Gym_hns/scripts.inc:225 | px=98
+KO: ...오- 노-!\n이미 유에게 들켜버렸네요!\l빅 마이 미스테이크!$
+EN: Oh no! You seen me already!\nI make big mistake!$
+
+## CeruleanGym_Text_GruntBye | data/maps/CeruleanCity_Gym_hns/scripts.inc:230 | px=90
+KO: 헤이 유!\n이 일은 포겟해야 해!\l유는 아무것도 못 봤-다.\l아무것도 듣지 않았-다.\l아무것도 모른-다!\p바이바이!\n롱 굿바이!!$
+EN: Hey, you! Forget you see me,\nokay?\pYou see, hear, know nothing,\pokay? Bye, kid! Nothing!\pBye-bye a go-go!$
+
+## CeruleanGym_Text_MistyIntro | data/maps/CeruleanCity_Gym_hns/scripts.inc:245 | px=100
+KO: 이슬: 훼방꾼이 왔구나!\p성도의 체육관 배지를\n많이 가지고 있는 것 같은데\l무시하면 곤란하지!\p내 물타입의 포켓몬은\n강해!$
+EN: MISTY: I was expecting you, you\npest!\pYou may have a lot of JOHTO GYM\nBADGES, but you'd better not\ltake me too lightly.\pMy WATER-type POKéMON are\ntough!$
+
+## CeruleanGym_Text_MistyWinLoss | data/maps/CeruleanCity_Gym_hns/scripts.inc:253 | px=76
+KO: 이슬: 꽤 하는군...\p네 실력을\n솔직하게 인정할게...\p자 이거\n블루배지야!$
+EN: MISTY: You really are good…\pI'll admit that you are skilled…\pHere you go. It's CASCADEBADGE.$
+
+## CeruleanGym_Text_ReceivedBadge | data/maps/CeruleanCity_Gym_hns/scripts.inc:260 | px=85
+KO: {PLAYER}{K_EUNNEUN} 이슬에게\n블루배지를 받았다!$
+EN: {PLAYER} received CASCADEBADGE.$
+
+## CeruleanGym_Text_MistyFightDone | data/maps/CeruleanCity_Gym_hns/scripts.inc:264 | px=101
+KO: 이슬: 강한 트레이너가\n성도에는 많이 있니?\l너처럼.\p나도 언젠가 여행을 떠나서\n강한 트레이너랑 싸울 거야!$
+EN: MISTY: Are there many strong\ntrainers in JOHTO? Like you, I\lmean.\pI'm going to travel one day, so\nI can battle some skilled\ltrainers.$
+
+## CeruleanGym_Text_SwimmerfDianaSeen | data/maps/CeruleanCity_Gym_hns/scripts.inc:282 | px=115
+KO: 미안해- 자리를 비우고 있어서!\n그럼 바로 승부할까!$
+EN: Sorry about being away. Let's get\non with it!$
+
+## CeruleanGym_Text_SwimmerfDianaBeaten | data/maps/CeruleanCity_Gym_hns/scripts.inc:286 | px=39
+KO: 어쩜 좋아!\n내가 졌어!$
+EN: I give up! You're the winner!$
+
+## CeruleanGym_Text_SwimmerfDianaAfter | data/maps/CeruleanCity_Gym_hns/scripts.inc:290 | px=105
+KO: 얌전히 헤엄치고 있겠습니다.$
+EN: I'll be swimming quietly.$
+
+## CeruleanGym_Text_SwimmerfBrianaSeen | data/maps/CeruleanCity_Gym_hns/scripts.inc:293 | px=117
+KO: 나의 화려한\n헤엄치기를 보고 놀라지 마세요!$
+EN: Don't let my elegant swimming\nunnerve you.$
+
+## CeruleanGym_Text_SwimmerfBrianaBeaten | data/maps/CeruleanCity_Gym_hns/scripts.inc:297 | px=79
+KO: 전혀 놀라지 않는군...\n엄청 냉정하네...!$
+EN: Ooh, you calmly disposed of me…$
+
+## CeruleanGym_Text_SwimmerfBrianaAfter | data/maps/CeruleanCity_Gym_hns/scripts.inc:301 | px=90
+KO: 나를 쓰러뜨렸다고 해서\n안심하지 마라.\l이슬이는 정말 강하니까!$
+EN: Don't be too smug about beating\nme.\pMISTY will destroy you if you get\ncomplacent.$
+
+## CeruleanGym_Text_SwimmermParkerSeen | data/maps/CeruleanCity_Gym_hns/scripts.inc:306 | px=85
+KO: 어푸!\p먼저 내가 상대해 주지!\n덤벼라!$
+EN: Glub…\pI'm first! Come and get me!$
+
+## CeruleanGym_Text_SwimmermParkerBeaten | data/maps/CeruleanCity_Gym_hns/scripts.inc:311 | px=57
+KO: 이럴 리 없는데.$
+EN: This can't be…$
+
+## CeruleanGym_Text_SwimmermParkerAfter | data/maps/CeruleanCity_Gym_hns/scripts.inc:314 | px=100
+KO: 이슬이는 요 근래 수년 동안\n점점 강해졌단다!\l방심하지 말거라.\l혼쭐이 날 테니까!$
+EN: MISTY has gotten much better in\nthe past few years.\pDon't let your guard down, or\nyou'll be crushed!$
+
+## CeruleanGym_Text_GuideIntro | data/maps/CeruleanCity_Gym_hns/scripts.inc:320 | px=66
+KO: 여-어!\n미래의 레전드!\p이슬이 없어서\n나도 놀러 갔었어!\l와하하하핫!$
+EN: Yo! CHAMP in making!\pSince MISTY was away, I went out\pfor some fun too. He-he-he.$
+
+## CeruleanGym_Text_GuideWin | data/maps/CeruleanCity_Gym_hns/scripts.inc:327 | px=63
+KO: 역시 강하구나!\n좋은 시합이었어!$
+EN: Hoo, you showed me how tough you\nare.\pAs always, that was one heck of a\ngreat battle!$
+
+## CeruleanGym_Text_Misty_GiveTM | data/maps/CeruleanCity_Gym_hns/scripts.inc:331 | px=77
+KO: 그리고 이거 받아 둬!$
+EN: Here, take this too.$
+
+## CeruleanGym_Text_Misty_ExplainTM | data/maps/CeruleanCity_Gym_hns/scripts.inc:334 | px=128
+KO: 이슬: 내용물은 물의파동.\p상대에게 데미지를 주고\n가끔 혼란시킬 때가 있는 기술이야!$
+EN: It's the WATER PULSE TM.\pIt never misses and sometimes\ncauses confusion as well!$
+
+## CeruleanHouse1_Text_PokefanM | data/maps/CeruleanCity_House1_hns/scripts.inc:8 | px=130
+KO: 관동의 체육관 배지를 모으고 있니?$
+EN: Are you collecting KANTO GYM\nBADGES?$
+
+## CeruleanPolice_Text_FishingGuru | data/maps/CeruleanCity_House2_hns/scripts.inc:22 | px=114
+KO: 수상한 녀석이\n어슬렁거리고 있다는 이야기다!\p도둑이라면\n내가 용서하지 않-아!!$
+EN: I heard that some shady character\nis skulking about.\pI won't stand for it if he turns out\nto be a thief.$
+
+## CeruleanPolice_Text_PokefanF | data/maps/CeruleanCity_House2_hns/scripts.inc:28 | px=84
+KO: 옛날에 우리 집\n도둑 들었던 적이 있어.$
+EN: We were held up by robbers before.$
+
+## CeruleanPolice_Text_Diglett | data/maps/CeruleanCity_House2_hns/scripts.inc:32 | px=73
+KO: 디그다: 디그 디그다$
+EN: DIGLETT: Dug dug.$
+
+## CeruleanHouse_Text_Granny | data/maps/CeruleanCity_House3_hns/scripts.inc:31 | px=97
+KO: 우리 집 양반은\p여러 사람과 교환한\n포켓몬들과 지낼 수 있어서\l매우 행복한 듯했구먼...$
+EN: My husband lives happily with\nPOKéMON he got through trades.$
+
+## CeruleanHouse_Text_Gramps | data/maps/CeruleanCity_House3_hns/scripts.inc:37 | px=68
+KO: 아-\n나는 행복하다네...$
+EN: Ah… I'm so happy…$
+
+## CeruleanHouse_Text_Kangaskhan | data/maps/CeruleanCity_House3_hns/scripts.inc:41 | px=61
+KO: 캥카: 캥카 캥카!$
+EN: KANGASKHAN: Garu garuu.$
+
+## CeruleanHouse_Text_Zubat | data/maps/CeruleanCity_House3_hns/scripts.inc:44 | px=67
+KO: 주뱃: 주뱃 주뱃-!$
+EN: ZUBAT: Zuba zubaa.$
+
+## CeruleanMart_Text_CooltrainerM | data/maps/CeruleanCity_Mart_hns/scripts.inc:12 | px=129
+KO: 블루시티의 호수공원에 가는 도중에\n많은 트레이너가 있어\p지나가는 트레이너의\n실력을 시험하고 있지.$
+EN: You'll run into many trainers on\nthe way to CERULEAN's CAPE.\pThey want to see how they stack\nup against other trainers.$
+
+## CeruleanMart_Text_CooltrainerF | data/maps/CeruleanCity_Mart_hns/scripts.inc:18 | px=124
+KO: 블루시티의 호수공원에 있는\n트레이너들을 이길 수 있는 사람은\l이 마을에서는 체육관 관장인\l이슬 정도야!$
+EN: MISTY is about the only person in\ntown who can beat the trainers at\lCERULEAN's CAPE.$
+
+## CeruleanCity_PokemonCenter1F_Text_SuperNerd | data/maps/CeruleanCity_PokemonCenter_hns/scripts.inc:17 | px=78
+KO: 역시 대전할 때는\n비록 약하다고 해도\l갓 잡은 포켓몬보다\l계속 키워온 포켓몬을\l쓰고 싶지!$
+EN: For battles, I'd much rather use\nPOKéMON I've been raising, even if\pthey're weaker than some newly\ncaught POKéMON.$
+
+## CeruleanCity_PokemonCenter1F_Text_GymGuide | data/maps/CeruleanCity_PokemonCenter_hns/scripts.inc:24 | px=107
+KO: 리니어 기차는 시속 550km!\n관동과 성도를\l순식간에 왕복해!\p이것으로 성도에도\n가기 쉬워졌어!$
+EN: The MAGNET TRAIN travels at over\n340 mph. It goes between KANTO and\lJOHTO in almost no time at all.\pIt really makes JOHTO accessible.$
+
+## CeruleanCity_Text_ThisIsCeruleanCave | data/maps/CeruleanCity_hns/scripts.inc:26 | px=108
+KO: 이곳은 블루시티 동굴이야.\p안에는 무섭게 강한\n포켓몬들이 살고 있지.\p아주 특별한 트레이너만\n들어갈 수 있어.\p우선 관동 포켓몬리그의\n챔피언이 될 만큼 강해야 하고\l커다란 업적도 세워야 하지.$
+EN: This is CERULEAN CAVE.\pHorribly strong POKéMON live inside\nthere.\pIt takes a very special TRAINER to\nbe allowed inside there.\pYou'd have to be strong enough to\nbecome the POKéMON LEAGUE\lCHAMPION for starters.\pAnd, you would have to have\nmade a great achievement.$This is CERULEAN CAVE.\pHorribly strong POKéMON live inside\nthere.\pIt takes a very special TRAINER to\nbe allowed inside there.\pYou'd have to be strong enough to\nbecome the KANTO POKéMON LEAGUE\lCHAMPION for starters.\pAnd, you would have to have\nmade a great achievement.$
+
+## CeruleanCity_Text_CooltrainerM1 | data/maps/CeruleanCity_hns/scripts.inc:36 | px=89
+KO: 관동의 발전소라면\n동쪽으로 늘어져 있는\l9번도로 앞이란다.\p사고가 있었던 것 같지만$
+EN: KANTO's POWER PLANT?\pIt's near the end of ROUTE 9, the\nroad that heads east from here.\pI think there was an accident of\nsome sort there.$
+
+## CeruleanCity_Text_CooltrainerM2 | data/maps/CeruleanCity_hns/scripts.inc:42 | px=103
+KO: 오호!\n모든 포켓몬을 모으고 있어?\p힘들겠지만\n보람도 있는 일이겠지.$
+EN: You're collecting every single\nkind of POKéMON?\pThat must be quite a challenge,\nbut it sounds fun too.$
+
+## CeruleanCity_Text_SuperNerd | data/maps/CeruleanCity_hns/scripts.inc:48 | px=94
+KO: 북쪽에 있는 호수공원은\n여자아이들에게 인기 있는\l데이트 장소란다!$
+EN: The CAPE in the north is a good\nplace for dates.\pGirls like it!$
+
+## CeruleanCity_Text_Slowbro | data/maps/CeruleanCity_hns/scripts.inc:63 | px=58
+KO: 야도란: 야-아?$
+EN: SLOWBRO: Yarah?$
+
+## CeruleanCity_Text_CooltrainerF1 | data/maps/CeruleanCity_hns/scripts.inc:82 | px=70
+KO: 나랑 야도란의 콤비\n대단하거든!$
+EN: My SLOWBRO and I make an awesome\ncombination!$
+
+## CeruleanCity_Text_CooltrainerF2 | data/maps/CeruleanCity_hns/scripts.inc:86 | px=71
+KO: 자 야도란\n염동력을 발휘해라!$
+EN: SLOWBRO, show me your CONFUSION!$
+
+## CeruleanCity_Text_Fisher | data/maps/CeruleanCity_hns/scripts.inc:102 | px=90
+KO: 블루시티 체육관의 이슬!\n나 열성팬이야!$
+EN: I'm a huge fan of CERULEAN GYM's\nMISTY.$
+
+## CeruleanCity_Text_Fisher_RocketTip | data/maps/CeruleanCity_hns/scripts.inc:106 | px=98
+KO: 검은 옷의 수상한 녀석이\n호수공원 쪽으로 도망갔어!$
+EN: I saw this shady guy go off toward\nCERULEAN's CAPE.$
+
+## CeruleanCity_Text_Youngster1 | data/maps/CeruleanCity_hns/scripts.inc:114 | px=119
+KO: 마을 북쪽 동굴에는\n무섭게 강한 포켓몬이 살고 있대.$
+EN: The cave north of town has\nhorribly powerful POKéMON in it.$
+
+## CeruleanCity_Text_Sign | data/maps/CeruleanCity_hns/scripts.inc:142 | px=97
+KO: 이곳은 블루시티\n블루는 바닷빛 신비의 색깔$
+EN: CERULEAN CITY\pA Mysterious Blue Aura Surrounds It$
+
+## CeruleanCity_Text_GymSign | data/maps/CeruleanCity_hns/scripts.inc:146 | px=83
+KO: 블루시티 포켓몬체육관\n관장 이슬\l말괄량이 인어$
+EN: CERULEAN CITY POKéMON GYM\nLEADER: MISTY\lThe Tomboyish Mermaid!$CERULEAN CITY\nPOKéMON GYM\nLEADER: MISTY\pThe Tomboyish Mermaid$
+
+## CeruleanCity_Text_BikeShopSign | data/maps/CeruleanCity_hns/scripts.inc:151 | px=83
+KO: ...전단지가 붙어 있다!\p...미라클사이클은\n성도의 금빛시티로\l이사했습니다...$
+EN: Grass and caves handled easily!\nBIKE SHOP$There's a notice here…\pThe BIKE SHOP has moved to\nGOLDENROD CITY in JOHTO…$
+
+## CeruleanCity_Text_PoliceSign | data/maps/CeruleanCity_hns/scripts.inc:157 | px=99
+KO: ...전단이 붙어 있다!\p도둑질은 하지 맙시다\n모두 사이좋게 밝은 마을\l     ...블루시티 경찰로부터$
+EN: There's a notice here…\pStamp out thievery and make the\ncity a friendlier, more cheerful\lplace!\pCERULEAN POLICE$
+
+## CeruleanCity_Text_CapeSign | data/maps/CeruleanCity_hns/scripts.inc:163 | px=62
+KO: 이 앞은 호수공원$
+EN: CERULEAN CAPE\nAHEAD$
+
+## CherrygroveCity_GymSpeechHouse_Text_PokefanM | data/maps/CherrygroveCity_House1_hns/scripts.inc:20 | px=110
+KO: 포켓몬 트레이너로서\n실력을 확인하려는가?\p그렇다면 성도지방의\n각지에 있는 포켓몬체육관에서\l배지를 모으는 게 좋을 거다!$
+EN: You're trying to see how good\nyou are as a POKéMON trainer?\pYou better visit the POKéMON\nGYMS all over JOHTO and collect\lBADGES.$
+
+## CherrygroveCity_GymSpeechHouse_Text_BugCatcher | data/maps/CherrygroveCity_House1_hns/scripts.inc:27 | px=131
+KO: 나 어른이 되면\n열심히 해서 체육관 관장이 될 거야!\p그러기 위해서 친구의 포켓몬과\n싸우게 해서 단련하고 있어!$
+EN: When I get older, I'm going to\nbe a GYM LEADER!\pI make my POKéMON battle with\nmy friend's to make them\ltougher!$
+
+## CherrygroveCity_GuideHouse_Text_GuideGent | data/maps/CherrygroveCity_House2_hns/scripts.inc:12 | px=93
+KO: 나도 젊었을 때는\n왕성한 트레이너였다네!\p그런 내가 조언해 주겠네!\n포켓몬을 많이 잡아라!\p잡은 포켓몬에게는\n최선을 다해 상냥하게\l대해 주게...$
+EN: When I was a wee lad, I was a\nhotshot trainer!\pHere's a word of advice:\nCatch lots of POKéMON!\pTreat them all with kindness!$
+
+## CherrygroveCity_EvolutionHouse_Text_Youngster | data/maps/CherrygroveCity_House3_hns/scripts.inc:20 | px=97
+KO: 포켓몬은\n싸움을 거치면 경험을 쌓아\l모습이 변해.$
+EN: POKéMON gain experience in\nbattle and change their form.$
+
+## CherrygroveCity_EvolutionHouse_Text_Lass | data/maps/CherrygroveCity_House3_hns/scripts.inc:25 | px=100
+KO: 포켓몬의 모습이 변한다고?\p실제로 보게 되면\n깜짝 놀랄 것 같아!$
+EN: POKéMON change?\pI would be shocked if one did\nthat!$
+
+## Cherrygrove_Pokemart_Text_CooltrainerM | data/maps/CherrygroveCity_Mart_hns/scripts.inc:52 | px=103
+KO: 몬스터볼이 품절이래!\n다음에 언제쯤 살 수 있을까.$
+EN: They're fresh out of POKé BALLS!\pWhen will they get more of them?$
+
+## Cherrygrove_Pokemart_Text_CooltrainerM_PokeBallsInStock | data/maps/CherrygroveCity_Mart_hns/scripts.inc:56 | px=130
+KO: 몬스터볼을 살 수 있어!\n이걸로 포켓몬을 마구 잡을 수 있어.$
+EN: POKé BALLS are in stock!\nNow I can catch POKéMON!$
+
+## Cherrygrove_Pokemart_Text_Youngster | data/maps/CherrygroveCity_Mart_hns/scripts.inc:60 | px=106
+KO: 풀숲을 걷다가\n벌레포켓몬에게 독을 쏘였어!\p그런데도 계속 걸었더니\n결국 내 포켓몬이 기절했어.\p해독제를 잊지 마.$
+EN: When I was walking in the grass, a\nbug POKéMON poisoned my POKéMON!\pI just kept going, but then my\nPOKéMON fainted.\pYou should keep an ANTIDOTE\nwith you.$
+
+## CherryGrove_Pokecenter_Text_Fisher | data/maps/CherrygroveCity_PokemonCenter_hns/scripts.inc:43 | px=92
+KO: 포켓몬을 몇 마리 맡겨도 \n공짜라서 기뻐.$
+EN: It's great. I can store any number\nof POKéMON, and it's all free.$
+
+## CherryGrove_Pokecenter_Text_Gentleman | data/maps/CherrygroveCity_PokemonCenter_hns/scripts.inc:47 | px=110
+KO: 저기에 놓여 있는 PC는\n포켓몬 트레이너라면 누구든지\l자유롭게 사용해도 좋단다!$
+EN: That PC is free for any\ntrainer to use.$
+
+## CherryGrove_Pokecenter_Text_Lass | data/maps/CherrygroveCity_PokemonCenter_hns/scripts.inc:52 | px=121
+KO: 시계만 보고 있으면\n시간이 안 가는 법이라지만...\p포켓몬센터의 시계를 보고 있으면\n시간이 금방 가버려!$
+EN: They say a watched pot never\nboils. But watching the clock\lin the POKéCENTER makes time fly!$
+
+## CherryGrove_Pokecenter_Text_Chansey | data/maps/CherrygroveCity_PokemonCenter_hns/scripts.inc:58 | px=46
+KO: 럭키: 럭키!!$
+EN: CHANSEY: Chaan! Sii!$
+
+## CherrygroveCity_Text_GuideGentIntro | data/maps/CherrygroveCity_hns/scripts.inc:280 | px=100
+KO: 자네 신참 트레이너지?\n딱 걸렸구먼!\p괜찮네 괜찮네.\n누구든지 처음은 있는 법.\p내가 여러 가지 알려줄 테니\n걱정하지 않아도 되네.$
+EN: You're a rookie trainer,\naren't you? I can tell!\pThat's OK! Everyone is a\nrookie at some point!\pIf you'd like, I can teach\nyou a few things.$
+
+## CherrygroveCity_Text_GuideGentTourStart | data/maps/CherrygroveCity_hns/scripts.inc:288 | px=66
+KO: 자 나를 따라오게!$
+EN: OK, then!\nFollow me!$
+
+## CherrygroveCity_Text_GuideGentPokecenter | data/maps/CherrygroveCity_hns/scripts.inc:291 | px=105
+KO: 여기는 포켓몬센터!\n상처를 입은 포켓몬을 맡기면\l순식간에 치료해 준단다!\p지금부터 이후에 몇 번이고\n신세를 지게 되겠지.\l기억해 두는 것이 좋을 게다!$
+EN: This is a POKéMON CENTER.\pThey heal your POKéMON in no\ntime at all.\pYou'll be relying on them a lot,\nso you better learn about them.$
+
+## CherrygroveCity_Text_GuideGentMart | data/maps/CherrygroveCity_hns/scripts.inc:299 | px=112
+KO: 여기는 프렌들리숍!\n포켓몬을 잡는 볼이라든지\l여러 가지 상품을 팔고 있다네!$
+EN: This is a POKéMON MART.\pThey sell BALLS for catching wild\nPOKéMON and other useful items.$
+
+## CherrygroveCity_Text_GuideGentRoute30 | data/maps/CherrygroveCity_hns/scripts.inc:304 | px=100
+KO: 이 앞은 30번도로!\p자랑스런 포켓몬을\n싸우게 하는 녀석도 있다네.$
+EN: ROUTE 30 is out this way.\pTrainers will be battling\ntheir prized POKéMON there.$
+
+## CherrygroveCity_Text_GuideGentSea | data/maps/CherrygroveCity_hns/scripts.inc:309 | px=104
+KO: 여기는 보는 바와 같이 바다!\p바다 속에만 있는\n포켓몬도 있다네!$
+EN: This is the sea, as you can see.\pSome POKéMON are found only in\nin water.$
+
+## CherrygroveCity_Text_GuideGentMap | data/maps/CherrygroveCity_hns/scripts.inc:314 | px=86
+KO: ...그리고\n여기가 내 집일세!\p함께 와줘서 고맙구먼.\p길을 잃으면 포켓기어의\n맵을 확인해 보게!\p그러면 열심히 하게!$
+EN: Here…\pIt's my house! Thanks for\nyour company.\pOh, and if you're ever lost, check\nthe MAP on your POKéGEAR!\pI wish you luck on your journey!$
+
+## CherrygroveCity_Text_GuideGentDecline | data/maps/CherrygroveCity_hns/scripts.inc:322 | px=81
+KO: 이런... 내가 좋아서\n하는 일인데...\p알겠네. 마음이 내키면\n언제든 나를 찾아오게.$
+EN: Oh… It's something I enjoy\ndoing…\pFine. Come see me whenever\nyou like.$
+
+## CherrygroveCity_Text_RivalSeen | data/maps/CherrygroveCity_hns/scripts.inc:328 | px=127
+KO: ...... ...... ......\p너 아까 연구소에서\n포켓몬을 받고 있었지.\p너처럼 약한 녀석한테는\n과분한 포켓몬이다.\p...... ...... ......\p뭐야 무슨 말인지\n모르겠냐?\p...그렇다면 어쩔 수 없군.\n나도 좋은 포켓몬을 가지고 있다고.\l어떤 건지 가르쳐주지.$
+EN: … … … … … … … …\pYou got a POKéMON at the LAB.\pWhat a waste.\nA wimp like you.\p… … … … … … … …\pDon't you get what I'm saying?\nWell, I too, have a good POKéMON.\pI'll show you what I mean!$
+
+## CherrygroveCity_Text_SilverWin | data/maps/CherrygroveCity_hns/scripts.inc:341 | px=57
+KO: ...흥!\n이겨서 기쁘냐?$
+EN: Humph. Are you happy you won?$
+
+## CherrygroveCity_Text_RivalAfter | data/maps/CherrygroveCity_hns/scripts.inc:345 | px=108
+KO: ...... ...... ......\p내가 누군지 알고 싶으냐?\n바로...\p세계에서 제일 강한\n포켓몬 트레이너가 될 남자다.$
+EN: … … … … … … … …\pDo you want to know who I am?\pI'm going to be the world's\ngreatest POKéMON trainer.$
+
+## CherrygroveCity_Text_RivalID | data/maps/CherrygroveCity_hns/scripts.inc:352 | px=102
+KO: 내놔! 그건\n내가 떨어뜨린 트레이너카드\p흥...\n내 이름을 본 거냐...$
+EN: Give it back!\nThat's my TRAINER CARD!\pOh no!\nYou saw my name...$
+
+## CherrygroveCity_Text_TeacherHaveMapCard | data/maps/CherrygroveCity_hns/scripts.inc:358 | px=81
+KO: 포켓몬과 함께라면\n어디를 가도 즐겁단다.$
+EN: When you're with POKéMON,\ngoing anywhere is fun.$
+
+## CherrygroveCity_Text_YoungsterNoPokedex | data/maps/CherrygroveCity_hns/scripts.inc:362 | px=78
+KO: 포켓몬 할아버지의 집\n여기서 꽤 멀어.$
+EN: MR. POKéMON's house is still\nfarther up ahead.$
+
+## CherrygroveCity_Text_YoungsterHavePokedex | data/maps/CherrygroveCity_hns/scripts.inc:366 | px=94
+KO: 도로에 서있는 트레이너와\n용감하게 싸웠지만...\p내 포켓몬\n져서 엉망진창이 돼버렸어\l포켓몬센터에 가야 해...$
+EN: I battled the trainers on the\nroad.\pMy POKéMON lost. They're a\nmess! I must take them to a\lPOKéMON CENTER.$
+
+## CherrygroveCity_Text_MysticWaterGuyBefore | data/maps/CherrygroveCity_hns/scripts.inc:373 | px=129
+KO: 지난번에 낚은 포켓몬이\n도구를 지니고 있었어\p신비의물방울이라고 하는 것 같은데\n나는 포켓몬을 잡기만 하니까\l괜찮으면 네가 가지고 가렴.$
+EN: A POKéMON I caught had an\nitem.\pI think it's MYSTIC WATER.\pI don't need it, so do you\nwant it?$
+
+## CherrygroveCity_Text_MysticWaterGuyAfter | data/maps/CherrygroveCity_hns/scripts.inc:380 | px=113
+KO: 그건 그렇고 낚시를 계속해볼까$
+EN: Back to fishing for me, then.$
+
+## CherrygroveCity_Text_CitySign | data/maps/CherrygroveCity_hns/scripts.inc:383 | px=70
+KO: 여기는 무궁시티\n꽃향기 맴도는 마을$
+EN: CHERRYGROVE CITY\pThe City of Cute, Fragrant\nFlowers$
+
+## CherryGroveCity_Text_Staryu | data/maps/CherrygroveCity_hns/scripts.inc:390 | px=73
+KO: 별가사리: 유우우우.$
+EN: STARYU: Yuuuuuuuu.$
+
+## CherryGroveCity_Text_Corsola | data/maps/CherrygroveCity_hns/scripts.inc:393 | px=73
+KO: 코산호: 코산호! 호!$
+EN: CORSOLA: Corsola! La!$
+
+## CherryGroveCity_Text_Krabby | data/maps/CherrygroveCity_hns/scripts.inc:396 | px=58
+KO: 크랩: 꾸끼이이!$
+EN: KRABBY: KOOOOKEEE!$
+
+## CianwoodCity_Text_ChucksWifeEasierToFly | data/maps/CianwoodCity_hns/scripts.inc:91 | px=122
+KO: 저 바다를 건너온 거니?\n그거 큰일이었겠구나.\p포켓몬이 하늘을 나는 기술을\n배우고 있다면 편할 텐데 말이지..$
+EN: You crossed the sea to get here?\pThat must have been hard.\pIt would be much easier if your\nPOKéMON knew how to FLY...$
+
+## CianwoodCity_Text_ChucksWifeBeatChuck | data/maps/CianwoodCity_hns/scripts.inc:97 | px=146
+KO: 체육관 배지가 없으면 사용할 수 없단다.\n너 이 마을 체육관 관장에게\l이기고 다시 들러주렴.\l좋은 걸 줄게$
+EN: But you can't use FLY without this\ncity's GYM BADGE.\pIf you beat the GYM LEADER here,\ncome see me.\pI'll have a nice gift for you.$
+
+## CianwoodCity_Text_ChucksWifeGiveHM | data/maps/CianwoodCity_hns/scripts.inc:103 | px=117
+KO: 그것은 진청시티의 체육관 배지!\p자 이 비전머신을\n가지고 가렴.$
+EN: That's CIANWOOD's GYM BADGE!\pThen you should take this HM.$
+
+## CianwoodCity_Text_ChucksWifeFlySpeech | data/maps/CianwoodCity_hns/scripts.inc:108 | px=100
+KO: 공중날기를 배우게 하면\n지금까지 간 적 있는 장소에\l한 번에 갈 수 있게 된단다.$
+EN: Teach FLY to your POKéMON.\pYou will be able to FLY instantly\nto anywhere you have visited.$
+
+## CianwoodCity_Text_ChucksWifeChubby | data/maps/CianwoodCity_hns/scripts.inc:113 | px=111
+KO: 후후후 우리 남편\n너한테 지고 나서 특훈 중이야.\p좋은 일이야 요즘\n배가 나오기 시작했거든.$
+EN: My husband lost to you, so he needs\nto train harder.\pThat's good, since he was getting\na little chubby.$
+
+## CianwoodCity_Text_Youngster | data/maps/CianwoodCity_hns/scripts.inc:127 | px=123
+KO: 공중날기 기술을 쓸 수 있으면\n담청시티에도 한 번에 갈 수 있어!$
+EN: If you use FLY, you can get back\nto OLIVINE instantly.$
+
+## CianwoodCity_Text_PokefanM | data/maps/CianwoodCity_hns/scripts.inc:139 | px=132
+KO: 마을의 북쪽에 있는 바위를 깨뜨리면\n여러 가지 것들이 나오지.\p바위를 부수고 싶으면\n포켓몬에게 바위깨기를\l시키면 된단다.$
+EN: Boulders to the north of town can\nbe crushed.\pThey may be hiding something.\pYour POKéMON could use ROCK SMASH\nto break them.$
+
+## CianwoodCity_Text_Lass | data/maps/CianwoodCity_hns/scripts.inc:154 | px=97
+KO: 체육관 관장인 사도님은\n격투포켓몬을 키우는데\l본인이 포켓몬의 상대를 해$
+EN: CHUCK, the GYM LEADER, spars with\nhis fighting POKéMON.$
+
+## CianwoodCity_Text_EusineSuicune | data/maps/CianwoodCity_hns/scripts.inc:274 | px=106
+KO: 수호: 여어 {PLAYER}{K_AYA}.\p지금 그거...\n스이쿤 아니었어?\p조금밖에 안 보였지만\n스이쿤이 바다 위를\l달리고 있는 것처럼 보였어...\p스이쿤은 아름답고 늠름해.\p게다가 엄청난 스피드로\n마을이나 도로를 뛰어다니지.\p대단해.\p나도 좀 더 가까이에서\n스이쿤을 보고 싶은데...\p좋아!\p트레이너인 너와 싸워서\n나도 스이쿤에게 인정받겠어.\p바로 승부다!\n간다 {PLAYER}{K_AYA}!$
+EN: EUSINE: Yo, {PLAYER}.\pWasn't that SUICUNE just now?\pI only caught a quick glimpse, but\nI thought I saw SUICUNE running on\lthe waves.\pSUICUNE is beautiful and grand.\pAnd it races through towns and\nroads at simply awesome speeds.\pIt's wonderful…\pI want to see SUICUNE up close…\pI've decided.\pI'll battle you as a trainer to\nearn SUICUNE's respect!\pCome on, {PLAYER}. Let's battle now!$
+
+## CianwoodCity_Text_EusineBeaten | data/maps/CianwoodCity_hns/scripts.inc:293 | px=82
+KO: 분하지만 나의 패배다!$
+EN: I hate to admit it, but you win.$
+
+## CianwoodCity_Text_EusineAfter | data/maps/CianwoodCity_hns/scripts.inc:296 | px=121
+KO: 굉장하군 {PLAYER}{K_AYA}!\p포켓몬이 너에게 이끌리는 이유를\n이제 조금 알 것 같아.\p어쨌건 나는 이대로\n스이쿤을 계속 찾아보겠어.\p너하고는 또 어딘가에서\n만날지도 모르겠구나. 그럼!$
+EN: You're amazing, {PLAYER}!\pNo wonder POKéMON gravitate to you.\pI get it now.\pI'm going to keep searching for\nSUICUNE.\pI'm sure we'll see each other again.\pSee you around!$
+
+## CianwoodCity_Text_Sign | data/maps/CianwoodCity_hns/scripts.inc:312 | px=97
+KO: 여기는 진청시티\p거친 바다에 둘러싸인 항구$
+EN: CIANWOOD CITY\pA Port Surrounded by Rough Seas$
+
+## CianwoodCity_Text_GymSign | data/maps/CianwoodCity_hns/scripts.inc:323 | px=108
+KO: 진청시티 포켓몬체육관\n관장 사도\l꽉 쥔 주먹으로 대화하는 남자$
+EN: CIANWOOD CITY POKéMON GYM\pLEADER: CHUCK\pHis Roaring Fists Do the Talking$
+
+## CianwoodCity_Text_PharmacySign | data/maps/CianwoodCity_hns/scripts.inc:335 | px=78
+KO: 창업 500년 전통\p진청 약국\p약에 대해 물어보세요$
+EN: 500 Years of Tradition\pCIANWOOD CITY PHARMACY\pWe Await Your Medicinal Queries$
+
+## CianwoodCity_Text_Safari | data/maps/CianwoodCity_hns/scripts.inc:355 | px=78
+KO: 낭떠러지동굴\n사파리존으로 가는 길$
+EN: CLIFF EDGE CAVE\nRoad to the SAFARI ZONE.$
+
+## CianwoodCity_Text_Engineer | data/maps/CianwoodCity_hns/scripts.inc:359 | px=77
+KO: 이 길은 공사 중이야.\n새 사파리존을\l열 준비를 하고 있어!$
+EN: This path is under construction.\nWe're getting the new SAFARI ZONE\lup and running!$
+
+## CianwoodGym_Text_GymStatue | data/maps/CianwoodGym_hns/scripts.inc:19 | px=83
+KO: 진청시티 포켓몬체육관$
+EN: CIANWOOD CITY POKéMON GYM$
+
+## CianwoodGym_Text_GymStatueCertified | data/maps/CianwoodGym_hns/scripts.inc:22 | px=83
+KO: 진청시티 포켓몬체육관\p체육관 관장 사도\n인정 트레이너!\l{PLAYER}$
+EN: CIANWOOD CITY POKéMON GYM\pCHUCK'S CERTIFIED TRAINERS:\n{PLAYER}$
+
+## CianwoodGym_Text_ChuckGotoDojo | data/maps/CianwoodGym_hns/scripts.inc:82 | px=114
+KO: 와하하하! {PLAYER}!\n난 지금 한창 수련 중이다!\p다시 시합하고 싶다면\n노랑시티의 격투도장으로 와라!$
+EN: WAHAHAHA {PLAYER}!\nI'm in the middle of my training!\pIf you want another match, come to\nthe FIGHTING DOJO in SAFFRON!$
+
+## CianwoodGym_Text_ChuckAtDojo | data/maps/CianwoodGym_hns/scripts.inc:94 | px=71
+KO: 격투도장에서 보자!\n와하하하하!$
+EN: I will see you at the DOJO!\nWAHAHAHAHAHA$
+
+## CianwoodGym_Text_ChuckIntro1 | data/maps/CianwoodGym_hns/scripts.inc:132 | px=109
+KO: 이얍!\n여기까지 왔단 말인가!\l말해 두겠지만 나는 강하단다!\p단련시킨 포켓몬은\n바위를 쪼개듯\l상대방의 뼈도 가루를 낸다!\p잠시 보여주마.$
+EN: WAHAHAH!\pSo you've come this far!\pLet me tell you, I'm tough!\pMy POKéMON will crush stones and\nshatter bones!\pWatch this!$
+
+## CianwoodGym_Text_ChuckIntro2 | data/maps/CianwoodGym_hns/scripts.inc:141 | px=60
+KO: 으으-\n...... ...... ......\p이야아아!!$
+EN: CHUCK: Urggh!\n…\pOooarrgh!$
+
+## CianwoodGym_Text_ChuckIntro3 | data/maps/CianwoodGym_hns/scripts.inc:146 | px=100
+KO: 어떠냐! 겁먹었느냐!\p뭐 포켓몬하곤 상관없다고?\n그야 그렇지!!\l그럼 승부해 볼까!$
+EN: There! Scared now, are you?\pWhat? It has nothing to do with\nPOKéMON?\pThat's true!\pCome on. We shall do battle!$
+
+## CianwoodGym_Text_GetStormBadge | data/maps/CianwoodGym_hns/scripts.inc:157 | px=85
+KO: {PLAYER}{K_EUNNEUN} 사도에게\n쇼크배지를 받았다!$
+EN: {PLAYER} received STORMBADGE.$
+
+## CianwoodGym_Text_ChuckBadgeSpeech | data/maps/CianwoodGym_hns/scripts.inc:161 | px=112
+KO: 쇼크배지가 있으면\n다른 사람에게 받은 포켓몬도\l레벨60까지는 말을 잘 듣는다.\p공중날기를 배운 포켓몬은\n배틀 밖에서도 쓸 수 있지.\p자 이것도 받아라!$
+EN: STORMBADGE makes all POKéMON up to\nL70 obey, even traded ones.\pIt also lets your POKéMON use FLY\nwhen you're not in a battle.\pHere, take this too!$
+
+## CianwoodGym_Text_ChuckTMSpeech | data/maps/CianwoodGym_hns/scripts.inc:169 | px=112
+KO: 그것은 힘껏펀치다!\p움직임은 느리지만\n엄청난 데미지를 주지!\p단 먼저 공격받지 않도록 해라!$
+EN: That is FOCUS PUNCH.\pIt moves slow but deals huge\ndamage. Just don't get hit first!$
+
+## CianwoodGym_Text_ChuckAfter | data/maps/CianwoodGym_hns/scripts.inc:175 | px=102
+KO: 사도: 와하하!\n즐거웠다!\p하지만 진 건 진 것이니까\n오늘부터 24시간 특훈이다!$
+EN: WAHAHAH! I enjoyed battling you!\pBut a loss is a loss!\pFrom now on, I'm going to train\n24 hours a day!$
+
+## CianwoodGym_Text_BlackbeltYoshiSeen | data/maps/CianwoodGym_hns/scripts.inc:196 | px=109
+KO: 나와 포켓몬은\n뜨거운 우정으로 이어져 있다!\l누구도 끊어 놓을 수 없어!$
+EN: My POKéMON and I are bound togeth-\ner by friendship.\pOur bond will never be broken!$
+
+## CianwoodGym_Text_BlackbeltYoshiBeaten | data/maps/CianwoodGym_hns/scripts.inc:201 | px=67
+KO: 이게 정말인가-!?$
+EN: This isn't real!$
+
+## CianwoodGym_Text_BlackbeltYoshiAfter | data/maps/CianwoodGym_hns/scripts.inc:204 | px=82
+KO: 너와 포켓몬도 꽤\n강하게 이어져 있구나!$
+EN: You seem to have a strong bond\nwith your POKéMON too!$
+
+## CianwoodGym_Text_BlackbeltLaoSeen | data/maps/CianwoodGym_hns/scripts.inc:213 | px=77
+KO: 우리 격투가에게\n무서운 것 따윈 없다!$
+EN: We martial artists fear nothing!$
+
+## CianwoodGym_Text_BlackbeltLaoBeaten | data/maps/CianwoodGym_hns/scripts.inc:217 | px=34
+KO: 띠딩-잉!$
+EN: That's shocking!$
+
+## CianwoodGym_Text_BlackbeltLaoAfter | data/maps/CianwoodGym_hns/scripts.inc:220 | px=75
+KO: 격투포켓몬은\n초능력을 무서워하지$
+EN: Fighting POKéMON are afraid of\npsychics…$
+
+## CianwoodGym_Text_BlackbeltNobSeen | data/maps/CianwoodGym_hns/scripts.inc:230 | px=63
+KO: 맨몸으로 일관!\n말은 필요 없다.\l주먹으로 겨루자!$
+EN: Words are useless.\nLet your fists do the talking!$
+
+## CianwoodGym_Text_BlackbeltNobAfter | data/maps/CianwoodGym_hns/scripts.inc:238 | px=69
+KO: 지면 할 말이 없다!$
+EN: I lost! I'm speechless!$
+
+## CianwoodGym_Text_BlackbeltLungSeen | data/maps/CianwoodGym_hns/scripts.inc:246 | px=82
+KO: 꽉 쥔 주먹으로 너의\n포켓몬을 박살 내주지!$
+EN: My raging fists will shatter your\nPOKéMON!$
+
+## CianwoodGym_Text_BlackbeltLungBeaten | data/maps/CianwoodGym_hns/scripts.inc:250 | px=52
+KO: 바 박살이다...$
+EN: I got shattered!$
+
+## CianwoodGym_Text_BlackbeltLungAfter | data/maps/CianwoodGym_hns/scripts.inc:253 | px=94
+KO: 자랑스런 포켓몬이 지다니\n자존심이 박살났구나...$
+EN: My POKéMON lost…\nMy… my pride is shattered…$
+
+## CianwoodCity_Text_OldManIntro | data/maps/CianwoodHouse1_hns/scripts.inc:36 | px=135
+KO: 어라 이런 곳을 찾아오는\n사람이 있다니 별난 일이구나.\p나도 젊었을 때는\n포켓몬 트레이너로서\l탑 위에 올라가려고도 하고\l바다 깊은 곳에 들어가려고도 하는 둥\l여러모로 노력했었지.\p지금은 이 바닷가에서\n파도와 바람의 소리를 들으며\l느긋이 살고 있단다.$
+EN: I don't remember the last time\nsomeone came to visit me.\pWhen I was young, I was a\nPOKéMON Trainer, too.\lI tried to reach the tower and\ldive into the ocean.\pI put a lot of effort into many\nthings.\pWell, I take things easy now,\nlistening to the waves and winds\lon this beach.$
+
+## CianwoodCity_Text_BellTowerStory | data/maps/CianwoodHouse1_hns/scripts.inc:48 | px=124
+KO: 너 인주시티에 있는\n방울탑을 알고 있니?\p거기 정상에는\n크리스탈방울이라는 것이 있는데\l아무리 강한 바람이 불어도\l전혀 소리를 내지 않는단다.\p하지만 딱 하나\n소리를 내는 방법이 있는데\p그건...\p탑 위에 있는 것과 같은\n크리스탈방울을 손에 넣는 거란다.\p나도 예전에\n그 방울을 손에 넣으려고 했지만\l...이루지 못했었어$
+EN: Have you heard of the TIN TOWER\nin ECRUTEAK?\pThere are what they call Clear Bells\non top of the tower.\pThey don't make a single noise\nin strong winds.\pThere is only one way to make them\nring.\pIt is to obtain another CLEAR BELL\njust like the ones at the top of the\ltower.\pI went after it when I was young.\nBut I never got one...$
+
+## CianwoodCity_Text_WhirlIslandsStory | data/maps/CianwoodHouse1_hns/scripts.inc:64 | px=124
+KO: 너 소용돌이섬\n안에 있는 폭포를 알고 있니?\p그 곳의 용소에는\n해명의방울이 있는데\l아무리 강한 파도를 만나도\l전혀 소리를 내지 않는단다.\p하지만 딱 하나\n소리를 내는 방법이 있는데\p그건...\p용소에 있는 것과 같은\n해명의방울을 손에 넣는 것이란다.\p나도 예전에\n그 방울을 손에 넣으려 했지만\l...이루지 못했었어$
+EN: Have you heard of WHIRL ISLANDS?\pThere are what they call Tidal Bells\nat its waterfall basin.\pThey don't make a single noise\nin crashing waves.\pThere is only one way to make them\nring.\pIt is to obtain another Tidal Bell\njust like the ones at the waterfall\lbasin.\pI went after it when I was young.\nBut I never got one...$
+
+## CianwoodCity_Text_ClearBellReaction | data/maps/CianwoodHouse1_hns/scripts.inc:80 | px=106
+KO: 어라! 너 크리스탈방울을\n손에 넣었니!?\p나는 이루지 못한 일을\n네가...\l그렇구나 네가 말이지...\p...... ...... ......\n...... ...... ...... 들리는구나.\p방울탑 방향에서\n바람을 타고 방울의 소리가...$
+EN: Oh! You've managed to get a\nCLEAR BELL?\pThe old-time dream of mine...\nI see...\pYou've done it...\n...\l...I can hear it!\pThe chime of the bells on the wind\ncoming from the direction of the\lTIN TOWER...$
+
+## CianwoodCity_Text_TidalBellReaction | data/maps/CianwoodHouse1_hns/scripts.inc:91 | px=122
+KO: 어라! 너 해명의방울을\n손에 넣었니!?\p나는 이루지 못한 일을\n네가...\l그렇구나 네가 말이지...\p...... ...... ......\n...... ...... ...... 들리는구나.\p소용돌이섬의 안쪽에서\n바닷바람을 타고 방울의 소리가...$
+EN: Oh! You've managed to get a\nTidal Bell?\pThe old-time dream of mine...\nI see...\pYou've done it...\n...\l...I can hear it!\pThe chime of the bells on the sea\nbreeze coming from the direction of\lthe WHIRL ISLANDS...$
+
+## CianwoodCity_Text_LugiaHouseTeacher | data/maps/CianwoodHouse2_hns/scripts.inc:28 | px=119
+KO: 담청시티에서 온 거니?\n중간에 4개의 섬이 있었지?\l섬 안에 바다의 신이 있다고들 해$
+EN: You came from OLIVINE?\pDo you remember the four islands\nalong the way?\pI heard that a mythical sea crea-\nture is hiding in them.$
+
+## CianwoodCity_Text_LugiaHouseLass | data/maps/CianwoodHouse2_hns/scripts.inc:33 | px=108
+KO: 은빛날개를 가지고 있으면\n만날 수 있다는 전설을 들었어\p아마도 자신과\n같은 향기가 나서일 거야$
+EN: I heard that you can only see it\nif you have a SILVER WING.\pIt must have the same scent as\nthe creature.$
+
+## CianwoodCity_Text_LugiaHouseTwin | data/maps/CianwoodHouse2_hns/scripts.inc:39 | px=119
+KO: 섬 주변 소용돌이는\n바다의 신이 만들어 낸 거라는\l전설을 들은 적이 있어\p특별한 기술을 배우지 않으면\n앞으로 나아갈 수 없는 게 아닐까$
+EN: I've heard that the whirlpools\naround the islands are caused by\lthe sea creature.\pYou might need a special move\nto get past them.$
+
+## CianwoodCity_Text_ManiacAskShuckle | data/maps/CianwoodHouse3_hns/scripts.inc:72 | px=124
+KO: 이 이럴 수가...\p너하고 비슷한 나이에\n눈빛이 날카롭고\l머리카락이 길며\l왠지 무서워 보이는 소년에게\l소중한 포켓몬을 빼앗겼다고!\p지닌 포켓몬이 한 마리 남아있지만\n또 공격해 오면 어쩌지...\p너 강해보인다.\n잠시 포켓몬을 맡아줘!$
+EN: I, I'm in shock!\pA guy about your age with piercing\neyes and long hair came in.\pHe scared me into giving him my\nprized POKéMON!\pI still have one left, but what if\nhe comes back?\pYou look strong. Could you look\nafter my POKéMON for a while?$
+
+## CianwoodCity_Text_ManiacIfHeComesBack | data/maps/CianwoodHouse3_hns/scripts.inc:94 | px=81
+KO: 그 그럴 수가\n또 공격해 오면 어쩌지$
+EN: Oh, no… What'll I do if he comes\nback?$
+
+## CianwoodCity_Text_ManiacHowsdoing | data/maps/CianwoodHouse3_hns/scripts.inc:98 | px=68
+KO: 내 포켓몬 건강해?$
+EN: Hi! How's my POKéMON?$
+
+## CianwoodCity_Text_ManiacAskReturn | data/maps/CianwoodHouse3_hns/scripts.inc:101 | px=111
+KO: 내 포켓몬 건강해?\p더는 공격해 올 것 같지 않으니\n포켓몬 돌려줬으면 해.$
+EN: Hi! How's my POKéMON?\pI think I'm safe now, so may I\nhave it back?$
+
+## CianwoodCity_Text_ManiacThankYou | data/maps/CianwoodHouse3_hns/scripts.inc:106 | px=28
+KO: 고마워!$
+EN: Thank you!$
+
+## CianwoodCity_Text_ManiacShuckleLikesYou | data/maps/CianwoodHouse3_hns/scripts.inc:113 | px=102
+KO: 내 포켓몬\n너를 잘 따르게 됐구나.\p알았어! 포켓몬은 양보할게!\n그 대신 소중히 해야 해$
+EN: My POKéMON has come to like you.\pAll right, you should keep it.\pBut promise to be good to it!$
+
+## CianwoodCity_Text_ManiacRobbed | data/maps/CianwoodHouse3_hns/scripts.inc:119 | px=73
+KO: 어라 뭔가 이상한데.$
+EN: Huh, something's not right.$
+
+## CianwoodCity_Text_ManiacRobbed2 | data/maps/CianwoodHouse3_hns/scripts.inc:122 | px=116
+KO: 그 그럴 수가\n그럼 빼앗긴 거나 마찬가지잖아.$
+EN: Oh, no, no… That's the same as\nbeing robbed.$
+
+## CianwoodCity_Text_ManiacHappinessSpeech | data/maps/CianwoodHouse3_hns/scripts.inc:126 | px=102
+KO: 포켓몬에게 있어서 행복이란\n소중히 해주는 사람과\l함께 있는 것이 아닐까$
+EN: For POKéMON, happiness is being\nwith a person who treats them well.$
+
+## CianwoodCity_Text_ManiacReturnedMon | data/maps/CianwoodHouse3_hns/scripts.inc:137 | px=78
+KO: {PLAYER}{K_EUNNEUN}\n단단지를 돌려주었다.$
+EN: {PLAYER} returned SHUCKIE.$
+
+## CianwoodPokemoncenter_Text_Fisher1 | data/maps/CianwoodPokecenter_hns/scripts.inc:35 | px=82
+KO: 물포켓몬이라면\n왕눈해가 단연 최고지!$
+EN: As far as water POKéMON go,\nTENTACOOL is the best by a\lnautical mile!$
+
+## CianwoodPokemoncenter_Text_Fisher2 | data/maps/CianwoodPokecenter_hns/scripts.inc:39 | px=92
+KO: 너에게는 물포켓몬이\n필요해 보이는구나.\p자 이 포켓몬을 데려가렴.\n나는 많이 있거든.$
+EN: You seem like you need a water\nPOKéMON.\pHere, take this one, I have plenty.$
+
+## CianwoodCity_Text_PokecenterLass | data/maps/CianwoodPokecenter_hns/scripts.inc:53 | px=105
+KO: 이 마을 마니아 만났어?\p희귀한 포켓몬 가지고 있다고\n항상 자랑하고 있어.$
+EN: Did you meet the POKéMANIAC?\pHe's always bragging about his\nrare POKéMON.$
+
+## CianwoodCity_Text_GymGuide | data/maps/CianwoodPokecenter_hns/scripts.inc:74 | px=116
+KO: 이 마을의 포켓몬체육관은\n난폭한 녀석들 투성이야!\p근처에 있으면 나까지\n끝장날 것 같아.\p미안하지만 조언은 여기서 할게.\n체육관 관장은\l격투타입 포켓몬을 사용해!\p그렇다면 이쪽은\n에스퍼포켓몬으로 상대를!\l상대방이 힘을 발휘하기 전에\l쓰러뜨려야 해!\p그리고 체육관 한가운데의\n그 바위들 말이야.\p제대로 밀지 않으면\n체육관 관장에게 갈 수 없어.\p꼼짝 못 하게 됐다면\n한번 밖으로 나와 봐.$
+EN: The POKéMON GYM trainers here are\nmacho bullies.\pIf I stick around, they might\ncome after me.\pHere's some advice: the GYM LEADER\nuses the FIGHTING-type.\pSo you should confound him with\npsychic POKéMON.\pWipe out his POKéMON before they\ncan use their physical strength.\pAnd those boulders in the middle\nof the GYM?\pIf you don't move them correctly,\nyou won't reach the GYM LEADER.\pIf you get stuck, go outside.$
+
+## CianwoodCity_Text_GymGuideWin | data/maps/CianwoodPokecenter_hns/scripts.inc:93 | px=99
+KO: {PLAYER}! 이겼지?\n그 표정을 보면 알 수 있지!$
+EN: {PLAYER}! You won!\nI could tell by looking at you!$
+
+## CianwoodCity_Text_PokecenterSuperNerd | data/maps/CianwoodPokecenter_hns/scripts.inc:105 | px=108
+KO: 내가 키운 포켓몬은\n다른 사람에게 자랑하고 싶어.\p너도 그렇지?\p앞으로 시합을 잔뜩 해서\n내 포켓몬을 자랑해야지!$
+EN: I love showing off the POKéMON\nthat I've raised.\pDon't you?\pI'm going to get into a bunch of\nbattles, and show off my POKéMON!$
+
+## CianwoodCity_Text_PharmacistGivePotion | data/maps/CianwoodShop_hns/scripts.inc:29 | px=119
+KO: 응? 약?\p네 포켓몬...\n그렇게 많이 다친 것 같지 않은데\l뭔가 곤란한 거라도?\p...... ...... ......\p흐-음\n등대의 포켓몬인가\p알았다!\n그거라면 이 약이지.\l가지고 가거라.$
+EN: Your POKéMON appear to be fine.\pIs something worrying you?\p…\pThe LIGHTHOUSE POKéMON is in\ntrouble?\pI got it!\pThis ought to do the trick.$
+
+## CianwoodCity_Text_PharmacistDescribePotion | data/maps/CianwoodShop_hns/scripts.inc:44 | px=127
+KO: 내 비전신약은\n약효가 너무 강해서\l웬만한 중증이 아니면 주지 않는다.$
+EN: My SECRET POTION is a tad too\nstrong, so I only offer it in an\lemergency.$
+
+## CinnabarIsland_PokemonCenter1F_Text_CooltrainerF | data/maps/CinnabarIsland_PokemonCenter_hns/scripts.inc:17 | px=94
+KO: 홍련마을 체육관의 강연님\n쌍둥이섬의 동굴에\l혼자서 있다고 한다...$
+EN: CINNABAR GYM's BLAINE apparently\nlives alone in the SEAFOAM ISLANDS\lcave…$
+
+## CinnabarIsland_PokemonCenter1F_Text_Fisher | data/maps/CinnabarIsland_PokemonCenter_hns/scripts.inc:22 | px=89
+KO: 여기 화산이 분화한 것은\n1년 전이야.$
+EN: It's been a year since the volcano\nerupted.$
+
+## CinnabarIsland_Text_Blaine | data/maps/CinnabarIsland_hns/scripts.inc:24 | px=109
+KO: 강연: 홍련체육관을\n이 땅에 다시 일으킬 때까지\l나는 절대로 포기하지 않는다!\p그때까지는\n격투도장에 있겠네.$
+EN: BLAINE: I'll never give up\nuntil the day I've rebuilt\lCINNABAR GYM!\pI'll be at the FIGHTING DOJO\nuntil then.$
+
+## CinnabarIsland_Text_BlueBefore | data/maps/CinnabarIsland_hns/scripts.inc:52 | px=143
+KO: 너 누구야?\p포켓몬 트레이너라는 건\n보면 알 수 있지만…\p내 이름은 그린!\n관동을 제패하고 챔피언이 된 남자!\p…라고 해도 레드 녀석이 방해해서\n챔피언이었던 건 잠시뿐이었지만…\p그런데 무슨 용무야?\n나와 승부하려고?\p…미안하지만 지금은\n싸우고 싶은 기분이 아니야.\p그런데 이 꼴을 보라고…\p화산이 조금 분화한 것뿐인데\n마을 하나가 없어져 버렸어.\p포켓몬 승부에서\n이기거나 졌다고 해도\l자연이 몸을 떠는 것만으로도\l우리는 간단히 흘러가 버려…\p…… …… ……\n…뭐 괜찮아.\l나는 트레이너니까\l강한 녀석이 있으면 싸우고 싶어지거든.\p나와 승부하고 싶다면\n먼저 배지를 15개 모아 와.\p그러면 상대해 주지.$
+EN: Who are you?\pWell, it's plain to see that you're\na trainer…\pMy name's BLUE.\pI was once the CHAMPION, although\nit was for only a short time…\pThat meddling RED did me in…\pAnyway, what do you want? You want\nto challenge me or something?\p…I hate to say it, but I'm not in\nthe mood for a battle now.\pTake a good look around you…\pA volcano erupts, and just like\nthat, a whole town disappears.\pWe can go on winning and losing in\nPOKéMON. But if nature so much as\ltwitches, we can lose in a second.\p…\pThat's the way it is…\pBut, anyway, I'm still a trainer.\pIf I see a strong opponent, it\nmakes me want to battle.\pIf you want to battle me, you'll\nneed 15 badges first.\pI'll take you on
+
+## CinnabarIsland_Text_Blue | data/maps/CinnabarIsland_hns/scripts.inc:79 | px=143
+KO: 너 누구야?\p포켓몬 트레이너라는 건\n보면 알 수 있지만…\p내 이름은 그린!\n관동을 제패하고 챔피언이 된 남자!\p…라고 해도 레드 녀석이 방해해서\n챔피언이었던 건 잠시뿐이었지만…\p그런데 무슨 용무야?\n나와 승부하려고?\p…미안하지만 지금은\n싸우고 싶은 기분이 아니야.\p그런데 이 꼴을 보라고…\p화산이 조금 분화한 것뿐인데\n마을 하나가 없어져 버렸어.\p포켓몬 승부에서\n이기거나 졌다고 해도\l자연이 몸을 떠는 것만으로도\l우리는 간단히 흘러가 버려…\p…… …… ……\n…뭐 괜찮아.\l나는 트레이너니까\l강한 녀석이 있으면 싸우고 싶어지거든.\p너… 진심으로 나와 승부할 생각이라면\n상록체육관으로 와.\p그때 상대해 주지.$
+EN: Who are you?\pWell, it's plain to see that you're\na trainer…\pMy name's BLUE.\pI was once the CHAMPION, although\nit was for only a short time…\pThat meddling RED did me in…\pAnyway, what do you want? You want\nto challenge me or something?\p…I hate to say it, but I'm not in\nthe mood for a battle now.\pTake a good look around you…\pA volcano erupts, and just like\nthat, a whole town disappears.\pWe can go on winning and losing in\nPOKéMON. But if nature so much as\ltwitches, we can lose in a second.\p…\pThat's the way it is…\pBut, anyway, I'm still a trainer.\pIf I see a strong opponent, it\nmakes me want to battle.\pIf you want to battle me, come to\nthe VIRIDIAN GYM.\pI'll take you on th
+
+## CinnabarIsland_Text_GymSign | data/maps/CinnabarIsland_hns/scripts.inc:114 | px=106
+KO: ...알림이 붙어 있다!\p홍련마을의 체육관은\n쌍둥이섬으로 이동했습니다\l                           ...강연$
+EN: CINNABAR ISLAND POKéMON GYM\nLEADER: BLAINE\lThe Hotheaded Quiz Master!$There's a notice here…\pCINNABAR GYM has relocated to\nSEAFOAM ISLANDS.\pBLAINE$
+
+## CinnabarIsland_Text_Sign | data/maps/CinnabarIsland_hns/scripts.inc:120 | px=97
+KO: 이곳은 홍련마을\n홍련은 빨강과 정열의 색깔$
+EN: CINNABAR ISLAND\pThe Fiery Town of Burning Desire$
+
+## CliffEdgeCave_Text_Baldman | data/maps/CliffEdgeCave_hns/scripts.inc:12 | px=116
+KO: 동굴 안에서 길이\n둘로 나눠졌을 때는\l한쪽은 정답이고\l한쪽은 막다른 곳일지도 모른다.\p하지만 사람은 양쪽\n길을 시험해보지 않으면\l직성이 풀리지 않지.$
+EN: If you see a fork in the road\ninside a cave, most likely one\lway is right and the other leads\lto a dead end.\pBut people can't help trying both.$
+
+## CliffEdgeGate_Text_IntroOpen | data/maps/CliffEdgeGate_hns/scripts.inc:20 | px=112
+KO: 너! 잠깐 들어봐!\p이 앞에 사파리존이라는\n아주 재밌는 곳이\l있어!\p희귀한 포켓몬이\n많이 있어서\l무제한으로 잡을 수 있어!\l그런 곳에 안 가면 손해잖아-?\p정말 가까이에 바로 있으니까!$
+EN: Did you know? There's a SAFARI ZONE\njust around the corner.\pIt's really fun!\nYou will see many different kinds of\lPOKéMON, and it's all you can catch!\pThere is no reason not to go, right?\nJust around the corner.$
+
+## CliffEdgeGate_Text_Expectations | data/maps/CliffEdgeGate_hns/scripts.inc:31 | px=86
+KO: 모두가 기대해 주는 건\n고맙지만-\l접수처의 아줌마는 조금\l과장이 지나쳐...\p뭐 적당히 기대하면서\n기다려 줘.$
+EN: I appreciate that everybody is looking\nforward to it.\pBut the lady at the reception seems\na bit too dramatic...\pDon't get your expectations too high!$
+
+## CliffEdgeGate_Text_SignOpen | data/maps/CliffEdgeGate_hns/scripts.inc:46 | px=83
+KO: 가볍게 야생 체험!\n손쉽게 포켓몬 탐험!\p바오바원장의 사파리존\n절찬 영업 중!$
+EN: Everything Is Thrilling!\nExplore to Find Wild POKéMON!\lWarden BAOBA's SAFARI ZONE\lUp and Running!$
+
+## DarkCave2_Text_Nerd | data/maps/DarkCave_NorthSide_hns/scripts.inc:35 | px=105
+KO: 앗! 놀랐어!\p검은안경을 쓰고 있어서\n전혀 눈치채지 못했어!\p여기서 뭘 하는 거냐고?\p뭐 됐잖아\n너한테도 검은안경 줄 테니까\p신경 쓰지 마$
+EN: Whoa! You startled me there!\pI had my BLACK-GLASSES on, so I\ndidn't notice you at all.\pWhat am I doing here?\pHey, don't you worry about it.\pI'll give you a pair of BLACK-\nGLASSES, so forget you saw me,\nOK?$
+
+## DarkCave2_Text_Nerd2 | data/maps/DarkCave_NorthSide_hns/scripts.inc:44 | px=113
+KO: 검은안경...\n포켓몬에게 지니게 하면 악타입\l기술의 공격력이 강해져$
+EN: BLACK-GLASSES ups the power of\nDARK-type moves.$
+
+## DiglettsCave_EntranceNorth_Text_Brock | data/maps/DiglettsCave_EntranceNorth_hns/scripts.inc:18 | px=92
+KO: 웅: 바위에 둘러싸인\n좁은 곳에 있으면\l마음이 편안해지지 않니?\p다시 시합하고 싶다면\n격투도장으로 와.$
+EN: BROCK: Small spaces surrounded by\nrocks make you feel peaceful,\ldon't you agree?\pIf you want another match, I'll be\nat the FIGHTING DOJO.$
+
+## DragonsDen_Text_Clair | data/maps/DragonsDen_Cavern_hns/scripts.inc:22 | px=109
+KO: {PLAYER}{K_AYA}... 왔구나.\p나를 따라올 자신이 있다면\n노랑시티의 격투 도장으로 와!$
+EN: {PLAYER}… So you're here.\pIf you think you can keep up,\nwith me, come to the FIGHTING\lDOJO in SAFFRON.$
+
+## DragonsDen_Cavern_Text_Clair_GiveTM | data/maps/DragonsDen_Cavern_hns/scripts.inc:143 | px=98
+KO: 이향: 이번에는 미안했어\n사과의 뜻으로 이걸 줄게...$
+EN: CLAIR: WAIT!\pI'm sorry about this.\nHere, take this as my apology.$
+
+## DragonsDen_Cavern_Text_Clair_ExplainTM | data/maps/DragonsDen_Cavern_hns/scripts.inc:147 | px=108
+KO: 파동이라는 게 뭐냐면 말야...\n앗! 그게 뭐든 무슨 상관이야!\l어쨌든 굉장한 에너지야!\p필요 없다면 무리해서\n가져가지 않아도 돼!$
+EN: DRAGON PULSE is a kind of er...\nnever mind!\pIt's a huge energy of some kind.\pIf you don't want it, you don't have\nto take it.$
+
+## DragonsDen_Cavern_Text_ClairWhatsTheMatter | data/maps/DragonsDen_Cavern_hns/scripts.inc:154 | px=119
+KO: 왜 그러니?\n포켓몬리그로 가는 거 아니었어?\p챔피언이 되고 나면\n원하는 체육관 관장과\l다시 승부할 수 있어.\p포켓몬리그에 가 봐.\p어떻게 가는지 알아?\p여기서 연두마을로 돌아가서\n동쪽으로 파도타기를 하면\l포켓몬리그로 갈 수 있어.\p그 길은 아주 험하다고.\p포켓몬리그에서 지면\n용서하지 않을 거야!\p그렇지 않으면 패배한 내가\n더 한심해지잖아!\p온 힘을 다해!$
+EN: What's the matter? Aren't\nyou going on to the POKéMON\lLEAGUE?\pAfter you become CHAMPION, you\ncan rematch any GYM LEADER you\lwant.\pGo to the POKéMON LEAGUE.\pDo you know how to get there?\pFrom here, go to NEW BARK TOWN.\pThen SURF east to POKéMON LEAGUE.\pThe route there is very tough.\pDon't you dare lose at the POKéMON\nLEAGUE!\pIf you do, I'll feel even worse\nabout having lost to you!\pGive it everything you've got.$
+
+## DragonsDen_Cavern_Text_CooltrainermDarinSeen | data/maps/DragonsDen_Cavern_hns/scripts.inc:230 | px=82
+KO: 너! 뭐 하는 놈이냐!\n맘대로 들어오지 마라!$
+EN: You! How dare you enter\nuninvited!$
+
+## DragonsDen_Cavern_Text_CooltrainermDarinBeaten | data/maps/DragonsDen_Cavern_hns/scripts.inc:234 | px=39
+KO: 가 강하다!$
+EN: S-strong!$
+
+## DragonsDen_Cavern_Text_CooltrainermDarinAfter | data/maps/DragonsDen_Cavern_hns/scripts.inc:237 | px=101
+KO: 이 앞에 있는 사당에는\n우리 드래곤 조련사 일족의\l장로님이 계시지...\p맘대로 들어가서\n실례되는 일은 하지 말아줘!$
+EN: The SHRINE ahead is home to the\nMASTER of our dragon-user clan.\pYou're not allowed to just go in!$
+
+## DragonsDen_Cavern_Text_CooltrainerfCaraSeen | data/maps/DragonsDen_Cavern_hns/scripts.inc:244 | px=71
+KO: 이런 곳까지\n들어오면 안된다고!$
+EN: You shouldn't be in here!$
+
+## DragonsDen_Cavern_Text_CooltrainerfCaraBeaten | data/maps/DragonsDen_Cavern_hns/scripts.inc:248 | px=55
+KO: 이아앙- 졌어-$
+EN: Oh yikes, I lost!$
+
+## DragonsDen_Cavern_Text_CooltrainerfCaraAfter | data/maps/DragonsDen_Cavern_hns/scripts.inc:251 | px=143
+KO: 곧 장로님한테서\n드래곤 사용 허락이 떨어질 거야\p허락이 떨어지면 그 다음은\n장로님에게 인정 받을 만한\l훌륭한 드래곤 조련사를 목표로 하겠어.$
+EN: Soon I'm going to get permission\nfrom our MASTER to use dragons.\pWhen I do, I'm going to become an\nadmirable dragon trainer and gain\lour MASTER's approval.$
+
+## DragonsDen_Cavern_Text_TwinsLeaandPia1Seen | data/maps/DragonsDen_Cavern_hns/scripts.inc:258 | px=73
+KO: 모르는 사람이에요-$
+EN: It's a stranger we don't know.$
+
+## DragonsDen_Cavern_Text_TwinsLeaandPia1Beaten | data/maps/DragonsDen_Cavern_hns/scripts.inc:261 | px=30
+KO: 아파요-$
+EN: Ouchies.$
+
+## DragonsDen_Cavern_Text_TwinsLeaandPia1After | data/maps/DragonsDen_Cavern_hns/scripts.inc:264 | px=62
+KO: 왠지 목호 오빠와\n싸운 것 같아요-$
+EN: It was like having to battle\nLANCE.$
+
+## DragonsDen_Cavern_Text_TwinsLeaandPia2Seen | data/maps/DragonsDen_Cavern_hns/scripts.inc:268 | px=57
+KO: 당신 누구세요-$
+EN: Who are you?$
+
+## DragonsDen_Cavern_Text_TwinsLeaandPia2Beaten | data/maps/DragonsDen_Cavern_hns/scripts.inc:271 | px=38
+KO: 너무해요-$
+EN: Meanie.$
+
+## DragonsDen_Cavern_Text_TwinsLeaandPia2After | data/maps/DragonsDen_Cavern_hns/scripts.inc:274 | px=90
+KO: 할아버지한테 일러서\n왕창 벌 받게 해줄 테야-$
+EN: We'll tell on you.\pMASTER will be angry with you.$
+
+## DragonsDen_Shrine_Text_ElderGreeting | data/maps/DragonsDen_Shrine_hns/scripts.inc:178 | px=128
+KO: 흠... 잘 왔구먼.\p아-무 걱정하지 않아도 되네.\n아무것도 말하지 않아도 알고 있네!\l이향 녀석 소리를 듣고\l여기까지 온 거지?\p그 애도 참 곤란하게 하는구먼...\p뭐 자네한테는 미안하지만\n조금만 시험해 보겠네.\l뭐- 내 질문에\l대답해 주기만 하면 되네.\p자 가세...$
+EN: Hm… Good to see you here.\pNo need to explain why you came.\nCLAIR sent you here, didn't she?\pThat girl is a handful…\nI am sorry, but I must test you.\pNot to worry, you are to answer\nonly a few questions.\lReady?$
+
+## DragonsDen_Shrine_Text_Question1 | data/maps/DragonsDen_Shrine_hns/scripts.inc:191 | px=86
+KO: 자네에게 있어 포켓몬은\n어떤 존재인가?$
+EN: What are POKéMON to you?$
+
+## DragonsDen_Shrine_Text_Question2 | data/maps/DragonsDen_Shrine_hns/scripts.inc:195 | px=105
+KO: 포켓몬 승부에서 이기기 위해\n필요한 것은 무엇인가?$
+EN: What helps you to win battles?$
+
+## DragonsDen_Shrine_Text_Question3 | data/maps/DragonsDen_Shrine_hns/scripts.inc:199 | px=86
+KO: 어떤 포켓몬 트레이너와\n싸우고 싶은가?$
+EN: What kind of trainer do you wish\nto battle?$
+
+## DragonsDen_Shrine_Text_Question4 | data/maps/DragonsDen_Shrine_hns/scripts.inc:203 | px=89
+KO: 포켓몬을 키우는 데 제일\n중요한 것은 무엇인가?$
+EN: What is most important for\nraising POKéMON?$
+
+## DragonsDen_Shrine_Text_Question5 | data/maps/DragonsDen_Shrine_hns/scripts.inc:207 | px=97
+KO: 강한 포켓몬과 약한 포켓몬\n어느 쪽이 소중한가?$
+EN: Strong POKéMON. Weak POKéMON.\nWhich is more important?$
+
+## DragonsDen_Shrine_Text_WrongAnswer1 | data/maps/DragonsDen_Shrine_hns/scripts.inc:211 | px=63
+KO: 음?\n잘 안 들렸구먼...$
+EN: Hah? I didn't quite catch that…$
+
+## DragonsDen_Shrine_Text_RightAnswer | data/maps/DragonsDen_Shrine_hns/scripts.inc:218 | px=54
+KO: 그렇군 그렇군.$
+EN: Oh, I understand…$
+
+## DragonsDen_Shrine_Text_PassedTest | data/maps/DragonsDen_Shrine_hns/scripts.inc:221 | px=103
+KO: 흠 그렇구려...\p자네는 포켓몬을 매우\n소중하게 여기는 듯하구먼...\p기특해 기특해.\n그런 마음이 중요한 것이야!\p{PLAYER}{K_AYA}\n지금 마음을 잊지 말게나.\l그 마음을 잊지 않는다면\l포켓몬리그에 가도\l충분히 통할 것이오!$
+EN: Hm… I see…\pYou care deeply for POKéMON.\pVery commendable.\pThat conviction is what is\nimportant!\p{PLAYER}, don't lose that belief.\pIt will see you through at the\nPOKéMON LEAGUE.$
+
+## DragonsDen_Shrine_Text_ClairYouPassed | data/maps/DragonsDen_Shrine_hns/scripts.inc:346 | px=87
+KO: 결과는 어땠어?\p물을 필요도 없겠지만...\n너한테는 무리였지?\l...... ...... ......\l...뭐! 합격?$
+EN: So how did it go?\pI guess there's no point\nin asking. You did fail?\p..................................\p…What? You passed?$
+
+## DragonsDen_Shrine_Text_ClairThatCantBe | data/maps/DragonsDen_Shrine_hns/scripts.inc:353 | px=58
+KO: 그럴 리가 없어!$
+EN: That can't be!$
+
+## DragonsDen_Shrine_Text_ClairYoureLying | data/maps/DragonsDen_Shrine_hns/scripts.inc:356 | px=90
+KO: 거짓말이지!\n나 나도\l아직 인정받지 못했는데!$
+EN: You're lying!\pEven I haven't been approved!$
+
+## DragonsDen_Shrine_Text_MustIInformLance | data/maps/DragonsDen_Shrine_hns/scripts.inc:361 | px=109
+KO: 이향아!\p이자는\n기술도 마음도 대단해\l포기하고 얼른\l라이징배지를 내놓도록 해라!\p그렇지 않으면...\n이 사실을 목호에게 말하겠다!$
+EN: CLAIR!\pThis child is impeccable,\nin skill and spirit!\pAdmit defeat and confer the\nRISINGBADGE!\p…Or must I inform LANCE of this?$
+
+## DragonsDen_Shrine_Text_IUnderstand | data/maps/DragonsDen_Shrine_hns/scripts.inc:370 | px=52
+KO: 아 알았어요...$
+EN: I-I understand…$
+
+## DragonsDen_Shrine_Text_HereRisingBadge | data/maps/DragonsDen_Shrine_hns/scripts.inc:373 | px=87
+KO: 자 이게 라이징배지야...\n얼른 받아!$
+EN: Here, this is the RISINGBADGE…\pHurry up! Take it!$
+
+## DragonsDen_Shrine_Text_PlayerReceivedRisingBadge | data/maps/DragonsDen_Shrine_hns/scripts.inc:377 | px=85
+KO: {PLAYER}{K_EUNNEUN} 이향에게\n라이징배지를 받았다!$
+EN: {PLAYER} received RISINGBADGE.$
+
+## DragonsDen_Shrine_Text_RisingBadgeExplanation | data/maps/DragonsDen_Shrine_hns/scripts.inc:381 | px=102
+KO: 라이징배지를 가지고 있으면\n어떤 폭포라도\l오를 수 있어...\l그리고 모든 포켓몬이\l너를 트레이너로 인정하고\l어떤 명령이라도 듣게 돼...$
+EN: RISINGBADGE will enable your\nPOKéMON to use the move for\lclimbing waterfalls.\pAlso, all POKéMON will recognize\nyou as a trainer and obey your\levery command without question.$
+
+## DragonsDen_Shrine_Text_ElderScoldsClair | data/maps/DragonsDen_Shrine_hns/scripts.inc:389 | px=71
+KO: 이향...\p너에게는 없고\n이자에게 있는 것...\l그게 무엇인지\l잘 생각해 보거라.$
+EN: CLAIR…\pReflect upon what it is that you\nlack and this child has.$
+
+## DragonsDen_Shrine_Text_ComeAgain | data/maps/DragonsDen_Shrine_hns/scripts.inc:399 | px=92
+KO: 마음이 바뀌면 다시 오게.$
+EN: Come again, if you so desire.$
+
+## DragonsDen_Shrine_Text_Elder2 | data/maps/DragonsDen_Shrine_hns/scripts.inc:416 | px=105
+KO: 장로님께\n인정받은 자를 보는 것은\l목호님 이후로 오랜만이구먼.$
+EN: It's been quite some time since a\ntrainer has gained our MASTER's\lrare approval.\pIn fact, not since Master LANCE.$
+
+## DragonsDen_Shrine_Text_Elder3 | data/maps/DragonsDen_Shrine_hns/scripts.inc:421 | px=84
+KO: 목호님을 알고 있는가?\p목호님은 젊었을 때의\n장로님과 똑 닮았어\l피는 속일 수 없구먼...$
+EN: You know young Master LANCE?\pHe looks so much like our MASTER\ndid in his youth.\pIt's in their blood.$
+
+## DragonsDen_Shrine_Text_TakeThisDratini | data/maps/DragonsDen_Shrine_hns/scripts.inc:464 | px=102
+KO: 흠... 잘 왔구려.\p마침 잘 됐군\n자네에게 건네줄 것이 있네!\p나에게 인정받았다는 증거로\n이것을 가져가도록 하게!$
+EN: Hm… Good to see you here.\pYour arrival is most fortunate.\pI have something for you.\pTake this DRATINI as proof that I\nhave recognized your worth.$
+
+## DragonsDen_Shrine_Text_SymbolicDragon | data/maps/DragonsDen_Shrine_hns/scripts.inc:471 | px=84
+KO: 드래곤포켓몬은\n우리 일족의 상징!\p자네라면 맡길 수 있네.$
+EN: Dragon POKéMON are symbolic of our\nclan.\pYou have shown that you can be\nentrusted with one.$
+
+## DragonsDen_Shrine_Text_ClairsGrandfather | data/maps/DragonsDen_Shrine_hns/scripts.inc:476 | px=94
+KO: 자네와의 만남으로 이향은\n뭔가를 느낀 듯하네...\p조부로서 감사하네.$
+EN: CLAIR appears to have learned an\ninvaluable lesson from you.\pI thank you as her grandfather.$
+
+## EcruteakCity_Gym_Text_GymStatue | data/maps/EcruteakCity_Gym_hns/scripts.inc:79 | px=83
+KO: 인주시티 포켓몬체육관$
+EN: ECRUTEAK CITY POKéMON GYM$
+
+## EcruteakCity_Gym_Text_GymStatueCertified | data/maps/EcruteakCity_Gym_hns/scripts.inc:82 | px=83
+KO: 인주시티 포켓몬체육관\p체육관 관장 유빈\n인정 트레이너!\l{PLAYER}$
+EN: ECRUTEAK CITY POKéMON GYM\pMORTY'S CERTIFIED TRAINERS:\n{PLAYER}$
+
+## MortyIntroText | data/maps/EcruteakCity_Gym_hns/scripts.inc:88 | px=124
+KO: 유빈: 잘 왔구나.\p이곳 인주시티는\n옛날부터 포켓몬을\l신으로 받들고 있었어.\p그리고 진정한 실력을\n갖춘 트레이너 앞에\l무지개색의 포켓몬이 내려온다.\l그렇게 전해져오고 있어...\p나는 그 전설을 믿고\n여기에서 비밀 수행을 해왔어.\p그 덕에\n다른 사람에게는 보이지 않는 것도\l볼 수 있게 되었어...\p이제 조금만 더...\p조금만 더 수행하면\n그 포켓몬과 만나는\l미래를 볼 수 있을 거야.\p그리고 그걸 위한 수행\n너에게도\l협력을 부탁하겠어!$
+EN: Good of you to have come.\pHere in ECRUTEAK, POKéMON have\nalways been revered.\pIt's said that a rainbow-colored\nPOKéMON will come down to\lappear before a true Trainer.\pI believed that tale, so I've\ntrained here in secret.\pAs a result, I can now see what\nothers cannot.\pJust a bit more...\pWith a little more, I could see\na future where I meet the\lrainbow-colored POKéMON.\pYou're going to help me reach\nthat level!$
+
+## MortyWinLossText | data/maps/EcruteakCity_Gym_hns/scripts.inc:110 | px=95
+KO: 아직 실력이 부족하군...\p좋아 이 배지는 네 것이다.$
+EN: I'm not good enough yet...\pAll right. This BADGE is yours.$
+
+## Text_ReceivedFogBadge | data/maps/EcruteakCity_Gym_hns/scripts.inc:114 | px=71
+KO: {PLAYER}{K_EUNNEUN}\n팬텀배지를 받았다!$
+EN: {PLAYER} received the FOGBADGE.$
+
+## MortyText_FogBadgeSpeech | data/maps/EcruteakCity_Gym_hns/scripts.inc:118 | px=121
+KO: 유빈: 팬텀배지가 있으면\n다른 사람에게 받은 포켓몬이라도\l레벨50까지의 포켓몬이라면\l너의 말을 잘 따르게 될 거야.\p그뿐이 아니라고.\n파도타기라고 하는 기술을\l사용할 수 있게 돼!\p그리고...\n이것도 너에게 줄게.$
+EN: With the FOGBADGE, POKéMON up\nto Level 50 will obey you.\pAlso, any POKéMON that knows\nSURF will be able to use it\lanytime.\pI want you to have this too.$
+
+## MortyText_ShadowBallSpeech | data/maps/EcruteakCity_Gym_hns/scripts.inc:129 | px=116
+KO: 유빈: 내용물은 섀도볼\p단순히 공격만 하는 것이 아니라\n가끔 특수방어도 떨어뜨린다.\p맘에 들면 사용해 봐.$
+EN: That's SHADOW BALL.\nIt causes damage and may\llower SP. DEF.\pUse it if it suits you.$
+
+## MortyFightDoneText | data/maps/EcruteakCity_Gym_hns/scripts.inc:135 | px=103
+KO: 그렇구나...\p여행하면서 아주 먼 곳까지\n다녀왔구나.\p나보다 훨씬 많은 걸 봤겠군.\p그 점이 부럽구나...$
+EN: I see...\pYour journey has taken you to\nfar-off places.\pYou've witnessed more than I\never have.\pI envy you for that...$
+
+## SageJeffreySeenText | data/maps/EcruteakCity_Gym_hns/scripts.inc:160 | px=109
+KO: 포켓몬과 함께 봄을 지내고\n여름부터 가을 그리고 겨울\l그러고 나면 다시 봄이 오고...\p그렇게 우리는 계속\n포켓몬과 지내왔어요.$
+EN: I spent the spring with my\nPOKéMON.\pThen summer, fall, and winter...\pThen spring came again.\nWe've been together a long time.$
+
+## SageJeffreyBeatenText | data/maps/EcruteakCity_Gym_hns/scripts.inc:167 | px=54
+KO: 승리도 패배도\n많이 있었지요.$
+EN: Wins and losses--I've known\nthem both.$
+
+## SageJeffreyAfterBattleText | data/maps/EcruteakCity_Gym_hns/scripts.inc:171 | px=97
+KO: 포켓몬은 어디서 온 것일까$
+EN: Where did POKéMON come from?$
+
+## SagePingSeenText | data/maps/EcruteakCity_Gym_hns/scripts.inc:174 | px=95
+KO: 우리의 포켓몬에게\n데미지를 입힐 수 있을까?$
+EN: Can you inflict any damage\non our POKéMON?$
+
+## SagePingBeatenText | data/maps/EcruteakCity_Gym_hns/scripts.inc:178 | px=55
+KO: 오오 제법이네!$
+EN: Ah! Well done!$
+
+## SagePingAfterBattleText | data/maps/EcruteakCity_Gym_hns/scripts.inc:181 | px=94
+KO: 우리가 사용하는 포켓몬은\n고스트타입뿐이야.\p노말타입 공격으론\n데미지를 입힐 수 없어!$
+EN: We use GHOST-type POKéMON.\pNo NORMAL-type attacks can\nharm them!$
+
+## MediumMarthaSeenText | data/maps/EcruteakCity_Gym_hns/scripts.inc:187 | px=54
+KO: 이 이길 거야!!$
+EN: I shall win!$
+
+## MediumMarthaBeatenText | data/maps/EcruteakCity_Gym_hns/scripts.inc:190 | px=37
+KO: 져 졌어-!$
+EN: I... I... I lost!$
+
+## MediumMarthaAfterBattleText | data/maps/EcruteakCity_Gym_hns/scripts.inc:193 | px=86
+KO: 결국은 이기고 싶어하는\n마음이 강한 쪽이 이겨!$
+EN: The one who wants to win the\nmost is the one who will!$
+
+## MediumGraceSeenText | data/maps/EcruteakCity_Gym_hns/scripts.inc:197 | px=127
+KO: 어두운 통로 때문에 망설이고 있군.\n나한테 이기면\l좋은 것을 알려주겠어!$
+EN: Stumped by our dark corridors?\nDefeat me if you want a hint!$
+
+## MediumGraceBeatenText | data/maps/EcruteakCity_Gym_hns/scripts.inc:202 | px=41
+KO: 뭐 뭐라고?$
+EN: Wha-what?$
+
+## MediumGraceAfterBattleText | data/maps/EcruteakCity_Gym_hns/scripts.inc:205 | px=116
+KO: 좋아 그림자의 비밀을 알려주지.\p우리의 눈 앞\n그곳에 길이 있다!$
+EN: Fine. I'll tell you the secret\nof the shadows.\pThe path is right in front of\nyour eyes!$
+
+## EcruteakCity_GymGuideText | data/maps/EcruteakCity_Gym_hns/scripts.inc:210 | px=110
+KO: 어-이! 미래의 챔피언!\n이제 거의 절반쯤 왔구나!\p이 체육관의 트레이너들은\n고스트와 악타입 포켓몬을\l자유롭게 다룬단다!\p유빈은 고스트타입 전문가지만\n신비로운 사슴도 조심하거라.\p기묘한 악몽을\n꾸게 한다는 소문이 있거든...$
+EN: Hey CHAMP! You're almost\nhalfway there!\pTrainers here use GHOST and\nDARK-type POKéMON.\pWhile MORTY is a GHOST-type\nexpert, be wary of his mystic\ldeer.\pIt's said to cause strange\nnightmares...$
+
+## EcruteakCity_GymGuideWinText | data/maps/EcruteakCity_Gym_hns/scripts.inc:221 | px=92
+KO: 우와- {PLAYER}{K_AYA}\n잘 이겼구나!\p나 같은 건 무서워서\n구석에 박혀 떨고 있었어.$
+EN: Whew, {PLAYER}. You did great!\pI was cowering in the corner\nout of pure terror!$
+
+## EcruteakLugiaSpeechHouse_Text_Gramps | data/maps/EcruteakCity_House1_hns/scripts.inc:20 | px=108
+KO: 내가 어렸을 때 이야기란다.\p하늘이 갑작스레\n새까매졌다고 생각했더니\l커다란 포켓몬이 날고 있었다.\p그 용 같기도 하고\n새 같기도 한 포켓몬은\l무엇이었는지...$
+EN: This happened when I was young.\pThe sky suddenly turned black. A\ngiant flying POKéMON was blocking\lout the sun.\pI wonder what that POKéMON was?\pIt was like a bird and a dragon.$
+
+## EcruteakLugiaSpeechHouse_Text_Youngster | data/maps/EcruteakCity_House1_hns/scripts.inc:29 | px=109
+KO: 그런 커다란 포켓몬\n정말 있을까?\l있다면 엄청- 강할 것 같은데.$
+EN: Is there really a POKéMON that big?\pIf it exists, it must be powerful.$
+
+## Ecruteak_Text_ItemfinderAdventure | data/maps/EcruteakCity_House2_hns/scripts.inc:4 | px=92
+KO: 호오! 포켓몬과 함께\n탐험 여행을 하고 있구나.\p탐험이라 하면 보물찾기!\n그렇게 생각하지?$
+EN: Ah. You're on an adventure with\nyour POKéMON?\pWell, what's an adventure without\ntreasure hunting?\pAm I right, or am I right?$
+
+## Ecruteak_Text_ItemfinderTrueSpirit | data/maps/EcruteakCity_House2_hns/scripts.inc:10 | px=89
+KO: 오오!\n남자의 로망을 아는구나.\p맘에 들었어!\n이것을 가지고 가거라!$
+EN: Good! You understand the true\nspirit of adventure.\pI like that! Take this with you.$
+
+## Ecruteak_Text_ItemfinderExplanation | data/maps/EcruteakCity_House2_hns/scripts.inc:16 | px=113
+KO: 눈에는 안 보이지만 여기저기에\n도구가 떨어져 있다.\p다우징머신을 쓰면 근처에\n도구가 있는지 알 수 있지.\p정확한 위치는 알려주지 않으니\n직접 찾아봐야 할 게다.\p그래! 인주시티의 불탄탑에도\n보물이 있다는 소문이 있단다.$
+EN: There are many items lying about\nthat aren't obvious.\pUse DOWSING MACHINE to check if there\nis an item on the ground near you.\pIt doesn't show the exact spot,\nso you'll have to look yourself.\pOh yeah--I heard there are items\nin ECRUTEAK's BURNED TOWER.$
+
+## Ecruteak_Text_ItemfinderToEachHisOwn | data/maps/EcruteakCity_House2_hns/scripts.inc:26 | px=111
+KO: ...그런가\n뭐 사람에 따라 다른 것이니까.$
+EN: Oh… To each his own, I suppose…$
+
+## Ecruteak_Text_HistoryBook | data/maps/EcruteakCity_House2_hns/scripts.inc:77 | px=70
+KO: 인주시티의 역사...\p읽어보시겠습니까?$
+EN: HISTORY OF ECRUTEAK\pWant to read it?$
+
+## Ecruteak_Text_TwoTowers | data/maps/EcruteakCity_House2_hns/scripts.inc:81 | px=120
+KO: 인주시티에는 두 가지 탑이 있어\n각각 강한 새포켓몬이\l내려앉는 장소였습니다.\p그러나 한쪽 탑이 불탄 이후\n두 포켓몬을 볼 수 없게 되었다...\l그렇게 전해지고 있습니다.\p계속해서 읽어보시겠습니까?$
+EN: In ECRUTEAK, there were two towers.\pEach tower was the roost of\npowerful flying POKéMON.\pBut one of the towers burned to\nthe ground.\pThe two POKéMON haven't been seen\nsince…\pKeep reading?$
+
+## Ecruteak_Text_ThreeMon | data/maps/EcruteakCity_House2_hns/scripts.inc:90 | px=132
+KO: 또한 인주시티에는\n마을 주변을 이리저리 뛰어다니는\l포켓몬들이 있었습니다.\p각각\n번개 화염 물의\l환생이라고 불렸습니다.\p그러나 자신들의\n너무나도 강한 힘을 주체하지 못하고\l이곳저곳의 풀숲을\l바람처럼 뛰어다녔다...\l그렇게 전해지고 있습니다.$
+EN: ECRUTEAK was also home to three\nPOKéMON that raced around the town.\pThey were said to have been born\nof water, lightning and fire.\pBut they could not contain their\nexcessive power.\pSo they say the three ran like the\nwind off into the grassland.$
+
+## EcruteakMart_Text_SuperNerd | data/maps/EcruteakCity_Mart_hns/scripts.inc:20 | px=92
+KO: 나의 이브이\n에브이로 진화했어.\p하지만 친구의 이브이는\n블래키로 진화했어.\p뭐가 달랐던 거지\n둘 다 계속 이브이인 채로\l키우고 있었는데...$
+EN: My EEVEE evolved into an ESPEON.\pBut my friend's EEVEE turned into\nan UMBREON.\pI wonder why? We both were raising\nour EEVEE in the same way…$
+
+## EcruteakMart_Text_Granny | data/maps/EcruteakCity_Mart_hns/scripts.inc:29 | px=119
+KO: 기력의조각을 사용하면\n기절한 포켓몬도 깨울 수 있단다.$
+EN: If you use REVIVE, a POKéMON that's\nfainted will wake right up.$
+
+## EcruteakCity_PokemonCenter1F_Text_Bill1 | data/maps/EcruteakCity_PokemonCenter_hns/scripts.inc:99 | px=115
+KO: 이수재: 나는 이수재.\n너는...?\p흐음 {PLAYER}{K_I}라고 하는군.\n때맞춰 잘 왔어.$
+EN: Hi, I'm BILL. And who are you?\pHmm, {PLAYER}, huh?\nYou've come at the right time.$
+
+## EcruteakCity_PokemonCenter1F_Text_Bill2 | data/maps/EcruteakCity_PokemonCenter_hns/scripts.inc:105 | px=129
+KO: 지금 막 포켓몬 보관 시스템의\n조정을 마쳤어.\p너도 포켓몬을 맡겨둘 때\n쓰는 그 PC 알지?\p내가 직접 개발한 거야!\p이걸 설치하고 나니\n성도와 관동의 모든 포켓몬센터에서\l내 PC를 쓸 수 있게 됐어.\p얼른 금빛시티로 돌아가서\n부모님을 뵈어야겠네.\l언제든 놀러 와!\p그럼 바이바이!$
+EN: I just finished adjustments on my\nPOKéMON STORAGE SYSTEM.\pYou know that PC you use to store\nall your POKéMON?\pI developed that myself!\pNow that I've installed this one,\nmy PC is running at all\lPOKéMON CENTERS in JOHTO and KANTO.\pI have to hurry on back to\nGOLDENROD and see my folks. Feel\lfree to visit anytime!\pBuh-bye!$
+
+## EcruteakCity_PokemonCenter1F_Text_PokefanM | data/maps/EcruteakCity_PokemonCenter_hns/scripts.inc:119 | px=86
+KO: 전통무용수는 아름답군.\p포켓몬을 다루는 모습도\n춤을 추는 모습도\l정말이지 아름다워...$
+EN: The way the KIMONO GIRLS dance is\nmarvelous.\pJust like the way they use their\nPOKéMON.$
+
+## EcruteakCity_PokemonCenter1F_Text_CooltrainerF | data/maps/EcruteakCity_PokemonCenter_hns/scripts.inc:133 | px=78
+KO: 체육관 관장인 유빈님\n정말 멋져\l쿨한 점이 좋아\p게다가 포켓몬도\n정말 강하니까$
+EN: MORTY, the GYM LEADER, is soooo\ncool.\pHis POKéMON are really tough too.$
+
+## EcruteakCity_PokemonCenter1F_Text_GymGuide | data/maps/EcruteakCity_PokemonCenter_hns/scripts.inc:140 | px=89
+KO: 분노의 호수...\n빨간 갸라도스의 출현...\l뭔가 사건 냄새가 나는데$
+EN: LAKE OF RAGE…\pThe appearance of a GYARADOS\nswarm…\pI smell a conspiracy. I know it!$
+
+## EcruteakCity_SageOffice1_Text_Sign | data/maps/EcruteakCity_SageOffice1_hns/scripts.inc:17 | px=108
+KO: 탑의 가호 아래 있는 자들에게\n방울 소리는 맑게 울린다$
+EN: The bell of tin rings clearly for\nthose under the tower's wing.$
+
+## EcruteakTinTowerEntrance_Text_SageNoBadge | data/maps/EcruteakCity_SageOffice1_hns/scripts.inc:91 | px=97
+KO: 자격 없는 자는\n방울탑에 들어갈 수 없소.\p미안하지만 돌아가 주시오.$
+EN: TIN TOWER is off limits to the\nunworthy. Sorry but you'll have\lto leave.$
+
+## EcruteakTinTowerEntrance_Text_SageHearsClearBell1 | data/maps/EcruteakCity_SageOffice1_hns/scripts.inc:111 | px=90
+KO: 중대한 일이 일어났소.\p대단히 죄송하지만\n돌아가 주시오.\p..............................$
+EN: A momentous event has occurred.\pI beg your pardon, but I must ask\nyou to leave.\p..............................$
+
+## EcruteakTinTowerEntrance_Text_SageHearsClearBell2 | data/maps/EcruteakCity_SageOffice1_hns/scripts.inc:116 | px=108
+KO: 앗!\p그 크리스탈방울의 소리!\p저 정말 아름답구려!\p이토록 아름다운 소리는\n처음 들어보오!\p그 방울 소리에는\n지닌 자의 마음이 드러난다오.\p그대라면...\p방울탑을 통과할 수\n있을지도 모르겠구려.\p자 들어가 보시오.$
+EN: Ah!\pThe sound of that CLEAR BELL!\pIt… It's sublime!\pI've never heard so beautiful a\nsound before!\pThat bell's chime is indicative of\nthe bearer's soul.\pYou…\pYou may be able to make it through\nTIN TOWER.\pPlease, do go on.$
+
+## EcruteakTinTowerEntrance_Text_SageDone | data/maps/EcruteakCity_SageOffice1_hns/scripts.inc:132 | px=108
+KO: 그 방울 소리에는\n지닌 자의 마음이 드러난다오.\p그대는...\n참으로 자격이 있구려.$
+EN: That bell's chime is indicative of\nthe bearer's soul.\pYou…\nTruly are worthy.$
+
+## EcruteakTinTowerEntrance_Text_WanderingSage | data/maps/EcruteakCity_SageOffice1_hns/scripts.inc:138 | px=114
+KO: 이 앞의 방울탑은\n신성하고 아름다운 9층 탑이지.\p보는 이의 마음을\n편안하게 해준다네.$
+EN: The TIN TOWER ahead is a nine-\ntier tower of divine beauty.\pIt soothes the soul of all who\nsee it.$
+
+## EcruteakTinTowerEntrance_Text_WanderingSageClearBell | data/maps/EcruteakCity_SageOffice1_hns/scripts.inc:144 | px=87
+KO: 방울탑이 흔들렸소이다!\p포켓몬이 꼭대기로\n돌아온 것일 게요!$
+EN: The TIN TOWER shook! A POKéMON must\nhave returned to the top!$
+
+## EcruteakTinTowerEntrance_Text_Gramps | data/maps/EcruteakCity_SageOffice1_hns/scripts.inc:149 | px=121
+KO: 두 개의 탑... 두 마리의 포켓몬...\p하지만 한쪽이 불타자\n두 포켓몬은 날아가 버렸고\l다시는 돌아오지 않았다네.$
+EN: Two towers… Two POKéMON…\pBut when one burned down, both\nPOKéMON flew away, never to return.$
+
+## EcruteakCity_Theater_Text_Rocket1 | data/maps/EcruteakCity_Theater_hns/scripts.inc:108 | px=90
+KO: 그런 짜증스런 춤\n추고 있지 말고\l훌라댄스나 보여 달라고!$
+EN: ROCKET: Stop dancing such a serious\ndance! Show me something like\la hula dance!$
+
+## EcruteakCity_Theater_Text_KimonoRocket1 | data/maps/EcruteakCity_Theater_hns/scripts.inc:113 | px=97
+KO: ...당신\n그렇게 터무니없는 말 하면\l안 되는 거예요$
+EN: KIMONO GIRL: ...You mustn't push\nsuch a request on me.$
+
+## EcruteakCity_Theater_Text_Rocket2 | data/maps/EcruteakCity_Theater_hns/scripts.inc:118 | px=77
+KO: 아-앙?\p손님이 말씀하시는데\n못 들은 척하는 거냐!$
+EN: ROCKET: Huh?\pAre you telling me you don't\nrespect what the customer\lwants?$
+
+## EcruteakCity_Theater_Text_Rocket3 | data/maps/EcruteakCity_Theater_hns/scripts.inc:123 | px=82
+KO: 그렇담 내가 본보기를\n보여 줄까?\l화려한 춤의 본보기를!\p우-핫핫하!$
+EN: Well, then I'll show you how\nto dance. I'll show you a\lgreat one.\pWahahaha!$
+
+## EcruteakCity_Theater_Text_RocketSeen | data/maps/EcruteakCity_Theater_hns/scripts.inc:180 | px=76
+KO: 앙? 뭐야 너\p날 방해할 생각이냐?$
+EN: Huh? Who are you?\nYou dare to get in my way?$
+
+## EcruteakCity_Theater_Text_RocketBeaten | data/maps/EcruteakCity_Theater_hns/scripts.inc:184 | px=101
+KO: 이래서야 난\n단지 나쁜 녀석일 뿐이잖아!$
+EN: Oh, no!\nYou make me look like a\lvillain!$
+
+## EcruteakCity_Theater_Text_RocketAfter | data/maps/EcruteakCity_Theater_hns/scripts.inc:188 | px=105
+KO: ...안 되겠군! 지금부터\n중요한 작전이 있는데\p이런 곳에서\n시간낭비하고 있는 걸 들키면\p또 조무래기의 조무래기부터\n다시 시작해야 할 거야!\p얼른 도망가는 게 상책이군!$
+EN: Oops! I have an important mission!\nIf they find out I was wasting\ltime here, they'll make me start\lover as the lowest ROCKET GRUNT!\pI better leave now!$
+
+## EcruteakCity_Theater_Text_KimonoRocket3 | data/maps/EcruteakCity_Theater_hns/scripts.inc:197 | px=132
+KO: 당신\n{PLAYER}{K_I}지요?\l정말 멋지네요.\p친절하고 강하고\n포켓몬을 키우는 방법도 능숙하네요.\p역시 그분의\n사람보는 눈은 틀리지 않네요...\p오호호! 아무것도 아니랍니다.\n혼잣말이에요 혼잣말...$
+EN: You must be {PLAYER},\ncorrect? That was indeed\lexcellent.\pKind and strong... Good at\nraising POKéMON as well...\pThat person does know what\nto look for in people...\pOhoho! That was just me\ntalking to myself.\lNever mind.$
+
+## EcruteakCity_Theater_Text_Kimono | data/maps/EcruteakCity_Theater_hns/scripts.inc:247 | px=132
+KO: 저희 전통무용수는 춤이 생명이에요.\n무대에서의 연습은\l하루도 잊지 않는답니다.\p그건 포켓몬도 마찬가지예요.\p매일 시간을 들여\n함께 조금씩\l성장해나가는 거예요-$
+EN: For KIMONO GIRLS like me,\ndancing is everything.\pI have never gone a day\nwithout a dance practice.\pPOKéMON are the same.\nThey grow with you little\lby little each day.$
+

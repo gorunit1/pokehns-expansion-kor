@@ -1,0 +1,94 @@
+trainerbattle/multi macros in hns maps+data/scripts: 1002 ; unresolved text args: 234 ; distinct text args measured: 1086
+over 425 bytes: 0
+203 GoldenrodCity_RadioTower_4F4_Text_Proton_Seen data/maps/GoldenrodCity_RadioTower_4F_hns/scripts.inc:90
+175 RocketHideout_B3F_Text_GruntM28Seen data/maps/RocketHideout_B3F_hns/scripts.inc:659
+156 Route24_Text_CaleRematchIntro data/text/trainers_frlg.inc:688
+145 PokemonLeague_ChampionsRoom_Text_BattleWin data/maps/PokemonLeague_ChampionsRoom_hns/scripts.inc:364
+144 Route47_Text_Couple2Seen data/maps/Route47_hns/scripts.inc:79
+142 RadioTowerBasement_Text_GruntM15Beaten data/maps/GoldenrodCity_UndergroundStorage_hns/scripts.inc:82
+139 SlowpokeWell_B1F_Text_GruntM29Seen data/maps/SlowpokeWell_B1F_hns/scripts.inc:104
+139 GabbyAndTy_Text_GabbyIntro data/text/tv.inc:2704
+134 SevenIsland_SevaultCanyon_Text_EvanRematchIntro data/text/trainers_frlg.inc:946
+132 Route24_Text_RocketBeaten data/maps/Route24_hns/scripts.inc:137
+131 VictoryRoad_Text_RivalDefeat data/maps/VictoryRoadKanto_1F_hns/scripts.inc:142
+131 Route25_Text_SupernerdPatSeen data/maps/Route25_hns/scripts.inc:473
+129 Route104_Text_GinaNotEnoughMons data/text/trainers.inc:259
+127 OlivineCity_Gym_Text_JasmineBetterTrainer data/maps/OlivineCity_Gym_hns/scripts.inc:294
+125 SageJeffreySeenText data/maps/EcruteakCity_Gym_hns/scripts.inc:160
+123 GabbyAndTy_Text_GabbyPreFirstBattle data/text/tv.inc:2698
+123 AzaleaTown_Gym_Text_TwinsAmyMay2Seen data/maps/AzaleaTown_Gym_hns/scripts.inc:782
+120 Route6_Text_NancyRematchIntro data/text/trainers_frlg.inc:42
+119 MahoganyTown_Gym_Text_PryceImpressed data/maps/MahoganyTown_Gym_hns/scripts.inc:139
+118 SaffronCity_Gym_Text_SabrinaWinLoss data/maps/SaffronCity_Gym_hns/scripts.inc:76
+115 SixIsland_RuinValley_Text_LarryRematchIntro data/text/trainers_frlg.inc:897
+115 Route26_Text_CooltrainerfBethSeen data/maps/Route26_hns/scripts.inc:126
+115 GabbyAndTy_Text_TyNotEnoughMons data/text/tv.inc:2820
+113 PewterCity_Gym_Text_CamperJerry_Seen data/maps/PewterCity_Gym_hns/scripts.inc:85
+112 Route19_Text_LiaRematchIntro data/text/trainers_frlg.inc:536
+112 FiveIsland_MemorialPillar_Text_MiloRematchIntro data/text/trainers_frlg.inc:815
+111 Route45_Text_HikerTimothySeen data/maps/Route45_hns/scripts.inc:161
+110 Route44_Text_CooltrainermAllenSeen data/maps/Route44_hns/scripts.inc:228
+109 Route14_Text_MarlonRematchIntro data/text/trainers_frlg.inc:316
+108 ViridianCity_Gym_Text_LeaderBlue_Win data/maps/ViridianCity_Gym_hns/scripts.inc:73
+108 SlowpokeWell_B1F_Text_GruntM2Seen data/maps/SlowpokeWell_B1F_hns/scripts.inc:144
+108 AzaleaTown_Gym_Text_BugsyBeaten data/maps/AzaleaTown_Gym_hns/scripts.inc:680
+106 SevenIsland_SevaultCanyon_Text_MichelleRematchIntro data/text/trainers_frlg.inc:964
+105 Route43_Text_PokemaniacRonSeen data/maps/Route43_hns/scripts.inc:122
+105 FiveIsland_MemorialPillar_Text_HaroldRematchIntro data/text/trainers_frlg.inc:827
+103 VioletGym_Text_BirdKeeperRod_Seen data/maps/VioletCity_Gym_hns/scripts.inc:117
+100 VioletGym_Text_Falkner_WinLoss data/maps/VioletCity_Gym_hns/scripts.inc:69
+100 Route19_Text_TonyRematchIntro data/text/trainers_frlg.inc:512
+100 Route12_Text_LucaRematchIntro data/text/trainers_frlg.inc:236
+100 MtMoon_Cave_Text_Rival_Win data/maps/MtMoon_Cave_hns/scripts.inc:96
+
+unresolved:
+data/scripts/trainers_frlg.inc:2 trainerbattle_single TRAINER_YOUNGSTER_BEN, Route3_Text_BenIntro, Route3_Text_BenDefeat
+data/scripts/trainers_frlg.inc:14 trainerbattle_single TRAINER_YOUNGSTER_CALVIN, Route3_Text_CalvinIntro, Route3_Text_CalvinDefeat
+data/scripts/trainers_frlg.inc:26 trainerbattle_single TRAINER_BUG_CATCHER_COLTON, Route3_Text_ColtonIntro, Route3_Text_ColtonDefeat
+data/scripts/trainers_frlg.inc:38 trainerbattle_single TRAINER_BUG_CATCHER_GREG, Route3_Text_GregIntro, Route3_Text_GregDefeat
+data/scripts/trainers_frlg.inc:50 trainerbattle_single TRAINER_BUG_CATCHER_JAMES, Route3_Text_JamesIntro, Route3_Text_JamesDefeat
+data/scripts/trainers_frlg.inc:62 trainerbattle_single TRAINER_LASS_JANICE, Route3_Text_JaniceIntro, Route3_Text_JaniceDefeat
+data/scripts/trainers_frlg.inc:74 trainerbattle_single TRAINER_LASS_SALLY, Route3_Text_SallyIntro, Route3_Text_SallyDefeat
+data/scripts/trainers_frlg.inc:86 trainerbattle_single TRAINER_LASS_ROBIN, Route3_Text_RobinIntro, Route3_Text_RobinDefeat
+data/scripts/trainers_frlg.inc:98 trainerbattle_single TRAINER_LASS_CRISSY, Route4_Text_CrissyIntro, Route4_Text_CrissyDefeat
+data/scripts/trainers_frlg.inc:110 trainerbattle_single TRAINER_YOUNGSTER_TIMMY, Route24_Text_TimmyIntro, Route24_Text_TimmyDefeat
+data/scripts/trainers_frlg.inc:122 trainerbattle_single TRAINER_BUG_CATCHER_CALE, Route24_Text_CaleIntro, Route24_Text_CaleDefeat
+data/scripts/trainers_frlg.inc:134 trainerbattle_single TRAINER_LASS_RELI, Route24_Text_ReliIntro, Route24_Text_ReliDefeat
+data/scripts/trainers_frlg.inc:146 trainerbattle_single TRAINER_LASS_ALI, Route24_Text_AliIntro, Route24_Text_AliDefeat
+data/scripts/trainers_frlg.inc:158 trainerbattle_single TRAINER_CAMPER_SHANE, Route24_Text_ShaneIntro, Route24_Text_ShaneDefeat
+data/scripts/trainers_frlg.inc:170 trainerbattle_single TRAINER_CAMPER_ETHAN, Route24_Text_EthanIntro, Route24_Text_EthanDefeat
+data/scripts/trainers_frlg.inc:182 trainerbattle_single TRAINER_YOUNGSTER_JOEY, Route25_Text_JoeyIntro, Route25_Text_JoeyDefeat
+data/scripts/trainers_frlg.inc:194 trainerbattle_single TRAINER_YOUNGSTER_DAN, Route25_Text_DanIntro, Route25_Text_DanDefeat
+data/scripts/trainers_frlg.inc:206 trainerbattle_single TRAINER_YOUNGSTER_CHAD, Route25_Text_ChadIntro, Route25_Text_ChadDefeat
+data/scripts/trainers_frlg.inc:218 trainerbattle_single TRAINER_PICNICKER_KELSEY, Route25_Text_KelseyIntro, Route25_Text_KelseyDefeat
+data/scripts/trainers_frlg.inc:230 trainerbattle_single TRAINER_LASS_HALEY, Route25_Text_HaleyIntro, Route25_Text_HaleyDefeat
+data/scripts/trainers_frlg.inc:242 trainerbattle_single TRAINER_HIKER_FRANKLIN, Route25_Text_FranklinIntro, Route25_Text_FranklinDefeat
+data/scripts/trainers_frlg.inc:254 trainerbattle_single TRAINER_HIKER_NOB, Route25_Text_NobIntro, Route25_Text_NobDefeat
+data/scripts/trainers_frlg.inc:266 trainerbattle_single TRAINER_HIKER_WAYNE, Route25_Text_WayneIntro, Route25_Text_WayneDefeat
+data/scripts/trainers_frlg.inc:278 trainerbattle_single TRAINER_CAMPER_FLINT, Route25_Text_FlintIntro, Route25_Text_FlintDefeat
+data/scripts/trainers_frlg.inc:290 trainerbattle_single TRAINER_BUG_CATCHER_KEIGO, Route6_Text_KeigoIntro, Route6_Text_KeigoDefeat
+data/scripts/trainers_frlg.inc:302 trainerbattle_single TRAINER_BUG_CATCHER_ELIJAH, Route6_Text_ElijahIntro, Route6_Text_ElijahDefeat
+data/scripts/trainers_frlg.inc:314 trainerbattle_single TRAINER_CAMPER_RICKY, Route6_Text_RickyIntro, Route6_Text_RickyDefeat
+data/scripts/trainers_frlg.inc:326 trainerbattle_single TRAINER_CAMPER_JEFF, Route6_Text_JeffIntro, Route6_Text_JeffDefeat
+data/scripts/trainers_frlg.inc:338 trainerbattle_single TRAINER_PICNICKER_NANCY, Route6_Text_NancyIntro, Route6_Text_NancyDefeat
+data/scripts/trainers_frlg.inc:350 trainerbattle_single TRAINER_PICNICKER_ISABELLE, Route6_Text_IsabelleIntro, Route6_Text_IsabelleDefe
+data/scripts/trainers_frlg.inc:362 trainerbattle_single TRAINER_YOUNGSTER_EDDIE, Route11_Text_EddieIntro, Route11_Text_EddieDefeat
+data/scripts/trainers_frlg.inc:374 trainerbattle_single TRAINER_YOUNGSTER_DILLON, Route11_Text_DillonIntro, Route11_Text_DillonDefeat
+data/scripts/trainers_frlg.inc:386 trainerbattle_single TRAINER_YOUNGSTER_YASU, Route11_Text_YasuIntro, Route11_Text_YasuDefeat
+data/scripts/trainers_frlg.inc:398 trainerbattle_single TRAINER_YOUNGSTER_DAVE, Route11_Text_DaveIntro, Route11_Text_DaveDefeat
+data/scripts/trainers_frlg.inc:410 trainerbattle_single TRAINER_ENGINEER_BRAXTON, Route11_Text_BraxtonIntro, Route11_Text_BraxtonDefeat
+data/scripts/trainers_frlg.inc:422 trainerbattle_single TRAINER_ENGINEER_BERNIE, Route11_Text_BernieIntro, Route11_Text_BernieDefeat
+data/scripts/trainers_frlg.inc:434 trainerbattle_single TRAINER_GAMER_HUGO, Route11_Text_HugoIntro, Route11_Text_HugoDefeat
+data/scripts/trainers_frlg.inc:446 trainerbattle_single TRAINER_GAMER_JASPER, Route11_Text_JasperIntro, Route11_Text_JasperDefeat
+data/scripts/trainers_frlg.inc:458 trainerbattle_single TRAINER_GAMER_DIRK, Route11_Text_DirkIntro, Route11_Text_DirkDefeat
+data/scripts/trainers_frlg.inc:470 trainerbattle_single TRAINER_GAMER_DARIAN, Route11_Text_DarianIntro, Route11_Text_DarianDefeat
+data/scripts/trainers_frlg.inc:482 trainerbattle_single TRAINER_BUG_CATCHER_BRENT, Route9_Text_BrentIntro, Route9_Text_BrentDefeat
+data/scripts/trainers_frlg.inc:494 trainerbattle_single TRAINER_BUG_CATCHER_CONNER, Route9_Text_ConnerIntro, Route9_Text_ConnerDefeat
+data/scripts/trainers_frlg.inc:506 trainerbattle_single TRAINER_CAMPER_CHRIS, Route9_Text_ChrisIntro, Route9_Text_ChrisDefeat
+data/scripts/trainers_frlg.inc:518 trainerbattle_single TRAINER_CAMPER_DREW, Route9_Text_DrewIntro, Route9_Text_DrewDefeat
+data/scripts/trainers_frlg.inc:530 trainerbattle_single TRAINER_PICNICKER_ALICIA, Route9_Text_AliciaIntro, Route9_Text_AliciaDefeat
+data/scripts/trainers_frlg.inc:542 trainerbattle_single TRAINER_PICNICKER_CAITLIN, Route9_Text_CaitlinIntro, Route9_Text_CaitlinDefeat
+data/scripts/trainers_frlg.inc:554 trainerbattle_single TRAINER_HIKER_ALAN, Route9_Text_AlanIntro, Route9_Text_AlanDefeat
+data/scripts/trainers_frlg.inc:566 trainerbattle_single TRAINER_HIKER_BRICE, Route9_Text_BriceIntro, Route9_Text_BriceDefeat
+data/scripts/trainers_frlg.inc:578 trainerbattle_single TRAINER_HIKER_JEREMY, Route9_Text_JeremyIntro, Route9_Text_JeremyDefeat
+data/scripts/trainers_frlg.inc:590 trainerbattle_single TRAINER_PICNICKER_HEIDI, Route10_Text_HeidiIntro, Route10_Text_HeidiDefeat

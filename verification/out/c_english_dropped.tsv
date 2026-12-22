@@ -1,0 +1,597 @@
+status	class	file	line	symbol	text
+discarded	ENG	src/battle_controller_oak_old_man.c	54	sText_InflictingDamageIsKey	OAK: Inflicting damage on the foe\nis the key to any battle.\p
+not_emitted	ENG	src/battle_controller_oak_old_man.c	55	sText_KeepAnEyeOnHP	OAK: Keep your eyes on your\nPOKéMON's HP.\pIt will faint if the HP drops to\n“0.”\p
+not_emitted	ENG	src/battle_controller_oak_old_man.c	56	sText_LoweringStats	OAK: Lowering the foe's stats\nwill put you at an advantage.\p
+not_emitted	ENG	src/battle_message.c	130	sText_PkmnSwitchOut	{B_BUFF1}, switch out! Come back!
+not_emitted	ENG	src/battle_message.c	197	sText_TerrainReturnedToNormal	The terrain returned to normal!
+discarded	ENG	src/battle_message.c	1531	gText_SafariZoneMenuFrlg	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}BALL{CLEAR_TO 56}BAIT\nROCK{CLEAR_TO 56}RUN
+discarded	MIXED	src/battle_message.c	1534	gText_MoveInterfacePPType	{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}PP\n타입/
+not_emitted	ENG	src/battle_z_move.c	105	sText_NoAdditionalEffect	No Additional Effect
+not_emitted	ENG	src/berry_blender.c	903	sJPText_GoodTvReady	\nいいTVができました 
+not_emitted	ENG	src/berry_blender.c	904	sJPText_BadTvReady	\nダメTVができました 
+not_emitted	ENG	src/data/credits_hns.h	154	sCreditsText_Dialogue	Dialogue
+not_emitted	ENG	src/data/credits_hns.h	155	sCreditsText_TheSmithPlaysDialogue	Crystal Legacy - TSP
+not_emitted	ENG	src/data/credits_hns.h	157	sCreditsText_SurfMons	Surfing Pokémon
+not_emitted	ENG	src/data/credits_hns.h	293	sCreditsText_ArtDirector	Art Director
+not_emitted	ENG	src/data/credits_hns.h	294	sCreditsText_BattleDirector	Battle Director
+not_emitted	ENG	src/data/credits_hns.h	295	sCreditsText_MainProgrammer	Main Programmer
+not_emitted	ENG	src/data/credits_hns.h	296	sCreditsText_BattleSystemPgrms	Battle System Programmers
+not_emitted	ENG	src/data/credits_hns.h	297	sCreditsText_FieldSystemPgrms	Field System Programmer
+not_emitted	ENG	src/data/credits_hns.h	299	sCreditsText_MainGraphicDesigner	Main Graphic Designer
+not_emitted	ENG	src/data/credits_hns.h	300	sCreditsText_GraphicDesigners	Graphic Designers
+not_emitted	ENG	src/data/credits_hns.h	302	sCreditsText_MusicComposition	Music Composition
+not_emitted	ENG	src/data/credits_hns.h	303	sCreditsText_SoundEffectsAndPkmnVoices	Sound Effects & POKéMON Voices
+not_emitted	ENG	src/data/credits_hns.h	304	sCreditsText_GameDesigners	Game Designers
+not_emitted	ENG	src/data/credits_hns.h	305	sCreditsText_ScenarioPlot	Scenario Plot
+not_emitted	ENG	src/data/credits_hns.h	306	sCreditsText_Scenario	Scenario
+not_emitted	ENG	src/data/credits_hns.h	307	sCreditsText_ScriptDesigners	Script Designers
+not_emitted	ENG	src/data/credits_hns.h	308	sCreditsText_MapDesigners	Map Designers
+not_emitted	ENG	src/data/credits_hns.h	309	sCreditsText_MapDataDesigners	Map Data Designers
+not_emitted	ENG	src/data/credits_hns.h	310	sCreditsText_ParametricDesigners	Parametric Designers
+not_emitted	ENG	src/data/credits_hns.h	313	sCreditsText_NCLProductTesting	NCL Product Testing
+not_emitted	ENG	src/data/credits_hns.h	315	sCreditsText_Coordinators	Coordinators
+not_emitted	ENG	src/data/credits_hns.h	318	sCreditsText_InfoSupervisors	Information Supervisors
+not_emitted	ENG	src/data/credits_hns.h	320	sCreditsText_BrailleCodeCheck	Braille Code Check
+not_emitted	ENG	src/data/credits_hns.h	321	sCreditsText_WorldDirector	World Director
+not_emitted	ENG	src/data/credits_hns.h	322	sCreditsText_BattleFrontierData	Battle Frontier Data
+not_emitted	ENG	src/data/credits_hns.h	324	sCreditsText_Artwork	Artwork
+not_emitted	ENG	src/data/credits_hns.h	325	sCreditsText_LeadProgrammer	Lead Programmer
+not_emitted	ENG	src/data/credits_hns.h	326	sCreditsText_LeadGraphicArtist	Lead Graphic Artist
+not_emitted	ENG	src/data/credits_hns.h	328	sCreditsText_JunichiMasuda	Junichi Masuda
+not_emitted	ENG	src/data/credits_hns.h	331	sCreditsText_TetsuyaWatanabe	Tetsuya Watanabe
+not_emitted	ENG	src/data/credits_hns.h	335	sCreditsText_KeitaKagaya	Keita Kagaya
+not_emitted	ENG	src/data/credits_hns.h	336	sCreditsText_YoshinoriMatsuda	Yoshinori Matsuda
+not_emitted	ENG	src/data/credits_hns.h	338	sCreditsText_MasaoTaya	Masao Taya
+not_emitted	ENG	src/data/credits_hns.h	339	sCreditsText_SatoshiNohara	Satoshi Nohara
+not_emitted	ENG	src/data/credits_hns.h	340	sCreditsText_TomomichiOhta	Tomomichi Ohta
+not_emitted	ENG	src/data/credits_hns.h	341	sCreditsText_MiyukiIwasawa	Miyuki Iwasawa
+not_emitted	ENG	src/data/credits_hns.h	342	sCreditsText_TakenoriOhta	Takenori Ohta
+not_emitted	ENG	src/data/credits_hns.h	354	sCreditsText_GoIchinose	Go Ichinose
+not_emitted	ENG	src/data/credits_hns.h	355	sCreditsText_MorikazuAoki	Morikazu Aoki
+not_emitted	ENG	src/data/credits_hns.h	356	sCreditsText_KojiNishino	Koji Nishino
+not_emitted	ENG	src/data/credits_hns.h	358	sCreditsText_TetsujiOhta	Tetsuji Ohta
+not_emitted	ENG	src/data/credits_hns.h	359	sCreditsText_HitomiSato	Hitomi Sato
+not_emitted	ENG	src/data/credits_hns.h	360	sCreditsText_TakeshiKawachimaru	Takeshi Kawachimaru
+not_emitted	ENG	src/data/credits_hns.h	361	sCreditsText_TeruyukiShimoyamada	Teruyuki Shimoyamada
+not_emitted	ENG	src/data/credits_hns.h	362	sCreditsText_ShigeruOhmori	Shigeru Ohmori
+not_emitted	ENG	src/data/credits_hns.h	363	sCreditsText_TadashiTakahashi	Tadashi Takahashi
+not_emitted	ENG	src/data/credits_hns.h	364	sCreditsText_ToshinobuMatsumiya	Toshinobu Matsumiya
+not_emitted	ENG	src/data/credits_hns.h	365	sCreditsText_AkihitoTomisawa	Akihito Tomisawa
+not_emitted	ENG	src/data/credits_hns.h	366	sCreditsText_HirokiEnomoto	Hiroki Enomoto
+not_emitted	ENG	src/data/credits_hns.h	367	sCreditsText_KazuyukiTerada	Kazuyuki Terada
+not_emitted	ENG	src/data/credits_hns.h	368	sCreditsText_YuriSakurai	Yuri Sakurai
+not_emitted	ENG	src/data/credits_hns.h	369	sCreditsText_HiromiSagawa	Hiromi Sagawa
+not_emitted	ENG	src/data/credits_hns.h	370	sCreditsText_KenjiTominaga	Kenji Tominaga
+not_emitted	ENG	src/data/credits_hns.h	371	sCreditsText_YoshioTajiri	Yoshio Tajiri
+not_emitted	ENG	src/data/credits_hns.h	372	sCreditsText_TeikoSasaki	Teiko Sasaki
+not_emitted	ENG	src/data/credits_hns.h	373	sCreditsText_SachikoHamano	Sachiko Hamano
+not_emitted	ENG	src/data/credits_hns.h	374	sCreditsText_ChieMatsumiya	Chie Matsumiya
+not_emitted	ENG	src/data/credits_hns.h	375	sCreditsText_AkikoShinozaki	Akiko Shinozaki
+not_emitted	ENG	src/data/credits_hns.h	376	sCreditsText_AstukoFujii	Astuko Fujii
+not_emitted	ENG	src/data/credits_hns.h	377	sCreditsText_NozomuSaito	Nozomu Saito
+not_emitted	ENG	src/data/credits_hns.h	378	sCreditsText_KenkichiToyama	Kenkichi Toyama
+not_emitted	ENG	src/data/credits_hns.h	379	sCreditsText_SuguruNakatsui	Suguru Nakatsui
+not_emitted	ENG	src/data/credits_hns.h	380	sCreditsText_YumiFunasaka	Yumi Funasaka
+not_emitted	ENG	src/data/credits_hns.h	381	sCreditsText_NaokoYanase	Naoko Yanase
+not_emitted	ENG	src/data/credits_hns.h	382	sCreditsText_NCLSuperMarioClub	NCL Super Mario Club
+not_emitted	ENG	src/data/credits_hns.h	383	sCreditsText_AtsushiTada	Atsushi Tada
+not_emitted	ENG	src/data/credits_hns.h	384	sCreditsText_TakahiroOhnishi	Takahiro Ohnishi
+not_emitted	ENG	src/data/credits_hns.h	385	sCreditsText_NorihideOkamura	Norihide Okamura
+not_emitted	ENG	src/data/credits_hns.h	387	sCreditsText_HiroyukiUesugi	Hiroyuki Uesugi
+not_emitted	ENG	src/data/credits_hns.h	390	sCreditsText_MichikoTakizawa	Michiko Takizawa
+not_emitted	ENG	src/data/credits_hns.h	391	sCreditsText_MakikoTakada	Makiko Takada
+not_emitted	ENG	src/data/credits_hns.h	392	sCreditsText_TakanaoKondo	Takanao Kondo
+not_emitted	ENG	src/data/credits_hns.h	393	sCreditsText_AiMashima	Ai Mashima
+not_emitted	ENG	src/data/credits_hns.h	395	sCreditsText_TakehiroIzushi	Takehiro Izushi
+not_emitted	ENG	src/data/credits_hns.h	397	sCreditsText_KyokoWatanabe	Kyoko Watanabe
+not_emitted	ENG	src/data/credits_hns.h	398	sCreditsText_TakaoNakano	Takao Nakano
+not_emitted	ENG	src/data/credits_hns.h	403	sCreditsText_KazuyaSuyama	Kazuya Suyama
+not_emitted	ENG	src/data/credits_hns.h	405	sCreditsText_JapanBrailleLibrary	Japan Braille Library
+not_emitted	ENG	src/data/credits_hns.h	406	sCreditsText_TomotakaKomura	Tomotaka Komura
+not_emitted	ENG	src/data/credits_hns.h	407	sCreditsText_MikikoOhhashi	Mikiko Ohhashi
+not_emitted	ENG	src/data/credits_hns.h	409	sCreditsText_KenjiroIto	Kenjiro Ito
+not_emitted	ENG	src/data/credits_hns.h	410	sCreditsText_RuiKawaguchi	Rui Kawaguchi
+not_emitted	ENG	src/data/credits_hns.h	411	sCreditsText_ShunsukeKohori	Shunsuke Kohori
+not_emitted	ENG	src/data/credits_hns.h	412	sCreditsText_SachikoNakamichi	Sachiko Nakamichi
+not_emitted	ENG	src/data/credits_hns.h	413	sCreditsText_FujikoNomura	Fujiko Nomura
+not_emitted	ENG	src/data/credits_hns.h	414	sCreditsText_KazukiYoshihara	Kazuki Yoshihara
+not_emitted	ENG	src/data/credits_hns.h	415	sCreditsText_RetsujiNomoto	Retsuji Nomoto
+not_emitted	ENG	src/data/credits_hns.h	420	sCreditsText_Translator	Translator
+not_emitted	ENG	src/data/credits_hns.h	421	sCreditsText_TextEditor	Text Editor
+not_emitted	ENG	src/data/credits_hns.h	422	sCreditsText_NCLCoordinator	NCL Coordinator
+not_emitted	ENG	src/data/credits_hns.h	425	sCreditsText_HideyukiNakajima	Hideyuki Nakajima
+not_emitted	ENG	src/data/credits_hns.h	426	sCreditsText_HidenoriSaeki	Hidenori Saeki
+not_emitted	ENG	src/data/credits_hns.h	427	sCreditsText_YokoWatanabe	Yoko Watanabe
+not_emitted	ENG	src/data/credits_hns.h	428	sCreditsText_SakaeKimura	Sakae Kimura
+not_emitted	ENG	src/data/credits_hns.h	429	sCreditsText_ChiakiShinkai	Chiaki Shinkai
+not_emitted	ENG	src/data/credits_hns.h	431	sCreditsText_NobOgasawara	Nob Ogasawara
+not_emitted	ENG	src/data/credits_hns.h	432	sCreditsText_TeresaLillygren	Teresa Lillygren
+not_emitted	ENG	src/data/credits_hns.h	438	sCreditsText_NationalFederationBlind	National Federation of the Blind
+not_emitted	ENG	src/data/credits_hns.h	439	sCreditsText_PatriciaAMaurer	Patricia A. Maurer
+not_emitted	ENG	src/data/credits_hns.h	440	sCreditsText_EuropeanBlindUnion	European Blind Union
+not_emitted	ENG	src/data/credits_hns.h	441	sCreditsText_AustralianBrailleAuthority	Australian Braille Authority
+not_emitted	ENG	src/data/credits_hns.h	442	sCreditsText_RoyalNewZealandFederationBlind	Royal New Zealand Federation for the Blind
+not_emitted	ENG	src/data/credits_hns.h	443	sCreditsText_MotoyasuTojima	Motoyasu Tojima
+not_emitted	ENG	src/data/credits_hns.h	444	sCreditsText_NicolaPrattBarlow	Nicola Pratt-Barlow
+not_emitted	ENG	src/data/credits_hns.h	445	sCreditsText_ShellieDow	Shellie Dow
+not_emitted	ENG	src/debug.c	476	sDebugText_Colored_True	{COLOR GREEN}TRUE
+not_emitted	ENG	src/debug.c	477	sDebugText_Colored_False	{COLOR RED}FALSE
+not_emitted	ENG	src/debug.c	480	sDebugText_Continue	Continue…
+not_emitted	ENG	src/dexnav.c	185	sText_DexNav_CaptureToSee	Capture first!
+not_emitted	ENG	src/dexnav.c	186	sText_DexNav_PressRToRegister	R TO REGISTER!
+not_emitted	ENG	src/dexnav.c	187	sText_DexNav_SearchForRegisteredSpecies	Search {STR_VAR_1}
+not_emitted	ENG	src/dexnav.c	188	sText_DexNav_NotFoundHere	This Pokémon cannot be found here!
+discarded	ENG	src/dexnav.c	190	sText_SearchLevel	SEARCH {LV}. {STR_VAR_1}
+not_emitted	ENG	src/dexnav.c	194	sText_StartExit	{START_BUTTON} EXIT
+not_emitted	ENG	src/dodrio_berry_picking.c	3065	sText_Letters	ABCDEFG
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	1	gEasyChatWord_Meet	MEET
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	2	gEasyChatWord_Play	PLAY
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	3	gEasyChatWord_Hurried	HURRIED
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	4	gEasyChatWord_Goes	GOES
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	5	gEasyChatWord_Giddy	GIDDY
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	6	gEasyChatWord_Happy	HAPPY
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	7	gEasyChatWord_Happiness	HAPPINESS
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	8	gEasyChatWord_Excite	EXCITE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	9	gEasyChatWord_Important	IMPORTANT
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	10	gEasyChatWord_Funny	FUNNY
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	11	gEasyChatWord_Got	GOT
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	12	gEasyChatWord_GoHome	GO HOME
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	13	gEasyChatWord_Disappointed	DISAPPOINTED
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	14	gEasyChatWord_Disappoints	DISAPPOINTS
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	15	gEasyChatWord_Sad	SAD
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	16	gEasyChatWord_Try	TRY
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	17	gEasyChatWord_Tries	TRIES
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	18	gEasyChatWord_Hears	HEARS
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	19	gEasyChatWord_Think	THINK
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	20	gEasyChatWord_Hear	HEAR
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	21	gEasyChatWord_Wants	WANTS
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	22	gEasyChatWord_Misheard	MISHEARD
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	23	gEasyChatWord_Dislike	DISLIKE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	24	gEasyChatWord_Angry	ANGRY
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	25	gEasyChatWord_Anger	ANGER
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	26	gEasyChatWord_Scary	SCARY
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	27	gEasyChatWord_Lonesome	LONESOME
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	28	gEasyChatWord_Disappoint	DISAPPOINT
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	29	gEasyChatWord_Joy	JOY
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	30	gEasyChatWord_Gets	GETS
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	31	gEasyChatWord_Never	NEVER
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	32	gEasyChatWord_Darn	DARN
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	33	gEasyChatWord_Downcast	DOWNCAST
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	34	gEasyChatWord_Incredible	INCREDIBLE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	35	gEasyChatWord_Likes	LIKES
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	36	gEasyChatWord_Dislikes	DISLIKES
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	37	gEasyChatWord_Boring	BORING
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	38	gEasyChatWord_Care	CARE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	39	gEasyChatWord_Cares	CARES
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	40	gEasyChatWord_AllRight	ALL RIGHT
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	41	gEasyChatWord_Adore	ADORE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	42	gEasyChatWord_Disaster	DISASTER
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	43	gEasyChatWord_Enjoy	ENJOY
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	44	gEasyChatWord_Enjoys	ENJOYS
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	45	gEasyChatWord_Eat	EAT
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	46	gEasyChatWord_Lacking	LACKING
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	47	gEasyChatWord_Bad	BAD
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	48	gEasyChatWord_Hard	HARD
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	49	gEasyChatWord_Terrible	TERRIBLE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	50	gEasyChatWord_Should	SHOULD
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	51	gEasyChatWord_Nice	NICE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	52	gEasyChatWord_Drink	DRINK
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	53	gEasyChatWord_Surprise	SURPRISE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	54	gEasyChatWord_Fear	FEAR
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	55	gEasyChatWord_Want	WANT
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	56	gEasyChatWord_Wait	WAIT
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	57	gEasyChatWord_Satisfied	SATISFIED
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	58	gEasyChatWord_See	SEE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	59	gEasyChatWord_Rare	RARE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	60	gEasyChatWord_Negative	NEGATIVE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	61	gEasyChatWord_Done	DONE
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	62	gEasyChatWord_Danger	DANGER
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	63	gEasyChatWord_Defeated	DEFEATED
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	64	gEasyChatWord_Beat	BEAT
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	65	gEasyChatWord_Great	GREAT
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	66	gEasyChatWord_Romantic	ROMANTIC
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	67	gEasyChatWord_Question	QUESTION
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	68	gEasyChatWord_Understand	UNDERSTAND
+discarded	ENG	src/data/easy_chat/easy_chat_group_feelings.h	69	gEasyChatWord_Understands	UNDERSTANDS
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	1	gEasyChatWord_Appeal	APPEAL
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	2	gEasyChatWord_Events	EVENTS
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	3	gEasyChatWord_StayAtHome	STAY-AT-HOME
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	4	gEasyChatWord_Berry	BERRY
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	5	gEasyChatWord_Contest	CONTEST
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	6	gEasyChatWord_Mc	MC
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	7	gEasyChatWord_Judge	JUDGE
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	8	gEasyChatWord_Super	SUPER
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	9	gEasyChatWord_Stage	STAGE
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	10	gEasyChatWord_HallOfFame	HALL OF FAME
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	11	gEasyChatWord_Evolution	EVOLUTION
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	12	gEasyChatWord_Hyper	HYPER
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	13	gEasyChatWord_BattleTower	BATTLE TOWER
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	14	gEasyChatWord_Leaders	LEADERS
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	15	gEasyChatWord_BattleRoom	BATTLE ROOM
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	16	gEasyChatWord_Hidden	HIDDEN
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	17	gEasyChatWord_SecretBase	SECRET BASE
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	18	gEasyChatWord_Blend	BLEND
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	20	gEasyChatWord_Master	MASTER
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	21	gEasyChatWord_Rank	RANK
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	22	gEasyChatWord_Ribbon	RIBBON
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	23	gEasyChatWord_Crush	CRUSH
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	24	gEasyChatWord_Direct	DIRECT
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	25	gEasyChatWord_Tower	TOWER
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	26	gEasyChatWord_Union	UNION
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	27	gEasyChatWord_Room	ROOM
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	28	gEasyChatWord_Wireless	WIRELESS
+discarded	ENG	src/data/easy_chat/easy_chat_group_events.h	29	gEasyChatWord_Frontier	FRONTIER
+not_emitted	ENG	src/item_menu.c	297	sText_NothingToSort	There's nothing to sort!
+not_emitted	ENG	src/naming_screen.c	234	sText_AlphabetUpperLower	ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!
+not_emitted	ENG	src/pokedex_plus_hgss.c	63	sText_Stats_Buttons_Decapped	{A_BUTTON}Toggle   {DPAD_UPDOWN}Moves
+not_emitted	ENG	src/pokedex_plus_hgss.c	64	sText_Stats_HP	HP
+not_emitted	ENG	src/pokedex_plus_hgss.c	110	sText_Stats_eggGroup	EGG G1:
+not_emitted	ENG	src/pokedex_plus_hgss.c	128	sText_Dex_SEEN	SEEN
+not_emitted	ENG	src/pokedex_plus_hgss.c	129	sText_Dex_OWN	OWN
+not_emitted	ENG	src/pokedex_plus_hgss.c	131	sText_EVO_Buttons	{DPAD_UPDOWN}EVOs  {A_BUTTON}CHECK
+not_emitted	ENG	src/pokedex_plus_hgss.c	132	sText_EVO_Buttons_Decapped	{DPAD_UPDOWN}Evos  {A_BUTTON}Check
+not_emitted	ENG	src/pokedex_plus_hgss.c	134	sText_EVO_Buttons_Decapped_PE	{DPAD_UPDOWN}Evos  {A_BUTTON}Check  {START_BUTTON}Forms
+not_emitted	ENG	src/pokedex_plus_hgss.c	138	sText_EVO_LEVEL_SILCOON	{LV}{UP_ARROW} to {STR_VAR_2}, Silcoon persona
+not_emitted	ENG	src/pokedex_plus_hgss.c	139	sText_EVO_LEVEL_CASCOON	{LV}{UP_ARROW} to {STR_VAR_2}, Cascoon persona
+not_emitted	ENG	src/pokedex_plus_hgss.c	140	sText_EVO_MOVE	{LV}{UP_ARROW}, knows {STR_VAR_2}
+not_emitted	ENG	src/pokedex_plus_hgss.c	141	sText_EVO_LEVEL_RAIN	{LV}{UP_ARROW} to {STR_VAR_2} while raining
+not_emitted	ENG	src/pokedex_plus_hgss.c	142	sText_EVO_TRADE_SPECIFIC_MON	Traded for {STR_VAR_2}
+not_emitted	ENG	src/pokedex_plus_hgss.c	143	sText_EVO_CRITICAL_HITS	Land {STR_VAR_2} critical hits in\nsingle battle
+not_emitted	ENG	src/pokedex_plus_hgss.c	144	sText_EVO_SCRIPT_TRIGGER_DMG	Takes at least {STR_VAR_2} HP in damage
+not_emitted	ENG	src/pokedex_plus_hgss.c	145	sText_EVO_DARK_SCROLL	ScrllOfDrknss is used
+not_emitted	ENG	src/pokedex_plus_hgss.c	146	sText_EVO_WATER_SCROLL	ScrollOfWatrs is used
+not_emitted	ENG	src/pokedex_plus_hgss.c	147	sText_EVO_USE_MOVE_TWENTY_TIMES	{LV}{UP_ARROW} after 20x {STR_VAR_2}
+not_emitted	ENG	src/pokedex_plus_hgss.c	148	sText_EVO_RECOIL_DAMAGE_MALE	{LV}{UP_ARROW} with {STR_VAR_2} recoil, male
+not_emitted	ENG	src/pokedex_plus_hgss.c	149	sText_EVO_RECOIL_DAMAGE_FEMALE	{LV}{UP_ARROW} with {STR_VAR_2} recoil, female
+not_emitted	ENG	src/pokedex_plus_hgss.c	150	sText_EVO_DEFEAT_THREE_WITH_ITEM	{LV}{UP_ARROW} defeating 3 {STR_VAR_3} holding {STR_VAR_2}
+not_emitted	ENG	src/pokedex_plus_hgss.c	154	sText_FORMS_Buttons_Decapped_PE	{A_BUTTON}Form Mode  {START_BUTTON}Evos
+not_emitted	ENG	src/pokedex_plus_hgss.c	156	sText_FORMS_Buttons_Submenu_Decapped_PE	{DPAD_NONE}Forms {A_BUTTON}Check {START_BUTTON}Evos
+discarded	ENG	src/pokemon_sprite_visualizer.c	162	gBackAnimNames	NONE
+discarded	ENG	src/pokemon_sprite_visualizer.c	163	gBackAnimNames	H VIBRATE
+discarded	ENG	src/pokemon_sprite_visualizer.c	164	gBackAnimNames	H SLIDE
+discarded	ENG	src/pokemon_sprite_visualizer.c	165	gBackAnimNames	H SPRING
+discarded	ENG	src/pokemon_sprite_visualizer.c	166	gBackAnimNames	H SPRING REPEATED
+discarded	ENG	src/pokemon_sprite_visualizer.c	167	gBackAnimNames	SHRINK GROW
+discarded	ENG	src/pokemon_sprite_visualizer.c	168	gBackAnimNames	GROW
+discarded	ENG	src/pokemon_sprite_visualizer.c	169	gBackAnimNames	CIRCLE COUNTERCLOCKWISE
+discarded	ENG	src/pokemon_sprite_visualizer.c	170	gBackAnimNames	H SHAKE
+discarded	ENG	src/pokemon_sprite_visualizer.c	171	gBackAnimNames	V SHAKE
+discarded	ENG	src/pokemon_sprite_visualizer.c	172	gBackAnimNames	V SHAKE H SLIDE
+discarded	ENG	src/pokemon_sprite_visualizer.c	173	gBackAnimNames	V STRETCH
+discarded	ENG	src/pokemon_sprite_visualizer.c	174	gBackAnimNames	H STRETCH
+discarded	ENG	src/pokemon_sprite_visualizer.c	175	gBackAnimNames	GROW STUTTER
+discarded	ENG	src/pokemon_sprite_visualizer.c	176	gBackAnimNames	V SHAKE LOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	177	gBackAnimNames	TRIANGLE DOWN
+discarded	ENG	src/pokemon_sprite_visualizer.c	178	gBackAnimNames	CONCAVE ARC LARGE
+discarded	ENG	src/pokemon_sprite_visualizer.c	179	gBackAnimNames	CONVEX DOUBLE ARC
+discarded	ENG	src/pokemon_sprite_visualizer.c	180	gBackAnimNames	CONCAVE ARC SMALL
+discarded	ENG	src/pokemon_sprite_visualizer.c	181	gBackAnimNames	DIP RIGHT SIDE
+discarded	ENG	src/pokemon_sprite_visualizer.c	182	gBackAnimNames	SHRINK GROW VIBRATE
+discarded	ENG	src/pokemon_sprite_visualizer.c	183	gBackAnimNames	JOLT RIGHT
+discarded	ENG	src/pokemon_sprite_visualizer.c	184	gBackAnimNames	SHAKE FLASH YELLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	185	gBackAnimNames	SHAKE GLOW RED
+discarded	ENG	src/pokemon_sprite_visualizer.c	186	gBackAnimNames	SHAKE GLOW GREEN
+discarded	ENG	src/pokemon_sprite_visualizer.c	187	gBackAnimNames	SHAKE GLOW BLUE
+discarded	ENG	src/pokemon_sprite_visualizer.c	191	gFrontAnimNames	V SQUISH AND BOUNCE
+discarded	ENG	src/pokemon_sprite_visualizer.c	192	gFrontAnimNames	CIRCULAR STRETCH TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	193	gFrontAnimNames	H VIBRATE
+discarded	ENG	src/pokemon_sprite_visualizer.c	194	gFrontAnimNames	H SLIDE
+discarded	ENG	src/pokemon_sprite_visualizer.c	195	gFrontAnimNames	V SLIDE
+discarded	ENG	src/pokemon_sprite_visualizer.c	196	gFrontAnimNames	BOUNCE ROTATE TO SIDES
+discarded	ENG	src/pokemon_sprite_visualizer.c	197	gFrontAnimNames	V JUMPS H JUMPS
+discarded	ENG	src/pokemon_sprite_visualizer.c	198	gFrontAnimNames	ROTATE TO SIDES
+discarded	ENG	src/pokemon_sprite_visualizer.c	199	gFrontAnimNames	ROTATE TO SIDES TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	200	gFrontAnimNames	GROW VIBRATE
+discarded	ENG	src/pokemon_sprite_visualizer.c	201	gFrontAnimNames	ZIGZAG FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	202	gFrontAnimNames	SWING CONCAVE
+discarded	ENG	src/pokemon_sprite_visualizer.c	203	gFrontAnimNames	SWING CONCAVE FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	204	gFrontAnimNames	SWING CONVEX
+discarded	ENG	src/pokemon_sprite_visualizer.c	205	gFrontAnimNames	SWING CONVEX FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	206	gFrontAnimNames	H SHAKE
+discarded	ENG	src/pokemon_sprite_visualizer.c	207	gFrontAnimNames	V SHAKE
+discarded	ENG	src/pokemon_sprite_visualizer.c	208	gFrontAnimNames	CIRCULAR VIBRATE
+discarded	ENG	src/pokemon_sprite_visualizer.c	209	gFrontAnimNames	TWIST
+discarded	ENG	src/pokemon_sprite_visualizer.c	210	gFrontAnimNames	SHRINK GROW
+discarded	ENG	src/pokemon_sprite_visualizer.c	211	gFrontAnimNames	CIRCLE C CLOCKWISE
+discarded	ENG	src/pokemon_sprite_visualizer.c	212	gFrontAnimNames	GLOW BLACK
+discarded	ENG	src/pokemon_sprite_visualizer.c	213	gFrontAnimNames	H STRETCH
+discarded	ENG	src/pokemon_sprite_visualizer.c	214	gFrontAnimNames	V STRETCH
+discarded	ENG	src/pokemon_sprite_visualizer.c	215	gFrontAnimNames	RISING WOBBLE
+discarded	ENG	src/pokemon_sprite_visualizer.c	216	gFrontAnimNames	V SHAKE TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	217	gFrontAnimNames	TIP MOVE FORWARD
+discarded	ENG	src/pokemon_sprite_visualizer.c	218	gFrontAnimNames	H PIVOT
+discarded	ENG	src/pokemon_sprite_visualizer.c	219	gFrontAnimNames	V SLIDE WOBBLE
+discarded	ENG	src/pokemon_sprite_visualizer.c	220	gFrontAnimNames	H SLIDE WOBBLE
+discarded	ENG	src/pokemon_sprite_visualizer.c	221	gFrontAnimNames	V JUMPS BIG
+discarded	ENG	src/pokemon_sprite_visualizer.c	222	gFrontAnimNames	SPIN LONG
+discarded	ENG	src/pokemon_sprite_visualizer.c	223	gFrontAnimNames	GLOW ORANGE
+discarded	ENG	src/pokemon_sprite_visualizer.c	224	gFrontAnimNames	GLOW RED
+discarded	ENG	src/pokemon_sprite_visualizer.c	225	gFrontAnimNames	GLOW BLUE
+discarded	ENG	src/pokemon_sprite_visualizer.c	226	gFrontAnimNames	GLOW YELLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	227	gFrontAnimNames	GLOW PURPLE
+discarded	ENG	src/pokemon_sprite_visualizer.c	228	gFrontAnimNames	BACK AND LUNGE
+discarded	ENG	src/pokemon_sprite_visualizer.c	229	gFrontAnimNames	BACK FLIP
+discarded	ENG	src/pokemon_sprite_visualizer.c	230	gFrontAnimNames	FLICKER
+discarded	ENG	src/pokemon_sprite_visualizer.c	231	gFrontAnimNames	BACK FLIP BIG
+discarded	ENG	src/pokemon_sprite_visualizer.c	232	gFrontAnimNames	FRONT FLIP
+discarded	ENG	src/pokemon_sprite_visualizer.c	233	gFrontAnimNames	TUMBLING FRONT FLIP
+discarded	ENG	src/pokemon_sprite_visualizer.c	234	gFrontAnimNames	FIGURE 8
+discarded	ENG	src/pokemon_sprite_visualizer.c	235	gFrontAnimNames	FLASH YELLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	236	gFrontAnimNames	SWING CONCAVE FAST SHORT
+discarded	ENG	src/pokemon_sprite_visualizer.c	237	gFrontAnimNames	SWING CONVEX FAST SHORT
+discarded	ENG	src/pokemon_sprite_visualizer.c	238	gFrontAnimNames	ROTATE UP SLAM DOWN
+discarded	ENG	src/pokemon_sprite_visualizer.c	239	gFrontAnimNames	DEEP V SQUISH AND BOUNCE
+discarded	ENG	src/pokemon_sprite_visualizer.c	240	gFrontAnimNames	H JUMPS
+discarded	ENG	src/pokemon_sprite_visualizer.c	241	gFrontAnimNames	H JUMPS V STRETCH
+discarded	ENG	src/pokemon_sprite_visualizer.c	242	gFrontAnimNames	ROTATE TO SIDES FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	243	gFrontAnimNames	ROTATE UP TO SIDES
+discarded	ENG	src/pokemon_sprite_visualizer.c	244	gFrontAnimNames	FLICKER INCREASING
+discarded	ENG	src/pokemon_sprite_visualizer.c	245	gFrontAnimNames	TIP HOP FORWARD
+discarded	ENG	src/pokemon_sprite_visualizer.c	246	gFrontAnimNames	PIVOT SHAKE
+discarded	ENG	src/pokemon_sprite_visualizer.c	247	gFrontAnimNames	TIP AND SHAKE
+discarded	ENG	src/pokemon_sprite_visualizer.c	248	gFrontAnimNames	VIBRATE TO CORNERS
+discarded	ENG	src/pokemon_sprite_visualizer.c	249	gFrontAnimNames	GROW IN STAGES
+discarded	ENG	src/pokemon_sprite_visualizer.c	250	gFrontAnimNames	V SPRING
+discarded	ENG	src/pokemon_sprite_visualizer.c	251	gFrontAnimNames	V REPEATED SPRING
+discarded	ENG	src/pokemon_sprite_visualizer.c	252	gFrontAnimNames	SPRING RISING
+discarded	ENG	src/pokemon_sprite_visualizer.c	253	gFrontAnimNames	H SPRING
+discarded	ENG	src/pokemon_sprite_visualizer.c	254	gFrontAnimNames	H REPEATED SPRING SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	255	gFrontAnimNames	H SLIDE SHRINK
+discarded	ENG	src/pokemon_sprite_visualizer.c	256	gFrontAnimNames	LUNGE GROW
+discarded	ENG	src/pokemon_sprite_visualizer.c	257	gFrontAnimNames	CIRCLE INTO BG
+discarded	ENG	src/pokemon_sprite_visualizer.c	258	gFrontAnimNames	RAPID H HOPS
+discarded	ENG	src/pokemon_sprite_visualizer.c	259	gFrontAnimNames	FOUR PETAL
+discarded	ENG	src/pokemon_sprite_visualizer.c	260	gFrontAnimNames	V SQUISH AND BOUNCE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	261	gFrontAnimNames	H SLIDE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	262	gFrontAnimNames	V SLIDE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	263	gFrontAnimNames	BOUNCE ROTATE TO SIDES SMALL
+discarded	ENG	src/pokemon_sprite_visualizer.c	264	gFrontAnimNames	BOUNCE ROTATE TO SIDES SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	265	gFrontAnimNames	BOUNCE ROTATE TO SIDES SMALL SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	266	gFrontAnimNames	ZIGZAG SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	267	gFrontAnimNames	H SHAKE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	268	gFrontAnimNames	V SHAKE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	269	gFrontAnimNames	TWIST TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	270	gFrontAnimNames	CIRCLE C CLOCKWISE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	271	gFrontAnimNames	V SHAKE TWICE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	272	gFrontAnimNames	V SLIDE WOBBLE SMALL
+discarded	ENG	src/pokemon_sprite_visualizer.c	273	gFrontAnimNames	V JUMPS SMALL
+discarded	ENG	src/pokemon_sprite_visualizer.c	274	gFrontAnimNames	SPIN
+discarded	ENG	src/pokemon_sprite_visualizer.c	275	gFrontAnimNames	TUMBLING FRONT FLIP TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	276	gFrontAnimNames	DEEP V SQUISH AND BOUNCE TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	277	gFrontAnimNames	H JUMPS V STRETCH TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	278	gFrontAnimNames	V SHAKE BACK
+discarded	ENG	src/pokemon_sprite_visualizer.c	279	gFrontAnimNames	V SHAKE BACK SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	280	gFrontAnimNames	V SHAKE H SLIDE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	281	gFrontAnimNames	V STRETCH BOTH ENDS SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	282	gFrontAnimNames	H STRETCH FAR SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	283	gFrontAnimNames	V SHAKE LOW TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	284	gFrontAnimNames	H SHAKE FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	285	gFrontAnimNames	H SLIDE FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	286	gFrontAnimNames	H VIBRATE FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	287	gFrontAnimNames	H VIBRATE FASTEST
+discarded	ENG	src/pokemon_sprite_visualizer.c	288	gFrontAnimNames	V SHAKE BACK FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	289	gFrontAnimNames	V SHAKE LOW TWICE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	290	gFrontAnimNames	V SHAKE LOW TWICE FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	291	gFrontAnimNames	CIRCLE C CLOCKWISE LONG
+discarded	ENG	src/pokemon_sprite_visualizer.c	292	gFrontAnimNames	GROW STUTTER SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	293	gFrontAnimNames	V SHAKE H SLIDE
+discarded	ENG	src/pokemon_sprite_visualizer.c	294	gFrontAnimNames	V SHAKE H SLIDE FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	295	gFrontAnimNames	TRIANGLE DOWN SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	296	gFrontAnimNames	TRIANGLE DOWN
+discarded	ENG	src/pokemon_sprite_visualizer.c	297	gFrontAnimNames	TRIANGLE DOWN TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	298	gFrontAnimNames	GROW
+discarded	ENG	src/pokemon_sprite_visualizer.c	299	gFrontAnimNames	GROW TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	300	gFrontAnimNames	H SPRING FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	301	gFrontAnimNames	H SPRING SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	302	gFrontAnimNames	H REPEATED SPRING FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	303	gFrontAnimNames	H REPEATED SPRING
+discarded	ENG	src/pokemon_sprite_visualizer.c	304	gFrontAnimNames	SHRINK GROW FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	305	gFrontAnimNames	SHRINK GROW SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	306	gFrontAnimNames	V STRETCH BOTH ENDS
+discarded	ENG	src/pokemon_sprite_visualizer.c	307	gFrontAnimNames	V STRETCH BOTH ENDS TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	308	gFrontAnimNames	H STRETCH FAR TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	309	gFrontAnimNames	H STRETCH FAR
+discarded	ENG	src/pokemon_sprite_visualizer.c	310	gFrontAnimNames	GROW STUTTER TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	311	gFrontAnimNames	GROW STUTTER
+discarded	ENG	src/pokemon_sprite_visualizer.c	312	gFrontAnimNames	CONCAVE ARC LARGE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	313	gFrontAnimNames	CONCAVE ARC LARGE
+discarded	ENG	src/pokemon_sprite_visualizer.c	314	gFrontAnimNames	CONCAVE ARC LARGE TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	315	gFrontAnimNames	CONVEX DOUBLE ARC SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	316	gFrontAnimNames	CONVEX DOUBLE ARC
+discarded	ENG	src/pokemon_sprite_visualizer.c	317	gFrontAnimNames	CONVEX DOUBLE ARC TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	318	gFrontAnimNames	CONCAVE ARC SMALL SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	319	gFrontAnimNames	CONCAVE ARC SMALL
+discarded	ENG	src/pokemon_sprite_visualizer.c	320	gFrontAnimNames	CONCAVE ARC SMALL TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	321	gFrontAnimNames	H DIP
+discarded	ENG	src/pokemon_sprite_visualizer.c	322	gFrontAnimNames	H DIP FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	323	gFrontAnimNames	H DIP TWICE
+discarded	ENG	src/pokemon_sprite_visualizer.c	324	gFrontAnimNames	SHRINK GROW VIBRATE FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	325	gFrontAnimNames	SHRINK GROW VIBRATE
+discarded	ENG	src/pokemon_sprite_visualizer.c	326	gFrontAnimNames	SHRINK GROW VIBRATE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	327	gFrontAnimNames	JOLT RIGHT FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	328	gFrontAnimNames	JOLT RIGHT
+discarded	ENG	src/pokemon_sprite_visualizer.c	329	gFrontAnimNames	JOLT RIGHT SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	330	gFrontAnimNames	SHAKE FLASH YELLOW FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	331	gFrontAnimNames	SHAKE FLASH YELLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	332	gFrontAnimNames	SHAKE FLASH YELLOW SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	333	gFrontAnimNames	SHAKE GLOW RED FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	334	gFrontAnimNames	SHAKE GLOW RED
+discarded	ENG	src/pokemon_sprite_visualizer.c	335	gFrontAnimNames	SHAKE GLOW RED SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	336	gFrontAnimNames	SHAKE GLOW GREEN FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	337	gFrontAnimNames	SHAKE GLOW GREEN
+discarded	ENG	src/pokemon_sprite_visualizer.c	338	gFrontAnimNames	SHAKE GLOW GREEN SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	339	gFrontAnimNames	SHAKE GLOW BLUE FAST
+discarded	ENG	src/pokemon_sprite_visualizer.c	340	gFrontAnimNames	SHAKE GLOW BLUE
+discarded	ENG	src/pokemon_sprite_visualizer.c	341	gFrontAnimNames	SHAKE GLOW BLUE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	342	gFrontAnimNames	SHAKE GLOW BLACK SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	343	gFrontAnimNames	SHAKE GLOW WHITE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	344	gFrontAnimNames	SHAKE GLOW PURPLE SLOW
+discarded	ENG	src/pokemon_sprite_visualizer.c	350	gMoveBackgroundNames	None
+discarded	ENG	src/pokemon_sprite_visualizer.c	351	gMoveBackgroundNames	Dark
+discarded	ENG	src/pokemon_sprite_visualizer.c	352	gMoveBackgroundNames	Ghost
+discarded	ENG	src/pokemon_sprite_visualizer.c	353	gMoveBackgroundNames	Psychic
+discarded	ENG	src/pokemon_sprite_visualizer.c	354	gMoveBackgroundNames	Impact - Opponent
+discarded	ENG	src/pokemon_sprite_visualizer.c	355	gMoveBackgroundNames	Impact - Player
+discarded	ENG	src/pokemon_sprite_visualizer.c	356	gMoveBackgroundNames	Impact - Contests
+discarded	ENG	src/pokemon_sprite_visualizer.c	357	gMoveBackgroundNames	Drill
+discarded	ENG	src/pokemon_sprite_visualizer.c	358	gMoveBackgroundNames	Drill - Contests
+discarded	ENG	src/pokemon_sprite_visualizer.c	359	gMoveBackgroundNames	High-Speed - Opponent
+discarded	ENG	src/pokemon_sprite_visualizer.c	360	gMoveBackgroundNames	High-Speed - Player
+discarded	ENG	src/pokemon_sprite_visualizer.c	361	gMoveBackgroundNames	Thunder
+discarded	ENG	src/pokemon_sprite_visualizer.c	362	gMoveBackgroundNames	Guillotine - Opponent
+discarded	ENG	src/pokemon_sprite_visualizer.c	363	gMoveBackgroundNames	Guillotine - Player
+discarded	ENG	src/pokemon_sprite_visualizer.c	364	gMoveBackgroundNames	Guillotine - Contests
+discarded	ENG	src/pokemon_sprite_visualizer.c	365	gMoveBackgroundNames	Ice
+discarded	ENG	src/pokemon_sprite_visualizer.c	366	gMoveBackgroundNames	Cosmic
+discarded	ENG	src/pokemon_sprite_visualizer.c	367	gMoveBackgroundNames	In Air
+discarded	ENG	src/pokemon_sprite_visualizer.c	368	gMoveBackgroundNames	Sky
+discarded	ENG	src/pokemon_sprite_visualizer.c	369	gMoveBackgroundNames	Sky - Contests
+discarded	ENG	src/pokemon_sprite_visualizer.c	370	gMoveBackgroundNames	Aurora
+discarded	ENG	src/pokemon_sprite_visualizer.c	371	gMoveBackgroundNames	Fissure
+discarded	ENG	src/pokemon_sprite_visualizer.c	372	gMoveBackgroundNames	Bug - Opponent
+discarded	ENG	src/pokemon_sprite_visualizer.c	373	gMoveBackgroundNames	Bug - Player
+discarded	ENG	src/pokemon_sprite_visualizer.c	374	gMoveBackgroundNames	Solar Beam - Opponent
+discarded	ENG	src/pokemon_sprite_visualizer.c	375	gMoveBackgroundNames	Solar Beam - Player
+discarded	ENG	src/pokemon_sprite_visualizer.c	376	gMoveBackgroundNames	Solar Beam - Contests
+discarded	ENG	src/pokemon_sprite_visualizer.c	377	gMoveBackgroundNames	Magma Storm
+discarded	ENG	src/pokemon_sprite_visualizer.c	378	gMoveBackgroundNames	Giga Impact - Opponent
+discarded	ENG	src/pokemon_sprite_visualizer.c	379	gMoveBackgroundNames	Giga Impact - Player
+discarded	ENG	src/pokemon_sprite_visualizer.c	380	gMoveBackgroundNames	Giga Impact - Contests
+discarded	ENG	src/pokemon_sprite_visualizer.c	381	gMoveBackgroundNames	Trick Room
+discarded	ENG	src/pokemon_sprite_visualizer.c	382	gMoveBackgroundNames	Rock Wrecker
+discarded	ENG	src/pokemon_sprite_visualizer.c	383	gMoveBackgroundNames	Spacial Rend - Opponent
+discarded	ENG	src/pokemon_sprite_visualizer.c	384	gMoveBackgroundNames	Spacial Rend - Player
+discarded	ENG	src/pokemon_sprite_visualizer.c	385	gMoveBackgroundNames	Dark Void
+discarded	ENG	src/pokemon_sprite_visualizer.c	386	gMoveBackgroundNames	Water
+discarded	ENG	src/pokemon_sprite_visualizer.c	387	gMoveBackgroundNames	Nightmare
+discarded	ENG	src/pokemon_sprite_visualizer.c	388	gMoveBackgroundNames	Leaf Storm
+discarded	ENG	src/pokemon_sprite_visualizer.c	389	gMoveBackgroundNames	Fire
+discarded	ENG	src/pokemon_sprite_visualizer.c	390	gMoveBackgroundNames	Fire 2
+discarded	ENG	src/pokemon_sprite_visualizer.c	391	gMoveBackgroundNames	Water 2
+discarded	ENG	src/pokemon_sprite_visualizer.c	392	gMoveBackgroundNames	Poison
+discarded	ENG	src/pokemon_sprite_visualizer.c	393	gMoveBackgroundNames	Aeroblast
+discarded	ENG	src/pokemon_sprite_visualizer.c	394	gMoveBackgroundNames	Hurricane
+discarded	ENG	src/pokemon_sprite_visualizer.c	395	gMoveBackgroundNames	Electric Terrain
+discarded	ENG	src/pokemon_sprite_visualizer.c	396	gMoveBackgroundNames	Grassy Terrain
+discarded	ENG	src/pokemon_sprite_visualizer.c	397	gMoveBackgroundNames	Misty Terrain
+discarded	ENG	src/pokemon_sprite_visualizer.c	398	gMoveBackgroundNames	Psychic Terrain
+discarded	ENG	src/pokemon_sprite_visualizer.c	399	gMoveBackgroundNames	Focus Blast
+discarded	ENG	src/pokemon_sprite_visualizer.c	400	gMoveBackgroundNames	Gunk Shot
+discarded	ENG	src/pokemon_sprite_visualizer.c	401	gMoveBackgroundNames	Hydro Cannon
+discarded	ENG	src/pokemon_sprite_visualizer.c	402	gMoveBackgroundNames	Wonder Room
+discarded	ENG	src/pokemon_sprite_visualizer.c	403	gMoveBackgroundNames	Magic Room
+discarded	ENG	src/pokemon_sprite_visualizer.c	404	gMoveBackgroundNames	Hyperspace Fury
+discarded	ENG	src/pokemon_sprite_visualizer.c	405	gMoveBackgroundNames	Bolt Strike
+discarded	ENG	src/pokemon_sprite_visualizer.c	406	gMoveBackgroundNames	Z-Move Activate
+discarded	ENG	src/pokemon_sprite_visualizer.c	407	gMoveBackgroundNames	Tectonic Rage
+discarded	ENG	src/pokemon_sprite_visualizer.c	408	gMoveBackgroundNames	Rock Field - Day
+discarded	ENG	src/pokemon_sprite_visualizer.c	409	gMoveBackgroundNames	Rock Field - Afternoon
+discarded	ENG	src/pokemon_sprite_visualizer.c	410	gMoveBackgroundNames	Rock Field - Night
+discarded	ENG	src/pokemon_sprite_visualizer.c	411	gMoveBackgroundNames	Z-Move Mountain
+discarded	ENG	src/pokemon_sprite_visualizer.c	412	gMoveBackgroundNames	Never-Ending Nightmare
+discarded	ENG	src/pokemon_sprite_visualizer.c	413	gMoveBackgroundNames	Water Pulse
+discarded	ENG	src/pokemon_sprite_visualizer.c	414	gMoveBackgroundNames	Inferno Overdrive
+discarded	ENG	src/pokemon_sprite_visualizer.c	415	gMoveBackgroundNames	Bloom Doom
+discarded	ENG	src/pokemon_sprite_visualizer.c	416	gMoveBackgroundNames	Shattered Psyche
+discarded	ENG	src/pokemon_sprite_visualizer.c	417	gMoveBackgroundNames	Twinkle Tackle
+discarded	ENG	src/pokemon_sprite_visualizer.c	418	gMoveBackgroundNames	Black Hole Eclipse
+discarded	ENG	src/pokemon_sprite_visualizer.c	419	gMoveBackgroundNames	Soul-Stealing 7-Star Strike
+discarded	ENG	src/pokemon_sprite_visualizer.c	420	gMoveBackgroundNames	Malicious Moonsault
+discarded	ENG	src/pokemon_sprite_visualizer.c	421	gMoveBackgroundNames	Clangorous Soulblaze
+discarded	ENG	src/pokemon_sprite_visualizer.c	422	gMoveBackgroundNames	Snuggle Forever
+discarded	ENG	src/pokemon_sprite_visualizer.c	423	gMoveBackgroundNames	Max Lightning
+discarded	ENG	src/pokemon_sprite_visualizer.c	424	gMoveBackgroundNames	Garbage Falls
+discarded	ENG	src/pokemon_sprite_visualizer.c	425	gMoveBackgroundNames	Hyper Beam
+discarded	ENG	src/pokemon_sprite_visualizer.c	426	gMoveBackgroundNames	Dynamax Cannon
+discarded	ENG	src/pokemon_sprite_visualizer.c	427	gMoveBackgroundNames	Aura Sphere
+discarded	ENG	src/pokemon_sprite_visualizer.c	428	gMoveBackgroundNames	Steel Beam - Opponent
+discarded	ENG	src/pokemon_sprite_visualizer.c	429	gMoveBackgroundNames	Steel Beam - Player
+discarded	ENG	src/pokemon_sprite_visualizer.c	430	gMoveBackgroundNames	Chloroblast
+discarded	ENG	src/pokemon_sprite_visualizer.c	431	gMoveBackgroundNames	Rainbow - Player
+discarded	ENG	src/pokemon_sprite_visualizer.c	432	gMoveBackgroundNames	Rainbow - Opponent
+discarded	ENG	src/pokemon_sprite_visualizer.c	433	gMoveBackgroundNames	Swamp
+discarded	ENG	src/pokemon_sprite_visualizer.c	441	sShadowSizeLabels	 XL
+discarded	ENG	src/pokemon_sprite_visualizer.c	522	PrintInstructionsOnWindow	BACK:\nFRONT:\nBG:$
+discarded	ENG	src/pokemon_sprite_visualizer.c	523	PrintInstructionsOnWindow	BACK:\nFRONT:\nBG:\nFORMS:$
+discarded	ENG	src/pokemon_sprite_visualizer.c	1169	UpdateShadowSettingsText	const val:
+discarded	ENG	src/pokemon_sprite_visualizer.c	1170	UpdateShadowSettingsText	new val:
+discarded	ENG	src/quickstart.c	82	CB2_SkipToNewGame	BRENDAN
+discarded	ENG	src/quickstart.c	83	CB2_SkipToNewGame	MAY
+discarded	ENG	src/rtc.c	22	sText_AM	AM
+discarded	ENG	src/rtc.c	23	sText_PM	PM
+discarded	ENG	src/strings.c	49	gText_Start	START
+discarded	ENG	src/strings.c	50	gText_Select	SELECT
+discarded	ENG	src/strings.c	70	gText_EmptyWeight	        .   lbs.
+discarded	ENG	src/strings.c	154	gText_IdNumberSlash	IDNo. /
+discarded	ENG	src/strings.c	931	gText_Pokemon3	pokemon
+discarded	MIXED	src/strings.c	1009	gText_RTCTime	RTC 시간
+discarded	ENG	src/strings.c	1027	gText_MenuSafariStats	{STR_VAR_1}/{STR_VAR_2}\nBALLS  {STR_VAR_3}
+discarded	ENG	src/strings.c	1048	gJPText_GameFreak	{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK
+discarded	ENG	src/strings.c	1227	gText_NoWeather	NO WEATHER
+discarded	ENG	src/strings.c	1228	gText_Sunny	SUNNY
+discarded	ENG	src/strings.c	1229	gText_Sunny2	SUNNY2
+discarded	ENG	src/strings.c	1230	gText_Rain	RAIN
+discarded	ENG	src/strings.c	1231	gText_Snow	SNOW
+discarded	ENG	src/strings.c	1232	gText_Lightning	LIGHTNING
+discarded	ENG	src/strings.c	1233	gText_Fog	FOG
+discarded	ENG	src/strings.c	1234	gText_VolcanoAsh	VOLCANO ASH
+discarded	ENG	src/strings.c	1235	gText_Sandstorm	SANDSTORM
+discarded	ENG	src/strings.c	1236	gText_Fog2	FOG2
+discarded	ENG	src/strings.c	1237	gText_Seafloor	SEAFLOOR
+discarded	ENG	src/strings.c	1238	gText_Cloudy	CLOUDY
+discarded	ENG	src/strings.c	1239	gText_Sunny3	SUNNY3
+discarded	ENG	src/strings.c	1240	gText_HeavyRain	HEAVY RAIN
+discarded	ENG	src/strings.c	1241	gText_Seafloor2	SEAFLOOR2
+discarded	ENG	src/strings.c	1262	gText_OakImportantToGetToKnowPokemonThroughly	OAK: It's important to get to know\nyour POKéMON thoroughly.\p
+discarded	ENG	src/strings.c	1263	gText_OakThisIsListOfPokemon	This is a list of your POKéMON,\n{PLAYER}.\pOpen this to check the skills\nand moves of your POKéMON.\pYou also choose POKéMON here if\nyou want to use an item on one.{PAUSE_UNTIL_PRESS}
+not_emitted	ENG	src/data/trade.h	39	sText_Lv	Lv. 
+discarded	ENG	src/trainer_tower.c	98	gText_XMinYZSec	{STR_VAR_1}MIN. {STR_VAR_2}.{STR_VAR_3}SEC.
+not_emitted	ENG	src/trainer_tower_sets.c	425	sTrainerTowerFloor_Single_Unused	MILY
+not_emitted	ENG	src/trainer_tower_sets.c	453	sTrainerTowerFloor_Single_Unused	CHANSEY
+not_emitted	ENG	src/trainer_tower_sets.c	475	sTrainerTowerFloor_Single_Unused	CLEFABLE
+not_emitted	ENG	src/trainer_tower_sets.c	497	sTrainerTowerFloor_Single_Unused	TOGETIC
+not_emitted	ENG	src/trainer_tower_sets.c	519	sTrainerTowerFloor_Single_Unused	TOGETIC
+not_emitted	ENG	src/trainer_tower_sets.c	541	sTrainerTowerFloor_Single_Unused	CHANSEY
+not_emitted	ENG	src/trainer_tower_sets.c	563	sTrainerTowerFloor_Single_Unused	CLEFABLE
+not_emitted	ENG	src/trainer_tower_sets.c	5696	sTrainerTowerFloor_Double_Unused1	LISA&LEAH
+not_emitted	ENG	src/trainer_tower_sets.c	5724	sTrainerTowerFloor_Double_Unused1	POLIWAG
+not_emitted	ENG	src/trainer_tower_sets.c	5746	sTrainerTowerFloor_Double_Unused1	SQUIRTLE
+not_emitted	ENG	src/trainer_tower_sets.c	5768	sTrainerTowerFloor_Double_Unused1	CHINCHOU
+not_emitted	ENG	src/trainer_tower_sets.c	5790	sTrainerTowerFloor_Double_Unused1	NIDORAN♀
+not_emitted	ENG	src/trainer_tower_sets.c	5812	sTrainerTowerFloor_Double_Unused1	CLEFAIRY
+not_emitted	ENG	src/trainer_tower_sets.c	5834	sTrainerTowerFloor_Double_Unused1	HORSEA
+not_emitted	ENG	src/trainer_tower_sets.c	5840	sTrainerTowerFloor_Double_Unused1	LISA&LEAH
+not_emitted	ENG	src/trainer_tower_sets.c	5868	sTrainerTowerFloor_Double_Unused1	WOOPER
+not_emitted	ENG	src/trainer_tower_sets.c	5890	sTrainerTowerFloor_Double_Unused1	PSYDUCK
+not_emitted	ENG	src/trainer_tower_sets.c	5912	sTrainerTowerFloor_Double_Unused1	SNUBBULL
+not_emitted	ENG	src/trainer_tower_sets.c	5934	sTrainerTowerFloor_Double_Unused1	JIGGLYPUFF
+not_emitted	ENG	src/trainer_tower_sets.c	5956	sTrainerTowerFloor_Double_Unused1	NIDORAN♂
+not_emitted	ENG	src/trainer_tower_sets.c	5978	sTrainerTowerFloor_Double_Unused1	TOTODILE
+not_emitted	ENG	src/trainer_tower_sets.c	7353	sTrainerTowerFloor_Double_Unused2	NIA & CARL
+not_emitted	ENG	src/trainer_tower_sets.c	7381	sTrainerTowerFloor_Double_Unused2	MUK
+not_emitted	ENG	src/trainer_tower_sets.c	7403	sTrainerTowerFloor_Double_Unused2	GENGAR
+not_emitted	ENG	src/trainer_tower_sets.c	7425	sTrainerTowerFloor_Double_Unused2	ALAKAZAM
+not_emitted	ENG	src/trainer_tower_sets.c	7447	sTrainerTowerFloor_Double_Unused2	JOLTEON
+not_emitted	ENG	src/trainer_tower_sets.c	7469	sTrainerTowerFloor_Double_Unused2	ELECTRODE
+not_emitted	ENG	src/trainer_tower_sets.c	7491	sTrainerTowerFloor_Double_Unused2	RAICHU
+not_emitted	ENG	src/trainer_tower_sets.c	7497	sTrainerTowerFloor_Double_Unused2	NIA & CARL
+not_emitted	ENG	src/trainer_tower_sets.c	7525	sTrainerTowerFloor_Double_Unused2	KANGASKHAN
+not_emitted	ENG	src/trainer_tower_sets.c	7547	sTrainerTowerFloor_Double_Unused2	TAUROS
+not_emitted	ENG	src/trainer_tower_sets.c	7569	sTrainerTowerFloor_Double_Unused2	MILTANK
+not_emitted	ENG	src/trainer_tower_sets.c	7591	sTrainerTowerFloor_Double_Unused2	RHYDON
+not_emitted	ENG	src/trainer_tower_sets.c	7613	sTrainerTowerFloor_Double_Unused2	DRAGONITE
+not_emitted	ENG	src/trainer_tower_sets.c	7635	sTrainerTowerFloor_Double_Unused2	LAPRAS
+not_emitted	ENG	src/trainer_tower_sets.c	7953	sTrainerTowerFloor_Double_Unused3	KATI & GEB
+not_emitted	ENG	src/trainer_tower_sets.c	7981	sTrainerTowerFloor_Double_Unused3	FLAAFFY
+not_emitted	ENG	src/trainer_tower_sets.c	8003	sTrainerTowerFloor_Double_Unused3	QUAGSIRE
+not_emitted	ENG	src/trainer_tower_sets.c	8025	sTrainerTowerFloor_Double_Unused3	PIKACHU
+not_emitted	ENG	src/trainer_tower_sets.c	8047	sTrainerTowerFloor_Double_Unused3	ELECTABUZZ
+not_emitted	ENG	src/trainer_tower_sets.c	8069	sTrainerTowerFloor_Double_Unused3	TOGETIC
+not_emitted	ENG	src/trainer_tower_sets.c	8091	sTrainerTowerFloor_Double_Unused3	GOLDUCK
+not_emitted	ENG	src/trainer_tower_sets.c	8097	sTrainerTowerFloor_Double_Unused3	KATI & GEB
+not_emitted	ENG	src/trainer_tower_sets.c	8125	sTrainerTowerFloor_Double_Unused3	PICHU
+not_emitted	ENG	src/trainer_tower_sets.c	8147	sTrainerTowerFloor_Double_Unused3	ELEKID
+not_emitted	ENG	src/trainer_tower_sets.c	8169	sTrainerTowerFloor_Double_Unused3	TOGEPI
+not_emitted	ENG	src/trainer_tower_sets.c	8191	sTrainerTowerFloor_Double_Unused3	PSYDUCK
+not_emitted	ENG	src/trainer_tower_sets.c	8213	sTrainerTowerFloor_Double_Unused3	MAREEP
+not_emitted	ENG	src/trainer_tower_sets.c	8235	sTrainerTowerFloor_Double_Unused3	WOOPER

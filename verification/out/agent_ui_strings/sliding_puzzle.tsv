@@ -1,0 +1,6 @@
+src/sliding_puzzle.c	410	NUM_SLIDING_PUZZLE_ROWS	callback	sText_MoveQuit	'{DPAD_NONE} 이동 {B_BUTTON} 그만두기'
+src/sliding_puzzle.c	411	NUM_SLIDING_PUZZLE_ROWS	callback	sText_MovePickUpQuit	'{DPAD_NONE} 이동 {A_BUTTON} 집기 {B_BUTTON} 그만두기'
+src/sliding_puzzle.c	412	NUM_SLIDING_PUZZLE_ROWS	callback	sText_MovePlaceRotateQuit	'{DPAD_NONE} 이동 {A_BUTTON} 놓기 {L_BUTTON}{R_BUTTON} 회전 {B_BUTTON} 그만두기'
+src/sliding_puzzle.c	413	NUM_SLIDING_PUZZLE_ROWS	callback	sText_MoveSwapRotateQuit	'{DPAD_NONE} 이동 {A_BUTTON} 교환 {L_BUTTON}{R_BUTTON} 회전 {B_BUTTON} 그만두기'
+src/sliding_puzzle.c	414	NUM_SLIDING_PUZZLE_ROWS	callback	sText_MoveRotateQuit	'{DPAD_NONE} 이동 {L_BUTTON}{R_BUTTON} 회전 {B_BUTTON} 그만두기'
+src/sliding_puzzle.c	415	NUM_SLIDING_PUZZLE_ROWS	callback	sText_Continue	'{A_BUTTON}{B_BUTTON} 계속'

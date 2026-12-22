@@ -1,0 +1,221 @@
+[3] Items are correctly sorted and compacted in the bag: FAIL	test/bag.c:137: EXPECT_EQ(135, 138) failed
+[1] InheritPokeball give a parent ball at random to pokemon born from parents of the same species (gen7+) 12/116: FAIL	test/daycare.c:1209: EXPECT_EQ(2, 1) failed
+[0] Berries are sorted correctly in the bag: FAIL	test/bag.c:89: EXPECT_EQ(541, 561) failed
+[0] HnS 10593: Brick Break names each screen it breaks: FAIL	test/hns_10593_set_effect.c:16: Did you mean: MESSAGE("??????????,?9?????? ???H!")
+[3] (Daycare) Pokémon with regional forms give the correct offspring: FAIL	test/daycare.c:171: EXPECT_EQ(965, 52) failed
+[0] SaveBlock1 is backwards compatible: FAIL	test/save.c:14: EXPECT_EQ(15760, 15568) failed
+[0] Ability names fit on Ability Pop-Up: (226/226) ???T?9???????z: FAIL	test/text.c:543: EXPECT_LE(84, 76) failed
+[0] Species names fit on PokeNav Ribbon List Screen: (695/695) ???S????????: FAIL	test/text.c:484: EXPECT_LE(66, 60) failed
+[0] Species names fit on Naming Screen: (695/695) ???S????????: FAIL	test/text.c:424: EXPECT_LE(66, 64) failed
+[0] Species names fit on Contest Screen: (22/22) ?,???????/: FAIL	test/text.c:364: EXPECT_LE(55, 50) failed
+[0] Species names fit on Pokemon Summary Screen: (695/695) ???S????????: FAIL	test/text.c:304: EXPECT_LE(66, 63) failed
+[0] Item names fit on Shop Screen: (114/114) ?g?S?????????S??: FAIL	test/text.c:242: EXPECT_LE(88, 84) failed
+[0] Item names fit on PC Storage (list): (46/46) ?R???0???V???9: FAIL	test/text.c:166: EXPECT_LE(77, 73) failed
+[0] Move names fit on Battle Screen: (6/6) ???F?????E??: FAIL	test/text.c:45: EXPECT_LE(66, 64) failed
+[0] Crit Chance: Raising critical hit rate to 3 guarantees a critical hit (Gen 6+) 1/9 (2/2): FAIL	test/battle/crit_chance.c:27: Expected 0.996 passes/successes, observed 0.0
+[3] SaveBlock2 is backwards compatible: FAIL	test/save.c:19: EXPECT_EQ(3892, 3884) failed
+[1] PokemonStorage is backwards compatible: FAIL	test/save.c:29: EXPECT_EQ(34256, 34144) failed
+[1] Form species ID tables are shared between all forms: (283/283) ID:957 - ?S?9?8: FAIL	test/species.c:24: EXPECT_EQ(143218884, 143218872) failed
+[3] Battle strings fit on the battle message window: (338/338) ???? ???????? PC??A?? "??"?d??1?s???Y?H!: FAIL	Battle String ID 8: ??
+[1] Species names fit on PokeNav Ribbon Screen: (695/695) ???S????????: FAIL	test/text.c:469: EXPECT_LE(66, 60) failed
+[3] Species names fit on PokeNav Condition Screen: (695/695) ???S????????: FAIL	test/text.c:439: EXPECT_LE(66, 57) failed
+[3] Species names fit on Contest Screen - Rankings: (22/22) ?,???????/: FAIL	test/text.c:379: EXPECT_LE(55, 49) failed
+[3] Species names fit on Pokedex Screen: (22/22) ?,???????/: FAIL	test/text.c:319: EXPECT_LE(55, 50) failed
+[3] Item descriptions fit on Bag and Shop Screen: (16/16) ??, ?????????????? ????????? ???????? ???? ???? ??.: FAIL	test/text.c:254: EXPECT_LE(103, 102) failed
+[3] Move names fit on Contest Screen: (6/6) ???F?????E??: FAIL	test/text.c:66: EXPECT_LE(66, 59) failed
+[2] SaveBlock3 is backwards compatible: FAIL	test/save.c:24: EXPECT_EQ(56, 4) failed
+[2] Species dex entries fit on Pokedex Screen: (6/6) ?7?? ???? ?? ?????? ?g?? ???? ???q?? ???????????? ?????????H.: FAIL	test/text.c:519: EXPECT_LE(235, 224) failed
+[1] Species names fit on Party Screen: (22/22) ?,???????/: FAIL	test/text.c:289: EXPECT_LE(60, 50) failed
+[1] Item names fit on Pokemon Summary Screen: (46/46) ?R???0???V???9: FAIL	test/text.c:228: EXPECT_LE(77, 72) failed
+[1] Move names fit on Move Relearner Screen: (94/94) ??????????????: FAIL	test/text.c:93: EXPECT_LE(77, 72) failed
+[1] Move names fit on Pokemon Summary Screen: (94/94) ??????????????: FAIL	test/text.c:33: EXPECT_LE(77, 72) failed
+[2] Species names fit on PokeNav Condition Search Screen: (695/695) ???S????????: FAIL	test/text.c:454: EXPECT_LE(66, 60) failed
+[2] Species names fit on Pokedex Screen - Cries: (695/695) ???S????????: FAIL	test/text.c:334: EXPECT_LE(66, 60) failed
+[2] Species names fit on Battle Screen HP box: (22/22) ?,???????/: FAIL	test/text.c:272: EXPECT_LE(56, 55) failed
+[2] Item names fit on Pokemon Storage System: (34/34) ???b???u?M??: FAIL	test/text.c:206: EXPECT_LE(72, 66) failed
+[2] Item names fit on Bag Screen (list): (863/863) ???f???????????9Z: FAIL	test/text.c:139: EXPECT_LE(92, 88) failed
+[2] Move names fit on TMs & HMs Bag Screen: (29/29) ??????????????: FAIL	test/text.c:81: EXPECT_LE(77, 61) failed
+[2] Critical hits without modifiers occur at different rates by generation 1/9 (2/2): FAIL	test/battle/crit_chance.c:4: Expected 0.063 passes/successes, observed 0.0
+[2] Both opponent's Pokemon give experience in battle against two opponents: FAIL	test/battle/exp.c:234: EXPECT_EQ(1386, 2771) failed
+[2] Sleep Clause: Yawn'd Pokémon slept due to Effect Spore before Yawn triggers does not activate sleep clause (100/100): FAIL	test/battle/sleep_clause.c:1482: Expected 0.109 passes/successes, observed 0.0
+[0] Costar copies an ally's Focus Energy critical hit boost (2/2): FAIL	test/battle/ability/costar.c:72: Expected 0.5 passes/successes, observed 0.0
+[0] Cute Charm triggers 1/3 times (Gen3) or 30% (Gen 4+) of the time 1/2 (2/2): FAIL	test/battle/ability/cute_charm.c:73: Expected 0.333 passes/successes, observed 0.0
+[2] Sleep Clause: Waking up after Effect Spore doesn't deactivate sleep clause (Doubles) (100/100): FAIL	test/battle/sleep_clause.c:1305: Expected 0.109 passes/successes, observed 0.0
+[2] Sleep Clause: Sleep clause is deactivated when a sleeping mon is woken up by Shed Skin 1/3 (2/2): FAIL	test/battle/sleep_clause.c:855: Expected 0.329 passes/successes, observed 0.0
+[2] Sleep Clause: Sleep from Effect Spore will not activate sleep clause (Doubles) (100/100): FAIL	test/battle/sleep_clause.c:402: Expected 0.109 passes/successes, observed 0.0
+[0] Effect Spore causes poison 3.3% (Gen3), 10% (Gen4) and 9% (Gen5+) of the time 1/3 (300/300): FAIL	test/battle/ability/effect_spore.c:35: Expected 0.033 passes/successes, observed 0.0
+[0] Harvest can restore a Berry that was transferred from another Pokémon: FAIL	test/battle/ability/harvest.c:267: EXPECT_GT(160, 250) failed
+[2] Sleep Clause: Effect Spore causes sleep 11% (Gen5+) of the time with sleep clause active (100/100): FAIL	test/battle/sleep_clause.c:321: Expected 0.109 passes/successes, observed 0.0
+[2] CreateNPCTrainerPartyForTrainer generates customized Pokémon: FAIL	test/battle/trainer_control.c:82: EXPECT failed
+[2] Trainer Slide: Multi: Opponent Z Move: FAIL	test/battle/trainer_slides.c:1659: Matched MESSAGE
+[2] Trainer Slide: Multi: Self Last Switchin: FAIL	160
+[0] Moody randomly raises the user's Attack, Defense, Sp. Atk, Sp. Def, or Speed by two stages 1/2 (5/5): FAIL	test/battle/ability/moody.c:4: Expected 0.199 passes/successes, observed 0.0
+[2] Trainer Slide: Multi: Attacker Lands First Down: FAIL	160
+[2] Trainer Slide: Doubles: Opponent Mega Evolution: FAIL	160
+[2] Trainer Slide: Doubles: Opponent Last Switchin: FAIL	160
+[2] Trainer Slide: Doubles: Self Mon Unaffected: FAIL	160
+[1] Sleep Clause: Sleep caused by Effect Spore does not prevent sleep clause from ever activating (100/100): FAIL	test/battle/sleep_clause.c:1228: Expected 0.109 passes/successes, observed 0.0
+[3] Sleep Clause: Waking up after Effect Spore doesn't deactivate sleep clause (100/100): FAIL	test/battle/sleep_clause.c:1265: Expected 0.109 passes/successes, observed 0.0
+[1] Sleep Clause: Sleep clause is deactivated when a sleeping mon is woken up by Healer (2/2): FAIL	test/battle/sleep_clause.c:886: Expected 0.299 passes/successes, observed 0.0
+[2] Trainer Slide: Singles: Self Mon Unaffected: FAIL	160
+[0] Parental Bond has no affect on multi hit moves and they still hit twice 37.5/35% of the time 1/2 (6/6): FAIL	test/battle/ability/parental_bond.c:138: Expected 0.375 passes/successes, observed 0.0
+[3] Sleep Clause: Moves with sleep effect chance will activate sleep clause (2/2): FAIL	test/battle/sleep_clause.c:429: Expected 0.099 passes/successes, observed 0.0
+[0] Poison Touch has a 30% chance to poison when attacking with contact moves (2/2): FAIL	test/battle/ability/poison_touch.c:4: Expected 0.299 passes/successes, observed 0.0
+[0] Quick Draw has a 30% chance of going first (2/2): FAIL	test/battle/ability/quick_draw.c:4: Expected 0.299 passes/successes, observed 0.0
+[3] Sleep Clause: Effect Spore causes sleep 11% (Gen5+) of the time with sleep clause active (Doubles) (100/100): FAIL	test/battle/sleep_clause.c:346: Expected 0.109 passes/successes, observed 0.0
+[1] Sleep Clause: Sleep from Effect Spore will not activate sleep clause (100/100): FAIL	test/battle/sleep_clause.c:374: Expected 0.109 passes/successes, observed 0.0
+[0] Shed Skin triggers 33% of the time (Gen 3) 1/6 (2/2): FAIL	test/battle/ability/shed_skin.c:4: Expected 0.329 passes/successes, observed 0.0
+[3] Trainer Slide: Multi: Opponent Tera: FAIL	test/battle/trainer_slides.c:1726: Expected gimmick Terastallize, got N/A
+[1] Trainer Slide: Multi: Attacker Tera: FAIL	test/battle/trainer_slides.c:1567: Expected gimmick Terastallize, got N/A
+[2] Cursed Body triggers 30% of the time (2/2): FAIL	test/battle/ability/cursed_body.c:4: Expected 0.299 passes/successes, observed 0.0
+[3] Trainer Slide: Multi: Defender Takes First Down: FAIL	160
+[1] Trainer Slide: Multi: Opponent Last Switchin: FAIL	160
+[1] Trainer Slide: Multi: Self Mon Unaffected: FAIL	160
+[3] Trainer Slide: Doubles: Attacker Tera: FAIL	test/battle/trainer_slides.c:867: Expected gimmick Terastallize, got N/A
+[3] Trainer Slide: Doubles: Attacker Mega Evolution: FAIL	160
+[3] Trainer Slide: Doubles: Self Last Switchin: FAIL	160
+[3] Trainer Slide: Doubles: Attacker Lands First Down: FAIL	160
+[1] Trainer Slide: Doubles: Opponent Z Move: FAIL	160
+[1] Trainer Slide: Doubles: Opponent Mon Unaffected: FAIL	160
+[1] Trainer Slide: Doubles: Defender Takes First Down: FAIL	160
+[1] Trainer Slide: Singles: Attacker Tera: FAIL	test/battle/trainer_slides.c:341: Expected gimmick Terastallize, got N/A
+[3] Costar copies an ally's Dragon Cheer critical hit boost (2/2): FAIL	test/battle/ability/costar.c:97: Expected 0.125 passes/successes, observed 0.0
+[3] Cursed Body disables the move that called another move instead of the called move (2/2): FAIL	test/battle/ability/cursed_body.c:90: Expected 0.299 passes/successes, observed 0.0
+[3] Dancer user may hit itself in confusion instead of copying a move if it's confused 1/2 (2/2): FAIL	test/battle/ability/dancer.c:696: Expected 0.5 passes/successes, observed 0.0
+[1] Costar copies an ally's Dragon Cheer critical hit boost (2/2): FAIL	test/battle/ability/costar.c:28: Expected 0.125 passes/successes, observed 0.0
+[2] Effect Spore causes sleep 3.3% (Gen3), 10% (Gen4) and 11% (Gen5+) of the time 1/3 (300/300): FAIL	test/battle/ability/effect_spore.c:81: Expected 0.033 passes/successes, observed 0.0
+[2] Healer cures status condition before burn or poison damage is dealt 1/4 (2/2): FAIL	test/battle/ability/healer.c:47: Expected 0.299 passes/successes, observed 0.0
+[2] Keen Eye, Gen9+ Illuminate & Minds Eye prevent accuracy stage reduction from moves 1/3 (1/?): FAIL	test/battle/ability/keen_eye.c:10: Expected 1.0 passes/successes, observed 0.0
+[2] Moody randomly lowers the user's Attack, Defense, Sp. Atk, Sp. Def, or Speed by one stage 1/2 (4/4): FAIL	test/battle/ability/moody.c:29: Expected 0.25 passes/successes, observed 0.0
+[3] Effect Spore causes paralysis 3.3% (Gen3) and 10% (Gen4+) of the time 1/3 (300/300): FAIL	test/battle/ability/effect_spore.c:58: Expected 0.033 passes/successes, observed 0.0
+[3] Flame Body triggers 1/3 times (Gen3) or 30% (Gen 4+) of the time 1/2 (2/2): FAIL	test/battle/ability/flame_body.c:33: Expected 0.333 passes/successes, observed 0.0
+[3] Forewarn randomly chooses between opponents with same-power moves (4/4): FAIL	test/battle/ability/forewarn.c:35: Expected 0.25 passes/successes, observed 0.0
+[2] Oblivious prevents Taunt (Gen6+) 2/2: FAIL	160
+[3] Harvest can only restore the newest berry consumed that was transferred from another Pokémon instead of its original Berry: FAIL	test/battle/ability/harvest.c:287: EXPECT_GT(160, 250) failed
+[1] Effect Spore will check if it can inflict status onto attacker, not itself 1/3 (300/300): FAIL	test/battle/ability/effect_spore.c:104: Expected 0.033 passes/successes, observed 0.0
+[3] Healer cures adjacent ally's status condition 30% of the time 1/6 (2/2): FAIL	test/battle/ability/healer.c:4: Expected 0.299 passes/successes, observed 0.0
+[2] Parental Bond has no affect on multi hit moves and they still hit four times 12.5/15% of the time 1/2 (6/6): FAIL	test/battle/ability/parental_bond.c:197: Expected 0.125 passes/successes, observed 0.0
+[0] AI_FLAG_SEQUENCE_SWITCHING: AI will always switch after a KO in exactly party order 1/2: FAIL	160
+[0] AI_FLAG_SMART_TERA: AI will tera if it enables a ko: FAIL	test/battle/ai/ai_smart_tera.c:16: Expected gimmick Terastallize, got N/A
+[1] Forewarn randomly chooses between same-power moves on one opponent (3/3): FAIL	test/battle/ability/forewarn.c:19: Expected 0.333 passes/successes, observed 0.0
+[3] Magician does not activate with Fling: FAIL	test/battle/ability/magician.c:140: EXPECT_EQ(516, 0) failed
+[2] Shed Skin triggers 33% of the time (Gen 5) 1/6 (2/2): FAIL	test/battle/ability/shed_skin.c:96: Expected 0.329 passes/successes, observed 0.0
+[0] AI will not switch into a partner Pokémon in a 1v2 battle (all bad moves) 1/2 (1/?): FAIL	test/battle/ai/ai_switching.c:525: Expected 1.0 passes/successes, observed 0.0
+[0] AI partner will not switch into a player Pokémon (multi) 1/2 (1/?): FAIL	test/battle/ai/ai_switching.c:396: Expected 1.0 passes/successes, observed 0.0
+[0] AI partner will not switch mid-turn into a player Pokémon (2v1) 1/2 (1/?): FAIL	test/battle/ai/ai_switching.c:304: Expected 1.0 passes/successes, observed 0.0
+[0] AI will not try to switch for the same Pokémon for 2 spots in a double battle (all bad moves) 1/2 (1/?): FAIL	test/battle/ai/ai_switching.c:213: Expected 1.0 passes/successes, observed 0.0
+[3] Parental Bond has no affect on multi hit moves and they still hit thrice 37.5/35% of the time 1/2 (6/6): FAIL	test/battle/ability/parental_bond.c:167: Expected 0.375 passes/successes, observed 0.0
+[3] Poison Point triggers 1/3 times (Gen3) or 30% (Gen 4+) of the time 1/2 (2/2): FAIL	test/battle/ability/poison_point.c:34: Expected 0.333 passes/successes, observed 0.0
+[1] Parental Bond has no affect on multi hit moves and they still hit five times 12.5/15% of the time 1/2 (6/6): FAIL	test/battle/ability/parental_bond.c:228: Expected 0.125 passes/successes, observed 0.0
+[3] Shed Skin triggers 30% of the time (Gen 4) 1/6 (2/2): FAIL	test/battle/ability/shed_skin.c:50: Expected 0.299 passes/successes, observed 0.0
+[2] Static triggers 1/3 times (Gen3) or 30% (Gen4+) of the time 1/2 (2/2): FAIL	test/battle/ability/static.c:33: Expected 0.333 passes/successes, observed 0.0
+[2] Stench does not stack with King's Rock (2/2): FAIL	test/battle/ability/stench.c:18: Expected 0.099 passes/successes, observed 0.0
+[1] Quick Draw does not activate 70% of the time (2/2): FAIL	test/battle/ability/quick_draw.c:19: Expected 0.699 passes/successes, observed 0.0
+[0] AI values moves above Splash, 401-500 78/83: FAIL	test/battle/ai/values_moves_over_splash.c:379: Unmatched EXPECT_MOVE ??????????, got ???M??????
+[2] Weak Armor still boosts Speed if Defense can't go any lower 1/2: FAIL	test/battle/ability/weak_armor.c:99: Matched ANIMATION
+[3] Super Luck increases the critical hit ratio by 1 stage 1/9 (2/2): FAIL	test/battle/ability/super_luck.c:4: Expected 0.156 passes/successes, observed 0.0
+[3] Toxic Chain inflicts bad poison when attacking (2/2): FAIL	test/battle/ability/toxic_chain.c:4: Expected 0.299 passes/successes, observed 0.0
+[3] Trace copies opponents ability randomly 1/2 (2/2): FAIL	test/battle/ability/trace.c:47: Expected 0.5 passes/successes, observed 0.0
+[2] AI will only choose Surf 1/3 times if the opposing mon has Volt Absorb (3/3): FAIL	test/battle/ai/ai.c:462: Expected 0.333 passes/successes, observed 0.0
+[1] Stench has a 10% chance to flinch (2/2): FAIL	test/battle/ability/stench.c:4: Expected 0.099 passes/successes, observed 0.0
+[2] AI_FLAG_SEQUENCE_SWITCHING: Roar and Dragon Tail still force switch to random party member 1/2 (2/2): FAIL	160
+[0] Kings Rock flinch chance boosted by Serene Grace does not stack with rainbow (2/2): FAIL	test/battle/hold_effect/flinch.c:73: Expected 0.199 passes/successes, observed 0.0
+[0] Kings Rock holder will flinch the target 10% of the time (2/2): FAIL	test/battle/hold_effect/flinch.c:9: Expected 0.099 passes/successes, observed 0.0
+[1] AI will choose Thunderbolt then Surf 2/3 times if the opposing mon has Volt Absorb (3/3): FAIL	test/battle/ai/ai.c:479: Expected 0.667 passes/successes, observed 0.0
+[0] Starf Berry randomly raises the holder's Attack, Defense, Sp. Atk, Sp. Def, or Speed by two stages (5/5): FAIL	test/battle/hold_effect/random_stat_up.c:9: Expected 0.199 passes/successes, observed 0.0
+[0] Red Card switches the attacker with a random non-fainted replacement (2/2): FAIL	test/battle/hold_effect/red_card.c:9: Expected 0.5 passes/successes, observed 0.0
+[2] AI will not try to switch for the same Pokémon for 2 spots in a double battle (Wonder Guard) (1/?): FAIL	test/battle/ai/ai_switching.c:614: Expected 1.0 passes/successes, observed 0.0
+[2] AI will not try to switch for the same pokemon for 2 spots in a 2v1 battle (all bad moves) 1/2 (1/?): FAIL	test/battle/ai/ai_switching.c:455: Expected 1.0 passes/successes, observed 0.0
+[2] AI partner will not switch into a player Pokémon after fainting (2v1) 1/2 (1/?): FAIL	test/battle/ai/ai_switching.c:366: Expected 1.0 passes/successes, observed 0.0
+[2] AI partner will not switch mid-turn into a player Pokémon (multi) 1/2 (1/?): FAIL	test/battle/ai/ai_switching.c:272: Expected 1.0 passes/successes, observed 0.0
+[2] AI will not revive a partner's party member with Revival Blessing 1/3: FAIL	160
+[2] TIE_BREAK_SCORE with SCORE_TIE_RANDOM randomizes AI move selection (Singles) (4/4): FAIL	test/battle/ai/ai_test_test_runner.c:135: Expected 0.25 passes/successes, observed 0.0
+[3] AI values moves above Splash, 201-300 60/67: FAIL	160
+[3] Dynamax: G-Max Replenish recycles allies' berries 50% of the time, even if it faints the foe (2/2): FAIL	test/battle/gimmick/dynamax.c:1754: Expected 0.5 passes/successes, observed 0.0
+[3] Dynamax: G-Max Replenish recycles allies' berries 50% of the time (2/2): FAIL	test/battle/gimmick/dynamax.c:1308: Expected 0.5 passes/successes, observed 0.0
+[1] AI will not try to switch for the same Pokémon for 2 spots in a double battle (Wonder Guard, reversed) (1/?): FAIL	test/battle/ai/ai_switching.c:639: Expected 1.0 passes/successes, observed 0.0
+[1] AI partner will not switch into a player Pokémon (2v1) 1/2 (1/?): FAIL	test/battle/ai/ai_switching.c:426: Expected 1.0 passes/successes, observed 0.0
+[1] AI partner will not switch into a player Pokémon after fainting (multi) 1/2 (1/?): FAIL	test/battle/ai/ai_switching.c:336: Expected 1.0 passes/successes, observed 0.0
+[1] AI will not try to switch for the same Pokémon for 2 spots in a double battle (all bad moves, reversed) 1/2 (1/?): FAIL	test/battle/ai/ai_switching.c:242: Expected 1.0 passes/successes, observed 0.0
+[1] AI switches if Perish Song is about to kill (1/?): FAIL	test/battle/ai/ai_switching.c:173: Expected 1.0 passes/successes, observed 0.0
+[1] TIE_BREAK_TARGET with TARGET_TIE_RANDOM randomizes AI target (2/2): FAIL	test/battle/ai/ai_test_test_runner.c:238: Expected 0.5 passes/successes, observed 0.0
+[1] TIE_BREAK_SCORE with SCORE_TIE_RANDOM randomizes AI move selection (Doubles) (4/4): FAIL	test/battle/ai/ai_test_test_runner.c:152: Expected 0.25 passes/successes, observed 0.0
+[3] Lansat Berry raises the holder's critical-hit-ratio by 2 stages 1/9 (2/2): FAIL	test/battle/hold_effect/critical_up.c:51: Expected 0.25 passes/successes, observed 0.0
+[3] Lucky Punch increases critical hit ratio by 2 stages for Chansey 1/9 (2/2): FAIL	test/battle/hold_effect/lucky_punch.c:4: Expected 0.781 passes/successes, observed 0.0
+[3] Quick Claw activates 20% of the time (2/2): FAIL	test/battle/hold_effect/quick_claw.c:10: Expected 0.199 passes/successes, observed 0.0
+[2] Dynamax: G-Max Snooze makes only the target drowsy (2/2): FAIL	test/battle/gimmick/dynamax.c:1339: Expected 0.5 passes/successes, observed 0.0
+[2] (Z-MOVE) Z_EFFECT_BOOST_CRITS raises a battler's critical hit ratio by 2 stages 1/9 (2/2): FAIL	test/battle/gimmick/zmove.c:117: Expected 0.25 passes/successes, observed 0.0
+[2] Kings Rock does not increase flinch chance of a move that has the flinch effect (2/2): FAIL	test/battle/hold_effect/flinch.c:23: Expected 0.299 passes/successes, observed 0.0
+[2] Leek increases critical hit ratio by 2 stages for the Farfetch'd Family 1/27 (2/2): FAIL	test/battle/hold_effect/leek.c:4: Expected 0.938 passes/successes, observed 0.0
+[2] Red Card switches the target with a random non-battler, non-fainted replacement (2/2): FAIL	test/battle/hold_effect/red_card.c:49: Expected 0.5 passes/successes, observed 0.0
+[2] X Accuracy sharply raises battler's Accuracy stat (2/2): FAIL	test/battle/item_effect/increase_stat.c:166: Expected 0.909 passes/successes, observed 0.0
+[2] Items can restore a battler's HP by a percentage 2/2: FAIL	test/battle/item_effect/restore_hp.c:205: Did you mean: HP_BAR(player, damage: -30)
+[1] (Z-MOVE) 10,000,000 Volt Thunderbolt has an increased critical hit ratio 1/9 (2/2): FAIL	test/battle/gimmick/zmove.c:525: Expected 1.0 passes/successes, observed 0.0
+[1] Kings Rock can flinch with a non-flinching move boosted by Sheer Force (2/2): FAIL	test/battle/hold_effect/flinch.c:38: Expected 0.099 passes/successes, observed 0.0
+[1] Micle Berry raises the holder's accuracy by 1.2 (2/2): FAIL	test/battle/hold_effect/micle_berry.c:51: Expected 0.959 passes/successes, observed 0.0
+[1] Scope Lens increases the critical hit ratio by 1 stage 1/9 (2/2): FAIL	test/battle/hold_effect/scope_lens.c:4: Expected 0.25 passes/successes, observed 0.0
+[1] Dire Hit increases a battler's critical hit chance by 2 stages 1/9 (2/2): FAIL	test/battle/item_effect/dire_hit.c:4: Expected 0.25 passes/successes, observed 0.0
+[0] Double Team raises Evasion by 1 stage (2/2): FAIL	test/battle/move_effect/evasion_up.c:9: Expected 0.75 passes/successes, observed 0.0
+[0] Burn Up cannot be selected if the user is not Fire-type (Champions): FAIL	160
+[0] If Glaive Rush is successful moves targeted at the user do not check accuracy (1/?): FAIL	test/battle/move_effect/glaive_rush.c:9: Expected 1.0 passes/successes, observed 0.0
+[0] Dragon Tail switches the target with a random non-battler, non-fainted replacement (2/2): FAIL	test/battle/move_effect/hit_switch_target.c:27: Expected 0.5 passes/successes, observed 0.0
+[0] Leech Seed doesn't affect Grass-type Pokémon (2/2): FAIL	test/battle/move_effect/leech_seed.c:9: Expected 0.899 passes/successes, observed 0.0
+[0] Magic Room: An item that can activate will activate once Magic Room is over: FAIL	test/battle/move_effect/magic_room.c:69: Matched ANIMATION
+[0] Multi hit Moves hit five times 12.5/15% of the time 1/2 (6/6): FAIL	test/battle/move_effect/multi_hit.c:91: Expected 0.125 passes/successes, observed 0.0
+[0] Multi hit Moves hit the maximum amount with Skill Link (1/?): FAIL	test/battle/move_effect/multi_hit.c:9: Expected 1.0 passes/successes, observed 0.0
+[0] Accuracy for Population Bomb is only checked for the first hit with Loaded Dice (2/2): FAIL	test/battle/move_effect/population_bomb.c:77: Expected 0.899 passes/successes, observed 0.0
+[3] Dark Void inflicts 1-3 turns of sleep (Gen9-) 1/3 (3/3): FAIL	test/battle/move_effect/dark_void.c:9: Expected 0.333 passes/successes, observed 0.0
+[3] Dragon Cheer increases critical hit ratio by 2 on Dragon types 1/18 (2/2): FAIL	test/battle/move_effect/dragon_cheer.c:53: Expected 0.098 passes/successes, observed 0.0
+[0] Pursuit ignores accuracy checks when attacking a switching target (1/?): FAIL	test/battle/move_effect/pursuit.c:115: Expected 1.0 passes/successes, observed 0.0
+[0] Pursuit doesn't attack a foe using Teleport / Baton Pass to switch out 1/2: FAIL	test/battle/move_effect/pursuit.c:68: Matched ANIMATION
+[3] Double Shock cannot be selected if the user is not Electric-type (Champions): FAIL	160
+[0] Roar switches the target with a random non-battler, non-fainted replacement (2/2): FAIL	test/battle/move_effect/roar.c:28: Expected 0.5 passes/successes, observed 0.0
+[2] Dragon Cheer increases critical hit ratio by 1 on non-Dragon types 1/18 (2/2): FAIL	test/battle/move_effect/dragon_cheer.c:21: Expected 0.063 passes/successes, observed 0.0
+[0] Sleep Talk calls move and that move may be redirected by Storm Drain (2/2): FAIL	test/battle/move_effect/sleep_talk.c:133: Expected 0.5 passes/successes, observed 0.0
+[2] Encore lasts for 2-6 turns (Gen 2-3) 1/5 (5/5): FAIL	test/battle/move_effect/encore.c:232: Expected 0.199 passes/successes, observed 0.0
+[2] Final Gambit triggers the target's Sturdy: FAIL	test/battle/move_effect/final_gambit.c:251: Did you mean: HP_BAR(opponent, hp: 0)
+[1] Sand Attack lowers Accuracy by 1 stage (2/2): FAIL	test/battle/move_effect/accuracy_down.c:9: Expected 0.75 passes/successes, observed 0.0
+[0] Spicy Extract bypasses accuracy checks (1/?): FAIL	test/battle/move_effect/spicy_extract.c:86: Expected 1.0 passes/successes, observed 0.0
+[2] Focus Energy increases the user's critical hit ratio by 1 stage (Gen 1-2) or 2 stages (Gen 3+) 1/18 (2/2): FAIL	test/battle/move_effect/focus_energy.c:9: Expected 0.063 passes/successes, observed 0.0
+[2] Grudge's effect disappears if the user takes a new turn - Flinching (2/2): FAIL	test/battle/move_effect/grudge.c:190: Expected 0.099 passes/successes, observed 0.0
+[3] Dragon Tail switches the target after Rocky Helmet and Iron Barbs (2/2): FAIL	test/battle/move_effect/hit_switch_target.c:73: Expected 0.5 passes/successes, observed 0.0
+[2] Dragon Tail switches the target with a random non-fainted replacement (2/2): FAIL	test/battle/move_effect/hit_switch_target.c:10: Expected 0.5 passes/successes, observed 0.0
+[3] Last Resort as the only known move results in Struggle (Champions): FAIL	160
+[3] Scale Shot decreases defense and increases speed after the 4th hit of Loaded Dice (2/2): FAIL	test/battle/move_effect/multi_hit.c:215: Expected 0.5 passes/successes, observed 0.0
+[3] Multi hit Moves hit four times 12.5/15% of the time 1/2 (6/6): FAIL	test/battle/move_effect/multi_hit.c:69: Expected 0.125 passes/successes, observed 0.0
+[2] Multi hit Moves hit at least four times with Loaded Dice (2/2): FAIL	test/battle/move_effect/multi_hit.c:114: Expected 0.5 passes/successes, observed 0.0
+[2] Multi hit Moves hit twice 37.5/35% of the time 1/2 (6/6): FAIL	test/battle/move_effect/multi_hit.c:28: Expected 0.375 passes/successes, observed 0.0
+[0] Relic Song is blocked by Throat Chop: FAIL	test/battle/move_effects_combined/make_it_rain.c:4079: ASSUME failed
+[0] Triple Arrows has an increased critical hit ratio 1/9 (2/2): FAIL	test/battle/move_effects_combined/triple_arrows.c:47: Expected 0.5 passes/successes, observed 0.0
+[3] Rainbow doubles the chance of secondary move effects (2/2): FAIL	test/battle/move_effect/pledge.c:37: Expected 0.199 passes/successes, observed 0.0
+[2] Rainbow flinch chance does not stack with Serene Grace (2/2): FAIL	test/battle/move_effect/pledge.c:58: Expected 0.599 passes/successes, observed 0.0
+[0] Confusion self hit does not consume Gems 1/2 (2/2): FAIL	test/battle/volatiles/confusion.c:33: Expected 0.5 passes/successes, observed 0.0
+[1] Encore lasts for 3-7 turns (Gen 4) 1/5 (5/5): FAIL	test/battle/move_effect/encore.c:261: Expected 0.199 passes/successes, observed 0.0
+[2] Pursuit becomes a locked move after being used on switch-out while holding a Choice Item: FAIL	160
+[1] Focus Energy multiplies crit chance by 4 with gen 1 crit chance 1/18 (2/2): FAIL	test/battle/move_effect/focus_energy.c:43: Expected 0.063 passes/successes, observed 0.0
+[2] Rage Fist base power is increased by 50 if user was hit and forces out: FAIL	test/battle/move_effect/rage_fist.c:349: EXPECT_MUL_EQ(19, 2.0, 19) failed: 38 not in [17..21]
+[3] Protect: Quick Guard can not fail on consecutive turns (Gen6+) 2/2 (50/50): FAIL	test/battle/move_effect/protect.c:615: Expected 1.0 passes/successes, observed 0.0
+[2] Hypnosis inflicts 1-2 turns of sleep (Champions) 1/2 (4/4): FAIL	test/battle/move_effect/sleep.c:42: Expected 0.333 passes/successes, observed 0.0
+[2] Sleep Talk calls move and that move may be redirected by Lightning Rod (2/2): FAIL	test/battle/move_effect/sleep_talk.c:112: Expected 0.5 passes/successes, observed 0.0
+[1] Multi hit Moves hit five times 50 Percent of the time with Loaded Dice (2/2): FAIL	test/battle/move_effect/multi_hit.c:133: Expected 0.5 passes/successes, observed 0.0
+[1] Multi hit Moves hit thrice 37.5/35% of the time 1/2 (6/6): FAIL	test/battle/move_effect/multi_hit.c:48: Expected 0.375 passes/successes, observed 0.0
+[3] Hypnosis inflicts 1-3 turns of sleep (Gen9-) 1/3 (3/3): FAIL	test/battle/move_effect/sleep.c:10: Expected 0.333 passes/successes, observed 0.0
+[1] Accuracy for Population Bomb is only checked for the first hit with Skill Link (2/2): FAIL	test/battle/move_effect/population_bomb.c:54: Expected 0.899 passes/successes, observed 0.0
+[3] Spit Up and Swallow don't work if used without Stockpile (Gen9-) 1/2: FAIL	test/battle/move_effect/stockpile.c:75: Matched ANIMATION
+[3] Torment works even if the target's last move failed: FAIL	160
+[1] Protect: Wide Guard can not fail on consecutive turns (Gen6+) 2/2 (50/50): FAIL	test/battle/move_effect/protect.c:549: Expected 1.0 passes/successes, observed 0.0
+[3] Psychic Noise blocks healing moves for 2 turns: FAIL	160
+[2] Triple Arrows may lower Defense by one stage 1/2 (2/2): FAIL	test/battle/move_effects_combined/triple_arrows.c:10: Expected 0.5 passes/successes, observed 0.0
+[3] Rainbow and Serene Grace do not stack for Secret Power's flinch effect (2/2): FAIL	test/battle/move_effect_secondary/secret_power.c:134: Expected 0.599 passes/successes, observed 0.0
+[1] Roar switches the target with a random non-fainted replacement (2/2): FAIL	test/battle/move_effect/roar.c:9: Expected 0.5 passes/successes, observed 0.0
+[3] criticalHitStage set to 1 increases critical hits occur at a 1/8 rate (Gen 2+) or x8 times more likely (Gen 1) 1/9 (2/2): FAIL	test/battle/move_flags/critical_hit_stage.c:4: Expected 0.5 passes/successes, observed 0.0
+[2] Freeze has a guaranteed chance of thawing on the third turn (Champions) (2/2): FAIL	test/battle/status1/freeze.c:259: Expected 0.75 passes/successes, observed 0.0
+[2] Freeze is thawed by opponent's Tri Attack 1/3 of the time (Gen 1-2) (3/3): FAIL	test/battle/status1/freeze.c:83: Expected 0.333 passes/successes, observed 0.0
+[3] Freeze timer persists even if the user switches out (Champions) (2/2): FAIL	test/battle/status1/freeze.c:277: Expected 0.75 passes/successes, observed 0.0
+[2] Paralysis has a 1/4 chance of skipping the turn (Gen9-) (2/2): FAIL	test/battle/status1/paralysis.c:41: Expected 0.25 passes/successes, observed 0.0
+[2] Confusion adds a 50/33% chance to hit self with 40 power 1/2 (2/2): FAIL	test/battle/volatiles/confusion.c:4: Expected 0.5 passes/successes, observed 0.0
+[1] Taunt lasts for 3-5 turns (Gen 4) 1/3 (3/3): FAIL	test/battle/move_effect/taunt.c:23: Expected 0.333 passes/successes, observed 0.0
+[1] Headbutt flinches 30% of the time (2/2): FAIL	test/battle/move_effect_secondary/flinch.c:73: Expected 0.299 passes/successes, observed 0.0
+[1] Thunder, Ice and Fire Fang cause the opponent to flinch 10% of the time 1/3 (2/2): FAIL	test/battle/move_effects_combined/flinch_status.c:44: Expected 0.099 passes/successes, observed 0.0
+[1] Triple Arrows makes the foe flinch 30% of the time 1/2 (2/2): FAIL	test/battle/move_effects_combined/triple_arrows.c:29: Expected 0.299 passes/successes, observed 0.0
+[1] Paralysis has a 1/8 chance of skipping the turn (Champions) (2/2): FAIL	test/battle/status1/paralysis.c:55: Expected 0.125 passes/successes, observed 0.0

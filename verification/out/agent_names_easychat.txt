@@ -1,0 +1,63 @@
+EC_WORD constants: 1008 EC_MAX_WORDS_IN_GROUP 338 EC_WORD_BUFFER_LENGTH 15
+word-info entries: 1008 groups: 18 value lists: {'gEasyChatGroup_Move1': 154, 'gEasyChatGroup_Move2': 200, 'gEasyChatGroup_Pokemon': 202, 'gEasyChatGroup_Pokemon2': 251}
+EC_WORD constants without text entry: 0 []
+group words max bytes: (13, '아이 아이 써!') over buffer(15 incl EOS): 0 []
+gEasyChatGroup_Move1 entries 154 dups 0 max bytes (14, '사이코키네시스') over buffer: 0 []
+gEasyChatGroup_Move2 entries 200 dups 0 max bytes (12, '게으름피우기') over buffer: 0 []
+gEasyChatGroup_Pokemon entries 202 dups 0 max bytes (10, '라플레시아') over buffer: 2 [('SPECIES_CASTFORM', 'NO NAME FOUND'), ('SPECIES_DEOXYS', 'NO NAME FOUND')]
+gEasyChatGroup_Pokemon2 entries 251 dups 0 max bytes (10, '깨비드릴조') over buffer: 1 [('SPECIES_UNOWN', 'NO NAME FOUND')]
+gEasyChatGroup_Actions             n= 78 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=1
+gEasyChatGroup_Adjectives          n= 36 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=0
+gEasyChatGroup_Battle              n= 63 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=0
+gEasyChatGroup_Conditions          n= 69 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=0
+gEasyChatGroup_Endings             n= 69 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=2
+gEasyChatGroup_Events              n= 29 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=0
+gEasyChatGroup_Feelings            n= 69 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=1
+gEasyChatGroup_Greetings           n= 42 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=1
+gEasyChatGroup_Hobbies             n= 54 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=0
+gEasyChatGroup_Lifestyle           n= 45 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=0
+gEasyChatGroup_Misc                n= 42 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=0
+gEasyChatGroup_People              n= 75 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=2
+gEasyChatGroup_Speech              n= 60 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=0
+gEasyChatGroup_Status              n=109 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=0
+gEasyChatGroup_Time                n= 45 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=1
+gEasyChatGroup_Trainer             n= 27 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=0
+gEasyChatGroup_TrendySaying        n= 33 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=0
+gEasyChatGroup_Voices              n= 63 contiguous-index=True order-is-permutation=True out-of-order-adjacent-pairs(bytewise)=8
+by-letter arrays: 45 pointer entries: 45
+  [ 0] gEasyChatWordsByLetter_KoreanOthers           u16=  14 list-slots=  14  wrong-bucket=0 unsorted-adj=3 []
+  [ 1] gEasyChatWordsByLetter_KoreanGiyeok           u16= 193 list-slots= 193  wrong-bucket=0 unsorted-adj=2 []
+  [ 2] gEasyChatWordsByLetter_KoreanSsangGiyeok      u16=  37 list-slots=  37  wrong-bucket=0 unsorted-adj=1 []
+  [ 3] gEasyChatWordsByLetter_KoreanNieun            u16=  94 list-slots=  94  wrong-bucket=0 unsorted-adj=1 []
+  [ 4] gEasyChatWordsByLetter_KoreanDigeut           u16= 115 list-slots= 115  wrong-bucket=0 unsorted-adj=3 []
+  [ 5] gEasyChatWordsByLetter_KoreanSsangDigeut      u16=  24 list-slots=  24  wrong-bucket=0 unsorted-adj=2 []
+  [ 6] gEasyChatWordsByLetter_KoreanRieul            u16=  68 list-slots=  68  wrong-bucket=0 unsorted-adj=0 []
+  [ 7] gEasyChatWordsByLetter_KoreanMieum            u16= 153 list-slots= 153  wrong-bucket=0 unsorted-adj=1 []
+  [ 8] gEasyChatWordsByLetter_KoreanBieup            u16= 140 list-slots= 140  wrong-bucket=0 unsorted-adj=0 []
+  [ 9] gEasyChatWordsByLetter_KoreanSsangBieup       u16=  20 list-slots=  20  wrong-bucket=0 unsorted-adj=0 []
+  [10] gEasyChatWordsByLetter_KoreanSiot             u16= 135 list-slots= 135  wrong-bucket=0 unsorted-adj=1 []
+  [11] gEasyChatWordsByLetter_KoreanSsangSiot        u16=  18 list-slots=  18  wrong-bucket=0 unsorted-adj=0 []
+  [12] gEasyChatWordsByLetter_KoreanIeung            u16= 338 list-slots= 338  wrong-bucket=1 unsorted-adj=13 [('EC_POKEMON_NATIONAL(UNOWN)', 'NO TEXT')]
+  [13] gEasyChatWordsByLetter_KoreanJieut            u16= 140 list-slots= 140  wrong-bucket=0 unsorted-adj=2 []
+  [14] gEasyChatWordsByLetter_KoreanSsangJieut       u16=   5 list-slots=   5  wrong-bucket=0 unsorted-adj=0 []
+  [15] gEasyChatWordsByLetter_KoreanChieut           u16=  36 list-slots=  36  wrong-bucket=0 unsorted-adj=0 []
+  [16] gEasyChatWordsByLetter_KoreanKieuk            u16=  55 list-slots=  55  wrong-bucket=1 unsorted-adj=0 [('EC_POKEMON(CASTFORM)', 'NO TEXT')]
+  [17] gEasyChatWordsByLetter_KoreanTieut            u16=  37 list-slots=  37  wrong-bucket=1 unsorted-adj=0 [('EC_POKEMON(DEOXYS)', 'NO TEXT')]
+  [18] gEasyChatWordsByLetter_KoreanPieup            u16=  78 list-slots=  78  wrong-bucket=0 unsorted-adj=0 []
+  [19] gEasyChatWordsByLetter_KoreanHieut            u16= 115 list-slots= 115  wrong-bucket=0 unsorted-adj=4 []
+  [20] gEasyChatWordsByLetter_KoreanUnused20         u16=   0 list-slots=   0  wrong-bucket=0 unsorted-adj=0 []
+  [21] gEasyChatWordsByLetter_KoreanUnused21         u16=   0 list-slots=   0  wrong-bucket=0 unsorted-adj=0 []
+  [22] gEasyChatWordsByLetter_KoreanUnused22         u16=   0 list-slots=   0  wrong-bucket=0 unsorted-adj=0 []
+  [23] gEasyChatWordsByLetter_KoreanUnused23         u16=   0 list-slots=   0  wrong-bucket=0 unsorted-adj=0 []
+  [24] gEasyChatWordsByLetter_KoreanUnused24         u16=   0 list-slots=   0  wrong-bucket=0 unsorted-adj=0 []
+  [25] gEasyChatWordsByLetter_KoreanUnused25         u16=   0 list-slots=   0  wrong-bucket=0 unsorted-adj=0 []
+  [26] gEasyChatWordsByLetter_KoreanUnused26         u16=   0 list-slots=   0  wrong-bucket=0 unsorted-adj=0 []
+EC_WORD in Korean by-letter lists: 1008 missing: [] dups: []
+gEasyChatGroup_Move1 entries missing from Korean by-letter lists: 0 []
+   value list unsorted adjacent pairs (bytewise Korean order): 1 first: ['각지기', '간지르기', '객기', '거미집', '거짓울음']
+gEasyChatGroup_Move2 entries missing from Korean by-letter lists: 0 []
+   value list unsorted adjacent pairs (bytewise Korean order): 0 first: ['가로채기', '가시대포', '가위자르기', '강철날개', '거품광선']
+gEasyChatGroup_Pokemon entries missing from Korean by-letter lists: 0 []
+   value list unsorted adjacent pairs (bytewise Korean order): 2 first: ['가디안', '가보리', '가이오가', '가재군', '가재장군']
+gEasyChatGroup_Pokemon2 entries missing from Korean by-letter lists: 0 []
+   value list unsorted adjacent pairs (bytewise Korean order): 2 first: ['가디', '강챙이', '강철톤', '갸라도스', '거북왕']

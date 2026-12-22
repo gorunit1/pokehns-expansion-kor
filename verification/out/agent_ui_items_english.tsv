@@ -1,0 +1,205 @@
+ITEM_STRANGE_BALL	B_CODE_OR_SHARED(needs trace)	43	A Ball that has\ntraveled across\nspace and time.	SRC_CODE:src/pokeball.c
+ITEM_PARK_BALL	B_CODE_OR_SHARED(needs trace)	486	A special Poké Ball\nfor the Pal Park.	SRC_CODE:src/pokeball.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_EXP_CANDY_XL	C_RANDOMIZER_ONLY	2102	Grants a very large\namount of Exp. to\na single Pokémon.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_DYNAMAX_CANDY	C_RANDOMIZER_ONLY	2121	Raises the Dynamax\nLevel of a single\nPokémon by one.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_SUPER_LURE	C_RANDOMIZER_ONLY	2316	Makes Pokémon more\nlikely to appear\nfor 200 steps.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_MAX_MUSHROOMS	C_RANDOMIZER_ONLY	2636	Mushrooms that\nraise all stats\nduring one battle.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_BOTTLE_CAP	C_RANDOMIZER_ONLY	2656	A beautiful bottle\ncap that gives off\na silver gleam.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_GOLD_BOTTLE_CAP	C_RANDOMIZER_ONLY	2673	A beautiful bottle\ncap that gives off\na golden gleam.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_RELIC_COPPER	C_RANDOMIZER_ONLY	3097	A copper coin used\nby a civilization\n3,000 years ago.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_RELIC_SILVER	C_RANDOMIZER_ONLY	3114	A silver coin used\nby a civilization\n3,000 years ago.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_RELIC_GOLD	C_RANDOMIZER_ONLY	3131	A gold coin used\nby a civilization\n3,000 years ago.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_RELIC_VASE	C_RANDOMIZER_ONLY	3148	A fragile vase made\nby a civilization\n3,000 years ago.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_RELIC_BAND	C_RANDOMIZER_ONLY	3165	A bracelet made\nby a civilization\n3,000 years ago.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_RELIC_STATUE	C_RANDOMIZER_ONLY	3182	A stone figure made\nby a civilization\n3,000 years ago.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_RELIC_CROWN	C_RANDOMIZER_ONLY	3199	A heavy crown made\nby a civilization\n3,000 years ago.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_ARMOR_FOSSIL	C_RANDOMIZER_ONLY	3350	A part of an\nancient land\nPokémon's collar.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_SKULL_FOSSIL	C_RANDOMIZER_ONLY	3367	A part of an\nancient land\nPokémon's head.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_COVER_FOSSIL	C_RANDOMIZER_ONLY	3384	A part of an\nancient sea\nPokémon's back.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_PLUME_FOSSIL	C_RANDOMIZER_ONLY	3401	A part of an\nancient sky\nPokémon's wing.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_JAW_FOSSIL	C_RANDOMIZER_ONLY	3418	A piece of an\nancient land\nPokémon's jaw.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_SAIL_FOSSIL	C_RANDOMIZER_ONLY	3435	An impression of an\nancient land\nPokémon's skin sail.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_FOSSILIZED_BIRD	C_RANDOMIZER_ONLY	3452	A fossil of an\nancient, sky-\nsoaring Pokémon.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_FOSSILIZED_FISH	C_RANDOMIZER_ONLY	3470	A fossil of an\nancient, sea-\ndwelling Pokémon.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_FOSSILIZED_DRAKE	C_RANDOMIZER_ONLY	3487	A fossil of an\nancient, land-\nroaming Pokémon.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_FOSSILIZED_DINO	C_RANDOMIZER_ONLY	3504	A fossil of an\nancient, sea-\ndwelling Pokémon.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_GROWTH_MULCH	B_CODE_OR_SHARED(needs trace)	3530	It appears to be\nunsuitable for\nthe soil.	SRC_CODE:src/berry.c,src/item_menu.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_DAMP_MULCH	B_CODE_OR_SHARED(needs trace)	3556	It appears to be\nunsuitable for\nthe soil.	SRC_CODE:src/berry.c,src/item_menu.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_STABLE_MULCH	B_CODE_OR_SHARED(needs trace)	3582	It appears to be\nunsuitable for\nthe soil.	SRC_CODE:src/berry.c,src/item_menu.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_GOOEY_MULCH	B_CODE_OR_SHARED(needs trace)	3608	It appears to be\nunsuitable for\nthe soil.	SRC_CODE:src/berry.c,src/item_menu.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_RICH_MULCH	B_CODE_OR_SHARED(needs trace)	3634	It appears to be\nunsuitable for\nthe soil.	SRC_CODE:src/berry.c,src/item_menu.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_SURPRISE_MULCH	B_CODE_OR_SHARED(needs trace)	3660	It appears to be\nunsuitable for\nthe soil.	SRC_CODE:src/berry.c,src/item_menu.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_BOOST_MULCH	B_CODE_OR_SHARED(needs trace)	3686	It appears to be\nunsuitable for\nthe soil.	SRC_CODE:src/berry.c,src/item_menu.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_AMAZE_MULCH	B_CODE_OR_SHARED(needs trace)	3712	It appears to be\nunsuitable for\nthe soil.	SRC_CODE:src/berry.c,src/item_menu.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_RED_APRICORN	C_RANDOMIZER_ONLY	3740	A red Apricorn.\nIt assails your\nnostrils.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_BLUE_APRICORN	C_RANDOMIZER_ONLY	3756	A blue Apricorn.\nIt smells a bit\nlike grass.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_YELLOW_APRICORN	C_RANDOMIZER_ONLY	3772	A yellow Apricorn.\nIt has a light,\nrefreshing scent.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_GREEN_APRICORN	C_RANDOMIZER_ONLY	3788	A green Apricorn.\nIt has an aromatic,\nmysterious scent.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_PINK_APRICORN	C_RANDOMIZER_ONLY	3804	A pink Apricorn.\nIt has a nice,\nsweet scent.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_WHITE_APRICORN	C_RANDOMIZER_ONLY	3820	A white Apricorn.\nIt doesn't smell\nlike anything.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_BLACK_APRICORN	C_RANDOMIZER_ONLY	3836	A black Apricorn.\nIts scent is\nindescribable.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_WISHING_PIECE	C_RANDOMIZER_ONLY	3852	Throw one into a\nden to attract a\nDynamax Pokémon.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_GALARICA_TWIG	C_RANDOMIZER_ONLY	3869	A twig from a tree\ncalled Galarica\nthat grows in Galar.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_ARMORITE_ORE	C_RANDOMIZER_ONLY	3887	Rare ore that\ncan be obtained on\nthe Isle of Armor.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_DYNITE_ORE	C_RANDOMIZER_ONLY	3905	Mysterious ore\nobtained in\nthe Max Lair.	RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_ORANGE_MAIL	B_CODE_OR_SHARED(needs trace)	3925	A Zigzagoon-print\nMail to be held by\na Pokémon.	NONHNS_MAP:data/maps/PetalburgCity_Mart/scripts.inc,data/maps/Route110_TrickHousePuzzle1/events.inc,data/maps/Route110_TrickHousePuzzle1/map.json | SRC_CODE:src/mail.c,src/mail_data.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_HARBOR_MAIL	B_CODE_OR_SHARED(needs trace)	3943	A Wingull-print\nMail to be held by\na Pokémon.	NONHNS_MAP:data/maps/AbandonedShip_Rooms_1F/events.inc,data/maps/AbandonedShip_Rooms_1F/map.json,data/maps/MauvilleCity_House2/scripts.inc | SRC_CODE:src/mail.c,src/mail_data.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_GLITTER_MAIL	B_CODE_OR_SHARED(needs trace)	3961	A Pikachu-print\nMail to be held by\na Pokémon.	NONHNS_MAP:data/maps/Route110_TrickHousePuzzle6/events.inc,data/maps/Route110_TrickHousePuzzle6/map.json | SRC_CODE:src/mail.c,src/mail_data.c | SRC_DATA:src/data/lilycove_lady.h | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_MECH_MAIL	B_CODE_OR_SHARED(needs trace)	3979	A Magnemite-print\nMail to be held by\na Pokémon.	NONHNS_MAP:data/maps/LilycoveCity_DepartmentStore_2F/scripts.inc,data/maps/Route110_TrickHousePuzzle4/events.inc,data/maps/Route110_TrickHousePuzzle4/map.json | SRC_CODE:src/mail.c,src/mail_data.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_WOOD_MAIL	B_CODE_OR_SHARED(needs trace)	3997	A Slakoth-print\nMail to be held by\na Pokémon.	NONHNS_MAP:data/maps/FortreeCity_Mart/scripts.inc,data/maps/Route110_TrickHousePuzzle3/events.inc,data/maps/Route110_TrickHousePuzzle3/map.json | SRC_CODE:src/mail.c,src/mail_data.c | SRC_DATA:src/data/trade.h | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_WAVE_MAIL	B_CODE_OR_SHARED(needs trace)	4015	A Wailmer-print\nMail to be held by\na Pokémon.	NONHNS_MAP:data/maps/LilycoveCity_DepartmentStore_2F/scripts.inc,data/maps/Route110_TrickHousePuzzle2/events.inc,data/maps/Route110_TrickHousePuzzle2/map.json | SRC_CODE:src/mail.c,src/mail_data.c | SRC_DATA:src/data/trade.h | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_BEAD_MAIL	B_CODE_OR_SHARED(needs trace)	4033	Mail featuring a\nsketch of the\nholding Pokémon.	NONHNS_MAP:data/maps/Route110_TrickHousePuzzle8/events.inc,data/maps/Route110_TrickHousePuzzle8/map.json | SRC_CODE:src/mail.c,src/mail_data.c | SRC_DATA:src/data/lilycove_lady.h | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_SHADOW_MAIL	B_CODE_OR_SHARED(needs trace)	4051	A Duskull-print\nMail to be held by\na Pokémon.	NONHNS_MAP:data/maps/Route110_TrickHousePuzzle3/events.inc,data/maps/Route110_TrickHousePuzzle3/map.json,data/maps/SootopolisCity_Mart/scripts.inc | SRC_CODE:src/mail.c,src/mail_data.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_TROPIC_MAIL	B_CODE_OR_SHARED(needs trace)	4069	A Bellossom-print\nMail to be held by\na Pokémon.	NONHNS_MAP:data/maps/Route110_TrickHousePuzzle7/events.inc,data/maps/Route110_TrickHousePuzzle7/map.json | SRC_CODE:src/mail.c,src/mail_data.c | SRC_DATA:src/data/lilycove_lady.h | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_DREAM_MAIL	B_CODE_OR_SHARED(needs trace)	4087	Mail featuring a\nsketch of the\nholding Pokémon.	NONHNS_MAP:data/maps/SixIsland_Mart_Frlg/scripts.inc | SRC_CODE:src/mail.c,src/mail_data.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_FAB_MAIL	B_CODE_OR_SHARED(needs trace)	4105	A gorgeous-print\nMail to be held\nby a Pokémon.	SRC_CODE:src/mail.c,src/mail_data.c | SRC_DATA:src/data/trade.h | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_NORMALIUM_Z	B_CODE_OR_SHARED(needs trace)	7647	Upgrades Normal-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_FIRIUM_Z	B_CODE_OR_SHARED(needs trace)	7665	Upgrades Fire-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_WATERIUM_Z	B_CODE_OR_SHARED(needs trace)	7683	Upgrades Water-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_ELECTRIUM_Z	B_CODE_OR_SHARED(needs trace)	7701	Upgrades Electric-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_GRASSIUM_Z	B_CODE_OR_SHARED(needs trace)	7719	Upgrades Grass-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_ICIUM_Z	B_CODE_OR_SHARED(needs trace)	7737	Upgrades Ice-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_FIGHTINIUM_Z	B_CODE_OR_SHARED(needs trace)	7755	Upgrades Fighting-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_POISONIUM_Z	B_CODE_OR_SHARED(needs trace)	7773	Upgrades Poison-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_GROUNDIUM_Z	B_CODE_OR_SHARED(needs trace)	7791	Upgrades Ground-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_FLYINIUM_Z	B_CODE_OR_SHARED(needs trace)	7809	Upgrades Flying-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_PSYCHIUM_Z	B_CODE_OR_SHARED(needs trace)	7827	Upgrades Psychic-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_BUGINIUM_Z	B_CODE_OR_SHARED(needs trace)	7845	Upgrades Bug-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_ROCKIUM_Z	B_CODE_OR_SHARED(needs trace)	7863	Upgrades Rock-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_GHOSTIUM_Z	B_CODE_OR_SHARED(needs trace)	7881	Upgrades Ghost-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_DRAGONIUM_Z	B_CODE_OR_SHARED(needs trace)	7899	Upgrades Dragon-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_DARKINIUM_Z	B_CODE_OR_SHARED(needs trace)	7917	Upgrades Dark-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_STEELIUM_Z	B_CODE_OR_SHARED(needs trace)	7935	Upgrades Steel-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_FAIRIUM_Z	B_CODE_OR_SHARED(needs trace)	7953	Upgrades Fairy-\ntype moves to\nZ-Moves.	SRC_DATA:src/data/types_info.h | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_PIKANIUM_Z	B_CODE_OR_SHARED(needs trace)	7971	Upgrades Pikachu's\nVolt Tackle\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_EEVIUM_Z	B_CODE_OR_SHARED(needs trace)	7989	Upgrades Eevee's\nLast Resort\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_SNORLIUM_Z	B_CODE_OR_SHARED(needs trace)	8007	Upgrades Snorlax's\nGiga Impact\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_MEWNIUM_Z	B_CODE_OR_SHARED(needs trace)	8025	Upgrades Mew's\nPsychic\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_DECIDIUM_Z	B_CODE_OR_SHARED(needs trace)	8043	Upgrades Decidueye\nSpirit Shackle\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_INCINIUM_Z	B_CODE_OR_SHARED(needs trace)	8061	Upgrade Incineroar\nDarkest Lariat\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_PRIMARIUM_Z	B_CODE_OR_SHARED(needs trace)	8079	Upgrade Primarina's\nSparkling Aria\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_LYCANIUM_Z	B_CODE_OR_SHARED(needs trace)	8097	Upgrade Lycanroc's\nStone Edge\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_MIMIKIUM_Z	B_CODE_OR_SHARED(needs trace)	8115	Upgrades Mimikyu's\nPlay Rough\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_KOMMONIUM_Z	B_CODE_OR_SHARED(needs trace)	8133	Upgrades Kommo-o's\nClanging Scales\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_TAPUNIUM_Z	B_CODE_OR_SHARED(needs trace)	8151	Upgrade the tapu's\nNature's Madness\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_SOLGANIUM_Z	B_CODE_OR_SHARED(needs trace)	8169	Upgrade Solgaleo's\nSunsteel Strike\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_LUNALIUM_Z	B_CODE_OR_SHARED(needs trace)	8187	Upgrades Lunala's\nMoongeist Beam\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_MARSHADIUM_Z	B_CODE_OR_SHARED(needs trace)	8205	Upgrade Marshadow\nSpectral Thief\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_ALORAICHIUM_Z	B_CODE_OR_SHARED(needs trace)	8223	Upgrades Alolan\nRaichu Thunderbolt\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_PIKASHUNIUM_Z	B_CODE_OR_SHARED(needs trace)	8241	Upgrade Pikachu in\na cap's Thunderbolt\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_ULTRANECROZIUM_Z	B_CODE_OR_SHARED(needs trace)	8259	Upgrade Necrozma's\nPhoton Geyser\nto a Z-Move.	SRC_CODE:src/battle_z_move.c | RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_ENIGMA_BERRY_E_READER	B_CODE_OR_SHARED(needs trace)	12283	{POKEBLOCK} ingredient.\nPlant in loamy soil\nto grow a mystery.	NONHNS_MAP:data/maps/PetalburgCity_Gym/scripts.inc | SRC_CODE:src/battle_main.c,src/battle_message.c,src/battle_util.c
+ITEM_CATCHING_CHARM	B_CODE_OR_SHARED(needs trace)	13832	Increases the\nchance of getting\na critical catch.	SRC_CODE:src/battle_script_commands.c
+ITEM_EXP_CHARM	B_CODE_OR_SHARED(needs trace)	13848	Increases the\nExp. Points that\nPokémon can get.	SRC_CODE:src/battle_script_commands.c
+ITEM_ROTOM_CATALOG	B_CODE_OR_SHARED(needs trace)	13866	Use to have Rotom\nhop in and out of\nthe devices listed.	SRC_CODE:src/party_menu.c | SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_GRACIDEA	B_CODE_OR_SHARED(needs trace)	13882	A flower given as\nan expression of\ngratitude.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_REVEAL_GLASS	B_CODE_OR_SHARED(needs trace)	13899	Returns a\nPokémon back to\nits original shape.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_DNA_SPLICERS	B_CODE_OR_SHARED(needs trace)	13916	A splicer that\nfuses Kyurem and\na certain Pokémon.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_ZYGARDE_CUBE	B_CODE_OR_SHARED(needs trace)	13932	An item to change\nZygarde's forms.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_PRISON_BOTTLE	B_CODE_OR_SHARED(needs trace)	13947	A bottle used to\nseal a certain\nPokémon long ago.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_N_SOLARIZER	B_CODE_OR_SHARED(needs trace)	13963	Fuses or separates\nNecrozma and\nSolgaleo.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_N_LUNARIZER	B_CODE_OR_SHARED(needs trace)	13979	Fuses or separates\nNecrozma and\nLunala.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_REINS_OF_UNITY	B_CODE_OR_SHARED(needs trace)	13996	Unites or\nseparates Calyrex\nand its steed.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_MEGA_RING	B_CODE_OR_SHARED(needs trace)	14014	Enables Pokémon\nwith Mega Stones\nto Mega Evolve.	SRC_CODE:src/battle_util.c
+ITEM_Z_POWER_RING	B_CODE_OR_SHARED(needs trace)	14030	A ring that\nenables Pokémon\nto use Z-Power.	SRC_CODE:src/battle_util.c,src/battle_z_move.c
+ITEM_DYNAMAX_BAND	B_CODE_OR_SHARED(needs trace)	14046	Allows Pokémon to\nDynamax when at\na Power Spot.	SRC_CODE:src/battle_dynamax.c
+ITEM_MACH_BIKE	B_CODE_OR_SHARED(needs trace)	14080	A folding bicycle\nthat doubles your\nspeed or better.	NONHNS_MAP:data/maps/MauvilleCity_BikeShop/scripts.inc | SRC_CODE:src/item.c,src/item_menu.c
+ITEM_ACRO_BIKE	B_CODE_OR_SHARED(needs trace)	14097	A folding bicycle\ncapable of jumps\nand wheelies.	SHARED_SCRIPT:data/scripts/debug.inc | NONHNS_MAP:data/maps/MauvilleCity_BikeShop/scripts.inc | SRC_CODE:src/item.c,src/item_menu.c
+ITEM_TOWN_MAP	D_NONHNS_ONLY	14180	Can be viewed\nanytime. Shows your\npresent location.	NONHNS_MAP:data/maps/OneIsland_PokemonCenter_1F_Frlg/scripts.inc,data/maps/PalletTown_RivalsHouse_Frlg/scripts.inc
+ITEM_VS_SEEKER	B_CODE_OR_SHARED(needs trace)	14196	A rechargeable unit\nthat flags battle-\nready Trainers.	NONHNS_MAP:data/maps/VermilionCity_PokemonCenter_1F_Frlg/scripts.inc | SRC_CODE:src/battle_setup.c,src/vs_seeker.c
+ITEM_TM_CASE	E_UNREFERENCED	14216	A convenient case\nthat holds TMs and\nHMs.	
+ITEM_BERRY_POUCH	E_UNREFERENCED	14233	A convenient\ncontainer that\nholds Berries.	
+ITEM_POKEMON_BOX_LINK	E_UNREFERENCED	14249	Allows access to\nthe Pokémon\nStorage System.	
+ITEM_POWDER_JAR	B_CODE_OR_SHARED(needs trace)	14281	Stores Berry\nPowder made using\na Berry Crusher.	SHARED_SCRIPT:data/scripts/cable_club.inc | NONHNS_MAP:data/maps/CeruleanCity_House5_Frlg/scripts.inc,data/maps/SlateportCity/scripts.inc
+ITEM_WAILMER_PAIL	B_CODE_OR_SHARED(needs trace)	14297	A tool used for\nwatering Berries\nand plants.	SHARED_SCRIPT:data/scripts/berry_tree.inc | NONHNS_MAP:data/maps/Route104_PrettyPetalFlowerShop/scripts.inc
+ITEM_POKE_RADAR	E_UNREFERENCED	14313	A tool that can\nsearch out Pokémon\nhiding in grass.	
+ITEM_SOOT_SACK	B_CODE_OR_SHARED(needs trace)	14345	A sack used to\ngather and hold\nvolcanic ash.	NONHNS_MAP:data/maps/Route113_GlassWorkshop/scripts.inc | SRC_CODE:src/field_tasks.c
+ITEM_POKE_FLUTE	D_NONHNS_ONLY	14361	A sweet-sounding\nflute that awakens\nPokémon.	NONHNS_MAP:data/maps/LavenderTown_VolunteerPokemonHouse_Frlg/scripts.inc
+ITEM_FAME_CHECKER	D_NONHNS_ONLY	14378	Stores information\non famous people\nfor instant recall.	NONHNS_MAP:data/maps/CeruleanCity_Frlg/scripts.inc
+ITEM_TEACHY_TV	B_CODE_OR_SHARED(needs trace)	14394	A TV set tuned to\nan advice program\nfor Trainers.	NONHNS_MAP:data/maps/ViridianCity_Frlg/scripts.inc | SRC_CODE:src/pokedex_plus_hgss.c
+ITEM_MYSTIC_TICKET	B_CODE_OR_SHARED(needs trace)	14444	A ticket required\nto board the ship\nto Navel Rock.	SHARED_SCRIPT:data/scripts/gift_mystic_ticket.inc | NONHNS_MAP:data/maps/LilycoveCity_Harbor/scripts.inc,data/maps/VermilionCity_Frlg/scripts.inc | SRC_CODE:src/script_menu.c | OTHER_TRAINER:src/data/battle_frontier/trainer_hill.h
+ITEM_LETTER	D_NONHNS_ONLY	14492	A letter to Steven\nfrom the President\nof the Devon Corp.	NONHNS_MAP:data/maps/GraniteCave_StevensRoom/scripts.inc,data/maps/RustboroCity_DevonCorp_3F/scripts.inc
+ITEM_DEVON_PARTS	D_NONHNS_ONLY	14509	A package that\ncontains Devon's\nmachine parts.	NONHNS_MAP:data/maps/RusturfTunnel/scripts.inc,data/maps/SlateportCity_OceanicMuseum_2F/scripts.inc
+ITEM_GO_GOGGLES	D_NONHNS_ONLY	14526	Nifty goggles that\nprotect eyes from\ndesert sandstorms.	NONHNS_MAP:data/maps/LavaridgeTown/scripts.inc,data/maps/Route111/scripts.inc
+ITEM_DEVON_SCOPE	B_CODE_OR_SHARED(needs trace)	14542	A device by Devon\nthat signals any\nunseeable Pokémon.	SHARED_SCRIPT:data/scripts/kecleon.inc | NONHNS_MAP:data/maps/FortreeCity/scripts.inc,data/maps/Route120/scripts.inc
+ITEM_SCANNER	D_NONHNS_ONLY	14580	A device found\ninside the\nAbandoned Ship.	NONHNS_MAP:data/maps/AbandonedShip_CaptainsOffice/scripts.inc,data/maps/AbandonedShip_HiddenFloorRooms/events.inc,data/maps/AbandonedShip_HiddenFloorRooms/map.json
+ITEM_STORAGE_KEY	D_NONHNS_ONLY	14596	The key to the\nstorage inside the\nAbandoned Ship.	NONHNS_MAP:data/maps/AbandonedShip_CaptainsOffice/events.inc,data/maps/AbandonedShip_CaptainsOffice/map.json,data/maps/AbandonedShip_Corridors_B1F/scripts.inc
+ITEM_KEY_TO_ROOM_1	D_NONHNS_ONLY	14613	A key that opens a\ndoor inside the\nAbandoned Ship.	NONHNS_MAP:data/maps/AbandonedShip_HiddenFloorCorridors/scripts.inc,data/maps/AbandonedShip_HiddenFloorRooms/events.inc,data/maps/AbandonedShip_HiddenFloorRooms/map.json
+ITEM_KEY_TO_ROOM_2	D_NONHNS_ONLY	14630	A key that opens a\ndoor inside the\nAbandoned Ship.	NONHNS_MAP:data/maps/AbandonedShip_HiddenFloorCorridors/scripts.inc,data/maps/AbandonedShip_HiddenFloorRooms/events.inc,data/maps/AbandonedShip_HiddenFloorRooms/map.json
+ITEM_KEY_TO_ROOM_4	D_NONHNS_ONLY	14647	A key that opens a\ndoor inside the\nAbandoned Ship.	NONHNS_MAP:data/maps/AbandonedShip_HiddenFloorCorridors/scripts.inc,data/maps/AbandonedShip_HiddenFloorRooms/events.inc,data/maps/AbandonedShip_HiddenFloorRooms/map.json
+ITEM_KEY_TO_ROOM_6	D_NONHNS_ONLY	14664	A key that opens a\ndoor inside the\nAbandoned Ship.	NONHNS_MAP:data/maps/AbandonedShip_HiddenFloorCorridors/scripts.inc,data/maps/AbandonedShip_HiddenFloorRooms/events.inc,data/maps/AbandonedShip_HiddenFloorRooms/map.json
+ITEM_MAGMA_EMBLEM	D_NONHNS_ONLY	14701	A medal-like item in\nthe same shape as\nTeam Magma's mark.	NONHNS_MAP:data/maps/JaggedPass/scripts.inc,data/maps/MtPyre_Summit/scripts.inc
+ITEM_PARCEL	E_UNREFERENCED	14733	A parcel for Prof.\nOak from a Pokémon\nMart's clerk.	
+ITEM_SECRET_KEY	B_CODE_OR_SHARED(needs trace)	14749	The key to the\nCinnabar Island\nGym's entrance.	SHARED_SCRIPT:data/scripts/item_ball_scripts_frlg.inc
+ITEM_BIKE_VOUCHER	D_NONHNS_ONLY	14765	A voucher for\nobtaining a bicycle\nfrom the Bike Shop.	NONHNS_MAP:data/maps/CeruleanCity_BikeShop_Frlg/scripts.inc,data/maps/VermilionCity_PokemonFanClub_Frlg/scripts.inc
+ITEM_GOLD_TEETH	B_CODE_OR_SHARED(needs trace)	14782	Gold dentures lost\nby the Safari\nZone's Warden.	SHARED_SCRIPT:data/scripts/item_ball_scripts_frlg.inc | NONHNS_MAP:data/maps/FuchsiaCity_WardensHouse_Frlg/scripts.inc | SRC_CODE:src/pokemon.c
+ITEM_LIFT_KEY	D_NONHNS_ONLY	14820	An elevator key\nused in Team\nRocket's Hideout.	NONHNS_MAP:data/maps/RocketHideout_B4F_Frlg/scripts.inc
+ITEM_SILPH_SCOPE	B_CODE_OR_SHARED(needs trace)	14836	Silph Co's scope\nmakes unseeable\nPokémon visible.	NONHNS_MAP:data/maps/RocketHideout_B4F_Frlg/scripts.inc | SRC_CODE:src/battle_main.c,src/battle_setup.c
+ITEM_TRI_PASS	D_NONHNS_ONLY	14853	A pass for ferries\nbetween One, Two,\nand Three Island.	NONHNS_MAP:data/maps/OneIsland_PokemonCenter_1F_Frlg/scripts.inc
+ITEM_RAINBOW_PASS	D_NONHNS_ONLY	14870	For ferries serving\nVermilion and the\nSevii Islands.	NONHNS_MAP:data/maps/OneIsland_PokemonCenter_1F_Frlg/scripts.inc
+ITEM_TEA	D_NONHNS_ONLY	14887	A thirst-quenching\ntea prepared by an\nold lady.	NONHNS_MAP:data/maps/CeladonCity_Condominiums_1F_Frlg/scripts.inc,data/maps/Route5_SouthEntrance_Frlg/scripts.inc,data/maps/Route6_NorthEntrance_Frlg/scripts.inc
+ITEM_RUBY	D_NONHNS_ONLY	14904	An exquisite, red-\nglowing gem that\nsymbolizes passion.	NONHNS_MAP:data/maps/MtEmber_RubyPath_B3F_Frlg/scripts.inc,data/maps/OneIsland_PokemonCenter_1F_Frlg/scripts.inc
+ITEM_SAPPHIRE	D_NONHNS_ONLY	14920	A brilliant blue gem\nthat symbolizes\nhonesty.	NONHNS_MAP:data/maps/FiveIsland_RocketWarehouse_Frlg/scripts.inc,data/maps/OneIsland_PokemonCenter_1F_Frlg/scripts.inc
+ITEM_SCROLL_OF_DARKNESS	B_CODE_OR_SHARED(needs trace)	15152	A peculiar scroll\nthat makes certain\nPokémon evolve.	RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/species_info/gen_8_families.h
+ITEM_SCROLL_OF_WATERS	B_CODE_OR_SHARED(needs trace)	15171	A peculiar scroll\nthat makes certain\nPokémon evolve.	RANDOMIZER:src/data/randomizer/item_whitelist.h | SPECIES_DATA:src/data/pokemon/species_info/gen_8_families.h
+ITEM_TERA_ORB	B_CODE_OR_SHARED(needs trace)	15189	When charged, it\ncan cause Pokémon\nto Terastallize.	SRC_CODE:src/battle_terastal.c,src/script_pokemon_util.c | RANDOMIZER:src/data/randomizer/item_whitelist.h
+ITEM_BUG_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15222	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_DARK_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15238	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_DRAGON_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15254	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_ELECTRIC_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15270	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_FAIRY_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15286	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_FIGHTING_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15302	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_FIRE_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15318	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_FLYING_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15334	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_GHOST_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15350	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_GRASS_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15366	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_GROUND_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15382	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_ICE_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15398	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_NORMAL_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15414	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_POISON_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15430	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_PSYCHIC_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15446	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_ROCK_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15462	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_STEEL_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15478	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_WATER_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15494	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_ADAMANT_CRYSTAL	B_CODE_OR_SHARED(needs trace)	15512	A glowing gem that\nallows Dialga\nto change form.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_GRISEOUS_CORE	B_CODE_OR_SHARED(needs trace)	15531	A glowing gem that\nallows Giratina\nto change form.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_LUSTROUS_GLOBE	B_CODE_OR_SHARED(needs trace)	15550	A glowing gem that\nallows Palkia\nto change form.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_LINKING_CORD	B_CODE_OR_SHARED(needs trace)	15585	A string exuding\nenergy loved by\ncertain Pokémon.	SPECIES_DATA:src/data/pokemon/species_info/gen_5_families.h
+ITEM_BERSERK_GENE	E_UNREFERENCED	15622	Sharply raises\nAttack, but causes\nlasting confusion.	
+ITEM_FAIRY_FEATHER	A_HNS_DIRECT	15641	A held item that\nraises the power of\nFairy-type moves.	SRC_DATA:src/data/types_info.h | HNS_TRAINER:src/data/trainers_hns.h
+ITEM_SYRUPY_APPLE	B_CODE_OR_SHARED(needs trace)	15659	A peculiar apple\nthat makes certain\nPokémon evolve.	SPECIES_DATA:src/data/pokemon/species_info/gen_8_families.h
+ITEM_UNREMARKABLE_TEACUP	B_CODE_OR_SHARED(needs trace)	15677	A peculiar teacup\nthat makes certain\nPokémon evolve.	SPECIES_DATA:src/data/pokemon/species_info/gen_9_families.h
+ITEM_MASTERPIECE_TEACUP	B_CODE_OR_SHARED(needs trace)	15695	A peculiar teacup\nthat makes certain\nPokémon evolve.	SPECIES_DATA:src/data/pokemon/species_info/gen_9_families.h
+ITEM_CORNERSTONE_MASK	B_CODE_OR_SHARED(needs trace)	15715	Allows Ogerpon to\nwield the Rock\ntype in battle.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_WELLSPRING_MASK	B_CODE_OR_SHARED(needs trace)	15733	Allows Ogerpon to\nwield the Water\ntype in battle.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_HEARTHFLAME_MASK	B_CODE_OR_SHARED(needs trace)	15751	Allows Ogerpon to\nwield the Fire\ntype in battle.	SPECIES_DATA:src/data/pokemon/form_change_tables.h
+ITEM_HEALTH_MOCHI	E_UNREFERENCED	15768	Raises the base HP\nof one Pokémon.	
+ITEM_MUSCLE_MOCHI	E_UNREFERENCED	15786	Raises the base\nAttack stat of one\nPokémon.	
+ITEM_RESIST_MOCHI	E_UNREFERENCED	15805	Raises the base\nDefense stat of\none Pokémon.	
+ITEM_GENIUS_MOCHI	E_UNREFERENCED	15824	Raises the base\nSp. Atk stat of one\nPokémon.	
+ITEM_CLEVER_MOCHI	E_UNREFERENCED	15843	Raises the base\nSp. Def stat of one\nPokémon.	
+ITEM_SWIFT_MOCHI	E_UNREFERENCED	15862	Raises the base\nSpeed stat of one\nPokémon.	
+ITEM_FRESH_START_MOCHI	E_UNREFERENCED	15881	A cake that causes\na Pokémon to lose\nall its base stats.	
+ITEM_GLIMMERING_CHARM	E_UNREFERENCED	15900	Increases the\nnumber of Tera\nShards from raids.	
+ITEM_METAL_ALLOY	B_CODE_OR_SHARED(needs trace)	15915	A peculiar metal\nthat makes certain\nPokémon evolve.	SPECIES_DATA:src/data/pokemon/species_info/gen_8_families.h
+ITEM_STELLAR_TERA_SHARD	B_CODE_OR_SHARED(needs trace)	15932	Shards that may\nform when a Tera\nPokémon falls.	SRC_DATA:src/data/types_info.h
+ITEM_JUBILIFE_MUFFIN	E_UNREFERENCED	15948	A local specialty\nthat heals all\nstatus problems.	
+ITEM_REMEDY	E_UNREFERENCED	15968	A bitter powder\nthat restores HP\nby 20 points.	
+ITEM_FINE_REMEDY	E_UNREFERENCED	15988	A bitter powder\nthat restores HP\nby 60 points.	
+ITEM_SUPERB_REMEDY	E_UNREFERENCED	16012	A bitter powder\nthat restores HP\nby 120 points.	
+ITEM_AUX_EVASION	E_UNREFERENCED	16036	Sharply raises\nevasiveness\nduring one battle.	
+ITEM_AUX_GUARD	E_UNREFERENCED	16059	Sharply raises\ndefensive stats\nduring one battle.	
+ITEM_AUX_POWER	E_UNREFERENCED	16083	Sharply raises\noffensive stats\nduring one battle.	
+ITEM_AUX_POWERGUARD	E_UNREFERENCED	16107	Sharply raises\noffense & defense\nduring one battle.	
+ITEM_POKESHI_DOLL	E_UNREFERENCED	16173	A wooden toy in the\nimage of a Pokémon.\nIt can be sold.	
+ITEM_FERTILIZER	E_UNREFERENCED	16207	A fertilizer that\naccelerates the\ngrowth of Berries.	
+ITEM_HEALING_HEART	E_UNREFERENCED	16238	A heart that heals\nyour party when\nused in the field.	
+ITEM_INFINITE_REPEL	E_UNREFERENCED	16255	An item that repels\nweak Pokémon\npermanently.	
+ITEM_RADIO	E_UNREFERENCED	16439	A portable radio\nthat picks up\nvarious channels.	
+ITEM_ROOM_1_KEY	E_UNREFERENCED	16470	A key to a room\nin the Underground\nWarehouse.	
+ITEM_ROOM_2_KEY	E_UNREFERENCED	16486	A key to a room\nin the Underground\nWarehouse.	
+ITEM_ROOM_4_KEY	E_UNREFERENCED	16502	A key to a room\nin the Underground\nWarehouse.	
+ITEM_ROOM_6_KEY	E_UNREFERENCED	16518	A key to a room\nin the Underground\nWarehouse.	
+ITEM_UNUSED_BERRY_1	E_UNREFERENCED	16536	A hold item. Restores\nthe holder's HP by\n30 points.	
+ITEM_UNUSED_BERRY_2	E_UNREFERENCED	16551	An unused item\nplaceholder.	
+ITEM_UNUSED_BERRY_3	E_UNREFERENCED	16565	An unused item\nplaceholder.	

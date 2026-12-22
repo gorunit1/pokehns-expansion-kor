@@ -1,0 +1,260 @@
+graphics/bag/check_berry.png	CHANGED	True		(80, 72)	P	16	13	e28fabd8e4	KOREAN(modified after fa39dc76dc/LOuroboros)	e28fabd8e4	Gorunit1	fa39dc76dc	LOuroboros
+graphics/battle_frontier/tourney_buttons.png	CHANGED	True	PALN 16->12	(32, 96)	P	12	11	1821fd6749	KOREAN(modified after fb5bea98ce/GriffinR)	1821fd6749	Gorunit1	fb5bea98ce	GriffinR
+graphics/battle_interface/burst_trigger.png	CHANGED	False	PALN 8->16	(32, 64)	P	16	15		PORT/UPSTREAM	b1c1400c5c	jinmo	c3a8edae32	kittenchilly
+graphics/battle_interface/dynamax_trigger.png	CHANGED	False		(32, 64)	P	16	15		PORT/UPSTREAM	b1c1400c5c	jinmo	317b52f3f6	AgustinGDLV
+graphics/battle_interface/gen4/mega_trigger.png	NEW	True		(32, 64)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/battle_interface/gen4/move_info_window_l.png	NEW	True		(32, 32)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/battle_interface/gen4/move_info_window_r.png	NEW	True		(32, 32)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/battle_interface/gen4/status.png	CHANGED	True		(24, 48)	P	256	66	1821fd6749	KOREAN(modified after 88cd5dc06e/dylanfalzone1)	1821fd6749	Gorunit1	88cd5dc06e	dylanfalzone1
+graphics/battle_interface/gen4/status2.png	CHANGED	True		(24, 48)	P	256	77	1821fd6749	KOREAN(modified after 88cd5dc06e/dylanfalzone1)	1821fd6749	Gorunit1	88cd5dc06e	dylanfalzone1
+graphics/battle_interface/gen4/status3.png	CHANGED	True		(24, 48)	P	256	78	1821fd6749	KOREAN(modified after 88cd5dc06e/dylanfalzone1)	1821fd6749	Gorunit1	88cd5dc06e	dylanfalzone1
+graphics/battle_interface/gen4/status4.png	CHANGED	True		(24, 48)	P	256	66	1821fd6749	KOREAN(modified after 88cd5dc06e/dylanfalzone1)	1821fd6749	Gorunit1	88cd5dc06e	dylanfalzone1
+graphics/battle_interface/hns/status.png	CHANGED	True		(24, 48)	P	80	12	1821fd6749	KOREAN(modified after 88cd5dc06e/dylanfalzone1)	1821fd6749	Gorunit1	88cd5dc06e	dylanfalzone1
+graphics/battle_interface/hns/status2.png	CHANGED	True		(24, 48)	P	80	13	1821fd6749	KOREAN(modified after 88cd5dc06e/dylanfalzone1)	1821fd6749	Gorunit1	88cd5dc06e	dylanfalzone1
+graphics/battle_interface/hns/status3.png	CHANGED	True		(24, 48)	P	80	14	1821fd6749	KOREAN(modified after 88cd5dc06e/dylanfalzone1)	1821fd6749	Gorunit1	88cd5dc06e	dylanfalzone1
+graphics/battle_interface/hns/status4.png	CHANGED	True		(24, 48)	P	80	15	1821fd6749	KOREAN(modified after 88cd5dc06e/dylanfalzone1)	1821fd6749	Gorunit1	88cd5dc06e	dylanfalzone1
+graphics/battle_interface/hns/textbox.png	CHANGED	True		(128, 128)	P	16	15	1821fd6749	PORT/UPSTREAM	3bc975f558	jinmo	88cd5dc06e	dylanfalzone1
+graphics/battle_interface/mega_trigger.png	CHANGED	False		(32, 64)	P	16	15		PORT/UPSTREAM	b1c1400c5c	jinmo	add1f4910c	DizzyEggg
+graphics/battle_interface/move_info_window_l.png	CHANGED	True		(32, 32)	P	16	15	1821fd6749	KOREAN(modified after 2f50444528/Andrew Strauss)	1821fd6749	Gorunit1	7c6eda21b1	Eduardo Quezada
+graphics/battle_interface/move_info_window_r.png	CHANGED	True		(32, 32)	P	16	15	1821fd6749	KOREAN(modified after 2f50444528/Andrew Strauss)	1821fd6749	Gorunit1	7c6eda21b1	Eduardo Quezada
+graphics/battle_interface/move_info_window_start.png	NEW	True		(32, 32)	P	16	15	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	9e0c5e9b81	Exclsior
+graphics/battle_interface/tera_trigger.png	CHANGED	False	PALN 12->16	(32, 64)	P	16	15		PORT/UPSTREAM	b1c1400c5c	jinmo	84a9d4ffcf	AgustinGDLV
+graphics/battle_interface/z_move_trigger.png	CHANGED	False	PALN 11->16	(32, 64)	P	16	15		PORT/UPSTREAM	b1c1400c5c	jinmo	348d70b309	Evan
+graphics/berry_blender/start.png	CHANGED	True		(64, 32)	P	16	15	1821fd6749	KOREAN(modified after 4d615350c8/DizzyEggg)	1821fd6749	Gorunit1	4d615350c8	DizzyEggg
+graphics/easy_chat/button_window.png	CHANGED	True		(64, 64)	P	16	15	1821fd6749	KOREAN(modified after c6141fea83/GriffinR)	1821fd6749	Gorunit1	c6141fea83	GriffinR
+graphics/easy_chat/mode.png	CHANGED	True		(64, 128)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	06aa07306e	ProjectRevoTPP
+graphics/field_effects/pics/shiny_sparkle.png	NEW	False		(128, 32)	P	16	14		PORT/UPSTREAM	9d0e2f51ee	jinmo	9d0e2f51ee	jinmo
+graphics/fonts/font0_japanese.png	NEW	True		(128, 512)	P	4	2	361f1e4a77	KOREAN(modified after fdaf436960/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/fonts/font0_korean.png	NEW	True		(256, 2608)	P	256	3	361f1e4a77	KOREAN(no other author)	361f1e4a77	Gorunit1	361f1e4a77	Gorunit1
+graphics/fonts/font0_latin.png	NEW	True		(256, 512)	P	4	3	361f1e4a77	KOREAN(modified after fdaf436960/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/fonts/font1_japanese.png	NEW	True		(128, 512)	P	4	2	361f1e4a77	KOREAN(modified after fdaf436960/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/fonts/font1_korean.png	NEW	True		(256, 2608)	P	256	3	361f1e4a77	KOREAN(no other author)	361f1e4a77	Gorunit1	361f1e4a77	Gorunit1
+graphics/fonts/font1_latin.png	NEW	True		(256, 512)	P	4	3	361f1e4a77	KOREAN(modified after fdaf436960/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/fonts/font2_japanese.png	NEW	True		(256, 512)	P	4	3	361f1e4a77	KOREAN(modified after fdaf436960/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/fonts/font2_korean.png	NEW	True		(256, 2608)	P	256	3	361f1e4a77	KOREAN(no other author)	361f1e4a77	Gorunit1	361f1e4a77	Gorunit1
+graphics/fonts/font2_latin.png	NEW	True		(256, 512)	P	4	3	361f1e4a77	KOREAN(modified after fdaf436960/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/fonts/font6_braille.png	NEW	True		(256, 64)	P	4	3	361f1e4a77	KOREAN(modified after fdaf436960/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/fonts/font7_korean.png	NEW	True		(256, 2608)	P	256	3	361f1e4a77	KOREAN(no other author)	361f1e4a77	Gorunit1	361f1e4a77	Gorunit1
+graphics/fonts/font7_latin.png	NEW	True		(256, 512)	P	4	3	361f1e4a77	KOREAN(modified after fdaf436960/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/fonts/font8_korean.png	NEW	True		(256, 2608)	P	256	3	361f1e4a77	KOREAN(no other author)	361f1e4a77	Gorunit1	361f1e4a77	Gorunit1
+graphics/fonts/font8_latin.png	NEW	True		(256, 512)	P	4	3	361f1e4a77	KOREAN(modified after fdaf436960/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/fonts/font9_japanese.png	NEW	True		(128, 256)	P	4	2	361f1e4a77	KOREAN(modified after fdaf436960/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/fonts/latin_narrow.png	CHANGED	True		(256, 512)	P	4	3	1821fd6749	KOREAN(modified after 1344d8e9dd/agsmgmaster64)	1821fd6749	Gorunit1	36039e1b86	GriffinR
+graphics/fonts/latin_narrower.png	CHANGED	True		(256, 512)	P	4	3	1821fd6749	KOREAN(modified after 1344d8e9dd/agsmgmaster64)	1821fd6749	Gorunit1	e42a0a6dbe	Martin Griffin
+graphics/fonts/latin_normal.png	CHANGED	True		(256, 512)	P	4	3	1821fd6749	KOREAN(modified after 1344d8e9dd/agsmgmaster64)	1821fd6749	Gorunit1	36039e1b86	GriffinR
+graphics/fonts/latin_short.png	CHANGED	True		(256, 512)	P	4	3	1821fd6749	KOREAN(modified after 1344d8e9dd/agsmgmaster64)	1821fd6749	Gorunit1	36039e1b86	GriffinR
+graphics/fonts/latin_short_narrow.png	CHANGED	True		(256, 512)	P	4	3	1821fd6749	KOREAN(modified after 1344d8e9dd/agsmgmaster64)	1821fd6749	Gorunit1	e42a0a6dbe	Martin Griffin
+graphics/fonts/latin_short_narrower.png	CHANGED	True		(256, 512)	P	16	3	1821fd6749	KOREAN(modified after 1344d8e9dd/agsmgmaster64)	1821fd6749	Gorunit1	5c180a0b09	Eduardo Quezada
+graphics/fonts/latin_small.png	CHANGED	True		(256, 512)	P	16	3	1821fd6749	KOREAN(modified after 1344d8e9dd/agsmgmaster64)	1821fd6749	Gorunit1	36039e1b86	GriffinR
+graphics/fonts/latin_small_narrow.png	CHANGED	True		(256, 512)	P	4	3	1821fd6749	KOREAN(modified after 1344d8e9dd/agsmgmaster64)	1821fd6749	Gorunit1	36039e1b86	GriffinR
+graphics/fonts/latin_small_narrower.png	CHANGED	True		(256, 512)	P	4	3	1821fd6749	KOREAN(modified after 358f3211ca/hedara90)	1821fd6749	Gorunit1	e42a0a6dbe	Martin Griffin
+graphics/fonts/unused_japanese_frlg_female_font.png	NEW	True		(256, 512)	P	4	3	361f1e4a77	KOREAN(modified after 36039e1b86/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/fonts/unused_japanese_frlg_male_font.png	NEW	True		(256, 512)	P	4	3	361f1e4a77	KOREAN(modified after 36039e1b86/GriffinR)	361f1e4a77	Gorunit1	b1dd945cbf	garakmon
+graphics/frontier_pass/bg.png	CHANGED	True		(128, 256)	P	128	15	1821fd6749	PORT/UPSTREAM	364ab51c7f	jinmo	602855ea99	GriffinR
+graphics/frontier_pass/map_and_card.png	CHANGED	True	PALN 128->127	(128, 112)	P	127	126	1821fd6749	KOREAN(modified after 602855ea99/GriffinR)	1821fd6749	Gorunit1	602855ea99	GriffinR
+graphics/frontier_pass/map_heads_hns.png	CHANGED	False		(16, 32)	P	16	15		PORT/UPSTREAM	00461d5cf6	jinmo	a93327b07e	dylanfalzone1
+graphics/interface/menu_info.png	CHANGED	True		(128, 128)	P	256	47	1821fd6749	KOREAN(modified after 749225ace1/Eduardo Quezada)	1821fd6749	Gorunit1	085f8adec6	GriffinR
+graphics/interface/status_icons.png	CHANGED	True		(32, 64)	P	16	15	1821fd6749	KOREAN(modified after 3fb52b6b0e/kittenchilly)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/naming_screen/cursor.png	CHANGED	True	DIMS (16, 24)->(16, 56)	(16, 56)	P	16	3	361f1e4a77	KOREAN(modified after bfdbbad468/GriffinR)	361f1e4a77	Gorunit1	06aa07306e	ProjectRevoTPP
+graphics/naming_screen/input_arrow.png	CHANGED	True	MODE P->L;NOT_INDEXED:L	(8, 8)	L	None	None	361f1e4a77	KOREAN(modified after bfdbbad468/GriffinR)	361f1e4a77	Gorunit1	82e322bb96	GriffinR
+graphics/naming_screen/page_button.png	NEW	False	NOT_INDEXED:L	(72, 8)	L	None	None		PORT/UPSTREAM	0d89762071	jinmo	463d79c7c1	GriffinR
+graphics/naming_screen/pc_icon/off.png	NEW	True		(16, 24)	P	16	15	361f1e4a77	KOREAN(modified after bfdbbad468/GriffinR)	361f1e4a77	Gorunit1	82e322bb96	GriffinR
+graphics/naming_screen/pc_icon/on.png	NEW	True		(16, 24)	P	16	15	361f1e4a77	KOREAN(modified after bfdbbad468/GriffinR)	361f1e4a77	Gorunit1	82e322bb96	GriffinR
+graphics/naming_screen/roptions.png	NEW	False		(40, 24)	P	16	11		PORT/UPSTREAM	0d89762071	jinmo	06aa07306e	ProjectRevoTPP
+graphics/naming_screen/rwindow.png	NEW	False		(40, 80)	P	16	15		PORT/UPSTREAM	0d89762071	jinmo	06aa07306e	ProjectRevoTPP
+graphics/naming_screen/underscore.png	CHANGED	True	MODE P->L;NOT_INDEXED:L	(8, 8)	L	None	None	361f1e4a77	KOREAN(modified after bfdbbad468/GriffinR)	361f1e4a77	Gorunit1	06aa07306e	ProjectRevoTPP
+graphics/oak_speech/bg_tiles.png	SAME	True		(128, 80)	P	64	63	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	97e83ebe6a	cawtds
+graphics/oak_speech/oak/pic.png	CHANGED	True	PALN 256->22	(64, 96)	P	22	21	1821fd6749	KOREAN(modified after 97e83ebe6a/cawtds)	1821fd6749	Gorunit1	97e83ebe6a	cawtds
+graphics/oak_speech/oak_speech_bg.png	CHANGED	True	DIMS (16, 40)->(48, 8)	(48, 8)	P	16	13	1821fd6749	KOREAN(modified after 97e83ebe6a/cawtds)	1821fd6749	Gorunit1	97e83ebe6a	cawtds
+graphics/oak_speech/oak_speech_bg_full.png	NEW	True		(256, 160)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/oak_speech/platform.png	SAME	True		(32, 96)	P	16	15	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	97e83ebe6a	cawtds
+graphics/oak_speech_hns/oak/pic.png	NEW	True	MAXIDX 21(base None)	(64, 96)	P	22	21	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/object_events/pics/pokemon/surfable/0149_dragonite.png	CHANGED	True		(192, 64)	P	16	14	1821fd6749	KOREAN(modified after 57dd08ba22/Exclsior)	1821fd6749	Gorunit1	57dd08ba22	Exclsior
+graphics/object_events/pics/pokemon/surfable/0149_dragonite_shiny.png	CHANGED	True		(192, 64)	P	16	14	1821fd6749	KOREAN(modified after 57dd08ba22/Exclsior)	1821fd6749	Gorunit1	57dd08ba22	Exclsior
+graphics/object_events/pics/pokemon/surfable/0149_dragonite_shiny_modern.png	NEW	True		(192, 64)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokeblock/menu.png	CHANGED	True		(64, 40)	P	16	15	1821fd6749	KOREAN(modified after fa39dc76dc/LOuroboros)	1821fd6749	Gorunit1	fa39dc76dc	LOuroboros
+graphics/pokemon/aerodactyl/mega/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/alakazam/mega/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/beedrill/mega/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/blacephalon/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/blastoise/mega/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/brionne/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/buzzwole/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/celesteela/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/charizard/mega_x/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/charizard/mega_y/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/cosmoem/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/crabominable/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/crabrawler/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/diglett/alola/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/dugtrio/alola/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/eevee/partner/back.png	NEW	True		(64, 64)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/eevee/partner/front.png	NEW	True		(64, 64)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/galvantula/overworld.png	CHANGED	True		(192, 32)	P	16	11	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	88028c0c37	Eduardo Quezada
+graphics/pokemon/garchomp/mega_z/back.png	NEW	True		(64, 64)	P	16	14	1821fd6749	PORT/UPSTREAM	80e76462ec	Claude	1821fd6749	Gorunit1
+graphics/pokemon/garchomp/mega_z/front.png	NEW	True		(64, 64)	P	16	14	1821fd6749	PORT/UPSTREAM	80e76462ec	Claude	1821fd6749	Gorunit1
+graphics/pokemon/gengar/mega/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/geodude/alola/anim_front.png	NEW	True		(64, 128)	P	16	11	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/golem/alola/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/graveler/alola/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/grimer/alola/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/gumshoos/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/guzzlord/anim_front.png	NEW	True		(64, 128)	P	16	12	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/gyarados/mega/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/incineroar/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/kangaskhan/mega/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/kartana/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/litten/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/lunala/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/magearna/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/magearna/original_color/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/mareanie/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/marowak/alola/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/melmetal/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/meltan/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/meowth/alola/anim_front.png	NEW	True		(64, 128)	P	16	11	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/mewtwo/mega_x/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/mewtwo/mega_y/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/mimikyu/anim_front.png	NEW	True		(64, 128)	P	16	9	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/minior/anim_front.png	NEW	True		(64, 128)	P	16	11	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/minior/core/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/mudbray/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/mudsdale/anim_front.png	NEW	True		(64, 128)	P	16	11	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/muk/alola/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/naganadel/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/necrozma/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/necrozma/dawn_wings/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/necrozma/dusk_mane/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/nihilego/anim_front.png	NEW	True		(64, 128)	P	16	9	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/ninetales/alola/anim_front.png	NEW	True		(64, 128)	P	16	10	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/oricorio/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/oricorio/pau/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/oricorio/pom_pom/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/oricorio/sensu/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/persian/alola/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/pheromosa/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/pidgeot/mega/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/pinsir/mega/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/poipole/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/popplio/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/primarina/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/raichu/alola/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/raticate/alola/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/rattata/alola/anim_front.png	NEW	True		(64, 128)	P	16	12	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/sandshrew/alola/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/sandslash/alola/anim_front.png	NEW	True		(64, 128)	P	16	11	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/silvally/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/slowbro/mega/anim_front.png	NEW	True		(64, 128)	P	16	14	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/solgaleo/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/stakataka/anim_front.png	NEW	True		(64, 128)	P	16	11	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/staraptor/mega/icon.png	NEW	True		(32, 64)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/torracat/anim_front.png	NEW	True		(64, 128)	P	16	11	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/toxapex/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/type_null/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/venusaur/mega/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/vulpix/alola/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/wishiwashi/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/wishiwashi/school/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/xurkitree/anim_front.png	NEW	True		(64, 128)	P	16	15	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/yungoos/anim_front.png	NEW	True		(64, 128)	P	16	12	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon/zeraora/anim_front.png	NEW	True		(64, 128)	P	16	13	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/pokemon_storage/menu.png	CHANGED	True	PALN 32->16	(128, 72)	P	16	15	dc48c4728e	KOREAN(modified after c0e68f33f7/GriffinR)	dc48c4728e	Gorunit1	06aa07306e	ProjectRevoTPP
+graphics/pokenav/condition/cancel.png	CHANGED	True	PALN 16->3	(32, 16)	P	3	2	e518e3fbc9	KOREAN(modified after 4f615b65e6/GriffinR)	e518e3fbc9	Gorunit1	4f615b65e6	GriffinR
+graphics/pokenav/condition/graph.png	CHANGED	True		(128, 104)	P	16	15	e518e3fbc9	KOREAN(modified after 4f615b65e6/GriffinR)	e518e3fbc9	Gorunit1	4f615b65e6	GriffinR
+graphics/pokenav/hns/header.png	CHANGED	True		(424, 8)	P	16	12	c327319589,e28fabd8e4,e518e3fbc9,f7e2fafae0	PORT/UPSTREAM	f7e2fafae0	Gorunit1	dd4cfa46b7	dylanfalzone1
+graphics/pokenav/hns/left_headers/match_call.png	CHANGED	True		(64, 64)	P	16	10	e518e3fbc9	KOREAN(modified after dd4cfa46b7/dylanfalzone1)	e518e3fbc9	Gorunit1	dd4cfa46b7	dylanfalzone1
+graphics/pokenav/hns/options/hoenn_map.png	CHANGED	True		(32, 64)	P	16	15	e518e3fbc9	KOREAN(modified after dd4cfa46b7/dylanfalzone1)	e518e3fbc9	Gorunit1	dd4cfa46b7	dylanfalzone1
+graphics/pokenav/hns/options/match_call.png	CHANGED	True		(32, 64)	P	16	10	e518e3fbc9	KOREAN(modified after dd4cfa46b7/dylanfalzone1)	e518e3fbc9	Gorunit1	dd4cfa46b7	dylanfalzone1
+graphics/pokenav/hns/options/radio.png	CHANGED	True		(32, 64)	P	16	10	e518e3fbc9	KOREAN(modified after 73733fa9ce/dylanfalzone1)	e518e3fbc9	Gorunit1	73733fa9ce	dylanfalzone1
+graphics/pokenav/hns/radio/ui_tiles.png	CHANGED	True		(128, 32)	P	16	12	e518e3fbc9	KOREAN(modified after 655f439ec3/dylanfalzone1)	e518e3fbc9	Gorunit1	0432655e01	dylanfalzone1
+graphics/pokenav/left_headers/beauty.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/left_headers/condition.png	CHANGED	True	PALN 16->11	(64, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/left_headers/cool.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/left_headers/cute.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/left_headers/hoenn_map.png	CHANGED	True	PALN 16->11	(64, 96)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/left_headers/main_menu.png	CHANGED	True	PALN 16->11	(64, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/left_headers/match_call.png	CHANGED	True	PALN 16->11	(64, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/left_headers/party.png	CHANGED	True		(32, 64)	P	16	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/left_headers/ribbons.png	CHANGED	True		(64, 64)	P	16	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/left_headers/search.png	CHANGED	True		(32, 64)	P	16	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/left_headers/smart.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/left_headers/tough.png	CHANGED	True	PALN 16->7	(32, 64)	P	7	6	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/beauty.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/cancel.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/condition.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/cool.png	CHANGED	True		(32, 64)	P	16	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/cute.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/hoenn_map.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/match_call.png	CHANGED	True		(32, 64)	P	16	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/party.png	CHANGED	True	PALN 16->12	(32, 64)	P	12	11	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/ribbons.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/search.png	CHANGED	True	PALN 16->12	(32, 64)	P	12	11	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/smart.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/switch_off.png	CHANGED	True	PALN 16->11	(32, 64)	P	11	10	e28fabd8e4,e518e3fbc9,f7e2fafae0	PORT/UPSTREAM	f7e2fafae0	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/options/tough.png	CHANGED	True	PALN 16->7	(32, 64)	P	7	6	e518e3fbc9	KOREAN(modified after c408110319/Devin)	e518e3fbc9	Gorunit1	cfe17cc552	ProjectRevoTPP
+graphics/pokenav/region_map/city_zoom_text.png	CHANGED	True		(64, 64)	P	16	15	e518e3fbc9	KOREAN(modified after 8b43cffe09/GriffinR)	e518e3fbc9	Gorunit1	8b43cffe09	GriffinR
+graphics/pokenav/region_map/gold_icon.png	CHANGED	False		(16, 16)	P	16	14		PORT/UPSTREAM	fe939d6456	hajinmo0725-max	a93327b07e	dylanfalzone1
+graphics/pokenav/region_map/kris_icon.png	CHANGED	False		(16, 16)	P	16	12		PORT/UPSTREAM	eb46975ff9	hajinmo0725-max	a93327b07e	dylanfalzone1
+graphics/quickstart/quickstart_hud.png	NEW	False		(64, 16)	P	6	5		PORT/UPSTREAM	44978ff2ce	Claude	44978ff2ce	Claude
+graphics/shop/money.png	CHANGED	True	PALN 16->15	(32, 16)	P	15	14	1821fd6749	KOREAN(modified after fa39dc76dc/LOuroboros)	1821fd6749	Gorunit1	fa39dc76dc	LOuroboros
+graphics/slot_machine/menu.png	CHANGED	True	PALN 80->16	(128, 136)	P	16	15	1821fd6749	KOREAN(modified after 41c85b4af6/GriffinR)	1821fd6749	Gorunit1	06aa07306e	ProjectRevoTPP
+graphics/summary_screen/hns/tiles.png	CHANGED	True		(128, 120)	P	256	73	1821fd6749	KOREAN(modified after 28c0b9c037/dylanfalzone1)	1821fd6749	Gorunit1	28c0b9c037	dylanfalzone1
+graphics/summary_screen/tiles.png	CHANGED	True		(128, 120)	P	256	73	1821fd6749	KOREAN(modified after 24011ffb74/dylanfalzone1)	1821fd6749	Gorunit1	7103839a61	GriffinR
+graphics/text_window/1.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	3bc975f558	jinmo	098671750b	Diegoisawesome
+graphics/text_window/10.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/11.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/12.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/13.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/14.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/15.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/16.png	SAME	True		(24, 24)	P	16	15	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/17.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/18.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/19.png	SAME	True		(24, 24)	P	16	15	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/2.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	3bc975f558	jinmo	098671750b	Diegoisawesome
+graphics/text_window/20.png	SAME	True		(24, 24)	P	16	15	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/3.png	SAME	True		(24, 24)	P	16	15	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/4.png	SAME	True		(24, 24)	P	16	15	1821fd6749	PORT/UPSTREAM	3bc975f558	jinmo	098671750b	Diegoisawesome
+graphics/text_window/5.png	SAME	True		(24, 24)	P	16	15	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/6.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	3bc975f558	jinmo	098671750b	Diegoisawesome
+graphics/text_window/7.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/8.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	3bc975f558	jinmo	098671750b	Diegoisawesome
+graphics/text_window/9.png	SAME	True		(24, 24)	P	16	14	1821fd6749	PORT/UPSTREAM	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/hns/message_box.png	CHANGED	False		(56, 16)	P	16	15		PORT/UPSTREAM	3bc975f558	jinmo	dd4cfa46b7	dylanfalzone1
+graphics/text_window/message_box.png	CHANGED	True		(56, 16)	P	16	14	1821fd6749	KOREAN(modified after 098671750b/Diegoisawesome)	1821fd6749	Gorunit1	098671750b	Diegoisawesome
+graphics/text_window/name_box.png	CHANGED	True		(24, 16)	P	16	15	1821fd6749	KOREAN(modified after 59a214828e/mudskipper13)	1821fd6749	Gorunit1	59a214828e	mudskipper13
+graphics/title_screen/hns/emerald_version.png	CHANGED	False	PALN 16->256;MAXIDX 101(base 15)	(64, 64)	P	256	101		PORT/UPSTREAM	98f7465108	Claude	9ce1083adf	dylanfalzone1
+graphics/title_screen/hns/pokemon_logo.png	CHANGED	False		(256, 64)	P	256	224		PORT/UPSTREAM	98f7465108	Claude	9ce1083adf	dylanfalzone1
+graphics/title_screen/hns/press_start.png	CHANGED	True		(128, 24)	P	16	5	1821fd6749	KOREAN(modified after 5d007ceb2b/dylanfalzone1)	1821fd6749	Gorunit1	9ce1083adf	dylanfalzone1
+graphics/title_screen/press_start.png	CHANGED	False	DIMS (128, 24)->(160, 24)	(160, 24)	P	16	5		PORT/UPSTREAM	6a935eefb2	Claude	ee777d7b17	Diegoisawesome
+graphics/trainers/back_pics/gold_hns.png	CHANGED	True	DIMS (64, 256)->(64, 320)	(64, 320)	P	16	15	1821fd6749	PORT/UPSTREAM	fe939d6456	hajinmo0725-max	2094c0f1d4	dylanfalzone1
+graphics/trainers/front_pics/champion_lance_hns.png	CHANGED	True		(64, 64)	P	16	15	1821fd6749	KOREAN(modified after 107989c5c6/dylanfalzone1)	1821fd6749	Gorunit1	107989c5c6	dylanfalzone1
+graphics/trainers/front_pics/gold_hns.png	CHANGED	True		(64, 64)	P	16	15	1821fd6749	KOREAN(modified after 107989c5c6/dylanfalzone1)	1821fd6749	Gorunit1	107989c5c6	dylanfalzone1
+graphics/types/bug.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/contest_beauty.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/contest_cool.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/contest_cute.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/contest_smart.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/contest_tough.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/dark.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/dragon.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/electric.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/fairy.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after 4577f635c9/phxGAMMA)	1821fd6749	Gorunit1	cd0934a399	DizzyEggg
+graphics/types/fight.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/fire.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/flying.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/ghost.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/grass.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/ground.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/ice.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/normal.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/poison.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/psychic.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/rock.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/steel.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/types/stellar.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	PORT/UPSTREAM	ca0b6f8eb7	jinmo	84a9d4ffcf	AgustinGDLV
+graphics/types/water.png	CHANGED	True		(32, 16)	P	16	15	1821fd6749	KOREAN(modified after c408110319/Devin)	1821fd6749	Gorunit1	0af942e0b8	ProjectRevoTPP
+graphics/ui_screenshots/hnsAlolaMap.png	NEW	True	MAXIDX 255(base None)	(240, 160)	P	256	255	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/ui_screenshots/hnsAlolaMap_tiles.png	NEW	True	MAXIDX 254(base None)	(128, 136)	P	256	254	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/ui_screenshots/hnsSinjohMap.png	NEW	True	MAXIDX 17(base None)	(240, 160)	P	18	17	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1
+graphics/ui_screenshots/hnsSinjohMap_tiles.png	NEW	True	MAXIDX 18(base None)	(128, 216)	P	256	18	1821fd6749	KOREAN(no other author)	1821fd6749	Gorunit1	1821fd6749	Gorunit1

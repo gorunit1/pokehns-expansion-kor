@@ -1,0 +1,506 @@
+##### src/data/script_menu.h: lists A=178 B=178 onlyA=[] onlyB=[]
+MultichoiceList_BrineyOnDewford
+    A: "PETALBURG" | "SLATEPORT" | EXIT
+    B: "등화도시" | "잿빛도시" | 그만둔다
+MultichoiceList_EnterInfo
+    A: "ENTER" | INFO | EXIT
+    B: "참가한다" | 설명을 듣는다 | 그만둔다
+MultichoiceList_ContestInfo
+    A: "What's a CONTEST?" | "Types of CONTESTS" | "Ranks" | CANCEL
+    B: "포켓몬 콘테스트란?" | "콘테스트의 종류" | "랭크에 대해서" | 그만둔다
+MultichoiceList_ContestType
+    A: COOLNESS CONTEST | BEAUTY CONTEST | CUTENESS CONTEST | SMARTNESS CONTEST | TOUGHNESS CONTEST | EXIT
+    B: 근사함콘테스트 | 아름다움콘테스트 | 귀여움콘테스트 | 슬기로움콘테스트 | 강인함콘테스트 | 그만둔다
+MultichoiceList_BasePCWithRegistry
+    A: DECORATION | PACK UP | REGISTRY | EXIT
+    B: 모양바꾸기 | 이사 | 등록 리스트 | 그만둔다
+MultichoiceList_BasePCNoRegistry
+    A: DECORATION | PACK UP | EXIT
+    B: 모양바꾸기 | 이사 | 그만둔다
+MultichoiceList_RegisterMenu
+    A: REGISTER | REGISTRY | INFORMATION | CANCEL
+    B: 등록 | 등록 리스트 | 등록 설명 | 그만둔다
+MultichoiceList_Bike
+    A: "MACH" | "ACRO"
+    B: "마하" | "더트"
+MultichoiceList_StatusInfo
+    A: "PSN" | "PAR" | "SLP" | "BRN" | "FRZ" | EXIT
+    B: "독" | "마비" | "잠듦" | "화상" | "얼음" | 그만둔다
+MultichoiceList_BrineyOffDewford
+    A: "DEWFORD" | EXIT
+    B: "무로마을" | 그만둔다
+MultichoiceList_ViewedPaintings
+    A: "Saw it" | "Not yet"
+    B: "봤어요" | "볼 거예요"
+MultichoiceList_YesNoInfo2
+    A: YES | NO | INFO
+    B: 예 | 아니오 | 설명을 듣는다
+MultichoiceList_ChallengeInfo
+    A: "CHALLENGE" | "INFO" | EXIT
+    B: "도전한다" | "설명을 듣는다" | 그만둔다
+MultichoiceList_LevelMode
+    A: LV. 50 | OPEN LEVEL | EXIT
+    B: LV. 50 | 오픈 레벨 | 그만둔다
+MultichoiceList_Mechadoll1_Q1
+    A: "ODDISH" | "POOCHYENA" | "TAILLOW"
+    B: "뚜벅쵸" | "포챠나" | "테일로"
+MultichoiceList_Mechadoll1_Q2
+    A: "AZURILL" | "LOTAD" | "WINGULL"
+    B: "루리리" | "로파파" | "갈모매"
+MultichoiceList_Mechadoll1_Q3
+    A: "DUSTOX" | "ZUBAT" | "NINCADA"
+    B: "독케일" | "주뱃" | "토중몬"
+MultichoiceList_Mechadoll2_Q1
+    A: "RALTS" | "ZIGZAGOON" | "SLAKOTH"
+    B: "랄토스" | "지그제구리" | "게을로"
+MultichoiceList_Mechadoll2_Q2
+    A: "POOCHYENA" | "SHROOMISH" | "ZIGZAGOON"
+    B: "포챠나" | "버섯꼬" | "지그제구리"
+MultichoiceList_Mechadoll2_Q3
+    A: "POOCHYENA" | "ZUBAT" | "CARVANHA"
+    B: "포챠나" | "주뱃" | "샤프니아"
+MultichoiceList_Mechadoll3_Q1
+    A: "BURN HEAL" | "HARBOR MAIL" | "Same price"
+    B: "화상치료제" | "항구메일" | "같은 가격"
+MultichoiceList_Mechadoll3_Q2
+    A: "¥60" | "¥55" | "Nothing"
+    B: "60원" | "55원" | "남지 않는다"
+MultichoiceList_Mechadoll3_Q3
+    A: "They will cost more." | "They will cost less." | "Same price"
+    B: "비싸다" | "싸다" | "같은 가격"
+MultichoiceList_Mechadoll4_Q1
+    A: "Male" | "Female" | "Neither"
+    B: "남성" | "여성" | "둘 다 아니다"
+MultichoiceList_Mechadoll4_Q2
+    A: "Elderly men" | "Elderly ladies" | "Same number"
+    B: "할아버지" | "할머니" | "같은 가격"
+MultichoiceList_Mechadoll4_Q3
+    A: "None" | "1" | "2"
+    B: "없다" | "한 명" | "두 명"
+MultichoiceList_Mechadoll5_Q1
+    A: "2" | "3" | "4"
+    B: "두 마리" | "세 마리" | "네 마리"
+MultichoiceList_Mechadoll5_Q2
+    A: "6" | "7" | "8"
+    B: "6채" | "7채" | "8채"
+MultichoiceList_Mechadoll5_Q3
+    A: "6" | "7" | "8"
+    B: "여섯 명" | "일곱 명" | "여덟 명"
+MultichoiceList_VendingMachine
+    A: "FRESH WATER{CLEAR_TO 0x48}¥200" | "SODA POP{CLEAR_TO 0x48}¥300" | "LEMONADE{CLEAR_TO 0x48}¥350" | EXIT
+    B: "맛있는물{CLEAR_TO 72}200원" | "미네랄사이다{CLEAR_TO 72}300원" | "후르츠밀크{CLEAR_TO 72}350원" | 그만둔다
+MultichoiceList_MachBikeInfo
+    A: "HOW TO RIDE" | "HOW TO TURN" | "SANDY SLOPES" | EXIT
+    B: "타는 방법" | "도는 방법" | "모래 비탈길" | 그만둔다
+MultichoiceList_AcroBikeInfo
+    A: "WHEELIES" | "BUNNY-HOPS" | "JUMP" | EXIT
+    B: "윌리" | "다니엘" | "점프" | 그만둔다
+MultichoiceList_Satisfaction
+    A: "Satisfied" | "Dissatisfied"
+    B: "만족" | "불만"
+MultichoiceList_SternDeepSea
+    A: "DEEPSEATOOTH" | "DEEPSEASCALE" | EXIT
+    B: "심해의이빨" | "심해의비늘" | 그만둔다
+MultichoiceList_UnusedAshVendor
+    A: "BLUE FLUTE" | "YELLOW FLUTE" | "RED FLUTE" | "WHITE FLUTE" | "BLACK FLUTE" | "GLASS CHAIR" | "GLASS DESK" | CANCEL
+    B: "파랑비드로" | "노랑비드로" | "빨강비드로" | "하양비드로" | "검정비드로" | "고운 의자" | "고운 책" | 그만둔다
+MultichoiceList_GameCornerDolls
+    A: "TREECKO DOLL 1,000 COINS" | "TORCHIC DOLL 1,000 COINS" | "MUDKIP DOLL   1,000 COINS" | EXIT
+    B: "나무지기인형{CLEAR_TO 58}1000개" | "아차모인형      1000개" | "물짱이인형      1000개" | 그만둔다
+MultichoiceList_GameCornerDolls2
+    A: "REGIROCK DOLL{CLEAR_TO 0x58}9,000 C." | "REGICE DOLL{CLEAR_TO 0x58}9,000 C." | "REGISTEEL DOLL{CLEAR_TO 0x58}9,000 C." | EXIT
+    B: "레지락인형      9000개" | "레지아이스인형{CLEAR_TO 58}9000개" | "레지스틸인형{CLEAR_TO 58}9000개" | 그만둔다
+MultichoiceList_PrizeMons
+    A: "ABRA{CLEAR_TO 0x61}120 C." | "CLEFAIRY{CLEAR_TO 0x61}500 C." | "MUNCHLAX{CLEAR_TO 0x58}2,800 C." | "DRATINI{CLEAR_TO 0x58}5,500 C." | "PORYGON{CLEAR_TO 0x58}6,500 C." | EXIT
+    B: "케이시{CLEAR_TO 64}120개" | "삐삐{CLEAR_TO 64}500개" | "먹고자{CLEAR_TO 58}2800개" | "미뇽{CLEAR_TO 58}5500개" | "폴리곤{CLEAR_TO 58}6500개" | 그만둔다
+MultichoiceList_GameCornerTMs
+    A: "DOUBLE TEAM{CLEAR_TO 0x58}1,500 C." | "PSYCHIC{CLEAR_TO 0x58}3,500 C." | "ICE BEAM{CLEAR_TO 0x58}4,000 C." | "THUNDERBOLT{CLEAR_TO 0x58}4,000 C." | "FLAMETHROWER{CLEAR_TO 0x58}4,000 C." | EXIT
+    B: "그림자분신{CLEAR_TO 58}1500개" | "사이코키네시스{CLEAR_TO 58}3500개" | "냉동빔{CLEAR_TO 58}4000개" | "10만볼트{CLEAR_TO 58}4000개" | "화염방사{CLEAR_TO 58}4000개" | 그만둔다
+MultichoiceList_GameCornerCoins
+    A: "50 COINS{CLEAR_TO 0x48}¥500" | "500 COINS{CLEAR_TO 0x48}¥5,000" | "1,000 COINS{CLEAR_TO 0x48}¥10,000" | "2,500 COINS{CLEAR_TO 0x48}¥25,000" | "5,000 COINS{CLEAR_TO 0x48}¥50,000" | EXIT
+    B: "    50개   {CLEAR_TO 3}1000원" | "  500개 10000원" | "1000개 10000원" | "2500개 25000원" | "5000개 50000원" | 그만둔다
+MultichoiceList_HowsFishing
+    A: "Excellent" | "Not so good"
+    B: "최고예요" | "그냥 그래요"
+MultichoiceList_SSTidalSlateportWithBF
+    A: LILYCOVE CITY | BATTLE FRONTIER | EXIT
+    B: 해안시티 | 배틀프런티어 | 그만둔다
+MultichoiceList_SSTidalBattleFrontier
+    A: SLATEPORT CITY | LILYCOVE CITY | EXIT
+    B: 잿빛도시 | 해안시티 | 그만둔다
+MultichoiceList_RightLeft
+    A: "Right" | "Left"
+    B: "오른쪽" | "왼쪽"
+MultichoiceList_SSTidalSlateportNoBF
+    A: LILYCOVE CITY | EXIT
+    B: 해안시티 | 그만둔다
+MultichoiceList_Floors
+    A: 5F | 4F | 3F | 2F | 1F | EXIT
+    B: 5층 | 4층 | 3층 | 2층 | 1층 | 그만둔다
+MultichoiceList_ShardsR
+    A: RED SHARD | EXIT
+    B: 빨강조각 | 그만둔다
+MultichoiceList_ShardsY
+    A: YELLOW SHARD | EXIT
+    B: 노랑조각 | 그만둔다
+MultichoiceList_ShardsRY
+    A: RED SHARD | YELLOW SHARD | EXIT
+    B: 빨강조각 | 노랑조각 | 그만둔다
+MultichoiceList_ShardsB
+    A: BLUE SHARD | EXIT
+    B: 파랑조각 | 그만둔다
+MultichoiceList_ShardsRB
+    A: RED SHARD | BLUE SHARD | EXIT
+    B: 빨강조각 | 파랑조각 | 그만둔다
+MultichoiceList_ShardsYB
+    A: YELLOW SHARD | BLUE SHARD | EXIT
+    B: 노랑조각 | 파랑조각 | 그만둔다
+MultichoiceList_ShardsRYB
+    A: RED SHARD | YELLOW SHARD | BLUE SHARD | EXIT
+    B: 빨강조각 | 노랑조각 | 파랑조각 | 그만둔다
+MultichoiceList_ShardsG
+    A: GREEN SHARD | EXIT
+    B: 초록조각 | 그만둔다
+MultichoiceList_ShardsRG
+    A: RED SHARD | GREEN SHARD | EXIT
+    B: 빨강조각 | 초록조각 | 그만둔다
+MultichoiceList_ShardsYG
+    A: YELLOW SHARD | GREEN SHARD | EXIT
+    B: 노랑조각 | 초록조각 | 그만둔다
+MultichoiceList_ShardsRYG
+    A: RED SHARD | YELLOW SHARD | GREEN SHARD | EXIT
+    B: 빨강조각 | 노랑조각 | 초록조각 | 그만둔다
+MultichoiceList_ShardsBG
+    A: BLUE SHARD | GREEN SHARD | EXIT
+    B: 파랑조각 | 초록조각 | 그만둔다
+MultichoiceList_ShardsRBG
+    A: RED SHARD | BLUE SHARD | GREEN SHARD | EXIT
+    B: 빨강조각 | 파랑조각 | 초록조각 | 그만둔다
+MultichoiceList_ShardsYBG
+    A: YELLOW SHARD | BLUE SHARD | GREEN SHARD | EXIT
+    B: 노랑조각 | 파랑조각 | 초록조각 | 그만둔다
+MultichoiceList_ShardsRYBG
+    A: RED SHARD | YELLOW SHARD | BLUE SHARD | GREEN SHARD | EXIT
+    B: 빨강조각 | 노랑조각 | 파랑조각 | 초록조각 | 그만둔다
+MultichoiceList_TourneyWithRecord
+    A: OPPONENT | TOURNEY TREE | READY TO START | RECORD | REST | RETIRE
+    B: 대전 상대 | 토너먼트 표 | 준비 완료 | 기록한다 | 쉰다 | 포기한다
+MultichoiceList_TourneyNoRecord
+    A: OPPONENT | TOURNEY TREE | READY TO START | REST | RETIRE
+    B: 대전 상대 | 토너먼트 표 | 준비 완료 | 쉰다 | 포기한다
+MultichoiceList_Tent
+    A: "RED TENT" | "BLUE TENT"
+    B: "빨강텐트" | "파랑텐트"
+MultichoiceList_LinkServicesNoBerry
+    A: TRADE CENTER | COLOSSEUM | RECORD CORNER | EXIT
+    B: 트레이드센터 | 콜로세움 | 레코드코너 | 그만둔다
+MultichoiceList_YesNoInfo
+    A: YES | NO | INFO
+    B: 예 | 아니오 | 설명을 듣는다
+MultichoiceList_BattleMode
+    A: "SINGLE BATTLE" | "DOUBLE BATTLE" | "MULTI BATTLE" | INFO | EXIT
+    B: "싱글배틀" | "더블배틀" | "멀티배틀" | 설명을 듣는다 | 그만둔다
+MultichoiceList_LinkServicesNoRecord
+    A: TRADE CENTER | COLOSSEUM | BERRY CRUSH | EXIT
+    B: 트레이드센터 | 콜로세움 | 나무열매크러시 | 그만둔다
+MultichoiceList_LinkServicesAll
+    A: TRADE CENTER | COLOSSEUM | RECORD CORNER | BERRY CRUSH | EXIT
+    B: 트레이드센터 | 콜로세움 | 레코드코너 | 나무열매크러시 | 그만둔다
+MultichoiceList_LinkServicesNoRecordBerry
+    A: TRADE CENTER | COLOSSEUM | EXIT
+    B: 트레이드센터 | 콜로세움 | 그만둔다
+MultichoiceList_WirelessMinigame
+    A: "POKéMON JUMP" | "DODRIO BERRY-PICKING" | EXIT
+    B: "미니 포켓몬 점프" | "두트리오 나무열매먹기" | 그만둔다
+MultichoiceList_LinkLeader
+    A: "JOIN GROUP" | "BECOME LEADER" | EXIT
+    B: "그룹에 들어간다" | "리더가 된다" | 그만둔다
+MultichoiceList_ContestRank
+    A: "NORMAL RANK" | "SUPER RANK" | "HYPER RANK" | "MASTER RANK" | EXIT
+    B: "노말랭크" | "슈퍼랭크" | "하이퍼랭크" | "마스터랭크" | 그만둔다
+MultichoiceList_FrontierItemChoose
+    A: "BATTLE BAG" | "HELD ITEM" | EXIT
+    B: "배틀백" | "지닌물건" | 그만둔다
+MultichoiceList_LinkContestInfo
+    A: "LINK CONTEST" | "ABOUT E-MODE" | "ABOUT G-MODE" | CANCEL
+    B: "통신 콘테스트" | "에메랄드 모드에 대해서" | "글로벌 모드에 대해서" | 그만둔다
+MultichoiceList_LinkContestMode
+    A: "E-MODE" | "G-MODE" | EXIT
+    B: "에메랄드 모드" | "글로벌 모드" | 그만둔다
+MultichoiceList_ForcedStartMenu  !!SYM [('gText_Blank', '""')]
+    A: POKéDEX | POKéMON | BAG | POKéNAV |  | SAVE | OPTION | EXIT
+    B: 도감 | 포켓몬 | 가방 | 포켓내비 | "" | 리포트 | 설정 | 닫는다
+MultichoiceList_FrontierGamblerBet
+    A: "  5BP" | "10BP" | "15BP" | EXIT
+    B: "  5BP" | "10BP" | "15BP" | 그만둔다
+MultichoiceList_UnusedSSTidal1
+    A: SOUTHERN ISLAND | BIRTH ISLAND | EXIT
+    B: 남쪽의 외딴섬 | 탄생의 섬 | 그만둔다
+MultichoiceList_UnusedSSTidal2
+    A: SOUTHERN ISLAND | FARAWAY ISLAND | EXIT
+    B: 남쪽의 외딴섬 | 머나먼 고도 | 그만둔다
+MultichoiceList_UnusedSSTidal3
+    A: BIRTH ISLAND | FARAWAY ISLAND | EXIT
+    B: 탄생의 섬 | 머나먼 고도 | 그만둔다
+MultichoiceList_UnusedSSTidal4
+    A: SOUTHERN ISLAND | BIRTH ISLAND | FARAWAY ISLAND | EXIT
+    B: 남쪽의 외딴섬 | 탄생의 섬 | 머나먼 고도 | 그만둔다
+MultichoiceList_Fossil
+    A: "CLAW FOSSIL" | "ROOT FOSSIL" | EXIT
+    B: "발톱화석" | "뿌리화석" | 그만둔다
+MultichoiceList_FossilHns
+    A: "CLAW FOSSIL" | "ROOT FOSSIL" | "HELIX FOSSIL" | "DOME FOSSIL" | "OLD AMBER" | EXIT
+    B: "발톱화석" | "뿌리화석" | "조개화석" | "껍질화석" | "비밀의호박" | 그만둔다
+MultichoiceList_YesNo  !!SYM [('"NO"', 'gText_No')]
+    A: YES | "NO"
+    B: 예 | 아니오
+MultichoiceList_FrontierRules
+    A: "TWO STYLES" | "LV. 50" | "OPEN LEVEL" | "{PKMN} TYPE & NO." | "HOLD ITEMS" | EXIT
+    B: "2개의 코스" | "레벨 50" | "오픈 레벨" | "포켓몬의 종류와 수" | "지닌물건" | 그만둔다
+MultichoiceList_FrontierPassInfo
+    A: "SYMBOLS" | "RECORD" | "BATTLE PTS" | EXIT
+    B: "심볼" | "대전 기록" | "배틀포인트" | 그만둔다
+MultichoiceList_BattleArenaRules
+    A: BATTLE RULES | JUDGE: MIND | JUDGE: SKILL | JUDGE: BODY | EXIT
+    B: 배틀에서의 주의 | 판정 “마음” | 판정 “기술” | 판정 “몸” | 그만둔다
+MultichoiceList_BattleTowerRules
+    A: "TOWER INFO" | "BATTLE {PKMN}" | "BATTLE SALON" | "MULTI-LINK" | EXIT
+    B: "타워에 대해서" | "데려가는 포켓몬" | "배틀살롱" | "통신멀티" | 그만둔다
+MultichoiceList_BattleDomeRules
+    A: "MATCHUP" | "TOURNEY TREE" | "DOUBLE KO" | EXIT
+    B: "조합" | "토너먼트 표" | "더블녹아웃" | 그만둔다
+MultichoiceList_BattleFactoryRules
+    A: BASIC RULES | SWAP: PARTNER | SWAP: NUMBER | SWAP: NOTES | "OPEN LEVEL" | EXIT
+    B: 기본 룰 | 트레이드 상대 | 트레이드 횟수 | 트레이드 주의 | "오픈 레벨" | 그만둔다
+MultichoiceList_BattlePalaceRules
+    A: BATTLE BASICS | POKéMON NATURE | POKéMON MOVES | UNDERPOWERED | WHEN IN DANGER | EXIT
+    B: 배틀의 기본 | 포켓몬의 성격 | 포켓몬의 기술 | 힘을 발휘할 수 없다 | 위급할 때 | 그만둔다
+MultichoiceList_BattlePyramidRules
+    A: "PYRAMID: POKéMON" | "PYRAMID: TRAINERS" | "PYRAMID: MAZE" | "BATTLE BAG" | EXIT
+    B: "피라미드의 포켓몬" | "피라미드의 트레이너" | "피라미드의 미로" | "배틀백" | 그만둔다
+MultichoiceList_BattlePikeRules
+    A: "POKéNAV AND BAG" | "HELD ITEMS" | "POKéMON ORDER" | EXIT
+    B: "포켓내비와 가방" | "지닌물건" | "포켓몬의 순서" | 그만둔다
+MultichoiceList_GoOnRecordRestRetire
+    A: GO ON | RECORD | REST | RETIRE
+    B: 계속한다 | 기록한다 | 쉰다 | 포기한다
+MultichoiceList_GoOnRestRetire
+    A: GO ON | REST | RETIRE
+    B: 계속한다 | 쉰다 | 포기한다
+MultichoiceList_GoOnRecordRetire
+    A: GO ON | RECORD | RETIRE
+    B: 계속한다 | 기록한다 | 포기한다
+MultichoiceList_GoOnRetire
+    A: GO ON | RETIRE
+    B: 계속한다 | 포기한다
+MultichoiceList_TVLati
+    A: "RED" | "BLUE"
+    B: "빨강" | "파랑"
+MultichoiceList_BattleTowerFeelings
+    A: "I'll battle now!" | "I won!" | "I lost!" | "I won't tell."
+    B: "지금부터 승부다!" | "승부에서 이겼다!" | "승부에서 졌다!" | "가르쳐 주지 않는다"
+MultichoiceList_WheresRayquaza
+    A: "CAVE OF ORIGIN" | "MT. PYRE" | "SKY PILLAR" | "Don't remember"
+    B: "각성의사당" | "송화산" | "하늘기둥" | "기억하지 않는다"
+MultichoiceList_SlateportTentRules
+    A: BASIC RULES | SWAP: PARTNER | SWAP: NUMBER | SWAP: NOTES | BATTLE POKéMON | EXIT
+    B: 기본 룰 | 트레이드 상대 | 트레이드 횟수 | 트레이드 주의 | 나와있는 포켓몬 | 그만둔다
+MultichoiceList_FallarborTentRules
+    A: BATTLE TRAINERS | BATTLE RULES | JUDGE: MIND | JUDGE: SKILL | JUDGE: BODY | EXIT
+    B: 배틀하는 트레이너 | 배틀에서의 주의 | 판정 “마음” | 판정 “기술” | 판정 “몸” | 그만둔다
+MultichoiceList_TagMatchType
+    A: NORMAL TAG MATCH | VARIETY TAG MATCH | UNIQUE TAG MATCH | EXPERT TAG MATCH | EXIT
+    B: 노말 태그매치 | 슈퍼 태그매치 | 하이퍼 태그매치 | 마스터 태그매치 | 그만둔다
+MultichoiceList_BerryPlot
+    A: "FERTILIZE" | "PLANT BERRY" | EXIT
+    B: "비료를 준다" | "나무열매를 심는다" | 그만둔다
+sMultichoiceList_BikeShop
+    A: "BICYCLE{CLEAR_TO 0x49}{FONT_SMALL}¥1,000,000" | "NO THANKS"
+    B: "자전거{CLEAR_TO 73}1000000원" | "NO THANKS"
+sMultichoiceList_Island23
+    A: TWO ISLAND | THREE ISLAND | EXIT
+    B: TWO ISLAND | THREE ISLAND | 그만둔다
+sMultichoiceList_Island13
+    A: ONE ISLAND | THREE ISLAND | EXIT
+    B: ONE ISLAND | THREE ISLAND | 그만둔다
+sMultichoiceList_Island12
+    A: ONE ISLAND | TWO ISLAND | EXIT
+    B: ONE ISLAND | TWO ISLAND | 그만둔다
+sMultichoiceList_SeviiNavel
+    A: SEVII ISLANDS | NAVEL ROCK | EXIT
+    B: SEVII ISLANDS | 배꼽바위 | 그만둔다
+sMultichoiceList_SeviiBirth
+    A: SEVII ISLANDS | BIRTH ISLAND | EXIT
+    B: SEVII ISLANDS | 탄생의 섬 | 그만둔다
+sMultichoiceList_SeviiNavelBirth
+    A: SEVII ISLANDS | NAVEL ROCK | BIRTH ISLAND | EXIT
+    B: SEVII ISLANDS | 배꼽바위 | 탄생의 섬 | 그만둔다
+sMultichoiceList_Seagallop123
+    A: ONE ISLAND | TWO ISLAND | THREE ISLAND | EXIT
+    B: ONE ISLAND | TWO ISLAND | THREE ISLAND | 그만둔다
+sMultichoiceList_SeagallopV23
+    A: VERMILION | TWO ISLAND | THREE ISLAND | EXIT
+    B: 갈색시티 | TWO ISLAND | THREE ISLAND | 그만둔다
+sMultichoiceList_SeagallopV13
+    A: VERMILION | ONE ISLAND | THREE ISLAND | EXIT
+    B: 갈색시티 | ONE ISLAND | THREE ISLAND | 그만둔다
+sMultichoiceList_SeagallopV12
+    A: VERMILION | ONE ISLAND | TWO ISLAND | EXIT
+    B: 갈색시티 | ONE ISLAND | TWO ISLAND | 그만둔다
+sMultichoiceList_SeagallopVermilion
+    A: VERMILION | EXIT
+    B: 갈색시티 | 그만둔다
+sMultichoiceList_GameCornerPokemonPrizes
+    A: "ABRA{CLEAR_TO 0x55}{FONT_SMALL} 180 COINS" | "CLEFAIRY{CLEAR_TO 0x55}{FONT_SMALL} 500 COINS" | "DRATINI{CLEAR_TO 0x4B}{FONT_SMALL} 2,800 COINS" | "SCYTHER{CLEAR_TO 0x4B}{FONT_SMALL} 5,500 COINS" | "PORYGON{CLEAR_TO 0x4B}{FONT_SMALL} 9,999 COINS" | "ABRA{CLEAR_TO 0x55}{FONT_SMALL} 120" | "CLEFAIRY{CLEAR_TO 0x55}{FONT_SMALL} 750" | "PINSIR{CLEAR_TO 0x4B}{FONT_SMALL} 2,500" | "DRATINI{CLEAR_TO 0x4B}{FONT_SMALL} 4,600" | "PORYGON{CLEAR_TO 0x4B}{FONT_SMALL} 6,500" | NO THANKS
+    B: "ABRA{CLEAR_TO 85} 180 COINS" | "CLEFAIRY{CLEAR_TO 85} 500 COINS" | "DRATINI{CLEAR_TO 75} 2,800 COINS" | "SCYTHER{CLEAR_TO 75} 5,500 COINS" | "PORYGON{CLEAR_TO 75} 9,999 COINS" | "ABRA{CLEAR_TO 85} 120" | "CLEFAIRY{CLEAR_TO 85} 750" | "PINSIR{CLEAR_TO 75} 2,500" | "DRATINI{CLEAR_TO 75} 4,600" | "PORYGON{CLEAR_TO 75} 6,500" | NO THANKS
+sMultichoiceList_GameCornerTMPrizes
+    A: "TM13{CLEAR_TO 0x48}{FONT_SMALL}4,000 COINS" | "TM23{CLEAR_TO 0x48}{FONT_SMALL}3,500 COINS" | "TM24{CLEAR_TO 0x48}{FONT_SMALL}4,000 COINS" | "TM30{CLEAR_TO 0x48}{FONT_SMALL}4,500 COINS" | "TM35{CLEAR_TO 0x48}{FONT_SMALL}4,000 COINS" | NO THANKS
+    B: "TM13{CLEAR_TO 72}4,000 COINS" | "TM23{CLEAR_TO 72}3,500 COINS" | "TM24{CLEAR_TO 72}4,000 COINS" | "TM30{CLEAR_TO 72}4,500 COINS" | "TM35{CLEAR_TO 72}4,000 COINS" | NO THANKS
+sMultichoiceList_GameCornerBattleItemPrizes
+    A: "SMOKE BALL{CLEAR_TO 0x5A}{FONT_SMALL}800 COINS" | "MIRACLE SEED{CLEAR_TO 0x50}{FONT_SMALL}1,000 COINS" | "CHARCOAL{CLEAR_TO 0x50}{FONT_SMALL}1,000 COINS" | "MYSTIC WATER{CLEAR_TO 0x50}{FONT_SMALL}1,000 COINS" | "YELLOW FLUTE{CLEAR_TO 0x50}{FONT_SMALL}1,600 COINS" | NO THANKS
+    B: "SMOKE BALL{CLEAR_TO 90}800 COINS" | "MIRACLE SEED{CLEAR_TO 80}1,000 COINS" | "CHARCOAL{CLEAR_TO 80}1,000 COINS" | "MYSTIC WATER{CLEAR_TO 80}1,000 COINS" | "YELLOW FLUTE{CLEAR_TO 80}1,600 COINS" | NO THANKS
+sMultichoiceList_DeptStoreElevator
+    A: "5F" | "4F" | "3F" | "2F" | "1F" | EXIT
+    B: "5F" | "4F" | "3F" | "2F" | "1F" | 그만둔다
+sMultichoiceList_GameCornerCoinPurchaseCounter
+    A: "{FONT_SMALL} 50 COINS{CLEAR_TO 0x45}¥1,000" | "{FONT_SMALL}500 COINS{CLEAR_TO 0x40}¥10,000" | EXIT
+    B: " 50 COINS{CLEAR_TO 69}¥1,000" | "500 COINS{CLEAR_TO 64}¥10,000" | 그만둔다
+sMultichoiceList_LinkedDirectUnion
+    A: "LINKED GAME PLAY" | "DIRECT CORNER" | "UNION ROOM" | EXIT
+    B: "LINKED GAME PLAY" | "DIRECT CORNER" | "UNION ROOM" | 그만둔다
+sMultichoiceList_CeladonVendingMachine
+    A: "FRESH WATER{CLEAR_TO 0x57}{FONT_SMALL}¥200" | "SODA POP{CLEAR_TO 0x57}{FONT_SMALL}¥300" | "LEMONADE{CLEAR_TO 0x57}{FONT_SMALL}¥350" | EXIT
+    B: "FRESH WATER{CLEAR_TO 87}¥200" | "SODA POP{CLEAR_TO 87}¥300" | "LEMONADE{CLEAR_TO 87}¥350" | 그만둔다
+sMultichoiceList_ThirstyGirlFreshWater
+    A: FRESH WATER | EXIT
+    B: FRESH WATER | 그만둔다
+sMultichoiceList_ThirstyGirlSodaPop
+    A: SODA POP | EXIT
+    B: SODA POP | 그만둔다
+sMultichoiceList_ThirstyGirlFreshWaterSodaPop
+    A: FRESH WATER | SODA POP | EXIT
+    B: FRESH WATER | SODA POP | 그만둔다
+sMultichoiceList_ThirstyGirlLemonade
+    A: LEMONADE | EXIT
+    B: LEMONADE | 그만둔다
+sMultichoiceList_ThirstyGirlFreshWaterLemonade
+    A: FRESH WATER | LEMONADE | EXIT
+    B: FRESH WATER | LEMONADE | 그만둔다
+sMultichoiceList_ThirstyGirlSodaPopLemonade
+    A: SODA POP | LEMONADE | EXIT
+    B: SODA POP | LEMONADE | 그만둔다
+sMultichoiceList_ThirstyGirlFreshWaterSodaPopLemonade
+    A: FRESH WATER | SODA POP | LEMONADE | EXIT
+    B: FRESH WATER | SODA POP | LEMONADE | 그만둔다
+sMultichoiceList_RocketHideoutElevator
+    A: B1F | B2F | B4F | EXIT
+    B: 지하1층 | 지하2층 | 지하4층 | 그만둔다
+sMultichoiceList_Helix
+    A: HELIX FOSSIL | EXIT
+    B: HELIX FOSSIL | 그만둔다
+sMultichoiceList_Dome
+    A: DOME FOSSIL | EXIT
+    B: DOME FOSSIL | 그만둔다
+sMultichoiceList_Amber
+    A: OLD AMBER | EXIT
+    B: OLD AMBER | 그만둔다
+sMultichoiceList_HelixAmber
+    A: HELIX FOSSIL | OLD AMBER | EXIT
+    B: HELIX FOSSIL | OLD AMBER | 그만둔다
+sMultichoiceList_DomeAmber
+    A: DOME FOSSIL | OLD AMBER | EXIT
+    B: DOME FOSSIL | OLD AMBER | 그만둔다
+sMultichoiceList_RooftopB1F
+    A: ROOFTOP | B1F | EXIT
+    B: 옥상 | 지하1층 | 그만둔다
+sMultichoiceList_TrainerTowerMode
+    A: SINGLE | DOUBLE | KNOCKOUT | MIXED | EXIT
+    B: 싱글 | 더블 | KNOCKOUT | MIXED | 그만둔다
+sMultichoiceList_TrainerCardIconTint
+    A: NORMAL | BLACK | PINK | "SEPIA"
+    B: 노말 | 검정색 | 분홍색 | "SEPIA"
+sMultichoiceList_HOF_Quit
+    A: HALL OF FAME | QUIT
+    B: 전당등록 | 아무것도 아닙니다
+sMultichoiceList_Eggs_Quit
+    A: EGGS | QUIT
+    B: EGGS | 아무것도 아닙니다
+sMultichoiceList_Victories_Quit
+    A: VICTORIES | QUIT
+    B: VICTORIES | 아무것도 아닙니다
+sMultichoiceList_HOF_Eggs_Quit
+    A: HALL OF FAME | EGGS | QUIT
+    B: 전당등록 | EGGS | 아무것도 아닙니다
+sMultichoiceList_HOF_Victories_Quit
+    A: HALL OF FAME | VICTORIES | QUIT
+    B: 전당등록 | VICTORIES | 아무것도 아닙니다
+sMultichoiceList_Eggs_Victories_Quit
+    A: EGGS | VICTORIES | QUIT
+    B: EGGS | VICTORIES | 아무것도 아닙니다
+sMultichoiceList_HOF_Eggs_Victories_Quit
+    A: HALL OF FAME | EGGS | VICTORIES | QUIT
+    B: 전당등록 | EGGS | VICTORIES | 아무것도 아닙니다
+MultichoiceList_DaysOfWeek
+    A: SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY | EXIT
+    B: 일요일 | 월요일 | 화요일 | 수요일 | 목요일 | 금요일 | 토요일 | 그만둔다
+MultichoiceList_KurtsBalls
+    A: LOVE    / PECHA  / (FRY/PSY) | LURE    / RAWST  / (WTR/DRG) | FRIEND / CHERI  / (BUG/GRS) | HEAVY   / ORAN   / (RCK/GND/STL) | MOON    / CHESTO / (DRK/GST/PSN) | FAST    / ASPEAR / (ELC/FIG/FIR) | LEVEL  / PERSIM / (NRM/FLY/ICE) | EXIT
+    B: 러브볼{CLEAR_TO 35}/ 복슝열매 / (페어리/에스퍼) | 루어볼{CLEAR_TO 35}/ 복분열매 / (물/드래곤) | 프렌드볼 / 버치열매 / (벌레/풀) | 헤비볼{CLEAR_TO 35}/ 오랭열매 / (바위/땅/강철) | 문볼{CLEAR_TO 35} / 유루열매 / (악/고스트/독) | 스피드볼 / 배리열매 / (전기/격투/불꽃) | 레벨볼{CLEAR_TO 35}/ 시몬열매 / (노말/비행/얼음) | 그만둔다
+MultichoiceList_OlivineHarbor
+    A: VERMILION | SOUTHERN ISLAND | BIRTH ISLAND | FARAWAY ISLAND | BATTLE FRONTIER | EXIT
+    B: 갈색시티 | 남쪽의 외딴섬 | 탄생의 섬 | 머나먼 고도 | 배틀프런티어 | 그만둔다
+MultichoiceList_VermilionHarbor
+    A: OLIVINE | SOUTHERN ISLAND | BIRTH ISLAND | FARAWAY ISLAND | BATTLE FRONTIER | EXIT
+    B: 담청시티 | 남쪽의 외딴섬 | 탄생의 섬 | 머나먼 고도 | 배틀프런티어 | 그만둔다
+MultichoiceList_7Floors
+    A: Floor 6 | Floor 5 | Floor 4 | Floor 3 | Floor 2 | Floor 1 | Floor 0 | EXIT
+    B: 현재 6단째 | 현재 5단째 | 현재 4단째 | 현재 3단째 | 현재 2단째 | 현재 1단째 | 0층 | 그만둔다
+MultichoiceList_5Floors
+    A: Floor 5 | Floor 4 | Floor 3 | Floor 2 | Floor 1 | EXIT
+    B: 현재 5단째 | 현재 4단째 | 현재 3단째 | 현재 2단째 | 현재 1단째 | 그만둔다
+MultichoiceList_GoldSilver
+    A: GOLD | SILVER
+    B: 골드 | 실버
+MultichoiceList_ElderQuiz1
+    A: Pal | Underling | Friend
+    B: 동료 | 부하 | 친구
+MultichoiceList_ElderQuiz2
+    A: Strategy | Training | Cheating
+    B: 작전 | 육성 | 사기
+MultichoiceList_ElderQuiz3
+    A: Weak person | Tough person | Anybody
+    B: 약한 사람 | 강한 사람 | 누구든지
+MultichoiceList_ElderQuiz4
+    A: Love | Violence | Knowledge
+    B: 애정 | 폭력 | 지시
+MultichoiceList_ElderQuiz5
+    A: Tough | Weak | Both
+    B: 강한 편 | 약한 편 | 어느 쪽이든
+MultichoiceList_HoennStarters
+    A: GREEN STONE | RED STONE | BLUE STONE
+    B: 초록돌 | 빨간돌 | 파랑돌
+MultichoiceList_MomMenu
+    A: CHECK SAVINGS | DEPOSIT | WITHDRAW | SAVING | EXIT
+    B: 맡긴 금액 확인 | 맡긴다 | 찾는다 | 변경 | 그만둔다
+MultichoiceList_LinkServicesHns  !!SYM [('"TRADE"', 'gText_Trade'), ('"BATTLE"', 'gText_Battle')]
+    A: "TRADE" | "BATTLE" | EXIT
+    B: 교환 | 대전 | 그만둔다
+MultichoiceList_BattleModeHns
+    A: "SINGLE BATTLE" | "DOUBLE BATTLE" | EXIT
+    B: "싱글배틀" | "더블배틀" | 그만둔다
+MultichoiceList_Exit
+    A: EXIT
+    B: 그만둔다
+gStdStrings  !!SYM [('gText_Super', '"슈퍼"'), ('gText_Hyper', '"하이퍼"'), ('gText_Master', '"마스터"'), ('gText_Cool2', '"근사함"'), ('gText_Beauty2', '"아름다움"'), ('gText_Cute2', '"귀여움"'), ('gText_Smart2', '"슬기로움"'), ('gText_Tough2', '"강인함"'), ('gText_Items', '"도구"'), ('gText_Key_Items', '"중요한 물건"'), ('gText_Poke_Balls', '"몬스터볼"'), ('gText_TMs_Hms', '"기술머신"'), ('gText_Berries2', '"나무열매"'), ('gText_Single2', '"싱글"'), ('gText_Double2', '"더블"'), ('gText_Multi', '"멀티"'), ('gText_MultiLink', '"통신 멀티"')]
+    A: COOL | BEAUTY | CUTE | SMART | TOUGH | NORMAL | SUPER | HYPER | MASTER | COOL | BEAUTY | CUTE | SMART | TOUGH | ITEMS | KEY ITEMS | POKé BALLS | TMs & HMs | BERRIES | SINGLE | DOUBLE | MULTI | MULTI-LINK | BATTLE TOWER | BATTLE DOME | BATTLE FACTORY | BATTLE PALACE | BATTLE ARENA | BATTLE PIKE | BATTLE PYRAMID | BOULDERBADGE | CASCADEBADGE | THUNDERBADGE | RAINBOWBADGE | SOULBADGE | MARSHBADGE | VOLCANOBADGE | EARTHBADGE | "COINS" | MEDICINE | BATTLE ITEMS | TREASURES
+    B: 근사함 | 아름다움 | 귀여움 | 슬기로움 | 강인함 | 노말 | "슈퍼" | "하이퍼" | "마스터" | "근사함" | "아름다움" | "귀여움" | "슬기로움" | "강인함" | "도구" | "중요한 물건" | "몬스터볼" | "기술머신" | "나무열매" | "싱글" | "더블" | "멀티" | "통신 멀티" | 배틀타워 | 배틀돔 | 배틀팩토리 | 배틀팰리스 | 배틀아레나 | 배틀튜브 | 배틀피라미드 | 회색배지 | 블루배지 | 오렌지배지 | 무지개배지 | 핑크배지 | 골드배지 | 진홍색배지 | 그린배지 | "COINS" | 회복 | 배틀 | 보물
+sPCNameStrings
+    A: SOMEONE'S PC | LANETTE'S PC | {PLAYER}'s PC | CHALLENGES | LOG OFF
+    B: 누군가의 PC | 유미의 PC | {PLAYER}의 PC | 챌린지 설정 | 스위치를 끈다
+sLilycoveSSTidalDestinations
+    A: SLATEPORT CITY | BATTLE FRONTIER | SOUTHERN ISLAND | NAVEL ROCK | BIRTH ISLAND | FARAWAY ISLAND | EXIT
+    B: 잿빛도시 | 배틀프런티어 | 남쪽의 외딴섬 | 배꼽바위 | 탄생의 섬 | 머나먼 고도 | 그만둔다
+sSeagallopDestStrings  !!SYM [('gText_FourIsland', '"FOUR ISLAND"'), ('gText_FiveIsland', '"FIVE ISLAND"'), ('gText_SixIsland', '"SIX ISLAND"'), ('gText_SevenIsland', '"SEVEN ISLAND"')]
+    A: VERMILION | ONE ISLAND | TWO ISLAND | THREE ISLAND | FOUR ISLAND | FIVE ISLAND | SIX ISLAND | SEVEN ISLAND
+    B: 갈색시티 | ONE ISLAND | TWO ISLAND | THREE ISLAND | "FOUR ISLAND" | "FIVE ISLAND" | "SIX ISLAND" | "SEVEN ISLAND"
+# lists differing: 168

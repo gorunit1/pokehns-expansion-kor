@@ -1,0 +1,2664 @@
+## gMovesInfo | src/data/moves_info.h:12026
+KO: 유혹
+
+## gMovesInfo | src/data/moves_info.h:12027
+KO: 이성인 상대를 유혹해\n특수공격을 2단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:12053
+KO: 스텔스록
+
+## gMovesInfo | src/data/moves_info.h:12054
+KO: 상대 필드를 스텔스록\n상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:12079
+KO: 풀묶기
+
+## gMovesInfo | src/data/moves_info.h:12080
+KO: 상대가 무거울수록 위력이\n올라간다. (위력은 20~120)
+
+## gMovesInfo | src/data/moves_info.h:12102
+KO: 수다
+
+## gMovesInfo | src/data/moves_info.h:12103
+KO: 상대를 혼란시킨다.
+
+## gMovesInfo | src/data/moves_info.h:12143
+KO: 심판의뭉치
+
+## gMovesInfo | src/data/moves_info.h:12144
+KO: 자신이 지닌 플레이트에\n따라 기술의 타입이 바뀐다.
+
+## gMovesInfo | src/data/moves_info.h:12165
+KO: 벌레먹기
+
+## gMovesInfo | src/data/moves_info.h:12166
+KO: 상대가 지닌 나무열매를 먹고\n자신이 그 효과를 받는다.
+
+## gMovesInfo | src/data/moves_info.h:12190
+KO: 차지빔
+
+## gMovesInfo | src/data/moves_info.h:12191
+KO: 70% 확률로 자신의\n특수공격을 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:12217
+KO: 우드해머
+
+## gMovesInfo | src/data/moves_info.h:12218
+KO: 준 데미지의 1/3만큼\n자신도 데미지를 입는다.
+
+## gMovesInfo | src/data/moves_info.h:12240
+KO: 아쿠아제트
+
+## gMovesInfo | src/data/moves_info.h:12241
+KO: 빠르게 돌진해 상대에게\n선제공격한다.
+
+## gMovesInfo | src/data/moves_info.h:12262
+KO: 공격지령
+
+## gMovesInfo | src/data/moves_info.h:12263
+KO: 부하를 불러내어 상대를 향해서\n공격시킨다. 급소에 맞기 쉽다.
+
+## gMovesInfo | src/data/moves_info.h:12284
+KO: 방어지령
+
+## gMovesInfo | src/data/moves_info.h:12285
+KO: 부하들로 몸을 덮어 방어와\n특수방어를 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:12314
+KO: 회복지령
+
+## gMovesInfo | src/data/moves_info.h:12315
+KO: 부하들의 도움으로 최대\nHP의 절반을 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:12340
+KO: 양날박치기
+
+## gMovesInfo | src/data/moves_info.h:12341
+KO: 준 데미지의 1/2만큼\n자신도 데미지를 입는다.
+
+## gMovesInfo | src/data/moves_info.h:12363
+KO: 더블어택
+
+## gMovesInfo | src/data/moves_info.h:12364
+KO: 2회 연속으로 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:12386
+KO: 시간의포효
+
+## gMovesInfo | src/data/moves_info.h:12387
+KO: 다음 턴은 움직일 수 없다.
+
+## gMovesInfo | src/data/moves_info.h:12416
+KO: 공간절단
+
+## gMovesInfo | src/data/moves_info.h:12417
+KO: 공간을 찢으며 상대를\n공격한다. 급소에 맞기 쉽다.
+
+## gMovesInfo | src/data/moves_info.h:12438
+KO: 초승달춤
+
+## gMovesInfo | src/data/moves_info.h:12439
+KO: 자신은 기절하고 다음 포켓몬의\nHP·PP·상태 이상을 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:12464
+KO: 묵사발
+
+## gMovesInfo | src/data/moves_info.h:12465
+KO: 상대의 남은 HP가 많을수록\n위력이 올라간다. (위력은 1~120)
+
+## gMovesInfo | src/data/moves_info.h:12486
+KO: 마그마스톰
+
+## gMovesInfo | src/data/moves_info.h:12487
+KO: 4~5턴 동안 상대를\n바인드 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:12511
+KO: 다크홀
+
+## gMovesInfo | src/data/moves_info.h:12512
+KO: 암흑의 세계로 끌고 가서\n상대를 잠듦 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:12536
+KO: 시드플레어
+
+## gMovesInfo | src/data/moves_info.h:12537
+KO: 충격파로 공격한다. 40% 확률로\n특수방어를 2단계 내린다.
+
+## gMovesInfo | src/data/moves_info.h:12562
+KO: 괴상한바람
+
+## gMovesInfo | src/data/moves_info.h:12563
+KO: 10% 확률로 공격·방어·특공·\n특방·스피드를 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:12594
+KO: 섀도다이브
+
+## gMovesInfo | src/data/moves_info.h:12595
+KO: 모습을 감춰 다음 턴 공격한다.\n방어나 판별도 무시한다.
+
+## gMovesInfo | src/data/moves_info.h:12626
+KO: 손톱갈기
+
+## gMovesInfo | src/data/moves_info.h:12627
+KO: 손톱을 갈아 날카롭게 한다.\n자신의 공격과 명중률을 올린다.
+
+## gMovesInfo | src/data/moves_info.h:12656
+KO: 와이드가드
+
+## gMovesInfo | src/data/moves_info.h:12657
+KO: 한 턴 동안 같은 편 모두를\n범위 공격으로부터 보호한다.
+
+## gMovesInfo | src/data/moves_info.h:12683
+KO: 가드셰어
+
+## gMovesInfo | src/data/moves_info.h:12684
+KO: 자신과 상대의 방어·특수방어를\n각각 더해 반으로 나눈다.
+
+## gMovesInfo | src/data/moves_info.h:12706
+KO: 파워셰어
+
+## gMovesInfo | src/data/moves_info.h:12707
+KO: 자신과 상대의 공격·특수공격을\n각각 더해 반으로 나눈다.
+
+## gMovesInfo | src/data/moves_info.h:12729
+KO: 원더룸
+
+## gMovesInfo | src/data/moves_info.h:12730
+KO: 5턴 동안 전체 필드를\n원더룸 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:12752
+KO: 사이코쇼크
+
+## gMovesInfo | src/data/moves_info.h:12753
+KO: 특수 기술이지만 상대의\n방어로 데미지를 계산한다.
+
+## gMovesInfo | src/data/moves_info.h:12773
+KO: 베놈쇼크
+
+## gMovesInfo | src/data/moves_info.h:12774
+KO: 상대가 독, 맹독 상태인\n경우 위력이 2배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:12795
+KO: 바디퍼지
+
+## gMovesInfo | src/data/moves_info.h:12796
+KO: 몸을 깎아 체중을 줄이고\n스피드를 2단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:12824
+KO: 분노가루
+
+## gMovesInfo | src/data/moves_info.h:12825
+KO: 가루로 상대의 공격을 자신에게\n모은다. 풀타입은 무효.
+
+## gMovesInfo | src/data/moves_info.h:12852
+KO: 텔레키네시스
+
+## gMovesInfo | src/data/moves_info.h:12853
+KO: 3턴 동안 상대를 띄워\n공격이 맞기 쉬워진다.
+
+## gMovesInfo | src/data/moves_info.h:12876
+KO: 매직룸
+
+## gMovesInfo | src/data/moves_info.h:12877
+KO: 5턴 동안 전체 필드를\n매직룸 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:12899
+KO: 떨어뜨리기
+
+## gMovesInfo | src/data/moves_info.h:12900
+KO: 공중이나 땅 위에 없는\n상대를 땅으로 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:12922
+KO: 업어후리기
+
+## gMovesInfo | src/data/moves_info.h:12923
+KO: 반드시 급소에 맞는다.
+
+## gMovesInfo | src/data/moves_info.h:12945
+KO: 불꽃튀기기
+
+## gMovesInfo | src/data/moves_info.h:12946
+KO: 튀는 불꽃으로 옆의 상대에게도\n최대 HP의 1/16만큼 데미지.
+
+## gMovesInfo | src/data/moves_info.h:12969
+KO: 오물웨이브
+
+## gMovesInfo | src/data/moves_info.h:12970
+KO: 10% 확률로 상대를\n독 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:12994
+KO: 나비춤
+
+## gMovesInfo | src/data/moves_info.h:12995
+KO: 자신의 특수공격, 특수방어,\n 스피드를 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:13026
+KO: 헤비봄버
+
+## gMovesInfo | src/data/moves_info.h:13027
+KO: 상대보다 무거울수록 강해진다.\n작아지기에 필중·위력 2배.
+
+## gMovesInfo | src/data/moves_info.h:13050
+KO: 싱크로노이즈
+
+## gMovesInfo | src/data/moves_info.h:13051
+KO: 주위의 자신과 같은 타입인\n포켓몬 모두에게 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:13071
+KO: 일렉트릭볼
+
+## gMovesInfo | src/data/moves_info.h:13072
+KO: 상대보다 스피드가 빠를수록\n위력이 올라가는 공격이다.
+
+## gMovesInfo | src/data/moves_info.h:13093
+KO: 물붓기
+
+## gMovesInfo | src/data/moves_info.h:13094
+KO: 상대의 타입을 물타입으로 바꾼다.
+
+## gMovesInfo | src/data/moves_info.h:13117
+KO: 니트로차지
+
+## gMovesInfo | src/data/moves_info.h:13118
+KO: 자신의 스피드를 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:13145
+KO: 똬리틀기
+
+## gMovesInfo | src/data/moves_info.h:13146
+KO: 자신의 공격, 방어,\n명중률을 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:13176
+KO: 로킥
+
+## gMovesInfo | src/data/moves_info.h:13177
+KO: 상대의 스피드를\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:13203
+KO: 애시드봄
+
+## gMovesInfo | src/data/moves_info.h:13204
+KO: 상대의 특수방어를\n2단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:13230
+KO: 속임수
+
+## gMovesInfo | src/data/moves_info.h:13231
+KO: 자신의 공격이 아닌 상대의 공격\n수치에 따라 데미지가 결정된다.
+
+## gMovesInfo | src/data/moves_info.h:13252
+KO: 심플빔
+
+## gMovesInfo | src/data/moves_info.h:13253
+KO: 상대의 특성을 단순으로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:13276
+KO: 동료만들기
+
+## gMovesInfo | src/data/moves_info.h:13277
+KO: 상대의 특성을 자신과\n같은 특성으로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:13299
+KO: 당신먼저
+
+## gMovesInfo | src/data/moves_info.h:13300
+KO: 상대의 행동 순서를 자신의\n바로 다음으로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:13325
+KO: 돌림노래
+
+## gMovesInfo | src/data/moves_info.h:13326
+KO: 같은 턴에 이어서 쓰면 앞선\n돌림노래 직후에 위력 2배로 쓴다.
+
+## gMovesInfo | src/data/moves_info.h:13351
+KO: 에코보이스
+
+## gMovesInfo | src/data/moves_info.h:13352
+KO: 매 턴 누군가 이 기술을\n계속해서 쓰면 위력이 올라간다.
+
+## gMovesInfo | src/data/moves_info.h:13374
+KO: 야금야금
+
+## gMovesInfo | src/data/moves_info.h:13375
+KO: 상대의 방어·회피율\n변화를 무시하고 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:13397
+KO: 클리어스모그
+
+## gMovesInfo | src/data/moves_info.h:13398
+KO: 상대의 능력 변화를 없앤다.\n상대에게 반드시 명중한다.
+
+## gMovesInfo | src/data/moves_info.h:13421
+KO: 어시스트파워
+
+## gMovesInfo | src/data/moves_info.h:13422
+KO: 자신의 올라간 능력 변화 1단계당\n이 기술의 위력이 20씩 올라간다.
+
+## gMovesInfo | src/data/moves_info.h:13442
+KO: 패스트가드
+
+## gMovesInfo | src/data/moves_info.h:13443
+KO: 사용한 턴 동안 자신과 같은\n편을 선제 기술로부터 보호한다.
+
+## gMovesInfo | src/data/moves_info.h:13469
+KO: 사이드체인지
+
+## gMovesInfo | src/data/moves_info.h:13470
+KO: 같은 편과 자리를 바꾼다.\n연속 사용하면 실패하기 쉽다.
+
+## gMovesInfo | src/data/moves_info.h:13493
+KO: 열탕
+
+## gMovesInfo | src/data/moves_info.h:13494
+KO: 30% 확률로 화상 상태로 만든다.\n자신과 상대의 얼음을 녹인다.
+
+## gMovesInfo | src/data/moves_info.h:13519
+KO: 껍질깨기
+
+## gMovesInfo | src/data/moves_info.h:13520
+KO: 방어·특방이 1단계 떨어진다.\n공격·특공·스피드는 2단계 상승.
+
+## gMovesInfo | src/data/moves_info.h:13555
+KO: 치유파동
+
+## gMovesInfo | src/data/moves_info.h:13556
+KO: 상대의 HP를 최대 HP의\n1/2만큼 회복시킨다.
+
+## gMovesInfo | src/data/moves_info.h:13581
+KO: 병상첨병
+
+## gMovesInfo | src/data/moves_info.h:13582
+KO: 상대가 상태 이상인 경우\n위력이 2배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:13604
+KO: 프리폴
+
+## gMovesInfo | src/data/moves_info.h:13605
+KO: 상대를 하늘로 끌고 올라가\n묶은 뒤 다음 턴에 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:13631
+KO: 기어체인지
+
+## gMovesInfo | src/data/moves_info.h:13632
+KO: 자신의 공격을 1단계 올리고\n스피드를 2단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:13661
+KO: 배대뒤치기
+
+## gMovesInfo | src/data/moves_info.h:13662
+KO: 상대를 무작위로 교체시킨다.\n야생 포켓몬은 도망간다.
+
+## gMovesInfo | src/data/moves_info.h:13685
+KO: 불태우기
+
+## gMovesInfo | src/data/moves_info.h:13686
+KO: 상대가 나무열매 등을 지니고 있을\n때 불태워서 쓸 수 없게 만든다.
+
+## gMovesInfo | src/data/moves_info.h:13713
+KO: 순서미루기
+
+## gMovesInfo | src/data/moves_info.h:13714
+KO: 상대의 행동 순서를 사용한\n턴의 가장 마지막으로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:13736
+KO: 애크러뱃
+
+## gMovesInfo | src/data/moves_info.h:13737
+KO: 자신이 도구를 지니고 있지\n않은 경우 위력이 2배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:13758
+KO: 미러타입
+
+## gMovesInfo | src/data/moves_info.h:13759
+KO: 자신의 타입을 상대와\n같은 타입으로 바꾼다.
+
+## gMovesInfo | src/data/moves_info.h:13782
+KO: 원수갚기
+
+## gMovesInfo | src/data/moves_info.h:13783
+KO: 앞 턴에 같은 편이 쓰러졌다면\n위력이 2배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:13804
+KO: 목숨걸기
+
+## gMovesInfo | src/data/moves_info.h:13805
+KO: 자신은 기절하게 되며 사용할 때\n남은 HP만큼의 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:13828
+KO: 기프트패스
+
+## gMovesInfo | src/data/moves_info.h:13829
+KO: 도구가 없는 상대에게\n자신이 지닌 도구를 건넨다.
+
+## gMovesInfo | src/data/moves_info.h:13855
+KO: 연옥
+
+## gMovesInfo | src/data/moves_info.h:13856
+KO: 상대를 화상 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:13880
+KO: 물의맹세
+
+## gMovesInfo | src/data/moves_info.h:13881
+KO: 불꽃과 조합하면 위력이 올라가고\n하늘에 무지개가 걸린다.
+
+## gMovesInfo | src/data/moves_info.h:13911
+KO: 불꽃의맹세
+
+## gMovesInfo | src/data/moves_info.h:13912
+KO: 풀과 조합하면 위력이 올라가고\n주위가 불바다가 된다.
+
+## gMovesInfo | src/data/moves_info.h:13941
+KO: 풀의맹세
+
+## gMovesInfo | src/data/moves_info.h:13942
+KO: 물과 조합하면 위력이 올라가고\n주변이 습지초원이 된다.
+
+## gMovesInfo | src/data/moves_info.h:13971
+KO: 볼트체인지
+
+## gMovesInfo | src/data/moves_info.h:13972
+KO: 공격한 다음 다른 지닌\n포켓몬과 교체한다.
+
+## gMovesInfo | src/data/moves_info.h:13992
+KO: 벌레의저항
+
+## gMovesInfo | src/data/moves_info.h:13993
+KO: 상대의 특수공격을\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:14018
+KO: 땅고르기
+
+## gMovesInfo | src/data/moves_info.h:14019
+KO: 주위 모두의 스피드를 내린다.\n그래스필드에서는 위력 반감.
+
+## gMovesInfo | src/data/moves_info.h:14045
+KO: 얼음숨결
+
+## gMovesInfo | src/data/moves_info.h:14046
+KO: 반드시 급소에 맞는다.
+
+## gMovesInfo | src/data/moves_info.h:14067
+KO: 드래곤테일
+
+## gMovesInfo | src/data/moves_info.h:14068
+KO: 상대를 무작위로 교체시킨다.\n야생 포켓몬은 도망간다.
+
+## gMovesInfo | src/data/moves_info.h:14091
+KO: 분발
+
+## gMovesInfo | src/data/moves_info.h:14092
+KO: 스스로 분발해서 공격과\n특수공격을 올린다.
+
+## gMovesInfo | src/data/moves_info.h:14121
+KO: 일렉트릭네트
+
+## gMovesInfo | src/data/moves_info.h:14122
+KO: 상대의 스피드를\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:14147
+KO: 와일드볼트
+
+## gMovesInfo | src/data/moves_info.h:14148
+KO: 준 데미지의 1/4만큼\n자신도 데미지를 입는다.
+
+## gMovesInfo | src/data/moves_info.h:14170
+KO: 드릴라이너
+
+## gMovesInfo | src/data/moves_info.h:14171
+KO: 급소업+1로 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:14193
+KO: 더블촙
+
+## gMovesInfo | src/data/moves_info.h:14194
+KO: 상대를 세게 때려 2회\n연속으로 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:14216
+KO: 하트스탬프
+
+## gMovesInfo | src/data/moves_info.h:14217
+KO: 방심시켜 강한 일격을 날린다.\n30% 확률로 풀죽게 한다.
+
+## gMovesInfo | src/data/moves_info.h:14242
+KO: 우드혼
+
+## gMovesInfo | src/data/moves_info.h:14243
+KO: 상대에게 준 데미지의 1/2만큼\n자신의 HP를 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:14269
+KO: 성스러운칼
+
+## gMovesInfo | src/data/moves_info.h:14270
+KO: 상대의 능력 변화를\n무시하고 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:14293
+KO: 셸블레이드
+
+## gMovesInfo | src/data/moves_info.h:14294
+KO: 50% 확률로 상대의\n방어를 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:14321
+KO: 히트스탬프
+
+## gMovesInfo | src/data/moves_info.h:14322
+KO: 무거울수록 강한 공격.\n작아지기에 필중·위력 2배.
+
+## gMovesInfo | src/data/moves_info.h:14344
+KO: 그래스믹서
+
+## gMovesInfo | src/data/moves_info.h:14345
+KO: 명중률을 떨어뜨릴 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:14370
+KO: 하드롤러
+
+## gMovesInfo | src/data/moves_info.h:14371
+KO: 몸을 굴려 공격한다. 풀죽이기도\n하며 작아지기에 위력 2배.
+
+## gMovesInfo | src/data/moves_info.h:14397
+KO: 코튼가드
+
+## gMovesInfo | src/data/moves_info.h:14398
+KO: 자신의 방어를 3단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:14426
+KO: 나이트버스트
+
+## gMovesInfo | src/data/moves_info.h:14427
+KO: 40% 확률로 상대의\n명중률을 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:14452
+KO: 사이코브레이크
+
+## gMovesInfo | src/data/moves_info.h:14453
+KO: 특수 기술이지만 상대의\n방어로 데미지를 계산한다.
+
+## gMovesInfo | src/data/moves_info.h:14473
+KO: 스위프뺨치기
+
+## gMovesInfo | src/data/moves_info.h:14474
+KO: 2~5회 연속으로 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:14496
+KO: 폭풍
+
+## gMovesInfo | src/data/moves_info.h:14497
+KO: 30% 확률로 혼란시킨다.\n비엔 필중, 공중에도 맞는다.
+
+## gMovesInfo | src/data/moves_info.h:14525
+KO: 아프로브레이크
+
+## gMovesInfo | src/data/moves_info.h:14526
+KO: 자신도 조금 데미지를 입는다.
+
+## gMovesInfo | src/data/moves_info.h:14548
+KO: 기어소서
+
+## gMovesInfo | src/data/moves_info.h:14549
+KO: 2회 연속으로 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:14572
+KO: 화염탄
+
+## gMovesInfo | src/data/moves_info.h:14573
+KO: 화상 상태로 만들 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:14598
+KO: 테크노버스터
+
+## gMovesInfo | src/data/moves_info.h:14599
+KO: 자신이 지닌 카세트에 따라\n기술의 타입이 바뀐다.
+
+## gMovesInfo | src/data/moves_info.h:14621
+KO: 옛노래
+
+## gMovesInfo | src/data/moves_info.h:14622
+KO: 잠듦 상태로 만들 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:14650
+KO: 신비의칼
+
+## gMovesInfo | src/data/moves_info.h:14651
+KO: 특수 기술이지만 상대의\n방어로 데미지를 계산한다.
+
+## gMovesInfo | src/data/moves_info.h:14673
+KO: 얼어붙은세계
+
+## gMovesInfo | src/data/moves_info.h:14674
+KO: 상대의 스피드를 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:14699
+KO: 뇌격
+
+## gMovesInfo | src/data/moves_info.h:14700
+KO: 마비 상태로 만들 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:14725
+KO: 푸른불꽃
+
+## gMovesInfo | src/data/moves_info.h:14726
+KO: 화상 상태로 만들 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:14750
+KO: 불꽃춤
+
+## gMovesInfo | src/data/moves_info.h:14751
+KO: 50% 확률로 자신의\n특수공격을 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:14778
+KO: 프리즈볼트
+
+## gMovesInfo | src/data/moves_info.h:14779
+KO: 1턴째 모아 2턴째 공격한다.\n30% 확률로 마비시킨다.
+
+## gMovesInfo | src/data/moves_info.h:14807
+KO: 콜드플레어
+
+## gMovesInfo | src/data/moves_info.h:14808
+KO: 1턴째 모아 2턴째 공격한다.\n30% 확률로 화상 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:14836
+KO: 바크아웃
+
+## gMovesInfo | src/data/moves_info.h:14837
+KO: 상대의 특수공격을\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:14865
+KO: 고드름떨구기
+
+## gMovesInfo | src/data/moves_info.h:14866
+KO: 30% 확률로 상대를 풀죽게 한다.
+
+## gMovesInfo | src/data/moves_info.h:14890
+KO: V제너레이트
+
+## gMovesInfo | src/data/moves_info.h:14891
+KO: 강력한 불꽃으로 공격한다.\n자신의 방어·특방·스피드 하락.
+
+## gMovesInfo | src/data/moves_info.h:14921
+KO: 크로스플레임
+
+## gMovesInfo | src/data/moves_info.h:14922
+KO: 같은 턴에 크로스썬더가\n쓰이면 위력이 2배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:14943
+KO: 크로스썬더
+
+## gMovesInfo | src/data/moves_info.h:14944
+KO: 같은 턴에 크로스플레임이\n쓰이면 위력이 2배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:14964
+KO: 플라잉프레스
+
+## gMovesInfo | src/data/moves_info.h:14965
+KO: 격투와 비행의 상성으로 공격.\n작아지기에 필중·위력 2배.
+
+## gMovesInfo | src/data/moves_info.h:14991
+KO: 마룻바닥세워막기
+
+## gMovesInfo | src/data/moves_info.h:14992
+KO: 나온 직후 한 번만 같은 편\n모두를 공격 기술로부터 지킨다.
+
+## gMovesInfo | src/data/moves_info.h:15021
+KO: 트림
+
+## gMovesInfo | src/data/moves_info.h:15022
+KO: 배틀 중에 나무열매를 먹지\n않은 경우 이 기술은 실패한다.
+
+## gMovesInfo | src/data/moves_info.h:15050
+KO: 일구기
+
+## gMovesInfo | src/data/moves_info.h:15051
+KO: 땅에 있는 풀타입 모두의\n공격·특수공격을 올린다.
+
+## gMovesInfo | src/data/moves_info.h:15081
+KO: 끈적끈적네트
+
+## gMovesInfo | src/data/moves_info.h:15082
+KO: 상대 필드를 끈적끈적네트\n상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:15107
+KO: 마지막일침
+
+## gMovesInfo | src/data/moves_info.h:15108
+KO: 이 기술로 상대를 쓰러뜨리면\n공격이 3단계 올라간다.
+
+## gMovesInfo | src/data/moves_info.h:15133
+KO: 고스트다이브
+
+## gMovesInfo | src/data/moves_info.h:15134
+KO: 모습을 감춰 다음 턴 공격한다.\n방어나 판별도 무시한다.
+
+## gMovesInfo | src/data/moves_info.h:15165
+KO: 핼러윈
+
+## gMovesInfo | src/data/moves_info.h:15166
+KO: 상대를 핼러윈 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:15189
+KO: 부르짖기
+
+## gMovesInfo | src/data/moves_info.h:15190
+KO: 상대의 공격, 특수공격을\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:15219
+KO: 플라스마샤워
+
+## gMovesInfo | src/data/moves_info.h:15220
+KO: 사용한 턴의 노말타입 기술을\n전기타입으로 바꾼다.
+
+## gMovesInfo | src/data/moves_info.h:15243
+KO: 파라볼라차지
+
+## gMovesInfo | src/data/moves_info.h:15244
+KO: 주위 모두를 공격한다. 준\n데미지의 절반만큼 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:15269
+KO: 숲의저주
+
+## gMovesInfo | src/data/moves_info.h:15270
+KO: 상대를 숲의저주 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:15293
+KO: 꽃보라
+
+## gMovesInfo | src/data/moves_info.h:15294
+KO: 세찬 꽃보라를 일으켜 주위에\n있는 모두를 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:15315
+KO: 프리즈드라이
+
+## gMovesInfo | src/data/moves_info.h:15325
+KO: 물타입인 상대에게도\n효과가 굉장해진다.
+
+## gMovesInfo | src/data/moves_info.h:15353
+KO: 차밍보이스
+
+## gMovesInfo | src/data/moves_info.h:15354
+KO: 매혹적인 울음소리로 반드시\n명중하는 공격을 한다.
+
+## gMovesInfo | src/data/moves_info.h:15376
+KO: 막말내뱉기
+
+## gMovesInfo | src/data/moves_info.h:15377
+KO: 상대의 공격·특공을 1단계\n내리고 다른 포켓몬과 교체한다.
+
+## gMovesInfo | src/data/moves_info.h:15406
+KO: 뒤집어엎기
+
+## gMovesInfo | src/data/moves_info.h:15407
+KO: 상대의 능력 변화를\n모두 반대로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:15429
+KO: 드레인키스
+
+## gMovesInfo | src/data/moves_info.h:15430
+KO: 준 데미지의 3/4만큼\nHP를 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:15456
+KO: 트릭가드
+
+## gMovesInfo | src/data/moves_info.h:15457
+KO: 한 턴 동안 같은 편 모두를\n변화 기술로부터 보호한다.
+
+## gMovesInfo | src/data/moves_info.h:15482
+KO: 플라워가드
+
+## gMovesInfo | src/data/moves_info.h:15483
+KO: 배틀에 나온 풀타입 모두의\n방어를 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:15511
+KO: 그래스필드
+
+## gMovesInfo | src/data/moves_info.h:15512
+KO: 5턴 동안 전체 필드를\n그래스필드 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:15537
+KO: 미스트필드
+
+## gMovesInfo | src/data/moves_info.h:15538
+KO: 5턴 동안 전체 필드를\n미스트필드 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:15563
+KO: 송전
+
+## gMovesInfo | src/data/moves_info.h:15564
+KO: 상대가 쓰려는 기술을 그\n턴에 전기타입으로 바꾼다.
+
+## gMovesInfo | src/data/moves_info.h:15585
+KO: 치근거리기
+
+## gMovesInfo | src/data/moves_info.h:15586
+KO: 10% 확률로 상대의\n공격을 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:15612
+KO: 요정의바람
+
+## gMovesInfo | src/data/moves_info.h:15613
+KO: 요정의 바람을 일으켜\n상대에게 몰아쳐서 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:15634
+KO: 문포스
+
+## gMovesInfo | src/data/moves_info.h:15635
+KO: 10% 확률로 상대의\n특수공격을 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:15660
+KO: 폭음파
+
+## gMovesInfo | src/data/moves_info.h:15661
+KO: 무시무시한 폭음의 파괴력으로\n주위에 있는 포켓몬을 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:15683
+KO: 페어리록
+
+## gMovesInfo | src/data/moves_info.h:15684
+KO: 필드의 전원을 페어리록\n상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:15707
+KO: 킹실드
+
+## gMovesInfo | src/data/moves_info.h:15708
+KO: 공격을 막고 접촉한 상대의\n공격을 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:15740
+KO: 친해지기
+
+## gMovesInfo | src/data/moves_info.h:15741
+KO: 상대와 친해져서 싸울 마음을 잃게\n하여 상대의 공격을 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:15769
+KO: 비밀이야기
+
+## gMovesInfo | src/data/moves_info.h:15770
+KO: 비밀 이야기로 집중을 흐트려\n특수공격을 1단계 내린다.
+
+## gMovesInfo | src/data/moves_info.h:15799
+KO: 다이아스톰
+
+## gMovesInfo | src/data/moves_info.h:15800
+KO: 다이아 폭풍으로 공격한다. 50%\n확률로 방어를 2단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:15827
+KO: 스팀버스트
+
+## gMovesInfo | src/data/moves_info.h:15828
+KO: 뜨거운 증기로 공격한다. 30%\n확률로 화상 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:15854
+KO: 이차원홀
+
+## gMovesInfo | src/data/moves_info.h:15855
+KO: 방어나 판별 등도 무시할 수 있다.
+
+## gMovesInfo | src/data/moves_info.h:15882
+KO: 물수리검
+
+## gMovesInfo | src/data/moves_info.h:15883
+KO: 2~5회 연속으로 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:15909
+KO: 매지컬플레임
+
+## gMovesInfo | src/data/moves_info.h:15910
+KO: 상대의 특수공격을\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:15935
+KO: 니들가드
+
+## gMovesInfo | src/data/moves_info.h:15936
+KO: 공격을 막고 접촉한 상대에게\n최대 HP의 1/8만큼 데미지.
+
+## gMovesInfo | src/data/moves_info.h:15963
+KO: 아로마미스트
+
+## gMovesInfo | src/data/moves_info.h:15964
+KO: 자신의 특수방어를 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:15992
+KO: 괴전파
+
+## gMovesInfo | src/data/moves_info.h:15993
+KO: 상대의 특수공격을\n2단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:16019
+KO: 베놈트랩
+
+## gMovesInfo | src/data/moves_info.h:16020
+KO: 독에 걸린 상대의 공격·특공·\n스피드를 1단계 내린다.
+
+## gMovesInfo | src/data/moves_info.h:16049
+KO: 분진
+
+## gMovesInfo | src/data/moves_info.h:16050
+KO: 상대에게 분진을 뿌린다. 불꽃\n기술을 쓰면 폭발해 다친다.
+
+## gMovesInfo | src/data/moves_info.h:16073
+KO: 지오컨트롤
+
+## gMovesInfo | src/data/moves_info.h:16074
+KO: 1턴 모아 다음 턴에 특공·\n특방·스피드를 2단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:16105
+KO: 자기장조작
+
+## gMovesInfo | src/data/moves_info.h:16106
+KO: 플러스·마이너스인 같은 편의\n방어·특수방어를 올린다.
+
+## gMovesInfo | src/data/moves_info.h:16136
+KO: 해피타임
+
+## gMovesInfo | src/data/moves_info.h:16137
+KO: 해피타임 기술을 쓰면 배틀 후에\n받을 수 있는 돈이 배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:16160
+KO: 일렉트릭필드
+
+## gMovesInfo | src/data/moves_info.h:16161
+KO: 5턴 동안 전체 필드를\n일렉트릭필드 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:16186
+KO: 매지컬샤인
+
+## gMovesInfo | src/data/moves_info.h:16187
+KO: 강력한 빛을 내어\n상대에게 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:16207
+KO: 축하
+
+## gMovesInfo | src/data/moves_info.h:16208
+KO: 포켓몬이 매우 행복한\n당신을 축하해 준다.
+
+## gMovesInfo | src/data/moves_info.h:16237
+KO: 손에손잡기
+
+## gMovesInfo | src/data/moves_info.h:16238
+KO: 같은 편끼리 손에 손을\n잡아 행복한 기분이 된다.
+
+## gMovesInfo | src/data/moves_info.h:16267
+KO: 초롱초롱눈동자
+
+## gMovesInfo | src/data/moves_info.h:16268
+KO: 상대의 공격을 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:16294
+KO: 볼부비부비
+
+## gMovesInfo | src/data/moves_info.h:16295
+KO: 상대를 마비 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:16320
+KO: 적당히손봐주기
+
+## gMovesInfo | src/data/moves_info.h:16321
+KO: 적당히 공격하여 상대의\nHP를 반드시 1은 남긴다.
+
+## gMovesInfo | src/data/moves_info.h:16342
+KO: 엉겨붙기
+
+## gMovesInfo | src/data/moves_info.h:16343
+KO: 4~5턴 동안 상대를\n바인드 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:16368
+KO: 그로우펀치
+
+## gMovesInfo | src/data/moves_info.h:16369
+KO: 주먹으로 상대를 공격하며\n자신의 공격을 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:16397
+KO: 데스윙
+
+## gMovesInfo | src/data/moves_info.h:16398
+KO: 준 데미지의 3/4만큼\nHP를 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:16423
+KO: 사우전드애로
+
+## gMovesInfo | src/data/moves_info.h:16424
+KO: 떠 있는 상대도 맞힐 수 있다.\n맞은 상대를 땅으로 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:16448
+KO: 사우전드웨이브
+
+## gMovesInfo | src/data/moves_info.h:16449
+KO: 파도에 휩쓸린 상대는\n전투에서 도망칠 수 없게 된다.
+
+## gMovesInfo | src/data/moves_info.h:16474
+KO: 그라운드포스
+
+## gMovesInfo | src/data/moves_info.h:16475
+KO: 대지의 힘을 모아 상대\n모두에게 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:16496
+KO: 파멸의빛
+
+## gMovesInfo | src/data/moves_info.h:16497
+KO: 준 데미지의 1/2만큼\n자신도 데미지를 입는다.
+
+## gMovesInfo | src/data/moves_info.h:16519
+KO: 근원의파동
+
+## gMovesInfo | src/data/moves_info.h:16520
+KO: 파랗게 빛나는 무수한\n광선으로 상대를 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:16542
+KO: 단애의칼
+
+## gMovesInfo | src/data/moves_info.h:16543
+KO: 대지의 힘을 칼날로\n바꿔 상대를 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:16565
+KO: 화룡점정
+
+## gMovesInfo | src/data/moves_info.h:16566
+KO: 자신의 방어와\n특수방어가 떨어진다.
+
+## gMovesInfo | src/data/moves_info.h:16594
+KO: 이차원러시
+
+## gMovesInfo | src/data/moves_info.h:16595
+KO: 방어 기술을 무시하고 공격.\n자신의 방어는 1단계 떨어진다.
+
+## gMovesInfo | src/data/moves_info.h:16628
+KO: 모래모으기
+
+## gMovesInfo | src/data/moves_info.h:16629
+KO: 자신의 최대 HP 절반을 회복한다.\n모래바람일 때는 많이 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:16654
+KO: 만나자마자
+
+## gMovesInfo | src/data/moves_info.h:16655
+KO: 등장하고 가장 먼저\n사용하지 않으면 실패한다.
+
+## gMovesInfo | src/data/moves_info.h:16677
+KO: 토치카
+
+## gMovesInfo | src/data/moves_info.h:16678
+KO: 상대의 기술을 막고 접촉한\n상대를 독 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:16705
+KO: 그림자꿰매기
+
+## gMovesInfo | src/data/moves_info.h:16706
+KO: 상대를 교체 불가 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:16730
+KO: DD래리어트
+
+## gMovesInfo | src/data/moves_info.h:16731
+KO: 상대의 능력 변화를\n무시하고 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:16753
+KO: 물거품아리아
+
+## gMovesInfo | src/data/moves_info.h:16754
+KO: 상대의 화상 상태를 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:16781
+KO: 아이스해머
+
+## gMovesInfo | src/data/moves_info.h:16782
+KO: 자신의 스피드를\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:16809
+KO: 플라워힐
+
+## gMovesInfo | src/data/moves_info.h:16810
+KO: 상대 HP를 절반 회복한다.\n그래스필드에서는 2/3 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:16835
+KO: 10만마력
+
+## gMovesInfo | src/data/moves_info.h:16836
+KO: 온몸을 써서 상대를\n맹렬히 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:16857
+KO: 힘흡수
+
+## gMovesInfo | src/data/moves_info.h:16858
+KO: 상대의 공격 수치만큼 HP 회복.\n상대의 공격을 1단계 내린다.
+
+## gMovesInfo | src/data/moves_info.h:16885
+KO: 솔라블레이드
+
+## gMovesInfo | src/data/moves_info.h:16886
+KO: 1턴 모아 공격한다. 쾌청이면\n즉시, 다른 날씨엔 위력 반감.
+
+## gMovesInfo | src/data/moves_info.h:16911
+KO: 나뭇잎
+
+## gMovesInfo | src/data/moves_info.h:16912
+KO: 잎사귀를 상대에게\n맞혀서 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:16932
+KO: 스포트라이트
+
+## gMovesInfo | src/data/moves_info.h:16933
+KO: 선택한 포켓몬에게 한 턴 동안\n상대의 공격을 집중시킨다.
+
+## gMovesInfo | src/data/moves_info.h:16959
+KO: 독실
+
+## gMovesInfo | src/data/moves_info.h:16960
+KO: 상대를 독 상태로 만든다.\n스피드를 2단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:16986
+KO: 예민해지기
+
+## gMovesInfo | src/data/moves_info.h:16987
+KO: 정신을 집중해서 다음 공격을\n반드시 급소에 맞춘다.
+
+## gMovesInfo | src/data/moves_info.h:17011
+KO: 어시스트기어
+
+## gMovesInfo | src/data/moves_info.h:17012
+KO: 플러스·마이너스인 같은 편의\n공격·특수공격을 올린다.
+
+## gMovesInfo | src/data/moves_info.h:17042
+KO: 지옥찌르기
+
+## gMovesInfo | src/data/moves_info.h:17043
+KO: 상대를 지옥찌르기 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:17068
+KO: 꽃가루경단
+
+## gMovesInfo | src/data/moves_info.h:17069
+KO: 상대에겐 공격, 같은 편에겐\n최대 HP의 절반을 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:17090
+KO: 앵커샷
+
+## gMovesInfo | src/data/moves_info.h:17091
+KO: 상대는 도망칠 수 없게 된다.
+
+## gMovesInfo | src/data/moves_info.h:17116
+KO: 사이코필드
+
+## gMovesInfo | src/data/moves_info.h:17117
+KO: 5턴 동안 전체 필드를\n사이코필드 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:17142
+KO: 덤벼들기
+
+## gMovesInfo | src/data/moves_info.h:17143
+KO: 상대의 공격을 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:17169
+KO: 불꽃채찍
+
+## gMovesInfo | src/data/moves_info.h:17170
+KO: 상대의 방어를 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:17196
+KO: 기어오르기
+
+## gMovesInfo | src/data/moves_info.h:17197
+KO: 자신의 올라간 능력 변화 1단계당\n이 기술의 위력이 20씩 올라간다.
+
+## gMovesInfo | src/data/moves_info.h:17218
+KO: 불사르기
+
+## gMovesInfo | src/data/moves_info.h:17219
+KO: 불꽃타입일 때만 쓸 수 있다.\n사용 후 불꽃타입이 없어진다.
+
+## gMovesInfo | src/data/moves_info.h:17245
+KO: 스피드스왑
+
+## gMovesInfo | src/data/moves_info.h:17246
+KO: 자신과 상대의 스피드를 바꾼다.
+
+## gMovesInfo | src/data/moves_info.h:17268
+KO: 스마트혼
+
+## gMovesInfo | src/data/moves_info.h:17269
+KO: 상대에게 반드시 명중한다.
+
+## gMovesInfo | src/data/moves_info.h:17290
+KO: 정화
+
+## gMovesInfo | src/data/moves_info.h:17291
+KO: 상대의 상태 이상을 회복하면\n자신의 HP도 절반 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:17315
+KO: 잠재댄스
+
+## gMovesInfo | src/data/moves_info.h:17316
+KO: 이 기술의 타입은 자신의\n타입과 같아진다.
+
+## gMovesInfo | src/data/moves_info.h:17337
+KO: 코어퍼니셔
+
+## gMovesInfo | src/data/moves_info.h:17338
+KO: 이미 행동을 마친 상대를\n공격하면 상대의 특성을 없앤다.
+
+## gMovesInfo | src/data/moves_info.h:17362
+KO: 트로피컬킥
+
+## gMovesInfo | src/data/moves_info.h:17363
+KO: 상대의 공격을 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:17389
+KO: 지휘
+
+## gMovesInfo | src/data/moves_info.h:17390
+KO: 상대가 직전에 사용한 기술을\n한 번 더 사용하게 한다.
+
+## gMovesInfo | src/data/moves_info.h:17415
+KO: 부리캐논
+
+## gMovesInfo | src/data/moves_info.h:17416
+KO: 공격 전에 부리를 달군다. 그때\n접촉한 상대는 화상을 입는다.
+
+## gMovesInfo | src/data/moves_info.h:17444
+KO: 스케일노이즈
+
+## gMovesInfo | src/data/moves_info.h:17445
+KO: 자신의 방어를 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:17472
+KO: 드래곤해머
+
+## gMovesInfo | src/data/moves_info.h:17473
+KO: 몸을 해머처럼 써서 상대를\n덮쳐 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:17494
+KO: 세차게휘두르기
+
+## gMovesInfo | src/data/moves_info.h:17495
+KO: 자신의 몸을 세차게 휘둘러서\n상대에게 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:17516
+KO: 오로라베일
+
+## gMovesInfo | src/data/moves_info.h:17517
+KO: 눈 속에서만 쓸 수 있다. 5턴\n동안 같은 편의 데미지를 줄인다.
+
+## gMovesInfo | src/data/moves_info.h:17549
+KO: 트랩셸
+
+## gMovesInfo | src/data/moves_info.h:17550
+KO: 공격 전에 물리 기술에 맞으면\n설치한 트랩이 폭발한다.
+
+## gMovesInfo | src/data/moves_info.h:17577
+KO: 플뢰르캐논
+
+## gMovesInfo | src/data/moves_info.h:17578
+KO: 강력한 빔을 발산한 후 자신의\n특수공격이 크게 떨어진다.
+
+## gMovesInfo | src/data/moves_info.h:17604
+KO: 사이코팽
+
+## gMovesInfo | src/data/moves_info.h:17605
+KO: 빛의장막·리플렉터·\n오로라베일을 부수고 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:17631
+KO: 분함의발구르기
+
+## gMovesInfo | src/data/moves_info.h:17632
+KO: 앞 턴에 기술을 못 썼거나\n빗나가거나 실패하면 위력 2배.
+
+## gMovesInfo | src/data/moves_info.h:17654
+KO: 섀도본
+
+## gMovesInfo | src/data/moves_info.h:17655
+KO: 영혼의 뼈로 공격한다. 20%\n확률로 방어를 1단계 내린다.
+
+## gMovesInfo | src/data/moves_info.h:17680
+KO: 액셀록
+
+## gMovesInfo | src/data/moves_info.h:17681
+KO: 반드시 선제공격할 수 있다.
+
+## gMovesInfo | src/data/moves_info.h:17702
+KO: 아쿠아브레이크
+
+## gMovesInfo | src/data/moves_info.h:17703
+KO: 20% 확률로 상대의\n방어를 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:17729
+KO: 프리즘레이저
+
+## gMovesInfo | src/data/moves_info.h:17730
+KO: 강한 광선을 쏴 공격한다.\n다음 턴에는 움직일 수 없다.
+
+## gMovesInfo | src/data/moves_info.h:17754
+KO: 섀도스틸
+
+## gMovesInfo | src/data/moves_info.h:17755
+KO: 상대의 능력 상승을\n빼앗은 뒤 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:17782
+KO: 메테오드라이브
+
+## gMovesInfo | src/data/moves_info.h:17783
+KO: 태양처럼 강한 힘으로 상대의\n특성을 무시해 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:17806
+KO: 섀도레이
+
+## gMovesInfo | src/data/moves_info.h:17807
+KO: 상대의 특성을 무시하고\n공격할 수 있다.
+
+## gMovesInfo | src/data/moves_info.h:17829
+KO: 눈물그렁그렁
+
+## gMovesInfo | src/data/moves_info.h:17830
+KO: 상대의 공격·특공을 내린다.\n회피율과 방어 기술도 무시한다.
+
+## gMovesInfo | src/data/moves_info.h:17858
+KO: 찌리리따끔따끔
+
+## gMovesInfo | src/data/moves_info.h:17859
+KO: 30% 확률로 상대를 풀죽게 한다.
+
+## gMovesInfo | src/data/moves_info.h:17884
+KO: 자연의분노
+
+## gMovesInfo | src/data/moves_info.h:17885
+KO: 자연의 분노를 상대에게 부딪친다.\n상대의 HP는 절반이 된다.
+
+## gMovesInfo | src/data/moves_info.h:17907
+KO: 멀티어택
+
+## gMovesInfo | src/data/moves_info.h:17908
+KO: 메모리에 따라 타입이 바뀐다.
+
+## gMovesInfo | src/data/moves_info.h:17930
+KO: 깜짝헤드
+
+## gMovesInfo | src/data/moves_info.h:17931
+KO: 강력한 공격을 하지만 최대\nHP의 절반만큼 반동을 받는다.
+
+## gMovesInfo | src/data/moves_info.h:17953
+KO: 플라스마피스트
+
+## gMovesInfo | src/data/moves_info.h:17954
+KO: 노말타입 기술을\n전기타입으로 바꿔 버린다.
+
+## gMovesInfo | src/data/moves_info.h:17980
+KO: 포톤가이저
+
+## gMovesInfo | src/data/moves_info.h:17981
+KO: 공격과 특수공격을 비교해서\n높은 쪽으로 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:18003
+KO: 파찌파찌액셀
+
+## gMovesInfo | src/data/moves_info.h:18004
+KO: 빠른 전격으로 선제공격한다.\n자신의 회피율을 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:18036
+KO: 참방참방서핑
+
+## gMovesInfo | src/data/moves_info.h:18037
+KO: 마비 상태로 만들 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:18059
+KO: 둥실둥실폴
+
+## gMovesInfo | src/data/moves_info.h:18060
+KO: 상대를 풀죽게 만들 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:18085
+KO: 피카피카썬더
+
+## gMovesInfo | src/data/moves_info.h:18086
+KO: 친밀할수록 위력이 오른다.\n상대에게 반드시 명중한다.
+
+## gMovesInfo | src/data/moves_info.h:18104
+KO: 생생버블
+
+## gMovesInfo | src/data/moves_info.h:18105
+KO: 준 데미지와 같은\n양의 HP를 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:18132
+KO: 찌릿찌릿일렉
+
+## gMovesInfo | src/data/moves_info.h:18133
+KO: 전기를 상대에게 날려서 공격한다.\n상대를 마비 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:18154
+KO: 이글이글번
+
+## gMovesInfo | src/data/moves_info.h:18155
+KO: 불꽃을 두르고 돌진한다.\n상대를 화상 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:18178
+KO: 콸콸오라
+
+## gMovesInfo | src/data/moves_info.h:18179
+KO: 공격하고 빛의장막을 만들어\n같은 편의 특수 데미지를 줄인다.
+
+## gMovesInfo | src/data/moves_info.h:18201
+KO: 아그아그존
+
+## gMovesInfo | src/data/moves_info.h:18202
+KO: 상대의 물리공격을 약하게\n만드는 이상한 장막을 만든다.
+
+## gMovesInfo | src/data/moves_info.h:18224
+KO: 쑥쑥봄버
+
+## gMovesInfo | src/data/moves_info.h:18225
+KO: 씨는 매 턴 상대의 HP를 흡수한다.
+
+## gMovesInfo | src/data/moves_info.h:18247
+KO: 꽁꽁프로스트
+
+## gMovesInfo | src/data/moves_info.h:18248
+KO: 전원의 능력 변화를\n원래대로 돌린다.
+
+## gMovesInfo | src/data/moves_info.h:18269
+KO: 반짝반짝스톰
+
+## gMovesInfo | src/data/moves_info.h:18270
+KO: 같은 편의 상태 이상을 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:18292
+KO: 브이브이브레이크
+
+## gMovesInfo | src/data/moves_info.h:18293
+KO: 친밀할수록 위력이 오른다.\n상대에게 반드시 명중한다.
+
+## gMovesInfo | src/data/moves_info.h:18312
+KO: 더블펀처
+
+## gMovesInfo | src/data/moves_info.h:18313
+KO: 2회 연속으로 공격한다.\n30% 확률로 풀죽게 한다.
+
+## gMovesInfo | src/data/moves_info.h:18342
+KO: 다이맥스포
+
+## gMovesInfo | src/data/moves_info.h:18343
+KO: 체내에서 응축한 에너지를\n코어를 통해 발사해서 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:18372
+KO: 노려맞히기
+
+## gMovesInfo | src/data/moves_info.h:18373
+KO: 급소에 맞기 쉬운 공격. 기술을\n끌어모으는 효과도 무시한다.
+
+## gMovesInfo | src/data/moves_info.h:18394
+KO: 물고버티기
+
+## gMovesInfo | src/data/moves_info.h:18395
+KO: 상대와 자신을 물고버티기\n상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:18420
+KO: 볼가득넣기
+
+## gMovesInfo | src/data/moves_info.h:18421
+KO: 지닌 나무열매를 먹고 자신의\n방어를 2단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:18448
+KO: 배수의진
+
+## gMovesInfo | src/data/moves_info.h:18449
+KO: 공격·방어·특공·특방·스피드+1.\n도망과 교체가 불가능하다.
+
+## gMovesInfo | src/data/moves_info.h:18480
+KO: 타르샷
+
+## gMovesInfo | src/data/moves_info.h:18481
+KO: 상대의 스피드를 떨어뜨리고\n불꽃 공격에 약하게 만든다.
+
+## gMovesInfo | src/data/moves_info.h:18506
+KO: 마법가루
+
+## gMovesInfo | src/data/moves_info.h:18507
+KO: 상대를 에스퍼타입으로 바꾼다.\n풀타입에게는 효과가 없다.
+
+## gMovesInfo | src/data/moves_info.h:18530
+KO: 드래곤애로
+
+## gMovesInfo | src/data/moves_info.h:18531
+KO: 2회 연속으로 공격한다. 상대가\n둘이면 한 번씩 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:18553
+KO: 다과회
+
+## gMovesInfo | src/data/moves_info.h:18554
+KO: 필드의 전원은 각각 지니고\n있는 나무열매를 먹는다.
+
+## gMovesInfo | src/data/moves_info.h:18577
+KO: 문어굳히기
+
+## gMovesInfo | src/data/moves_info.h:18578
+KO: 상대를 교체 불가 상태,\n문어굳히기 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:18598
+KO: 전격부리
+
+## gMovesInfo | src/data/moves_info.h:18599
+KO: 상대보다 먼저 공격하면\n위력이 2배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:18620
+KO: 아가미물기
+
+## gMovesInfo | src/data/moves_info.h:18621
+KO: 상대보다 먼저 공격하면\n위력이 2배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:18643
+KO: 코트체인지
+
+## gMovesInfo | src/data/moves_info.h:18644
+KO: 같은 편과 상대의 필드\n상태를 교체한다.
+
+## gMovesInfo | src/data/moves_info.h:18665
+KO: 소울비트
+
+## gMovesInfo | src/data/moves_info.h:18666
+KO: 최대 HP의 1/3을 써 공격·\n방어·특공·특방·스피드+1.
+
+## gMovesInfo | src/data/moves_info.h:18700
+KO: 바디프레스
+
+## gMovesInfo | src/data/moves_info.h:18701
+KO: 이 기술은 공격이 아닌 방어\n수치에 따라 데미지가 결정된다.
+
+## gMovesInfo | src/data/moves_info.h:18724
+KO: 데코레이션
+
+## gMovesInfo | src/data/moves_info.h:18725
+KO: 상대의 공격, 특수공격을\n2단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:18753
+KO: 드럼어택
+
+## gMovesInfo | src/data/moves_info.h:18754
+KO: 상대의 스피드를\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:18780
+KO: 집게덫
+
+## gMovesInfo | src/data/moves_info.h:18781
+KO: 상대를 바인드 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:18808
+KO: 화염볼
+
+## gMovesInfo | src/data/moves_info.h:18809
+KO: 10% 확률로 화상 상태로 만든다.\n사용하면 자신의 얼음을 녹인다.
+
+## gMovesInfo | src/data/moves_info.h:18836
+KO: 거수참
+
+## gMovesInfo | src/data/moves_info.h:18837
+KO: 거대한 검으로 공격한다.\n다이맥스 상대에게 위력 2배.
+
+## gMovesInfo | src/data/moves_info.h:18863
+KO: 거수탄
+
+## gMovesInfo | src/data/moves_info.h:18864
+KO: 거대한 방패로 공격한다.\n다이맥스 상대에게 위력 2배.
+
+## gMovesInfo | src/data/moves_info.h:18889
+KO: 오라휠
+
+## gMovesInfo | src/data/moves_info.h:18890
+KO: 자신의 스피드를 1단계 올린다.\n폼에 따라 타입이 바뀐다.
+
+## gMovesInfo | src/data/moves_info.h:18917
+KO: 와이드브레이커
+
+## gMovesInfo | src/data/moves_info.h:18918
+KO: 상대의 공격을 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:18945
+KO: 가지찌르기
+
+## gMovesInfo | src/data/moves_info.h:18946
+KO: 날카롭고 뾰족한 가지로\n상대를 찔러서 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:18968
+KO: 오버드라이브
+
+## gMovesInfo | src/data/moves_info.h:18969
+KO: 기타나 베이스를 쳐 울림과 강한\n진동으로 상대를 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:18992
+KO: 사과산
+
+## gMovesInfo | src/data/moves_info.h:18993
+KO: 상대의 특수방어를\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:19019
+KO: G의힘
+
+## gMovesInfo | src/data/moves_info.h:19020
+KO: 상대의 방어를 1단계 내린다.\n중력 상태에서는 위력 1.5배.
+
+## gMovesInfo | src/data/moves_info.h:19046
+KO: 소울크래시
+
+## gMovesInfo | src/data/moves_info.h:19047
+KO: 상대의 특수공격을\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:19074
+KO: 원더스팀
+
+## gMovesInfo | src/data/moves_info.h:19075
+KO: 연기를 분출해서 상대를\n공격한다. 혼란시킬 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:19100
+KO: 생명의물방울
+
+## gMovesInfo | src/data/moves_info.h:19101
+KO: 자신과 같은 편의 HP를 각각\n최대 HP의 1/4만큼 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:19127
+KO: 블로킹
+
+## gMovesInfo | src/data/moves_info.h:19128
+KO: 공격을 막고 접촉한 상대의\n방어를 2단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:19153
+KO: 사죄의찌르기
+
+## gMovesInfo | src/data/moves_info.h:19154
+KO: 머리카락으로 상대를 찌른다.\n공격은 반드시 명중한다.
+
+## gMovesInfo | src/data/moves_info.h:19176
+KO: 스타어설트
+
+## gMovesInfo | src/data/moves_info.h:19177
+KO: 사용한 다음 턴에 자신은\n반동 상태가 된다.
+
+## gMovesInfo | src/data/moves_info.h:19203
+KO: 무한다이빔
+
+## gMovesInfo | src/data/moves_info.h:19204
+KO: 강력한 광선을 발사한다.\n다음 턴에는 움직일 수 없다.
+
+## gMovesInfo | src/data/moves_info.h:19229
+KO: 철제광선
+
+## gMovesInfo | src/data/moves_info.h:19230
+KO: 공격한 다음 자신의 최대 HP의\n1/2만큼 데미지를 입는다.
+
+## gMovesInfo | src/data/moves_info.h:19251
+KO: 와이드포스
+
+## gMovesInfo | src/data/moves_info.h:19252
+KO: 사이코필드를 받으면 위력\n1.5배로 상대 모두를 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:19278
+KO: 아이언롤러
+
+## gMovesInfo | src/data/moves_info.h:19279
+KO: 필드가 전개되어 있지 않은 경우\n실패한다. 필드를 해제한다.
+
+## gMovesInfo | src/data/moves_info.h:19301
+KO: 스케일샷
+
+## gMovesInfo | src/data/moves_info.h:19302
+KO: 2~5회 연속 공격한다. 방어가\n1단계 내리고 스피드가 오른다.
+
+## gMovesInfo | src/data/moves_info.h:19323
+KO: 메테오빔
+
+## gMovesInfo | src/data/moves_info.h:19324
+KO: 특수공격을 1단계 올려 힘을\n모아 다음 턴에 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:19353
+KO: 셸암즈
+
+## gMovesInfo | src/data/moves_info.h:19354
+KO: 물리·특수 중 강한 쪽으로 공격.\n20% 확률로 독에 걸린다.
+
+## gMovesInfo | src/data/moves_info.h:19378
+KO: 미스트버스트
+
+## gMovesInfo | src/data/moves_info.h:19379
+KO: 공격하고 자신은 기절한다.\n미스트필드의 효과로 위력 1.5배.
+
+## gMovesInfo | src/data/moves_info.h:19406
+KO: 그래스슬라이더
+
+## gMovesInfo | src/data/moves_info.h:19407
+KO: 그래스필드 상태의 효과를 받고\n있는 경우 우선도 +1이 된다.
+
+## gMovesInfo | src/data/moves_info.h:19429
+KO: 라이징볼트
+
+## gMovesInfo | src/data/moves_info.h:19430
+KO: 상대가 일렉트릭필드의 효과를\n받으면 위력이 2배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:19455
+KO: 대지의파동
+
+## gMovesInfo | src/data/moves_info.h:19456
+KO: 필드의 효과를 받으면 위력 2배.\n필드에 따라 타입도 바뀐다.
+
+## gMovesInfo | src/data/moves_info.h:19477
+KO: 엄습하는일격
+
+## gMovesInfo | src/data/moves_info.h:19478
+KO: 상대의 특수공격을\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:19504
+KO: 질투의불꽃
+
+## gMovesInfo | src/data/moves_info.h:19505
+KO: 같은 턴에 능력이 오른\n상대를 화상 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:19530
+KO: 분풀이
+
+## gMovesInfo | src/data/moves_info.h:19531
+KO: 사용한 턴 동안 자신의 능력이\n떨어진 경우 위력이 2배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:19552
+KO: 폴터가이스트
+
+## gMovesInfo | src/data/moves_info.h:19553
+KO: 상대가 도구를 지니고\n있지 않은 경우 실패한다.
+
+## gMovesInfo | src/data/moves_info.h:19577
+KO: 부식가스
+
+## gMovesInfo | src/data/moves_info.h:19578
+KO: 자신을 제외한 필드의 전원이\n지니고 있는 도구를 없앤다.
+
+## gMovesInfo | src/data/moves_info.h:19599
+KO: 코칭
+
+## gMovesInfo | src/data/moves_info.h:19600
+KO: 같은 편의 공격,\n방어를 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:19628
+KO: 퀵턴
+
+## gMovesInfo | src/data/moves_info.h:19629
+KO: 공격한 다음 다른 지닌\n포켓몬과 교체한다.
+
+## gMovesInfo | src/data/moves_info.h:19650
+KO: 트리플악셀
+
+## gMovesInfo | src/data/moves_info.h:19651
+KO: 3회 연속으로 킥을 날린다.\n맞을 때마다 위력이 올라간다.
+
+## gMovesInfo | src/data/moves_info.h:19673
+KO: 더블윙
+
+## gMovesInfo | src/data/moves_info.h:19674
+KO: 2회 연속으로 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:19696
+KO: 열사의대지
+
+## gMovesInfo | src/data/moves_info.h:19697
+KO: 30% 확률로 화상 상태로 만든다.\n자신과 상대의 얼음을 녹인다.
+
+## gMovesInfo | src/data/moves_info.h:19722
+KO: 정글힐
+
+## gMovesInfo | src/data/moves_info.h:19723
+KO: 자신과 같은 편의 HP를 1/4씩\n회복하고 상태 이상을 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:19748
+KO: 암흑강타
+
+## gMovesInfo | src/data/moves_info.h:19749
+KO: 악의 태세로 강렬하게 공격한다.\n반드시 급소에 맞는다.
+
+## gMovesInfo | src/data/moves_info.h:19773
+KO: 수류연타
+
+## gMovesInfo | src/data/moves_info.h:19774
+KO: 3회 연속으로 공격한다.\n모두 급소에 맞는다.
+
+## gMovesInfo | src/data/moves_info.h:19799
+KO: 썬더프리즌
+
+## gMovesInfo | src/data/moves_info.h:19800
+KO: 4~5턴 동안 상대를\n바인드 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:19825
+KO: 드래곤에너지
+
+## gMovesInfo | src/data/moves_info.h:19826
+KO: 자신의 남은 HP가 적을수록\n위력이 떨어진다. (위력은 1~150)
+
+## gMovesInfo | src/data/moves_info.h:19847
+KO: 얼어붙는시선
+
+## gMovesInfo | src/data/moves_info.h:19848
+KO: 얼음 상태로 만들 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:19877
+KO: 타오르는분노
+
+## gMovesInfo | src/data/moves_info.h:19878
+KO: 상대를 풀죽게 만들 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:19903
+KO: 천둥차기
+
+## gMovesInfo | src/data/moves_info.h:19904
+KO: 빠른 킥으로 상대를 공격한다.\n상대의 방어를 1단계 내린다.
+
+## gMovesInfo | src/data/moves_info.h:19931
+KO: 블리자드랜스
+
+## gMovesInfo | src/data/moves_info.h:19932
+KO: 눈보라를 두른 얼음의 창을\n상대에게 던져서 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:19953
+KO: 아스트랄비트
+
+## gMovesInfo | src/data/moves_info.h:19954
+KO: 수많은 작은 영체를 상대에게\n부딪쳐서 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:19975
+KO: 섬뜩한주문
+
+## gMovesInfo | src/data/moves_info.h:19976
+KO: 상대가 마지막으로 사용한\n기술의 PP를 3 줄인다.
+
+## gMovesInfo | src/data/moves_info.h:20002
+KO: 페이탈클로
+
+## gMovesInfo | src/data/moves_info.h:20003
+KO: 30% 확률로 상대를 독, 마비,\n잠듦 중 하나의 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:20026
+KO: 배리어러시
+
+## gMovesInfo | src/data/moves_info.h:20027
+KO: 자신의 방어를 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:20050
+KO: 파워시프트
+
+## gMovesInfo | src/data/moves_info.h:20051
+KO: 자신은 공방반전 상태가 된다.
+
+## gMovesInfo | src/data/moves_info.h:20071
+KO: 암석액스
+
+## gMovesInfo | src/data/moves_info.h:20072
+KO: 상대 필드를 스텔스록\n상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:20093
+KO: 봄의폭풍
+
+## gMovesInfo | src/data/moves_info.h:20094
+KO: 상대의 공격을\n떨어뜨릴 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:20117
+KO: 신비의힘
+
+## gMovesInfo | src/data/moves_info.h:20118
+KO: 신비한 힘을 방출해서 공격한다.\n자신의 특수공격이 올라간다.
+
+## gMovesInfo | src/data/moves_info.h:20140
+KO: 대격분
+
+## gMovesInfo | src/data/moves_info.h:20141
+KO: 자신은 난동 상태가 된다.
+
+## gMovesInfo | src/data/moves_info.h:20165
+KO: 웨이브태클
+
+## gMovesInfo | src/data/moves_info.h:20166
+KO: 준 데미지의 1/3만큼\n자신도 데미지를 입는다.
+
+## gMovesInfo | src/data/moves_info.h:20188
+KO: 클로로블라스트
+
+## gMovesInfo | src/data/moves_info.h:20189
+KO: 상대를 공격한 반동으로 최대\nHP의 절반만큼 데미지를 입는다.
+
+## gMovesInfo | src/data/moves_info.h:20205
+KO: 빙산바람
+
+## gMovesInfo | src/data/moves_info.h:20206
+KO: 30% 확률로 상대를 풀죽게 한다.
+
+## gMovesInfo | src/data/moves_info.h:20226
+KO: 승리의춤
+
+## gMovesInfo | src/data/moves_info.h:20227
+KO: 자신의 공격·방어·스피드를\n각각 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:20256
+KO: 들이받기
+
+## gMovesInfo | src/data/moves_info.h:20257
+KO: 자신의 방어, 특수방어를\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:20284
+KO: 독침천발
+
+## gMovesInfo | src/data/moves_info.h:20285
+KO: 50% 확률로 독 상태로 만든다.\n독에 걸린 상대에겐 위력 2배.
+
+## gMovesInfo | src/data/moves_info.h:20306
+KO: 오라윙
+
+## gMovesInfo | src/data/moves_info.h:20307
+KO: 급소에 맞기 쉬운 공격이다.\n자신의 스피드를 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:20330
+KO: 천추지한
+
+## gMovesInfo | src/data/moves_info.h:20331
+KO: 상대의 공격을 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:20352
+KO: 농성
+
+## gMovesInfo | src/data/moves_info.h:20353
+KO: 자신의 방어를 2단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:20376
+KO: 3연화살
+
+## gMovesInfo | src/data/moves_info.h:20377
+KO: 급소율 상승. 50% 확률로 방어를\n내리고 30% 확률로 풀죽인다.
+
+## gMovesInfo | src/data/moves_info.h:20403
+KO: 백귀야행
+
+## gMovesInfo | src/data/moves_info.h:20404
+KO: 30% 확률로 화상 상태로 만든다.\n상태 이상인 상대에겐 위력 2배.
+
+## gMovesInfo | src/data/moves_info.h:20425
+KO: 비검천중파
+
+## gMovesInfo | src/data/moves_info.h:20426
+KO: 상대 필드를 압정뿌리기\n상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:20447
+KO: 찬바람폭풍
+
+## gMovesInfo | src/data/moves_info.h:20448
+KO: 거친 찬바람으로 공격한다.\n30% 확률로 스피드를 내린다.
+
+## gMovesInfo | src/data/moves_info.h:20471
+KO: 번개폭풍
+
+## gMovesInfo | src/data/moves_info.h:20472
+KO: 상대를 마비 상태로\n만들 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:20494
+KO: 열사의폭풍
+
+## gMovesInfo | src/data/moves_info.h:20495
+KO: 상대를 화상 상태로\n만들 때가 있다.
+
+## gMovesInfo | src/data/moves_info.h:20517
+KO: 초승달의기도
+
+## gMovesInfo | src/data/moves_info.h:20518
+KO: 자신과 같은 편의 HP를 1/4씩\n회복하고 상태 이상을 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:20538
+KO: 브레이브차지
+
+## gMovesInfo | src/data/moves_info.h:20539
+KO: 자신의 상태 이상을 회복하고\n특수공격·특수방어를 올린다.
+
+## gMovesInfo | src/data/moves_info.h:20563
+KO: 테라버스트
+
+## gMovesInfo | src/data/moves_info.h:20564
+KO: 공격과 특수공격을 비교해서\n높은 쪽으로 데미지를 준다.
+
+## gMovesInfo | src/data/moves_info.h:20585
+KO: 스레드트랩
+
+## gMovesInfo | src/data/moves_info.h:20586
+KO: 공격을 막고 접촉한 상대의\n스피드를 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:20606
+KO: 발꿈치찍기
+
+## gMovesInfo | src/data/moves_info.h:20607
+KO: 30% 확률로 혼란시킨다. 실패하면\n최대 HP의 절반만큼 반동.
+
+## gMovesInfo | src/data/moves_info.h:20628
+KO: 성묘
+
+## gMovesInfo | src/data/moves_info.h:20629
+KO: 지닌 포켓몬이 1마리 기절할\n때마다 위력이 50 올라간다.
+
+## gMovesInfo | src/data/moves_info.h:20645
+KO: 루미나콜리전
+
+## gMovesInfo | src/data/moves_info.h:20646
+KO: 상대의 특수방어를\n2단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:20667
+KO: 한판내기
+
+## gMovesInfo | src/data/moves_info.h:20668
+KO: 입속 싸리용의 폼에 따라 공격·\n방어·스피드 중 하나가 오른다.
+
+## gMovesInfo | src/data/moves_info.h:20691
+KO: 제트펀치
+
+## gMovesInfo | src/data/moves_info.h:20692
+KO: 거센 물살을 주먹에 둘러\n상대에게 선제공격한다.
+
+## gMovesInfo | src/data/moves_info.h:20714
+KO: 하바네로엑기스
+
+## gMovesInfo | src/data/moves_info.h:20715
+KO: 상대의 방어를 2단계 떨어뜨리고\n공격을 2단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:20741
+KO: 휠스핀
+
+## gMovesInfo | src/data/moves_info.h:20742
+KO: 격렬하게 회전하여 공격한다.\n자신의 스피드는 2단계 내린다.
+
+## gMovesInfo | src/data/moves_info.h:20765
+KO: 찍찍베기
+
+## gMovesInfo | src/data/moves_info.h:20766
+KO: 1~10회 연속으로 공격한다.\n도중에 빗나가면 공격이 끝난다.
+
+## gMovesInfo | src/data/moves_info.h:20786
+KO: 아이스스피너
+
+## gMovesInfo | src/data/moves_info.h:20787
+KO: 필드를 해제한다.
+
+## gMovesInfo | src/data/moves_info.h:20805
+KO: 대검돌격
+
+## gMovesInfo | src/data/moves_info.h:20806
+KO: 다음에 자신이 행동할 때까지\n자신은 무방비 상태가 된다.
+
+## gMovesInfo | src/data/moves_info.h:20827
+KO: 회생의기도
+
+## gMovesInfo | src/data/moves_info.h:20828
+KO: 기절한 지닌 포켓몬을 최대\nHP의 1/2 상태로 부활시킨다.
+
+## gMovesInfo | src/data/moves_info.h:20849
+KO: 소금절이
+
+## gMovesInfo | src/data/moves_info.h:20850
+KO: 상대를 소금절이 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:20871
+KO: 트리플다이브
+
+## gMovesInfo | src/data/moves_info.h:20872
+KO: 호흡을 맞춰 다이빙하며\n상대를 3회 연속 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:20890
+KO: 킬러스핀
+
+## gMovesInfo | src/data/moves_info.h:20891
+KO: 설치 기술과 바인드·씨뿌리기를\n없애고 상대를 독에 걸리게 한다.
+
+## gMovesInfo | src/data/moves_info.h:20912
+KO: 베껴그리기
+
+## gMovesInfo | src/data/moves_info.h:20913
+KO: 자신과 같은 편의 특성을 상대의\n특성과 같은 특성으로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:20932
+KO: 제살깎기
+
+## gMovesInfo | src/data/moves_info.h:20933
+KO: 자신의 HP를 깎아서 자신의 공격,\n특수공격, 스피드를 크게 올린다.
+
+## gMovesInfo | src/data/moves_info.h:20960
+KO: 도각참
+
+## gMovesInfo | src/data/moves_info.h:20961
+KO: 상대에게 반드시 명중한다.
+
+## gMovesInfo | src/data/moves_info.h:20979
+KO: 트릭플라워
+
+## gMovesInfo | src/data/moves_info.h:20980
+KO: 상대에게 반드시 명중한다.\n반드시 급소에 맞는다.
+
+## gMovesInfo | src/data/moves_info.h:20997
+KO: 플레어송
+
+## gMovesInfo | src/data/moves_info.h:20998
+KO: 자신의 특수공격을 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:21022
+KO: 아쿠아스텝
+
+## gMovesInfo | src/data/moves_info.h:21023
+KO: 자신의 스피드를 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:21047
+KO: 레이징불
+
+## gMovesInfo | src/data/moves_info.h:21048
+KO: 폼에 따라 타입을 바꾸고 상대의\n장벽을 부수며 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:21070
+KO: 골드러시
+
+## gMovesInfo | src/data/moves_info.h:21071
+KO: 자신의 특수공격을\n2단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:21096
+KO: 카타스트로피
+
+## gMovesInfo | src/data/moves_info.h:21097
+KO: 파멸적인 재앙에 휩쓸리게 하여\n상대의 HP를 절반으로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:21118
+KO: 액셀브레이크
+
+## gMovesInfo | src/data/moves_info.h:21119
+KO: 약점인 상대에게는 위력이\n더욱 올라가는 공격이다.
+
+## gMovesInfo | src/data/moves_info.h:21137
+KO: 라이트닝드라이브
+
+## gMovesInfo | src/data/moves_info.h:21138
+KO: 약점인 상대에게는 위력이\n더욱 올라가는 공격이다.
+
+## gMovesInfo | src/data/moves_info.h:21156
+KO: 꼬리자르기
+
+## gMovesInfo | src/data/moves_info.h:21157
+KO: 최대 HP의 절반으로 만든 대타를\n다른 포켓몬에게 넘겨 교체한다.
+
+## gMovesInfo | src/data/moves_info.h:21177
+KO: 썰렁개그
+
+## gMovesInfo | src/data/moves_info.h:21178
+KO: 5턴 동안 눈 상태로 만든다.\n다른 지닌 포켓몬과 교체한다.
+
+## gMovesInfo | src/data/moves_info.h:21204
+KO: 정리정돈
+
+## gMovesInfo | src/data/moves_info.h:21205
+KO: 서로의 대타·설치 기술을\n없애고 공격과 스피드를 올린다.
+
+## gMovesInfo | src/data/moves_info.h:21229
+KO: 설경
+
+## gMovesInfo | src/data/moves_info.h:21230
+KO: 5턴 동안 눈 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:21260
+KO: 달려들기
+
+## gMovesInfo | src/data/moves_info.h:21261
+KO: 상대의 스피드를\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:21284
+KO: 개척하기
+
+## gMovesInfo | src/data/moves_info.h:21285
+KO: 자신의 스피드를 1단계 올린다.
+
+## gMovesInfo | src/data/moves_info.h:21312
+KO: 찬물끼얹기
+
+## gMovesInfo | src/data/moves_info.h:21313
+KO: 상대의 공격을 1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:21338
+KO: 하이퍼드릴
+
+## gMovesInfo | src/data/moves_info.h:21339
+KO: 몸의 뾰족한 부분을 돌려 방어나\n판별을 무시하고 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:21358
+KO: 트윈빔
+
+## gMovesInfo | src/data/moves_info.h:21359
+KO: 2회 연속으로 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:21377
+KO: 분노의주먹
+
+## gMovesInfo | src/data/moves_info.h:21378
+KO: 맞을 때마다 위력 50 상승.\n교체하면 원래 위력으로 돌아온다.
+
+## gMovesInfo | src/data/moves_info.h:21397
+KO: 아머캐논
+
+## gMovesInfo | src/data/moves_info.h:21398
+KO: 자신의 방어, 특수방어를\n1단계 떨어뜨린다.
+
+## gMovesInfo | src/data/moves_info.h:21424
+KO: 원념의칼
+
+## gMovesInfo | src/data/moves_info.h:21425
+KO: 상대에게 준 데미지의 1/2만큼\n자신의 HP를 회복한다.
+
+## gMovesInfo | src/data/moves_info.h:21448
+KO: 전광쌍격
+
+## gMovesInfo | src/data/moves_info.h:21449
+KO: 전기타입일 때만 쓸 수 있다.\n사용 후 전기타입이 없어진다.
+
+## gMovesInfo | src/data/moves_info.h:21473
+KO: 거대해머
+
+## gMovesInfo | src/data/moves_info.h:21474
+KO: 이 기술은 2회 연속으로\n사용할 수 없다.
+
+## gMovesInfo | src/data/moves_info.h:21491
+KO: 앙갚음
+
+## gMovesInfo | src/data/moves_info.h:21492
+KO: 사용한 턴에 상대의 기술로 입은\n데미지를 1.5배로 돌려준다.
+
+## gMovesInfo | src/data/moves_info.h:21518
+KO: 아쿠아커터
+
+## gMovesInfo | src/data/moves_info.h:21519
+KO: 급소업+1로 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:21537
+KO: 번액셀
+
+## gMovesInfo | src/data/moves_info.h:21567
+KO: 다크액셀
+
+## gMovesInfo | src/data/moves_info.h:21597
+KO: 포이즌액셀
+
+## gMovesInfo | src/data/moves_info.h:21627
+KO: 파이트액셀
+
+## gMovesInfo | src/data/moves_info.h:21657
+KO: 매지컬액셀
+
+## gMovesInfo | src/data/moves_info.h:21687
+KO: 사이코블레이드
+
+## gMovesInfo | src/data/moves_info.h:21688
+KO: 일렉트릭필드의 효과를 받으면\n기술의 위력이 1.5배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:21711
+KO: 하이드로스팀
+
+## gMovesInfo | src/data/moves_info.h:21712
+KO: 햇살이 강하면 반감되지 않고\n위력이 오히려 1.5배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:21729
+KO: 블러드문
+
+## gMovesInfo | src/data/moves_info.h:21730
+KO: 혼신의 힘으로 공격한다. 이\n기술은 2회 연속으로 쓸 수 없다.
+
+## gMovesInfo | src/data/moves_info.h:21747
+KO: 휘적휘적포
+
+## gMovesInfo | src/data/moves_info.h:21748
+KO: 준 데미지의 절반을 회복한다.\n20% 확률로 화상 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:21774
+KO: 시럽봄
+
+## gMovesInfo | src/data/moves_info.h:21775
+KO: 3턴 동안 상대를\n물엿범벅 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:21796
+KO: 덩굴방망이
+
+## gMovesInfo | src/data/moves_info.h:21797
+KO: 급소에 맞기 쉬운 공격이다.\n지닌 가면에 따라 타입이 바뀐다.
+
+## gMovesInfo | src/data/moves_info.h:21814
+KO: 일렉트로빔
+
+## gMovesInfo | src/data/moves_info.h:21815
+KO: 특공을 올려 1턴 모아 공격한다.\n비가 내리면 바로 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:21841
+KO: 테라클러스터
+
+## gMovesInfo | src/data/moves_info.h:21842
+KO: 테라파고스의 스텔라폼이면\n상대 모두를 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:21862
+KO: 변덕레이저
+
+## gMovesInfo | src/data/moves_info.h:21863
+KO: 30% 확률로 위력이 2배가 된다.
+
+## gMovesInfo | src/data/moves_info.h:21879
+KO: 화염의수호
+
+## gMovesInfo | src/data/moves_info.h:21880
+KO: 상대의 공격을 막고 접촉한\n상대를 화상 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:21902
+KO: 질풍신뢰
+
+## gMovesInfo | src/data/moves_info.h:21903
+KO: 상대가 공격 기술을 쓰려\n할 때 선제공격한다.
+
+## gMovesInfo | src/data/moves_info.h:21922
+KO: 파워풀에지
+
+## gMovesInfo | src/data/moves_info.h:21923
+KO: 머리의 빛을 휘둘러 방어나\n판별을 무시하고 공격한다.
+
+## gMovesInfo | src/data/moves_info.h:21942
+KO: 타키온커터
+
+## gMovesInfo | src/data/moves_info.h:21943
+KO: 2회 연속으로 공격한다.\n상대에게 반드시 명중한다.
+
+## gMovesInfo | src/data/moves_info.h:21961
+KO: 하드프레스
+
+## gMovesInfo | src/data/moves_info.h:21962
+KO: 상대의 남은 HP가 많을수록\n위력이 올라간다. (위력은 1~100)
+
+## gMovesInfo | src/data/moves_info.h:21979
+KO: 드래곤옐
+
+## gMovesInfo | src/data/moves_info.h:21980
+KO: 같은 편의 급소율을 올린다.\n드래곤타입이면 더 크게 올린다.
+
+## gMovesInfo | src/data/moves_info.h:21998
+KO: 매혹의보이스
+
+## gMovesInfo | src/data/moves_info.h:21999
+KO: 같은 턴에 능력이 오른\n상대를 혼란 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:22022
+KO: 열불내기
+
+## gMovesInfo | src/data/moves_info.h:22023
+KO: 앞 턴에 기술을 못 썼거나\n빗나가거나 실패하면 위력 2배.
+
+## gMovesInfo | src/data/moves_info.h:22040
+KO: 썬더다이브
+
+## gMovesInfo | src/data/moves_info.h:22041
+KO: 실패하면 HP 절반의 반동.\n작아지기에 필중·위력 2배.
+
+## gMovesInfo | src/data/moves_info.h:22062
+KO: 사이코노이즈
+
+## gMovesInfo | src/data/moves_info.h:22063
+KO: 2턴 동안 상대를\n회복봉인 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:22086
+KO: 기선제압
+
+## gMovesInfo | src/data/moves_info.h:22087
+KO: 선제공격 기술을 쓰려는 상대를\n먼저 공격해 풀죽게 한다.
+
+## gMovesInfo | src/data/moves_info.h:22107
+KO: 악독사슬
+
+## gMovesInfo | src/data/moves_info.h:22108
+KO: 독의 사슬로 공격한다. 50%\n확률로 맹독 상태로 만든다.
+
+## gMovesInfo | src/data/moves_info.h:22129
+KO: 울트라대시어택
+
+## gMovesInfo | src/data/moves_info.h:22145
+KO: 전력무쌍격렬권
+
+## gMovesInfo | src/data/moves_info.h:22161
+KO: 파이널다이브클래시
+
+## gMovesInfo | src/data/moves_info.h:22177
+KO: 애시드포이즌딜리트
+
+## gMovesInfo | src/data/moves_info.h:22193
+KO: 라이징랜드오버
+
+## gMovesInfo | src/data/moves_info.h:22210
+KO: 월즈엔드폴
+
+## gMovesInfo | src/data/moves_info.h:22226
+KO: 절대포식회전참
+
+## gMovesInfo | src/data/moves_info.h:22242
+KO: 무한암야로의유인
+
+## gMovesInfo | src/data/moves_info.h:22258
+KO: 초월나선연격
+
+## gMovesInfo | src/data/moves_info.h:22274
+KO: 다이내믹풀플레임
+
+## gMovesInfo | src/data/moves_info.h:22290
+KO: 슈퍼아쿠아토네이도
+
+## gMovesInfo | src/data/moves_info.h:22306
+KO: 블룸샤인엑스트라
+
+## gMovesInfo | src/data/moves_info.h:22322
+KO: 스파킹기가볼트
+
+## gMovesInfo | src/data/moves_info.h:22338
+KO: 맥시멈사이브레이커
+
+## gMovesInfo | src/data/moves_info.h:22354
+KO: 레이징지오프리즈
+
+## gMovesInfo | src/data/moves_info.h:22370
+KO: 얼티메이트드래곤번
+
+## gMovesInfo | src/data/moves_info.h:22386
+KO: 블랙홀이클립스
+
+## gMovesInfo | src/data/moves_info.h:22402
+KO: 러블리스타임팩트
+
+## gMovesInfo | src/data/moves_info.h:22418
+KO: 필살피카슛
+
+## gMovesInfo | src/data/moves_info.h:22434
+KO: 1000만볼트
+
+## gMovesInfo | src/data/moves_info.h:22451
+KO: 라이트닝서프라이드
+
+## gMovesInfo | src/data/moves_info.h:22471
+KO: 나인이볼부스트
+
+## gMovesInfo | src/data/moves_info.h:22498
+KO: 진심의공격
+
+## gMovesInfo | src/data/moves_info.h:22514
+KO: 오리진즈슈퍼노바
+
+## gMovesInfo | src/data/moves_info.h:22534
+KO: 섀도애로우즈스트라이크
+
+## gMovesInfo | src/data/moves_info.h:22550
+KO: 하이퍼다크크러셔
+
+## gMovesInfo | src/data/moves_info.h:22567
+KO: 바다의심포니
+
+## gMovesInfo | src/data/moves_info.h:22583
+KO: 레이디얼에지스톰
+
+## gMovesInfo | src/data/moves_info.h:22599
+KO: 투닥투닥프렌드타임
+
+## gMovesInfo | src/data/moves_info.h:22615
+KO: 브레이징소울비트
+
+## gMovesInfo | src/data/moves_info.h:22643
+KO: 알로라의수호자
+
+## gMovesInfo | src/data/moves_info.h:22660
+KO: 선샤인스매셔
+
+## gMovesInfo | src/data/moves_info.h:22677
+KO: 문라이트블래스터
+
+## gMovesInfo | src/data/moves_info.h:22694
+KO: 하늘을태우는멸망의빛
+
+## gMovesInfo | src/data/moves_info.h:22711
+KO: 칠성탈혼퇴
+
+## gMovesInfo | src/data/moves_info.h:22728
+KO: 다이월
+
+## gMovesInfo | src/data/moves_info.h:22746
+KO: 다이번
+
+## gMovesInfo | src/data/moves_info.h:22766
+KO: 다이웜
+
+## gMovesInfo | src/data/moves_info.h:22788
+KO: 다이썬더
+
+## gMovesInfo | src/data/moves_info.h:22808
+KO: 다이어택
+
+## gMovesInfo | src/data/moves_info.h:22830
+KO: 다이너클
+
+## gMovesInfo | src/data/moves_info.h:22853
+KO: 다이할로우
+
+## gMovesInfo | src/data/moves_info.h:22875
+KO: 다이아이스
+
+## gMovesInfo | src/data/moves_info.h:22899
+KO: 다이애시드
+
+## gMovesInfo | src/data/moves_info.h:22922
+KO: 다이스트림
+
+## gMovesInfo | src/data/moves_info.h:22942
+KO: 다이제트
+
+## gMovesInfo | src/data/moves_info.h:22965
+KO: 다이페어리
+
+## gMovesInfo | src/data/moves_info.h:22985
+KO: 다이드라군
+
+## gMovesInfo | src/data/moves_info.h:23007
+KO: 다이사이코
+
+## gMovesInfo | src/data/moves_info.h:23027
+KO: 다이록
+
+## gMovesInfo | src/data/moves_info.h:23047
+KO: 다이어스
+
+## gMovesInfo | src/data/moves_info.h:23071
+KO: 다이아크
+
+## gMovesInfo | src/data/moves_info.h:23093
+KO: 다이그래스
+
+## gMovesInfo | src/data/moves_info.h:23113
+KO: 다이스틸
+
+## gMovesInfo | src/data/moves_info.h:23136
+KO: 거다이편달
+
+## gMovesInfo | src/data/moves_info.h:23156
+KO: 거다이옥염
+
+## gMovesInfo | src/data/moves_info.h:23176
+KO: 거다이포격
+
+## gMovesInfo | src/data/moves_info.h:23196
+KO: 거다이고혹
+
+## gMovesInfo | src/data/moves_info.h:23216
+KO: 거다이만뢰
+
+## gMovesInfo | src/data/moves_info.h:23236
+KO: 거다이금화
+
+## gMovesInfo | src/data/moves_info.h:23256
+KO: 거다이회심격
+
+## gMovesInfo | src/data/moves_info.h:23277
+KO: 거다이환영
+
+## gMovesInfo | src/data/moves_info.h:23297
+KO: 거다이포말
+
+## gMovesInfo | src/data/moves_info.h:23319
+KO: 거다이선율
+
+## gMovesInfo | src/data/moves_info.h:23340
+KO: 거다이포옹
+
+## gMovesInfo | src/data/moves_info.h:23360
+KO: 거다이재생
+
+## gMovesInfo | src/data/moves_info.h:23381
+KO: 거다이악취
+
+## gMovesInfo | src/data/moves_info.h:23401
+KO: 거다이융격
+
+## gMovesInfo | src/data/moves_info.h:23421
+KO: 거다이난타
+
+## gMovesInfo | src/data/moves_info.h:23442
+KO: 거다이화염구
+
+## gMovesInfo | src/data/moves_info.h:23463
+KO: 거다이저격
+
+## gMovesInfo | src/data/moves_info.h:23484
+KO: 거다이풍격
+
+## gMovesInfo | src/data/moves_info.h:23504
+KO: 거다이천도
+
+## gMovesInfo | src/data/moves_info.h:23525
+KO: 거다이암진
+
+## gMovesInfo | src/data/moves_info.h:23545
+KO: 거다이분석
+
+## gMovesInfo | src/data/moves_info.h:23565
+KO: 거다이산격
+
+## gMovesInfo | src/data/moves_info.h:23587
+KO: 거다이감로
+
+## gMovesInfo | src/data/moves_info.h:23608
+KO: 거다이사진
+
+## gMovesInfo | src/data/moves_info.h:23628
+KO: 거다이감전
+
+## gMovesInfo | src/data/moves_info.h:23648
+KO: 거다이백화
+
+## gMovesInfo | src/data/moves_info.h:23668
+KO: 거다이천벌
+
+## gMovesInfo | src/data/moves_info.h:23689
+KO: 거다이수마
+
+## gMovesInfo | src/data/moves_info.h:23709
+KO: 거다이단원
+
+## gMovesInfo | src/data/moves_info.h:23730
+KO: 거다이강철진
+
+## gMovesInfo | src/data/moves_info.h:23750
+KO: 거다이감쇠
+
+## gMovesInfo | src/data/moves_info.h:23770
+KO: 거다이일격
+
+## gMovesInfo | src/data/moves_info.h:23788
+KO: 거다이연격
+

@@ -1,0 +1,7 @@
+src/match_call.c	1453	numCandidates++	triggeredFromScript	sText_PokenavCallEllipsis	'………………\\p'
+src/match_call.c	2007	STR_FRONTIER_STREAK	text	sMultiTrainerMatchCallTexts	'KIRA'
+src/match_call.c	2008	STR_FRONTIER_STREAK	text	sMultiTrainerMatchCallTexts	'AMY'
+src/match_call.c	2009	STR_FRONTIER_STREAK	text	sMultiTrainerMatchCallTexts	'JOHN'
+src/match_call.c	2010	STR_FRONTIER_STREAK	text	sMultiTrainerMatchCallTexts	'ROY'
+src/match_call.c	2011	STR_FRONTIER_STREAK	text	sMultiTrainerMatchCallTexts	'GABBY'
+src/match_call.c	2012	STR_FRONTIER_STREAK	text	sMultiTrainerMatchCallTexts	'ANNA'

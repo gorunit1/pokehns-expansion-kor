@@ -1,0 +1,1448 @@
+status	class	file	line	symbol	text
+unknown	ENG	src/battle_controller_oak_old_man.c	55	sText_KeepAnEyeOnHP	OAK: Keep your eyes on your\nPOKéMON's HP.\pIt will faint if the HP drops to\n“0.”\p
+unknown	ENG	src/battle_controller_oak_old_man.c	56	sText_LoweringStats	OAK: Lowering the foe's stats\nwill put you at an advantage.\p
+kept	ENG	src/battle_debug.c	314	sMainListItems	Moves
+kept	ENG	src/battle_debug.c	317	sMainListItems	PP
+kept	ENG	src/battle_debug.c	318	sMainListItems	Types
+kept	ENG	src/battle_debug.c	319	sMainListItems	Stats
+kept	ENG	src/battle_debug.c	320	sMainListItems	Stat Stages
+kept	ENG	src/battle_debug.c	321	sMainListItems	Status1
+kept	ENG	src/battle_debug.c	322	sMainListItems	Volatiles
+kept	ENG	src/battle_debug.c	323	sMainListItems	Hazards
+kept	ENG	src/battle_debug.c	324	sMainListItems	Side Status
+kept	ENG	src/battle_debug.c	325	sMainListItems	AI
+kept	ENG	src/battle_debug.c	326	sMainListItems	AI Pts/Dmg
+kept	ENG	src/battle_debug.c	327	sMainListItems	AI Info
+kept	ENG	src/battle_debug.c	328	sMainListItems	AI Party
+kept	ENG	src/battle_debug.c	329	sMainListItems	Various
+kept	ENG	src/battle_debug.c	330	sMainListItems	Instant Win
+kept	ENG	src/battle_debug.c	335	sStatsListItems	HP Current
+kept	ENG	src/battle_debug.c	336	sStatsListItems	HP Max
+kept	ENG	src/battle_debug.c	337	sStatsListItems	Attack
+kept	ENG	src/battle_debug.c	338	sStatsListItems	Defense
+kept	ENG	src/battle_debug.c	339	sStatsListItems	Speed
+kept	ENG	src/battle_debug.c	340	sStatsListItems	Sp. Atk
+kept	ENG	src/battle_debug.c	341	sStatsListItems	Sp. Def
+kept	ENG	src/battle_debug.c	346	sStatus1ListItems	Sleep
+kept	ENG	src/battle_debug.c	347	sStatus1ListItems	Poison
+kept	ENG	src/battle_debug.c	348	sStatus1ListItems	Burn
+kept	ENG	src/battle_debug.c	349	sStatus1ListItems	Freeze
+kept	ENG	src/battle_debug.c	350	sStatus1ListItems	Paralysis
+kept	ENG	src/battle_debug.c	351	sStatus1ListItems	Toxic Poison
+kept	ENG	src/battle_debug.c	352	sStatus1ListItems	Toxic Counter
+kept	ENG	src/battle_debug.c	353	sStatus1ListItems	Frostbite
+kept	ENG	src/battle_debug.c	358	sVolatileStatusListItems	Confusion
+kept	ENG	src/battle_debug.c	359	sVolatileStatusListItems	Flinched
+kept	ENG	src/battle_debug.c	360	sVolatileStatusListItems	Torment
+kept	ENG	src/battle_debug.c	361	sVolatileStatusListItems	Powder
+kept	ENG	src/battle_debug.c	362	sVolatileStatusListItems	DefenseCurl
+kept	ENG	src/battle_debug.c	363	sVolatileStatusListItems	Rage
+kept	ENG	src/battle_debug.c	364	sVolatileStatusListItems	DestinyBond
+kept	ENG	src/battle_debug.c	365	sVolatileStatusListItems	EscapePrevention
+kept	ENG	src/battle_debug.c	366	sVolatileStatusListItems	Cursed
+kept	ENG	src/battle_debug.c	367	sVolatileStatusListItems	Foresight
+kept	ENG	src/battle_debug.c	368	sVolatileStatusListItems	DragonCheer
+kept	ENG	src/battle_debug.c	369	sVolatileStatusListItems	FocusEnergy
+kept	ENG	src/battle_debug.c	370	sVolatileStatusListItems	Electrified
+kept	ENG	src/battle_debug.c	371	sVolatileStatusListItems	MudSport
+kept	ENG	src/battle_debug.c	372	sVolatileStatusListItems	WaterSport
+kept	ENG	src/battle_debug.c	373	sVolatileStatusListItems	Salt Cure
+kept	ENG	src/battle_debug.c	374	sVolatileStatusListItems	Syrup Bomb
+kept	ENG	src/battle_debug.c	375	sVolatileStatusListItems	Glaive Rush
+kept	ENG	src/battle_debug.c	376	sVolatileStatusListItems	Leech Seed
+kept	ENG	src/battle_debug.c	377	sVolatileStatusListItems	Lock On
+kept	ENG	src/battle_debug.c	378	sVolatileStatusListItems	Perish Song
+kept	ENG	src/battle_debug.c	379	sVolatileStatusListItems	Minimize
+kept	ENG	src/battle_debug.c	380	sVolatileStatusListItems	Charge
+kept	ENG	src/battle_debug.c	381	sVolatileStatusListItems	Root
+kept	ENG	src/battle_debug.c	382	sVolatileStatusListItems	Yawn
+kept	ENG	src/battle_debug.c	383	sVolatileStatusListItems	Imprison
+kept	ENG	src/battle_debug.c	384	sVolatileStatusListItems	Grudge
+kept	ENG	src/battle_debug.c	385	sVolatileStatusListItems	Gastro Acid
+kept	ENG	src/battle_debug.c	386	sVolatileStatusListItems	Embargo
+kept	ENG	src/battle_debug.c	387	sVolatileStatusListItems	Smack Down
+kept	ENG	src/battle_debug.c	388	sVolatileStatusListItems	Telekinesis
+kept	ENG	src/battle_debug.c	389	sVolatileStatusListItems	Miracle Eye
+kept	ENG	src/battle_debug.c	390	sVolatileStatusListItems	Heal Block
+kept	ENG	src/battle_debug.c	391	sVolatileStatusListItems	Aqua Ring
+kept	ENG	src/battle_debug.c	392	sVolatileStatusListItems	Power Trick
+kept	ENG	src/battle_debug.c	397	sHazardsListItems	Spikes
+kept	ENG	src/battle_debug.c	398	sHazardsListItems	Sticky Web
+kept	ENG	src/battle_debug.c	399	sHazardsListItems	Toxic Spikes
+kept	ENG	src/battle_debug.c	400	sHazardsListItems	Stealth Rock
+kept	ENG	src/battle_debug.c	401	sHazardsListItems	Steelsurge
+kept	ENG	src/battle_debug.c	406	sSideStatusListItems	Reflect
+kept	ENG	src/battle_debug.c	407	sSideStatusListItems	Light Screen
+kept	ENG	src/battle_debug.c	408	sSideStatusListItems	Safeguard
+kept	ENG	src/battle_debug.c	409	sSideStatusListItems	Mist
+kept	ENG	src/battle_debug.c	410	sSideStatusListItems	Tailwind
+kept	ENG	src/battle_debug.c	411	sSideStatusListItems	Aurora Veil
+kept	ENG	src/battle_debug.c	412	sSideStatusListItems	Lucky Chant
+kept	ENG	src/battle_debug.c	413	sSideStatusListItems	Damage Non-Types
+kept	ENG	src/battle_debug.c	414	sSideStatusListItems	Rainbow
+kept	ENG	src/battle_debug.c	415	sSideStatusListItems	Sea of Fire
+kept	ENG	src/battle_debug.c	416	sSideStatusListItems	Swamp
+kept	ENG	src/battle_debug.c	421	sAIListItems	Check Bad Move
+kept	ENG	src/battle_debug.c	422	sAIListItems	Try to Faint
+kept	ENG	src/battle_debug.c	423	sAIListItems	Check Viability
+kept	ENG	src/battle_debug.c	424	sAIListItems	Force Setup First Turn
+kept	ENG	src/battle_debug.c	425	sAIListItems	Risky
+kept	ENG	src/battle_debug.c	426	sAIListItems	Try to 2HKO
+kept	ENG	src/battle_debug.c	427	sAIListItems	Prefer Baton Pass
+kept	ENG	src/battle_debug.c	428	sAIListItems	Double Battle
+kept	ENG	src/battle_debug.c	429	sAIListItems	HP Aware
+kept	ENG	src/battle_debug.c	430	sAIListItems	Powerful Status
+kept	ENG	src/battle_debug.c	431	sAIListItems	Negate Unaware
+kept	ENG	src/battle_debug.c	432	sAIListItems	Will Suicide
+kept	ENG	src/battle_debug.c	433	sAIListItems	Prefer Status Moves
+kept	ENG	src/battle_debug.c	434	sAIListItems	Stall
+kept	ENG	src/battle_debug.c	435	sAIListItems	Smart Switching
+kept	ENG	src/battle_debug.c	436	sAIListItems	Ace Pokémon
+kept	ENG	src/battle_debug.c	437	sAIListItems	Omniscient
+kept	ENG	src/battle_debug.c	438	sAIListItems	Smart Mon Choices
+kept	ENG	src/battle_debug.c	439	sAIListItems	Conservative
+kept	ENG	src/battle_debug.c	440	sAIListItems	Sequence Switching
+kept	ENG	src/battle_debug.c	441	sAIListItems	Double Ace Pokémon
+kept	ENG	src/battle_debug.c	442	sAIListItems	Weigh Ability Prediction
+kept	ENG	src/battle_debug.c	443	sAIListItems	Prefer Highest Damage Move
+kept	ENG	src/battle_debug.c	444	sAIListItems	Predict Switch
+kept	ENG	src/battle_debug.c	445	sAIListItems	Predict Incoming Mon
+kept	ENG	src/battle_debug.c	446	sAIListItems	Dynamic Func
+kept	ENG	src/battle_debug.c	447	sAIListItems	Roaming
+kept	ENG	src/battle_debug.c	448	sAIListItems	Safari
+kept	ENG	src/battle_debug.c	449	sAIListItems	First Battle
+kept	ENG	src/battle_debug.c	454	sVariousListItems	Show HP
+kept	ENG	src/battle_debug.c	455	sVariousListItems	Substitute HP
+kept	ENG	src/battle_debug.c	456	sVariousListItems	In Love
+unknown	ENG	src/battle_debug.c	733	PutMovesPointsText	Score/Dmg
+unknown	ENG	src/battle_debug.c	774	PutMovesPointsText	Switching to 
+kept	ENG	src/battle_debug.c	2161	sHoldEffectNames	Restore Hp
+kept	ENG	src/battle_debug.c	2162	sHoldEffectNames	Cure Par
+kept	ENG	src/battle_debug.c	2163	sHoldEffectNames	Cure Slp
+kept	ENG	src/battle_debug.c	2164	sHoldEffectNames	Cure Psn
+kept	ENG	src/battle_debug.c	2165	sHoldEffectNames	Cure Brn
+kept	ENG	src/battle_debug.c	2166	sHoldEffectNames	Cure Frz
+kept	ENG	src/battle_debug.c	2167	sHoldEffectNames	Restore Pp
+kept	ENG	src/battle_debug.c	2168	sHoldEffectNames	Cure Confusion
+kept	ENG	src/battle_debug.c	2169	sHoldEffectNames	Cure Status
+kept	ENG	src/battle_debug.c	2170	sHoldEffectNames	Confuse Flavor
+kept	ENG	src/battle_debug.c	2171	sHoldEffectNames	Attack Up
+kept	ENG	src/battle_debug.c	2172	sHoldEffectNames	Defense Up
+kept	ENG	src/battle_debug.c	2173	sHoldEffectNames	Speed Up
+kept	ENG	src/battle_debug.c	2174	sHoldEffectNames	Sp Attack Up
+kept	ENG	src/battle_debug.c	2175	sHoldEffectNames	Sp Defense Up
+kept	ENG	src/battle_debug.c	2176	sHoldEffectNames	Critical Up
+kept	ENG	src/battle_debug.c	2177	sHoldEffectNames	Random Stat Up
+kept	ENG	src/battle_debug.c	2178	sHoldEffectNames	Evasion Up
+kept	ENG	src/battle_debug.c	2179	sHoldEffectNames	Restore Stats
+kept	ENG	src/battle_debug.c	2180	sHoldEffectNames	Macho Brace
+kept	ENG	src/battle_debug.c	2181	sHoldEffectNames	Exp Share
+kept	ENG	src/battle_debug.c	2182	sHoldEffectNames	Quick Claw
+kept	ENG	src/battle_debug.c	2183	sHoldEffectNames	Friendship Up
+kept	ENG	src/battle_debug.c	2184	sHoldEffectNames	Mental Herb
+kept	ENG	src/battle_debug.c	2185	sHoldEffectNames	Choice Band
+kept	ENG	src/battle_debug.c	2186	sHoldEffectNames	Flinch
+kept	ENG	src/battle_debug.c	2187	sHoldEffectNames	Double Prize
+kept	ENG	src/battle_debug.c	2188	sHoldEffectNames	Repel
+kept	ENG	src/battle_debug.c	2189	sHoldEffectNames	Soul Dew
+kept	ENG	src/battle_debug.c	2190	sHoldEffectNames	Deep Sea Tooth
+kept	ENG	src/battle_debug.c	2191	sHoldEffectNames	Deep Sea Scale
+kept	ENG	src/battle_debug.c	2192	sHoldEffectNames	Can Always Run
+kept	ENG	src/battle_debug.c	2193	sHoldEffectNames	Prevent Evolve
+kept	ENG	src/battle_debug.c	2194	sHoldEffectNames	Focus Band
+kept	ENG	src/battle_debug.c	2195	sHoldEffectNames	Lucky Egg
+kept	ENG	src/battle_debug.c	2196	sHoldEffectNames	Scope Lens
+kept	ENG	src/battle_debug.c	2197	sHoldEffectNames	Leftovers
+kept	ENG	src/battle_debug.c	2198	sHoldEffectNames	Light Ball
+kept	ENG	src/battle_debug.c	2199	sHoldEffectNames	Type Power
+kept	ENG	src/battle_debug.c	2200	sHoldEffectNames	Shell Bell
+kept	ENG	src/battle_debug.c	2201	sHoldEffectNames	Lucky Punch
+kept	ENG	src/battle_debug.c	2202	sHoldEffectNames	Metal Powder
+kept	ENG	src/battle_debug.c	2203	sHoldEffectNames	Thick Club
+kept	ENG	src/battle_debug.c	2204	sHoldEffectNames	Leek
+kept	ENG	src/battle_debug.c	2205	sHoldEffectNames	Choice Scarf
+kept	ENG	src/battle_debug.c	2206	sHoldEffectNames	Choice Specs
+kept	ENG	src/battle_debug.c	2207	sHoldEffectNames	Damp Rock
+kept	ENG	src/battle_debug.c	2208	sHoldEffectNames	Grip Claw
+kept	ENG	src/battle_debug.c	2209	sHoldEffectNames	Heat Rock
+kept	ENG	src/battle_debug.c	2210	sHoldEffectNames	Icy Rock
+kept	ENG	src/battle_debug.c	2211	sHoldEffectNames	Light Clay
+kept	ENG	src/battle_debug.c	2212	sHoldEffectNames	Smooth Rock
+kept	ENG	src/battle_debug.c	2213	sHoldEffectNames	Power Herb
+kept	ENG	src/battle_debug.c	2214	sHoldEffectNames	Big Root
+kept	ENG	src/battle_debug.c	2215	sHoldEffectNames	Expert Belt
+kept	ENG	src/battle_debug.c	2216	sHoldEffectNames	Life Orb
+kept	ENG	src/battle_debug.c	2217	sHoldEffectNames	Metronome
+kept	ENG	src/battle_debug.c	2218	sHoldEffectNames	Muscle Band
+kept	ENG	src/battle_debug.c	2219	sHoldEffectNames	Wide Lens
+kept	ENG	src/battle_debug.c	2220	sHoldEffectNames	Wise Glasses
+kept	ENG	src/battle_debug.c	2221	sHoldEffectNames	Zoom Lens
+kept	ENG	src/battle_debug.c	2222	sHoldEffectNames	Lagging Tail
+kept	ENG	src/battle_debug.c	2223	sHoldEffectNames	Focus Sash
+kept	ENG	src/battle_debug.c	2224	sHoldEffectNames	Flame Orb
+kept	ENG	src/battle_debug.c	2225	sHoldEffectNames	Toxic Orb
+kept	ENG	src/battle_debug.c	2226	sHoldEffectNames	Sticky Barb
+kept	ENG	src/battle_debug.c	2227	sHoldEffectNames	Iron Ball
+kept	ENG	src/battle_debug.c	2228	sHoldEffectNames	Black Sludge
+kept	ENG	src/battle_debug.c	2229	sHoldEffectNames	Destiny Knot
+kept	ENG	src/battle_debug.c	2230	sHoldEffectNames	Shed Shell
+kept	ENG	src/battle_debug.c	2231	sHoldEffectNames	Quick Powder
+kept	ENG	src/battle_debug.c	2232	sHoldEffectNames	Adamant Orb
+kept	ENG	src/battle_debug.c	2233	sHoldEffectNames	Lustrous Orb
+kept	ENG	src/battle_debug.c	2234	sHoldEffectNames	Griseous Orb
+kept	ENG	src/battle_debug.c	2235	sHoldEffectNames	Enigma Berry
+kept	ENG	src/battle_debug.c	2236	sHoldEffectNames	Resist Berry
+kept	ENG	src/battle_debug.c	2237	sHoldEffectNames	Power Item
+kept	ENG	src/battle_debug.c	2238	sHoldEffectNames	Restore Pct Hp
+kept	ENG	src/battle_debug.c	2239	sHoldEffectNames	Micle Berry
+kept	ENG	src/battle_debug.c	2240	sHoldEffectNames	Custap Berry
+kept	ENG	src/battle_debug.c	2241	sHoldEffectNames	Jaboca Berry
+kept	ENG	src/battle_debug.c	2242	sHoldEffectNames	Rowap Berry
+kept	ENG	src/battle_debug.c	2243	sHoldEffectNames	Kee Berry
+kept	ENG	src/battle_debug.c	2244	sHoldEffectNames	Maranga Berry
+kept	ENG	src/battle_debug.c	2245	sHoldEffectNames	Plate
+kept	ENG	src/battle_debug.c	2246	sHoldEffectNames	Float Stone
+kept	ENG	src/battle_debug.c	2247	sHoldEffectNames	Eviolite
+kept	ENG	src/battle_debug.c	2248	sHoldEffectNames	Assault Vest
+kept	ENG	src/battle_debug.c	2249	sHoldEffectNames	Drive
+kept	ENG	src/battle_debug.c	2250	sHoldEffectNames	Gems
+kept	ENG	src/battle_debug.c	2251	sHoldEffectNames	Rocky Helmet
+kept	ENG	src/battle_debug.c	2252	sHoldEffectNames	Air Balloon
+kept	ENG	src/battle_debug.c	2253	sHoldEffectNames	Red Card
+kept	ENG	src/battle_debug.c	2254	sHoldEffectNames	Ring Target
+kept	ENG	src/battle_debug.c	2255	sHoldEffectNames	Binding Band
+kept	ENG	src/battle_debug.c	2256	sHoldEffectNames	Eject Button
+kept	ENG	src/battle_debug.c	2257	sHoldEffectNames	Absorb Bulb
+kept	ENG	src/battle_debug.c	2258	sHoldEffectNames	Cell Battery
+kept	ENG	src/battle_debug.c	2259	sHoldEffectNames	Mega Stone
+kept	ENG	src/battle_debug.c	2260	sHoldEffectNames	Safety Goggles
+kept	ENG	src/battle_debug.c	2261	sHoldEffectNames	Luminous Moss
+kept	ENG	src/battle_debug.c	2262	sHoldEffectNames	Snowball
+kept	ENG	src/battle_debug.c	2263	sHoldEffectNames	Weakness Policy
+kept	ENG	src/battle_debug.c	2264	sHoldEffectNames	Primal Orb
+kept	ENG	src/battle_debug.c	2265	sHoldEffectNames	Protective Pads
+kept	ENG	src/battle_debug.c	2266	sHoldEffectNames	Terrain Extender
+kept	ENG	src/battle_debug.c	2267	sHoldEffectNames	Seeds
+kept	ENG	src/battle_debug.c	2268	sHoldEffectNames	Adrenaline Orb
+kept	ENG	src/battle_debug.c	2269	sHoldEffectNames	Memory
+kept	ENG	src/battle_debug.c	2270	sHoldEffectNames	Z-Crystal
+kept	ENG	src/battle_debug.c	2271	sHoldEffectNames	Utility Umbrella
+kept	ENG	src/battle_debug.c	2272	sHoldEffectNames	Eject Pack
+kept	ENG	src/battle_debug.c	2273	sHoldEffectNames	Room Service
+kept	ENG	src/battle_debug.c	2274	sHoldEffectNames	Blunder Policy
+kept	ENG	src/battle_debug.c	2275	sHoldEffectNames	Heavy Duty Boots
+kept	ENG	src/battle_debug.c	2276	sHoldEffectNames	Throat Spray
+kept	ENG	src/battle_debug.c	2277	sHoldEffectNames	Ability Shield
+kept	ENG	src/battle_debug.c	2278	sHoldEffectNames	Clear Amulet
+kept	ENG	src/battle_debug.c	2279	sHoldEffectNames	Mirror Herb
+kept	ENG	src/battle_debug.c	2280	sHoldEffectNames	Punching Glove
+kept	ENG	src/battle_debug.c	2281	sHoldEffectNames	Covert Cloak
+kept	ENG	src/battle_debug.c	2282	sHoldEffectNames	Loaded Dice
+kept	ENG	src/battle_debug.c	2283	sHoldEffectNames	Booster Energy
+kept	ENG	src/battle_debug.c	2284	sHoldEffectNames	Ogerpon Mask
+kept	ENG	src/battle_debug.c	2285	sHoldEffectNames	Berserk Gene
+kept	MIXED	src/battle_dome.c	889	sBattleDomeOpponentStyleTexts	항상 HP에 신경 쓰며 싸운다.
+kept	MIXED	src/battle_dome.c	894	sBattleDomeOpponentStyleTexts	PP가 적은 강력한 기술로 승부한다.
+kept	MIXED	src/battle_dome.c	920	sBattleDomeOpponentStatsTexts	HP와 공격을 중시한다.
+kept	MIXED	src/battle_dome.c	921	sBattleDomeOpponentStatsTexts	HP와 방어를 중시한다.
+kept	MIXED	src/battle_dome.c	922	sBattleDomeOpponentStatsTexts	HP와 스피드를 중시한다.
+kept	MIXED	src/battle_dome.c	923	sBattleDomeOpponentStatsTexts	HP와 특수공격을 중시한다.
+kept	MIXED	src/battle_dome.c	924	sBattleDomeOpponentStatsTexts	HP와 특수방어를 중시한다.
+kept	MIXED	src/battle_dome.c	935	sBattleDomeOpponentStatsTexts	HP를 중시한다.
+kept	MIXED	src/battle_dome.c	941	sBattleDomeOpponentStatsTexts	HP와 공격은 중시하지 않는다!
+kept	MIXED	src/battle_dome.c	942	sBattleDomeOpponentStatsTexts	HP와 방어는 중시하지 않는다!
+kept	MIXED	src/battle_dome.c	943	sBattleDomeOpponentStatsTexts	HP와 스피드는 중시하지 않는다!
+kept	MIXED	src/battle_dome.c	944	sBattleDomeOpponentStatsTexts	HP와 특수공격은 중시하지 않는다!
+kept	MIXED	src/battle_dome.c	945	sBattleDomeOpponentStatsTexts	HP와 특수방어는 중시하지 않는다!
+kept	MIXED	src/battle_dome.c	956	sBattleDomeOpponentStatsTexts	HP는 중시하지 않는다!
+unknown	ENG	src/battle_message.c	130	sText_PkmnSwitchOut	{B_BUFF1}, switch out! Come back!
+unknown	ENG	src/battle_message.c	197	sText_TerrainReturnedToNormal	The terrain returned to normal!
+kept	MIXED	src/battle_message.c	377	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX}의 {B_BUFF1}{B_TXT_EUNNEUN}\n원념으로 PP가 0이 되었다!
+kept	MIXED	src/battle_message.c	432	gBattleStringsTable	남은 PP가 없다!\p
+kept	MIXED	src/battle_message.c	433	gBattleStringsTable	그러나 남은 PP가 없었다!
+kept	MIXED	src/battle_message.c	479	gBattleStringsTable	{B_SCR_NAME_WITH_PREFIX}{B_TXT_EUNNEUN} {B_LAST_ITEM}{B_TXT_EU}로\n{B_BUFF1}의 PP를 회복했다!
+kept	ENG	src/battle_message.c	609	gBattleStringsTable	The poisoning healed {B_ATK_NAME_WITH_PREFIX2} a little bit!
+kept	ENG	src/battle_message.c	616	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} takes its toll!
+kept	ENG	src/battle_message.c	620	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY} healed it a little bit!
+kept	ENG	src/battle_message.c	644	gBattleStringsTable	This move effect is not done yet!\p
+kept	ENG	src/battle_message.c	647	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX} blew away Toxic Spikes!
+kept	ENG	src/battle_message.c	648	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX} blew away Sticky Web!
+kept	ENG	src/battle_message.c	649	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX} blew away Stealth Rock!
+kept	ENG	src/battle_message.c	683	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX} can use sound-based moves again!
+kept	ENG	src/battle_message.c	693	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX} cured {B_DEF_NAME_WITH_PREFIX2}'s problem!
+kept	ENG	src/battle_message.c	715	gBattleStringsTable	All screens on the field were cleansed!
+kept	ENG	src/battle_message.c	727	gBattleStringsTable	The {B_LAST_ITEM} attached itself to {B_ATK_NAME_WITH_PREFIX2}!
+kept	ENG	src/battle_message.c	796	gBattleStringsTable	{B_SCR_NAME_WITH_PREFIX}'s {B_SCR_ABILITY} prevents {B_DEF_NAME_WITH_PREFIX2}'s {B_DEF_ABILITY} from working!
+kept	MIXED	src/battle_message.c	808	gBattleStringsTable	{B_BUFF1}{B_TXT_EUNNEUN}\nPP가 회복되었다!
+kept	ENG	src/battle_message.c	864	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX} terastallized into the {B_BUFF1} type!
+kept	ENG	src/battle_message.c	872	gBattleStringsTable	{B_PLAYER_NAME} played the {B_LAST_ITEM}.\pNow, that's a catchy tune!
+kept	ENG	src/battle_message.c	873	gBattleStringsTable	{B_PLAYER_NAME} played the {B_LAST_ITEM}.
+kept	ENG	src/battle_message.c	874	gBattleStringsTable	The Pokémon hearing the flute awoke!
+kept	ENG	src/battle_message.c	876	gBattleStringsTable	It's hailing!
+kept	ENG	src/battle_message.c	883	gBattleStringsTable	Sleep Clause kept {B_DEF_NAME_WITH_PREFIX2} awake!
+kept	ENG	src/battle_message.c	889	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX} grew huge into its Dynamax form!
+kept	ENG	src/battle_message.c	890	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX} grew huge into its Gigantamax form!
+kept	ENG	src/battle_message.c	891	gBattleStringsTable	Time to Dynamax!
+kept	ENG	src/battle_message.c	892	gBattleStringsTable	Time to Gigantamax!
+kept	ENG	src/battle_message.c	897	gBattleStringsTable	{B_ATK_NAME_WITH_PREFIX} is too scared to move!
+kept	ENG	src/battle_message.c	898	gBattleStringsTable	GHOST: Get out…… Get out……
+kept	ENG	src/battle_message.c	899	gBattleStringsTable	SILPH SCOPE unveiled the GHOST's\nidentity!
+kept	ENG	src/battle_message.c	900	gBattleStringsTable	The GHOST was MAROWAK!\p
+kept	ENG	src/battle_message.c	902	gBattleStringsTable	{B_PLAYER_NAME} threw a ROCK\nat the {B_OPPONENT_MON1_NAME}!
+kept	ENG	src/battle_message.c	903	gBattleStringsTable	{B_PLAYER_NAME} threw some BAIT\nat the {B_OPPONENT_MON1_NAME}!
+kept	ENG	src/battle_message.c	904	gBattleStringsTable	{B_OPPONENT_MON1_NAME} is angry!
+kept	ENG	src/battle_message.c	905	gBattleStringsTable	{B_OPPONENT_MON1_NAME} is eating!
+kept	MIXED	src/battle_message.c	938	gBattleStringsTable	{B_LAST_ITEM}{B_TXT_EULREUL}\nPC로 보냈다!
+kept	MIXED	src/battle_message.c	1617	gRefereeStringsTable	심판: {B_PLAYER_MON1_NAME} VS {B_OPPONENT_MON1_NAME}\n승부! 시작---!!
+unknown	ENG	src/battle_z_move.c	105	sText_NoAdditionalEffect	No Additional Effect
+unknown	ENG	src/berry_blender.c	262	sBlenderOpponentsNames	MISTER
+unknown	ENG	src/berry_blender.c	263	sBlenderOpponentsNames	LADDIE
+unknown	ENG	src/berry_blender.c	264	sBlenderOpponentsNames	LASSIE
+unknown	ENG	src/berry_blender.c	267	sBlenderOpponentsNames	MISS
+unknown	ENG	src/berry_blender.c	903	sJPText_GoodTvReady	\nいいTVができました 
+unknown	ENG	src/berry_blender.c	904	sJPText_BadTvReady	\nダメTVができました 
+kept	ENG	src/berry_fix_program.c	41	sText_BerryProgramWillBeUpdatedPressA	The Berry Program on your POKéMON\nRuby/Sapphire Game Pak will be updated.\n{COLOR RED}{SHADOW LIGHT_RED}Press the A Button.
+kept	ENG	src/berry_fix_program.c	44	sText_EnsureGBAConnectionMatches	Please ensure the connection of your\nGame Boy Advance system matches this.\n{COLOR RED}{SHADOW LIGHT_RED}YES: Press the A Button.\nNO: Turn off the power and try again.
+kept	ENG	src/berry_fix_program.c	48	sText_TurnOffPowerHoldingStartSelect	Please turn on the power of POKéMON\nRuby/Sapphire while holding START and\nSELECT simultaneously. Then, ensure\nthe picture above appears.
+kept	ENG	src/berry_fix_program.c	52	sText_TransmittingPleaseWait	Transmitting. Please wait.\n{COLOR RED}{SHADOW LIGHT_RED}Please do not turn off the power or\nunplug the Game Boy Advance Game\nLink Cable.
+kept	ENG	src/berry_fix_program.c	55	sText_PleaseFollowInstructionsOnScreen	Please follow the instructions on your\nPOKéMON Ruby/Sapphire screen.
+kept	ENG	src/berry_fix_program.c	57	sText_TransmissionFailureTryAgain	Transmission failure.\n{COLOR RED}{SHADOW LIGHT_RED}Please try again.
+kept	MIXED	src/challenge_menu.c	379	sDesc_Sturdy	5세대 이후의 옹골참을 사용합니다.\nHP가 가득 차면 일격에 쓰러지지 않습니다.
+kept	MIXED	src/challenge_menu.c	382	sDesc_NewCitrus	3세대처럼 자뭉열매가\nHP를 30 회복합니다.
+kept	MIXED	src/challenge_menu.c	383	sDesc_NewCitrus	4세대 이후처럼 자뭉열매가\n최대 HP의 1/4을 회복합니다.
+kept	MIXED	src/challenge_menu.c	402	sDesc_SurvivePoison	독에 걸린 포켓몬은\n이동 중 HP가 다하면 쓰러집니다.
+kept	MIXED	src/challenge_menu.c	403	sDesc_SurvivePoison	독에 걸려도 이동 중에는\nHP가 1 남아 쓰러지지 않습니다.
+kept	MIXED	src/challenge_menu.c	909	sDesc_Deletion	쓰러진 포켓몬을 배틀 후 PC로 보냅니다.\n다시 데려올 수 없습니다.
+kept	MIXED	src/challenge_menu.c	913	sDesc_RareCandy	게임을 시작할 때 PC에\n무한 이상한사탕을 넣어둡니다.
+kept	ENG	src/contest.c	697	gContestCategoryInfo	shyness
+kept	ENG	src/contest.c	716	gContestCategoryInfo	anxiety
+kept	ENG	src/contest.c	735	gContestCategoryInfo	laziness
+kept	ENG	src/contest.c	754	gContestCategoryInfo	hesitancy
+kept	ENG	src/contest.c	773	gContestCategoryInfo	fear
+unknown	ENG	src/data/credits_hns.h	154	sCreditsText_Dialogue	Dialogue
+unknown	ENG	src/data/credits_hns.h	157	sCreditsText_SurfMons	Surfing Pokémon
+unknown	ENG	src/data/credits_hns.h	293	sCreditsText_ArtDirector	Art Director
+unknown	ENG	src/data/credits_hns.h	294	sCreditsText_BattleDirector	Battle Director
+unknown	ENG	src/data/credits_hns.h	295	sCreditsText_MainProgrammer	Main Programmer
+unknown	ENG	src/data/credits_hns.h	296	sCreditsText_BattleSystemPgrms	Battle System Programmers
+unknown	ENG	src/data/credits_hns.h	297	sCreditsText_FieldSystemPgrms	Field System Programmer
+unknown	ENG	src/data/credits_hns.h	299	sCreditsText_MainGraphicDesigner	Main Graphic Designer
+unknown	ENG	src/data/credits_hns.h	300	sCreditsText_GraphicDesigners	Graphic Designers
+unknown	ENG	src/data/credits_hns.h	302	sCreditsText_MusicComposition	Music Composition
+unknown	ENG	src/data/credits_hns.h	303	sCreditsText_SoundEffectsAndPkmnVoices	Sound Effects & POKéMON Voices
+unknown	ENG	src/data/credits_hns.h	304	sCreditsText_GameDesigners	Game Designers
+unknown	ENG	src/data/credits_hns.h	305	sCreditsText_ScenarioPlot	Scenario Plot
+unknown	ENG	src/data/credits_hns.h	306	sCreditsText_Scenario	Scenario
+unknown	ENG	src/data/credits_hns.h	307	sCreditsText_ScriptDesigners	Script Designers
+unknown	ENG	src/data/credits_hns.h	308	sCreditsText_MapDesigners	Map Designers
+unknown	ENG	src/data/credits_hns.h	309	sCreditsText_MapDataDesigners	Map Data Designers
+unknown	ENG	src/data/credits_hns.h	310	sCreditsText_ParametricDesigners	Parametric Designers
+unknown	ENG	src/data/credits_hns.h	313	sCreditsText_NCLProductTesting	NCL Product Testing
+unknown	ENG	src/data/credits_hns.h	315	sCreditsText_Coordinators	Coordinators
+unknown	ENG	src/data/credits_hns.h	318	sCreditsText_InfoSupervisors	Information Supervisors
+unknown	ENG	src/data/credits_hns.h	320	sCreditsText_BrailleCodeCheck	Braille Code Check
+unknown	ENG	src/data/credits_hns.h	321	sCreditsText_WorldDirector	World Director
+unknown	ENG	src/data/credits_hns.h	322	sCreditsText_BattleFrontierData	Battle Frontier Data
+unknown	ENG	src/data/credits_hns.h	324	sCreditsText_Artwork	Artwork
+unknown	ENG	src/data/credits_hns.h	325	sCreditsText_LeadProgrammer	Lead Programmer
+unknown	ENG	src/data/credits_hns.h	326	sCreditsText_LeadGraphicArtist	Lead Graphic Artist
+unknown	ENG	src/data/credits_hns.h	328	sCreditsText_JunichiMasuda	Junichi Masuda
+unknown	ENG	src/data/credits_hns.h	331	sCreditsText_TetsuyaWatanabe	Tetsuya Watanabe
+unknown	ENG	src/data/credits_hns.h	335	sCreditsText_KeitaKagaya	Keita Kagaya
+unknown	ENG	src/data/credits_hns.h	336	sCreditsText_YoshinoriMatsuda	Yoshinori Matsuda
+unknown	ENG	src/data/credits_hns.h	338	sCreditsText_MasaoTaya	Masao Taya
+unknown	ENG	src/data/credits_hns.h	339	sCreditsText_SatoshiNohara	Satoshi Nohara
+unknown	ENG	src/data/credits_hns.h	340	sCreditsText_TomomichiOhta	Tomomichi Ohta
+unknown	ENG	src/data/credits_hns.h	341	sCreditsText_MiyukiIwasawa	Miyuki Iwasawa
+unknown	ENG	src/data/credits_hns.h	342	sCreditsText_TakenoriOhta	Takenori Ohta
+unknown	ENG	src/data/credits_hns.h	354	sCreditsText_GoIchinose	Go Ichinose
+unknown	ENG	src/data/credits_hns.h	355	sCreditsText_MorikazuAoki	Morikazu Aoki
+unknown	ENG	src/data/credits_hns.h	356	sCreditsText_KojiNishino	Koji Nishino
+unknown	ENG	src/data/credits_hns.h	358	sCreditsText_TetsujiOhta	Tetsuji Ohta
+unknown	ENG	src/data/credits_hns.h	359	sCreditsText_HitomiSato	Hitomi Sato
+unknown	ENG	src/data/credits_hns.h	360	sCreditsText_TakeshiKawachimaru	Takeshi Kawachimaru
+unknown	ENG	src/data/credits_hns.h	361	sCreditsText_TeruyukiShimoyamada	Teruyuki Shimoyamada
+unknown	ENG	src/data/credits_hns.h	362	sCreditsText_ShigeruOhmori	Shigeru Ohmori
+unknown	ENG	src/data/credits_hns.h	363	sCreditsText_TadashiTakahashi	Tadashi Takahashi
+unknown	ENG	src/data/credits_hns.h	364	sCreditsText_ToshinobuMatsumiya	Toshinobu Matsumiya
+unknown	ENG	src/data/credits_hns.h	365	sCreditsText_AkihitoTomisawa	Akihito Tomisawa
+unknown	ENG	src/data/credits_hns.h	366	sCreditsText_HirokiEnomoto	Hiroki Enomoto
+unknown	ENG	src/data/credits_hns.h	367	sCreditsText_KazuyukiTerada	Kazuyuki Terada
+unknown	ENG	src/data/credits_hns.h	368	sCreditsText_YuriSakurai	Yuri Sakurai
+unknown	ENG	src/data/credits_hns.h	369	sCreditsText_HiromiSagawa	Hiromi Sagawa
+unknown	ENG	src/data/credits_hns.h	370	sCreditsText_KenjiTominaga	Kenji Tominaga
+unknown	ENG	src/data/credits_hns.h	371	sCreditsText_YoshioTajiri	Yoshio Tajiri
+unknown	ENG	src/data/credits_hns.h	372	sCreditsText_TeikoSasaki	Teiko Sasaki
+unknown	ENG	src/data/credits_hns.h	373	sCreditsText_SachikoHamano	Sachiko Hamano
+unknown	ENG	src/data/credits_hns.h	374	sCreditsText_ChieMatsumiya	Chie Matsumiya
+unknown	ENG	src/data/credits_hns.h	375	sCreditsText_AkikoShinozaki	Akiko Shinozaki
+unknown	ENG	src/data/credits_hns.h	376	sCreditsText_AstukoFujii	Astuko Fujii
+unknown	ENG	src/data/credits_hns.h	377	sCreditsText_NozomuSaito	Nozomu Saito
+unknown	ENG	src/data/credits_hns.h	378	sCreditsText_KenkichiToyama	Kenkichi Toyama
+unknown	ENG	src/data/credits_hns.h	379	sCreditsText_SuguruNakatsui	Suguru Nakatsui
+unknown	ENG	src/data/credits_hns.h	380	sCreditsText_YumiFunasaka	Yumi Funasaka
+unknown	ENG	src/data/credits_hns.h	381	sCreditsText_NaokoYanase	Naoko Yanase
+unknown	ENG	src/data/credits_hns.h	382	sCreditsText_NCLSuperMarioClub	NCL Super Mario Club
+unknown	ENG	src/data/credits_hns.h	383	sCreditsText_AtsushiTada	Atsushi Tada
+unknown	ENG	src/data/credits_hns.h	384	sCreditsText_TakahiroOhnishi	Takahiro Ohnishi
+unknown	ENG	src/data/credits_hns.h	385	sCreditsText_NorihideOkamura	Norihide Okamura
+unknown	ENG	src/data/credits_hns.h	387	sCreditsText_HiroyukiUesugi	Hiroyuki Uesugi
+unknown	ENG	src/data/credits_hns.h	390	sCreditsText_MichikoTakizawa	Michiko Takizawa
+unknown	ENG	src/data/credits_hns.h	391	sCreditsText_MakikoTakada	Makiko Takada
+unknown	ENG	src/data/credits_hns.h	392	sCreditsText_TakanaoKondo	Takanao Kondo
+unknown	ENG	src/data/credits_hns.h	393	sCreditsText_AiMashima	Ai Mashima
+unknown	ENG	src/data/credits_hns.h	395	sCreditsText_TakehiroIzushi	Takehiro Izushi
+unknown	ENG	src/data/credits_hns.h	397	sCreditsText_KyokoWatanabe	Kyoko Watanabe
+unknown	ENG	src/data/credits_hns.h	398	sCreditsText_TakaoNakano	Takao Nakano
+unknown	ENG	src/data/credits_hns.h	403	sCreditsText_KazuyaSuyama	Kazuya Suyama
+unknown	ENG	src/data/credits_hns.h	405	sCreditsText_JapanBrailleLibrary	Japan Braille Library
+unknown	ENG	src/data/credits_hns.h	406	sCreditsText_TomotakaKomura	Tomotaka Komura
+unknown	ENG	src/data/credits_hns.h	407	sCreditsText_MikikoOhhashi	Mikiko Ohhashi
+unknown	ENG	src/data/credits_hns.h	409	sCreditsText_KenjiroIto	Kenjiro Ito
+unknown	ENG	src/data/credits_hns.h	410	sCreditsText_RuiKawaguchi	Rui Kawaguchi
+unknown	ENG	src/data/credits_hns.h	411	sCreditsText_ShunsukeKohori	Shunsuke Kohori
+unknown	ENG	src/data/credits_hns.h	412	sCreditsText_SachikoNakamichi	Sachiko Nakamichi
+unknown	ENG	src/data/credits_hns.h	413	sCreditsText_FujikoNomura	Fujiko Nomura
+unknown	ENG	src/data/credits_hns.h	414	sCreditsText_KazukiYoshihara	Kazuki Yoshihara
+unknown	ENG	src/data/credits_hns.h	415	sCreditsText_RetsujiNomoto	Retsuji Nomoto
+unknown	ENG	src/data/credits_hns.h	420	sCreditsText_Translator	Translator
+unknown	ENG	src/data/credits_hns.h	421	sCreditsText_TextEditor	Text Editor
+unknown	ENG	src/data/credits_hns.h	422	sCreditsText_NCLCoordinator	NCL Coordinator
+unknown	ENG	src/data/credits_hns.h	425	sCreditsText_HideyukiNakajima	Hideyuki Nakajima
+unknown	ENG	src/data/credits_hns.h	426	sCreditsText_HidenoriSaeki	Hidenori Saeki
+unknown	ENG	src/data/credits_hns.h	427	sCreditsText_YokoWatanabe	Yoko Watanabe
+unknown	ENG	src/data/credits_hns.h	428	sCreditsText_SakaeKimura	Sakae Kimura
+unknown	ENG	src/data/credits_hns.h	429	sCreditsText_ChiakiShinkai	Chiaki Shinkai
+unknown	ENG	src/data/credits_hns.h	431	sCreditsText_NobOgasawara	Nob Ogasawara
+unknown	ENG	src/data/credits_hns.h	432	sCreditsText_TeresaLillygren	Teresa Lillygren
+unknown	ENG	src/data/credits_hns.h	438	sCreditsText_NationalFederationBlind	National Federation of the Blind
+unknown	ENG	src/data/credits_hns.h	439	sCreditsText_PatriciaAMaurer	Patricia A. Maurer
+unknown	ENG	src/data/credits_hns.h	440	sCreditsText_EuropeanBlindUnion	European Blind Union
+unknown	ENG	src/data/credits_hns.h	441	sCreditsText_AustralianBrailleAuthority	Australian Braille Authority
+unknown	ENG	src/data/credits_hns.h	442	sCreditsText_RoyalNewZealandFederationBlind	Royal New Zealand Federation for the Blind
+unknown	ENG	src/data/credits_hns.h	443	sCreditsText_MotoyasuTojima	Motoyasu Tojima
+unknown	ENG	src/data/credits_hns.h	444	sCreditsText_NicolaPrattBarlow	Nicola Pratt-Barlow
+unknown	ENG	src/data/credits_hns.h	445	sCreditsText_ShellieDow	Shellie Dow
+unknown	ENG	src/debug.c	476	sDebugText_Colored_True	{COLOR GREEN}TRUE
+unknown	ENG	src/debug.c	477	sDebugText_Colored_False	{COLOR RED}FALSE
+unknown	ENG	src/debug.c	480	sDebugText_Continue	Continue…
+kept	ENG	src/debug.c	491	gDayNameStringsTable	Sunday
+kept	ENG	src/debug.c	492	gDayNameStringsTable	Monday
+kept	ENG	src/debug.c	493	gDayNameStringsTable	Tuesday
+kept	ENG	src/debug.c	494	gDayNameStringsTable	Wednesday
+kept	ENG	src/debug.c	495	gDayNameStringsTable	Thursday
+kept	ENG	src/debug.c	496	gDayNameStringsTable	Friday
+kept	ENG	src/debug.c	497	gDayNameStringsTable	Saturday
+kept	ENG	src/debug.c	501	gTimeOfDayStringsTable	Morning
+kept	ENG	src/debug.c	502	gTimeOfDayStringsTable	Day
+kept	ENG	src/debug.c	503	gTimeOfDayStringsTable	Evening
+kept	ENG	src/debug.c	504	gTimeOfDayStringsTable	Night
+unknown	ENG	src/debug.c	510	gFollowerNPCStringsTable	Brendan
+unknown	ENG	src/debug.c	511	gFollowerNPCStringsTable	May
+unknown	ENG	src/debug.c	512	gFollowerNPCStringsTable	Steven
+unknown	ENG	src/debug.c	513	gFollowerNPCStringsTable	Wally
+unknown	ENG	src/debug.c	514	gFollowerNPCStringsTable	Red
+unknown	ENG	src/debug.c	515	gFollowerNPCStringsTable	Leaf
+kept	ENG	src/debug.c	602	sDebugMenu_Actions_TimeMenu	Get time…
+kept	ENG	src/debug.c	603	sDebugMenu_Actions_TimeMenu	Get time of day…
+kept	ENG	src/debug.c	604	sDebugMenu_Actions_TimeMenu	Set time of day…
+kept	ENG	src/debug.c	605	sDebugMenu_Actions_TimeMenu	Set weekday…
+kept	ENG	src/debug.c	606	sDebugMenu_Actions_TimeMenu	Redo daily events
+kept	ENG	src/debug.c	607	sDebugMenu_Actions_TimeMenu	Check wall clock…
+kept	ENG	src/debug.c	608	sDebugMenu_Actions_TimeMenu	Set wall clock…
+kept	ENG	src/debug.c	614	sDebugMenu_Actions_BerryFunctions	Clear map trees
+kept	ENG	src/debug.c	615	sDebugMenu_Actions_BerryFunctions	Ready map trees
+kept	ENG	src/debug.c	616	sDebugMenu_Actions_BerryFunctions	Grow map trees
+kept	ENG	src/debug.c	617	sDebugMenu_Actions_BerryFunctions	Give map trees pests
+kept	ENG	src/debug.c	618	sDebugMenu_Actions_BerryFunctions	Give map trees weeds
+kept	ENG	src/debug.c	624	sDebugMenu_Actions_FollowerNPCMenu	Create Follower
+kept	ENG	src/debug.c	625	sDebugMenu_Actions_FollowerNPCMenu	Destroy Follower
+kept	ENG	src/debug.c	631	sDebugMenu_Actions_Utilities	Fly to map…
+kept	ENG	src/debug.c	632	sDebugMenu_Actions_Utilities	Warp to map warp…
+kept	ENG	src/debug.c	633	sDebugMenu_Actions_Utilities	Set weather…
+kept	ENG	src/debug.c	634	sDebugMenu_Actions_Utilities	Font Test…
+kept	ENG	src/debug.c	635	sDebugMenu_Actions_Utilities	Time Functions…
+kept	ENG	src/debug.c	636	sDebugMenu_Actions_Utilities	Watch credits…
+kept	ENG	src/debug.c	637	sDebugMenu_Actions_Utilities	Cheat start
+kept	ENG	src/debug.c	638	sDebugMenu_Actions_Utilities	Berry Functions…
+kept	ENG	src/debug.c	639	sDebugMenu_Actions_Utilities	EWRAM Counters…
+kept	ENG	src/debug.c	640	sDebugMenu_Actions_Utilities	Follower NPC…
+kept	ENG	src/debug.c	641	sDebugMenu_Actions_Utilities	Test Species Randomizer
+kept	ENG	src/debug.c	642	sDebugMenu_Actions_Utilities	Test Item Randomizer
+kept	ENG	src/debug.c	643	sDebugMenu_Actions_Utilities	Wally Tutorial
+kept	ENG	src/debug.c	644	sDebugMenu_Actions_Utilities	Steven Multi
+kept	ENG	src/debug.c	645	sDebugMenu_Actions_Utilities	Lance Multi
+kept	ENG	src/debug.c	646	sDebugMenu_Actions_Utilities	Silver Multi
+kept	ENG	src/debug.c	652	sDebugMenu_Actions_PCBag_Fill	Fill PC Boxes Fast
+kept	ENG	src/debug.c	653	sDebugMenu_Actions_PCBag_Fill	Fill PC Boxes Slow (LAG!)
+kept	ENG	src/debug.c	654	sDebugMenu_Actions_PCBag_Fill	Fill PC Items
+kept	ENG	src/debug.c	655	sDebugMenu_Actions_PCBag_Fill	Fill Pocket Items
+kept	ENG	src/debug.c	656	sDebugMenu_Actions_PCBag_Fill	Fill Pocket Poké Balls
+kept	ENG	src/debug.c	657	sDebugMenu_Actions_PCBag_Fill	Fill Pocket TMHM
+kept	ENG	src/debug.c	658	sDebugMenu_Actions_PCBag_Fill	Fill Pocket Berries
+kept	ENG	src/debug.c	659	sDebugMenu_Actions_PCBag_Fill	Fill Pocket Key Items
+kept	ENG	src/debug.c	665	sDebugMenu_Actions_PCBag	Access PC
+kept	ENG	src/debug.c	666	sDebugMenu_Actions_PCBag	Fill…
+kept	ENG	src/debug.c	667	sDebugMenu_Actions_PCBag	Clear Bag
+kept	ENG	src/debug.c	668	sDebugMenu_Actions_PCBag	Clear Storage Boxes
+kept	ENG	src/debug.c	674	sDebugMenu_Actions_EditPokemon	Inflict Status1
+kept	ENG	src/debug.c	675	sDebugMenu_Actions_EditPokemon	Faint Pokemon
+kept	ENG	src/debug.c	676	sDebugMenu_Actions_EditPokemon	Set Hidden Nature
+kept	ENG	src/debug.c	677	sDebugMenu_Actions_EditPokemon	Set Friendship
+kept	ENG	src/debug.c	678	sDebugMenu_Actions_EditPokemon	Set Ability
+kept	ENG	src/debug.c	684	sDebugMenu_Actions_Party	Move Relearner
+kept	ENG	src/debug.c	685	sDebugMenu_Actions_Party	Hatch an Egg
+kept	ENG	src/debug.c	686	sDebugMenu_Actions_Party	Heal party
+kept	ENG	src/debug.c	687	sDebugMenu_Actions_Party	Edit Pokemon
+kept	ENG	src/debug.c	688	sDebugMenu_Actions_Party	Check EVs
+kept	ENG	src/debug.c	689	sDebugMenu_Actions_Party	Check IVs
+kept	ENG	src/debug.c	690	sDebugMenu_Actions_Party	Give Pokerus
+kept	ENG	src/debug.c	691	sDebugMenu_Actions_Party	Clear Pokerus
+kept	ENG	src/debug.c	692	sDebugMenu_Actions_Party	Clear Party
+kept	ENG	src/debug.c	693	sDebugMenu_Actions_Party	Set Party
+kept	ENG	src/debug.c	694	sDebugMenu_Actions_Party	Start Debug Battle
+kept	ENG	src/debug.c	700	sDebugMenu_Actions_Give	Give item XYZ…
+kept	ENG	src/debug.c	701	sDebugMenu_Actions_Give	Pokémon (Basic)
+kept	ENG	src/debug.c	702	sDebugMenu_Actions_Give	Pokémon (Complex)
+kept	ENG	src/debug.c	703	sDebugMenu_Actions_Give	Give Egg
+kept	ENG	src/debug.c	704	sDebugMenu_Actions_Give	Give Decoration…
+kept	ENG	src/debug.c	705	sDebugMenu_Actions_Give	Max Money
+kept	ENG	src/debug.c	706	sDebugMenu_Actions_Give	Max Coins
+kept	ENG	src/debug.c	707	sDebugMenu_Actions_Give	Max Battle Points
+kept	ENG	src/debug.c	708	sDebugMenu_Actions_Give	Daycare Egg
+kept	ENG	src/debug.c	714	sDebugMenu_Actions_Player	Player name
+kept	ENG	src/debug.c	715	sDebugMenu_Actions_Player	Toggle gender
+kept	ENG	src/debug.c	716	sDebugMenu_Actions_Player	New Trainer ID
+kept	ENG	src/debug.c	722	sDebugMenu_Actions_Scripts	Script 1
+kept	ENG	src/debug.c	723	sDebugMenu_Actions_Scripts	Script 2
+kept	ENG	src/debug.c	724	sDebugMenu_Actions_Scripts	Script 3
+kept	ENG	src/debug.c	725	sDebugMenu_Actions_Scripts	Script 4
+kept	ENG	src/debug.c	726	sDebugMenu_Actions_Scripts	Script 5
+kept	ENG	src/debug.c	727	sDebugMenu_Actions_Scripts	Script 6
+kept	ENG	src/debug.c	728	sDebugMenu_Actions_Scripts	Script 7
+kept	ENG	src/debug.c	729	sDebugMenu_Actions_Scripts	Script 8
+kept	ENG	src/debug.c	735	sDebugMenu_Actions_Trainers	Choose trainer from map
+kept	ENG	src/debug.c	736	sDebugMenu_Actions_Trainers	Trainer 1: {STR_VAR_1}
+kept	ENG	src/debug.c	737	sDebugMenu_Actions_Trainers	Trainer 2: {STR_VAR_1}
+kept	ENG	src/debug.c	738	sDebugMenu_Actions_Trainers	Partner: {STR_VAR_1}
+kept	ENG	src/debug.c	739	sDebugMenu_Actions_Trainers	Double Battle: {STR_VAR_1}
+kept	ENG	src/debug.c	740	sDebugMenu_Actions_Trainers	Matches {STR_VAR_1}/{STR_VAR_2}
+kept	ENG	src/debug.c	741	sDebugMenu_Actions_Trainers	Rematch Ready {STR_VAR_1}
+kept	ENG	src/debug.c	742	sDebugMenu_Actions_Trainers	Try Battle
+kept	ENG	src/debug.c	743	sDebugMenu_Actions_Trainers	Recharge VS Seeker
+kept	ENG	src/debug.c	749	sDebugMenu_Actions_MassOutbreak	Set Static Outbreak
+kept	ENG	src/debug.c	750	sDebugMenu_Actions_MassOutbreak	Clear Active Outbreak
+kept	ENG	src/debug.c	751	sDebugMenu_Actions_MassOutbreak	Species: {STR_VAR_1}
+kept	ENG	src/debug.c	752	sDebugMenu_Actions_MassOutbreak	Map: {STR_VAR_1}
+kept	ENG	src/debug.c	753	sDebugMenu_Actions_MassOutbreak	Level: {STR_VAR_1}
+kept	ENG	src/debug.c	754	sDebugMenu_Actions_MassOutbreak	Moves
+kept	ENG	src/debug.c	755	sDebugMenu_Actions_MassOutbreak	Probability: {STR_VAR_1}
+kept	ENG	src/debug.c	756	sDebugMenu_Actions_MassOutbreak	Days Left: {STR_VAR_1}
+kept	ENG	src/debug.c	757	sDebugMenu_Actions_MassOutbreak	Set Dynamic Outbreak
+kept	ENG	src/debug.c	763	sDebugMenu_Actions_Encounters	Mass outbreak…
+kept	ENG	src/debug.c	769	sDebugMenu_Actions_Sound	SFX…
+kept	ENG	src/debug.c	770	sDebugMenu_Actions_Sound	Music…
+kept	ENG	src/debug.c	776	sDebugMenu_Actions_ROMInfo2	Save Block space
+kept	ENG	src/debug.c	777	sDebugMenu_Actions_ROMInfo2	ROM space
+kept	ENG	src/debug.c	778	sDebugMenu_Actions_ROMInfo2	Expansion Version
+kept	ENG	src/debug.c	784	sDebugMenu_Actions_Flags	Set Flag XYZ…
+kept	ENG	src/debug.c	785	sDebugMenu_Actions_Flags	Set Var XYZ…
+kept	ENG	src/debug.c	786	sDebugMenu_Actions_Flags	Pokédex Flags All
+kept	ENG	src/debug.c	787	sDebugMenu_Actions_Flags	Pokédex Flags Reset
+kept	ENG	src/debug.c	788	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}Pokédex
+kept	ENG	src/debug.c	789	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}National Dex
+kept	ENG	src/debug.c	790	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}PokéNav
+kept	ENG	src/debug.c	791	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}Match Call
+kept	ENG	src/debug.c	792	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}Running Shoes
+kept	ENG	src/debug.c	793	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}Fly Flags
+kept	ENG	src/debug.c	794	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}All badges
+kept	ENG	src/debug.c	795	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}Game clear
+kept	ENG	src/debug.c	796	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}Frontier Pass
+kept	ENG	src/debug.c	797	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}Collision OFF
+kept	ENG	src/debug.c	798	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}Encounter OFF
+kept	ENG	src/debug.c	799	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}Trainer See OFF
+kept	ENG	src/debug.c	800	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}Catching OFF
+kept	ENG	src/debug.c	801	sDebugMenu_Actions_Flags	Toggle {STR_VAR_1}Bag Use OFF
+kept	ENG	src/debug.c	807	sDebugMenu_Actions_BagUse_Options	No Bag: {STR_VAR_1}Inactive
+kept	ENG	src/debug.c	808	sDebugMenu_Actions_BagUse_Options	No Bag: {STR_VAR_1}VS Trainers
+kept	ENG	src/debug.c	809	sDebugMenu_Actions_BagUse_Options	No Bag: {STR_VAR_1}Active
+kept	ENG	src/debug.c	810	sDebugMenu_Actions_BagUse_Options	No Bag: {STR_VAR_1}Invalid value
+kept	ENG	src/debug.c	815	sDebugMenu_Actions_Main	Utilities…
+kept	ENG	src/debug.c	816	sDebugMenu_Actions_Main	PC/Bag…
+kept	ENG	src/debug.c	817	sDebugMenu_Actions_Main	Party…
+kept	ENG	src/debug.c	818	sDebugMenu_Actions_Main	Give X…
+kept	ENG	src/debug.c	819	sDebugMenu_Actions_Main	Player…
+kept	ENG	src/debug.c	820	sDebugMenu_Actions_Main	Scripts…
+kept	ENG	src/debug.c	821	sDebugMenu_Actions_Main	Trainers…
+kept	ENG	src/debug.c	822	sDebugMenu_Actions_Main	Encounters…
+kept	ENG	src/debug.c	823	sDebugMenu_Actions_Main	Flags & Vars…
+kept	ENG	src/debug.c	824	sDebugMenu_Actions_Main	Sound…
+kept	ENG	src/debug.c	825	sDebugMenu_Actions_Main	ROM Info…
+kept	ENG	src/debug.c	826	sDebugMenu_Actions_Main	Cancel
+kept	ENG	src/debug.c	1222	Debug_GenerateListTrainerMenu	None
+kept	ENG	src/debug.c	1228	Debug_GenerateListTrainerMenu	None
+kept	ENG	src/debug.c	1234	Debug_GenerateListTrainerMenu	{COLOR GREEN} TRUE
+kept	ENG	src/debug.c	1236	Debug_GenerateListTrainerMenu	{COLOR RED} FALSE
+kept	ENG	src/debug.c	1265	Debug_GenerateListTrainerMenu	{COLOR GREEN} TRUE
+kept	ENG	src/debug.c	1267	Debug_GenerateListTrainerMenu	{COLOR RED} FALSE
+kept	ENG	src/debug.c	2129	Debug_Display_RandomizerArg	Arg {STR_VAR_1}: {STR_VAR_2}\n{CLEAR_TO 90}\n\n{STR_VAR_3}{CLEAR_TO 90}
+kept	ENG	src/debug.c	2184	Debug_Display_RandomizerOptionsId	Options ID: {STR_VAR_1}\n{CLEAR_TO 90}\n\n{STR_VAR_3}{CLEAR_TO 90}
+kept	ENG	src/debug.c	2313	Debug_Display_LocalTrainer	Not a Trainer
+kept	ENG	src/debug.c	2319	Debug_Display_LocalTrainer	Local ID: {STR_VAR_3}\n{STR_VAR_1}{CLEAR_TO 90}\n\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	2435	Debug_Display_TrainerID	None
+kept	ENG	src/debug.c	2441	Debug_Display_TrainerID	ID: {STR_VAR_3}\n{STR_VAR_1}{CLEAR_TO 90}\n\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	2647	Debug_Display_MassOutbreakId	ID: {STR_VAR_1}\n{STR_VAR_2}{CLEAR_TO 90}\n\n{STR_VAR_3}{CLEAR_TO 90}
+kept	ENG	src/debug.c	2931	Debug_Display_Probability	Probability:{CLEAR_TO 90}\n{STR_VAR_1}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	2985	Debug_Display_OutbreakDaysLeft	Days Left:{CLEAR_TO 90}\n{STR_VAR_1}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	3064	Debug_Display_FlagInfo	Flag: {STR_VAR_1}{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}\n{STR_VAR_3}
+kept	ENG	src/debug.c	3529	Debug_Display_ItemInfo	 None
+kept	ENG	src/debug.c	3535	Debug_Display_ItemInfo	Item ID: {STR_VAR_3}\n{STR_VAR_1}{CLEAR_TO 90}\n\n{STR_VAR_2}
+kept	ENG	src/debug.c	3582	Debug_Display_ItemQuantity	Quantity:{CLEAR_TO 90}\n{STR_VAR_1}{CLEAR_TO 90}\n\n{STR_VAR_2}
+kept	ENG	src/debug.c	3682	Debug_Display_SpeciesInfo	Species Disabled
+kept	ENG	src/debug.c	3691	Debug_Display_SpeciesInfo	Species: {STR_VAR_3}\n{STR_VAR_1}{CLEAR_TO 90}\n\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	3826	Debug_Display_Level	Level:{CLEAR_TO 90}\n{STR_VAR_1}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	3901	Debug_Display_Gender	FEMALE
+kept	ENG	src/debug.c	3904	Debug_Display_Gender	MALE
+kept	ENG	src/debug.c	3907	Debug_Display_Gender	GENDERLESS
+kept	ENG	src/debug.c	3914	Debug_Display_Gender	Gender Value: {STR_VAR_3}{CLEAR_TO 90}\n{STR_VAR_1}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	3993	Debug_Display_Nature	Random
+kept	ENG	src/debug.c	3996	Debug_Display_Nature	Nature ID: {STR_VAR_3}{CLEAR_TO 90}\n{STR_VAR_1}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	4043	Debug_Display_Ability	Ability Num: {STR_VAR_3}{CLEAR_TO 90}\n{STR_VAR_1}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	4098	Debug_Display_TeraType	Tera Type: {STR_VAR_3}{CLEAR_TO 90}\n{STR_VAR_1}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}
+kept	ENG	src/debug.c	4159	Debug_Display_DynamaxLevel	Dmax Lvl:{CLEAR_TO 90}\n{STR_VAR_1}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{STR_VAR_2}{CLEAR_TO 90}
+unknown	ENG	src/debug.c	4207	Debug_Display_GigantamaxFactor	Gmax Factor:{CLEAR_TO 90}\n   {STR_VAR_2}{CLEAR_TO 90}\n{CLEAR_TO 90}\n{CLEAR_TO 90}
+kept	ENG	src/debug.c	4342	Debug_Display_MoveInfo	Default
+kept	ENG	src/debug.c	4347	Debug_Display_MoveInfo	Move 
+kept	ENG	src/debug.c	4601	Debug_Display_DecorationInfo	Decor ID: {STR_VAR_3}\n{STR_VAR_1}{CLEAR_TO 90}\n\n{STR_VAR_2}
+kept	ENG	src/debug.c	6010	Debug_Display_FriendshipInfo	Friendship:\n{STR_VAR_1} {RIGHT_ARROW} {STR_VAR_2}\n\n{STR_VAR_3}
+kept	ENG	src/debug.c	6068	Debug_Display_PokerusDaysLeftInfo	Inactive
+kept	ENG	src/debug.c	6070	Debug_Display_PokerusDaysLeftInfo	No Pokerus
+kept	ENG	src/debug.c	6074	Debug_Display_PokerusDaysLeftInfo	Days Left:\n{STR_VAR_1}\n{STR_VAR_2}{CLEAR_TO 90}\n{STR_VAR_3}
+kept	ENG	src/debug.c	6107	Debug_Display_PokerusStrainInfo	Strain:\n{STR_VAR_1}\n\n{STR_VAR_3}
+kept	ENG	src/data/debug_trainers.party	21	sDebugTrainers	Buffie
+kept	ENG	src/data/debug_trainers.party	50	sDebugTrainers	Buffie
+kept	MIXED	src/data/decoration/header.h	596	gDecorations	진짜와 꼭 닮게 만들어진\n장난감 TV
+kept	MIXED	src/data/decoration/header.h	609	gDecorations	도토링을 모델로 하여\n만들어진 장난감 TV
+kept	MIXED	src/data/decoration/header.h	622	gDecorations	에나비를 모델로 하여\n만들어진 장난감 TV
+unknown	ENG	src/dexnav.c	185	sText_DexNav_CaptureToSee	Capture first!
+unknown	ENG	src/dexnav.c	186	sText_DexNav_PressRToRegister	R TO REGISTER!
+unknown	ENG	src/dexnav.c	187	sText_DexNav_SearchForRegisteredSpecies	Search {STR_VAR_1}
+unknown	ENG	src/dexnav.c	188	sText_DexNav_NotFoundHere	This Pokémon cannot be found here!
+unknown	ENG	src/dexnav.c	194	sText_StartExit	{START_BUTTON} EXIT
+unknown	ENG	src/dodrio_berry_picking.c	3065	sText_Letters	ABCDEFG
+kept	ENG	src/data/easy_chat/easy_chat_group_lifestyle.h	166	gEasyChatGroup_Lifestyle	TV
+kept	ENG	src/data/easy_chat/easy_chat_group_hobbies.h	100	gEasyChatGroup_Hobbies	RPG
+kept	ENG	src/data/easy_chat/easy_chat_group_hobbies.h	226	gEasyChatGroup_Hobbies	PC
+kept	ENG	src/data/speaker_names.h	3	gSpeakerNamesTable	MOM
+kept	ENG	src/field_screen_effect.c	1485	Task_RushInjuredPokemonToCenter	PROF. OAK
+kept	ENG	src/field_screen_effect.c	1487	Task_RushInjuredPokemonToCenter	PROF. BIRCH
+kept	ENG	src/field_specials.c	2552	sScrollableMultichoiceOptions	BLUE FLUTE
+kept	ENG	src/field_specials.c	2553	sScrollableMultichoiceOptions	YELLOW FLUTE
+kept	ENG	src/field_specials.c	2554	sScrollableMultichoiceOptions	RED FLUTE
+kept	ENG	src/field_specials.c	2555	sScrollableMultichoiceOptions	WHITE FLUTE
+kept	ENG	src/field_specials.c	2556	sScrollableMultichoiceOptions	BLACK FLUTE
+kept	ENG	src/field_specials.c	2557	sScrollableMultichoiceOptions	PRETTY CHAIR
+kept	ENG	src/field_specials.c	2558	sScrollableMultichoiceOptions	PRETTY DESK
+kept	ENG	src/field_specials.c	2563	sScrollableMultichoiceOptions	0 pts
+kept	ENG	src/field_specials.c	2564	sScrollableMultichoiceOptions	10 pts
+kept	ENG	src/field_specials.c	2565	sScrollableMultichoiceOptions	20 pts
+kept	ENG	src/field_specials.c	2566	sScrollableMultichoiceOptions	30 pts
+kept	ENG	src/field_specials.c	2567	sScrollableMultichoiceOptions	40 pts
+kept	ENG	src/field_specials.c	2568	sScrollableMultichoiceOptions	50 pts
+kept	ENG	src/field_specials.c	2569	sScrollableMultichoiceOptions	60 pts
+kept	ENG	src/field_specials.c	2570	sScrollableMultichoiceOptions	70 pts
+kept	ENG	src/field_specials.c	2571	sScrollableMultichoiceOptions	80 pts
+kept	ENG	src/field_specials.c	2572	sScrollableMultichoiceOptions	90 pts
+kept	ENG	src/field_specials.c	2573	sScrollableMultichoiceOptions	100 pts
+kept	ENG	src/field_specials.c	2578	sScrollableMultichoiceOptions	KISS POSTER{CLEAR_TO 94}16BP
+kept	ENG	src/field_specials.c	2579	sScrollableMultichoiceOptions	KISS CUSHION{CLEAR_TO 94}32BP
+kept	ENG	src/field_specials.c	2580	sScrollableMultichoiceOptions	SMOOCHUM DOLL{CLEAR_TO 94}32BP
+kept	ENG	src/field_specials.c	2581	sScrollableMultichoiceOptions	TOGEPI DOLL{CLEAR_TO 94}48BP
+kept	ENG	src/field_specials.c	2582	sScrollableMultichoiceOptions	MEOWTH DOLL{CLEAR_TO 94}48BP
+kept	ENG	src/field_specials.c	2583	sScrollableMultichoiceOptions	CLEFAIRY DOLL{CLEAR_TO 94}48BP
+kept	ENG	src/field_specials.c	2584	sScrollableMultichoiceOptions	DITTO DOLL{CLEAR_TO 94}48BP
+kept	ENG	src/field_specials.c	2585	sScrollableMultichoiceOptions	CYNDAQUIL DOLL{CLEAR_TO 94}80BP
+kept	ENG	src/field_specials.c	2586	sScrollableMultichoiceOptions	CHIKORITA DOLL{CLEAR_TO 94}80BP
+kept	ENG	src/field_specials.c	2587	sScrollableMultichoiceOptions	TOTODILE DOLL{CLEAR_TO 94}80BP
+kept	ENG	src/field_specials.c	2592	sScrollableMultichoiceOptions	LAPRAS DOLL{CLEAR_TO 88}128BP
+kept	ENG	src/field_specials.c	2593	sScrollableMultichoiceOptions	SNORLAX DOLL{CLEAR_TO 88}128BP
+kept	ENG	src/field_specials.c	2594	sScrollableMultichoiceOptions	VENUSAUR DOLL{CLEAR_TO 88}256BP
+kept	ENG	src/field_specials.c	2595	sScrollableMultichoiceOptions	CHARIZARD DOLL{CLEAR_TO 88}256BP
+kept	ENG	src/field_specials.c	2596	sScrollableMultichoiceOptions	BLASTOISE DOLL{CLEAR_TO 88}256BP
+kept	ENG	src/field_specials.c	2601	sScrollableMultichoiceOptions	PROTEIN{CLEAR_TO 100}1BP
+kept	ENG	src/field_specials.c	2602	sScrollableMultichoiceOptions	CALCIUM{CLEAR_TO 100}1BP
+kept	ENG	src/field_specials.c	2603	sScrollableMultichoiceOptions	IRON{CLEAR_TO 100}1BP
+kept	ENG	src/field_specials.c	2604	sScrollableMultichoiceOptions	ZINC{CLEAR_TO 100}1BP
+kept	ENG	src/field_specials.c	2605	sScrollableMultichoiceOptions	CARBOS{CLEAR_TO 100}1BP
+kept	ENG	src/field_specials.c	2606	sScrollableMultichoiceOptions	HP UP{CLEAR_TO 100}1BP
+kept	ENG	src/field_specials.c	2611	sScrollableMultichoiceOptions	LEFTOVERS{CLEAR_TO 94}48BP
+kept	ENG	src/field_specials.c	2612	sScrollableMultichoiceOptions	WHITE HERB{CLEAR_TO 94}48BP
+kept	ENG	src/field_specials.c	2613	sScrollableMultichoiceOptions	QUICK CLAW{CLEAR_TO 94}48BP
+kept	ENG	src/field_specials.c	2614	sScrollableMultichoiceOptions	MENTAL HERB{CLEAR_TO 94}48BP
+kept	ENG	src/field_specials.c	2615	sScrollableMultichoiceOptions	BRIGHTPOWDER{CLEAR_TO 94}64BP
+kept	ENG	src/field_specials.c	2616	sScrollableMultichoiceOptions	CHOICE BAND{CLEAR_TO 94}64BP
+kept	ENG	src/field_specials.c	2617	sScrollableMultichoiceOptions	KING'S ROCK{CLEAR_TO 94}64BP
+kept	ENG	src/field_specials.c	2618	sScrollableMultichoiceOptions	FOCUS BAND{CLEAR_TO 94}64BP
+kept	ENG	src/field_specials.c	2619	sScrollableMultichoiceOptions	SCOPE LENS{CLEAR_TO 94}64BP
+kept	ENG	src/field_specials.c	2624	sScrollableMultichoiceOptions	ENERGYPOWDER{CLEAR_TO 114}50
+kept	ENG	src/field_specials.c	2625	sScrollableMultichoiceOptions	ENERGY ROOT{CLEAR_TO 114}80
+kept	ENG	src/field_specials.c	2626	sScrollableMultichoiceOptions	HEAL POWDER{CLEAR_TO 114}50
+kept	ENG	src/field_specials.c	2627	sScrollableMultichoiceOptions	REVIVAL HERB{CLEAR_TO 108}300
+kept	ENG	src/field_specials.c	2628	sScrollableMultichoiceOptions	PROTEIN{CLEAR_TO 99}1,000
+kept	ENG	src/field_specials.c	2629	sScrollableMultichoiceOptions	IRON{CLEAR_TO 99}1,000
+kept	ENG	src/field_specials.c	2630	sScrollableMultichoiceOptions	CARBOS{CLEAR_TO 99}1,000
+kept	ENG	src/field_specials.c	2631	sScrollableMultichoiceOptions	CALCIUM{CLEAR_TO 99}1,000
+kept	ENG	src/field_specials.c	2632	sScrollableMultichoiceOptions	ZINC{CLEAR_TO 99}1,000
+kept	ENG	src/field_specials.c	2633	sScrollableMultichoiceOptions	HP UP{CLEAR_TO 99}1,000
+kept	ENG	src/field_specials.c	2634	sScrollableMultichoiceOptions	PP UP{CLEAR_TO 99}3,000
+kept	MIXED	src/field_specials.c	2652	sScrollableMultichoiceOptions	알낳기{CLEAR_TO 78}16BP
+kept	MIXED	src/field_specials.c	2653	sScrollableMultichoiceOptions	지구던지기{CLEAR_TO 78}24BP
+kept	MIXED	src/field_specials.c	2654	sScrollableMultichoiceOptions	꿈먹기{CLEAR_TO 78}24BP
+kept	MIXED	src/field_specials.c	2655	sScrollableMultichoiceOptions	메가톤펀치{CLEAR_TO 78}24BP
+kept	MIXED	src/field_specials.c	2656	sScrollableMultichoiceOptions	메가톤킥{CLEAR_TO 78}48BP
+kept	MIXED	src/field_specials.c	2657	sScrollableMultichoiceOptions	누르기{CLEAR_TO 78}48BP
+kept	MIXED	src/field_specials.c	2658	sScrollableMultichoiceOptions	스톤샤워{CLEAR_TO 78}48BP
+kept	MIXED	src/field_specials.c	2659	sScrollableMultichoiceOptions	카운터{CLEAR_TO 78}48BP
+kept	MIXED	src/field_specials.c	2660	sScrollableMultichoiceOptions	전기자석파{CLEAR_TO 78}48BP
+kept	MIXED	src/field_specials.c	2661	sScrollableMultichoiceOptions	칼춤{CLEAR_TO 78}48BP
+kept	MIXED	src/field_specials.c	2666	sScrollableMultichoiceOptions	웅크리기{CLEAR_TO 78}16BP
+kept	MIXED	src/field_specials.c	2667	sScrollableMultichoiceOptions	코골기{CLEAR_TO 78}24BP
+kept	MIXED	src/field_specials.c	2668	sScrollableMultichoiceOptions	진흙뿌리기{CLEAR_TO 78}24BP
+kept	MIXED	src/field_specials.c	2669	sScrollableMultichoiceOptions	스피드스타{CLEAR_TO 78}24BP
+kept	MIXED	src/field_specials.c	2670	sScrollableMultichoiceOptions	얼어붙은바람{CLEAR_TO 78}24BP
+kept	MIXED	src/field_specials.c	2671	sScrollableMultichoiceOptions	버티기{CLEAR_TO 78}48BP
+kept	MIXED	src/field_specials.c	2672	sScrollableMultichoiceOptions	자기암시{CLEAR_TO 78}48BP
+kept	MIXED	src/field_specials.c	2673	sScrollableMultichoiceOptions	냉동펀치{CLEAR_TO 78}48BP
+kept	MIXED	src/field_specials.c	2674	sScrollableMultichoiceOptions	번개펀치{CLEAR_TO 78}48BP
+kept	MIXED	src/field_specials.c	2675	sScrollableMultichoiceOptions	불꽃펀치{CLEAR_TO 78}48BP
+kept	MIXED	src/field_specials.c	2681	sScrollableMultichoiceOptions	하드플랜트{CLEAR_TO 78}64BP
+kept	MIXED	src/field_specials.c	2682	sScrollableMultichoiceOptions	블라스트번{CLEAR_TO 78}64BP
+kept	MIXED	src/field_specials.c	2683	sScrollableMultichoiceOptions	하이드로캐논{CLEAR_TO 78}64BP
+kept	MIXED	src/data/help_window.h	150	gHelpWindowInfo	색에 따라 최고 개체값이 정해집니다:\n빨:HP/공/스핏{CLEAR_TO 72}파:HP/특공/스핏{CLEAR_TO 144}노:HP/공/방\n담:공/특공/스핏{CLEAR_TO 72}초:HP/방/특방{CLEAR_TO 144}보:공/방/특방\n남:HP/특공/특방{CLEAR_TO 72}갈:방/스핏/특방{CLEAR_TO 144}황:공/방/스핏\n회:HP/공/특공{CLEAR_TO 72}하:특공/스핏/특방\n모두 숨겨진 특성을 끌어들입니다.
+kept	MIXED	src/data/help_window.h	165	gHelpWindowInfo	금색 포켓몬스낵은 최고 개체값이\n5개인 포켓몬을 끌어들입니다.\n맛에 따라 최고가 아닌 능력치가 정해집니다.\n매운맛:특공 제외  떫은맛:공격 제외\n단맛:특방 제외    쓴맛:스피드 제외\n신맛:HP 제외\n모두 숨겨진 특성을 끌어들입니다.
+kept	ENG	src/data/items.h	43	gItemsInfo	A Ball that has\ntraveled across\nspace and time.
+kept	MIXED	src/data/items.h	145	gItemsInfo	잡은 포켓몬의 HP와\n상태 이상을 회복시키는\n조금 다정한 볼.
+kept	ENG	src/data/items.h	486	gItemsInfo	A special Poké Ball\nfor the Pal Park.
+kept	MIXED	src/data/items.h	538	gItemsInfo	스프레이식의 상처약.\n포켓몬 1마리의 HP를\n20만큼 회복한다.
+kept	MIXED	src/data/items.h	558	gItemsInfo	스프레이식의 상처약.\n포켓몬 1마리의 HP를\n60만큼 회복한다.
+kept	MIXED	src/data/items.h	582	gItemsInfo	스프레이식의 상처약.\n포켓몬 1마리의 HP를\n120만큼 회복한다.
+kept	MIXED	src/data/items.h	606	gItemsInfo	스프레이식의 상처약.\n포켓몬 1마리의 HP를\n모두 회복한다.
+kept	MIXED	src/data/items.h	626	gItemsInfo	포켓몬 1마리의 HP와\n상태 이상을 모두\n회복한다.
+kept	MIXED	src/data/items.h	645	gItemsInfo	기절해 버린 포켓몬\n1마리를 건강하게 하고\nHP를 절반까지 회복한다.
+kept	MIXED	src/data/items.h	664	gItemsInfo	기절해 버린 포켓몬\n1마리를 건강하게 하고\nHP를 모두 회복한다.
+kept	MIXED	src/data/items.h	684	gItemsInfo	미네랄이 가득한 물.\n포켓몬 1마리의 HP를\n30만큼 회복한다.
+kept	MIXED	src/data/items.h	708	gItemsInfo	싸하고 톡 쏘는 사이다.\n포켓몬 1마리의 HP를\n50만큼 회복한다.
+kept	MIXED	src/data/items.h	732	gItemsInfo	매우 달콤한 주스.\n포켓몬 1마리의 HP를\n70만큼 회복한다.
+kept	MIXED	src/data/items.h	756	gItemsInfo	영양 만점의 우유.\n포켓몬 1마리의 HP를\n100만큼 회복한다.
+kept	MIXED	src/data/items.h	775	gItemsInfo	매우 쓴 가루약.\n포켓몬 1마리의 HP를\n60만큼 회복한다.
+kept	MIXED	src/data/items.h	798	gItemsInfo	매우 쓴 뿌리.\n포켓몬 1마리의 HP를\n120만큼 회복한다.
+kept	MIXED	src/data/items.h	840	gItemsInfo	매우 쓴 약초.\n기절한 포켓몬 1마리의\nHP를 모두 회복한다.
+kept	MIXED	src/data/items.h	997	gItemsInfo	포켓몬이 기억하고 있는\n기술 중 1개의 PP를\n10만큼 회복한다.
+kept	MIXED	src/data/items.h	1017	gItemsInfo	포켓몬이 기억하고 있는\n기술 중 1개의 PP를\n모두 회복한다.
+kept	MIXED	src/data/items.h	1037	gItemsInfo	포켓몬이 기억하고 있는\n4개 기술의 PP를\n10씩 회복한다.
+kept	MIXED	src/data/items.h	1057	gItemsInfo	포켓몬이 기억하고 있는\n4개 기술의 PP를\n모두 회복한다.
+kept	MIXED	src/data/items.h	1078	gItemsInfo	나무열매 100% 주스.\n포켓몬 1마리의 HP를\n20만큼 회복한다.
+kept	MIXED	src/data/items.h	1098	gItemsInfo	기절해 버린\n포켓몬 전원의 HP를\n모두 회복한다.
+kept	MIXED	src/data/items.h	1117	gItemsInfo	지나칠 정도로 달콤한\n초콜릿. 포켓몬 1마리의\nHP를 20만큼 회복한다.
+kept	MIXED	src/data/items.h	1137	gItemsInfo	다이맥스한 비퀸이 만든\n꿀. 기절한 포켓몬 1마리의\nHP를 모두 회복한다.
+kept	MIXED	src/data/items.h	1314	gItemsInfo	포켓몬의 영양 드링크.\n포켓몬 1마리의 HP\n기초 포인트를 올린다.
+kept	MIXED	src/data/items.h	1429	gItemsInfo	포켓몬이 기억하고 있는\n기술 중 1개의 PP 최대치를\n조금 올린다.
+kept	MIXED	src/data/items.h	1448	gItemsInfo	기억하고 있는 기술 중\n1개의 PP 최대치를\n최고까지 올린다.
+kept	MIXED	src/data/items.h	1468	gItemsInfo	포켓몬에게 사용하는 도구.\n포켓몬 1마리의 HP\n기초 포인트를 조금 올린다.
+kept	ENG	src/data/items.h	2102	gItemsInfo	Grants a very large\namount of Exp. to\na single Pokémon.
+kept	ENG	src/data/items.h	2121	gItemsInfo	Raises the Dynamax\nLevel of a single\nPokémon by one.
+kept	ENG	src/data/items.h	2316	gItemsInfo	Makes Pokémon more\nlikely to appear\nfor 200 steps.
+kept	ENG	src/data/items.h	2636	gItemsInfo	Mushrooms that\nraise all stats\nduring one battle.
+kept	ENG	src/data/items.h	2656	gItemsInfo	A beautiful bottle\ncap that gives off\na silver gleam.
+kept	ENG	src/data/items.h	2673	gItemsInfo	A beautiful bottle\ncap that gives off\na golden gleam.
+kept	ENG	src/data/items.h	3097	gItemsInfo	A copper coin used\nby a civilization\n3,000 years ago.
+kept	ENG	src/data/items.h	3114	gItemsInfo	A silver coin used\nby a civilization\n3,000 years ago.
+kept	ENG	src/data/items.h	3131	gItemsInfo	A gold coin used\nby a civilization\n3,000 years ago.
+kept	ENG	src/data/items.h	3148	gItemsInfo	A fragile vase made\nby a civilization\n3,000 years ago.
+kept	ENG	src/data/items.h	3165	gItemsInfo	A bracelet made\nby a civilization\n3,000 years ago.
+kept	ENG	src/data/items.h	3182	gItemsInfo	A stone figure made\nby a civilization\n3,000 years ago.
+kept	ENG	src/data/items.h	3199	gItemsInfo	A heavy crown made\nby a civilization\n3,000 years ago.
+kept	ENG	src/data/items.h	3350	gItemsInfo	A part of an\nancient land\nPokémon's collar.
+kept	ENG	src/data/items.h	3367	gItemsInfo	A part of an\nancient land\nPokémon's head.
+kept	ENG	src/data/items.h	3384	gItemsInfo	A part of an\nancient sea\nPokémon's back.
+kept	ENG	src/data/items.h	3401	gItemsInfo	A part of an\nancient sky\nPokémon's wing.
+kept	ENG	src/data/items.h	3418	gItemsInfo	A piece of an\nancient land\nPokémon's jaw.
+kept	ENG	src/data/items.h	3435	gItemsInfo	An impression of an\nancient land\nPokémon's skin sail.
+kept	ENG	src/data/items.h	3452	gItemsInfo	A fossil of an\nancient, sky-\nsoaring Pokémon.
+kept	ENG	src/data/items.h	3470	gItemsInfo	A fossil of an\nancient, sea-\ndwelling Pokémon.
+kept	ENG	src/data/items.h	3487	gItemsInfo	A fossil of an\nancient, land-\nroaming Pokémon.
+kept	ENG	src/data/items.h	3504	gItemsInfo	A fossil of an\nancient, sea-\ndwelling Pokémon.
+kept	ENG	src/data/items.h	3530	gItemsInfo	It appears to be\nunsuitable for\nthe soil.
+kept	ENG	src/data/items.h	3556	gItemsInfo	It appears to be\nunsuitable for\nthe soil.
+kept	ENG	src/data/items.h	3582	gItemsInfo	It appears to be\nunsuitable for\nthe soil.
+kept	ENG	src/data/items.h	3608	gItemsInfo	It appears to be\nunsuitable for\nthe soil.
+kept	ENG	src/data/items.h	3634	gItemsInfo	It appears to be\nunsuitable for\nthe soil.
+kept	ENG	src/data/items.h	3660	gItemsInfo	It appears to be\nunsuitable for\nthe soil.
+kept	ENG	src/data/items.h	3686	gItemsInfo	It appears to be\nunsuitable for\nthe soil.
+kept	ENG	src/data/items.h	3712	gItemsInfo	It appears to be\nunsuitable for\nthe soil.
+kept	ENG	src/data/items.h	3740	gItemsInfo	A red Apricorn.\nIt assails your\nnostrils.
+kept	ENG	src/data/items.h	3756	gItemsInfo	A blue Apricorn.\nIt smells a bit\nlike grass.
+kept	ENG	src/data/items.h	3772	gItemsInfo	A yellow Apricorn.\nIt has a light,\nrefreshing scent.
+kept	ENG	src/data/items.h	3788	gItemsInfo	A green Apricorn.\nIt has an aromatic,\nmysterious scent.
+kept	ENG	src/data/items.h	3804	gItemsInfo	A pink Apricorn.\nIt has a nice,\nsweet scent.
+kept	ENG	src/data/items.h	3820	gItemsInfo	A white Apricorn.\nIt doesn't smell\nlike anything.
+kept	ENG	src/data/items.h	3836	gItemsInfo	A black Apricorn.\nIts scent is\nindescribable.
+kept	ENG	src/data/items.h	3852	gItemsInfo	Throw one into a\nden to attract a\nDynamax Pokémon.
+kept	ENG	src/data/items.h	3869	gItemsInfo	A twig from a tree\ncalled Galarica\nthat grows in Galar.
+kept	ENG	src/data/items.h	3887	gItemsInfo	Rare ore that\ncan be obtained on\nthe Isle of Armor.
+kept	ENG	src/data/items.h	3905	gItemsInfo	Mysterious ore\nobtained in\nthe Max Lair.
+kept	ENG	src/data/items.h	3925	gItemsInfo	A Zigzagoon-print\nMail to be held by\na Pokémon.
+kept	ENG	src/data/items.h	3943	gItemsInfo	A Wingull-print\nMail to be held by\na Pokémon.
+kept	ENG	src/data/items.h	3961	gItemsInfo	A Pikachu-print\nMail to be held by\na Pokémon.
+kept	ENG	src/data/items.h	3979	gItemsInfo	A Magnemite-print\nMail to be held by\na Pokémon.
+kept	ENG	src/data/items.h	3997	gItemsInfo	A Slakoth-print\nMail to be held by\na Pokémon.
+kept	ENG	src/data/items.h	4015	gItemsInfo	A Wailmer-print\nMail to be held by\na Pokémon.
+kept	ENG	src/data/items.h	4033	gItemsInfo	Mail featuring a\nsketch of the\nholding Pokémon.
+kept	ENG	src/data/items.h	4051	gItemsInfo	A Duskull-print\nMail to be held by\na Pokémon.
+kept	ENG	src/data/items.h	4069	gItemsInfo	A Bellossom-print\nMail to be held by\na Pokémon.
+kept	ENG	src/data/items.h	4087	gItemsInfo	Mail featuring a\nsketch of the\nholding Pokémon.
+kept	ENG	src/data/items.h	4105	gItemsInfo	A gorgeous-print\nMail to be held\nby a Pokémon.
+kept	ENG	src/data/items.h	7647	gItemsInfo	Upgrades Normal-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7665	gItemsInfo	Upgrades Fire-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7683	gItemsInfo	Upgrades Water-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7701	gItemsInfo	Upgrades Electric-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7719	gItemsInfo	Upgrades Grass-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7737	gItemsInfo	Upgrades Ice-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7755	gItemsInfo	Upgrades Fighting-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7773	gItemsInfo	Upgrades Poison-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7791	gItemsInfo	Upgrades Ground-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7809	gItemsInfo	Upgrades Flying-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7827	gItemsInfo	Upgrades Psychic-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7845	gItemsInfo	Upgrades Bug-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7863	gItemsInfo	Upgrades Rock-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7881	gItemsInfo	Upgrades Ghost-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7899	gItemsInfo	Upgrades Dragon-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7917	gItemsInfo	Upgrades Dark-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7935	gItemsInfo	Upgrades Steel-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7953	gItemsInfo	Upgrades Fairy-\ntype moves to\nZ-Moves.
+kept	ENG	src/data/items.h	7971	gItemsInfo	Upgrades Pikachu's\nVolt Tackle\nto a Z-Move.
+kept	ENG	src/data/items.h	7989	gItemsInfo	Upgrades Eevee's\nLast Resort\nto a Z-Move.
+kept	ENG	src/data/items.h	8007	gItemsInfo	Upgrades Snorlax's\nGiga Impact\nto a Z-Move.
+kept	ENG	src/data/items.h	8025	gItemsInfo	Upgrades Mew's\nPsychic\nto a Z-Move.
+kept	ENG	src/data/items.h	8043	gItemsInfo	Upgrades Decidueye\nSpirit Shackle\nto a Z-Move.
+kept	ENG	src/data/items.h	8061	gItemsInfo	Upgrade Incineroar\nDarkest Lariat\nto a Z-Move.
+kept	ENG	src/data/items.h	8079	gItemsInfo	Upgrade Primarina's\nSparkling Aria\nto a Z-Move.
+kept	ENG	src/data/items.h	8097	gItemsInfo	Upgrade Lycanroc's\nStone Edge\nto a Z-Move.
+kept	ENG	src/data/items.h	8115	gItemsInfo	Upgrades Mimikyu's\nPlay Rough\nto a Z-Move.
+kept	ENG	src/data/items.h	8133	gItemsInfo	Upgrades Kommo-o's\nClanging Scales\nto a Z-Move.
+kept	ENG	src/data/items.h	8151	gItemsInfo	Upgrade the tapu's\nNature's Madness\nto a Z-Move.
+kept	ENG	src/data/items.h	8169	gItemsInfo	Upgrade Solgaleo's\nSunsteel Strike\nto a Z-Move.
+kept	ENG	src/data/items.h	8187	gItemsInfo	Upgrades Lunala's\nMoongeist Beam\nto a Z-Move.
+kept	ENG	src/data/items.h	8205	gItemsInfo	Upgrade Marshadow\nSpectral Thief\nto a Z-Move.
+kept	ENG	src/data/items.h	8223	gItemsInfo	Upgrades Alolan\nRaichu Thunderbolt\nto a Z-Move.
+kept	ENG	src/data/items.h	8241	gItemsInfo	Upgrade Pikachu in\na cap's Thunderbolt\nto a Z-Move.
+kept	ENG	src/data/items.h	8259	gItemsInfo	Upgrade Necrozma's\nPhoton Geyser\nto a Z-Move.
+kept	MIXED	src/data/items.h	8824	gItemsInfo	지니게 하면 스피드가\n낮아지지만 HP 기초\n포인트가 잘 오른다.
+kept	MIXED	src/data/items.h	9985	gItemsInfo	지니게 하면 기절할 듯한\n기술로 공격받아도 HP를\n1 남겨서 견디기도 한다.
+kept	MIXED	src/data/items.h	10054	gItemsInfo	지니게 하면 포켓몬의 HP가\n배틀을 하는 동안 조금씩\n회복된다.
+kept	MIXED	src/data/items.h	10079	gItemsInfo	기술로 데미지를 주었을 때\n그 데미지의 1/8만큼\n자신의 HP를 회복한다.
+kept	MIXED	src/data/items.h	10229	gItemsInfo	지니게 하면 공격할 때마다\nHP가 조금씩 줄지만\n기술의 위력이 올라간다.
+kept	MIXED	src/data/items.h	10278	gItemsInfo	HP가 꽉 차 있을 때\n기절할 공격을 받아도\n한 번은 HP 1로 견딘다.
+kept	MIXED	src/data/items.h	10425	gItemsInfo	지니게 하면 독타입은\nHP를 회복하고 다른\n타입은 HP가 줄어든다.
+kept	MIXED	src/data/items.h	10522	gItemsInfo	지니게 하면 HP를\n흡수하는 기술로 더 많은\nHP를 회복할 수 있다.
+kept	MIXED	src/data/items.h	11128	gItemsInfo	포켓몬에게 지니게 하면\nPP를 10만큼 회복한다.
+kept	MIXED	src/data/items.h	11148	gItemsInfo	포켓몬에게 지니게 하면\nHP를 10만큼 회복한다.
+kept	MIXED	src/data/items.h	11208	gItemsInfo	포켓몬에게 지니게 하면\nHP를 조금 회복한다.
+kept	MIXED	src/data/items.h	11237	gItemsInfo	지니게 하면 HP를\n회복하지만 싫어하는\n맛이라면 혼란에 빠진다.
+kept	MIXED	src/data/items.h	11257	gItemsInfo	지니게 하면 HP를\n회복하지만 싫어하는\n맛이라면 혼란에 빠진다.
+kept	MIXED	src/data/items.h	11277	gItemsInfo	지니게 하면 HP를\n회복하지만 싫어하는\n맛이라면 혼란에 빠진다.
+kept	MIXED	src/data/items.h	11297	gItemsInfo	지니게 하면 HP를\n회복하지만 싫어하는\n맛이라면 혼란에 빠진다.
+kept	MIXED	src/data/items.h	11317	gItemsInfo	지니게 하면 HP를\n회복하지만 싫어하는\n맛이라면 혼란에 빠진다.
+kept	MIXED	src/data/items.h	11419	gItemsInfo	포켓몬에게 주면\n친밀해지지만 HP 기초\n포인트는 내려간다.
+kept	MIXED	src/data/items.h	12156	gItemsInfo	포켓몬에게 지니게 하면\n효과가 뛰어난 공격을\n받았을 때 HP를 회복한다.
+kept	ENG	src/data/items.h	12283	gItemsInfo	{POKEBLOCK} ingredient.\nPlant in loamy soil\nto grow a mystery.
+kept	MIXED	src/data/items.h	12572	gItemsInfo	준 데미지의 절반만큼\nHP를 회복한다.
+kept	MIXED	src/data/items.h	12905	gItemsInfo	HP와 상태 이상을 회복한다.\n2턴 동안 잠듦 상태가 된다.
+kept	MIXED	src/data/items.h	12999	gItemsInfo	최대 HP의 절반을\n회복한다. 그 턴은\n비행타입이 없어진다.
+kept	MIXED	src/data/items.h	13041	gItemsInfo	상대의 HP가 반드시 1만\n남도록 조절하여 공격한다.
+kept	MIXED	src/data/items.h	13054	gItemsInfo	상대의 남은 HP가 절반\n이하면 위력이 2배가 된다.
+kept	MIXED	src/data/items.h	13094	gItemsInfo	한 턴 동안 HP를 1\n남겨 버틴다. 연속\n사용하면 실패하기 쉽다.
+kept	MIXED	src/data/items.h	13121	gItemsInfo	준 데미지의 절반만큼\nHP를 회복한다.
+kept	MIXED	src/data/items.h	13537	gItemsInfo	최대 HP의 1/4을 써서\n자신 대신 공격받는\n대타를 만든다.
+kept	ENG	src/data/items.h	13832	gItemsInfo	Increases the\nchance of getting\na critical catch.
+kept	ENG	src/data/items.h	13848	gItemsInfo	Increases the\nExp. Points that\nPokémon can get.
+kept	ENG	src/data/items.h	13866	gItemsInfo	Use to have Rotom\nhop in and out of\nthe devices listed.
+kept	ENG	src/data/items.h	13882	gItemsInfo	A flower given as\nan expression of\ngratitude.
+kept	ENG	src/data/items.h	13899	gItemsInfo	Returns a\nPokémon back to\nits original shape.
+kept	ENG	src/data/items.h	13916	gItemsInfo	A splicer that\nfuses Kyurem and\na certain Pokémon.
+kept	ENG	src/data/items.h	13932	gItemsInfo	An item to change\nZygarde's forms.
+kept	ENG	src/data/items.h	13947	gItemsInfo	A bottle used to\nseal a certain\nPokémon long ago.
+kept	ENG	src/data/items.h	13963	gItemsInfo	Fuses or separates\nNecrozma and\nSolgaleo.
+kept	ENG	src/data/items.h	13979	gItemsInfo	Fuses or separates\nNecrozma and\nLunala.
+kept	ENG	src/data/items.h	13996	gItemsInfo	Unites or\nseparates Calyrex\nand its steed.
+kept	ENG	src/data/items.h	14014	gItemsInfo	Enables Pokémon\nwith Mega Stones\nto Mega Evolve.
+kept	ENG	src/data/items.h	14030	gItemsInfo	A ring that\nenables Pokémon\nto use Z-Power.
+kept	ENG	src/data/items.h	14046	gItemsInfo	Allows Pokémon to\nDynamax when at\na Power Spot.
+kept	ENG	src/data/items.h	14080	gItemsInfo	A folding bicycle\nthat doubles your\nspeed or better.
+kept	ENG	src/data/items.h	14097	gItemsInfo	A folding bicycle\ncapable of jumps\nand wheelies.
+kept	ENG	src/data/items.h	14180	gItemsInfo	Can be viewed\nanytime. Shows your\npresent location.
+kept	ENG	src/data/items.h	14196	gItemsInfo	A rechargeable unit\nthat flags battle-\nready Trainers.
+kept	ENG	src/data/items.h	14216	gItemsInfo	A convenient case\nthat holds TMs and\nHMs.
+kept	ENG	src/data/items.h	14233	gItemsInfo	A convenient\ncontainer that\nholds Berries.
+kept	ENG	src/data/items.h	14249	gItemsInfo	Allows access to\nthe Pokémon\nStorage System.
+kept	ENG	src/data/items.h	14281	gItemsInfo	Stores Berry\nPowder made using\na Berry Crusher.
+kept	ENG	src/data/items.h	14297	gItemsInfo	A tool used for\nwatering Berries\nand plants.
+kept	ENG	src/data/items.h	14313	gItemsInfo	A tool that can\nsearch out Pokémon\nhiding in grass.
+kept	ENG	src/data/items.h	14345	gItemsInfo	A sack used to\ngather and hold\nvolcanic ash.
+kept	ENG	src/data/items.h	14361	gItemsInfo	A sweet-sounding\nflute that awakens\nPokémon.
+kept	ENG	src/data/items.h	14378	gItemsInfo	Stores information\non famous people\nfor instant recall.
+kept	ENG	src/data/items.h	14394	gItemsInfo	A TV set tuned to\nan advice program\nfor Trainers.
+kept	ENG	src/data/items.h	14444	gItemsInfo	A ticket required\nto board the ship\nto Navel Rock.
+kept	ENG	src/data/items.h	14492	gItemsInfo	A letter to Steven\nfrom the President\nof the Devon Corp.
+kept	ENG	src/data/items.h	14509	gItemsInfo	A package that\ncontains Devon's\nmachine parts.
+kept	ENG	src/data/items.h	14526	gItemsInfo	Nifty goggles that\nprotect eyes from\ndesert sandstorms.
+kept	ENG	src/data/items.h	14542	gItemsInfo	A device by Devon\nthat signals any\nunseeable Pokémon.
+kept	ENG	src/data/items.h	14580	gItemsInfo	A device found\ninside the\nAbandoned Ship.
+kept	ENG	src/data/items.h	14596	gItemsInfo	The key to the\nstorage inside the\nAbandoned Ship.
+kept	ENG	src/data/items.h	14613	gItemsInfo	A key that opens a\ndoor inside the\nAbandoned Ship.
+kept	ENG	src/data/items.h	14630	gItemsInfo	A key that opens a\ndoor inside the\nAbandoned Ship.
+kept	ENG	src/data/items.h	14647	gItemsInfo	A key that opens a\ndoor inside the\nAbandoned Ship.
+kept	ENG	src/data/items.h	14664	gItemsInfo	A key that opens a\ndoor inside the\nAbandoned Ship.
+kept	ENG	src/data/items.h	14701	gItemsInfo	A medal-like item in\nthe same shape as\nTeam Magma's mark.
+kept	ENG	src/data/items.h	14733	gItemsInfo	A parcel for Prof.\nOak from a Pokémon\nMart's clerk.
+kept	ENG	src/data/items.h	14749	gItemsInfo	The key to the\nCinnabar Island\nGym's entrance.
+kept	ENG	src/data/items.h	14765	gItemsInfo	A voucher for\nobtaining a bicycle\nfrom the Bike Shop.
+kept	ENG	src/data/items.h	14782	gItemsInfo	Gold dentures lost\nby the Safari\nZone's Warden.
+kept	ENG	src/data/items.h	14820	gItemsInfo	An elevator key\nused in Team\nRocket's Hideout.
+kept	ENG	src/data/items.h	14836	gItemsInfo	Silph Co's scope\nmakes unseeable\nPokémon visible.
+kept	ENG	src/data/items.h	14853	gItemsInfo	A pass for ferries\nbetween One, Two,\nand Three Island.
+kept	ENG	src/data/items.h	14870	gItemsInfo	For ferries serving\nVermilion and the\nSevii Islands.
+kept	ENG	src/data/items.h	14887	gItemsInfo	A thirst-quenching\ntea prepared by an\nold lady.
+kept	ENG	src/data/items.h	14904	gItemsInfo	An exquisite, red-\nglowing gem that\nsymbolizes passion.
+kept	ENG	src/data/items.h	14920	gItemsInfo	A brilliant blue gem\nthat symbolizes\nhonesty.
+kept	ENG	src/data/items.h	15152	gItemsInfo	A peculiar scroll\nthat makes certain\nPokémon evolve.
+kept	ENG	src/data/items.h	15171	gItemsInfo	A peculiar scroll\nthat makes certain\nPokémon evolve.
+kept	ENG	src/data/items.h	15189	gItemsInfo	When charged, it\ncan cause Pokémon\nto Terastallize.
+kept	ENG	src/data/items.h	15222	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15238	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15254	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15270	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15286	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15302	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15318	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15334	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15350	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15366	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15382	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15398	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15414	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15430	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15446	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15462	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15478	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15494	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15512	gItemsInfo	A glowing gem that\nallows Dialga\nto change form.
+kept	ENG	src/data/items.h	15531	gItemsInfo	A glowing gem that\nallows Giratina\nto change form.
+kept	ENG	src/data/items.h	15550	gItemsInfo	A glowing gem that\nallows Palkia\nto change form.
+kept	ENG	src/data/items.h	15585	gItemsInfo	A string exuding\nenergy loved by\ncertain Pokémon.
+kept	ENG	src/data/items.h	15622	gItemsInfo	Sharply raises\nAttack, but causes\nlasting confusion.
+kept	ENG	src/data/items.h	15641	gItemsInfo	A held item that\nraises the power of\nFairy-type moves.
+kept	ENG	src/data/items.h	15659	gItemsInfo	A peculiar apple\nthat makes certain\nPokémon evolve.
+kept	ENG	src/data/items.h	15677	gItemsInfo	A peculiar teacup\nthat makes certain\nPokémon evolve.
+kept	ENG	src/data/items.h	15695	gItemsInfo	A peculiar teacup\nthat makes certain\nPokémon evolve.
+kept	ENG	src/data/items.h	15715	gItemsInfo	Allows Ogerpon to\nwield the Rock\ntype in battle.
+kept	ENG	src/data/items.h	15733	gItemsInfo	Allows Ogerpon to\nwield the Water\ntype in battle.
+kept	ENG	src/data/items.h	15751	gItemsInfo	Allows Ogerpon to\nwield the Fire\ntype in battle.
+kept	ENG	src/data/items.h	15768	gItemsInfo	Raises the base HP\nof one Pokémon.
+kept	ENG	src/data/items.h	15786	gItemsInfo	Raises the base\nAttack stat of one\nPokémon.
+kept	ENG	src/data/items.h	15805	gItemsInfo	Raises the base\nDefense stat of\none Pokémon.
+kept	ENG	src/data/items.h	15824	gItemsInfo	Raises the base\nSp. Atk stat of one\nPokémon.
+kept	ENG	src/data/items.h	15843	gItemsInfo	Raises the base\nSp. Def stat of one\nPokémon.
+kept	ENG	src/data/items.h	15862	gItemsInfo	Raises the base\nSpeed stat of one\nPokémon.
+kept	ENG	src/data/items.h	15881	gItemsInfo	A cake that causes\na Pokémon to lose\nall its base stats.
+kept	ENG	src/data/items.h	15900	gItemsInfo	Increases the\nnumber of Tera\nShards from raids.
+kept	ENG	src/data/items.h	15915	gItemsInfo	A peculiar metal\nthat makes certain\nPokémon evolve.
+kept	ENG	src/data/items.h	15932	gItemsInfo	Shards that may\nform when a Tera\nPokémon falls.
+kept	ENG	src/data/items.h	15948	gItemsInfo	A local specialty\nthat heals all\nstatus problems.
+kept	ENG	src/data/items.h	15968	gItemsInfo	A bitter powder\nthat restores HP\nby 20 points.
+kept	ENG	src/data/items.h	15988	gItemsInfo	A bitter powder\nthat restores HP\nby 60 points.
+kept	ENG	src/data/items.h	16012	gItemsInfo	A bitter powder\nthat restores HP\nby 120 points.
+kept	ENG	src/data/items.h	16036	gItemsInfo	Sharply raises\nevasiveness\nduring one battle.
+kept	ENG	src/data/items.h	16059	gItemsInfo	Sharply raises\ndefensive stats\nduring one battle.
+kept	ENG	src/data/items.h	16083	gItemsInfo	Sharply raises\noffensive stats\nduring one battle.
+kept	ENG	src/data/items.h	16107	gItemsInfo	Sharply raises\noffense & defense\nduring one battle.
+kept	ENG	src/data/items.h	16173	gItemsInfo	A wooden toy in the\nimage of a Pokémon.\nIt can be sold.
+kept	ENG	src/data/items.h	16207	gItemsInfo	A fertilizer that\naccelerates the\ngrowth of Berries.
+kept	ENG	src/data/items.h	16238	gItemsInfo	A heart that heals\nyour party when\nused in the field.
+kept	ENG	src/data/items.h	16255	gItemsInfo	An item that repels\nweak Pokémon\npermanently.
+kept	ENG	src/data/items.h	16439	gItemsInfo	A portable radio\nthat picks up\nvarious channels.
+kept	ENG	src/data/items.h	16470	gItemsInfo	A key to a room\nin the Underground\nWarehouse.
+kept	ENG	src/data/items.h	16486	gItemsInfo	A key to a room\nin the Underground\nWarehouse.
+kept	ENG	src/data/items.h	16502	gItemsInfo	A key to a room\nin the Underground\nWarehouse.
+kept	ENG	src/data/items.h	16518	gItemsInfo	A key to a room\nin the Underground\nWarehouse.
+kept	ENG	src/data/items.h	16536	gItemsInfo	A hold item. Restores\nthe holder's HP by\n30 points.
+kept	ENG	src/data/items.h	16551	gItemsInfo	An unused item\nplaceholder.
+kept	ENG	src/data/items.h	16565	gItemsInfo	An unused item\nplaceholder.
+unknown	ENG	src/item_menu.c	297	sText_NothingToSort	There's nothing to sort!
+kept	ENG	src/data/lilycove_lady.h	42	sContestLadyValues	HANDSOME
+kept	ENG	src/data/lilycove_lady.h	43	sContestLadyValues	coolness
+kept	ENG	src/data/lilycove_lady.h	49	sContestLadyValues	VINNY
+kept	ENG	src/data/lilycove_lady.h	50	sContestLadyValues	beauty
+kept	ENG	src/data/lilycove_lady.h	56	sContestLadyValues	MOREME
+kept	ENG	src/data/lilycove_lady.h	57	sContestLadyValues	cuteness
+kept	ENG	src/data/lilycove_lady.h	63	sContestLadyValues	IRONHARD
+kept	ENG	src/data/lilycove_lady.h	64	sContestLadyValues	smartness
+kept	ENG	src/data/lilycove_lady.h	70	sContestLadyValues	MUSCLE
+kept	ENG	src/data/lilycove_lady.h	71	sContestLadyValues	toughness
+kept	ENG	src/data/lilycove_lady.h	420	sFavorLady	slippery
+kept	ENG	src/data/lilycove_lady.h	421	sFavorLady	roundish
+kept	ENG	src/data/lilycove_lady.h	422	sFavorLady	wham-ish
+kept	ENG	src/data/lilycove_lady.h	423	sFavorLady	shiny
+kept	ENG	src/data/lilycove_lady.h	424	sFavorLady	sticky
+kept	ENG	src/data/lilycove_lady.h	425	sFavorLady	pointy
+kept	ENG	src/lilycove_lady.c	374	BufferQuizAuthorName	Lady
+unknown	ENG	src/mail.c	651	IsLegacyHnsKenyaMail	RUDY
+kept	ENG	src/map_name_popup.c	760	GetPopUpMapName	CELADON DEPT.
+unknown	ENG	src/match_call.c	2007	sMultiTrainerMatchCallTexts	KIRA
+unknown	ENG	src/match_call.c	2008	sMultiTrainerMatchCallTexts	AMY
+unknown	ENG	src/match_call.c	2009	sMultiTrainerMatchCallTexts	JOHN
+unknown	ENG	src/match_call.c	2010	sMultiTrainerMatchCallTexts	ROY
+unknown	ENG	src/match_call.c	2011	sMultiTrainerMatchCallTexts	GABBY
+unknown	ENG	src/match_call.c	2012	sMultiTrainerMatchCallTexts	ANNA
+kept	ENG	src/data/moves_info.h	19	gNotDoneYetDescription	This move can't be used.\nIts effect is in development.
+kept	MIXED	src/data/moves_info.h	1917	gMovesInfo	준 데미지의 절반만큼\nHP를 회복한다.
+kept	MIXED	src/data/moves_info.h	1944	gMovesInfo	준 데미지의 절반만큼\nHP를 회복한다.
+kept	MIXED	src/data/moves_info.h	2838	gMovesInfo	HP회복
+kept	MIXED	src/data/moves_info.h	2839	gMovesInfo	자신의 최대 HP의\n1/2만큼 회복한다.
+kept	MIXED	src/data/moves_info.h	3675	gMovesInfo	자신의 최대 HP의\n1/2만큼 회복한다.
+kept	MIXED	src/data/moves_info.h	3702	gMovesInfo	빗나가거나 실패하면 자신의 최대\nHP의 1/2만큼 데미지를 입는다.
+kept	MIXED	src/data/moves_info.h	3847	gMovesInfo	준 데미지의 절반만큼\nHP를 회복한다.
+kept	MIXED	src/data/moves_info.h	3936	gMovesInfo	상대로 변신한다. HP\n이외의 능력도 똑같아진다.
+kept	MIXED	src/data/moves_info.h	4260	gMovesInfo	HP와 상태 이상을 회복한다.\n2턴 동안 잠듦 상태가 된다.
+kept	MIXED	src/data/moves_info.h	4446	gMovesInfo	상대의 남은 HP를 절반으로\n줄인다. 최소 1데미지를 준다.
+kept	MIXED	src/data/moves_info.h	4496	gMovesInfo	최대 HP의 1/4을 써서 자신\n대신 공격받는 대타를 만든다.
+kept	MIXED	src/data/moves_info.h	4523	gMovesInfo	PP가 없을 때 쓰는 공격. 최대\nHP의 1/4만큼 반동을 받는다.
+kept	MIXED	src/data/moves_info.h	4698	gMovesInfo	잠든 상대에게 매 턴 최대\nHP의 1/4만큼 데미지를 준다.
+kept	MIXED	src/data/moves_info.h	4813	gMovesInfo	자신의 남은 HP가 적을수록 위력이\n올라간다. (위력은 20~200)
+kept	MIXED	src/data/moves_info.h	4919	gMovesInfo	자신의 남은 HP가 적을수록 위력이\n올라간다. (위력은 20~200)
+kept	MIXED	src/data/moves_info.h	4942	gMovesInfo	상대가 마지막으로 사용한\n기술의 PP를 4 줄인다.
+kept	MIXED	src/data/moves_info.h	5134	gMovesInfo	최대 HP의 절반을 소비해\n자신의 공격을 최대로 올린다.
+kept	MIXED	src/data/moves_info.h	5544	gMovesInfo	준 데미지의 절반만큼\nHP를 회복한다.
+kept	MIXED	src/data/moves_info.h	5572	gMovesInfo	한 턴 동안 HP를 1 남겨 버틴다.\n연속 사용하면 실패하기 쉽다.
+kept	MIXED	src/data/moves_info.h	5660	gMovesInfo	상대의 HP가 반드시 1만\n남도록 조절하여 공격한다.
+kept	MIXED	src/data/moves_info.h	5712	gMovesInfo	자신 또는 같은 편의 HP를\n최대 HP의 1/2만큼 회복한다.
+kept	MIXED	src/data/moves_info.h	5958	gMovesInfo	위력이 무작위로 바뀐다.\n상대의 HP를 회복할 때도 있다.
+kept	MIXED	src/data/moves_info.h	6030	gMovesInfo	자신과 상대의 남은 HP를 더한\n다음 1/2씩 나눠 갖는다.
+kept	MIXED	src/data/moves_info.h	6413	gMovesInfo	HP를 회복한다. 날씨에\n따라 회복량이 달라진다.
+kept	MIXED	src/data/moves_info.h	6440	gMovesInfo	HP를 회복한다. 날씨에\n따라 회복량이 달라진다.
+kept	MIXED	src/data/moves_info.h	6467	gMovesInfo	HP를 회복한다. 날씨에\n따라 회복량이 달라진다.
+kept	MIXED	src/data/moves_info.h	7031	gMovesInfo	비축한 힘을 모두 소비한다.\n비축한 만큼 HP를 회복한다.
+kept	MIXED	src/data/moves_info.h	7792	gMovesInfo	상대의 HP가 자신의 남은 HP와\n같아지도록 데미지를 준다.
+kept	MIXED	src/data/moves_info.h	7816	gMovesInfo	자신의 남은 HP가 적을수록\n위력이 떨어진다. (위력은 1~150)
+kept	MIXED	src/data/moves_info.h	7916	gMovesInfo	상대의 기술로 기절하면 그\n기술의 PP를 0으로 만든다.
+kept	MIXED	src/data/moves_info.h	8331	gMovesInfo	자신의 최대 HP의\n1/2만큼 회복한다.
+kept	MIXED	src/data/moves_info.h	8893	gMovesInfo	자신의 남은 HP가 적을수록\n위력이 떨어진다. (위력은 1~150)
+kept	MIXED	src/data/moves_info.h	9759	gMovesInfo	최대 HP의 절반을 회복한다.\n그 턴은 비행타입이 없어진다.
+kept	MIXED	src/data/moves_info.h	9911	gMovesInfo	자신은 기절하고 다음 포켓몬의\nHP와 상태 이상을 회복한다.
+kept	MIXED	src/data/moves_info.h	9936	gMovesInfo	상대의 남은 HP가 절반\n이하면 위력이 2배가 된다.
+kept	MIXED	src/data/moves_info.h	10284	gMovesInfo	마지막수단의 남은 PP가 적으면\n적을수록 기술의 위력이 올라간다.
+kept	MIXED	src/data/moves_info.h	10306	gMovesInfo	5턴 동안 상대는 기술·특성·\n도구로 HP를 회복할 수 없다.
+kept	MIXED	src/data/moves_info.h	10329	gMovesInfo	상대의 남은 HP가 많을수록\n위력이 올라가는 공격이다.
+kept	MIXED	src/data/moves_info.h	11097	gMovesInfo	준 데미지의 절반만큼\nHP를 회복한다.
+kept	MIXED	src/data/moves_info.h	12315	gMovesInfo	부하들의 도움으로 최대\nHP의 절반을 회복한다.
+kept	MIXED	src/data/moves_info.h	12439	gMovesInfo	자신은 기절하고 다음 포켓몬의\nHP·PP·상태 이상을 회복한다.
+kept	MIXED	src/data/moves_info.h	12465	gMovesInfo	상대의 남은 HP가 많을수록\n위력이 올라간다. (위력은 1~120)
+kept	MIXED	src/data/moves_info.h	12946	gMovesInfo	튀는 불꽃으로 옆의 상대에게도\n최대 HP의 1/16만큼 데미지.
+kept	MIXED	src/data/moves_info.h	13556	gMovesInfo	상대의 HP를 최대 HP의\n1/2만큼 회복시킨다.
+kept	MIXED	src/data/moves_info.h	13805	gMovesInfo	자신은 기절하게 되며 사용할 때\n남은 HP만큼의 데미지를 준다.
+kept	MIXED	src/data/moves_info.h	14243	gMovesInfo	상대에게 준 데미지의 1/2만큼\n자신의 HP를 회복한다.
+kept	MIXED	src/data/moves_info.h	15430	gMovesInfo	준 데미지의 3/4만큼\nHP를 회복한다.
+kept	MIXED	src/data/moves_info.h	15936	gMovesInfo	공격을 막고 접촉한 상대에게\n최대 HP의 1/8만큼 데미지.
+kept	MIXED	src/data/moves_info.h	16321	gMovesInfo	적당히 공격하여 상대의\nHP를 반드시 1은 남긴다.
+kept	MIXED	src/data/moves_info.h	16398	gMovesInfo	준 데미지의 3/4만큼\nHP를 회복한다.
+kept	MIXED	src/data/moves_info.h	16629	gMovesInfo	자신의 최대 HP 절반을 회복한다.\n모래바람일 때는 많이 회복한다.
+kept	MIXED	src/data/moves_info.h	16730	gMovesInfo	DD래리어트
+kept	MIXED	src/data/moves_info.h	16810	gMovesInfo	상대 HP를 절반 회복한다.\n그래스필드에서는 2/3 회복한다.
+kept	MIXED	src/data/moves_info.h	16858	gMovesInfo	상대의 공격 수치만큼 HP 회복.\n상대의 공격을 1단계 내린다.
+kept	MIXED	src/data/moves_info.h	17069	gMovesInfo	상대에겐 공격, 같은 편에겐\n최대 HP의 절반을 회복한다.
+kept	MIXED	src/data/moves_info.h	17291	gMovesInfo	상대의 상태 이상을 회복하면\n자신의 HP도 절반 회복한다.
+kept	MIXED	src/data/moves_info.h	17885	gMovesInfo	자연의 분노를 상대에게 부딪친다.\n상대의 HP는 절반이 된다.
+kept	MIXED	src/data/moves_info.h	17931	gMovesInfo	강력한 공격을 하지만 최대\nHP의 절반만큼 반동을 받는다.
+kept	MIXED	src/data/moves_info.h	18105	gMovesInfo	준 데미지와 같은\n양의 HP를 회복한다.
+kept	MIXED	src/data/moves_info.h	18225	gMovesInfo	씨는 매 턴 상대의 HP를 흡수한다.
+kept	MIXED	src/data/moves_info.h	18666	gMovesInfo	최대 HP의 1/3을 써 공격·\n방어·특공·특방·스피드+1.
+kept	MIXED	src/data/moves_info.h	19101	gMovesInfo	자신과 같은 편의 HP를 각각\n최대 HP의 1/4만큼 회복한다.
+kept	MIXED	src/data/moves_info.h	19230	gMovesInfo	공격한 다음 자신의 최대 HP의\n1/2만큼 데미지를 입는다.
+kept	MIXED	src/data/moves_info.h	19723	gMovesInfo	자신과 같은 편의 HP를 1/4씩\n회복하고 상태 이상을 회복한다.
+kept	MIXED	src/data/moves_info.h	19826	gMovesInfo	자신의 남은 HP가 적을수록\n위력이 떨어진다. (위력은 1~150)
+kept	MIXED	src/data/moves_info.h	19976	gMovesInfo	상대가 마지막으로 사용한\n기술의 PP를 3 줄인다.
+kept	MIXED	src/data/moves_info.h	20189	gMovesInfo	상대를 공격한 반동으로 최대\nHP의 절반만큼 데미지를 입는다.
+kept	MIXED	src/data/moves_info.h	20518	gMovesInfo	자신과 같은 편의 HP를 1/4씩\n회복하고 상태 이상을 회복한다.
+kept	MIXED	src/data/moves_info.h	20607	gMovesInfo	30% 확률로 혼란시킨다. 실패하면\n최대 HP의 절반만큼 반동.
+kept	MIXED	src/data/moves_info.h	20828	gMovesInfo	기절한 지닌 포켓몬을 최대\nHP의 1/2 상태로 부활시킨다.
+kept	MIXED	src/data/moves_info.h	20933	gMovesInfo	자신의 HP를 깎아서 자신의 공격,\n특수공격, 스피드를 크게 올린다.
+kept	MIXED	src/data/moves_info.h	21097	gMovesInfo	파멸적인 재앙에 휩쓸리게 하여\n상대의 HP를 절반으로 만든다.
+kept	MIXED	src/data/moves_info.h	21157	gMovesInfo	최대 HP의 절반으로 만든 대타를\n다른 포켓몬에게 넘겨 교체한다.
+kept	MIXED	src/data/moves_info.h	21425	gMovesInfo	상대에게 준 데미지의 1/2만큼\n자신의 HP를 회복한다.
+kept	MIXED	src/data/moves_info.h	21962	gMovesInfo	상대의 남은 HP가 많을수록\n위력이 올라간다. (위력은 1~100)
+kept	MIXED	src/data/moves_info.h	22041	gMovesInfo	실패하면 HP 절반의 반동.\n작아지기에 필중·위력 2배.
+kept	ENG	src/data/moves_info.h	22130	gMovesInfo	Builds momentum and crashes\ninto the foe. Power varies.
+kept	ENG	src/data/moves_info.h	22146	gMovesInfo	Rams an energy orb into\nthe target. Power varies.
+kept	ENG	src/data/moves_info.h	22162	gMovesInfo	Soars up and plummets toward\nthe target. Power varies.
+kept	ENG	src/data/moves_info.h	22178	gMovesInfo	Sinks the target in a poison\nswamp. Power varies.
+kept	ENG	src/data/moves_info.h	22194	gMovesInfo	Burrows deep and slams into\nthe target. Power varies.
+kept	ENG	src/data/moves_info.h	22211	gMovesInfo	Drops a huge rock mountain\non the foe. Power varies.
+kept	ENG	src/data/moves_info.h	22227	gMovesInfo	Spits threads of silk to\nbind the foe. Power varies.
+kept	ENG	src/data/moves_info.h	22243	gMovesInfo	Deep-seated grudges trap\nthe target. Power varies.
+kept	ENG	src/data/moves_info.h	22259	gMovesInfo	Spins very fast and rams\nthe target. Power varies.
+kept	ENG	src/data/moves_info.h	22275	gMovesInfo	Breathes intense fire at\nthe target. Power varies.
+kept	ENG	src/data/moves_info.h	22291	gMovesInfo	A huge whirlpool swallows\nthe target. Power varies.
+kept	ENG	src/data/moves_info.h	22307	gMovesInfo	Uses plant energy to attack\nthe target. Power varies.
+kept	ENG	src/data/moves_info.h	22323	gMovesInfo	Hits the foe with powerful\nelectricity. Power varies.
+kept	ENG	src/data/moves_info.h	22339	gMovesInfo	Controls the target to\nhurt it. Power varies.
+kept	ENG	src/data/moves_info.h	22355	gMovesInfo	Drops the temperature with\nZ-Power. Power varies.
+kept	ENG	src/data/moves_info.h	22371	gMovesInfo	Develops aura and attacks\nthe target. Power varies.
+kept	ENG	src/data/moves_info.h	22387	gMovesInfo	Sucks the target into dark\nenergy. Power varies.
+kept	ENG	src/data/moves_info.h	22403	gMovesInfo	Toys with the target in a\ncharming space. Power varies.
+kept	ENG	src/data/moves_info.h	22419	gMovesInfo	Pikachu uses the max amount\nof electricity and pounces.
+kept	ENG	src/data/moves_info.h	22435	gMovesInfo	Pikachu in a cap unleashes\njolt. High critical-hit rate.
+kept	ENG	src/data/moves_info.h	22452	gMovesInfo	Alolan Raichu attacks with\nfull force. Causes paralysis.
+kept	ENG	src/data/moves_info.h	22472	gMovesInfo	Eevee gets energy from its\nfriends. Raises all stats.
+kept	ENG	src/data/moves_info.h	22499	gMovesInfo	Snorlax energetically moves\nand attacks with full force.
+kept	ENG	src/data/moves_info.h	22515	gMovesInfo	Mew attacks with full force.\nPsychically charges terrain.
+kept	ENG	src/data/moves_info.h	22535	gMovesInfo	Decidueye shoots countless\narrows with full force.
+kept	ENG	src/data/moves_info.h	22551	gMovesInfo	Incineroar crashes into\nthe target with full force.
+kept	ENG	src/data/moves_info.h	22568	gMovesInfo	Primarina summons a massive\namount of water at the foe.
+kept	ENG	src/data/moves_info.h	22584	gMovesInfo	Lycanroc attacks with full\nforce. Removes all terrain.
+kept	ENG	src/data/moves_info.h	22600	gMovesInfo	Mimikyu punches the target\nwith full force.
+kept	ENG	src/data/moves_info.h	22616	gMovesInfo	Kommo-o attacks with full\nforce. Raises all stats.
+kept	ENG	src/data/moves_info.h	22644	gMovesInfo	The Land Spirit Pokémon\ngreatly reduces the foe's HP.
+kept	ENG	src/data/moves_info.h	22661	gMovesInfo	Solgaleo attacks with full\nforce. Ignores Abilities.
+kept	ENG	src/data/moves_info.h	22678	gMovesInfo	Lunala attacks with full\nforce. Ignores Abilities.
+kept	ENG	src/data/moves_info.h	22695	gMovesInfo	Uses Atk or Sp. Atk, whicher\nis higher. Ignores Abilities.
+kept	ENG	src/data/moves_info.h	22712	gMovesInfo	Marshadow punches and\nkicks with full force.
+kept	ENG	src/data/moves_info.h	22729	gMovesInfo	Evades attack, but may fail\nif used in succession.
+kept	ENG	src/data/moves_info.h	22747	gMovesInfo	Fire Dynamax attack.\nSummons harsh sunlight.
+kept	ENG	src/data/moves_info.h	22767	gMovesInfo	Bug Dynamax attack.\nLowers foes' Sp. Atk.
+kept	ENG	src/data/moves_info.h	22789	gMovesInfo	Electric Dynamax attack.\nMakes terrain electrified.
+kept	ENG	src/data/moves_info.h	22809	gMovesInfo	Normal Dynamax attack.\nLowers foes' Speed.
+kept	ENG	src/data/moves_info.h	22831	gMovesInfo	Fighting Dynamax attack.\nRaises allies' Attack.
+kept	ENG	src/data/moves_info.h	22854	gMovesInfo	Ghost Dynamax attack.\nLowers foes' Defense.
+kept	ENG	src/data/moves_info.h	22876	gMovesInfo	Ice Dynamax attack.\nSummons a hailstorm.
+kept	ENG	src/data/moves_info.h	22900	gMovesInfo	Poison Dynamax attack.\nRaises allies' Sp. Atk.
+kept	ENG	src/data/moves_info.h	22923	gMovesInfo	Water Dynamax attack.\nSummons rain.
+kept	ENG	src/data/moves_info.h	22943	gMovesInfo	Flying Dynamax attack.\nRaises allies' Speed.
+kept	ENG	src/data/moves_info.h	22966	gMovesInfo	Fairy Dynamax attack.\nTurns the terrain misty.
+kept	ENG	src/data/moves_info.h	22986	gMovesInfo	Dragon Dynamax attack.\nLowers foes' Attack.
+kept	ENG	src/data/moves_info.h	23008	gMovesInfo	Psychic Dynamax attack.\nTurns the terrain weird.
+kept	ENG	src/data/moves_info.h	23028	gMovesInfo	Rock Dynamax attack.\nSummons a sandstorm.
+kept	ENG	src/data/moves_info.h	23048	gMovesInfo	Ground Dynamax attack.\nRaises allies' Sp. Def.
+kept	ENG	src/data/moves_info.h	23072	gMovesInfo	Dark Dynamax attack.\nLowers foes' Sp. Def.
+kept	ENG	src/data/moves_info.h	23094	gMovesInfo	Grass Dynamax attack.\nTurns the terrain grassy.
+kept	ENG	src/data/moves_info.h	23114	gMovesInfo	Steel Dynamax attack.\nRaises allies' Defense.
+kept	ENG	src/data/moves_info.h	23137	gMovesInfo	G-Max Venusaur attack.\nHurts non-Grass for 4 turns.
+kept	ENG	src/data/moves_info.h	23157	gMovesInfo	G-Max Charizard attack.\nHurts non-Fire for 4 turns.
+kept	ENG	src/data/moves_info.h	23177	gMovesInfo	G-Max Blastoise attack.\nHurts non-Water for 4 turns.
+kept	ENG	src/data/moves_info.h	23197	gMovesInfo	G-Max Butterfree attack.\nPoison/paralyze/sleep foes.
+kept	ENG	src/data/moves_info.h	23217	gMovesInfo	G-Max Pikachu attack.\nParalyzes opponents.
+kept	ENG	src/data/moves_info.h	23237	gMovesInfo	G-Max Meowth attack.\nConfuses opponents.
+kept	ENG	src/data/moves_info.h	23257	gMovesInfo	G-Max Machamp attack.\nUps allies' critical ratio.
+kept	ENG	src/data/moves_info.h	23278	gMovesInfo	G-Max Gengar attack.\nPrevents the foe's escape.
+kept	ENG	src/data/moves_info.h	23298	gMovesInfo	G-Max Kingler attack.\nHarshly lowers foes' Speed.
+kept	ENG	src/data/moves_info.h	23320	gMovesInfo	G-Max Lapras attack.\nReduces damage for 5 turns.
+kept	ENG	src/data/moves_info.h	23341	gMovesInfo	G-Max Eevee attack.\nInfatuates opponents.
+kept	ENG	src/data/moves_info.h	23361	gMovesInfo	G-Max Snorlax attack.\nMay restore eaten Berries.
+kept	ENG	src/data/moves_info.h	23382	gMovesInfo	G-Max Garbodor attack.\nPoisons opponents.
+kept	ENG	src/data/moves_info.h	23402	gMovesInfo	G-Max Melmetal attack.\nTorments opponents.
+kept	ENG	src/data/moves_info.h	23422	gMovesInfo	G-Max Rillaboom attack.\nIgnores target's Ability.
+kept	ENG	src/data/moves_info.h	23443	gMovesInfo	G-Max Cinderace attack.\nIgnores target's Ability.
+kept	ENG	src/data/moves_info.h	23464	gMovesInfo	G-Max Inteleon attack.\nIgnores target's Ability.
+kept	ENG	src/data/moves_info.h	23485	gMovesInfo	G-Max Corviknight attack.\nRemoves foe's walls of light.
+kept	ENG	src/data/moves_info.h	23505	gMovesInfo	G-Max Orbeetle attack.\nChanges gravity for 5 turns.
+kept	ENG	src/data/moves_info.h	23526	gMovesInfo	G-Max Drednaw attack.\nScatters sharp rocks.
+kept	ENG	src/data/moves_info.h	23546	gMovesInfo	G-Max Coalossal attack.\nHurts non-Rock for 4 turns.
+kept	ENG	src/data/moves_info.h	23566	gMovesInfo	G-Max Flapple attack.\nLowers foes' evasiveness.
+kept	ENG	src/data/moves_info.h	23588	gMovesInfo	G-Max Appletun attack.\nHeals suffering allies.
+kept	ENG	src/data/moves_info.h	23609	gMovesInfo	G-Max Sandaconda attack.\nTraps the foe in a sandstorm.
+kept	ENG	src/data/moves_info.h	23629	gMovesInfo	G-Max Toxtricity attack.\nPoisons or paralyzes foes.
+kept	ENG	src/data/moves_info.h	23649	gMovesInfo	G-Max Centiskorch attack.\nTraps the foe in flames.
+kept	ENG	src/data/moves_info.h	23669	gMovesInfo	G-Max Hatterene attack.\nConfuses opponents.
+kept	ENG	src/data/moves_info.h	23690	gMovesInfo	G-Max Grimmsnarl attack.\nLulls the foe to sleep.
+kept	ENG	src/data/moves_info.h	23710	gMovesInfo	G-Max Alcremie attack.\nHeals allies' HP.
+kept	ENG	src/data/moves_info.h	23731	gMovesInfo	G-Max Copperajah attack.\nScatters sharp spikes.
+kept	ENG	src/data/moves_info.h	23751	gMovesInfo	G-Max Duraludon attack.\nReduces target's PP.
+kept	ENG	src/data/moves_info.h	23771	gMovesInfo	G-Max Urshifu attack.\nCan ignore Max Guard.
+kept	ENG	src/data/moves_info.h	23789	gMovesInfo	G-Max Urshifu attack.\nCan ignore Max Guard.
+unknown	ENG	src/naming_screen.c	234	sText_AlphabetUpperLower	ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!
+kept	ENG	src/naming_screen.c	2623	sCodeScreenTemplate	Enter code:
+kept	ENG	src/option_menu.c	224	sChoices_ButtonMode	LR
+kept	MIXED	src/option_menu.c	336	sDesc_NewBackgrounds	HnS의 현대화된\n배틀 배경을 사용합니다.
+kept	MIXED	src/option_menu.c	339	sDesc_NewBattleUI	3세대의 기존\n배틀 UI를 사용합니다.
+kept	MIXED	src/option_menu.c	340	sDesc_NewBattleUI	4세대의 현대화된\n배틀 UI를 사용합니다.
+kept	MIXED	src/option_menu.c	478	sTabItems_Battle	배틀 UI
+kept	ENG	src/option_menu.c	511	sTabItems_Sound	BGM
+kept	MIXED	src/option_menu.c	517	sTabItems_Sound	자전거 BGM
+kept	MIXED	src/option_menu.c	523	sTabItems_Sound	파도타기 BGM
+kept	ENG	src/data/party_menu.h	758	sActionStringTable	You have no POKéMON.
+kept	MIXED	src/player_pc.c	183	sItemStorage_OptionDescriptions	PC에 맡긴 도구를\n꺼낼 수 있습니다.
+kept	MIXED	src/player_pc.c	184	sItemStorage_OptionDescriptions	PC에 도구를\n맡길 수 있습니다.
+kept	MIXED	src/player_pc.c	185	sItemStorage_OptionDescriptions	PC에 있는 도구를\n버릴 수 있습니다.
+unknown	ENG	src/pokedex_plus_hgss.c	63	sText_Stats_Buttons_Decapped	{A_BUTTON}Toggle   {DPAD_UPDOWN}Moves
+unknown	ENG	src/pokedex_plus_hgss.c	64	sText_Stats_HP	HP
+unknown	ENG	src/pokedex_plus_hgss.c	110	sText_Stats_eggGroup	EGG G1:
+unknown	ENG	src/pokedex_plus_hgss.c	128	sText_Dex_SEEN	SEEN
+unknown	ENG	src/pokedex_plus_hgss.c	129	sText_Dex_OWN	OWN
+unknown	ENG	src/pokedex_plus_hgss.c	131	sText_EVO_Buttons	{DPAD_UPDOWN}EVOs  {A_BUTTON}CHECK
+unknown	ENG	src/pokedex_plus_hgss.c	132	sText_EVO_Buttons_Decapped	{DPAD_UPDOWN}Evos  {A_BUTTON}Check
+unknown	ENG	src/pokedex_plus_hgss.c	134	sText_EVO_Buttons_Decapped_PE	{DPAD_UPDOWN}Evos  {A_BUTTON}Check  {START_BUTTON}Forms
+unknown	ENG	src/pokedex_plus_hgss.c	138	sText_EVO_LEVEL_SILCOON	{LV}{UP_ARROW} to {STR_VAR_2}, Silcoon persona
+unknown	ENG	src/pokedex_plus_hgss.c	139	sText_EVO_LEVEL_CASCOON	{LV}{UP_ARROW} to {STR_VAR_2}, Cascoon persona
+unknown	ENG	src/pokedex_plus_hgss.c	140	sText_EVO_MOVE	{LV}{UP_ARROW}, knows {STR_VAR_2}
+unknown	ENG	src/pokedex_plus_hgss.c	141	sText_EVO_LEVEL_RAIN	{LV}{UP_ARROW} to {STR_VAR_2} while raining
+unknown	ENG	src/pokedex_plus_hgss.c	142	sText_EVO_TRADE_SPECIFIC_MON	Traded for {STR_VAR_2}
+unknown	ENG	src/pokedex_plus_hgss.c	143	sText_EVO_CRITICAL_HITS	Land {STR_VAR_2} critical hits in\nsingle battle
+unknown	ENG	src/pokedex_plus_hgss.c	144	sText_EVO_SCRIPT_TRIGGER_DMG	Takes at least {STR_VAR_2} HP in damage
+unknown	ENG	src/pokedex_plus_hgss.c	145	sText_EVO_DARK_SCROLL	ScrllOfDrknss is used
+unknown	ENG	src/pokedex_plus_hgss.c	146	sText_EVO_WATER_SCROLL	ScrollOfWatrs is used
+unknown	ENG	src/pokedex_plus_hgss.c	147	sText_EVO_USE_MOVE_TWENTY_TIMES	{LV}{UP_ARROW} after 20x {STR_VAR_2}
+unknown	ENG	src/pokedex_plus_hgss.c	148	sText_EVO_RECOIL_DAMAGE_MALE	{LV}{UP_ARROW} with {STR_VAR_2} recoil, male
+unknown	ENG	src/pokedex_plus_hgss.c	149	sText_EVO_RECOIL_DAMAGE_FEMALE	{LV}{UP_ARROW} with {STR_VAR_2} recoil, female
+unknown	ENG	src/pokedex_plus_hgss.c	150	sText_EVO_DEFEAT_THREE_WITH_ITEM	{LV}{UP_ARROW} defeating 3 {STR_VAR_3} holding {STR_VAR_2}
+unknown	ENG	src/pokedex_plus_hgss.c	154	sText_FORMS_Buttons_Decapped_PE	{A_BUTTON}Form Mode  {START_BUTTON}Evos
+unknown	ENG	src/pokedex_plus_hgss.c	156	sText_FORMS_Buttons_Submenu_Decapped_PE	{DPAD_NONE}Forms {A_BUTTON}Check {START_BUTTON}Evos
+unknown	ENG	src/pokedex_plus_hgss.c	3822	PrintEvolutionTargetSpeciesAndMethod	Spin 
+unknown	ENG	src/pokedex_plus_hgss.c	3824	PrintEvolutionTargetSpeciesAndMethod	CW <5s
+unknown	ENG	src/pokedex_plus_hgss.c	3826	PrintEvolutionTargetSpeciesAndMethod	CW >5s
+unknown	ENG	src/pokedex_plus_hgss.c	3828	PrintEvolutionTargetSpeciesAndMethod	CCW <5s
+unknown	ENG	src/pokedex_plus_hgss.c	3830	PrintEvolutionTargetSpeciesAndMethod	CCW >5s
+unknown	ENG	src/pokedex_plus_hgss.c	3832	PrintEvolutionTargetSpeciesAndMethod	CW/CCW >10s
+unknown	ENG	src/pokedex_plus_hgss.c	3870	PrintEvolutionTargetSpeciesAndMethod	Morning
+unknown	ENG	src/pokedex_plus_hgss.c	3879	PrintEvolutionTargetSpeciesAndMethod	NOT Morning
+unknown	ENG	src/pokedex_plus_hgss.c	3880	PrintEvolutionTargetSpeciesAndMethod	NOT Day
+unknown	ENG	src/pokedex_plus_hgss.c	3881	PrintEvolutionTargetSpeciesAndMethod	NOT Evening
+unknown	ENG	src/pokedex_plus_hgss.c	3889	PrintEvolutionTargetSpeciesAndMethod	Sweet
+unknown	ENG	src/pokedex_plus_hgss.c	3917	PrintEvolutionTargetSpeciesAndMethod	{UP_ARROW_2}coolness
+unknown	ENG	src/pokedex_plus_hgss.c	3920	PrintEvolutionTargetSpeciesAndMethod	{UP_ARROW_2}smartness
+unknown	ENG	src/pokedex_plus_hgss.c	3923	PrintEvolutionTargetSpeciesAndMethod	{UP_ARROW_2}toughness
+unknown	ENG	src/pokedex_plus_hgss.c	3926	PrintEvolutionTargetSpeciesAndMethod	{UP_ARROW_2}cuteness
+unknown	ENG	src/pokedex_plus_hgss.c	3984	PrintEvolutionTargetSpeciesAndMethod	Kanto
+unknown	ENG	src/pokedex_plus_hgss.c	3985	PrintEvolutionTargetSpeciesAndMethod	Johto
+unknown	ENG	src/pokedex_plus_hgss.c	3986	PrintEvolutionTargetSpeciesAndMethod	Hoenn
+unknown	ENG	src/pokedex_plus_hgss.c	3987	PrintEvolutionTargetSpeciesAndMethod	Sinnoh
+unknown	ENG	src/pokedex_plus_hgss.c	3988	PrintEvolutionTargetSpeciesAndMethod	Unova
+unknown	ENG	src/pokedex_plus_hgss.c	3989	PrintEvolutionTargetSpeciesAndMethod	Kalos
+unknown	ENG	src/pokedex_plus_hgss.c	3993	PrintEvolutionTargetSpeciesAndMethod	Paldea
+unknown	ENG	src/pokedex_plus_hgss.c	4001	PrintEvolutionTargetSpeciesAndMethod	 nature
+kept	MIXED	src/data/abilities.h	44	gAbilitiesInfo	HP 최대면 1로 버팀. 일격필살 무효.
+kept	MIXED	src/data/abilities.h	83	gAbilitiesInfo	전기 기술을 받으면 HP가 회복된다.
+kept	MIXED	src/data/abilities.h	91	gAbilitiesInfo	물 기술을 받으면 HP가 회복된다.
+kept	MIXED	src/data/abilities.h	363	gAbilitiesInfo	날씨가 비일 때 매 턴 HP를 회복한다.
+kept	MIXED	src/data/abilities.h	377	gAbilitiesInfo	상대 기술의 PP를 추가로 줄인다.
+kept	MIXED	src/data/abilities.h	522	gAbilitiesInfo	HP 흡수 기술을 받으면 데미지를 준다.
+kept	MIXED	src/data/abilities.h	529	gAbilitiesInfo	HP가 줄면 풀 기술 위력이 오른다.
+kept	MIXED	src/data/abilities.h	536	gAbilitiesInfo	HP가 줄면 불꽃 기술 위력이 오른다.
+kept	MIXED	src/data/abilities.h	543	gAbilitiesInfo	HP가 줄면 물 기술 위력이 오른다.
+kept	MIXED	src/data/abilities.h	550	gAbilitiesInfo	HP가 줄면 벌레 기술 위력이 오른다.
+kept	MIXED	src/data/abilities.h	661	gAbilitiesInfo	나무열매를 HP가 절반일 때 먹는다.
+kept	MIXED	src/data/abilities.h	720	gAbilitiesInfo	독, 맹독 상태일 때 HP를 회복한다.
+kept	MIXED	src/data/abilities.h	748	gAbilitiesInfo	쾌청일 때 강해지지만 HP가 줄어든다.
+kept	MIXED	src/data/abilities.h	904	gAbilitiesInfo	눈·싸라기눈에 매 턴 HP를 회복한다.
+kept	MIXED	src/data/abilities.h	1024	gAbilitiesInfo	HP가 절반 이하면 공격·특수공격 반감.
+kept	MIXED	src/data/abilities.h	1076	gAbilitiesInfo	HP가 꽉 찼을 때 데미지가 반감된다.
+kept	MIXED	src/data/abilities.h	1140	gAbilitiesInfo	돌아오면 HP를 조금 회복한다.
+kept	MIXED	src/data/abilities.h	1268	gAbilitiesInfo	HP가 절반 이하일 때 모습이 변한다.
+kept	MIXED	src/data/abilities.h	1318	gAbilitiesInfo	나무열매를 먹으면 HP를 더 회복한다.
+kept	MIXED	src/data/abilities.h	1397	gAbilitiesInfo	HP가 꽉 차면 비행 기술을 먼저 쓴다.
+kept	MIXED	src/data/abilities.h	1513	gAbilitiesInfo	HP가 절반이 되면 돌아간다.
+kept	MIXED	src/data/abilities.h	1520	gAbilitiesInfo	HP가 절반이 되면 돌아간다.
+kept	MIXED	src/data/abilities.h	1541	gAbilitiesInfo	HP가 절반이 되면 모습이 변한다.
+kept	MIXED	src/data/abilities.h	1576	gAbilitiesInfo	HP가 절반이 되면 특수공격이 오른다.
+kept	MIXED	src/data/abilities.h	1632	gAbilitiesInfo	HP가 많을 때 무리 지어 강해진다.
+kept	MIXED	src/data/abilities.h	1672	gAbilitiesInfo	HP가 절반이 되면 퍼펙트폼이 된다.
+kept	MIXED	src/data/abilities.h	1712	gAbilitiesInfo	기절 시 남은 HP만큼 데미지를 준다.
+kept	MIXED	src/data/abilities.h	1836	gAbilitiesInfo	HP가 꽉 찼을 때 데미지가 반감된다.
+kept	MIXED	src/data/abilities.h	2168	gAbilitiesInfo	HP가 절반이 되면 능력이 변화한다.
+kept	MIXED	src/data/abilities.h	2392	gAbilitiesInfo	등장 시 같은 편의 HP를 회복한다.
+kept	MIXED	src/data/abilities.h	2478	gAbilitiesInfo	HP 최대면 받는 공격은 효과가 별로다.
+kept	ENG	src/data/pokemon/species_info/shared_dex_text.h	2	gFallbackPokedexText	This is a newly discovered Pokémon.\nIt is currently under investigation.\nNo detailed information is available\nat this time.
+kept	MIXED	src/data/pokemon/species_info/shared_dex_text.h	158	gSilvallyMemoryPokedexText	각성하여 AR시스템이 발동. 특수한 메모리에\n반응하여 타입 체인지해서 적에게 맞선다.
+kept	MIXED	src/data/pokemon/species_info/gen_2_families.h	4745	gSpeciesInfo	단단한 꼬리로 땅속 깊은 곳에 있는 암반을 뚫어서\n보금자리를 만든다. 굴의 깊이는 무려 10km에 이른다.
+kept	MIXED	src/data/pokemon/species_info/gen_3_families.h	1203	gSpeciesInfo	똑바로 달리는 스피드는 시속 100km를\n가볍게 넘는다. 휘어진 길은 매우 서툴다.
+kept	MIXED	src/data/pokemon/species_info/gen_3_families.h	2420	gSpeciesInfo	추운 계절이 되면 하루에 300km를\n날아 이동한다. 개무소를 식량으로 한다.
+kept	MIXED	src/data/pokemon/species_info/gen_3_families.h	6530	gSpeciesInfo	엉덩이에서 해수를 분사해 시속 120km의\n스피드로 헤엄치는 바다의 난동꾼이다.
+kept	MIXED	src/data/pokemon/species_info/gen_3_families.h	13483	gSpeciesInfo	레이저를 쬔 우주 바이러스의 DNA가 돌연변이를 일으켜\n태어난 포켓몬이다. 가슴의 수정체가 뇌인 것 같다.
+kept	MIXED	src/data/pokemon/species_info/gen_3_families.h	13642	gSpeciesInfo	레이저를 쬔 우주 바이러스의 DNA가 돌연변이를 일으켜\n태어난 포켓몬이다. 가슴의 수정체가 뇌인 것 같다.
+kept	MIXED	src/data/pokemon/species_info/gen_4_families.h	980	gSpeciesInfo	비행 능력은 톱클래스다. 400kg이 넘는\n강철톤을 쥔 채로 가뿐히 하늘을 날 수 있다.
+kept	MIXED	src/data/pokemon/species_info/gen_4_families.h	3844	gSpeciesInfo	엉덩이에서 날리는 액체의 냄새는 2km 떨어진\n곳에 있는 사람이 상태가 나빠질 정도로 역하다.
+kept	MIXED	src/data/pokemon/species_info/gen_5_families.h	2737	gSpeciesInfo	시속 50km 이상의 스피드로 땅속을 헤쳐\n나간다. 지상을 달리는 자동차와 견줄 만하다.
+kept	MIXED	src/data/pokemon/species_info/gen_5_families.h	7796	gSpeciesInfo	우아한 외모와 다르게 힘찬 날갯짓으로\n수천 km를 계속 날 수 있다.
+kept	MIXED	src/data/pokemon/species_info/gen_5_families.h	10024	gSpeciesInfo	50년 전 UFO가 추락했다는 소문이\n도는 사막에서 왔다고 전해진다.
+kept	MIXED	src/data/pokemon/species_info/gen_6_families.h	6527	gSpeciesInfo	20만 Hz의 초음파를 맞으면 막강한\n레슬러도 현기증이 나 서 있을 수 없다.
+kept	MIXED	src/data/pokemon/species_info/gen_7_families.h	1682	gSpeciesInfo	진노랑꿀을 빨아들인 모습. 경쾌한 스텝으로\n상대에게 접근하여 전격을 담은 펀치로 KO시킨다.
+kept	MIXED	src/data/pokemon/species_info/gen_7_families.h	6521	gSpeciesInfo	UB의 일종. 의지가 있는지는 불명확하지만\n가끔 소녀 같은 행동을 보인다.
+kept	MIXED	src/data/pokemon/species_info/gen_7_families.h	6593	gSpeciesInfo	다른 세계에서 나타난 UB이다. 스스로 몸을\n보여주는 행동이 자랑인지 위협인지 알 수 없다.
+kept	MIXED	src/data/pokemon/species_info/gen_7_families.h	6663	gSpeciesInfo	UB의 일종. 이 세계의 물건에 불결함을\n느끼는 것인지 전혀 손을 대려 하지 않는다.
+kept	MIXED	src/data/pokemon/species_info/gen_7_families.h	6733	gSpeciesInfo	온몸에서 엄청난 전격을 내뿜는 광경이\n목격되었다. 수수께끼의 생물 UB 중 하나다.
+kept	MIXED	src/data/pokemon/species_info/gen_7_families.h	6806	gSpeciesInfo	UB의 일종. 2개의 팔에서 가스를 뿜어내어\n숲을 불태워버리는 모습이 확인되었다.
+kept	MIXED	src/data/pokemon/species_info/gen_7_families.h	6878	gSpeciesInfo	울트라홀에서 나타난 UB이다. 스스로 적을\n덮치진 않지만 온몸이 날카로운 흉기다.
+kept	MIXED	src/data/pokemon/species_info/gen_7_families.h	7024	gSpeciesInfo	지하에서 잠들어 있던 것 같다. 태고의 다른\n세계에서 왔다고 추측되는 UB같은 생물이다.
+kept	MIXED	src/data/pokemon/species_info/gen_7_families.h	7732	gSpeciesInfo	체내에 수백 리터의 독액을 갖고 있다.\nUB라고 불리는 생물의 일종이다.
+kept	MIXED	src/data/pokemon/species_info/gen_8_families.h	2969	gSpeciesInfo	굴을 파면서 먹은 모래를 목에 있는 주머니에\n저장하는데 8kg이나 되는 모래가 들어간다.
+kept	MIXED	src/data/pokemon/species_info/gen_8_families.h	3036	gSpeciesInfo	온몸을 수축시킨 뒤 100kg의 모래를 콧구멍으로\n내뿜는다. 모래가 없으면 무기력해진다.
+kept	MIXED	src/data/pokemon/species_info/gen_8_families.h	6838	gSpeciesInfo	비행 속도는 시속 200km. 드라꼰과 함께\n싸우며 무사히 진화할 때까지 돌본다.
+kept	MIXED	src/data/pokemon/species_info/gen_9_families.h	3106	gSpeciesInfo	왕눈해를 닮았지만 전혀 다른 종류다. 다리는\n가늘지만 달리기 시작하면 시속 50km에 이르게 된다.
+kept	MIXED	src/data/pokemon/species_info/gen_9_families.h	3625	gSpeciesInfo	배의 하늘하늘한 부분에서 나오는 사이코 파워를\n통해, 겨우 1cm지만 발끝이 지상에 떠 있다.
+kept	MIXED	src/data/pokemon/species_info/gen_9_families.h	3884	gSpeciesInfo	100kg이 넘는 해머를 가볍게 휘둘러서\n원하는 것을 빼앗은 다음 거처로 가지고 간다.
+kept	MIXED	src/data/pokemon/species_info/gen_9_families.h	4470	gSpeciesInfo	사람을 태우고 시속 120km로 질주한다.\n사람의 체온으로 등이 따뜻해지면 기운이 난다.
+kept	ENG	src/pokenav_match_call_data.c	190	sMrStoneMatchCallHeader	DEVON PRES
+kept	ENG	src/pokenav_match_call_data.c	191	sMrStoneMatchCallHeader	MR. STONE
+kept	ENG	src/pokenav_match_call_data.c	214	sNormanMatchCallHeader	RELIABLE ONE
+kept	ENG	src/pokenav_match_call_data.c	215	sNormanMatchCallHeader	DAD
+kept	ENG	src/pokenav_match_call_data.c	281	sStevenMatchCallHeader	HARD AS ROCK
+kept	ENG	src/pokenav_match_call_data.c	282	sStevenMatchCallHeader	STEVEN
+kept	ENG	src/pokenav_match_call_data.c	357	sWallyMatchCallHeader	{PKMN} LOVER
+kept	ENG	src/pokenav_match_call_data.c	381	sScottMatchCallHeader	ELUSIVE EYES
+kept	ENG	src/pokenav_match_call_data.c	382	sScottMatchCallHeader	SCOTT
+kept	ENG	src/pokenav_match_call_data.c	401	sRoxanneMatchCallHeader	ROCKIN' WHIZ
+kept	ENG	src/pokenav_match_call_data.c	418	sBrawlyMatchCallHeader	THE BIG HIT
+kept	ENG	src/pokenav_match_call_data.c	435	sWattsonMatchCallHeader	SWELL SHOCK
+kept	ENG	src/pokenav_match_call_data.c	452	sFlanneryMatchCallHeader	PASSION BURN
+kept	ENG	src/pokenav_match_call_data.c	469	sWinonaMatchCallHeader	SKY TAMER
+kept	ENG	src/pokenav_match_call_data.c	486	sTateLizaMatchCallHeader	MYSTIC DUO
+kept	ENG	src/pokenav_match_call_data.c	503	sJuanMatchCallHeader	DANDY CHARM
+kept	ENG	src/pokenav_match_call_data.c	578	sWallaceMatchCallHeader	CHAMPION
+kept	ENG	src/pokenav_match_call_data.c	1107	sCheckPageOverrides	I'd climb even waterfalls
+kept	ENG	src/pokenav_match_call_data.c	1108	sCheckPageOverrides	to find a rare stone!
+kept	ENG	src/pokenav_match_call_data.c	1118	sCheckPageOverrides	I'm the strongest and most
+kept	ENG	src/pokenav_match_call_data.c	1119	sCheckPageOverrides	energetic after all!
+kept	MIXED	src/save_failed_screen.c	452	CB2_FlashNotDetectedScreen	{COLOR RED}오류! 플래시 메모리를\n찾을 수 없습니다.\n에뮬레이터에서는 저장 형식을\nFlash 1Mb/128K로 설정한 뒤\nROM을 다시 불러와 주세요.\n\n실제 기기에서는 카트리지에\n정상적인 플래시 칩이 없습니다.
+kept	ENG	src/data/script_menu.h	613	MultichoiceList_FrontierGamblerBet	  5BP
+kept	ENG	src/data/script_menu.h	614	MultichoiceList_FrontierGamblerBet	10BP
+kept	ENG	src/data/script_menu.h	615	MultichoiceList_FrontierGamblerBet	15BP
+kept	ENG	src/data/script_menu.h	856	sMultichoiceList_Eeveelutions	EEVEE
+kept	ENG	src/data/script_menu.h	857	sMultichoiceList_Eeveelutions	FLAREON
+kept	ENG	src/data/script_menu.h	858	sMultichoiceList_Eeveelutions	JOLTEON
+kept	ENG	src/data/script_menu.h	859	sMultichoiceList_Eeveelutions	VAPOREON
+kept	ENG	src/data/script_menu.h	860	sMultichoiceList_Eeveelutions	Quit looking.
+kept	ENG	src/data/script_menu.h	948	sMultichoiceList_GameCornerPokemonPrizes	ABRA{CLEAR_TO 85} 120
+kept	ENG	src/data/script_menu.h	949	sMultichoiceList_GameCornerPokemonPrizes	CLEFAIRY{CLEAR_TO 85} 750
+kept	ENG	src/data/script_menu.h	950	sMultichoiceList_GameCornerPokemonPrizes	PINSIR{CLEAR_TO 75} 2,500
+kept	ENG	src/data/script_menu.h	951	sMultichoiceList_GameCornerPokemonPrizes	DRATINI{CLEAR_TO 75} 4,600
+kept	ENG	src/data/script_menu.h	952	sMultichoiceList_GameCornerPokemonPrizes	PORYGON{CLEAR_TO 75} 6,500
+kept	ENG	src/data/script_menu.h	958	sMultichoiceList_GameCornerTMPrizes	TM13{CLEAR_TO 72}4,000 COINS
+kept	ENG	src/data/script_menu.h	959	sMultichoiceList_GameCornerTMPrizes	TM23{CLEAR_TO 72}3,500 COINS
+kept	ENG	src/data/script_menu.h	960	sMultichoiceList_GameCornerTMPrizes	TM24{CLEAR_TO 72}4,000 COINS
+kept	ENG	src/data/script_menu.h	961	sMultichoiceList_GameCornerTMPrizes	TM30{CLEAR_TO 72}4,500 COINS
+kept	ENG	src/data/script_menu.h	962	sMultichoiceList_GameCornerTMPrizes	TM35{CLEAR_TO 72}4,000 COINS
+kept	ENG	src/data/script_menu.h	967	sMultichoiceList_GameCornerBattleItemPrizes	SMOKE BALL{CLEAR_TO 90}800 COINS
+kept	ENG	src/data/script_menu.h	968	sMultichoiceList_GameCornerBattleItemPrizes	MIRACLE SEED{CLEAR_TO 80}1,000 COINS
+kept	ENG	src/data/script_menu.h	969	sMultichoiceList_GameCornerBattleItemPrizes	CHARCOAL{CLEAR_TO 80}1,000 COINS
+kept	ENG	src/data/script_menu.h	970	sMultichoiceList_GameCornerBattleItemPrizes	MYSTIC WATER{CLEAR_TO 80}1,000 COINS
+kept	ENG	src/data/script_menu.h	971	sMultichoiceList_GameCornerBattleItemPrizes	YELLOW FLUTE{CLEAR_TO 80}1,600 COINS
+kept	ENG	src/data/script_menu.h	985	sMultichoiceList_GameCornerCoinPurchaseCounter	 50 COINS{CLEAR_TO 69}¥1,000
+kept	ENG	src/data/script_menu.h	986	sMultichoiceList_GameCornerCoinPurchaseCounter	500 COINS{CLEAR_TO 64}¥10,000
+kept	ENG	src/data/script_menu.h	991	sMultichoiceList_LinkedDirectUnion	LINKED GAME PLAY
+kept	ENG	src/data/script_menu.h	992	sMultichoiceList_LinkedDirectUnion	DIRECT CORNER
+kept	ENG	src/data/script_menu.h	993	sMultichoiceList_LinkedDirectUnion	UNION ROOM
+kept	ENG	src/data/script_menu.h	998	sMultichoiceList_CeladonVendingMachine	FRESH WATER{CLEAR_TO 87}¥200
+kept	ENG	src/data/script_menu.h	999	sMultichoiceList_CeladonVendingMachine	SODA POP{CLEAR_TO 87}¥300
+kept	ENG	src/data/script_menu.h	1000	sMultichoiceList_CeladonVendingMachine	LEMONADE{CLEAR_TO 87}¥350
+kept	ENG	src/data/script_menu.h	1087	sMultichoiceList_Mushrooms	2 TINYMUSHROOMS
+kept	ENG	src/data/script_menu.h	1088	sMultichoiceList_Mushrooms	1 BIG MUSHROOM
+kept	ENG	src/data/script_menu.h	1109	sMultichoiceList_TrainerCardIconTint	SEPIA
+kept	ENG	src/data/script_menu.h	1522	gStdStrings	COINS
+kept	ENG	src/data/script_menu.h	1607	sSeagallopDestStrings	FOUR ISLAND
+kept	ENG	src/data/script_menu.h	1608	sSeagallopDestStrings	FIVE ISLAND
+kept	ENG	src/data/script_menu.h	1609	sSeagallopDestStrings	SIX ISLAND
+kept	ENG	src/data/script_menu.h	1610	sSeagallopDestStrings	SEVEN ISLAND
+unknown	ENG	src/data/trade.h	39	sText_Lv	Lv. 
+kept	ENG	src/trader.c	20	sDefaultTraderNames	TRISTAN
+kept	ENG	src/trader.c	21	sDefaultTraderNames	PHILIP
+kept	ENG	src/trader.c	22	sDefaultTraderNames	DENNIS
+kept	ENG	src/trader.c	23	sDefaultTraderNames	ROBERTO
+unknown	ENG	src/../test/battle/trainer_slides.h	5	sTestTrainerSlides	Trainer A: This message plays before the first turn.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	6	sTestTrainerSlides	Trainer A: This message plays after the defender takes their first critical hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	7	sTestTrainerSlides	Trainer A: This message plays after the attacker lands their first critical hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	8	sTestTrainerSlides	Trainer A: This message plays after the defender takes their first super effective hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	9	sTestTrainerSlides	Trainer A: This message plays after the defender loses one mon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	10	sTestTrainerSlides	Trainer A: Opponent attacked defender with ineffective move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	11	sTestTrainerSlides	Trainer A: Defender takes their first STAB move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	12	sTestTrainerSlides	Trainer A: This message plays after the battler switches in their last Pokemon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	13	sTestTrainerSlides	Trainer A: Self last Mon has < 51% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	14	sTestTrainerSlides	Trainer A: Self last Mon has < 26% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	15	sTestTrainerSlides	Trainer A: This message plays before the attacker activates the Mega Evolution gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	16	sTestTrainerSlides	Trainer A: This message plays before the attacker activates the Z-Move gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	17	sTestTrainerSlides	Trainer A: This message plays before the attacker activates the Dynamax gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	18	sTestTrainerSlides	Trainer A: This message plays before the attacker activates the Tera gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	19	sTestTrainerSlides	Trainer A: This message plays before the opponent activates the Mega Evolution gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	20	sTestTrainerSlides	Trainer A: This message plays before the opponent activates the Z-Move gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	21	sTestTrainerSlides	Trainer A: This message plays before the opponent activates the Dynamax gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	22	sTestTrainerSlides	Trainer A: This message plays before the opponent activates the Tera gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	23	sTestTrainerSlides	Trainer A: This message plays after the attacker lands their first super effective hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	24	sTestTrainerSlides	Trainer A: Attacker lands their first STAB move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	25	sTestTrainerSlides	Trainer A: This message plays after the attacker KOs one opponent mon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	26	sTestTrainerSlides	Trainer A: Attacker attacked opponent with ineffective move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	27	sTestTrainerSlides	Trainer A: This message plays after the opponent switches in their last Pokemon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	28	sTestTrainerSlides	Trainer A: Opponent last Mon has < 51% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	29	sTestTrainerSlides	Trainer A: Opponent last Mon has < 26% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	33	sTestTrainerSlides	Trainer B: This message plays before the first turn.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	34	sTestTrainerSlides	Trainer B: This message plays after the defender takes their first critical hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	35	sTestTrainerSlides	Trainer B: This message plays after the attacker lands their first critical hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	36	sTestTrainerSlides	Trainer B: This message plays after the defender takes their first super effective hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	37	sTestTrainerSlides	Trainer B: This message plays after the defender loses one mon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	38	sTestTrainerSlides	Trainer B: Opponent attacked defender with ineffective move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	39	sTestTrainerSlides	Trainer B: Defender takes their first STAB move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	40	sTestTrainerSlides	Trainer B: This message plays after the battler switches in their last Pokemon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	41	sTestTrainerSlides	Trainer B: Self last Mon has < 51% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	42	sTestTrainerSlides	Trainer B: Self last Mon has < 26% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	43	sTestTrainerSlides	Trainer B: This message plays before the attacker activates the Mega Evolution gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	44	sTestTrainerSlides	Trainer B: This message plays before the attacker activates the Z-Move gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	45	sTestTrainerSlides	Trainer B: This message plays before the attacker activates the Dynamax gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	46	sTestTrainerSlides	Trainer B: This message plays before the attacker activates the Tera gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	47	sTestTrainerSlides	Trainer B: This message plays before the opponent activates the Mega Evolution gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	48	sTestTrainerSlides	Trainer B: This message plays before the opponent activates the Z-Move gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	49	sTestTrainerSlides	Trainer B: This message plays before the opponent activates the Dynamax gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	50	sTestTrainerSlides	Trainer B: This message plays before the opponent activates the Tera gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	51	sTestTrainerSlides	Trainer B: This message plays after the attacker lands their first super effective hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	52	sTestTrainerSlides	Trainer B: Attacker lands their first STAB move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	53	sTestTrainerSlides	Trainer B: This message plays after the attacker KOs one opponent mon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	54	sTestTrainerSlides	Trainer B: Attacker attacked opponent with ineffective move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	55	sTestTrainerSlides	Trainer B: This message plays after the opponent switches in their last Pokemon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	56	sTestTrainerSlides	Trainer B: Opponent last Mon has < 51% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	57	sTestTrainerSlides	Trainer B: Opponent last Mon has < 26% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	61	sTestTrainerSlides	Trainer Partner: This message plays before the first turn.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	62	sTestTrainerSlides	Trainer Partner: This message plays after the defender takes their first critical hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	63	sTestTrainerSlides	Trainer Partner: This message plays after the attacker lands their first critical hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	64	sTestTrainerSlides	Trainer Partner: This message plays after the defender takes their first super effective hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	65	sTestTrainerSlides	Trainer Partner: This message plays after the defender loses one mon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	66	sTestTrainerSlides	Trainer Partner: Opponent attacked defender with ineffective move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	67	sTestTrainerSlides	Trainer Partner: Defender takes their first STAB move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	68	sTestTrainerSlides	Trainer Partner: This message plays after the battler switches in their last Pokemon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	69	sTestTrainerSlides	Trainer Partner: Self last Mon has < 51% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	70	sTestTrainerSlides	Trainer Partner: Self last Mon has < 26% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	71	sTestTrainerSlides	Trainer Partner: This message plays before the attacker activates the Mega Evolution gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	72	sTestTrainerSlides	Trainer Partner: This message plays before the attacker activates the Z-Move gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	73	sTestTrainerSlides	Trainer Partner: This message plays before the attacker activates the Dynamax gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	74	sTestTrainerSlides	Trainer Partner: This message plays before the attacker activates the Tera gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	75	sTestTrainerSlides	Trainer Partner: This message plays before the opponent activates the Mega Evolution gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	76	sTestTrainerSlides	Trainer Partner: This message plays before the opponent activates the Z-Move gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	77	sTestTrainerSlides	Trainer Partner: This message plays before the opponent activates the Dynamax gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	78	sTestTrainerSlides	Trainer Partner: This message plays before the opponent activates the Tera gimmick.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	79	sTestTrainerSlides	Trainer Partner: This message plays after the attacker lands their first super effective hit.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	80	sTestTrainerSlides	Trainer Partner: Attacker lands their first STAB move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	81	sTestTrainerSlides	Trainer Partner: This message plays after the attacker KOs one opponent mon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	82	sTestTrainerSlides	Trainer Partner: Attacker attacked opponent with ineffective move.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	83	sTestTrainerSlides	Trainer Partner: This message plays after the opponent switches in their last Pokemon.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	84	sTestTrainerSlides	Trainer Partner: Opponent last Mon has < 51% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/../test/battle/trainer_slides.h	85	sTestTrainerSlides	Trainer Partner: Opponent last Mon has < 26% HP.{PAUSE_UNTIL_PRESS}
+unknown	ENG	src/trainer_tower_sets.c	425	sTrainerTowerFloor_Single_Unused	MILY
+unknown	ENG	src/trainer_tower_sets.c	5696	sTrainerTowerFloor_Double_Unused1	LISA&LEAH
+unknown	ENG	src/trainer_tower_sets.c	5724	sTrainerTowerFloor_Double_Unused1	POLIWAG
+unknown	ENG	src/trainer_tower_sets.c	5746	sTrainerTowerFloor_Double_Unused1	SQUIRTLE
+unknown	ENG	src/trainer_tower_sets.c	5834	sTrainerTowerFloor_Double_Unused1	HORSEA
+unknown	ENG	src/trainer_tower_sets.c	5840	sTrainerTowerFloor_Double_Unused1	LISA&LEAH
+unknown	ENG	src/trainer_tower_sets.c	5868	sTrainerTowerFloor_Double_Unused1	WOOPER
+unknown	ENG	src/trainer_tower_sets.c	5890	sTrainerTowerFloor_Double_Unused1	PSYDUCK
+unknown	ENG	src/trainer_tower_sets.c	5978	sTrainerTowerFloor_Double_Unused1	TOTODILE
+unknown	ENG	src/trainer_tower_sets.c	7353	sTrainerTowerFloor_Double_Unused2	NIA & CARL
+unknown	ENG	src/trainer_tower_sets.c	7497	sTrainerTowerFloor_Double_Unused2	NIA & CARL
+unknown	ENG	src/trainer_tower_sets.c	7953	sTrainerTowerFloor_Double_Unused3	KATI & GEB
+unknown	ENG	src/trainer_tower_sets.c	8097	sTrainerTowerFloor_Double_Unused3	KATI & GEB
+unknown	ENG	src/trainer_tower_sets.c	8147	sTrainerTowerFloor_Double_Unused3	ELEKID
+unknown	ENG	src/trainer_tower_sets.c	8191	sTrainerTowerFloor_Double_Unused3	PSYDUCK
+unknown	ENG	src/trainer_tower_sets.c	8235	sTrainerTowerFloor_Double_Unused3	WOOPER

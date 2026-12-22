@@ -1,0 +1,4380 @@
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2196
+KO: 화단을 어지럽히는 자를 발견하면 자비 없이\n공격한다. 하얀 꽃을 특히 소중히 여긴다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2206
+KO: 플라엣테
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2206
+KO: 한송이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2216
+KO: 태곳적에 멸종한 식물을 들고 있는\n희귀한 플라엣테. 강한 힘을 숨기고 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2293
+KO: 플라제스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2293
+KO: 가든
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2294
+KO: 자신의 영역에 멋진 화원을 만든다. 목을\n감싸고 있는 빨간 꽃의 파워를 끌어낸다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2304
+KO: 플라제스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2304
+KO: 가든
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2305
+KO: 노란 꽃의 파워를 끌어내서 싸운다. 화초를\n어지럽히는 자는 자비 없이 공격한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2315
+KO: 플라제스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2315
+KO: 가든
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2316
+KO: 옛날 성주들은 성의 화려한 정원을\n유지하기 위해 플라제스를 소중히 키웠다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2326
+KO: 플라제스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2326
+KO: 가든
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2327
+KO: 옛날에는 파란색 안료가 매우 비쌌기 때문에\n파란 개체를 그린 그림은 가치가 높다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2336
+KO: 플라제스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2336
+KO: 가든
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2337
+KO: 하얀 꽃의 플라제스가 만든 화원은\n형형색색의 화초로 장식되어 있어 아름답다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2365
+KO: 플라엣테
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2372
+KO: 한송이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2375
+KO: 메가진화의 에너지는 모두 영원의 꽃이\n흡수했다. 꽃이 스스로 적을 공격한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2426
+KO: 메이클
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2429
+KO: 라이드
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2432
+KO: 물과 태양이 있으면 등에 있는 잎으로 에너지를\n만들 수 있어서 먹이를 먹지 않아도 괜찮다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2494
+KO: 고고트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2497
+KO: 라이드
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2500
+KO: 뿔을 잡을 때 느껴지는 작은 차이로 트레이너의 마음을\n읽어낼 수 있기에 하나가 되어 달릴 수 있는 것이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2564
+KO: 판짱
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2567
+KO: 개구쟁이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2570
+KO: 물고 있는 나뭇잎은 특별한 의미 없이 그냥 멋이다.\n개구쟁이라 초급 트레이너에게는 적합하지 않다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2637
+KO: 부란다
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2640
+KO: 무서운얼굴
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2643
+KO: 완력이 자랑거리이며 호쾌하다. 부란다의 트레이너가\n되고 싶으면 주먹으로 이야기하는 수밖에 없다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2753
+KO: 트리미앙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2753
+KO: 푸들
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2754
+KO: 트리미앙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2754
+KO: 푸들
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2755
+KO: 트리미앙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2755
+KO: 푸들
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2756
+KO: 트리미앙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2756
+KO: 푸들
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2757
+KO: 트리미앙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2757
+KO: 푸들
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2758
+KO: 트리미앙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2758
+KO: 푸들
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2759
+KO: 트리미앙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2759
+KO: 푸들
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2760
+KO: 트리미앙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2760
+KO: 푸들
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2761
+KO: 트리미앙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2761
+KO: 푸들
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2762
+KO: 트리미앙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2762
+KO: 푸들
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2785
+KO: 냐스퍼
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2788
+KO: 자제
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2791
+KO: 100m 이내에 있는 것을 날려버릴 정도의\n사이코 파워를 잘 컨트롤하지 못한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2859
+KO: 냐오닉스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2862
+KO: 억제
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2865
+KO: 수컷은 방어 본능이 강해서 자신과\n파트너를 지킬 때 최대의 파워를 쓴다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2924
+KO: 냐오닉스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2927
+KO: 억제
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2930
+KO: 수컷보다 살짝 더 제멋대로이고 공격적이다.\n기분이 상하면 사이코 파워로 괴롭힌다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2990
+KO: 냐오닉스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:2997
+KO: 억제
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3000
+KO: 사이코 파워로 무엇이든 팽창시키거나 압축시켜\n버린다. 공간마저 비틀어서 적을 압도한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3048
+KO: 냐오닉스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3055
+KO: 억제
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3058
+KO: 사이코 파워로 무엇이든 팽창시키거나 압축시켜\n버린다. 공간마저 비틀어서 적을 압도한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3109
+KO: 단칼빙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3112
+KO: 도검
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3115
+KO: 검의 자루를 잡은 사람의 팔에 파란 천을\n감아서 쓰러질 때까지 목숨을 빨아들인다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3179
+KO: 쌍검킬
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3182
+KO: 도검
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3185
+KO: 2자루의 검에 의한 복잡한 연속 공격을\n막는 것은 검의 달인일지라도 불가능하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3253
+KO: 킬가르도
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3256
+KO: 왕검
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3259
+KO: 강철로 된 몸과 영험한 힘을 가진 배리어로\n모든 공격을 약하게 만드는 방어적인 태세.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3331
+KO: 킬가르도
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3334
+KO: 왕검
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3337
+KO: 옛날에 킬가르도를 거느린 왕이 나라를 지배했지만\n머지않아 생기를 뺏겨 나라도 멸망했다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3397
+KO: 슈쁘
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3400
+KO: 향수
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3403
+KO: 옛 귀부인들은 향수 대신에 좋아하는\n향을 내는 슈쁘를 데리고 다녔다고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3472
+KO: 프레프티르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3475
+KO: 방향
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3478
+KO: 향기가 지나치게 강하기 때문에 어지간히 좋아하는\n트레이너가 아니면 데리고 다니기 힘들다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3540
+KO: 나룸퍼프
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3543
+KO: 솜사탕
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3546
+KO: 달콤한 것만 먹기 때문에 몸의 털이\n솜사탕처럼 달고 끈적끈적하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3615
+KO: 나루림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3618
+KO: 휩
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3621
+KO: 아주 약간의 냄새도 구별할 수 있는\n민감한 후각을 살려 파티시에를 돕고 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3686
+KO: 오케이징
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3689
+KO: 회전
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3692
+KO: 빛을 깜박여서 덮쳐온 적의 전의를\n잃게 한다. 그 틈에 모습을 감춘다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3757
+KO: 칼라마네로
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3760
+KO: 역전
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3763
+KO: 최면술로 끌어들여서 머리의 촉수로\n휘감아 소화액을 끼얹어 꼼짝 못하게 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3828
+KO: 칼라마네로
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3835
+KO: 역전
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3838
+KO: 선명한 빛으로 상대의 인격과 기억을\n덮어씌워서 자신의 뜻대로 조종한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3888
+KO: 거북손손
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3891
+KO: 두손
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3894
+KO: 몸을 늘린 반동으로 바위를 들어 올리며\n걷는다. 물가로 흘러들어온 해조를 먹는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3961
+KO: 거북손데스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3964
+KO: 집합
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:3967
+KO: 손과 발에도 뇌가 있어 멋대로 움직일 수 있지만\n보통은 머리인 거북손데스의 명령에 따른다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4031
+KO: 거북손데스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4038
+KO: 집합
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4041
+KO: 수많은 팔을 사용해서 상대를 농락한다.\n이때, 머리인 거북손데스는 매우 바쁘다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4090
+KO: 수레기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4093
+KO: 풀모방
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4096
+KO: 썩은 해조와 똑같이 생겼다. 적의\n눈을 속이며 진화할 힘을 비축한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4164
+KO: 드래캄
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4167
+KO: 풀모방
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4170
+KO: 드래캄이 사는 해역에 길을 잘못 든 배는 두\n번 다시 살아서 돌아가지 못한다고 전해진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4235
+KO: 드래캄
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4242
+KO: 풀모방
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4245
+KO: 세포가 가진 재생력을 폭주시키는 액체를\n뿜는다. 자신 이외에게는 맹독으로 작용한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4296
+KO: 완철포
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4299
+KO: 물대포
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4302
+KO: 체내 가스의 폭발로 물을 총처럼 발사한다.\n가까운 거리에서라면 바위를 부순다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4368
+KO: 블로스터
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4371
+KO: 런처
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4374
+KO: 집게 뒤의 노즐에서 물을 뿜어내서 얻은\n추진력을 이용해 60노트의 스피드로 나아간다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4442
+KO: 목도리키텔
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4445
+KO: 발전
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4448
+KO: 사막에서 생활한다. 태양의 빛을 쬐고\n발전하면 먹이를 먹지 않아도 괜찮다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4512
+KO: 일레도리자드
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4515
+KO: 발전
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4518
+KO: 목의 깃을 펼쳐 발전한다. 일레도리자드 1마리로\n고층 빌딩에 필요한 전기를 만들어 낼 수 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4581
+KO: 티고라스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4584
+KO: 유군
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4587
+KO: 화석에서 부활한 포켓몬이다. 마음에 들지\n않는 일이 있으면 짜증을 내며 난동을 부린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4651
+KO: 견고라스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4654
+KO: 폭군
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4657
+KO: 두꺼운 철판을 종잇장처럼 물어뜯는 커다란\n턱 덕분에 고대 세계에서는 무적이었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4719
+KO: 아마루스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4722
+KO: 툰드라
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4725
+KO: 1억 년 전부터 빙하로 뒤덮여 있던 몸의\n일부에서 부활한 고대의 포켓몬이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4795
+KO: 아마루르가
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4798
+KO: 툰드라
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4801
+KO: 마름모꼴의 결정으로 얼음벽을\n순간적으로 만들어 적의 공격을 막는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4868
+KO: 루차불
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4871
+KO: 레슬링
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4874
+KO: 체격은 작지만 괴력몬이나 하리뭉 등의 커다란\n포켓몬과 막상막하로 싸우는 테크니션이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4941
+KO: 루차불
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4948
+KO: 레슬링
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:4951
+KO: 메가진화로 인해 크게 늘어난 전신의\n근육을 활용해서 자신의 강함을 어필한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5000
+KO: 데덴네
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5003
+KO: 안테나
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5006
+KO: 수염이 안테나의 역할을 한다. 전파를 송수신해서\n멀리 떨어진 동료와 서로 연락을 취한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5071
+KO: 멜리시
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5074
+KO: 보석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5077
+KO: 고온 고압의 지하 깊은 곳에서 태어난다.\n보석 부분에서 빔을 발사하여 몸을 지킨다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5148
+KO: 미끄메라
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5151
+KO: 연체
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5154
+KO: 미끌미끌한 점막으로 몸을 지킨다. 점막은\n세균투성이이므로 만지면 반드시 손을 씻자.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5222
+KO: 미끄네일
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5225
+KO: 연체
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5228
+KO: 이빨이 없어서 무엇이든 녹이는 점액을\n먹이에 뿌려서 녹인 다음에 마신다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5292
+KO: 미끄래곤
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5295
+KO: 드래곤
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5298
+KO: 얌전하다고 놀리면 뿔에 힘껏 찔리고 굵은 꼬리로 내동댕이쳐진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5366
+KO: 미끄네일
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5376
+KO: 달팽이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5379
+KO: 음침한 성격을 가졌다. 히스이 땅에 흐르는 물에 함유된 철이\n피부의 점액에 작용하여 금속 껍질로 변한 것으로 추측된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5447
+KO: 미끄래곤
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5457
+KO: 껍질숨기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5460
+KO: 금속 껍질의 강도를 자유롭게 조절할 수 있다.\n고독한 것을 싫어하고 집요하여, 좋아하는 이가\n자신에게서 떨어지려 하면 분노하여 날뛴다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5528
+KO: 클레피
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5531
+KO: 열쇠꾸러미
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5534
+KO: 열쇠를 모으는 습성이 있다. 적에게 습격당하면\n열쇠로 짤랑짤랑 소리를 내어 위협한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5605
+KO: 나목령
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5608
+KO: 그루터기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5611
+KO: 녹색 잎사귀를 따다가 달여 마시면\n만병에 듣는다고 하는 전설이 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5676
+KO: 대로트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5679
+KO: 고목
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5682
+KO: 뿌리를 통해 다른 나무들을 조종한다. 대로트가\n사는 숲에서 나무를 베면 저주에 걸려 죽게 된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5748
+KO: 호바귀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5751
+KO: 호박
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5754
+KO: 호박의 구멍에서 나오는 빛을 본 사람과\n포켓몬을 최면상태로 만들어 조종한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5816
+KO: 호바귀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5819
+KO: 호박
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5822
+KO: 작은 사이즈의 호바귀는 아이의 영혼을\n저세상으로 데려가는 것을 좋아한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5883
+KO: 호바귀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5886
+KO: 호박
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5889
+KO: 큰 사이즈의 호바귀는 어른의 영혼을\n저세상으로 데려가는 것을 좋아한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5952
+KO: 호바귀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5955
+KO: 호박
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:5958
+KO: 특대 사이즈의 호바귀는 유난히 덩치가\n큰 사람의 영혼을 매우 좋아한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6019
+KO: 펌킨인
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6022
+KO: 호박
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6025
+KO: 한밤중에 몸속에서 들리는 기분 나쁜 울음소리는\n저세상에서 고통받는 죽은 자의 울음소리라는 듯하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6084
+KO: 펌킨인
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6087
+KO: 호박
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6090
+KO: 작은 몸의 호바귀가 진화한 모습이다. 몸 크기는 유전된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6149
+KO: 펌킨인
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6152
+KO: 호박
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6155
+KO: 큰 몸의 호바귀가 진화한 모습이다. 몸 크기는 유전된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6216
+KO: 펌킨인
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6219
+KO: 호박
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6222
+KO: 특별히 큰 몸의 호바귀가 진화한 모습이다. 몸 크기는 유전된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6289
+KO: 꽁어름
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6292
+KO: 얼음덩이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6295
+KO: 몸을 둘러싼 얼음이 적의 공격을 막는다.\n깨져도 냉기로 재빨리 얼음을 얼린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6364
+KO: 크레베이스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6367
+KO: 빙산
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6370
+KO: 등에 수 마리의 꽁어름을 태우고 지내는\n모습은 마치 얼음으로 된 항공모함 같다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6435
+KO: 크레베이스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6445
+KO: 빙산
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6448
+KO: 아래턱을 감싸고 있는 얼음으로 된 장갑은\n강철보다 단단하여 암석을 손쉽게 부서뜨린다.\n깊이 쌓인 눈을 가로지르며 험한 산길을 맹진한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6521
+KO: 음뱃
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6524
+KO: 음파
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6527
+KO: 20만 Hz의 초음파를 맞으면 막강한\n레슬러도 현기증이 나 서 있을 수 없다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6597
+KO: 음번
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6600
+KO: 음파
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6603
+KO: 귀에서 발생하는 초음파로 거대한\n바위도 분쇄한다. 어둠을 틈타 공격한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6665
+KO: 제르네아스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6668
+KO: 생명
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6729
+KO: 제르네아스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6732
+KO: 생명
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6795
+KO: 이벨타르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6798
+KO: 파괴
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6801
+KO: 수명이 다할 때 모든 생명의 목숨을\n빨아들이고 고치의 모습으로 돌아간다고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6870
+KO: 지가르데
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6873
+KO: 질서
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6935
+KO: 지가르데
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:6938
+KO: 질서
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7000
+KO: 지가르데
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7003
+KO: 질서
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7065
+KO: 지가르데
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7068
+KO: 질서
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7130
+KO: 지가르데
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7133
+KO: 질서
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7136
+KO: 완벽한 지가르데의 모습이다. 가슴의 입으로\n모든 것을 지워 없애는 높은 에너지를 방사한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7205
+KO: 지가르데
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7212
+KO: 질서
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7215
+KO: 전대미문의 위기가 닥쳤을 때 사람의 마음을 통해\n메가진화한다. 유일무이한 힘으로 사태를 수습한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7269
+KO: 디안시
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7272
+KO: 보석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7275
+KO: 멜리시의 돌연변이다. 분홍빛으로 빛나는\n몸은 세계에서 가장 아름답다고 일컬어진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7343
+KO: 디안시
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7350
+KO: 보석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7353
+KO: 눈부시게 빛나는 이마의 다이아는 무려\n2000캐럿이다. 별명은 로열 핑크 프린세스.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7422
+KO: 후파
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7425
+KO: 장난
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7428
+KO: 6개의 링과 6개의 거대한 팔로 수많은 것들을 빼앗는다고\n전해진다. 힘이 봉인되어 작은 모습으로 변했다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7501
+KO: 후파
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7504
+KO: 마신
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7507
+KO: 봉인된 힘을 되찾은 본래의 모습. 가슴의\n구멍은 다른 차원과 연결되어 있다고 전해진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7576
+KO: 볼케니온
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7579
+KO: 스팀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_6_families.h:7582
+KO: 수증기를 뿜어내어 자신의 모습을 짙은 안개 속에\n숨긴다. 사람이 오지 않는 산에 산다고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:26
+KO: 나몰빼미
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:29
+KO: 풀깃
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:32
+KO: 경계심이 강하다. 낮에는 광합성으로 힘을\n비축하고 밤이 되면 활동을 개시한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:96
+KO: 빼미스로우
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:99
+KO: 칼날깃
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:102
+KO: 젠체하고 틈만 나면 날개의 손질을 한다. 깃털의\n얼룩이 신경 쓰여 싸우지 못할 때도 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:167
+KO: 모크나이퍼
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:170
+KO: 화살깃
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:173
+KO: 날개에 숨겨진 살깃을 시위에 메겨서 날린다.\n100m 앞의 작은 돌도 관통하는 정밀함이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:236
+KO: 모크나이퍼
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:246
+KO: 화살깃
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:249
+KO: 히스이의 극한의 추위에 견디기 위해 깃털의 심에 공기를 머금어\n방한 기능을 갖췄다. 환경이 진화에 영향을 주는 것으로 판명된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:316
+KO: 냐오불
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:319
+KO: 불고양이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:322
+KO: 혀로 털을 정리할 때 배 속에 쌓이는 빠진 털을 태워서\n불을 뿜는다. 털을 뱉어 내는 방법에 따라 불꽃도 변한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:384
+KO: 냐오히트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:387
+KO: 불고양이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:390
+KO: 목 주변에 불꽃의 방울이 있다. 불꽃을\n뿜어낼 때 딸랑딸랑 높은 소리가 난다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:451
+KO: 어흥염
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:454
+KO: 힐
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:457
+KO: 거칠고 제멋대로인 성격이다. 기분이 내키지\n않으면 트레이너의 명령도 아무렇지 않게 무시한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:519
+KO: 누리공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:522
+KO: 강치
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:525
+KO: 노력하는 성질로 유명하다. 체액을\n코로 부풀린 풍선을 적에게 부딪힌다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:587
+KO: 키요공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:590
+KO: 아이돌
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:593
+KO: 동료를 생각하는 마음이 강하다. 트레이너가\n풀이 죽어 있으면 춤을 추며 격려해주려 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:656
+KO: 누리레느
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:659
+KO: 솔리스트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:662
+KO: 물의 풍선을 노래로 컨트롤한다. 그 멜로디는\n동료에게 배우며 대대로 무리에 전해진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:727
+KO: 콕코구리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:730
+KO: 딱따구리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:733
+KO: 나무열매가 먹이다. 먹고 남은 씨앗은\n총알처럼 입에서 발사하여 공격에 사용한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:798
+KO: 크라파
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:801
+KO: 나팔입
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:804
+KO: 부리를 젖혀서 여러 가지 소리로 운다.\n꽤 시끄러워서 인근에 미움을 산다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:868
+KO: 왕큰부리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:871
+KO: 대포
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:874
+KO: 체내의 가스를 부리 안에서 폭발시켜 씨앗을 발사.\n큰 바위도 가루로 만들어버릴 정도의 파워다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:937
+KO: 영구스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:940
+KO: 순회
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:943
+KO: 먹이를 찾아 계속 돌아다닌다. 날이 저물\n즈음엔 지쳐서 쓰러지듯이 그 자리에서 잠든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1006
+KO: 형사구스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1009
+KO: 잠복
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1068
+KO: 형사구스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1071
+KO: 잠복
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1133
+KO: 턱지충이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1136
+KO: 유충
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1139
+KO: 새포켓몬에게 공격받지 않도록 전류포켓몬이\n사는 장소에 모여있는 일이 많다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1202
+KO: 전지충이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1205
+KO: 배터리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1208
+KO: 먹은 먹이를 소화할 때 발생하는 전기\n에너지를 전기 주머니에 저장하고 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1272
+KO: 투구뿌논
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1275
+KO: 뿔집게
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1333
+KO: 투구뿌논
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1336
+KO: 뿔집게
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1400
+KO: 오기지게
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1403
+KO: 권투
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1406
+KO: 가위로 약점을 가드 하면서 틈을 노려 펀치를\n날린다. 진 쪽은 거품을 물고 다운된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1470
+KO: 모단단게
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1473
+KO: 털게
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1476
+KO: 톱을 노리려다 설산에서 헤매게 되고\n추위를 견디던 중에 털이 생겨서 진화했다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1542
+KO: 모단단게
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1549
+KO: 털게
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1552
+KO: 두꺼운 얼음으로 뒤덮인 주먹은 가볍게 휘두르기만\n해도 철근 콘크리트조차 분쇄해 버린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1603
+KO: 춤추새
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1606
+KO: 댄스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1609
+KO: 정열적인 댄스로 적의 마음을 사로잡아\n방심하게 한 후 타오르는 불꽃으로 태워버린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1676
+KO: 춤추새
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1679
+KO: 댄스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1682
+KO: 진노랑꿀을 빨아들인 모습. 경쾌한 스텝으로\n상대에게 접근하여 전격을 담은 펀치로 KO시킨다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1751
+KO: 춤추새
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1754
+KO: 댄스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1757
+KO: 연분홍꿀을 빨아들인 모습. 사뿐한 스텝으로\n정신력을 높여서 사이코 파워를 방출한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1826
+KO: 춤추새
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1829
+KO: 댄스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1832
+KO: 단아한 댄스로 적의 마음을 매료시켜 방심한\n틈을 타 죽음을 부르는 주술을 퍼붓는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1899
+KO: 에블리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1902
+KO: 재니등에
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1905
+KO: 꽃을 닮은 오라를 가진 사람의 머리\n위에는 많은 에블리가 모여든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:1999
+KO: 에리본
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2002
+KO: 재니등에
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2061
+KO: 에리본
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2064
+KO: 재니등에
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2127
+KO: 암멍이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2130
+KO: 강아지
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2191
+KO: 암멍이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2194
+KO: 강아지
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2254
+KO: 루가루암
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2257
+KO: 늑대
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2260
+KO: 냉정하고 침착한 성격. 재빠르게 먹잇감에\n접근한 다음 갈기의 바위로 베어 가른다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2322
+KO: 루가루암
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2325
+KO: 늑대
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2328
+KO: 바위로 된 갈기로 다가오는 자를 베어 버린다.\n트레이너의 지시도 마음에 안 들면 따르지 않는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2390
+KO: 루가루암
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2393
+KO: 늑대
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2396
+KO: 냉정하면서도 사나운 성질을 가졌다. 이 모습의\n루가루암이 가장 육성하기 까다로운 것으로 전해진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2460
+KO: 약어리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2463
+KO: 잔물고기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2466
+KO: 1마리로는 너무나도 허약해서 무리를\n지어 상대에게 맞서는 능력을 습득했다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2535
+KO: 약어리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2538
+KO: 잔물고기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2541
+KO: 진형을 만들어 강한 적에 맞선다. 싸움에서\n상처를 입으면 뿔뿔이 흩어져 1마리로 돌아간다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2598
+KO: 시마사리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2601
+KO: 깨비사리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2604
+KO: 해저나 해안을 기어다닌다. 코산호의\n머리에서 자라는 산호를 아주 좋아한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2668
+KO: 더시마사리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2671
+KO: 깨비사리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2674
+KO: 더시마사리의 독에 당하면 3일 밤낮으로 심한\n고통에 시달리며 살아나더라도 후유증이 남는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2737
+KO: 머드나기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2740
+KO: 당나귀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2743
+KO: 다리에 달라붙은 진흙이 다리를 튼튼히\n받들어 힘차게 달려나갈 수 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2806
+KO: 만마드
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2809
+KO: 만마
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2812
+KO: 진흙을 두른 묵직한 킥이 특기 공격.\n대형 트럭도 간단하게 고철이 되고 만다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2877
+KO: 물거미
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2880
+KO: 수포
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2883
+KO: 먹이나 적을 발견하면 머리에 쓴 수포를 튕겨서 물을 맞힌다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2950
+KO: 깨비물거미
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:2953
+KO: 수포
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3011
+KO: 깨비물거미
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3014
+KO: 수포
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3077
+KO: 짜랑랑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3080
+KO: 풀사마귀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3083
+KO: 산뜻하고 달콤한 향기가 난다. 짜랑랑이\n숨어있는 풀밭에는 곧잘 에블리가 무리 지어있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3150
+KO: 라란티스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3153
+KO: 꽃사마귀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3211
+KO: 라란티스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3214
+KO: 꽃사마귀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3278
+KO: 자마슈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3281
+KO: 발광
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3284
+KO: 낮에는 자면서 나무뿌리에서 양분을 흡수한다.\n밤에 일어나면 새로운 나무를 찾아 걸어 다닌다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3348
+KO: 마셰이드
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3351
+KO: 발광
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3354
+KO: 한밤중에 마셰이드가 사는 숲에 가는 것은 위험하다.\n이상한빛에 유인되어 다시는 돌아올 수 없게 된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3418
+KO: 야도뇽
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3421
+KO: 독도마뱀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3424
+KO: 체액을 태워 독가스를 피운다. 가스를\n들이마신 적이 휘청거리면 덮친다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3488
+KO: 염뉴트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3491
+KO: 독도마뱀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3549
+KO: 염뉴트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3552
+KO: 독도마뱀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3614
+KO: 포곰곰
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3617
+KO: 바둥바둥
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3620
+KO: 사랑스러운 외모지만 화가 나서 버둥거리는\n손발에 부딪히면 프로레슬러라도 날아가 버린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3683
+KO: 이븐곰
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3686
+KO: 강한완력
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3689
+KO: 동료끼리 서로 껴안는 버릇이 있다. 그 힘 때문에\n척추가 부러져서 세상을 떠나는 트레이너도 많다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3753
+KO: 달콤아
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3756
+KO: 후르츠
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3759
+KO: 사람이 먹기에는 너무 달지만 달콤아의 땀을\n물에 희석하면 적당히 달콤한 주스가 된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3823
+KO: 달무리나
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3826
+KO: 후르츠
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3829
+KO: 몸을 지키기 위해 꼭지가 발달했다. 상당히\n단단해서 새포켓몬이 쪼아도 전혀 문제없다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3894
+KO: 달코퀸
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3897
+KO: 후르츠
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3900
+KO: 다리를 활용한 발차기가 특기다. 쓰러뜨린\n상대를 걷어차며 큰 웃음으로 승리를 어필한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3966
+KO: 큐아링
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3969
+KO: 꽃따기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:3972
+KO: 덩굴에 붙어 있는 꽃을 띄운 목욕은 긴장을\n풀어주는 효과가 있어 많은 여성들에게 인기가 높다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4036
+KO: 하랑우탄
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4039
+KO: 현자
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4042
+KO: 정글 오지의 나무 위에 산다. 드물게\n바닷가에 나타나서 야도킹과 지혜를 겨룬다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4105
+KO: 내던숭이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4108
+KO: 연계
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4111
+KO: 딱딱한 나무열매를 사용해서 싸운다. 그 테크닉은\n대대로 보스로부터 그룹 동료들에게 전수된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4174
+KO: 꼬시레
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4177
+KO: 주행
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4180
+KO: 겁이 많아서 많은 다리를 버둥거리며 필사적으로\n도망친다. 도망간 자리는 반짝반짝 깨끗하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4243
+KO: 갑주무사
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4246
+KO: 장갑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4249
+KO: 날카롭고 거대한 발톱으로 공격한다. 공기나\n해수마저 두 동강 낼 정도의 실력이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4313
+KO: 갑주무사
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4320
+KO: 장갑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4323
+KO: 4개의 팔로 격렬하게 공격해서 상대를\n궁지에 몰아넣은 뒤 숨겨진 팔로 마무리한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4375
+KO: 모래꿍
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4378
+KO: 모래산
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4381
+KO: 입안에 손을 넣은 자를 조종한다.\n모래언덕의 몸집을 크게 만들기 위해서다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4445
+KO: 모래성이당
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4448
+KO: 모래성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4451
+KO: 사람을 조종하여 모래언덕을 모래성으로까지\n진화시켰다. 저주의 힘도 깊어졌다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4514
+KO: 해무기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4517
+KO: 해삼
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4520
+KO: 모래 해변에 많이 있다. 몸을 감싸는 끈적끈적한\n점액은 햇볕에 탄 피부 관리에 편리하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4585
+KO: 타입:널
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4588
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4591
+KO: 인공의 포켓몬이다. 폭주할 위험이\n있어 제어마스크로 힘을 봉인하고 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4706
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4706
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4707
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4707
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4708
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4708
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4709
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4709
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4710
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4710
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4711
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4711
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4712
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4712
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4713
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4713
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4714
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4714
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4715
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4715
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4716
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4716
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4717
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4717
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4718
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4718
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4719
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4719
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4720
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4720
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4721
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4721
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4722
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4722
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4723
+KO: 실버디
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4723
+KO: 인공
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4834
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4834
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4835
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4835
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4836
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4836
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4837
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4837
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4838
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4838
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4839
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4839
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4840
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4840
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4841
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4841
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4842
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4842
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4843
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4843
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4844
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4844
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4845
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4845
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4846
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4846
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4847
+KO: 메테노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4847
+KO: 유성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4870
+KO: 자말라
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4873
+KO: 꿈결
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4876
+KO: 잔 채 태어나고 잔 채 죽는다. 모든 행동은\n꾸고 있는 꿈에 의한 잠버릇인 것 같다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4940
+KO: 폭거북스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4943
+KO: 폭발거북
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:4946
+KO: 등의 등껍질은 폭발물이다. 실수로 때리면\n대폭발한다. 배의 구멍이 약점이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5011
+KO: 토게데마루
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5014
+KO: 동글동글
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5073
+KO: 토게데마루
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5076
+KO: 동글동글
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5140
+KO: 따라큐
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5143
+KO: 탈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5203
+KO: 따라큐
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5206
+KO: 탈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5258
+KO: 따라큐
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5261
+KO: 탈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5324
+KO: 따라큐
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5327
+KO: 탈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5383
+KO: 치갈기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5386
+KO: 이갈기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5389
+KO: 염동력으로 먹이를 마비시켜 튼튼한 이빨로\n깨물어 부순다. 셀러의 껍질도 거뜬히 부순다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5455
+KO: 할비롱
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5458
+KO: 느긋누긋
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5461
+KO: 사람을 잘 따르고 아이를 좋아한다. 사이 좋은\n아이와 놀기 위해 깊은 산 속에서 마을로 내려온다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5526
+KO: 할비롱
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5533
+KO: 느긋누긋
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5536
+KO: 전신의 세포가 활성화하여 젊음을 되찾은\n모습. 대기를 조종하여 폭풍을 일으킨다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5589
+KO: 타타륜
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5592
+KO: 해초조각
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5595
+KO: 바다를 떠도는 해초의 영혼이 다시 태어났다.\n해저의 쓰레기를 해초에 감아서 몸을 유지한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5665
+KO: 짜랑꼬
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5668
+KO: 비늘
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5671
+KO: 비늘을 때려 마음을 전달한다. 짜랑꼬가\n사는 고산에서는 금속음이 메아리친다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5734
+KO: 짜랑고우
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5737
+KO: 비늘
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5740
+KO: 비늘은 점점 새로 자란다. 새로워질수록\n비늘은 단단하고 예리해진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5802
+KO: 짜랑고우거
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5805
+KO: 비늘
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5863
+KO: 짜랑고우거
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5866
+KO: 비늘
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5929
+KO: 카푸꼬꼬꼭
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5932
+KO: 토속신
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:5935
+KO: 눈에 보이지 않는 스피드로 적을 교란한다. 심하게\n화를 잘 내지만 왜 화가 났는지는 금방 잊어버린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6006
+KO: 카푸나비나
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6009
+KO: 토속신
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6012
+KO: 팔랑팔랑 날아다니며 이상하게 빛나는 인분을 흩뿌린다.\n이것에 닿은 자는 곧 건강을 되찾는다고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6079
+KO: 카푸브루루
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6082
+KO: 토속신
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6085
+KO: 큰 나무를 뽑아서 빙빙 휘두른다. 초목을\n무성하게 만들어 그 에너지를 흡수한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6154
+KO: 카푸느지느
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6157
+KO: 토속신
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6160
+KO: 짙은 안개로 적을 혼란시켜 자멸하게 만드는\n무서움을 지녔다. 해류가 에너지의 근원이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6227
+KO: 코스모그
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6230
+KO: 성운
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6233
+KO: 먼 옛날에는 별의 아이라는 이름으로 불렸다. 다른 세계의\n포켓몬이라고 전해지지만 자세한 것은 불명확하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6300
+KO: 코스모움
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6303
+KO: 원시성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6306
+KO: 죽은 것처럼 전혀 움직이지 않지만 만지면 어렴풋이\n따뜻하다. 아주 옛날에는 달의 고치로 불렸다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6374
+KO: 솔가레오
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6377
+KO: 일륜
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6380
+KO: 다른 세계에 산다고 전해진다. 온몸에서 격렬한\n빛을 내뿜어 깜깜한 밤도 한낮처럼 비춘다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6443
+KO: 루나아라
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6446
+KO: 월륜
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6449
+KO: 다른 세계에 산다고 전해진다. 빛을 계속\n먹어치워 한낮에도 깜깜한 밤처럼 어둡게 만든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6515
+KO: 텅비드
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6518
+KO: 기생
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6521
+KO: UB의 일종. 의지가 있는지는 불명확하지만\n가끔 소녀 같은 행동을 보인다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6587
+KO: 매시붕
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6590
+KO: 팽창
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6593
+KO: 다른 세계에서 나타난 UB이다. 스스로 몸을\n보여주는 행동이 자랑인지 위협인지 알 수 없다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6657
+KO: 페로코체
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6660
+KO: 염미
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6663
+KO: UB의 일종. 이 세계의 물건에 불결함을\n느끼는 것인지 전혀 손을 대려 하지 않는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6727
+KO: 전수목
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6730
+KO: 전기장식
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6733
+KO: 온몸에서 엄청난 전격을 내뿜는 광경이\n목격되었다. 수수께끼의 생물 UB 중 하나다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6800
+KO: 철화구야
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6803
+KO: 쏴올리기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6806
+KO: UB의 일종. 2개의 팔에서 가스를 뿜어내어\n숲을 불태워버리는 모습이 확인되었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6872
+KO: 종이신도
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6875
+KO: 발도
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6878
+KO: 울트라홀에서 나타난 UB이다. 스스로 적을\n덮치진 않지만 온몸이 날카로운 흉기다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6945
+KO: 악식킹
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6948
+KO: 악식성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:6951
+KO: 위험생물 비스트의 일종. 항상 무언가를 먹고\n있는 듯하지만 왜인지 배설물은 발견되지 않았다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7018
+KO: 네크로즈마
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7021
+KO: 프리즘
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7024
+KO: 지하에서 잠들어 있던 것 같다. 태고의 다른\n세계에서 왔다고 추측되는 UB같은 생물이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7321
+KO: 마기아나
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7324
+KO: 인조
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7327
+KO: 500년 이상 전에 만들어진 인조포켓몬이다.\n사람의 말을 이해하지만 말은 못 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7390
+KO: 마기아나
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7393
+KO: 인조
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7396
+KO: 500년 전의 모습이다. 그 몸은\n단순한 용기로 인조 영혼이 본체다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7460
+KO: 마기아나
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7467
+KO: 인조
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7470
+KO: 숨겨진 모드를 발동한 모습. 싹텄던 감정은\n자취를 감췄고 그저 눈앞의 적을 쓰러뜨린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7520
+KO: 마기아나
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7527
+KO: 인조
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7530
+KO: 메가스톤을 열쇠로 리미터를 해제하는\n장치가 500년 전부터 몰래 탑재되어 있었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7585
+KO: 마샤도
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7588
+KO: 그림자살이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7591
+KO: 그림자 안에 숨어 들을 수 있어 사람들 앞에\n모습을 보이지 않아 그 존재는 환상이었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7657
+KO: 베베놈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7660
+KO: 독침
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7663
+KO: 다른 세계에서는 여행 파트너로\n삼을 정도로 친근한 울트라비스트다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7726
+KO: 아고용
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7729
+KO: 독침
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7732
+KO: 체내에 수백 리터의 독액을 갖고 있다.\nUB라고 불리는 생물의 일종이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7798
+KO: 차곡차곡
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7801
+KO: 돌담
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7804
+KO: 울트라홀에서 출현했다. 여러 개의 생명이\n쌓여 1마리를 형성하고 있는 듯하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7868
+KO: 두파팡
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7871
+KO: 불꽃놀이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7874
+KO: 꿈틀거리며 사람에게 다가오다 느닷없이 머리를\n폭발시킨다. 울트라비스트의 일종인 듯하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7937
+KO: 제라오라
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7940
+KO: 신뢰
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:7943
+KO: 번개가 떨어지는 것과 같은 스피드로 적에게\n접근한다. 날카로운 발톱으로 갈가리 찢는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:8009
+KO: 제라오라
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:8016
+KO: 신뢰
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:8019
+KO: 벼락 10개 정도 분량의 전기를 비축하고 있다.\n리미터를 해제하면 전기포켓몬 중 최강 클래스가 된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:8072
+KO: 멜탄
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:8075
+KO: 너트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:8078
+KO: 걸쭉하게 녹은 강철의 몸을 가졌다.\n땅속의 철분이나 금속을 녹여서 흡수한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:8140
+KO: 멜메탈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:8143
+KO: 너트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_7_families.h:8146
+KO: 철을 만들어내는 힘을 가졌다고 추앙받았었다.\n모종의 이유로 3000년의 세월이 흘러 되살아났다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:26
+KO: 흥나숭
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:29
+KO: 꼬마원숭이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:32
+KO: 특별한 스틱으로 리듬을 타면 화초를\n생생하게 만드는 힘이 음파가 되어 퍼진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:94
+KO: 채키몽
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:97
+KO: 비트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:100
+KO: 2개의 스틱으로 격렬한 비트를 만드는\n채키몽일수록 동료들에게 존경받는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:160
+KO: 고릴타
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:163
+KO: 드러머
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:166
+KO: 특별한 그루터기의 파워를 드럼 연주로\n컨트롤한다. 뿌리를 조종해서 싸운다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:293
+KO: 염버니
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:296
+KO: 토끼
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:299
+KO: 뛰어다니며 체온을 높이면 불꽃 에너지가 몸\n안에 맴돌아 본래의 힘을 발휘할 수 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:362
+KO: 래비풋
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:365
+KO: 토끼
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:368
+KO: 푹신푹신한 털 덕분에 추위에 강해지고 더\n높은 온도의 불꽃 기술도 쓸 수 있게 되었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:429
+KO: 에이스번
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:432
+KO: 스트라이커
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:435
+KO: 작은 돌을 리프팅해서 불꽃의 축구공을\n만들고 날카로운 슛으로 상대를 태워버린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:560
+KO: 울머기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:563
+KO: 물도마뱀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:566
+KO: 겁을 먹으면 양파 100개와 맞먹는 최루 성분의\n눈물을 흘려서 상대도 덩달아 울게 만든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:628
+KO: 누겔레온
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:631
+KO: 물도마뱀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:634
+KO: 손바닥에서 나오는 수분을 빚어서\n만든 물구슬로 두뇌 싸움을 펼친다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:694
+KO: 인텔리레온
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:697
+KO: 에이전트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:700
+KO: 다채로운 기능을 숨기고 있다. 손끝에서 물을\n분사하고 등에 있는 피막으로 바람을 탄다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:826
+KO: 탐리스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:829
+KO: 볼가득
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:832
+KO: 가라르의 여기저기에 있다. 양쪽 볼에\n나무열매를 비축해두지 않으면 불안해한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:894
+KO: 요씽리스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:897
+KO: 욕심쟁이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:900
+KO: 꼬리에 나무열매를 모아둔다. 너무 많이 모아둬서\n툭툭 흘리지만 둔감해서 눈치채지 못한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:962
+KO: 파라꼬
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:965
+KO: 아기새
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:968
+KO: 아무리 강한 상대라도 덤벼드는 용감한 성격을\n가졌다. 도리어 당하면서도 점점 단련되어 간다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1035
+KO: 파크로우
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1038
+KO: 까마귀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1041
+KO: 발로 돌멩이를 쥐어서 던지거나 로프를 상대에게\n휘감는 등 도구를 다루는 지혜를 가졌다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1108
+KO: 아머까오
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1111
+KO: 까마귀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1114
+KO: 가라르지방의 하늘에는 적수가 없다. 검고 윤이 나는\n강철의 자태는 상대에게 위압감을 주어 겁먹게 만든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1239
+KO: 두루지벌레
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1242
+KO: 유충
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1245
+KO: 언제나 부지런히 정보를 모으기 때문에\n똑똑하다. 단, 힘은 그저 그렇다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1308
+KO: 레돔벌레
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1311
+KO: 레이돔
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1314
+KO: 거의 움직이지 않지만 살아 있다. 식음을 전폐하고\n껍질에 은둔하는 동안 초능력에 눈을 뜬 모양이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1378
+KO: 이올브
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1381
+KO: 칠성
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1384
+KO: 똑똑한 포켓몬으로 유명하다. 커다란 두뇌는\n강력한 사이코 파워를 가졌다는 증거다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1511
+KO: 훔처우
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1514
+KO: 여우
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1517
+KO: 다른 포켓몬이 발견한 먹이를 훔치며 산다.\n푹신푹신한 볼록살 덕분에 발소리가 나지 않는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1576
+KO: 폭슬라이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1579
+KO: 여우
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1582
+KO: 목표로 한 먹잇감에 슬쩍 마킹을 해둔다. 냄새를\n따라가다 먹이의 주인이 방심하고 있을 때 훔치려 든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1641
+KO: 꼬모카
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1644
+KO: 꽃장식
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1647
+KO: 다리 하나를 땅에 꽂은 채 햇빛을 잔뜩\n받으면 꽃잎이 선명한 색을 띠게 된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1706
+KO: 백솜모카
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1709
+KO: 솜장식
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1712
+KO: 솜털이 붙은 씨는 영양 만점이다. 씨를 바람에\n날려서 초목과 포켓몬들을 건강하게 만든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1771
+KO: 우르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1774
+KO: 양
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1777
+KO: 곱슬곱슬한 털은 훌륭한 쿠션 역할을 한다.\n절벽에서 떨어져도 아무렇지도 않다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1836
+KO: 배우르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1839
+KO: 양
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1842
+KO: 탄력 있는 털로 짜낸 카펫은 트램펄린\n같아서 올라가면 통통 튀어 오르게 된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1901
+KO: 깨물부기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1904
+KO: 물고늘어지기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1907
+KO: 눈앞에 있는 것은 바로 물어버리는 습성을 가졌다.\n나고 있는 앞니가 근질거려서 물게 된다는 듯하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1969
+KO: 갈가부기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1972
+KO: 물어뜯기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:1975
+KO: 흉포한 성질을 가졌다. 철봉을 물어뜯어 버릴\n정도의 턱 힘으로 먹이를 덥석 물어버린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2099
+KO: 멍파치
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2102
+KO: 강아지
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2105
+KO: 달릴 때 꼬리가 시작되는 부분에서 전기를 만들어\n낸다. 가라르에서는 양치기로 인기가 많다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2164
+KO: 펄스멍
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2167
+KO: 개
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2170
+KO: 만든 전기를 다리로 보내서 달리는 것을\n돕는다. 삼 일 밤낮을 쉬지 않고 달릴 수 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2229
+KO: 탄동
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2232
+KO: 석탄
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2235
+KO: 약 400년 전에 탄광에서 발견되었다.\n몸의 대부분이 석탄과 같은 성분이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2298
+KO: 탄차곤
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2301
+KO: 석탄
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2304
+KO: 체내에서 석탄을 만들어 낸다. 과거의\n가라르에서는 떨어뜨린 석탄을 생활에 이용했다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2365
+KO: 석탄산
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2368
+KO: 석탄
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2371
+KO: 평소에는 온화하지만 인간이 광산을 훼손시키면\n격분해서 1500도의 불꽃으로 태워버린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2495
+KO: 과사삭벌레
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2498
+KO: 사과살이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2501
+KO: 평생을 사과 속에서 지내며 천적인 새포켓몬과\n마주치면 사과인 척을 해서 몸을 지킨다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2573
+KO: 애프룡
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2576
+KO: 사과날개
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2579
+KO: 새콤한 사과를 먹고 진화했다. 화상을 입을 정도로\n강한 산성을 띠는 액체를 볼주머니에 저장하고 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2703
+KO: 단지래플
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2706
+KO: 사과즙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2709
+KO: 달콤한 사과를 먹고 진화했다. 몸에서 달콤한\n향기를 내보내서 먹이인 벌레포켓몬을 유인한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2833
+KO: 과미르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2836
+KO: 사과사탕
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2839
+KO: 어떤 지역에서만 재배되는 특별한 사과에\n의해 진화했다. 두 마리가 하나인 포켓몬이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2897
+KO: 과미드라
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2900
+KO: 사과이무기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2903
+KO: 변덕이 심한 미드라들의 집합. 드물게\n마음이 맞으면 본래의 힘을 발휘한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2963
+KO: 모래뱀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2966
+KO: 모래뱀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:2969
+KO: 굴을 파면서 먹은 모래를 목에 있는 주머니에\n저장하는데 8kg이나 되는 모래가 들어간다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3030
+KO: 사다이사
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3033
+KO: 모래뱀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3036
+KO: 온몸을 수축시킨 뒤 100kg의 모래를 콧구멍으로\n내뿜는다. 모래가 없으면 무기력해진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3160
+KO: 윽우지
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3163
+KO: 그대로삼키기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3166
+KO: 상대를 일격에 쓰러뜨릴 정도로 파워풀하지만\n건망증이 심해서 싸우고 있는 상대를 잊어버린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3225
+KO: 윽우지
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3228
+KO: 그대로삼키기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3231
+KO: 대식가이기 때문에 통통하게 살이 찐 찌로꼬치를\n삼키려 하다 목구멍에 걸리고 말았다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3283
+KO: 윽우지
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3286
+KO: 그대로삼키기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3289
+KO: 실수로 피카츄를 삼키고 말았다. 목구멍에\n걸려서 고통스럽지만 크게 신경 쓰지는 않는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3343
+KO: 찌로꼬치
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3346
+KO: 돌격
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3349
+KO: 날카롭고 뾰족한 턱을 자랑한다. 조금이라도\n움직이는 것을 발견하면 일직선으로 돌격한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3408
+KO: 꼬치조
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3411
+KO: 꼬치
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3414
+KO: 창처럼 뾰족한 턱은 강철과 같은 단단함을 자랑한다.\n살코기는 깜짝 놀랄 정도로 맛있다는 듯하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3473
+KO: 일레즌
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3476
+KO: 젖먹이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3479
+KO: 체내의 독주머니에 저장하고 있는 독소를 피부를\n통해 분비한다. 건드리면 찌릿하고 마비된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3539
+KO: 스트린더
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3542
+KO: 펑크
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3545
+KO: 가슴에 난 돌기를 긁으면 전기가 일어나며\n주위에 기타와 비슷한 소리가 울려퍼진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3661
+KO: 스트린더
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3664
+KO: 펑크
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3667
+KO: 15000볼트나 되는 전기를 발생시킬\n수 있다. 상대가 누구라도 깔본다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3784
+KO: 태우지네
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3787
+KO: 발열
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3790
+KO: 몸속에 모아둔 가연성 가스로 열을\n낸다. 특히 배 쪽의 노란 부분이 뜨겁다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3851
+KO: 다태우지네
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3854
+KO: 발열
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3857
+KO: 발열 시의 체온은 약 800도. 몸을 채찍처럼 휘면서 덤벼든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3981
+KO: 때때무노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3984
+KO: 떼쟁이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:3987
+KO: 먹이를 찾아 지상으로 올라온다. 호기심이 왕성해서\n눈에 들어오는 것은 일단 촉수로 때리고 본다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4046
+KO: 케오퍼스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4049
+KO: 유술
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4052
+KO: 온몸이 근육덩어리다. 촉수를 사용해서\n펼치는 조르기 기술의 위력은 무시무시하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4110
+KO: 데인차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4113
+KO: 홍차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4116
+KO: 차게 식은 남은 홍차에 외로움을 타는\n영혼이 깃들어 포켓몬이 되었다고 전해진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4177
+KO: 데인차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4180
+KO: 홍차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4183
+KO: 몸에 있는 소용돌이가 약점이다. 휘저으면\n형태가 무너져서 현기증을 느끼고 만다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4245
+KO: 포트데스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4248
+KO: 홍차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4251
+KO: 앤티크한 찻주전자에 산다. 대부분 위작이지만\n매우 드물게 진품이 발견되기도 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4310
+KO: 포트데스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4313
+KO: 홍차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4316
+KO: 매우 독특한 맛과 향을 가졌다. 신뢰하는\n트레이너에게는 살짝 맛볼 기회를 준다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4378
+KO: 몸지브림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4381
+KO: 차분
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4384
+KO: 머리의 돌기로 생물의 기분을 감지한다.\n온화한 자에게만 마음을 연다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4443
+KO: 손지브림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4446
+KO: 정숙
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4449
+KO: 강한 감정을 품은 자라면 누가 됐든\n조용하게 만드는데 그 수단이 매우 난폭하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4506
+KO: 브리무음
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4509
+KO: 정적
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4512
+KO: 두통이 생길 정도의 사이코 파워를 주위에\n발산해서 다른 생물이 접근하지 못하게 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4632
+KO: 메롱꿍
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4635
+KO: 꾀부리기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4638
+KO: 사람이나 포켓몬이 싫어하는 감정을 가질 때 발생시키는\n마이너스 에너지를 코로 빨아들여서 건강해진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4696
+KO: 쏘겨모
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4699
+KO: 성악
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4702
+KO: 납작 엎드려서 사과하는 척하다가 창처럼\n뾰족한 뒷머리로 찌르는 전법을 구사한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4761
+KO: 오롱털
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4764
+KO: 벌크업
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4767
+KO: 머리카락을 전신에 휘감아 근력이 올랐다.\n괴력몬을 압도하는 파워를 발휘한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4887
+KO: 마빌크
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4890
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:4893
+KO: 크림으로 이루어진 몸을 가졌다. 공기 중을\n떠도는 달콤한 향기의 성분이 모여서 태어났다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5197
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5197
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5198
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5198
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5199
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5199
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5200
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5200
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5201
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5201
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5202
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5202
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5203
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5203
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5204
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5204
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5205
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5205
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5206
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5206
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5207
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5207
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5208
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5208
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5209
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5209
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5210
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5210
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5211
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5211
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5212
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5212
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5213
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5213
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5214
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5214
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5215
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5215
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5216
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5216
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5217
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5217
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5218
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5218
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5219
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5219
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5220
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5220
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5221
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5221
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5222
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5222
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5223
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5223
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5224
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5224
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5225
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5225
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5226
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5226
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5227
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5227
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5228
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5228
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5229
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5229
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5230
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5230
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5231
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5231
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5232
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5232
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5233
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5233
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5234
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5234
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5235
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5235
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5236
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5236
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5237
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5237
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5238
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5238
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5239
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5239
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5240
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5240
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5241
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5241
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5242
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5242
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5243
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5243
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5244
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5244
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5245
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5245
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5246
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5246
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5247
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5247
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5248
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5248
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5249
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5249
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5250
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5250
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5251
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5251
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5252
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5252
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5253
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5253
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5254
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5254
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5255
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5255
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5256
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5256
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5257
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5257
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5258
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5258
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5259
+KO: 마휘핑
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5259
+KO: 크림
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5326
+KO: 대여르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5329
+KO: 진형
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5332
+KO: 리더라고 불리는 1마리와 멤버라고 불리는\n5마리로 이루어져 있다. 리더의 명령은 절대적이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5391
+KO: 대여르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5398
+KO: 진형
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5401
+KO: 강한 유대로 이어진 멤버들만이 해낼\n수 있는 궁극의 진형을 갖춘 모습이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5452
+KO: 찌르성게
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5455
+KO: 성게
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5458
+KO: 가시 끝에서 전기를 발산한다. 날카로운\n이빨로 바위에 붙은 해초를 갉아 먹는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5530
+KO: 누니머기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5533
+KO: 애벌레
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5536
+KO: 냉기가 서린 실을 뿜는다. 실로 몸을\n가지에 휘감아서 고드름인 척하고 잠든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5595
+KO: 모스노우
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5598
+KO: 얼음나방
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5601
+KO: 날개의 온도는 영하 180도. 냉기가 담긴\n인분을 눈처럼 흩뿌리며 산과 들을 날아다닌다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5661
+KO: 돌헨진
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5664
+KO: 거석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5667
+KO: 넓은 초원 한복판에 우뚝 서서 해가 기우는 것을\n바라보며 지낸다. 다이내믹한 발차기 기술이 특기다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5727
+KO: 빙큐보
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5730
+KO: 펭귄
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5733
+KO: 매우 추운 곳에서 흘러 흘러 떠내려왔다.\n항상 얼음으로 얼굴을 식히고 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5793
+KO: 빙큐보
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5796
+KO: 펭귄
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5799
+KO: 머리털은 뇌의 표면과 이어져 있다. 생각을 하면 냉기가 발생한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5853
+KO: 에써르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5856
+KO: 감정
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5859
+KO: 머리에 달린 뿔로 상대의 기분을 감지한다.\n수컷은 집사처럼 주인의 곁에서 시중을 든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5918
+KO: 에써르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5921
+KO: 감정
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5924
+KO: 감사의 마음을 모으기 위해 사람과 포켓몬에게\n정성을 쏟는다. 암컷은 아이 돌보기가 특기다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5986
+KO: 모르페코
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5989
+KO: 양면
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:5992
+KO: 항상 배가 고프다. 호주머니같이 생긴\n주머니에 넣어둔 씨앗을 먹어서 전기를 만든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6052
+KO: 모르페코
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6055
+KO: 양면
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6058
+KO: 볼주머니의 전기가 악타입 에너지로\n변화했다. 너무 배가 고파서 매우 흉포하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6113
+KO: 끼리동
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6116
+KO: 동상
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6119
+KO: 5톤의 짐을 실어도 문제없는 힘이\n장사인 포켓몬. 코를 이용해서 땅을 판다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6179
+KO: 대왕끼리동
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6182
+KO: 동상
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6185
+KO: 녹색 피부는 물에도 강하다. 오래전에 다른\n지방에서 오게 되어 사람과 함께 일했다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6306
+KO: 파치래곤
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6309
+KO: 화석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6312
+KO: 고대에는 튼튼한 하반신 덕분에 무적이었으나\n먹이인 식물을 모두 먹어버려서 멸종했다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6371
+KO: 파치르돈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6374
+KO: 화석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6377
+KO: 꽁꽁 언 상반신이 진동하면 전기가\n만들어진다. 걷는 것이 매우 서툴다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6435
+KO: 어래곤
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6438
+KO: 화석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6441
+KO: 뛰어난 다리와 턱의 힘 덕분에 고대에는\n무적이었으나 먹이를 모두 잡아먹어버려서 멸종했다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6500
+KO: 어치르돈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6503
+KO: 화석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6506
+KO: 주변을 꽁꽁 얼려서 먹이를 잡지만 입이\n머리 윗부분에 있어서 먹기 힘들다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6565
+KO: 두랄루돈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6568
+KO: 합금
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6571
+KO: 윤이 나는 금속과도 같은 몸은 가벼우면서도\n튼튼하지만 녹슬기 쉽다는 것이 흠이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6700
+KO: 브리두라스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6703
+KO: 합금
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6706
+KO: 주위로부터 정전기를 모은다. 네발로 엎드려서\n발사하는 빔은 절대적인 위력을 자랑한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6766
+KO: 드라꼰
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6769
+KO: 원망
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6772
+KO: 고대의 바다에 살았다. 고스트포켓몬으로\n되살아나 과거의 보금자리를 떠돌고 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6832
+KO: 드래런치
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6835
+KO: 돌보미
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6838
+KO: 비행 속도는 시속 200km. 드라꼰과 함께\n싸우며 무사히 진화할 때까지 돌본다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6896
+KO: 드래펄트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6899
+KO: 스텔스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6902
+KO: 뿔에 있는 구멍에 드라꼰을 넣고 지낸다. 싸움이\n시작되면 마하의 스피드로 드라꼰을 날린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6962
+KO: 자시안
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6965
+KO: 강자
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:6968
+KO: 전설의 영웅이라고 불리는 포켓몬. 금속을\n흡수한 뒤 무기로 변화시켜서 싸운다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7029
+KO: 자시안
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7032
+KO: 강자
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7035
+KO: 온갖 것을 베어버리는 모습에서 요정왕의 검이라고\n불리며 적과 같은 편에게 경외의 대상이 되었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7100
+KO: 자마젠타
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7103
+KO: 강자
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7106
+KO: 인간의 왕과 힘을 합쳐 가라르를 구한\n포켓몬. 금속을 흡수해서 싸운다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7168
+KO: 자마젠타
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7171
+KO: 강자
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7174
+KO: 어떤 공격도 튕겨내는 모습은 격투왕의\n방패라 불리며 두려움과 공경의 대상이었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7239
+KO: 무한다이노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7242
+KO: 거대
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7245
+KO: 가슴의 코어가 가라르지방의 대지에서\n솟아나는 에너지를 흡수해서 활동한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7307
+KO: 무한다이노
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7310
+KO: 거대
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7313
+KO: 로즈의 소행으로 인해 가라르 전역의\n에너지를 흡수해서 과부하된 모습.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7369
+KO: 치고마
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7372
+KO: 권법
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7375
+KO: 혹독한 수련을 거듭하며 기술을 갈고닦는다. 체득한\n기술에 따라 진화했을 때의 모습이 달라진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7439
+KO: 우라오스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7442
+KO: 권법
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7445
+KO: 일격필살이 신조다. 상대의 품으로\n파고들어 단련된 주먹을 질러 넣는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7569
+KO: 우라오스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7572
+KO: 권법
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7575
+KO: 많은 타격으로 반드시 쓰러뜨리는 것이 신조다.\n물 흐르듯 끊임없이 타격 기술을 상대에게 날린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7702
+KO: 자루도
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7705
+KO: 나쁜원숭이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7708
+KO: 무리 지어 밀림에 산다. 매우 공격적이라 숲에\n사는 포켓몬들에게는 두려움의 대상이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7770
+KO: 자루도
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7773
+KO: 나쁜원숭이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7776
+KO: 아기 때부터 길러 온 고아를 생각하는\n마음이 특별한 힘을 만들어낸다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7841
+KO: 레지에레키
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7844
+KO: 일렉트론
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7847
+KO: 전기 에너지 덩어리다. 몸에 있는 링을\n해제하면 숨겨진 힘이 해방된다고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7910
+KO: 레지드래고
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7913
+KO: 용옥
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7916
+KO: 팔의 형태가 고대 드래곤포켓몬의\n머리라는 학설도 있지만 증명된 바는 없다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7978
+KO: 블리자포스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7981
+KO: 사나운말
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:7984
+KO: 발굽에서 강력한 냉기를 발산한다. 원하는\n것은 무엇이든 힘으로 빼앗는 폭군.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8044
+KO: 레이스포스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8047
+KO: 빠른말
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8050
+KO: 시각 이외의 오감을 사용해서 동태를 살핀다.\n발에 차인 자는 영혼이 빠져나가 버린다고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8111
+KO: 버드렉스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8114
+KO: 킹
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8117
+KO: 치유와 은총의 힘을 가진 자애로운\n포켓몬. 먼 옛날 가라르에 군림했었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8320
+KO: 러브로스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8323
+KO: 애증
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8326
+KO: 바다를 건너 날아와 혹독한 겨울의 끝을 알린다. 자애로움이\n히스이 땅에 새로운 생명을 싹틔우게 했다는 전승이 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8388
+KO: 러브로스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8391
+KO: 애증
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_8_families.h:8394
+KO: 여인의 형상에서 변한 모습. 목숨을 함부로 여기는 자가\n있으면 운해로부터 나타나서 자비 없는 분노의 벌을 내린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:26
+KO: 나오하
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:29
+KO: 풀고양이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:32
+KO: 몸에서 나오는 달콤한 향기로 주위를 매료시킨다.\n햇빛에 닿으면 향기가 더욱 강해진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:91
+KO: 나로테
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:94
+KO: 풀고양이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:97
+KO: 긴 털 아래 숨긴 덩굴을 능숙하게 다뤄서\n단단한 꽃봉오리로 상대를 가격한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:155
+KO: 마스카나
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:158
+KO: 매지션
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:161
+KO: 꽃이 떠 있는 것처럼 보이는 것은 망토 뒷면의 털이\n빛을 반사해서 줄기를 보이지 않게 하기 때문이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:220
+KO: 뜨아거
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:223
+KO: 불꽃악어
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:226
+KO: 불꽃 주머니가 작기 때문에 흘러넘친 에너지가\n머리의 움푹한 곳을 통해 새어 나와 일렁거린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:285
+KO: 악뜨거
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:288
+KO: 불꽃악어
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:291
+KO: 불꽃 에너지와 남아도는 생명력이 섞여서\n머리 위에 알 모양의 불덩이가 생겨났다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:349
+KO: 라우드본
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:352
+KO: 싱어
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:355
+KO: 고운 노랫소리는 듣는 이의 영혼을 치유한다.\n3000도의 불꽃으로 적을 불태운다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:414
+KO: 꾸왁스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:417
+KO: 꼬마오리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:420
+KO: 유속이 빠른 강에서도 자유롭게 헤엄칠 수 있는\n다릿심을 가졌다. 깔끔한 것을 좋아하며 집착이 강하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:479
+KO: 아꾸왁
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:482
+KO: 레슨
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:485
+KO: 다양한 지방의 포켓몬과 사람의 움직임을\n보고 자신의 춤으로 승화시키는 노력가.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:543
+KO: 웨이니발
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:546
+KO: 댄서
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:549
+KO: 발차기 한 번에 트럭을 굴려 버릴 정도로 강한\n다릿심을 활용하여 이국적인 춤을 선보인다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:608
+KO: 맛보돈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:611
+KO: 돼지
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:614
+KO: 하루 종일 먹이를 찾는다. 뛰어난 후각을\n가졌지만 먹이를 찾는 일 외에는 사용하지 않는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:674
+KO: 퍼퓨돈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:677
+KO: 돼지
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:680
+KO: 곱고 윤기가 흐르는 피부를 자랑한다.\n꼬리 끝에서 응축된 향기를 내보낸다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:738
+KO: 퍼퓨돈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:741
+KO: 돼지
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:744
+KO: 깔끔한 것을 좋아하고 꼼꼼하다. 꽃향기 같은\n향기를 풍기며 주위의 포켓몬들을 치유한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:805
+KO: 타랜툴라
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:808
+KO: 실타래
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:811
+KO: 엉덩이에서 나오는 실은 와이어에 필적하는 강도를\n자랑하며 그 비밀에 대해서는 현재 연구 중이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:870
+KO: 트래피더
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:873
+KO: 트랩
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:876
+KO: 나뭇가지나 천장에 실로 달라붙어 소리 없이\n행동한다. 먹잇감에게 들키기 전에 쓰러뜨린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:935
+KO: 콩알뚜기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:938
+KO: 메뚜기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:941
+KO: 제3의 다리가 접혀 있다. 위기에 처하면\n10m 이상을 점프하는 다릿심을 가지고 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1000
+KO: 엑스레그
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1003
+KO: 메뚜기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1006
+KO: 진심을 다하게 되면 접었던 다리로 일어나\n결전 모드로 변하여 단시간에 적을 제압한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1065
+KO: 빠모
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1068
+KO: 쥐
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1071
+KO: 손의 볼록살이 방전 기관이다. 뒷발로 겨우\n일어선 다음 손바닥에서 전격을 내보낸다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1130
+KO: 빠모트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1133
+KO: 쥐
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1136
+KO: 무리가 공격을 받으면 전격을 날리는\n격투기로 먼저 싸움을 걸고 적을 쓰러뜨린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1194
+KO: 빠르모트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1197
+KO: 손길
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1200
+KO: 평소에는 느긋하지만 싸움이 시작되면\n전광석화와도 같은 몸놀림으로 적을 때려눕힌다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1259
+KO: 두리쥐
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1262
+KO: 커플
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1265
+KO: 호흡이 척척 맞는 콤비네이션으로 집의 재료가\n될 만한 것을 앞니로 잘라 내어 가지고 간다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1325
+KO: 파밀리쥐
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1328
+KO: 패밀리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1331
+KO: 어느새 아이가 늘었다. 가족같이 지내지만,\n세 마리의 관계는 제대로 밝혀진 것이 없다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1390
+KO: 파밀리쥐
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1393
+KO: 패밀리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1396
+KO: 큰 두 마리가 아이들을 지키며 싸운다.\n강한 상대에게는 모두가 맞서 싸운다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1457
+KO: 쫀도기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1460
+KO: 강아지
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1463
+KO: 만지면 촉촉하고 매끈매끈하다. 숨결에 포함되어\n있는 효모로 주위의 것들을 발효시킨다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1522
+KO: 바우첼
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1525
+KO: 개
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1528
+KO: 몸에서 나는 좋은 향기가 밀의 성장을\n돕기 때문에 농촌에서 소중히 여겨진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1587
+KO: 미니브
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1590
+KO: 올리브
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1593
+KO: 영양분을 오일로 바꿔서 머리의 열매에 비축한다.\n아무것도 먹거나 마시지 않아도 일주일은 끄떡없다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1652
+KO: 올리뇨
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1655
+KO: 올리브
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1658
+KO: 신선한 향기가 나는 맛있는 오일을 나눠\n준다. 오래전부터 인간과 공존해 왔다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1716
+KO: 올리르바
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1719
+KO: 올리브
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1722
+KO: 진하고 좋은 향이 나는 오일을 암석조차도\n꿰뚫어 버릴 기세로 발사하여 적을 물리친다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1781
+KO: 시비꼬
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1784
+KO: 잉꼬
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1787
+KO: 녹색 깃털의 시비꼬가 가장 세력이 크다.\n먹이를 찾는 아침과 밤에는 매우 시끄럽다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1847
+KO: 시비꼬
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1850
+KO: 잉꼬
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1853
+KO: 큰 그룹은 50마리가 넘는다. 먹이를 찾아\n마을이나 숲을 시끄럽게 날아다닌다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1913
+KO: 시비꼬
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1916
+KO: 잉꼬
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1919
+KO: 성질이 사납고 싸우는 방식도 매우 거칠다.\n상대의 품으로 파고들어 육탄전을 벌인다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1979
+KO: 시비꼬
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1982
+KO: 잉꼬
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:1985
+KO: 가장 수가 적은 색이지만 건물 색에 섞여들\n수 있기 때문에 마을에서 살기 유리하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2047
+KO: 베베솔트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2050
+KO: 암염
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2053
+KO: 걸으면 땅바닥에 의해 몸이 깎여 소금을 남긴다. 항상\n체내에서 소금을 만들고 있기 때문에 금방 보충된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2112
+KO: 스태솔트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2115
+KO: 암염
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2118
+KO: 몸속에서 암염을 압축시킨다. 이렇게 굳혀진 소금\n탄환을 발사하면 철판도 관통하는 위력을 보인다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2176
+KO: 콜로솔트
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2179
+KO: 암염
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2182
+KO: 손끝을 문질러서 나온 소금을 다친\n포켓몬에게 뿌리면 심한 상처도 금방 낫는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2241
+KO: 카르본
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2244
+KO: 불의아이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2247
+KO: 불탄 숯에 영혼이 깃들어서 포켓몬이 되었다.\n타오르는 투지로 강한 상대에게도 싸움을 건다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2309
+KO: 카디나르마
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2312
+KO: 불의전사
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2315
+KO: 많은 무공을 세운 전사의 갑옷에 의해\n진화한 모습. 충성심이 강한 포켓몬이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2372
+KO: 파라블레이즈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2375
+KO: 불의검사
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2378
+KO: 양팔의 불꽃 검은 뜻을 다 이루지 못한 채\n스러진 검사의 원념에 의해 타오르고 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2437
+KO: 빈나두
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2440
+KO: 전기올챙이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2443
+KO: 꼬리를 흔들어서 전기를 발생시킨다. 위험을\n감지하면 머리를 깜빡여서 동료에게 알린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2509
+KO: 찌리배리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2512
+KO: 전기개구리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2515
+KO: 말랑말랑한 몸을 늘였다 줄였다 하면 배에\n달린 배꼽 발전기가 큰 전력을 발생시킨다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2578
+KO: 찌리비
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2581
+KO: 바다제비
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2584
+KO: 날개의 뼈는 바람을 받으면 전기를 만들어 낸다.\n바다에 뛰어들어 먹이를 감전시켜서 잡는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2643
+KO: 찌리비크
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2646
+KO: 군함조
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2649
+KO: 목의 주머니에 날개로 만든 전기를 저장한다.\n깃털에 유분이 매우 적어서 헤엄치는 것은 서툴다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2708
+KO: 오라티프
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2711
+KO: 애송이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2714
+KO: 발달된 턱과 이빨은 바위도 분쇄할 정도로 강하다.\n두꺼운 지방은 우수한 방어력을 자랑한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2773
+KO: 마피티프
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2776
+KO: 두목
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2779
+KO: 아이들과 노는 것을 좋아한다. 평소에는\n온화하지만 가족을 지킬 때는 인상이 바뀐다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2838
+KO: 땃쭈르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2841
+KO: 독쥐
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2844
+KO: 영역에 적이 접근하지 못하게 자극적인 냄새가\n나는 독액으로 보금자리 주변에 도형을 그린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2903
+KO: 태깅구르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2906
+KO: 독원숭이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2909
+KO: 태깅구르가 그리는 무늬는 개체마다\n다르며 평생 같은 무늬만을 그린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2968
+KO: 그푸리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2971
+KO: 회전초
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:2974
+KO: 성불하지 못한 영혼이 바람에 날리다가\n마른 풀과 엉키면서 포켓몬이 되었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3033
+KO: 공푸리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3036
+KO: 회전초
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3039
+KO: 머리의 가지를 열어서 먹이를 삼킨다. 생기를\n실컷 흡수한 다음 그대로 뱉어 버린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3100
+KO: 들눈해
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3103
+KO: 목이버섯
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3106
+KO: 왕눈해를 닮았지만 전혀 다른 종류다. 다리는\n가늘지만 달리기 시작하면 시속 50km에 이르게 된다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3167
+KO: 육파리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3170
+KO: 목이버섯
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3173
+KO: 깊은 숲속에 집단으로 살며 군체를 형성한다.\n외부인이 접근하는 것을 극도로 싫어한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3232
+KO: 절벼게
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3235
+KO: 매복
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3238
+KO: 거꾸로 매달린 채 절벽 위에서 먹이를 노리지만, 머리에\n피가 몰리기 때문에 오랫동안은 버틸 수 없다고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3298
+KO: 캡싸이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3301
+KO: 하바네로
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3304
+KO: 태양 빛을 쬐면 쬘수록 체내의 매운\n성분이 늘어나서 기술이 점점 더 매워진다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3363
+KO: 스코빌런
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3366
+KO: 하바네로
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3369
+KO: 그린 헤드는 매운 성분에 뇌를 자극받아\n흉포해졌다. 날뛰기 시작하면 손쓸 도리가 없다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3429
+KO: 스코빌런
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3436
+KO: 하바네로
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3439
+KO: 메가진화에 의해 매운 성분이 더욱 강해졌다.\n넥타이처럼 변한 부분을 휘둘러 상대를 사정없이 때린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3489
+KO: 구르데
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3492
+KO: 굴리기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3495
+KO: 에스퍼 에너지를 섞어서 흙과 모래로 진흙구슬을\n만든다. 진흙구슬을 목숨보다 소중히 여긴다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3554
+KO: 베라카스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3557
+KO: 굴리기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3560
+KO: 구슬을 지탱하는 몸은 거의 움직이지 않기 때문에,\n구슬 안에 본체가 있는 것으로 여겨지고 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3619
+KO: 하느라기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3622
+KO: 프릴
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3625
+KO: 배의 하늘하늘한 부분에서 나오는 사이코 파워를\n통해, 겨우 1cm지만 발끝이 지상에 떠 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3684
+KO: 클레스퍼트라
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3687
+KO: 타조
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3690
+KO: 커다란 눈동자에서 사이코 파워를 발산하여 상대를\n움직일 수 없게 한다. 겉보기와 다르게 성질이 사납다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3749
+KO: 어리짱
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3752
+KO: 대장장이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3755
+KO: 쇠 부스러기를 두드려 해머를 만든다. 만족스러운\n물건이 나올 때까지 몇 번이고 다시 만든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3814
+KO: 벼리짱
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3817
+KO: 해머
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3820
+KO: 금속으로 가득한 고철더미를 거처로 삼는다. 해머의\n강도를 시험하기 위해 동료끼리 격렬하게 부딪친다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3878
+KO: 두드리짱
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3881
+KO: 해머
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3884
+KO: 100kg이 넘는 해머를 가볍게 휘둘러서\n원하는 것을 빼앗은 다음 거처로 가지고 간다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3943
+KO: 바다그다
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3946
+KO: 정원장어
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:3949
+KO: 20m 떨어진 가비루사에게서 나는 냄새도\n맡을 수 있어서 모래 속에 몸을 숨긴다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4007
+KO: 바닥트리오
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4010
+KO: 정원장어
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4013
+KO: 물고기포켓몬의 일종. 닥트리오의\n리전폼인 것으로 여겨지던 시기도 있었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4071
+KO: 떨구새
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4074
+KO: 낙하물
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4077
+KO: 가슴팍의 주머니에 먹이를 담아서 둥지로 가져간다.\n큰 소리가 나는 물건을 떨어뜨리는 것을 즐긴다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4137
+KO: 맨돌핀
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4140
+KO: 돌고래
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4143
+KO: 물의 고리는 머리의 구멍에서 나오는\n점액질과 바닷물을 섞어서 만들어 낸 것이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4201
+KO: 돌핀맨
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4204
+KO: 돌고래
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4207
+KO: 도움을 구하는 동료의 소리를 들으면 모습을\n바꾼다. 그 순간은 누구에게도 보여 주지 않는다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4266
+KO: 돌핀맨
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4269
+KO: 히어로
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4272
+KO: 태고의 유전자가 각성했다. 한쪽 지느러미로\n크루즈선도 가볍게 들어 올리는 괴력의 소유자.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4334
+KO: 부르롱
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4337
+KO: 단기통
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4340
+KO: 강철로 된 몸이 본체다. 바위에 달라붙은\n다음, 그 성분을 에너지로 바꿔 활동한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4399
+KO: 부르르룸
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4402
+KO: 다기통
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4405
+KO: 독소와 바위 성분이 섞인 가스를 8개로 늘어난\n실린더에서 폭발시켜 에너지를 만들어 낸다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4464
+KO: 모토마
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4467
+KO: 라이드
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4470
+KO: 사람을 태우고 시속 120km로 질주한다.\n사람의 체온으로 등이 따뜻해지면 기운이 난다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4530
+KO: 꿈트렁
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4533
+KO: 지렁이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4536
+KO: 적에게 공격을 받으면 털을 주먹처럼\n사용하여 폭풍 같은 기세로 펀치를 날린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4596
+KO: 초롱순
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4599
+KO: 광석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4602
+KO: 독성분의 결정은 마치 꽃잎처럼 생겼다.\n꽃가루처럼 독 가루를 흩뿌려서 몸을 보호한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4662
+KO: 킬라플로르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4665
+KO: 광석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4668
+KO: 독 에너지가 결정화한 꽃잎은 테라스탈의\n보석을 닮은 것으로 최근에 밝혀졌다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4729
+KO: 킬라플로르
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4736
+KO: 광석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4739
+KO: 거대해진 꽃잎이 분리되었다. 본체를\n방어하면서 회전하며 독 파편을 흩뿌린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4791
+KO: 망망이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4794
+KO: 유령개
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4797
+KO: 사람을 잘 따르며 외로움을 잘 탄다. 조금만\n관심을 줘도 끝없이 뒤를 따라다닌다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4856
+KO: 묘두기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4859
+KO: 유령개
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4862
+KO: 평소에는 묘지에서 자고 있다. 수많은\n개포켓몬 중에서도 가장 주인에게 충직하다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4921
+KO: 꼬이밍고
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4924
+KO: 싱크로
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4927
+KO: 싱크로라 불리는 습성으로 인해 무리 전체가\n일사불란하게 움직여 일제히 공격한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4987
+KO: 터벅고래
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4990
+KO: 육지고래
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:4993
+KO: 먼 옛날에 바다에서 올라와 육지에 살게\n되었다. 고래왕자의 근연종이라고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5052
+KO: 우락고래
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5055
+KO: 육지고래
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5058
+KO: 얼음 에너지를 집중시키면 위턱의 뿔이\n초저온이 되어 주위를 얼려 버린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5117
+KO: 가비루사
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5120
+KO: 분리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5123
+KO: 높은 재생 능력을 자랑한다. 군살을 버려서\n몸을 가볍게 하고 먹잇감을 향해 돌격한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5184
+KO: 어써러셔
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5187
+KO: 큰메기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5190
+KO: 싸리용을 두목처럼 모신다. 힘 하나는\n천하장사지만 머리는 그다지 좋지 못하다고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5251
+KO: 싸리용
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5254
+KO: 의태
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5257
+KO: 작은 몸집의 드래곤포켓몬. 어써러셔의\n입안에 살며 외부의 적으로부터 몸을 지킨다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5318
+KO: 싸리용
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5321
+KO: 의태
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5324
+KO: 죽은 척을 하여 상대를 속인다. 몸집이 작고\n힘도 약하지만 지혜를 발휘하여 생존하고 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5384
+KO: 싸리용
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5387
+KO: 의태
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5390
+KO: 드래곤포켓몬 중에서도 현명함은 톱클래스다.\n목의 주머니를 부풀려서 위장한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5451
+KO: 싸리용
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5458
+KO: 의태
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5461
+KO: 메가진화에 의해 뇌가 활성화되어 한층 더\n교활해졌다. 분신을 만들어 내어 능숙하게 활용한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5509
+KO: 싸리용
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5516
+KO: 의태
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5519
+KO: 메가진화의 에너지를 굳혀서 과잉 에너지의\n형태로 발사한다. 무언가에 닿으면 크게 폭발한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5567
+KO: 싸리용
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5574
+KO: 의태
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5577
+KO: 메가진화의 에너지로 접시처럼 생긴\n탈것을 만들어 하늘도 자유롭게 이동한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5629
+KO: 위대한엄니
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5632
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5635
+KO: 근년에 목격된 사례가 있다. “위대한엄니”라는\n이름은 어떤 책에 기록된 생물에게서 따온 것이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5696
+KO: 우렁찬꼬리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5699
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5702
+KO: 목격된 사례는 과거에 단 1건뿐이다. 오래된\n탐험기에 기록된 정체불명의 생물을 닮은 포켓몬.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5763
+KO: 사나운버섯
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5766
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5769
+KO: 괴상한 잡지에서 공룡과 버섯이 합쳐진\n생물이라며 소개했던 포켓몬과 조금 닮은 것 같다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5832
+KO: 날개치는머리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5835
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5838
+KO: 오컬트 잡지에서 소개했던 익룡의 유령과 몇몇 특징이 닮았다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5900
+KO: 땅을기는날개
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5903
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5906
+KO: 오래된 책에 “땅을기는날개”라는 이름으로\n소개된 생물과 닮은 점이 있는 정체불명의 포켓몬.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5966
+KO: 모래털가죽
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5969
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:5972
+KO: 오컬트 잡지 기사에 나왔던 1만 년을 산\n레어코일의 모습과 약간 비슷하게 생겼다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6033
+KO: 무쇠바퀴
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6036
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6039
+KO: 근년에 목격된 사례가 있다. 오래된 탐험기에\n기록된 정체불명의 물체를 닮은 포켓몬.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6100
+KO: 무쇠보따리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6103
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6106
+KO: 오컬트 잡지의 기사에 실렸던 태곳적 문명이\n만들어 냈다는 로봇과 모습이 닮았다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6167
+KO: 무쇠손
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6170
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6173
+KO: 어떤 운동선수를 개조한 모습이라며 오컬트\n잡지에서 대서특필했던 사이보그와 닮았다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6234
+KO: 무쇠머리
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6237
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6240
+KO: 로봇과 사랑에 빠진 삼삼드래의 자식이라며\n오컬트 잡지에서 다뤘던 포켓몬을 닮았다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6302
+KO: 무쇠독나방
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6305
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6308
+KO: 포획된 사례는 없으며 데이터도 부족하다.\n오래된 서적에 기록된 물체와 특징이 일치한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6370
+KO: 무쇠가시
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6373
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6376
+KO: 10억 년 후의 마기라스라며 괴상한\n잡지에서 다뤘던 포켓몬과 닮은 점이 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6436
+KO: 드니차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6439
+KO: 얼음지느러미
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6442
+KO: 암석 지대나 삼림에 서식한다. 등지느러미의\n힘으로 굴 안을 냉장고처럼 차갑게 만든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6501
+KO: 드니꽁
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6504
+KO: 얼음지느러미
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6507
+KO: 주변의 공기를 얼려서 얼음 마스크로 얼굴을\n보호하고 등지느러미를 얼음 검으로 바꾼다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6565
+KO: 드닐레이브
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6568
+KO: 빙룡
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6571
+KO: 물구나무선 채 입으로 냉기를 뿜어내서 그 추진력으로\n돌진하고는 등지느러미의 검으로 적을 처치한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6631
+KO: 드닐레이브
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6638
+KO: 빙룡
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6641
+KO: 메가진화에 의해 등지느러미의 검이 더욱 거대해졌다.\n명치의 그립 부분에서 빔 기술을 발사한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6692
+KO: 모으령
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6695
+KO: 보물상자
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6698
+KO: 낡은 보물 상자 안에 산다. 아무도 포켓몬인 것을\n눈치채지 못해 상점 구석에 전시되는 경우도 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6758
+KO: 모으령
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6761
+KO: 보물찾기
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6764
+KO: 오래된 코인을 짊어진 채 떠돈다. 코인을\n주우려 하는 사람의 생기를 흡수하며 살아간다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6815
+KO: 타부자고
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6818
+KO: 보물생명체
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6821
+KO: 코인이 쌓여서 만들어진 몸은 상당히 튼튼하다.\n코인을 연속으로 발사해서 상대를 압도한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6880
+KO: 총지엔
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6883
+KO: 재액
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6886
+KO: 왕의 악행을 목간에 기록했다는 이유로 처벌을 받은\n사람의 원한이 마른 잎을 두르고 포켓몬이 되었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6947
+KO: 파오젠
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6950
+KO: 재액
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:6953
+KO: 100t의 눈을 조종한다. 눈사태를 일으키고는\n그 안을 드나들며 천진난만하게 논다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7014
+KO: 딩루
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7017
+KO: 재액
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7020
+KO: 매우 무거운 머리를 천천히 내리쳐서 땅에\n50m 깊이의 거대한 균열을 일으킨다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7081
+KO: 위유이
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7084
+KO: 재액
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7087
+KO: 3000도의 불꽃을 조종한다. 바위와 자갈을\n녹여서 만든 마그마의 바다를 유유히 헤엄친다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7150
+KO: 고동치는달
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7153
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7156
+KO: 괴상한 잡지의 기사에 의하면 어떤 지방에서\n일어나는 현상과 관련 있는 포켓몬이라고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7218
+KO: 무쇠무인
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7221
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7224
+KO: 오컬트 잡지의 기사에 실렸던 매드 사이언티스트의\n발명품과 비슷한 특징이 몇 가지 존재한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7283
+KO: 코라이돈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7286
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7289
+KO: 모토마를 닮았지만 그보다 훨씬 튼튼하고\n흉포하다. 생태 등은 밝혀진 것이 전혀 없다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7351
+KO: 미라이돈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7354
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7357
+KO: 오래된 서적에 “무쇠이무기”라는 이름으로 기록된 존재인\n것 같다. 벼락으로 대지를 잿더미로 만들었다고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7421
+KO: 굽이치는물결
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7424
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7427
+KO: 수수께끼에 둘러싸인 흉포한 생물. 오래된 탐험기에\n기록된 물의 괴물의 이름을 따서 명명되었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7487
+KO: 무쇠잎새
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7490
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7493
+KO: 얼마 없는 목격담에 의하면 눈부시게 빛나는\n검으로 큰 나무나 바위를 채 썰듯 베었다고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7552
+KO: 차데스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7555
+KO: 말차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7558
+KO: 다도의 길을 통달하지 못한 채 죽은 다도가의\n원통함이 말차에 깃들어서 포켓몬이 되었다고 한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7620
+KO: 차데스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7623
+KO: 말차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7626
+KO: 상당한 고가의 차통에 깃든 모습. 저렴한 차통과는\n차이가 있지만 아마추어는 구분할 수 없다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7688
+KO: 그우린차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7691
+KO: 말차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7694
+KO: 차로 위장하여 실수로 마셔 버린 상대의\n생기를 흡수하려 하나 금방 들통나 버린다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7754
+KO: 그우린차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7757
+KO: 말차
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7760
+KO: 머리의 차선을 휘저을수록 에너지가\n충전된다. 싸움에 임할 준비를 하는 것이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7822
+KO: 조타구
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7825
+KO: 수하
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7828
+KO: 목에 달린 독소로 된 사슬에 의해 온몸의\n근육이 자극을 받아 듬직한 체격으로 변했다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7889
+KO: 이야후
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7892
+KO: 수하
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7895
+KO: 능력을 끌어올리는 독소로 된 사슬에 뇌가\n자극을 받아 사이코 파워가 개화했다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7956
+KO: 기로치
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7959
+KO: 수하
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:7962
+KO: 몸을 휘감고 있는 사슬에서 나오는 독소에 자극을\n받아 아름다운 모습과 소리를 손에 넣었다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8071
+KO: 오거폰
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8071
+KO: 가면
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8072
+KO: 오거폰
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8072
+KO: 가면
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8073
+KO: 오거폰
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8073
+KO: 가면
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8074
+KO: 오거폰
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8074
+KO: 가면
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8105
+KO: 꿰뚫는화염
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8108
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8111
+KO: 목격 보고는 매우 드물다. 불기둥을 뿜어내며\n날뛰는 모습이 담긴 짧은 영상이 존재한다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8172
+KO: 날뛰는우레
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8175
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8178
+KO: 오컬트 잡지에 나와 한동안 화제였던 라이코의 선조를 닮았다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8239
+KO: 무쇠암석
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8242
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8245
+KO: 몸은 금속질로 되어 있다고 한다. 이름은 오래된\n책에 기록된 정체불명의 물체에서 유래됐다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8305
+KO: 무쇠감투
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8308
+KO: 패러독스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8311
+KO: 코바르온 형태의 최신 병기라며 오컬트\n잡지에 소개됐던 정체불명의 물체를 닮았다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8372
+KO: 테라파고스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8375
+KO: 테라스탈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8378
+KO: 에너지를 단단한 결정으로 바꾸는 능력으로 몸을\n지킨다. 테라스탈의 근원이 되는 포켓몬이다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8442
+KO: 테라파고스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8445
+KO: 테라스탈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8448
+KO: 테라스탈의 등껍질로 상대의 기술을 받으면,\n그 에너지를 흡수해서 자신의 것으로 만든다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8513
+KO: 테라파고스
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8516
+KO: 테라스탈
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8519
+KO: 땅속에 묻혀 있던 모습은 마치 우주에 떠 있는\n별 같았다고 오래된 탐험기에 기록되어 있다.
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8576
+KO: 복숭악동
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8579
+KO: 지배
+
+## gSpeciesInfo | src/data/pokemon/species_info/gen_9_families.h:8582
+KO: 욕망과 능력을 끌어올리는 독소로 된 떡을\n먹이고 먹은 상대를 사슬로 조종한다.
+

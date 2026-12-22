@@ -1,0 +1,77 @@
+{'species': 1287, 'move': 935, 'ability': 320, 'item': 900, 'type': 21, 'nature': 25}
+## battle move name slot (battle_message.c:3979): table=move n=935 font=NARROW fit<=64 clip=64 -> font-switched=9 overflow=9 
+   OVER 121px(NARROWER) MOVE_SINISTER_ARROW_RAID 섀도애로우즈스트라이크  [src/data/moves_info.h:22534]
+   OVER 110px(NARROWER) MOVE_LIGHT_THAT_BURNS_THE_SKY 하늘을태우는멸망의빛  [src/data/moves_info.h:22694]
+   OVER 99px(NARROWER) MOVE_SUPERSONIC_SKYSTRIKE 파이널다이브클래시  [src/data/moves_info.h:22161]
+   OVER 99px(NARROWER) MOVE_ACID_DOWNPOUR 애시드포이즌딜리트  [src/data/moves_info.h:22177]
+   OVER 99px(NARROWER) MOVE_HYDRO_VORTEX 슈퍼아쿠아토네이도  [src/data/moves_info.h:22290]
+   OVER 99px(NARROWER) MOVE_SHATTERED_PSYCHE 맥시멈사이브레이커  [src/data/moves_info.h:22338]
+   OVER 99px(NARROWER) MOVE_DEVASTATING_DRAKE 얼티메이트드래곤번  [src/data/moves_info.h:22370]
+   OVER 99px(NARROWER) MOVE_STOKED_SPARKSURFER 라이트닝서프라이드  [src/data/moves_info.h:22451]
+   OVER 99px(NARROWER) MOVE_LETS_SNUGGLE_FOREVER 투닥투닥프렌드타임  [src/data/moves_info.h:22599]
+## summary move name (PrintTextOnWindowToFit, 72px win): table=move n=935 font=NORMAL fit<=72 clip=72 -> font-switched=2 overflow=2 
+   OVER 121px(NARROWER) MOVE_SINISTER_ARROW_RAID 섀도애로우즈스트라이크  [src/data/moves_info.h:22534]
+   OVER 110px(NARROWER) MOVE_LIGHT_THAT_BURNS_THE_SKY 하늘을태우는멸망의빛  [src/data/moves_info.h:22694]
+## party menu move select (party_menu.c:5540): table=move n=935 font=NORMAL fit<=72 clip=72 -> font-switched=2 overflow=2 
+   OVER 121px(NARROWER) MOVE_SINISTER_ARROW_RAID 섀도애로우즈스트라이크  [src/data/moves_info.h:22534]
+   OVER 110px(NARROWER) MOVE_LIGHT_THAT_BURNS_THE_SKY 하늘을태우는멸망의빛  [src/data/moves_info.h:22694]
+## bag TM list move name (item_menu.c:985): table=move n=935 font=NARROW fit<=65 clip=65 -> font-switched=9 overflow=9 (TM/HM moves only matter)
+   OVER 121px(NARROWER) MOVE_SINISTER_ARROW_RAID 섀도애로우즈스트라이크  [src/data/moves_info.h:22534]
+   OVER 110px(NARROWER) MOVE_LIGHT_THAT_BURNS_THE_SKY 하늘을태우는멸망의빛  [src/data/moves_info.h:22694]
+   OVER 99px(NARROWER) MOVE_SUPERSONIC_SKYSTRIKE 파이널다이브클래시  [src/data/moves_info.h:22161]
+   OVER 99px(NARROWER) MOVE_ACID_DOWNPOUR 애시드포이즌딜리트  [src/data/moves_info.h:22177]
+   OVER 99px(NARROWER) MOVE_HYDRO_VORTEX 슈퍼아쿠아토네이도  [src/data/moves_info.h:22290]
+   OVER 99px(NARROWER) MOVE_SHATTERED_PSYCHE 맥시멈사이브레이커  [src/data/moves_info.h:22338]
+   OVER 99px(NARROWER) MOVE_DEVASTATING_DRAKE 얼티메이트드래곤번  [src/data/moves_info.h:22370]
+   OVER 99px(NARROWER) MOVE_STOKED_SPARKSURFER 라이트닝서프라이드  [src/data/moves_info.h:22451]
+   OVER 99px(NARROWER) MOVE_LETS_SNUGGLE_FOREVER 투닥투닥프렌드타임  [src/data/moves_info.h:22599]
+## relearner list (menu_specialized.c:194 textNarrowWidth 68): table=move n=935 font=NORMAL fit<=68 clip=72 -> font-switched=9 overflow=9 
+   OVER 121px(NARROWER) MOVE_SINISTER_ARROW_RAID 섀도애로우즈스트라이크  [src/data/moves_info.h:22534]
+   OVER 110px(NARROWER) MOVE_LIGHT_THAT_BURNS_THE_SKY 하늘을태우는멸망의빛  [src/data/moves_info.h:22694]
+   OVER 99px(NARROWER) MOVE_SUPERSONIC_SKYSTRIKE 파이널다이브클래시  [src/data/moves_info.h:22161]
+   OVER 99px(NARROWER) MOVE_ACID_DOWNPOUR 애시드포이즌딜리트  [src/data/moves_info.h:22177]
+   OVER 99px(NARROWER) MOVE_HYDRO_VORTEX 슈퍼아쿠아토네이도  [src/data/moves_info.h:22290]
+   OVER 99px(NARROWER) MOVE_SHATTERED_PSYCHE 맥시멈사이브레이커  [src/data/moves_info.h:22338]
+   OVER 99px(NARROWER) MOVE_DEVASTATING_DRAKE 얼티메이트드래곤번  [src/data/moves_info.h:22370]
+   OVER 99px(NARROWER) MOVE_STOKED_SPARKSURFER 라이트닝서프라이드  [src/data/moves_info.h:22451]
+   OVER 99px(NARROWER) MOVE_LETS_SNUGGLE_FOREVER 투닥투닥프렌드타임  [src/data/moves_info.h:22599]
+## hgss dex move name (FONT_SMALL at x=5, level text at x=118): table=move n=935 font=SMALL fit<=None clip=113 -> font-switched=0 overflow=0 
+## contest move window (contest.c:1666) NARROW fit win-11: table=move n=935 font=NARROW fit<=61 clip=61 -> font-switched=22 overflow=22 
+   OVER 121px(NARROWER) MOVE_SINISTER_ARROW_RAID 섀도애로우즈스트라이크  [src/data/moves_info.h:22534]
+   OVER 110px(NARROWER) MOVE_LIGHT_THAT_BURNS_THE_SKY 하늘을태우는멸망의빛  [src/data/moves_info.h:22694]
+   OVER 99px(NARROWER) MOVE_SUPERSONIC_SKYSTRIKE 파이널다이브클래시  [src/data/moves_info.h:22161]
+   OVER 99px(NARROWER) MOVE_ACID_DOWNPOUR 애시드포이즌딜리트  [src/data/moves_info.h:22177]
+   OVER 99px(NARROWER) MOVE_HYDRO_VORTEX 슈퍼아쿠아토네이도  [src/data/moves_info.h:22290]
+   OVER 99px(NARROWER) MOVE_SHATTERED_PSYCHE 맥시멈사이브레이커  [src/data/moves_info.h:22338]
+   OVER 99px(NARROWER) MOVE_DEVASTATING_DRAKE 얼티메이트드래곤번  [src/data/moves_info.h:22370]
+   OVER 99px(NARROWER) MOVE_STOKED_SPARKSURFER 라이트닝서프라이드  [src/data/moves_info.h:22451]
+   OVER 99px(NARROWER) MOVE_LETS_SNUGGLE_FOREVER 투닥투닥프렌드타임  [src/data/moves_info.h:22599]
+   OVER 88px(NARROWER) MOVE_MAT_BLOCK 마룻바닥세워막기  [src/data/moves_info.h:14991]
+   OVER 88px(NARROWER) MOVE_VEEVEE_VOLLEY 브이브이브레이크  [src/data/moves_info.h:18292]
+   OVER 88px(NARROWER) MOVE_ELECTRO_DRIFT 라이트닝드라이브  [src/data/moves_info.h:21137]
+   OVER 88px(NARROWER) MOVE_NEVER_ENDING_NIGHTMARE 무한암야로의유인  [src/data/moves_info.h:22242]
+   OVER 88px(NARROWER) MOVE_INFERNO_OVERDRIVE 다이내믹풀플레임  [src/data/moves_info.h:22274]
+   OVER 88px(NARROWER) MOVE_BLOOM_DOOM 블룸샤인엑스트라  [src/data/moves_info.h:22306]
+   OVER 88px(NARROWER) MOVE_SUBZERO_SLAMMER 레이징지오프리즈  [src/data/moves_info.h:22354]
+   OVER 88px(NARROWER) MOVE_TWINKLE_TACKLE 러블리스타임팩트  [src/data/moves_info.h:22402]
+   OVER 88px(NARROWER) MOVE_GENESIS_SUPERNOVA 오리진즈슈퍼노바  [src/data/moves_info.h:22514]
+   OVER 88px(NARROWER) MOVE_MALICIOUS_MOONSAULT 하이퍼다크크러셔  [src/data/moves_info.h:22550]
+   OVER 88px(NARROWER) MOVE_SPLINTERED_STORMSHARDS 레이디얼에지스톰  [src/data/moves_info.h:22583]
+   OVER 88px(NARROWER) MOVE_CLANGOROUS_SOULBLAZE 브레이징소울비트  [src/data/moves_info.h:22615]
+   OVER 88px(NARROWER) MOVE_MENACING_MOONRAZE_MAELSTROM 문라이트블래스터  [src/data/moves_info.h:22677]
+## ability popup (battle_interface.c:2785) SMALL fit 80: table=ability n=320 font=SMALL fit<=80 clip=80 -> font-switched=0 overflow=0 
+## summary ability name 144px: table=ability n=320 font=NORMAL fit<=None clip=144 -> font-switched=0 overflow=0 
+## party nickname=species (party_menu.c:2636) SMALL fit 50: table=species n=1287 font=SMALL fit<=50 clip=50 -> font-switched=0 overflow=0 
+## healthbox name (battle_interface.c:1920) SMALL fit 55: table=species n=1287 font=SMALL fit<=55 clip=55 -> font-switched=0 overflow=0 
+## summary species (fit 63): table=species n=1287 font=NORMAL fit<=63 clip=63 -> font-switched=0 overflow=0 
+## storage species name SHORT fit 60: table=species n=1287 font=SHORT fit<=60 clip=60 -> font-switched=0 overflow=0 
+## HoF name NORMAL fit 66: table=species n=1287 font=NORMAL fit<=66 clip=66 -> font-switched=0 overflow=0 
+## dome tourney SHORT fit 60: table=species n=1287 font=SHORT fit<=60 clip=60 -> font-switched=0 overflow=0 
+## bag item list NARROW fit 88: table=item n=900 font=NARROW fit<=88 clip=88 -> font-switched=0 overflow=0 
+## summary held item NORMAL fit 72: table=item n=900 font=NORMAL fit<=72 clip=72 -> font-switched=0 overflow=0 
+## storage held item SMALL fit 66 (72px window, x=6): table=item n=900 font=SMALL fit<=66 clip=66 -> font-switched=1 overflow=1 
+   OVER 100px(SMALL_NARROWER) ITEM_GARCHOMPITE_Z 한카리아스나이트Z  [src/data/items.h:7085]
+## shop list NARROW? fit 84: table=item n=900 font=NARROW fit<=84 clip=84 -> font-switched=0 overflow=0 
+## player pc item list fit 74: table=item n=900 font=NARROW fit<=74 clip=74 -> font-switched=0 overflow=0 
+## bag "var1 selected" WrapFontIdToFit 96: table=item n=900 font=NORMAL fit<=96 clip=96 -> font-switched=0 overflow=0 
+## battle move type NORMAL fit 39: table=type n=21 font=NORMAL fit<=39 clip=39 -> font-switched=0 overflow=0 

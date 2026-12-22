@@ -1,0 +1,5 @@
+src/pokedex_area_screen.c	652	i		gText_Morning	'{DPAD_UPDOWN} MORNING'
+src/pokedex_area_screen.c	653	i		gText_Day	'{DPAD_UPDOWN} 낮'
+src/pokedex_area_screen.c	654	i		gText_Evening	'{DPAD_UPDOWN} EVENING'
+src/pokedex_area_screen.c	655	i		gText_Night	'{DPAD_UPDOWN} 밤'
+src/pokedex_area_screen.c	691	i		gText_AreaUnknown	'서식지 불명'

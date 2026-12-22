@@ -1,0 +1,3 @@
+# non-text script diff 4ea995b104 -> HEAD
+# files A=1566 B=1566 onlyA=0 onlyB=0
+# totals {'files': 476}

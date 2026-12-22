@@ -1,0 +1,2172 @@
+## GoldenrodCity_Text_Lass | data/maps/GoldenrodCity_hns/scripts.inc:363 | px=108
+KO: 저 안에 있는 분은\n포켓몬의 닉네임을 감정해 줘.\p좋은 이름을\n지어주는 것도 할 수 있다고.$
+EN: That man inside rates your\nPOKéMON nicknames.\pHe can even rename them.$
+
+## GoldenrodCity_Text_Gramps | data/maps/GoldenrodCity_hns/scripts.inc:369 | px=125
+KO: 그렇지만 정말이지 큰 마을이구나!\n너무 넓어서 어디에 뭐가 있는지\l전혀 모르겠어.$
+EN: Whew! This town is so big,\nI can't find anything at all.$
+
+## GoldenrodCity_Text_RocketScout1 | data/maps/GoldenrodCity_hns/scripts.inc:374 | px=84
+KO: 여기가 라디오타워군...$
+EN: So this is the RADIO TOWER…$
+
+## GoldenrodCity_Text_RocketScout2 | data/maps/GoldenrodCity_hns/scripts.inc:377 | px=61
+KO: 뭐야 너 저리 가!$
+EN: What do you want, pest?\nScram already!$
+
+## GoldenrodCity_Text_Rocket1 | data/maps/GoldenrodCity_hns/scripts.inc:380 | px=58
+KO: 방해하지 마!\n저리 꺼져 꼬마!$
+EN: Stay out of the way!\nBeat it, kid!$
+
+## GoldenrodCity_Text_Rocket2 | data/maps/GoldenrodCity_hns/scripts.inc:384 | px=92
+KO: 라디오타워를 빼앗아서...\p뭐야!\n어린애하고는 상관없어!$
+EN: Take over the RADIO TOWER…\pWhat? It's none of your business!$
+
+## GoldenrodCity_Text_Rocket3 | data/maps/GoldenrodCity_hns/scripts.inc:389 | px=77
+KO: 포켓몬?\n돈 벌기 위한 도구지!$
+EN: POKéMON? They're just tools\nwe use to make money!$
+
+## GoldenrodCity_Text_Rocket4 | data/maps/GoldenrodCity_hns/scripts.inc:393 | px=106
+KO: 이제 곧 우리의 야망이...\n여기까지 오는데 참 길었어...$
+EN: Our dream will soon come true…\pIt was a long, hard struggle…$
+
+## GoldenrodCity_Text_Rocket5 | data/maps/GoldenrodCity_hns/scripts.inc:397 | px=88
+KO: 야아!\n어린애가 무슨 일이야!?\l저리 가!$
+EN: Hey, brat! You don't belong here!\nGet lost already!$
+
+## GoldenrodCity_Text_Rocket6 | data/maps/GoldenrodCity_hns/scripts.inc:402 | px=55
+KO: 와서 로켓단의\n공포를 맛봐라!$
+EN: Come and taste the terror of\nTEAM ROCKET!$
+
+## GoldenrodCity_Text_StationSign | data/maps/GoldenrodCity_hns/scripts.inc:406 | px=40
+KO: 금빛시티역$
+EN: GOLDENROD CITY STATION$
+
+## GoldenrodCity_Text_RadioTowerSign | data/maps/GoldenrodCity_hns/scripts.inc:409 | px=75
+KO: 금빛시티 라디오타워$
+EN: GOLDENROD CITY RADIO TOWER$
+
+## GoldenrodCity_Text_DeptStoreSign | data/maps/GoldenrodCity_hns/scripts.inc:412 | px=70
+KO: 포켓몬 상품이 가득\p금빛시티 백화점$
+EN: Full Selection of POKéMON Goods!\pGOLDENROD CITY DEPT.STORE$
+
+## GoldenrodCity_Text_GymSign | data/maps/GoldenrodCity_hns/scripts.inc:416 | px=90
+KO: 금빛시티 포켓몬체육관\n관장 꼭두\l다이너마이트 프리티 걸!$
+EN: GOLDENROD CITY POKéMON GYM\nLEADER: WHITNEY\pThe Incredibly Pretty Girl!$
+
+## GoldenrodCity_Text_BikeShopSign | data/maps/GoldenrodCity_hns/scripts.inc:425 | px=70
+KO: 어디든 씽씽 달리자\n사이클숍$
+EN: The World is a Cycle Path!\nBIKE SHOP$
+
+## GoldenrodCity_Text_GameCornerSign | data/maps/GoldenrodCity_hns/scripts.inc:429 | px=67
+KO: 모두의 놀이터\p금빛시티 게임코너$
+EN: Your Playground!\pGOLDENROD CITY GAME CORNER$
+
+## GoldenrodCity_Text_NameRaterSign | data/maps/GoldenrodCity_hns/scripts.inc:433 | px=113
+KO: 여기는 이름 감정사의 집\n포켓몬의 이름으로 점을 봅니다$
+EN: NAME RATER\pGet Your POKéMON Nicknames Rated$
+
+## GoldenrodCity_Text_UndergroundSouthSign | data/maps/GoldenrodCity_hns/scripts.inc:440 | px=51
+KO: 지하통로 입구$
+EN: UNDERGROUND ENTRANCE$
+
+## GoldenrodCity_Text_FlowerShopSign | data/maps/GoldenrodCity_hns/scripts.inc:444 | px=105
+KO: 아름다운 꽃이 피는 플라워숍$
+EN: Blooming Beautiful FLOWER SHOP$
+
+## IcePath_1F_Text_Leave | data/maps/IcePath_1F_hns/scripts.inc:90 | px=109
+KO: 전통무용수: .....................$
+EN: KIMONO GIRL: .....................$
+
+## IcePath_1F_Text_Stuck1 | data/maps/IcePath_1F_hns/scripts.inc:93 | px=125
+KO: 어머 {PLAYER}님\n이런 곳에서 뵙다니... 안녕하세요.\p사실...\n가락신이 얼음 가락에 붙어서\l움직일 수 없게 돼 버렸어요.\p가락신이 얼음 가락에...\n푸훗.\p앗, 웃을 일이 아니에요!\n부디 도와주세요.\p내 뒤로 와서\n등을 밀어주세요.$
+EN: Me oh my... Is that you, {PLAYER}?\nFancy meeting you here!\pTo tell the truth... my sandals are\nfrozen on the ice, and I am stuck.\pIn other words, my flip-flops are\nquick-frozen to the ground.\pTee hee.\pWell, it's no laughing matter.\pWould you come around and push\nmy back?$
+
+## IcePath_1F_Text_Stuck2 | data/maps/IcePath_1F_hns/scripts.inc:106 | px=125
+KO: 어머 {PLAYER}님\n이런 곳에서 뵙다니... 안녕하세요.\p사실...\n가락신이 얼음 가락에 붙어서\l움직일 수 없게 돼 버렸어요.\p가락신이 얼음 가락에...\n푸훗.\p앗, 웃을 일이 아니에요!\n부디 등을 밀어서\l도와주세요...$
+EN: Me oh my... Is that you, {PLAYER}?\nFancy meeting you here!\pTo tell the truth... my sandals are\nfrozen on the ice, and I am stuck.\pIn other words, my flip-flops are\nquick-frozen with the ground.\pTee hee.\pWell, it's no laughing matter.\nWould you push my back?$
+
+## IcePath_1F_Text_Shove | data/maps/IcePath_1F_hns/scripts.inc:118 | px=32
+KO: …영차!…$
+EN: ....SHOVE!....$
+
+## IcePath_1F_Text_Cruel | data/maps/IcePath_1F_hns/scripts.inc:121 | px=100
+KO: 그런 매정한 소리 하지 말고\n내 등을\l밀어주세요? 네?$
+EN: Don't be so cruel.\nYou will push my back, won't you?$
+
+## IcePath_1F_Text_Thanks | data/maps/IcePath_1F_hns/scripts.inc:126 | px=81
+KO: 당신 좋은 사람이네요.\p정말 고마워요-$
+EN: You really are kind.\nThank you so much!$
+
+## IcePath_B1F_Text_PuzzleSkipButton | data/maps/IcePath_B1F_hns/scripts.inc:21 | px=70
+KO: 이 퍼즐을\n건너뛰시겠습니까?$
+EN: Would you like to skip this\npuzzle?$
+
+## IcePath_B1F_Text_Sign | data/maps/IcePath_B1F_hns/scripts.inc:36 | px=89
+KO: 위험 금이 간 얼음\n자전거로 빨리 지나갈 것\l기어를 바꾸려면\l...을 누를 것\l표지판이 바래 있다...$
+EN: DANGER CRACKED ICE\nGO FAST ON BICYCLE\lSWITCH GEARS BY\lPRESSING ...\lThe sign is faded...$
+
+## IcePath_B3F_Text_Swinub | data/maps/IcePath_B3F_hns/scripts.inc:149 | px=58
+KO: 꾸꾸리: 꾸꾸우!$
+EN: SWINUB: Swiiiiii!$
+
+## IcePath_B3F_Text_SwinubBerry | data/maps/IcePath_B3F_hns/scripts.inc:151 | px=132
+KO: 꾸꾸리에게 나무열매를 주겠습니까?$
+EN: Give the SWINUB a BERRY?$
+
+## IcePath_B3F_Text_SwinubAteBerry | data/maps/IcePath_B3F_hns/scripts.inc:153 | px=75
+KO: 꾸꾸리는 배리열매를\n맛있게 먹었다!$
+EN: SWINUB enjoyed the ASPEAR BERRY!$
+
+## IcePath_B3F_Text_SwinubTurnedAway | data/maps/IcePath_B3F_hns/scripts.inc:156 | px=136
+KO: 꾸꾸리는 마음에 들지 않는 모양이다!$
+EN: SWINUB doesn't like it!$
+
+## IcePath_B3F_Text_Delibird | data/maps/IcePath_B3F_hns/scripts.inc:159 | px=66
+KO: 딜리버드: 딜리이!$
+EN: DELIBIRD: SKWAAAAA!$
+
+## IcePath_B3F_Text_DelibirdBerry | data/maps/IcePath_B3F_hns/scripts.inc:161 | px=140
+KO: 딜리버드에게 나무열매를 주겠습니까?$
+EN: Give the DELIBIRD a BERRY?$
+
+## IcePath_B3F_Text_DelibirdAteBerry | data/maps/IcePath_B3F_hns/scripts.inc:163 | px=83
+KO: 딜리버드는 배리열매를\n맛있게 먹었다!$
+EN: DELIBIRD enjoyed the ASPEAR BERRY!$
+
+## IcePath_B3F_Text_DelibirdTurnedAway | data/maps/IcePath_B3F_hns/scripts.inc:166 | px=144
+KO: 딜리버드는 마음에 들지 않는 모양이다!$
+EN: DELIBIRD doesn't like it!$
+
+## IlexForest_Text_ApprenticeIntro | data/maps/IlexForest_hns/scripts.inc:650 | px=98
+KO: 아아 어떡해...\n스승님께 혼나-!\p숯의 재료가 될\n나무를 베는 파오리가\l숲으로 도망쳤어!\p너도밤나무숲에서\n찾으러 다닐 수도 없는데...\p나한테는 너무 넓고\n어둡고 무서워...$
+EN: Oh, man… My boss is going to be\nsteaming…\pThe FARFETCH'D that CUTS trees\nfor charcoal took off on me.\pI can't go looking for it here\nin the ILEX FOREST.\pIt's too big, dark and scary\nfor me…$
+
+## IlexForest_Text_ApprenticeAfter | data/maps/IlexForest_hns/scripts.inc:661 | px=89
+KO: 우와! 정말 고마워!\p난 체육관 배지가 없어서\n스승님의 포켓몬이\l내 말을 안 들어.$
+EN: Wow! Thanks a whole bunch!\pMy boss' POKéMON won't obey me\nbecause I don't have a BADGE.$
+
+## IlexForest_Text_Kwaaaa | data/maps/IlexForest_hns/scripts.inc:670 | px=60
+KO: 파오리: 파오-리$
+EN: FARFETCH'D: Kwaa!$
+
+## IlexForest_Text_CharcoalMasterIntro | data/maps/IlexForest_hns/scripts.inc:673 | px=108
+KO: 오오!\n내 파오리!\p혹시...\n자네가 이 녀석을\l찾아 주었는가!?\p나무를 베는 이 녀석이 없으면\n우리는 숯을 만들 수 없어!\p고맙구먼!\n사례를 해야겠군...\p그렇지!\n이것을 가져가게나!$
+EN: Ah! My FARFETCH'D!\pYou found it for us, kid?\pWithout it, we wouldn't be able\nto CUT trees for charcoal.\pThanks, kid!\pNow, how can I thank you…\pI know! Here, take this.$
+
+## IlexForest_Text_CharcoalMasterOutro | data/maps/IlexForest_hns/scripts.inc:686 | px=105
+KO: 그것은 비전 풀베기!!\n고동체육관의 배지가 있으면\l그것을 배우게 한 포켓몬이\l가느다란 나무를 잘라줘!\p다-만!\p이런 비전기술은\n한번 포켓몬에게 배우게 하면\l좀처럼 잊게 할 수 없으니까\p어떤 포켓몬에게 배우게 할지\n잘- 생각하는 게 좋을 거야!$
+EN: That's the CUT HM.\nTeach that to a POKéMON to clear\lsmall trees.\pOf course, you have to have the\nGYM BADGE from AZALEA to use it.$
+
+## IlexForest_Text_CharcoalMasterTalkAfter | data/maps/IlexForest_hns/scripts.inc:698 | px=119
+KO: 내 밑에서 수행하겠나?\n10년이면 자기 몫을 할 수 있어!$
+EN: Do you want to apprentice as a\ncharcoal maker with me?\pYou'll be first-rate in ten years!$
+
+## IlexForest_Text_Lass | data/maps/IlexForest_hns/scripts.inc:702 | px=92
+KO: 숲의 신에게\n무슨 일이라도 생겼을까?$
+EN: Did something happen to the\nforest's guardian?$
+
+## IlexForest_Text_Signpost | data/maps/IlexForest_hns/scripts.inc:706 | px=97
+KO: 정보 나눔 게시판!\p너도밤나무숲에서는\n나무가 울창하고 무성해서\l하늘이 보이지 않을 정도로\l어슴푸레합니다\p발밑의 분실물에\n주의해 주십시오$
+EN: ILEX FOREST is so overgrown with\ntrees that you can't see the sky.\pPlease watch out for items that may\nhave been dropped.$
+
+## IlexForest_Text_Shrine | data/maps/IlexForest_hns/scripts.inc:715 | px=84
+KO: 너도밤나무숲의 사당...\n숲의 신을 기리고 있다.$
+EN: ILEX FOREST SHRINE…\pIt's in honor of the forest's\nprotector…$
+
+## IlexForest_Text_ShrineCelebiEvent | data/maps/IlexForest_hns/scripts.inc:719 | px=90
+KO: 너도밤나무숲의 사당...\p숲의 신을 기리고 있다...\p어라? 이게 뭐지?\p구멍이 있다.\nGS볼을 안에 넣으면\l꼭 맞을 것 같다.\pGS볼을 넣겠습니까?$
+EN: ILEX FOREST SHRINE…\pIt's in honor of the forest's\nprotector…\pOh? What is this?\pIt's a hole.\nIt looks like the GS BALL would fit\linside it.\pWant to put the GS BALL here?$
+
+## IlexForest_Text_InsertGSBall | data/maps/IlexForest_hns/scripts.inc:728 | px=59
+KO: {PLAYER}{K_EUNNEUN}\nGS볼을 넣었다!$
+EN: {PLAYER} put in the GS BALL.$
+
+## IlexForest_Text_KurtCaughtCelebi | data/maps/IlexForest_hns/scripts.inc:732 | px=112
+KO: 후우 정말 대단한 광경이었군!\p{PLAYER}{K_AYA}\n정말 훌륭했다. 고맙다!\p사당에 전해오는 전설은\n진짜였구나.\p방금 본 광경에\n영감이 떠오르는군.\p더 좋은 볼을 만들고 싶어졌어!\p그럼 가보마!$
+EN: Whew, wasn't that something!\p{PLAYER}, that was fantastic. Thanks!\pThe legends about that SHRINE were\nreal after all.\pI feel inspired by what I just saw.\pIt motivates me to make better BALLS!\pI'm going!$
+
+## IlexForest_Text_BugCatcherWayneSeen | data/maps/IlexForest_hns/scripts.inc:743 | px=93
+KO: 그렇게 몰래 다가오지 마!\p너 때문에 포켓몬이\n놀라서 도망갔잖아!$
+EN: Don't sneak up on me like that!\pYou frightened a POKéMON away!$
+
+## IlexForest_Text_BugCatcherWayneBeaten | data/maps/IlexForest_hns/scripts.inc:748 | px=103
+KO: 처음 보는 포켓몬이었는데...$
+EN: I hadn't seen that POKéMON before…$
+
+## IlexForest_Text_BugCatcherWayneAfter | data/maps/IlexForest_hns/scripts.inc:751 | px=105
+KO: 박치기를 했더니 처음 보는\n포켓몬이 나무에서 떨어졌어.\p다른 곳에서도\n박치기를 해봐야겠어.$
+EN: A POKéMON I've never seen before\nfell out of the tree when I used\lHEADBUTT.\pI ought to use HEADBUTT in other\nplaces too.$
+
+## IlexForest_Text_Kimono_Girl1 | data/maps/IlexForest_hns/scripts.inc:757 | px=111
+KO: 미아 미아 전통무용수\n숲에서 길을 잃어 큰일이구나-$
+EN: KIMONO GIRL, KIMONO GIRL, lost and\nall alone. Poor girl lost in the\ldark ILEX FOREST.$
+
+## IlexForest_Text_Kimono_Girl2 | data/maps/IlexForest_hns/scripts.inc:761 | px=95
+KO: 뭐지요?\n나를 본 적이 있다고요?\l도라지시티에서?\l뭔가 착각한 거 아니에요?\p그런데 당신\n숲의 출구가 어딘지\l알려주시겠어요?$
+EN: You remember me from VIOLET CITY?\nYou must be imagining.\pAnyway, will you show me how to\nget out of this forest?$
+
+## IlexForest_Text_Kimono_Girl3 | data/maps/IlexForest_hns/scripts.inc:770 | px=84
+KO: 어머나 당신도\n출구를 모르는 건가요?$
+EN: Me oh my... You are lost yourself,\naren't you?$
+
+## IlexForest_Text_Kimono_Girl4 | data/maps/IlexForest_hns/scripts.inc:774 | px=84
+KO: 어머! 나한테 출구를\n알려주는 거예요?\l똑똑한 포켓몬이네요...$
+EN: Wow! Are you going to show me how\nto get out?\pYou are such a smart POKéMON!$
+
+## IlexForest_Text_Kimono_Girl5 | data/maps/IlexForest_hns/scripts.inc:779 | px=60
+KO: 그럼 먼저 실례-$
+EN: See you.$
+
+## IndigoPlateau_Text_ShigyNinja | data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:37 | px=119
+KO: 여기까지 온 걸 축하해!\p오랜 세월 동안 이곳을 지나가는\n수많은 트레이너를 봤는데\l모두 저마다 멋진 개성이 있었지.\p너도 여기까지 온 걸\n자랑스럽게 생각해도 돼!\p자, 가서 멋지게 해내!$
+EN: Congrats on making it here!\pI've seen tons of trainers come\nthrough here over the years, and\lall of them are wonderfully unique.\pYou should be proud of yourself\nfor getting this far!\pNow, go get 'em!$
+
+## IndigoPlateau_Text_Blackbelt | data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:46 | px=116
+KO: 지금 포켓몬리그에서는\n새로운 도전자를 받지 않습니다.\p나중에 다시 와주십시오.$
+EN: The POKéMON LEAGUE is not taking\nnew challengers at the moment.\pPlease check back later.$
+
+## IndigoPlateau_Text_CooltrainerM | data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:51 | px=116
+KO: 포켓몬리그는\n사천왕 4명 전부를\l이겨나갈 수 있는지를 시험한다.\p진다면 물론\n처음부터 다시 해야지!$
+EN: At the POKéMON LEAGUE, you'll get\ntested by the ELITE FOUR.\pYou have to beat them all. If you\nlose, you have to start all over!$
+
+## IndigoPlateau_Text_RivalEntrance1 | data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:89 | px=84
+KO: 기다려.\p지금부터 포켓몬리그에\n도전할 거냐?\p하지만...\n그걸 포기하게 해 주지.\p왜냐면 몰라볼 만큼\n강해진 내 포켓몬이\l이번에야말로\l너희를 쓰러뜨리니까!\p{PLAYER}!\n나와 승부해!$
+EN: Hold it.\pYou're going to take the POKéMON\nLEAGUE challenge now?\pThat's not going to happen.\pMy super-well-trained POKéMON\nare going to pound you.\p{PLAYER}!\nI challenge you!$
+
+## IndigoPlateau_Text_RivalWin | data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:102 | px=79
+KO: ...... ...... ......\p내 패배를 인정하지...$
+EN: …\pOK--I lost…$
+
+## IndigoPlateau_Text_RivalAfter | data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:106 | px=111
+KO: ...크윽\n그래도 또 졌단 말인가...\p더욱...\n더 포켓몬에 대해\l생각해볼 필요가 있다...\p...흥!\n전력을 다하는 것이 좋을 거다.$
+EN: …Darn… I still can't win…\pI… I have to think more about my\nPOKéMON…\pHumph! Try not to lose!$
+
+## IndigoPlateau_Text_TeleportGuy1 | data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:155 | px=107
+KO: 오! 사천왕에게 도전할 건가?\n정말 준비는 다 되었나?\p수련이 더 필요하다면\n내 캐이시가 도와줄 수 있네.\p순간이동으로 집까지\n보내줄 수 있지.\p지금 집으로 돌아가겠나?$
+EN: Ah! You're challenging the ELITE\nFOUR? Are you sure you're ready?\pIf you need to train some more,\nmy ABRA can help you.\pIt can TELEPORT you home.\pWould you like to go home now?$
+
+## IndigoPlateau_Text_TeleportGuyYes | data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:164 | px=83
+KO: 그렇구먼 그렇구먼.\n그럼 자신의 집을\l머릿속에 떠올려보게나$
+EN: OK, OK. Picture your house in your\nmind…$
+
+## IndigoPlateau_Text_TeleportGuyNo | data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:169 | px=67
+KO: 그렇구먼 그렇구먼\n그럼 힘내게!$
+EN: OK, OK. The best of luck to you!$
+
+## IndigoPlateau_Text_Abra | data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:173 | px=63
+KO: 캐이시: 캐이시...$
+EN: ABRA: Aabra…$
+
+## IndigoPlateau_Text_Sign | data/maps/IndigoPlateau_hns/scripts.inc:8 | px=90
+KO: 여기는 석영고원\p포켓몬 트레이너의 정상!\n포켓몬의 최고 기관\l포켓몬리그 본부$
+EN: INDIGO PLATEAU\pThe Ultimate Goal for Trainers!\pPOKéMON LEAGUE HQ$
+
+## LakeOfRageLowTide_Text_Sage | data/maps/LakeOfRageLowTide_hns/scripts.inc:8 | px=121
+KO: 이 동굴에는 보통 트레이너로서는\n감당하기 힘들 만큼\l강한 포켓몬이 살고 있다네.$
+EN: This cave contains a POKéMON\ntoo strong for an ordinary\ltrainer.$
+
+## HiddenPowerGuy_Text_Intro | data/maps/LakeOfRage_House1_hns/scripts.inc:22 | px=116
+KO: ...... ...... ......\n일부러 이런 곳까지...\p나는 이곳에서 명상해서\n새로운 힘을 얻었다!\p그 힘\n너의 포켓몬에게도 나누어 주지.\l이것을 가지고 가라$
+EN: …You have strayed far…\pHere I have meditated. Inside me,\na new power has been awakened.\pLet me share my power with your\nPOKéMON. Take this, child.$
+
+## HiddenPowerGuy_Text_Explanation | data/maps/LakeOfRage_House1_hns/scripts.inc:31 | px=100
+KO: ...알겠나\n그것은 잠재파워!\p포켓몬의 힘을 끌어내\n공격하는 기술!\p단 배우게 한 포켓몬에 따라\n타입과 위력이 달라진다.$
+EN: Do you see it? It is HIDDEN POWER!\pIt draws out the power of POKéMON\nfor attacking.\pRemember this: its type and power\ndepend on the POKéMON using it.$
+
+## HiddenPowerGuy_Text_Meditating | data/maps/LakeOfRage_House1_hns/scripts.inc:39 | px=55
+KO: 현재 명상 중...$
+EN: I am meditating…$
+
+## LakeOfRage_House2_Text_LakeHistory | data/maps/LakeOfRage_House2_hns/scripts.inc:104 | px=140
+KO: 이 분노의 호수는\n갸라도스가 날뛰고 나서 생긴 구덩이에\l빗물이 고여 생겼다고 한다.\p할아버지의 할아버지 그리고 \n그 전 할아버지의 말씀이었지만\p전에는 생기 넘치는\n잉어킹이 낚이던\l호수였는데...\p도대체 어떻게 된 걸까?$
+EN: LAKE OF RAGE is actually a crater\nmade by rampaging GYARADOS.\pThe crater filled up with rainwater\nand the LAKE was formed.\pThat's the story passed on from my\nGrandpa's great-great-grandpa.\pIt used to be that you could catch\nlively MAGIKARP there, but…\pI don't understand what's happening.$
+
+## LakeOfRage_House2_Text_MenInBlack | data/maps/LakeOfRage_House2_hns/scripts.inc:115 | px=110
+KO: 호수가 이상하게 된 것은\n검은 옷의 남자들이\l어슬렁거리기 시작하고부터다.$
+EN: The LAKE hasn't been normal since\nthose men wearing black arrived.$
+
+## LakeOfRage_House2_Text_LastMon | data/maps/LakeOfRage_House2_hns/scripts.inc:120 | px=78
+KO: 네 마지막 포켓몬까지\n받을 수는 없지!$
+EN: Well don't let me take your last\nPOKéMON!$
+
+## LakeOfRage_House2_Text_WorldsLargest | data/maps/LakeOfRage_House2_hns/scripts.inc:124 | px=97
+KO: 야아 분노의 호수에\n예전처럼 생기가 넘치는\l잉어킹이 낚이게 되었구나.\p이걸로 세계 제일의\n커다란 잉어킹을 갖는\l꿈을 이룰 수 있을 듯하다.\p잉어킹을 주면 한 마리마다\n2000원을 주마.\p아주 커다란 잉어킹이라면\n100000원을 주겠어!$
+EN: LAKE OF RAGE is back to normal.\pThe MAGIKARP have returned.\pI may yet realize my dream of own-\ning the world's largest MAGIKARP.\pIn fact... I'll pay you ¥2000 for\nevery MAGIKARP you give me, and\l¥100,000 for a HUGE MAGIKARP!$
+
+## LakeOfRage_House2_Text_ForMe | data/maps/LakeOfRage_House2_hns/scripts.inc:136 | px=103
+KO: 그래서…\n나에게 줄 잉어킹이 있느냐?$
+EN: So... Do you have a MAGIKARP for\nme?$
+
+## LakeOfRage_House2_Text_BigPayout | data/maps/LakeOfRage_House2_hns/scripts.inc:144 | px=105
+KO: 우와! 이 녀석은 대단하구나!\p너에게 경의를 표하마!\p수고해 준 답례로\n이걸 받아주렴.$
+EN: Wow! This one is outstanding!\pI tip my hat to you!\pHere's a little something for your\ntrouble.$
+
+## LakeOfRage_House2_Text_TooShort | data/maps/LakeOfRage_House2_hns/scripts.inc:154 | px=103
+KO: 이 녀석은 대단해! 라고\n말하고 싶지만\l전에 낚은 것이 더 컸었단다.\p그래도 그냥 보낼 수는 없지.$
+EN: Wow! This one is outstanding!\p…I wish I could say that, but I've\nseen a bigger one before.\pI guess it's worth something.$
+
+## LakeOfRage_House2_Text_NotMagikarp | data/maps/LakeOfRage_House2_hns/scripts.inc:160 | px=89
+KO: 뭐시야!\n그건 잉어킹이 아니라고.$
+EN: What? That's not a MAGIKARP!$
+
+## LakeOfRage_House2_Text_Refused | data/maps/LakeOfRage_House2_hns/scripts.inc:164 | px=124
+KO: 그런가...\n보여줄 만한 녀석을 낚지 못했구나\l뭐 다음에는 굉장한 걸 보여주렴.$
+EN: Oh… So you didn't get one good\nenough to show me? Maybe next time.$
+
+## LakeOfRage_Text_Pryce | data/maps/LakeOfRage_hns/scripts.inc:46 | px=78
+KO: 류옹: {PLAYER}.\p이곳에서도 찬 기운이\n나를 단련시켜주는군.\p다시 승부하고 싶다면\n격투도장으로 오게.$
+EN: {PLAYER}.\pEven here, the cold keeps me sharp.\pIf you wish to battle again, come\nto the FIGHTING DOJO.$
+
+## LakeOfRage_Text_Dragonite | data/maps/LakeOfRage_hns/scripts.inc:242 | px=63
+KO: 망나뇽: 캬후우...$
+EN: DRAGONITE: Gyafooha!$
+
+## LakeOfRage_Text_LanceForcedToEvolve | data/maps/LakeOfRage_hns/scripts.inc:245 | px=121
+KO: 이 호수에는\n갸라도스만 있구나...\p역시 잉어킹은 누군가의 소행으로\n강제로 진화하게 된 것인가...$
+EN: This lake is full of GYARADOS\nbut nothing else…\pSo the MAGIKARP are being forced\nto evolve…$
+
+## LakeOfRage_Text_LanceIntro2 | data/maps/LakeOfRage_hns/scripts.inc:257 | px=122
+KO: 여기 있는 분에게 소문을 듣고\n우리가 진상을 조사하러 왔는데...$
+EN: This man here informed me of\nsome rumors.\pSo we came to investigate…$
+
+## LakeOfRage_Text_LanceIntro3 | data/maps/LakeOfRage_hns/scripts.inc:261 | px=97
+KO: {PLAYER}!\n아까 시합을 보니\l네가 상당한 실력의\l트레이너란 것을 알았다.\p괜찮다면 우리 조사에 잠시\n힘을 빌려주지 않겠어?$
+EN: I saw the way you battled\nearlier, {PLAYER}.\pI can tell that you're a trainer\nwith considerable skill.\pIf you don't mind, could you help\nus investigate?$
+
+## LakeOfRage_Text_LanceRadioSignal | data/maps/LakeOfRage_hns/scripts.inc:269 | px=127
+KO: 목호: 그래 한시름 놓았다!\p호수의 잉어킹들은\n황토마을의 알 수 없는 전파 때문에\l억지로 진화해버린\l그런 느낌이 든다.\p{PLAYER}!\n우리는 한발 먼저\l황토마을에서 기다리고 있겠다!$
+EN: LANCE: Excellent!\pIt seems that the LAKE's MAGIKARP\nare being forced to evolve.\pA mysterious radio broadcast\ncoming from MAHOGANY is the cause.\pWe'll be waiting for you,\n{PLAYER}.$
+
+## LakeOfRage_Text_LanceRefused | data/maps/LakeOfRage_hns/scripts.inc:279 | px=73
+KO: 그런가...\n마음이 바뀌면 와 줘$
+EN: Oh… Well, if you change your mind,\nplease help us.$
+
+## LakeOfRage_Text_LanceAskHelp | data/maps/LakeOfRage_hns/scripts.inc:283 | px=81
+KO: 목호: 음?\n우리를 도와주겠다고?$
+EN: LANCE: Hm? Are you going to help\nus?$
+
+## LakeOfRage_Text_GyaradosCry | data/maps/LakeOfRage_hns/scripts.inc:287 | px=79
+KO: 갸라도스: 카 카아-!!$
+EN: GYARADOS: Gyashaa!$
+
+## LakeOfRage_Text_Gramps | data/maps/LakeOfRage_hns/scripts.inc:290 | px=119
+KO: 갸라도스가 화가 났구먼!\n뭔가 좋지 않은 일이 일어나겠어.$
+EN: The GYARADOS are angry!\pIt's a bad omen!$
+
+## LakeOfRage_Text_GrampsCleared | data/maps/LakeOfRage_hns/scripts.inc:294 | px=89
+KO: 헛헛!\n좋은 잉어킹이 낚인단다.$
+EN: Hahah! The MAGIKARP are biting!$
+
+## LakeOfRage_Text_SuperNerd | data/maps/LakeOfRage_hns/scripts.inc:298 | px=94
+KO: 여기는 예전에 갸라도스가\n날뛰어서 만들어졌다고 해\p이번 사건과\n어떤 관계가 있는 걸까?$
+EN: I heard this lake was made by\nrampaging GYARADOS.\pI wonder if there is any\nconnection to their mass outbreak\lnow?$
+
+## LakeOfRage_Text_CooltrainerF | data/maps/LakeOfRage_hns/scripts.inc:304 | px=95
+KO: 내가 잘못 본 건가\n호수 한가운데에\l빨간 갸라도스가 있었어...\p하지만 갸라도스는\n보통 파란색이잖아?$
+EN: Did my eyes deceive me? I saw a\nred GYARADOS in the LAKE…\pBut I thought GYARADOS were\nusually blue?$
+
+## LakeOfRage_Text_FisherAndreSeen | data/maps/LakeOfRage_hns/scripts.inc:312 | px=106
+KO: 아까 낚아 올린\n자랑스런 포켓몬으로 승부다!$
+EN: Let me battle with the POKéMON I\njust caught!$
+
+## LakeOfRage_Text_FisherAndreBeaten | data/maps/LakeOfRage_hns/scripts.inc:316 | px=111
+KO: 낚시는 프로급이지만\n포켓몬 배틀은 아마추어인가...$
+EN: I might be an expert angler, but\nI stink as a POKéMON trainer…$
+
+## LakeOfRage_Text_FisherAndreAfter | data/maps/LakeOfRage_hns/scripts.inc:320 | px=101
+KO: 낚시 실력이라면 지지 않지!\n그도 그럴 게 온종일\l포켓몬을 낚고 있으니까!$
+EN: I won't lose as an angler! I catch\nPOKéMON all day.$
+
+## LakeOfRage_Text_FisherRaymondSeen | data/maps/LakeOfRage_hns/scripts.inc:326 | px=98
+KO: 아무리 열심히 해도\n똑같은 포켓몬만 낚인다고!$
+EN: No matter what I do, all I catch\nare the same POKéMON…$
+
+## LakeOfRage_Text_FisherRaymondBeaten | data/maps/LakeOfRage_hns/scripts.inc:330 | px=79
+KO: ...낚싯줄 엉켜버렸다.$
+EN: My line's all tangled up…$
+
+## LakeOfRage_Text_FisherRaymondAfter | data/maps/LakeOfRage_hns/scripts.inc:333 | px=78
+KO: 어째서 좋은 포켓몬이\n낚이지 않는 거야!$
+EN: Why can't I catch any good\nPOKéMON?$
+
+## LakeOfRage_Text_CooltrainermAaronSeen | data/maps/LakeOfRage_hns/scripts.inc:337 | px=90
+KO: 트레이너를 발견하면\n반드시 도전한다!\l그것이 트레이너의 숙명!$
+EN: If a trainer spots another trainer,\nhe has to make a challenge.\pThat is our destiny.$
+
+## LakeOfRage_Text_CooltrainermAaronBeaten | data/maps/LakeOfRage_hns/scripts.inc:342 | px=62
+KO: 후우...\n좋은 시합이었다.$
+EN: Whew… Good battle.$
+
+## LakeOfRage_Text_CooltrainermAaronAfter | data/maps/LakeOfRage_hns/scripts.inc:346 | px=75
+KO: 포켓몬과 트레이너는\n싸우고 또 싸워서\l자신을 단련시킨다!$
+EN: POKéMON and their trainer become\npowerful through constant battling.$
+
+## LakeOfRage_Text_CooltrainerfLoisSeen | data/maps/LakeOfRage_hns/scripts.inc:351 | px=111
+KO: 빨간 갸라도스는 어떻게 됐어?\p에에 이젠 없는 거야?\n그럴 수가 애써 왔는데...\p좋아 너 승부하자!$
+EN: What happened to the red\nGYARADOS?\pIt's gone?\pOh, darn. I came here for\nnothing?\pI know--let's battle!$
+
+## LakeOfRage_Text_CooltrainerfLoisBeaten | data/maps/LakeOfRage_hns/scripts.inc:357 | px=43
+KO: 훌륭하구나.$
+EN: Good going!$
+
+## LakeOfRage_Text_CooltrainerfLoisAfter | data/maps/LakeOfRage_hns/scripts.inc:360 | px=112
+KO: 그러고 보니 나\n핑크색 버터플을 본 적이 있어!$
+EN: Come to think of it, I've seen a\npink BUTTERFREE.$
+
+## LakeOfRage_Text_MeetWesley | data/maps/LakeOfRage_hns/scripts.inc:410 | px=119
+KO: 수방: 안녕!\p나는 요일남매의 일원이야!\n내가 좋아하는 요일을 맞혀볼래?$
+EN: WESLEY: Well, how do you do?\pI'm a member of the WEEKDAY family!\nCan you guess my favorite day?$
+
+## LakeOfRage_Text_WesleyGivesGift | data/maps/LakeOfRage_hns/scripts.inc:415 | px=67
+KO: 모처럼 만났으니까\n이걸 받아줘!$
+EN: Pleased to meet you. Please take a\nsouvenir.$
+
+## LakeOfRage_Text_WesleyGaveGift | data/maps/LakeOfRage_hns/scripts.inc:419 | px=90
+KO: 수방: 그 검은띠는\n격투타입 기술의\l위력을 높여주는 도구야!$
+EN: WESLEY: BLACK BELT beefs up the\npower of fighting moves.$
+
+## LakeOfRage_Text_WesleyWednesday | data/maps/LakeOfRage_hns/scripts.inc:424 | px=95
+KO: 수방: 나를 발견했다면\n다른 누나들은\l이미 만난 거냐?\p아니면 운이 좋았던 거냐?$
+EN: WESLEY: Since you found me, you\nmust have met my brothers and\lsisters.\pOr did you just get lucky?$
+
+## LakeOfRage_Text_WesleyNotWednesday | data/maps/LakeOfRage_hns/scripts.inc:430 | px=74
+KO: 수방: 그건 아닌데...$
+EN: WESLEY: Not exactly...$
+
+## LakeOfRage_Text_Sign | data/maps/LakeOfRage_hns/scripts.inc:441 | px=94
+KO: 여기는 분노의 호수\n다른 이름으로 갸라도스호$
+EN: LAKE OF RAGE,\nalso known as GYARADOS LAKE.$
+
+## LakeOfRage_Text_FishingGuruSign | data/maps/LakeOfRage_hns/scripts.inc:445 | px=81
+KO: 여기는 낚시 명인의 집$
+EN: FISHING GURU'S HOUSE$
+
+## LavaridgeTown_Text_ReceivedTheEgg | data/maps/LavaridgeTown/scripts.inc:337 | px=50
+KO: {PLAYER}{K_EUNNEUN}\n알을 받았다!$
+EN: {PLAYER} received the EGG.$
+
+## LavaridgeTown_HerbShop_Text_WelcomeToHerbShop | data/maps/LavaridgeTown_HerbShop/scripts.inc:43 | px=116
+KO: 어서 오세요!\n싸고 효과 좋은 한방약국입니다.$
+EN: Welcome to the HERB SHOP, home of\neffective and inexpensive medicine!$
+
+## LavenderTown_House1_Text_Girl | data/maps/LavenderTown_House1_hns/scripts.inc:24 | px=94
+KO: 저기 너 믿어지니?\p자신의 포켓몬한테 질려서\n도중에 돌보지 않게 되는\l사람이 있어\p할아버지는\n그렇게 버려진 포켓몬을\l맡아서 키우고 있어$
+EN: Can you believe it?\pSome people get bored with taking\ncare of POKéMON.\pGRANPDA takes in such poor homeless\nPOKéMON and takes care of them.$
+
+## LavenderTown_House1_Text_Guy | data/maps/LavenderTown_House1_hns/scripts.inc:32 | px=68
+KO: 등나무노인의 집은\n확실히 여기지만...\l지금은 안 계세요.\p영혼의 집에\n가 보세요.$
+EN: MR. FUJI does live here but he's\naway now. He should be at the\lSOUL HOUSE.$
+
+## LavenderTown_House1_Text_Marowak2 | data/maps/LavenderTown_House1_hns/scripts.inc:41 | px=75
+KO: 텅구리는 조용하지만\n무척 행복해 보인다.$
+EN: The MAROWAK is quiet, though it\nappears quite happy.$
+
+## LavenderSpeechHouse_Text_PokefanF | data/maps/LavenderTown_House2_hns/scripts.inc:8 | px=106
+KO: 보라타운은\n산기슭의 조용한 마을이란다!\p라디오타워가 생기고 나서\n조금 번화해졌지만!$
+EN: LAVENDER is a tiny, quiet town at\nthe foot of the mountains.\pIt's gotten a bit busier since\nthe RADIO TOWER was built.$
+
+## LavenderMart_Text_PokefanM | data/maps/LavenderTown_Mart_hns/scripts.inc:12 | px=114
+KO: 동굴을 탐험할 때는\n벌레회피스프레이가 매우 활약!\p탐험을 아주 좋아하는 나라도\n동굴의 모든 장소에는\l아직 가본 적이 없어$
+EN: REPEL is a necessity if you are\ngoing to explore a cave.\pEven though I like exploring,\nI still haven't made it to all\lthe caves.$
+
+## LavenderMart_Text_Rocker | data/maps/LavenderTown_Mart_hns/scripts.inc:19 | px=114
+KO: 성도의 고동이라는 곳에\n특제 볼을 만드는\l전문가가 있는 듯해!\p나한테도 만들어줬으면 좋겠다!$
+EN: I heard about a craftsman who\nmakes custom BALLS in the JOHTO\ltown of AZALEA.\pI wish I had some.$
+
+## LavenderTown_PokemonCenter1F_Text_Gentleman | data/maps/LavenderTown_PokemonCenter_hns/scripts.inc:26 | px=86
+KO: 보라타운의 북쪽에 있는\n돌산터널을 지나면\l발전소가 있단다.$
+EN: To the north of LAVENDER is ROCK\nTUNNEL. Go through it to get to\lthe POWER PLANT.$
+
+## LavenderTown_PokemonCenter1F_Text_Teacher | data/maps/LavenderTown_PokemonCenter_hns/scripts.inc:31 | px=105
+KO: 포켓몬피리의 음색을\n방송하는 채널이 있단다.\p응? 아 그걸 들으려면\n라디오를 업그레이드해야 해.\p이 마을의 라디오방송국에서\n해주지 않을까?$
+EN: There's a radio program that plays\nPOKé FLUTE music.\pOh? Ah, your radio needs a RADIO\nUPGRADE to tune into it.\pMaybe the RADIO STATION here\nin town can provide you one?$
+
+## LavenderTown_PokemonCenter1F_Text_Youngster | data/maps/LavenderTown_PokemonCenter_hns/scripts.inc:39 | px=127
+KO: 발전소가 움직이지 않으면\n리니어 기차가 움직일 수 없게 되고\p라디오 방송도\n할 수 없게 된대$
+EN: If the POWER PLANT isn't running,\nthe MAGNET TRAIN won't run either…\pIt also means the RADIO STATION\ncan't broadcast…$
+
+## LavenderTown_PokemonCenter1F_Text_Youngster_ReturnedMachinePart | data/maps/LavenderTown_PokemonCenter_hns/scripts.inc:45 | px=100
+KO: 발전소가 고쳐져서\n라디오 방송을 할 수 있다고\l국장님이 기뻐하셨어$
+EN: The DIRECTOR of the RADIO STATION\nsure was happy.\pHe said they're back on the air\nbecause the POWER PLANT is running\lsmoothly again.$
+
+## LavenderTown_RadioStation_Text_Receptionist | data/maps/LavenderTown_RadioStation_hns/scripts.inc:55 | px=117
+KO: 안녕하세요!\p1층 플로어는\n자유롭게 견학하실 수 있습니다!$
+EN: Welcome! Feel free to look around\nanywhere on this floor.$
+
+## LavenderTown_RadioStation_Text_Officer | data/maps/LavenderTown_RadioStation_hns/scripts.inc:60 | px=125
+KO: 견학은 1층 플로어만 가능합니다.\p성도의 라디오타워가\n악당에게 점령당했었기 때문에\l이곳도 경비를 강화하고 있습니다!$
+EN: Sorry, but you can only tour the\nground floor.\pEver since JOHTO's RADIO TOWER\nwas taken over by a criminal gang,\lwe have had to step up our\lsecurity.$
+
+## LavenderTown_RadioStation_Text_SuperNerd1 | data/maps/LavenderTown_RadioStation_hns/scripts.inc:66 | px=106
+KO: 많은 사람이\n라디오타워에서 일하고 있대!\p재미있는 방송을 만들기 위해\n모두 열심히 하고 있구나!$
+EN: Many people are hard at work here\nin the RADIO TOWER.\pThey must be doing their best to\nput on good shows.$
+
+## LavenderTown_RadioStation_Text_Gentleman | data/maps/LavenderTown_RadioStation_hns/scripts.inc:72 | px=120
+KO: 아아 큰일이다-!\p발전소가 움직이지 않으면\n라디오방송도 할 수 없게 된다고!\p모처럼 라디오를 시작했는데\n방송을 할 수 없게 되면\l난 파멸이야-!$
+EN: Oh, no, no, no!\pWe've been off the air ever since\nthe POWER PLANT shut down.\pAll my efforts to start this\nstation would be wasted if I can't\lbroadcast.\pI'll be ruined!$
+
+## LavenderTown_RadioStation_Text_Gentleman_ReturnedMachinePart | data/maps/LavenderTown_RadioStation_hns/scripts.inc:80 | px=97
+KO: 오오!\n네가 발전소 사건을\l해결한 {PLAYER}{K_I}구나!\p네 덕분에 나는\n해고를 면했다!\l정말 도움이 되었어!\p내 마음이다!\n이걸 받거라!$
+EN: Ah! So you're the {PLAYER} who\nsolved the POWER PLANT's problem?\pThanks to you, I never lost my\njob.\pI tell you, you're a real\nlifesaver!\pPlease take this as my thanks.$
+
+## LavendertownRadioStation_Text_Upgraded_Radio | data/maps/LavenderTown_RadioStation_hns/scripts.inc:90 | px=85
+KO: {PLAYER}의 라디오가\n업그레이드되었다!$
+EN: {PLAYER} obtained the\nRADIO UPGRADE!$
+
+## LavenderTown_RadioStation_Text_Gentleman_GotExpnCard | data/maps/LavenderTown_RadioStation_hns/scripts.inc:94 | px=75
+KO: 그게 있으면\n새로운 라디오방송을\l들을 수 있게 돼!\l우하하하하하!$
+EN: With that thing, you can tune into\nthe radio programs here in KANTO.\pGahahahaha!$
+
+## LavenderTown_RadioStation_Text_SuperNerd2 | data/maps/LavenderTown_RadioStation_hns/scripts.inc:100 | px=91
+KO: 안-녕!\n나는 음악 방송의\l슈퍼 디렉터!\p...앗 네 포켓기어로는\n유감이지만 내 방송을\l수신할 수 없어!\p확장 카드를 읽혀서\n라디오를 업그레이드하면\l들을 수 있게 돼!$
+EN: Hey there!\pI am the super MUSIC DIRECTOR!\pmy music programs. How unfortunate!\pIf you get an EXPN CARD upgrade,\nyou can tune in. You'd better get\lone!$
+
+## LavenderTown_RadioStation_Text_SuperNerd2_GotExpnCard | data/maps/LavenderTown_RadioStation_hns/scripts.inc:111 | px=67
+KO: 안-녕!\n나는 음악 방송의\l슈퍼 디렉터!\p아름다운 멜로디를\n방송하고 있어!\l잘 부탁해!$
+EN: Hey there!\pI am the super MUSIC DIRECTOR!\pI'm responsible for the gorgeous\nmelodies that go out over the air.\pDon't be square. Grab your music\noff the air!$
+
+## LavenderTown_RadioStation_Text_Directory | data/maps/LavenderTown_RadioStation_hns/scripts.inc:119 | px=44
+KO: 1층: 안내\n2층: 영업부\l3층: 총무부\l4층: 제작실\l5층: 국장실$
+EN: 1F RECEPTION 2F SALES\p3F PERSONNEL 4F PRODUCTION\p5F DIRECTOR'S OFFICE$
+
+## LavenderTown_RadioStation_Text_PokeFluteSign | data/maps/LavenderTown_RadioStation_hns/scripts.inc:126 | px=105
+KO: 맑고 깨끗한 피리의 음색으로\n포켓몬의 기분도 두둥실!\l채널 20!$
+EN: Perk Up POKéMON with Mellow\nSounds of the POKé FLUTE on\lCHANNEL 20$
+
+## LavenderTown_RadioStation_Text_ReferenceLibrary | data/maps/LavenderTown_RadioStation_hns/scripts.inc:131 | px=105
+KO: 포켓몬의 CD랑\n비디오가 많이 진열되어 있다\l방송 자료인가?$
+EN: Wow! A full rack of POKéMON CDs\nand videos.\pThis must be the reference\nlibrary.$
+
+## MrFuji_Text_Main | data/maps/LavenderTown_SoulHouse_hns/scripts.inc:17 | px=121
+KO: 등나무노인: 어이 잘 왔구먼.\p흠흠... 자네는 포켓몬을\n소중하게 키우고 있는 듯하구먼.\p여기는 포켓몬을 사랑하는 사람이\n모이는 장소\p어떤가 자네도 기도해 주겠는가\n포켓몬들이\l틀림없이 기뻐할 것이네.$
+EN: MR.FUJI: Welcome.\pHmm… You appear to be raising\nyour POKéMON in a kind and\lloving manner.\pPOKéMON lovers come here to pay\ntheir respects to departed\lPOKéMON.\pPlease offer condolences for the\nsouls of the departed POKéMON.\pI'm sure that will make them\nhappy.$
+
+## SoulHouse_Text_Teacher | data/maps/LavenderTown_SoulHouse_hns/scripts.inc:27 | px=105
+KO: 포켓몬의 묘지는\n이것만이 아닌 것 같아\p등나무노인만 들어갈 수 있는\n방이 많이 있다고 하던데$
+EN: There are other graves of POKéMON\nhere, I think.\pThere are many chambers that only\nMR.FUJI may enter.$
+
+## SoulHouse_Text_Lass | data/maps/LavenderTown_SoulHouse_hns/scripts.inc:33 | px=95
+KO: 엄마랑 같이\n포켓몬을 추모하러 왔어...$
+EN: I came with my mom to visit\nPOKéMON graves…$
+
+## SoulHouse_Text_Granny | data/maps/LavenderTown_SoulHouse_hns/scripts.inc:37 | px=82
+KO: 긴 시간\n함께 지냈던 포켓몬은\l이미 포켓몬이 아닐세!\p내 손자 같은 것이지...$
+EN: The POKéMON that lived with me…\pI loved them like my\ngrandchildren…$
+
+## LavenderTown_Text_PokefanM | data/maps/LavenderTown_hns/scripts.inc:41 | px=79
+KO: 큰 건물이지?\n관동의 라디오타워야!$
+EN: That's quite some building, eh?\pIt's KANTO's RADIO TOWER.$
+
+## LavenderTown_Text_Teacher | data/maps/LavenderTown_hns/scripts.inc:45 | px=89
+KO: 관동에서도 재밌는\n라디오방송을 하고 있어.$
+EN: KANTO has many good radio shows.$
+
+## LavenderTown_Text_Gramps | data/maps/LavenderTown_hns/scripts.inc:49 | px=94
+KO: 여러 마을의 사람들이\n포켓몬을 추모하러 왔다네$
+EN: People come from all over to pay\ntheir respects to the departed\lsouls of POKéMON.$
+
+## LavenderTown_Text_Youngster | data/maps/LavenderTown_hns/scripts.inc:53 | px=97
+KO: 잠든 포켓몬을 깨우는 데는\n포켓몬피리가 제일!\l트레이너의 상식이지!$
+EN: You need a POKé FLUTE to wake\nsleeping POKéMON.\pEvery trainer has to know that!$
+
+## LavenderTown_Text_Sign | data/maps/LavenderTown_hns/scripts.inc:58 | px=89
+KO: 여기는 보라타운\n고귀함이 스며 있는 마을$
+EN: LAVENDER TOWN\pThe Noble Purple Town$
+
+## LavenderTown_Text_KantoRadioStationSign | data/maps/LavenderTown_hns/scripts.inc:62 | px=86
+KO: 여기는 관동 라디오타워\n방송 중!$
+EN: KANTO RADIO STATION\pYour Favorite Programs On-Air\nAround the Clock!$
+
+## LavenderTown_Text_VolunteerPokemonHouseSign | data/maps/LavenderTown_hns/scripts.inc:66 | px=86
+KO: 여기는 사랑의 봉사활동\n포켓몬하우스$
+EN: LAVENDER VOLUNTEER POKéMON\nHOUSE$
+
+## LavenderTown_Text_SoulHouseSign | data/maps/LavenderTown_hns/scripts.inc:70 | px=86
+KO: 여기는 영혼의 집\n포켓몬은 여기에 잠든다$
+EN: SOUL HOUSE\pMay the Souls of POKéMON Rest\nEasy$
+
+## LilycoveCity_Text_ContestHallSign | data/maps/LilycoveCity/scripts.inc:669 | px=90
+KO: 포켓몬 콘테스트 회장\n모여라! 포켓몬 트레이너$
+EN: POKéMON CONTEST HALL\n“The gathering place for TRAINERS!”$
+
+## LilycoveCity_ContestHall_Text_TodayWonSmartnessContest_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:313 | px=110
+KO: 아름다움콘테스트에서\n우승한 이 포켓몬을\l오늘은 슬기로움 콘테스트에서\l우승시켰다고!\p아아 내 재능이 무섭다...$
+EN: This POKéMON won the BEAUTY CONTEST\nhere before.\pWell, guess what? Today, I made it\nwin a SMARTNESS CONTEST!\pMy abilities scare even me…$
+
+## LilycoveCity_ContestHall_Text_EnteredBunchOfContests_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:320 | px=124
+KO: 몇 번이나 콘테스트에 나가서\n어쩌다 보니 알았는데\p예를 들어 근사함콘테스트에서\n근사한 기술을 쓰면 반응이 좋지만\l슬기로운 어필이나 귀여운 어필은\l왠지 반응이 나쁘단 말이지...$
+EN: I've entered a bunch of CONTESTS,\nso I'm seeing how things work.\pIf you're in a COOLNESS CONTEST,\ncool moves go over as appeals.\pBut smart moves and cute moves\ndon't go over well, for instance.$
+
+## LilycoveCity_ContestHall_Text_ManWhoWonEarlierHadPokeblocks_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:328 | px=106
+KO: 방금 우승했던 오빠\n굉장히 많은 종류의\l포켓몬스낵을 가지고 있었어!\p저만큼 가지고 있으면\n우승할 수 있는 걸까?$
+EN: That young man who won earlier had\na whole bunch of different {POKEBLOCK}S.\pCan you win if you had that many\nof those things?$
+
+## LilycoveCity_ContestHall_Text_IsntThisPlaceHumongous_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:335 | px=94
+KO: 우와 넓네 여기는!\n시골의 콘테스트 회장과는\l긴장감이 다르네!$
+EN: Whoa, isn't this place humongous!\pThe tension in the air… It's not\nlike a CONTEST hall in the sticks.$
+
+## LilycoveCity_ContestHall_Text_GiveItBestSmartAppeal_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:340 | px=116
+KO: 사회자: 네에 슬기로운 포켓몬과\n트레이너 여러분-!\l열심히 해주세요--!\l렛츠! 어필!!$
+EN: MC: Okay, SMART POKéMON and their\nTRAINERS, are you ready?!\pGive it your best showing!\nLet's appeal!$
+
+## LilycoveCity_ContestHall_Text_AreYouEnjoyingThisContest_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:346 | px=138
+KO: 심사위원: 콘테스트 즐기고 계십니까?\p친구를 3명 데리고 오면\n4명이서 같이 참가할 수 있지요!$
+EN: JUDGE: Are you enjoying this CONTEST?\pCome back with three friends, and\nall of you may enter a CONTEST!$
+
+## LilycoveCity_ContestHall_Text_EnteredWrongContest_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:351 | px=103
+KO: 어버버버...\n나갈 콘테스트를 착각했어...\p강인한 포켓몬을\n슬기로움콘테스트에...\p좋 좋앗\n슬기로운 바위깨기 부탁해!$
+EN: Ayayayay…\nI entered the wrong CONTEST.\pI entered this tough POKéMON in\nthe SMARTNESS CONTEST…\pCome on, wow them with a smart-looking\nROCK SMASH.$
+
+## LilycoveCity_ContestHall_Text_RaisedMonToBeSmart_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:359 | px=105
+KO: 내가 긴 세월 동안\n지식의 모든 걸 걸고서\l슬기롭게 키운 포켓몬!\p젊은 녀석들의 포켓몬 따위에\n그렇게 쉽게 지지는 않겠다!\p할멈 보고 계시오-!?$
+EN: I've spent many a year, and all my\nwisdom besides, raising this POKéMON\lto be smart.\pIt won't be easily bested by some\nyoung pup's POKéMON.\pMy dear wife, are you seeing this?$
+
+## LilycoveCity_ContestHall_Text_IfMonPullsSmartMoveNext_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:367 | px=116
+KO: 좋아! 내 포켓몬이\n이 다음에 슬기로운 기술을 쓰면\l단숨에 회장이 익사이트해진다!$
+EN: There it is!\pIf my POKéMON pulls a smart move next,\nthe audience's excitement will peak!$
+
+## LilycoveCity_ContestHall_Text_DontAppreciateCuteLeechLife_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:372 | px=99
+KO: 싫다아!\p내 주뱃의\n흡혈이 정말 멋져서\l계속해서 몇 번이고 썼더니\l왠지 다들 실망하고 있어-!$
+EN: Oh, dear, no!\pMy darling ZUBAT's LEECH LIFE is so\ncute I kept using it over and over!\pBut these mean people don't appreciate\nit at all!$
+
+## LilycoveCity_ContestHall_Text_YoureBeautifulGrandpa_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:379 | px=90
+KO: 캬-! 할아범 멋지시오-!$
+EN: Kiyaaah! You're beautiful, Grandpa!$
+
+## LilycoveCity_ContestHall_Text_AllSeemToUseDifferentMoves_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:382 | px=98
+KO: 같은 포켓몬을 써도\n트레이너에 따라\l완전 다른 기술로\l어필한단 말이지.\p이건 승부하고 마찬가지네!$
+EN: Even when TRAINERS enter the same\nkind of POKéMON, they all seem to use\ldifferent moves for appeals.\pIt's just like the way people have\ndifferent styles for battling.$
+
+## LilycoveCity_ContestHall_Text_PokemonSmarterThanTrainers_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:389 | px=94
+KO: 트레이너보다 포켓몬 쪽이\n머리 좋아 보이네.$
+EN: I think the POKéMON look smarter\nthan their TRAINERS. By a lot.$
+
+## LilycoveCity_ContestHall_Text_StillLoveSmartnessContests_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:393 | px=95
+KO: 역시 슬기로움콘테스트야!\p지혜로운 초록색이\n음- 멋지네-!$
+EN: When all's said and done, I still love\nSMARTNESS CONTESTS.\pThat intellectual green color…\nIt's so… So… Cool.$
+
+## LilycoveCity_ContestHall_Text_AreYouEnteringBeautyContest_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:398 | px=113
+KO: 사회자: 어라? 당신도\n아름다움콘테스트에 나오나요?\l열심히 하세요!$
+EN: MC: Are you entering the BEAUTY\nCONTEST, too? Good luck!$
+
+## LilycoveCity_ContestHall_Text_EveryPokemonPristineBeauty_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:403 | px=109
+KO: 심사위원: 어느 포켓몬도\n실로 아름답군요!\p깜빡하고 점수를 안 매겼네요!$
+EN: JUDGE: Ah, every POKéMON here is\na model of pristine beauty!\pWhy, I almost forgot to score them!$
+
+## LilycoveCity_ContestHall_Text_EyesWillBeGluedToMyBeauty_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:408 | px=120
+KO: 이렇게 아름다운 포켓몬은\n달리 없지.\p모두의 눈을 사로잡아 버릴 거야!$
+EN: A POKéMON this beautiful…\nThere isn't another one like it.\pEveryone's eyes will be glued to\nmy beauty.$
+
+## LilycoveCity_ContestHall_Text_OverdidGrooming_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:413 | px=105
+KO: 으아-앙!\p이 콘테스트를 위해서\n정말 열심히 털을 가꾸었는데\p너무 가꾸었는지 내 포켓몬\n부스스해졌어!\p어떡하지...$
+EN: Waaaah!\pI brushed and groomed my POKéMON\ncarefully for this CONTEST…\pBut I overdid it…\nMy POKéMON's coat turned all scraggly…\pWhat should I do?$
+
+## LilycoveCity_ContestHall_Text_JudgeWontSeeAuroraBeam_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:421 | px=97
+KO: 이 엄청 눈부신 오로라빔은\n심사위원도 볼 수 없다!\p...어라?\n그럼 의미가 없나?$
+EN: This AURORA BEAM is so dazzling,\nthe JUDGE won't be able to see it.\pUh, wait a second…\nThat'll be meaningless, then!$
+
+## LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:427 | px=117
+KO: 이 예쁜 포켓몬\n내가 어렸을 때와 닮았어!\p라고 말했더니... 남편이\n마시던 차를 뿜었어.\p내가 뭔가 이상한 말을 한 건가?$
+EN: This pretty POKéMON looks just like\nme when I was younger.\pRight when I said that, my husband\nspewed the coffee he was drinking.\pDid I say something funny?$
+
+## LilycoveCity_ContestHall_Text_WinBeautyContestMakesMeHappy_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:434 | px=115
+KO: 역시 여자라서 그런지\p아름다움콘테스트에서 우승하면\n평소보다 좀 더 기쁘네-!$
+EN: You know, if I win at a BEAUTY\nCONTEST, sure it makes me\lhappy. More than usual, anyway.$
+
+## LilycoveCity_ContestHall_Text_GanderAtAllThosePrettyPokemon_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:439 | px=82
+KO: 우와하핫!\p예쁜 포켓몬이\n가득 있다...\l이거 화려해서 좋구먼!$
+EN: Wahahahah!\pWill you take a gander at all those\npretty POKéMON!\lI just love this sort of glitz!$
+
+## LilycoveCity_ContestHall_Text_CantWinOnBeautyAlone_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:445 | px=114
+KO: 그저 아름다운 것만으로는\n좀처럼 우승할 수 없어!\p내 포켓몬처럼 털이\n손질되어 있고 반들반들해야지!$
+EN: You can't always win on just beauty\nalone.\pYou have to groom your POKéMON so\nit's nice and glossy like mine.$
+
+## LilycoveCity_ContestHall_Text_InTheMiddleOfContest_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:451 | px=104
+KO: 사회자: 어머 어머-!\n지금은 콘테스트 중이에요-!\p접수처에서 참가하고 나서\n나와 주세요-! 알겠죠!$
+EN: MC: Uh-oh! Hello!\nWe're in the middle of a CONTEST!\pPlease enter at our registration\ncounter and come out, okay?$
+
+## LilycoveCity_ContestHall_Text_SuchCharmingCuteAppeals_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:457 | px=82
+KO: 심사위원: 오오\n모두 귀여운 어필이군!\p오옷 얼마나 아름다운\n물놀이 어필인가!$
+EN: JUDGE: Oh, such charming and cute\nappeals!\pOh, my goodness! What a perfectly\nadorable WATER SPORT appeal!$
+
+## LilycoveCity_ContestHall_Text_MyAzurillWasDistracted_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:463 | px=117
+KO: 아아 내 루리리가\n다른 포켓몬에게 시선을 뺏겼어!$
+EN: Oh, no… My sweet AZURILL was\ndistracted by another POKéMON.$
+
+## LilycoveCity_ContestHall_Text_NeverWonBattleButContest_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:467 | px=92
+KO: 내 포켓몬은 승부에서\n한 번도 이긴 적이 없지만\l콘테스트는 특기란다!$
+EN: My POKéMON has never won in a battle,\nbut put it in a CONTEST and look out!$
+
+## LilycoveCity_ContestHall_Text_PetalDanceIsMarvel_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:472 | px=109
+KO: 내 포켓몬의 우아한\n꽃잎댄스...\l누구도 방해하게 두지 않겠어!$
+EN: My POKéMON's PETAL DANCE is a marvel\nof elegance.\pI won't let anyone disturb its\nperformance.$
+
+## LilycoveCity_ContestHall_Text_MyMonAppealSoMuchCuter_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:477 | px=79
+KO: 어느 포켓몬도\n정말 귀엽네.\p하지만 내 포켓몬이\n귀여운 어필을 하면...\p분명 더 귀여울 거야.$
+EN: Everyone's POKéMON are very cute.\pHowever, if my POKéMON were to make\na cute appeal…\pI'm sure that it would be so much \ncuter than the others.$
+
+## LilycoveCity_ContestHall_Text_MyChildIsInContest_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:484 | px=127
+KO: 우리 애가 콘테스트에 나와 있어요.$
+EN: My child is in this CONTEST.$
+
+## LilycoveCity_ContestHall_Text_ComeOnDear_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:487 | px=82
+KO: 자 힘내렴!\n네 포켓몬이 최고란다!$
+EN: Come on, dear. Go for it!\nYour POKéMON is the best!$
+
+## LilycoveCity_ContestHall_Text_ThatGirlThereIsCutest_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:491 | px=95
+KO: 나는 저 여자아이가\n가장 귀엽다고 생각하네...\p엣? 포켓몬의 모습을\n비교하는 거라고!?$
+EN: I think that girl over there is\nthe cutest of the lot.\pWhat's that? They're judging\nPOKéMON by their looks?$
+
+## LilycoveCity_ContestHall_Text_WantCuteMonOfMyOwn_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:497 | px=100
+KO: 아아 보고 나서\n저 포켓몬 가지고 싶어졌어.\l잡으러 가야지!$
+EN: Ohh, seeing all these cute POKéMON,\nthey make we want to get my own!\pI'm going to go catch some!$
+
+## LilycoveCity_ContestHall_Text_BeautyContestStage_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:502 | px=99
+KO: 아름다움콘테스트 스테이지\n뷰티풀 포켓몬에 어질어질!$
+EN: BEAUTY CONTEST STAGE\nBE ALLURED BY BEAUTIFUL POKéMON!$
+
+## LilycoveCity_ContestHall_Text_CuteContestStage_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:506 | px=98
+KO: 귀여움콘테스트 스테이지\n큐트한 포켓몬에 싱숭생숭!$
+EN: CUTENESS CONTEST STAGE\nBE CHARMED BY CUTE POKéMON!$
+
+## LilycoveCity_ContestHall_Text_SmartContestStage_hns | data/maps/LilycoveCity_ContestHall_hns/scripts.inc:510 | px=99
+KO: 슬기로움콘테스트 스테이지\n인텔리 포켓몬에 녹아녹아!$
+EN: SMARTNESS CONTEST STAGE\nBE IMPRESSED BY SMART POKéMON!$
+
+## LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:962 | px=117
+KO: 우와-!\p접수원 언니한테서\n포켓몬스낵 넣는 케이스 받았다!$
+EN: Yippee!\pThe lady at the reception counter\ngave me a case for {POKEBLOCK}S!$
+
+## LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:967 | px=105
+KO: 포켓몬스낵케이스에\n포켓몬스낵을 만들고 넣어!\p근데 포켓몬스낵을 만들 때는\n모두 다른 나무열매로\l만들지 않으면 안 돼!$
+EN: Make {POKEBLOCK}S and put them in there.\pWhen you make a {POKEBLOCK}, everyone\nhas to put in a different BERRY.$
+
+## LilycoveCity_ContestLobby_Text_YourPokemonSpurredMeToPaint_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:974 | px=81
+KO: 우승 축하해!\p서둘러서 기념으로\n네 포켓몬의 그림을\l그려 봤는데...\p뭔가 네 포켓몬 어필이\n정말 굉장해서\l평소보다 잘 그렸어!\l자 이거!$
+EN: Congratulations!\pI did a painting of your POKéMON to\ncommemorate its victory…\pWell, your POKéMON's appeals were\nso fantastic, it spurred me into\lpainting better than I usually do.\lLook, see?$
+
+## LilycoveCity_ContestLobby_Text_ShouldITakePaintingToMuseum_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:984 | px=95
+KO: 어때? 자신 있는 작품인데\n마음에 들지?\p이 정도 완성도라면\n미술관에 장식되어 있어도\l이상하지 않겠는걸!\p...엇 정말로 미술관에서\n그림을 찾아보고 있다고?\l그럼 이거 가져가 볼까?$
+EN: What do you think? I'm confident in\nwhat I've done, but do you like it?\pA work of this caliber, it wouldn't look\nout of place in an art museum.\pHuh? An art museum really is looking\nfor paintings?\pDo you think I should take this there?$
+
+## LilycoveCity_ContestLobby_Text_IllTakePaintingToMuseum_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:994 | px=100
+KO: 그 그래!\n그럼 지금 바로 가져가볼게.\l제목도 붙여둘 테니까!\p이게 마음에 들어서\n장식될지 어떨지\l너도 다음에 보러 와줘!\l그럼 고마워!$
+EN: What, really? Then, sure, I will take\nthis painting there right now.\pI'll give it a proper title, too.\pI hope they'll like it and consider\nexhibiting this.\pPlease check if they did accept this.\nThank you!$
+
+## LilycoveCity_ContestLobby_Text_TakeMementoOfPainting_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1003 | px=113
+KO: ...아 맞다.\p포켓몬을 그리게 해준 기념으로\n이걸 받아줘!$
+EN: Oh, that's right!\pAs a memento of me painting your\nPOKéMON, please take this.$
+
+## LilycoveCity_ContestLobby_Text_ReceivedARibbon_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1008 | px=108
+KO: {PLAYER}{K_EUNNEUN} 리본을 받았다!$
+EN: {PLAYER} received a RIBBON.$
+
+## LilycoveCity_ContestLobby_Text_PutTheRibbonOnMon_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1011 | px=66
+KO: {PLAYER}{K_EUNNEUN}\n{STR_VAR_1}에게\l리본을 달아 줬다!$
+EN: {PLAYER} put the RIBBON on\n{STR_VAR_1}.$
+
+## LilycoveCity_ContestLobby_Text_OkaySeeYou_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1016 | px=39
+KO: 그럼 이만!$
+EN: Okay, see you!$
+
+## LilycoveCity_ContestLobby_Text_TakeHomeButIdLikeToTakeToMuseum_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1019 | px=114
+KO: 으-음... 그럼 이건\n내가 가지고 돌아갈까...\p하지만 역시 가져가고 싶은데...\n어떻게 생각해?$
+EN: Oh… Then, I guess I'll just take\nthis home with me…\pBut, you know, I would like to take\nthis to the art museum… Okay?$
+
+## LilycoveCity_ContestLobby_Text_FineThatsTheWayItIs_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1025 | px=95
+KO: 그렇구나 어쩔 수 없지.\n그럼 이건\l내 집에 장식할게.\p다음에 열심히 해야겠다...\n그럼 안녕$
+EN: Oh, fine, that's the way it is.\nI will hang this in my own house.\pI'll just have to try harder next time.\nWell, be seeing you.$
+
+## LilycoveCity_ContestLobby_Text_MasterRankHereICome_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1032 | px=138
+KO: 드디어\n마스터랭크에 도전할 수 있어...\p세상에서 제일 귀여운\n내 포켓몬의 초상화가\l여기에 걸릴지도 모른다고 생각하니...\p우헤헤헤$
+EN: Hoo, boy… Master Rank CONTESTS,\nhere I come.\pThe world will know that my dearest\nPOKéMON is the cutest being in all\lexistence. The time has come!\lUheheheh.$
+
+## LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1040 | px=119
+KO: 여기 오면\n여러 포켓몬을 많이 볼 수 있어서\l산책할 때 항상 들르고 있어!$
+EN: You can see a whole variety of\nPOKéMON here.\pThat's why I make this place a regular\npart of my daily stroll.$
+
+## LilycoveCity_ContestLobby_Text_ContestFeastForEyes_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1045 | px=94
+KO: 이야 콘테스트회장에 오면\n그릴 만한 포켓몬이\l잔뜩 있구만!$
+EN: Wow, coming out to a CONTEST is\na feast for these eyes!\pWould you look at all the POKéMON\nthat just scream to be painted?$
+
+## LilycoveCity_ContestLobby_Text_ToughContestIsExtreme_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1050 | px=106
+KO: 강인함콘테스트는\n정말 최고인 거 같아!\p강함을 증명하기 위한 어필...\n온몸에 흐르는 땀... 최고야!$
+EN: The TOUGHNESS CONTEST is like\nextreme, man!\pThose muscular appeals…\nCascading sweat… I swoon!$
+
+## LilycoveCity_ContestLobby_Text_LavishedCareOnMon_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1056 | px=90
+KO: 매일같이 애지중지\n키워 온 내 포켓몬!\p컨디션도 최상의 상태야!\n오늘은 꼭 이기자~!$
+EN: Day in and day out, I lavished my care\non this POKéMON.\pIts condition is peaking.\nToday, victory is mine!$
+
+## LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily_hns | data/maps/LilycoveCity_ContestLobby_hns/scripts.inc:1062 | px=163
+KO: 엄마하고 아빠하고 누나하고\n4명이서 포켓몬스낵을 만들었더니\l엄청 좋게 나왔어!\p분명 여럿이서 만들면 만들수록\n부드럽고 좋은 포켓몬스낵이 나오는 걸 거야!$
+EN: I made {POKEBLOCK}S with Mom, Dad, and\nBig Sister. They turned out great!\pI bet you can make smoother, better\n{POKEBLOCK}S if you have more people.$
+
+## LilycoveCity_CoveLilyMotel_2F_Text_ShowMeCompletedDex | data/maps/LilycoveCity_CoveLilyMotel_2F/scripts.inc:93 | px=103
+KO: 나는 게임 디자이너야\p헤에-\n포켓몬 도감 채우고 있구나?\p전부 모으는 건\n어렵겠지만 힘내!\p만약 전부 채운다면 알려줘!$
+EN: I'm the GAME DESIGNER.\pOh, is that right?\nYou're working on a POKéDEX?\pIt's tough trying to complete it,\nbut don't give up.\pIf you do complete it, please come\nshow me.$
+
+## LilycoveCity_CoveLilyMotel_2F_Text_FilledPokedexGiveYouThis | data/maps/LilycoveCity_CoveLilyMotel_2F/scripts.inc:101 | px=125
+KO: 대단하네-!\n이야- 너 대단하다!!\p이 포켓몬 도감\n전부 채워져 있네!\l그만큼 포켓몬을 사랑하는 거구나!\p감동했어!\n네게 표창하게 해줘!$
+EN: Wow! That's awesome!\nYep, it's totally awesome!\pThis POKéDEX is completely filled!\nYou really must love POKéMON!\pI'm so impressed!\pLet me give you something in\nrecognition of your feat!$
+
+## LilycoveCity_DepartmentStoreRooftop_Text_WhichDrinkWouldYouLike | data/maps/LilycoveCity_DepartmentStoreRooftop/scripts.inc:202 | px=87
+KO: 자동판매기가 있다!\n마시고 싶은 음료수는...$
+EN: It's a VENDING MACHINE.\nWhich drink would you like?$
+
+## LilycoveCity_DepartmentStoreRooftop_Text_CanOfDrinkDroppedDown | data/maps/LilycoveCity_DepartmentStoreRooftop/scripts.inc:206 | px=39
+KO: 덜컹!\p{STR_VAR_1}{K_IGA} 나왔다!$
+EN: Clang!\pA can of {STR_VAR_1} dropped down.$
+
+## LilycoveCity_DepartmentStoreRooftop_Text_ExtraCanOfDrinkDroppedDown | data/maps/LilycoveCity_DepartmentStoreRooftop/scripts.inc:210 | px=66
+KO: 덜컹!\p당첨이다! 하나 더\n{STR_VAR_1}{K_IGA} 나왔다!$
+EN: Clang!\pScore! An extra can of {STR_VAR_1}\ndropped down!$
+
+## LilycoveCity_DepartmentStoreRooftop_Text_NotEnoughMoney | data/maps/LilycoveCity_DepartmentStoreRooftop/scripts.inc:215 | px=47
+KO: 돈이 모자라!$
+EN: Not enough money…$
+
+## LilycoveCity_DepartmentStoreRooftop_Text_DecidedAgainstBuyingDrink | data/maps/LilycoveCity_DepartmentStoreRooftop/scripts.inc:218 | px=64
+KO: ...역시 그만뒀다!$
+EN: Decided against buying a drink.$
+
+## PlayersHouse_1F_Text_YouShouldRestABit | data/maps/LittlerootTown_BrendansHouse_1F/scripts.inc:336 | px=116
+KO: 엄마: {PLAYER}{K_AYA} 잘 있었니?\n조금 지쳐 보이네?\p집에서 좀 쉬다 가렴$
+EN: MOM: How are you doing, {PLAYER}?\nYou look a little tired.\pI think you should rest a bit.$
+
+## PlayersHouse_2F_Text_ClockIsStopped | data/maps/LittlerootTown_BrendansHouse_2F/scripts.inc:283 | px=109
+KO: 벽에 걸린 시계가 멈춰 있다...\p시간을 맞춰 놔야지!$
+EN: The clock is stopped…\pBetter set it and start it!$
+
+## PlayersHouse_2F_Text_HowDoYouLikeYourRoom | data/maps/LittlerootTown_BrendansHouse_2F/scripts.inc:287 | px=125
+KO: 엄마: {PLAYER}{K_AYA}\n새 방은 어때?\p응! 깔끔하게 정리되어 있네!\n아래도 이제 정리가 끝났단다.\l포켓몬들이 도와주니까 정말 편해!\p맞다! 책상 위의 물건들이\n문제없는지 한번 확인해보렴$
+EN: MOM: {PLAYER}, how do you like your\nnew room?\pGood! Everything's put away neatly!\pThey finished moving everything in\ndownstairs, too.\pPOKéMON movers are so convenient!\pOh, you should make sure that\neverything's all there on your desk.$
+
+## Common_Text_LookCloserAtMap | data/maps/LittlerootTown_BrendansHouse_2F/scripts.inc:304 | px=109
+KO: {PLAYER}{K_EUNNEUN} {REGION}의\n타운맵에 얼굴을 가까이 댔다!$
+EN: {PLAYER} took a closer look at the\n{REGION} region map.$
+
+## LittlerootTown_ProfessorBirchsLab_Text_SeriousLookingMachine | data/maps/LittlerootTown_ProfessorBirchsLab/scripts.inc:804 | px=127
+KO: 뭔가 엄청나 보이는 머신이다!\n박사님이 연구에 사용하시는 걸까?$
+EN: It's a serious-looking machine.\nThe PROF must use this for research.$
+
+## LittlerootTown_ProfessorBirchsLab_Text_PCUsedForResearch | data/maps/LittlerootTown_ProfessorBirchsLab/scripts.inc:808 | px=105
+KO: 연구에 사용되고 있는 PC다!\n... 만지지는 말자$
+EN: It's a PC used for research.\nBetter not mess around with it.$
+
+## LittlerootTown_ProfessorBirchsLab_Text_CrammedWithBooksOnPokemon | data/maps/LittlerootTown_ProfessorBirchsLab/scripts.inc:812 | px=70
+KO: 포켓몬에 대해 적힌\n책이 가득 있다!$
+EN: It's crammed with books on POKéMON.$
+
+## MahoganyTown_Gym_Text_GymStatue | data/maps/MahoganyTown_Gym_hns/scripts.inc:19 | px=83
+KO: 황토마을 포켓몬체육관$
+EN: MAHOGANY TOWN POKéMON GYM$
+
+## MahoganyTown_Gym_Text_GymStatueCertified | data/maps/MahoganyTown_Gym_hns/scripts.inc:22 | px=83
+KO: 황토마을 포켓몬체육관\p체육관 관장 류옹\n인정 트레이너!\l{PLAYER}$
+EN: MAHOGANY TOWN POKéMON GYM\pPRYCE'S CERTIFIED TRAINERS:\n{PLAYER}$
+
+## MahoganyTown_Gym_Text_PryceIntro | data/maps/MahoganyTown_Gym_hns/scripts.inc:126 | px=119
+KO: 류옹: 포켓몬도 사람도\n살다 보면 여러 일을 겪게 되지.\p나도 여러 가지\n괴로운 일을 맛보았다.\p인생의 선배로서\n그것을 가르쳐주겠다.\p자네가 태어나기 전부터\n포켓몬과 함께 지낸 내가\l그리 간단히 지지는 않을 것이다.\p겨울의 류옹이라 불리는\n그 실력을 보여주겠다.$
+EN: POKéMON have many experiences\nin their lives, just like we do.\pI, too, have seen and suffered\nmuch in my life.\pSince I am your elder, let me\nshow you what I mean.\pI have been with POKéMON since\nbefore you were born.\pI do not lose easily.\pI, PRYCE--the winter trainer--\nshall demonstrate my power!$
+
+## MahoganyTown_Gym_Text_PryceImpressed | data/maps/MahoganyTown_Gym_hns/scripts.inc:139 | px=92
+KO: 류옹: 음음\n훌륭한 시합이었다.\p그 강한 마음이 있다면\n무슨 일이 있어도\l이겨낼 수 있을 터\p움!\n이 배지를 가지고 가거라.$
+EN: Ah, I am impressed by your\nprowess.\pWith your strong will, I know you\nwill overcome all life's obstacles.\pYou are worthy of this BADGE!$
+
+## MahoganyTown_Gym_Text_ReceivedBadge | data/maps/MahoganyTown_Gym_hns/scripts.inc:148 | px=85
+KO: {PLAYER}{K_EUNNEUN} 류옹에게\n아이스배지를 받았다!$
+EN: {PLAYER} received GLACIERBADGE.$
+
+## MahoganyTown_Gym_Text_GlacierBadgeSpeech | data/maps/MahoganyTown_Gym_hns/scripts.inc:152 | px=127
+KO: 류옹: 그것을 지니고 있으면\n거친 소용돌이 위를 지날 수 있는\l바다회오리라는 기술을 쓸 수 있다.\p그리고 이것은\n내가 주는 선물이다.$
+EN: That BADGE will raise the SPECIAL\nATTACK of POKéMON.\pIt also lets your POKéMON use\nWHIRLPOOL to get across\lreal whirlpools.\pAnd this… This is a gift from me!$
+
+## MahoganyTown_Gym_Text_HailSpeech | data/maps/MahoganyTown_Gym_hns/scripts.inc:159 | px=112
+KO: 그것은 싸라기눈이다.\p5턴 동안 매 턴 데미지를 준다.\p그야말로 겨울의 혹독함을\n느끼게 하는 기술이지.$
+EN: That TM contains HAIL.\pIt inflicts damage every\nturn for 5 turns.\pIt demonstrates the harshness\nof winter.$
+
+## MahoganyTown_Gym_Text_CherishPokemon | data/maps/MahoganyTown_Gym_hns/scripts.inc:165 | px=94
+KO: 류옹: 얼음과 눈이 녹으면\n봄이 온다...\p자네는 이제부터 오랫동안\n포켓몬과 함께 있게 된다.\l그 점을 소중히 여겨라$
+EN: When the ice and snow melt,\nspring arrives.\pYou and your POKéMON will be\ntogether for many years to come.\pCherish your time together!$
+
+## MahoganyTown_Gym_Text_Guide | data/maps/MahoganyTown_Gym_hns/scripts.inc:189 | px=127
+KO: 류옹은 약 50년 동안\n포켓몬을 단련해 온 베테랑이지.\p네가 무엇을 꺼내든 상대할 수 있는\n탄탄한 포켓몬들을 갖추고 있어.\p불꽃타입으로 시작하면 좋겠지만\n비를 조심하거라!$
+EN: PRYCE is a veteran who has\ntrained POKéMON for some 50 years.\pHe's got a solid lineup of\nPOKéMON to cover whatever\lyou bring his way.\pFire is a good place to start,\nbut watch out for the rain!$
+
+## MahoganyTown_Gym_Text_GuideWin | data/maps/MahoganyTown_Gym_hns/scripts.inc:197 | px=75
+KO: 류옹님도 대단하지만\n이긴 너도 대단했다!\p나이를 뛰어넘은\n뜨거운 배틀이었다!$
+EN: PRYCE is something, but you're\nsomething else!\pThat was a hot battle that\nbridged the generation gap!$
+
+## MahoganyTown_Gym_Text_BoarderRonaldSeen | data/maps/MahoganyTown_Gym_hns/scripts.inc:203 | px=85
+KO: 네 포켓몬을 얼려서\n꼼짝도 못 하게 해주지!$
+EN: I'll freeze your POKéMON,\nso you can't do a thing!$
+
+## MahoganyTown_Gym_Text_BoarderRonaldBeaten | data/maps/MahoganyTown_Gym_hns/scripts.inc:207 | px=79
+KO: 제길. 꼼짝도 못 했어.$
+EN: Darn. I couldn't do a thing.$
+
+## MahoganyTown_Gym_Text_BoarderRonaldAfter | data/maps/MahoganyTown_Gym_hns/scripts.inc:210 | px=111
+KO: 얼어 있는 동안에도 쓸 수 있는\n기술이 있다고 하더군.$
+EN: I think there's a move a\nPOKéMON can use while it's\lfrozen.$
+
+## MahoganyTown_Gym_Text_BoarderBradSeen | data/maps/MahoganyTown_Gym_hns/scripts.inc:214 | px=116
+KO: 이 황토체육관은\n미끌미끌 미끄러져서 재미있지?\p그렇다고 우리가\n놀고 있는 것은 아니지!$
+EN: This GYM has a slippery floor.\pIt's fun, isn't it?\pBut hey--we're not playing\ngames here!$
+
+## MahoganyTown_Gym_Text_BoarderBradBeaten | data/maps/MahoganyTown_Gym_hns/scripts.inc:220 | px=86
+KO: 우리가 얼마나 진지한지\n조금은 알아주었는가?$
+EN: Do you see how serious we are?$
+
+## MahoganyTown_Gym_Text_BoarderBradAfter | data/maps/MahoganyTown_Gym_hns/scripts.inc:224 | px=120
+KO: 이 체육관은 좋아\n언제든지 포켓몬과 함께\l미끄럼을 타며 지낼 수 있으니까!$
+EN: This GYM is great.\nI love boarding with my\lPOKéMON!$
+
+## MahoganyTown_Gym_Text_BoarderDouglasSeen | data/maps/MahoganyTown_Gym_hns/scripts.inc:229 | px=85
+KO: 나는 류옹님의 강함\n그 비밀을 알고 있단다!$
+EN: I know PRYCE's secret.$
+
+## MahoganyTown_Gym_Text_BoarderDouglasBeaten | data/maps/MahoganyTown_Gym_hns/scripts.inc:233 | px=70
+KO: 어쩔 수 없군\n비밀을 가르쳐 주마$
+EN: OK. I'll tell you PRYCE's secret.$
+
+## MahoganyTown_Gym_Text_BoarderDouglasAfter | data/maps/MahoganyTown_Gym_hns/scripts.inc:237 | px=105
+KO: 류옹이 강한 비결...\p매일 폭포 아래에서 명상하며\n몸과 마음을 단련하신대.$
+EN: The secret behind PRYCE's power…\pHe meditates under a waterfall\ndaily to strengthen his mind\land body.$
+
+## MahoganyTown_Gym_Text_SkierRoxanneSeen | data/maps/MahoganyTown_Gym_hns/scripts.inc:242 | px=105
+KO: 체육관 관장인 류옹님을\n만나고 싶다면 잘 생각해보고\l미끄러져야 해!$
+EN: To get to PRYCE, our GYM LEADER,\nyou need to think before you skate.$
+
+## MahoganyTown_Gym_Text_SkierRoxanneBeaten | data/maps/MahoganyTown_Gym_hns/scripts.inc:247 | px=114
+KO: 에이-\n스키였다면 지지 않았을 텐데...$
+EN: I wouldn't lose to you in skiing!$
+
+## MahoganyTown_Gym_Text_SkierRoxanneAfter | data/maps/MahoganyTown_Gym_hns/scripts.inc:251 | px=119
+KO: 잘 미끄러지지 않으면\n가고 싶은 곳에 가지 못하는 것이\l이 체육관의 즐거움이야$
+EN: If you don't skate with precision,\nyou won't get far in this GYM.$
+
+## MahoganyTown_Gym_Text_SkierClarissaSeen | data/maps/MahoganyTown_Gym_hns/scripts.inc:256 | px=93
+KO: 보라! 화려한 스키 자국!!$
+EN: Check out my parallel turn!$
+
+## MahoganyTown_Gym_Text_SkierClarissaBeaten | data/maps/MahoganyTown_Gym_hns/scripts.inc:259 | px=89
+KO: 아앙!\n놀라서 엉덩방아 찧었어.$
+EN: No! You made me wipe out!$
+
+## MahoganyTown_Gym_Text_SkierClarissaAfter | data/maps/MahoganyTown_Gym_hns/scripts.inc:263 | px=81
+KO: 포켓몬 승부인데\n스키 실력을 자랑했네.$
+EN: I shouldn't have been bragging\nabout my skiing…$
+
+## MahoganyRedGyaradosHouse_Text_BlackBelt | data/maps/MahoganyTown_House1_hns/scripts.inc:20 | px=130
+KO: 빨간 갸라도스가\n분노의 호수에 나타난 것 같다!\p저 호수에 갸라도스가\n있다는 것만으로도 희한한 일인데...$
+EN: I heard that a red GYARADOS appeared\nat the LAKE.\pThat's odd, since even ordinary\nGYARADOS are rare in that lake…$
+
+## MahoganyRedGyaradosHouse_Text_Teacher | data/maps/MahoganyTown_House1_hns/scripts.inc:26 | px=100
+KO: 내가 좋아하는 라디오방송?\n으-음 포켓몬 뮤직이려나$
+EN: My favorite radio program? I'd say\nPOKéMON MUSIC.$
+
+## MahoganyRedGyaradosHouse_Text_Teacher_Rockets | data/maps/MahoganyTown_House1_hns/scripts.inc:30 | px=103
+KO: 최근에 라디오에서\n웃음소리가 들려오고 있어...\l왠지 기분 나빠.$
+EN: I've been hearing laughter on the\nradio…\pIt's creepy.$
+
+## MahoganyTown_PokemonCenter_Text_PokefanM | data/maps/MahoganyTown_PokemonCenter_hns/scripts.inc:21 | px=111
+KO: 뭐야 뭐야\n로켓단 부활한 거냐?\p분노의 호수에서\n검은 복장을 한 녀석을 봤는데.$
+EN: What's this? TEAM ROCKET has come\nback?\pI saw some men in black at LAKE OF\nRAGE…$
+
+## MahoganyTown_PokemonCenter_Text_Youngster | data/maps/MahoganyTown_PokemonCenter_hns/scripts.inc:27 | px=108
+KO: 나는 진화캔슬을 사용해서\n먼저 기술을 배우게 한 다음에\l포켓몬을 키우고 있어$
+EN: I stop my POKéMON from evolving too\nearly.\pI make them learn certain moves\nbefore I let them evolve.$
+
+## MahoganyTown_PokemonCenter_Text_CooltrainerF | data/maps/MahoganyTown_PokemonCenter_hns/scripts.inc:32 | px=92
+KO: 포켓몬은 진화하면\n강하게 되지만\l기술을 배우는 건 느려져.$
+EN: POKéMON do become stronger when they\nevolve,\pbut they also learn moves more\nslowly.$
+
+## MahoganyTown_Shop_Text_Granny | data/maps/MahoganyTown_Shop_hns/scripts.inc:230 | px=73
+KO: 다음에 다시 오너라.\n가게는... 지금은\l문을 닫았단다.$
+EN: Please come back another time.\nThe store is... closed\lright now.$
+
+## MahoganyMart1F_Text_Pharmacist_Lance | data/maps/MahoganyTown_Shop_hns/scripts.inc:235 | px=86
+KO: 로켓단이 우리 지하실을\n빼앗아 버렸어!$
+EN: ROCKETS have hijacked my basement!$
+
+## MahoganyMart1F_Text_Lance_HyperBeam | data/maps/MahoganyTown_Shop_hns/scripts.inc:249 | px=81
+KO: 목호: 망나뇽 파괴광선$
+EN: LANCE: DRAGONITE, HYPER BEAM.$
+
+## MahoganyMart1F_Text_Lance_Radio | data/maps/MahoganyTown_Shop_hns/scripts.inc:252 | px=121
+KO: 왜 이렇게 늦었어 {PLAYER}{K_AYA}?\p생각대로 그 이상한 전파는\n이곳에서 나오고 있군.$
+EN: What took you, {PLAYER}?\pJust as we thought, that strange\nradio signal is coming from here.$
+
+## MahoganyMart1F_Text_Lance_Stairs | data/maps/MahoganyTown_Shop_hns/scripts.inc:257 | px=67
+KO: 계단을 찾아내다니\n잘했다 망나뇽!$
+EN: Excellent work finding the stairs,\nDRAGONITE!$
+
+## MahoganyMart1F_Text_Lance_SplitUp | data/maps/MahoganyTown_Shop_hns/scripts.inc:261 | px=90
+KO: 목호: {PLAYER}!\n나뉘어서 안을 살펴보자!\l내가 먼저 갈게!$
+EN: LANCE: {PLAYER}, we should split up\nto check this place.\pI'll go first.$
+
+## MahoganyTown_Text_RageCandyBarMerchantTryOne | data/maps/Mahoganytown_hns/scripts.inc:250 | px=94
+KO: 잠깐잠깐!\p황토마을에 왔으면\n분노의호두과자를 사는 게\l여행의 상식이란 것이지.\p지금이라면 겨우 300원!\n어때? 살 거지?$
+EN: Hiya, kid!\pI see you're new in MAHOGANY TOWN.\pSince you're new, you should try a\nyummy RAGECANDYBAR!\pRight now, it can be yours for just\n¥300! Want one?$
+
+## MahoganyTown_Text_RageCandyBarMerchantSavorIt | data/maps/Mahoganytown_hns/scripts.inc:258 | px=93
+KO: 그럼 천천히 맛을 보거라!$
+EN: Good! Savor it!$
+
+## MahoganyTown_Text_RageCandyBarMerchantNotEnoughMoney | data/maps/Mahoganytown_hns/scripts.inc:261 | px=62
+KO: 돈이 부족하구나.$
+EN: You don't have enough money.$
+
+## MahoganyTown_Text_RageCandyBarMerchantRefused | data/maps/Mahoganytown_hns/scripts.inc:264 | px=36
+KO: 아 그래...$
+EN: Oh, fine then…$
+
+## MahoganyTown_Text_RageCandyBarMerchantSoldOut | data/maps/Mahoganytown_hns/scripts.inc:267 | px=105
+KO: 분노의호두과자는 다 팔렸다.\p짐을 싸고 있으니\n귀찮게 하지 마라 꼬마야.$
+EN: RAGECANDYBAR's sold out.\pI'm packing up. Don't bother me,\nkiddo.$
+
+## MahoganyTown_Text_Gramps | data/maps/Mahoganytown_hns/scripts.inc:272 | px=105
+KO: 너도 호수에 가서\n갸라도스의 춤을 보려는 거냐$
+EN: Are you off to see the GYARADOS\nrampage at the LAKE?$
+
+## MahoganyTown_Text_GrampsClearedRocketHideout | data/maps/Mahoganytown_hns/scripts.inc:276 | px=94
+KO: 분노의 호수 말인데\n잉어킹이 돌아왔다는구나.\p이걸로 호수 부근의\n낚시꾼도 즐거워하겠구먼.$
+EN: MAGIKARP have returned to LAKE\nOF RAGE.\pThat should be good news for the\nanglers there.$
+
+## MahoganyTown_Text_Fisher | data/maps/Mahoganytown_hns/scripts.inc:282 | px=97
+KO: 이봐 이봐 애써서 왔잖아.\n천천히 관광이나 하거라.\p지금 북쪽에 있는\n분노의 호수가 볼만하단다.$
+EN: Since you came this far, take the\ntime to do some sightseeing.\pYou should head north and check\nout LAKE OF RAGE right now.$
+
+## MahoganyTown_Text_Lass | data/maps/Mahoganytown_hns/scripts.inc:288 | px=100
+KO: 할머니 가게에 가 봐.\n다른 곳에서는 구할 수 없는\l물건을 팔고 있거든.$
+EN: Visit Grandma's shop. She sells\nstuff that nobody else has.$
+
+## MahoganyTown_Text_Sign | data/maps/Mahoganytown_hns/scripts.inc:293 | px=97
+KO: 여기는 황토마을\n닌자의 마을에 어서 오세요$
+EN: MAHOGANY TOWN\pWelcome to the Home of the Ninja$
+
+## MahoganyTown_Text_RagecandybarSign | data/maps/Mahoganytown_hns/scripts.inc:297 | px=95
+KO: 황토마을에 왔다면\n명물 “분노의호두과자”!!$
+EN: While visiting MAHOGANY TOWN, try\na RAGECANDYBAR!$
+
+## MahoganyTown_Text_GymSign | data/maps/Mahoganytown_hns/scripts.inc:301 | px=113
+KO: 황토마을 포켓몬체육관\n관장 류옹\l겨울의 혹독함을 가르쳐주는 자$
+EN: MAHOGANY TOWN POKéMON GYM\pLEADER: PRYCE\pThe Teacher of Winter's Harshness$
+
+## ElmPhoneRadioTowerRocketTakeoverText | data/maps/Mahoganytown_hns/scripts.inc:306 | px=129
+KO: 공박사: {PLAYER}{KUN}!\n요즘 좀 어떤가?\p아니 어쩐지 라디오방송이 이상해서\n신경이 쓰여서 전화했단다.\p음 라디오를 들으면 로켓단이…\n뭐 어쩌고 하는 이야기가 들려온다.\p{PLAYER}{KUN}!\n뭔가 모르겠느냐?\p아니면 혹시\n로켓단이 부활했다든가?\l그런 일은 없는가…\p이상한 전화를 해서 미안하구나.\n그럼 조심하거라!$
+EN: PROF.ELM: {PLAYER}, how are\nthings going?\pI called because something weird\nis happening with the radio\lbroadcasts.\pThey were talking about TEAM\nROCKET.\p{PLAYER}, do you know anything\nabout it?\pMaybe TEAM ROCKET has returned.\nNo, that just can't be true.\pSorry to bug you.\nTake care!$
+
+## MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner | data/maps/MauvilleCity_GameCorner/scripts.inc:946 | px=86
+KO: 이곳은 게임코너입니다.$
+EN: This is the GAME CORNER.$
+
+## MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins | data/maps/MauvilleCity_GameCorner/scripts.inc:949 | px=78
+KO: 게임용 동전 말이죠?\p어머? 동전을 넣는\n동전케이스가 없네요.$
+EN: Okay, you wanted some COINS for\nthe games?\pBut you don't have a COIN CASE for\nstowing the COINS.$
+
+## MauvilleCity_GameCorner_Text_WereYouLookingForCoins | data/maps/MauvilleCity_GameCorner/scripts.inc:954 | px=103
+KO: 코인을 찾으시나요?\p코인 50개에 500원입니다.\n구입하시겠습니까?$
+EN: Were you looking for COINS?\pIt's ¥500 for 50 COINS.\nWould you like some?$
+
+## MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins | data/maps/MauvilleCity_GameCorner/scripts.inc:959 | px=102
+KO: 네 감사합니다!\n동전입니다! 여기 있습니다!$
+EN: Thank you very much!\nHere are your COINS!$
+
+## MauvilleCity_GameCorner_Text_DontHaveEnoughMoneyFor50 | data/maps/MauvilleCity_GameCorner/scripts.inc:963 | px=98
+KO: 앗... 코인을 사기에는\n돈이 부족하신 것 같네요...\p500원 이상을 가지고\n다시 찾아와 주세요!$
+EN: Um… You don't appear to have\nenough money to buy COINS…\pPlease come back when you have\nat least ¥1000!$
+
+## MauvilleCity_GameCorner_Text_DontHaveEnoughMoney | data/maps/MauvilleCity_GameCorner/scripts.inc:969 | px=114
+KO: 앗... 그만큼의 코인을 사기에는\n돈이 부족하신 것 같네요...$
+EN: Um… You don't appear to have\nenough money for that many COINS…$
+
+## MauvilleCity_GameCorner_Text_NoRoomFor50Coins | data/maps/MauvilleCity_GameCorner/scripts.inc:973 | px=118
+KO: 앗! 코인케이스가 가득 차서\n더는 코인을 살 수 없어요!\p금빛시티 게임코너에서 즐기거나\n코인을 경품과 교환한 다음\l다시 찾아와 주세요!$
+EN: Oh! Your COIN CASE is too full to buy\nany more COINS!\pEnjoy the GOLDENROD GAME CORNER or\nexchange your COINS for prizes before\lcoming back!$
+
+## MauvilleCity_GameCorner_Text_NoRoomForCoins | data/maps/MauvilleCity_GameCorner/scripts.inc:980 | px=101
+KO: 앗? 코인케이스에\n코인을 더 넣을 수 없어요...$
+EN: Oh?\nYour COIN CASE can't fit those COINS...$
+
+## MauvilleCity_GameCorner_Text_DontNeedCoinsThen | data/maps/MauvilleCity_GameCorner/scripts.inc:984 | px=75
+KO: ... 필요 없으시군요!\n그럼 또 와주세요!$
+EN: Oh… You don't need COINS, then?\nGood luck on your adventure!$
+
+## MauvilleCity_GameCorner_Text_ThanksBuyCoins | data/maps/MauvilleCity_GameCorner/scripts.inc:988 | px=125
+KO: 코인을 구입해 주셔서 감사합니다!\n모험에 행운이 함께하길 빌어요!$
+EN: Thank you for buying some COINS!\nGood luck on your adventure!$
+
+## MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes | data/maps/MauvilleCity_GameCorner/scripts.inc:992 | px=117
+KO: 어서 오세요!\p여기서는 게임으로 쌓은 동전을\n마음에 드는 경품과 교환합니다!$
+EN: Welcome.\pYou can exchange your COINS for\nprizes here.$
+
+## MauvilleCity_GameCorner_Text_WhichPrize | data/maps/MauvilleCity_GameCorner/scripts.inc:997 | px=76
+KO: 어느 것이 좋으세요?$
+EN: Which prize would you like?$
+
+## MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX | data/maps/MauvilleCity_GameCorner/scripts.inc:1000 | px=57
+KO: {STR_VAR_1} {STR_VAR_2}{K_EU}로\n괜찮으신 거죠?$
+EN: So your choice is\nthe {STR_VAR_1} {STR_VAR_2}?$
+
+## MauvilleCity_GameCorner_Text_NotEnoughCoins | data/maps/MauvilleCity_GameCorner/scripts.inc:1008 | px=70
+KO: 동전이 모자라네요.$
+EN: You don't have enough COINS.$
+
+## MauvilleCity_GameCorner_Text_OhIsThatSo | data/maps/MauvilleCity_GameCorner/scripts.inc:1016 | px=82
+KO: 어머 그렇군요\n동전 모아서 와주세요!$
+EN: Oh, is that so? \nYou need to save some COINS before\lcoming back here.$
+
+## MauvilleCity_GameCorner_Text_HereYouGo | data/maps/MauvilleCity_GameCorner/scripts.inc:1023 | px=63
+KO: 이것을 받으세요!$
+EN: Here you go!$
+
+## MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase | data/maps/MauvilleCity_GameCorner/scripts.inc:1107 | px=117
+KO: 게임기가 있다!\p동전케이스를 가지고 다시 오자!$
+EN: You can't play if you don't have\na COIN CASE.$
+
+## Alola_Melemele_GetOffBoat_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:668 | px=98
+KO: 알로라제도에 잘 돌아왔어!\p관동 본토로 가고 싶으면\n언제든 다시 찾아와!$
+EN: Welcome back to the ISLES!\pCome back if you'd like to take a trip\nto mainland KANTO!$
+
+## Alola_Melemele_TravelToKanto_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:673 | px=87
+KO: 어이!\p관동 본토로 가고 싶니?$
+EN: Ahoy!\pWould you like to travel to mainland\nKANTO?$
+
+## Alola_Melemele_TravelToKanto_Text_1 | data/maps/MelemeleIsle_hns/scripts.inc:677 | px=55
+KO: 좋아!\n배에 태워주마!$
+EN: Ahoy! Let's get you on board!$
+
+## Alola_Melemele_TravelToKanto_Text_2 | data/maps/MelemeleIsle_hns/scripts.inc:681 | px=108
+KO: 어이!\n출항하고 싶어지면 다시 오렴.$
+EN: Ahoy!\nCome back when you'd like to set sail.$
+
+## Alola_Melemele_Mailbox_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:685 | px=54
+KO: 송호 오의 별장$
+EN: SAMSON OAK's VILLA$
+
+## Alola_Melemele_Melemele_Sign_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:688 | px=98
+KO: 멜레멜레섬에 어서 오세요!$
+EN: Welcome to MELEMELE ISLE!$
+
+## Alola_Melemele_Pokecenter_Sign_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:691 | px=91
+KO: 멜레멜레섬 포켓몬센터에\n오신 것을 환영합니다!\p알로라제도의 유일한\n포켓몬센터입니다\p섬 곳곳의 벤치에서도\n쉴 수 있습니다$
+EN: Welcome to the MELEMELE ISLE\nPOKéMON CENTER!\pThis is the only POKéMON CENTER on the\nALOLA ISLES but you can rest on\lbenches around the ISLES.$
+
+## Alola_Melemele_MelemeleMart_Sign_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:699 | px=83
+KO: 멜레멜레섬 프렌들리숍$
+EN: MELEMELE ISLE MART$
+
+## Alola_Melemele_SamsonOak_Trigger_Beginning_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:705 | px=28
+KO: 알로라!$
+EN: ALOLA!$
+
+## Alola_Melemele_SamsonOak_Trigger_Beginning_Text_1 | data/maps/MelemeleIsle_hns/scripts.inc:708 | px=90
+KO: 알로라제도에 잘 왔구나!$
+EN: Welcome to the ALOLA ISLES!$
+
+## Alola_Melemele_SamsonOak_Trigger_Beginning_Text_2 | data/maps/MelemeleIsle_hns/scripts.inc:711 | px=62
+KO: 난 송호 오.\n포켓몬 연구가지.\p넌 이름이 뭐니?$
+EN: My name is SAMSON OAK!\nI'm a POKéMON PROFESSOR.\pWhat's your name?$
+
+## Alola_Melemele_SamsonOak_Trigger_Beginning_Text_3 | data/maps/MelemeleIsle_hns/scripts.inc:716 | px=132
+KO: 아 {PLAYER}.\n좋은 이름이구나!\p관동지방에 있는 내 사촌\n오박사를 알고 있을지도 모르겠구나.\p마을을 안내해 주마!$
+EN: Ah, {PLAYER}.\nA fine name!\pYou may know my cousin, PROFESSOR OAK,\nfrom the KANTO region.\pLet me show you to town!$
+
+## Alola_Melemele_SamsonOak_Trigger_Beginning_Text_4 | data/maps/MelemeleIsle_hns/scripts.inc:723 | px=127
+KO: 여기가 이 제도의 중심 마을이란다.\p알로라지방의 하우올리시티와\n신기할 정도로 닮았지...\p{PAUSE 30}생각해 보면...\p섬 전체가 멜레멜레섬을\n떠올리게 하는구나...$
+EN: This is the main town on these islands.\pIt's eerily similar to HAU'OLI CITY in\nALOLA… {PAUSE 30}And when I think about it…\pThis whole island reminds me of MELEMELE\nISLAND…$
+
+## Alola_Melemele_SamsonOak_Trigger_Beginning_Text_5 | data/maps/MelemeleIsle_hns/scripts.inc:731 | px=121
+KO: 아무튼!\p난 지방에 따라 모습이 달라지는\n포켓몬을 연구하고 있단다!\p알로라지방에서 돌아오던 중에\n우연히 이 제도를 발견했지...\p놀랍게도 알로라에서 본 포켓몬이\n이곳에도 많이 있더구나.\p그래서 이름을 붙였지...\n{PAUSE 30}알로라제도라고!$
+EN: Well, anyways!\pI research variations of POKéMON that \ncan be found in different regions!\pOn my way back from the ALOLA region,\nI stumbled across these isles…\pSurprisingly, many of the POKéMON I saw\nin ALOLA were here as well, so I've\lcalled this place… {PAUSE 30}the ALOLA ISLES!$
+
+## Alola_Melemele_SamsonOak_Trigger_Beginning_Text_6 | data/maps/MelemeleIsle_hns/scripts.inc:742 | px=133
+KO: 나도 이제 막 도착해서\n아직 제도를 다 둘러보지는 못했어...\p{PAUSE 30}알로라의 리전폼이\n모두 이곳에도 있는지 궁금하구나.\p혹시 발견하면 섬 동쪽에 있는\n내 별장으로 와서 보여주렴!\p아 참. 오는 길에\n섬도 마음껏 둘러보거라!\p그럼 거기서 보자!$
+EN: Now I haven't completely explored the\nISLES yet… {PAUSE 30}I just landed here myself.\pI'd like to know if all of the variants\nnative to ALOLA are here.\pIf you happen to come across any,\nplease come by my villa on the east side\lof the ISLE and show them to me!\pOh. And feel free to explore the ISLE\nwhile on your way!\pSee you there!$
+
+## Alola_Melemele_NeedToTalkToSamsonOak_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:753 | px=133
+KO: 송호 오가 별장에서 기다리고 있다...\p{PAUSE 30}너무 오래 기다리게 하지는 말자!$
+EN: SAMSON is waiting for you at his villa…\n{PAUSE 30}best not make him wait too long!$
+
+## Alola_Melemele_TotemBattle_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:757 | px=28
+KO: 리이이!$
+EN: Leee!$
+
+## Alola_Melemele_TotemBattle_Text_1 | data/maps/MelemeleIsle_hns/scripts.inc:760 | px=98
+KO: 주인 리피아를 쓰러뜨렸다!\n어디론가 달아나 버렸다...$
+EN: Totem LEAFEON was defeated!\nIt scampered off somewhere…$
+
+## Alola_Melemele_TotemBattle_Text_2 | data/maps/MelemeleIsle_hns/scripts.inc:764 | px=28
+KO: 래애애!$
+EN: Thhhh!$
+
+## Alola_Melemele_TotemBattle_Text_3 | data/maps/MelemeleIsle_hns/scripts.inc:767 | px=98
+KO: 주인 레트라를 쓰러뜨렸다!\n어디론가 달아나 버렸다...$
+EN: Totem RATICATE was defeated!\nIt scampered off somewhere…$
+
+## Alola_Melemele_Totem_sign_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:776 | px=108
+KO: 기둥에서 강한 힘이\n뿜어져 나오고 있다...\p기둥을 만져서\n다른 섬으로 이동하겠습니까?$
+EN: The totem is emanating a strong\nenergy…\pTouch the totem to teleport to another\nIsle?$
+
+## Alola_Melemele_Totem_sign_Text_1 | data/maps/MelemeleIsle_hns/scripts.inc:782 | px=40
+KO: 멜레멜레섬$
+EN: MELEMELE ISLE$
+
+## Alola_Melemele_Totem_sign_Text_2 | data/maps/MelemeleIsle_hns/scripts.inc:785 | px=32
+KO: 아칼라섬$
+EN: AKALA ISLE$
+
+## Alola_Melemele_Totem_sign_Text_3 | data/maps/MelemeleIsle_hns/scripts.inc:788 | px=40
+KO: 울라울라섬$
+EN: ULA'ULA ISLE$
+
+## Alola_Melemele_Totem_sign_Text_4 | data/maps/MelemeleIsle_hns/scripts.inc:791 | px=24
+KO: 포니섬$
+EN: PONI ISLE$
+
+## Alola_Melemele_Totem_sign_Text_5 | data/maps/MelemeleIsle_hns/scripts.inc:794 | px=16
+KO: 취소$
+EN: Cancel$
+
+## Alola_Melemele_Totem_sign_Text_6 | data/maps/MelemeleIsle_hns/scripts.inc:797 | px=98
+KO: 신비한 기둥이 서 있다.\n힘이 뿜어져 나오고 있다...$
+EN: A strange totem stands here,\npower is emanating from it…$
+
+## Alola_Melemele_BattleVsTapuKoko_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:801 | px=36
+KO: 꼬꼬꼬꼬!$
+EN: Ko-Ko-Kooo!$
+
+## Alola_Melemele_TrainerBattleSwimmer_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:804 | px=109
+KO: 이 제도는 바닷물이 따뜻하네!$
+EN: The waters are warm here by the ISLES!$
+
+## Alola_Melemele_TrainerBattleSwimmer_Text_1 | data/maps/MelemeleIsle_hns/scripts.inc:807 | px=87
+KO: 육지에 올라가서\n잠시 몸을 말려야겠어...$
+EN: Maybe I should dry off on land for\na bit…$
+
+## Alola_Melemele_TrainerBattleSwimmer_Text_2 | data/maps/MelemeleIsle_hns/scripts.inc:811 | px=108
+KO: 물속에는 멋진 포켓몬이 많아.\n여러 낚싯대를 써봐!$
+EN: There are plenty of neat POKéMON in\nthe water, try all your fishing rods!$
+
+## Alola_Melemele_Bugcatcher_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:815 | px=117
+KO: 알로라제도의 벌레포켓몬은\n관동의 벌레포켓몬보다 훨씬 커!$
+EN: The bug POKéMON on the ALOLA ISLES\nare much bigger than those in KANTO!$
+
+## Alola_Melemele_camper_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:819 | px=102
+KO: 내가 좋아하는 고양이포켓몬\n나옹의 리전폼을 보려고\l관동에서 여기까지 왔어!$
+EN: I traveled all the way from KANTO to see\na variant of my favorite cat POKéMON,\lMEOWTH!$
+
+## Alola_Melemele_Picnicker_Text_0 | data/maps/MelemeleIsle_hns/scripts.inc:824 | px=105
+KO: 이 제도에는 특이한 포켓몬이\n가득하네!\p전부 잡으려면 몬스터볼을\n많이 준비해야겠어!$
+EN: These ISLES are chock full of unique\nPOKéMON!\pI need to stock up on POKé BALLS so I\ncan catch them all!$
+
+## Alola_Pokemart_Cook_Text_0 | data/maps/Melemele_House_2_hns/scripts.inc:41 | px=114
+KO: 여기 말라사다는 맛있네요.\n알로라지방의 원조와 똑같아요!$
+EN: The MALASADAS here are delicious.\nJust like the real ones in ALOLA!$
+
+## Alola_Pokemart_BaldMan_Text_0 | data/maps/Melemele_House_2_hns/scripts.inc:45 | px=82
+KO: 선크림을 찾고 있어요!\p이 제도는 햇볕이\n훨씬 강하네요!$
+EN: I'm looking for some sunscreen!\pIt's sunnier here on the ISLES!$
+
+## Melemele_House3_Woman_Text_0 | data/maps/Melemele_House_3_hns/scripts.inc:21 | px=122
+KO: 이곳의 섬 생활은 정말 평화로워!\p관동에 사는 손주들도\n배를 타고 금방 만나러 갈 수 있어\l참 좋단다!$
+EN: Island life here is so peaceful!\pAnd it's nice that my grandkids are just\na quick boat ride away in KANTO!$
+
+## Melemele_House3_Man_Text_0 | data/maps/Melemele_House_3_hns/scripts.inc:27 | px=114
+KO: 에잇 관광객들 같으니!\p부동산 중개인은\n조용한 곳이라고 했는데...\p알로라지방까지 가는 것보다\n여기로 오는 게 더 싼 모양이군.$
+EN: Dang tourists!\pMy realtor said this place would be\nquiet… but I guess its cheaper to \ltravel here than all the way to ALOLA.$
+
+## Melemele_House4_Man_Text_0 | data/maps/Melemele_House_4_hns/scripts.inc:21 | px=112
+KO: 알로라제도로 휴가를 왔어!\p알로라지방과 똑같은데\n관동에서는 더 가깝거든!\p여행 경비를 정말 많이 아꼈지!$
+EN: We're vacationing on the ALOLA ISLES!\pIt's just like the ALOLA region,\nbut closer to KANTO!\pI saved so much on travel expenses!$
+
+## Melemele_House4_Woman_Text_0 | data/maps/Melemele_House_4_hns/scripts.inc:27 | px=97
+KO: 남자친구가 알로라에\n간다고 했는데...\p난 알로라지방인 줄 알았지\n관동 앞바다의 작은 제도를\l말하는 줄은 몰랐어.$
+EN: My boyfriend told me we were going to\nALOLA…\pI had assumed it would be the ALOLA\nregion, not the small isles off the\lcoast of KANTO.$
+
+## Melemele_House5_Mom_Text_0 | data/maps/Melemele_House_5_hns/scripts.inc:44 | px=113
+KO: 아들 영태와 함께\n알로라지방으로 이사할까 해요.\p이 제도에서 미리\n분위기를 맛보는 중이죠!$
+EN: I'm thinking of moving to the ALOLA\nregion with my son, ELIO.\pWe're just getting a little taste here\non the ISLES!$
+
+## Melemele_House5_Son_Text_0 | data/maps/Melemele_House_5_hns/scripts.inc:50 | px=126
+KO: 헤헤... 술래잡기는 정말 재미있어!$
+EN: Hehe... tag is so fun!$
+
+## Melemele_House5_Son_Text_1 | data/maps/Melemele_House_5_hns/scripts.inc:53 | px=62
+KO: 나옹! 날 잡아봐!$
+EN: Try to catch me MEOWTH!$
+
+## Melemele_House5_Cat_Text_0 | data/maps/Melemele_House_5_hns/scripts.inc:56 | px=60
+KO: 냐아아아아옹!!!$
+EN: Mwaaawwwrrrrrrrr!!!$
+
+## Melemele_House6_Hiker_Text_0 | data/maps/Melemele_House_6_hns/scripts.inc:21 | px=113
+KO: 아들과 함께 자연을 탐험하려고\n이곳을 샀는데...\p아들은 게임보이 어드밴스만\n하고 싶어 하지 뭐니.$
+EN: I bought this place so that my son\nand I could explore the outdoors…\pAll he wants to do is play on that\nGame Boy Advance.$
+
+## Melemele_House6_GameboyKid_Text_0 | data/maps/Melemele_House_6_hns/scripts.inc:27 | px=125
+KO: 게임보이 어드밴스로\n알로라지방을 탐험하는 게임을 해!\p진짜하고 똑같다니까.\p팬토노미가 만든\n울트라 이클립스라는 게임이야!\p하하 이것 봐!\n얼음 같은 음번을 타고 있어!$
+EN: I have a game on my Game Boy Advance\nthat lets me explore the ALOLA Region!\pIt's just like the real thing.\pIt's called ULTRA ECLIPSE,\nby PHANTONOMY!\pHaha, look!\nI'm riding an icy NOIVERN!$
+
+## Alola_Melemele_Pokecenter_Text_Swimmer | data/maps/Melemele_House_hns/scripts.inc:19 | px=101
+KO: 아 이 섬들은\n구분하기가 너무 어려워!\p언제나 헷갈린다니까!\p이 지도가 있어서 다행이야!$
+
+## Alola_Melemele_Pokecenter_AceTrainer_Text_0 | data/maps/Melemele_House_hns/scripts.inc:72 | px=94
+KO: 여기에는 특이한 포켓몬이\n정말 많구나!\l전부 잡아주겠어!$
+EN: There are so many unique POKéMON here!\nI'm gonna catch 'em all!$
+
+## Alola_Melemele_Pokecenter_BugCatcher_Text_0 | data/maps/Melemele_House_hns/scripts.inc:77 | px=131
+KO: 이 제도에서 처음 보는\n포켓몬들을 발견했어!\p여기 있는 새 친구 꼬렛처럼 말이야!$
+EN: I found some brand new POKéMON\nhere on the ISLES!\pLike my new friend RATTATA here!$
+
+## Alola_Melemele_Pokecenter_Grubbin_Text_0 | data/maps/Melemele_House_hns/scripts.inc:82 | px=28
+KO: 꼬르르!$
+EN: Grrr!$
+
+## Alola_Melemele_Pokecenter_Jessica_Text_WantToTrade | data/maps/Melemele_House_hns/scripts.inc:153 | px=89
+KO: 이곳의 {STR_VAR_2}{K_EUNNEUN}\n본토의 포켓몬과는 달라.\p내 {STR_VAR_2}{K_WAGWA}\n교환하지 않을래?$
+EN: The {STR_VAR_2} out here aren't like\nthe ones on the mainland.\pWant to trade for my {STR_VAR_2}?$
+
+## Alola_Melemele_Pokecenter_Jessica_Text_TakeCare | data/maps/Melemele_House_hns/scripts.inc:159 | px=58
+KO: 고마워!\nTORY 잘 지내!$
+EN: Thanks!\nTORY, you take care!$
+
+## Alola_Melemele_Pokecenter_Jessica_Text_DeclineTrade | data/maps/Melemele_House_hns/scripts.inc:163 | px=76
+KO: 바꿔주지 않는 거야?\n쳇 실망했어...$
+EN: You don't want to trade? Aww...$
+
+## Alola_Melemele_Pokecenter_Jessica_Text_TradeCompleted | data/maps/Melemele_House_hns/scripts.inc:167 | px=85
+KO: 야아! 나랑 바꾼 TORY\n잘 지내?$
+EN: Hi, how's my old TORY doing?$
+
+## Alola_Melemele_Pokecenter_Map_Text_0 | data/maps/Melemele_House_hns/scripts.inc:171 | px=75
+KO: {PLAYER}{K_EUNNEUN}\n알로라제도의 지도를\l자세히 들여다봤다.$
+
+## Alola_Melemele_SamsonOakVillaIntro_Trigger_Text_0 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:543 | px=77
+KO: 알로라! {PLAYER}!$
+EN: Alola, {PLAYER}!$
+
+## Alola_Melemele_SamsonOakVillaIntro_Trigger_Text_1 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:546 | px=129
+KO: 와줘서 기쁘구나!\n내 별장에 어서 오렴!\p이곳에 머물면서 알로라지방을 닮은\n알로라제도를 연구하고 있단다.\p특히 리전폼이라는 현상에\n관심이 있지.$
+EN: I'm glad you're here!\nWelcome to my villa!\pI'm staying here while I research the\nALOLA ISLES for their similarity to\lthe ALOLA region.\pI'm particularly interested in the\nphenomenon of “Regional Variants”.$
+
+## Alola_Melemele_SamsonOakVillaIntro_Trigger_Text_2 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:554 | px=125
+KO: 너라면 믿음직하구나.\p알로라제도 조사를 돕기에\n안성맞춤이겠어!\p섬 곳곳을 둘러보다가\n관동에서 본 포켓몬을 닮은\l포켓몬을 발견하면\l돌아와서 포켓몬 도감을 보여주렴!\p난 이곳에서 네 소식을\n느긋하게 기다리고 있겠네!$
+EN: You seem quite capable.\pYou'd be perfect to help with my survey\nof the ALOLA ISLES!\pExplore all the ISLES have to offer,\nand if you find any familiar POKéMON\lthat resemble those from KANTO…\lcome back and show me your POKéDEX!\pI'll be here patiently waiting to hear\nabout your progress!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_0 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:565 | px=124
+KO: 오오!\n수호신들을 만났구나!\p정말 대단해 {PLAYER}.\p이건 돌아다니다가 주웠단다.\p어디에 쓰는 건지는 잘 모르겠지만\n네가 가져가렴.$
+EN: Wow!\nYou saw the Guardian Dieties!\pIncredible work, {PLAYER}.\pI found this while wandering about.\pI'm not entirely sure what it's for,\nbut you should take it.$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_1 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:573 | px=133
+KO: 수호신들까지 찾아오다니\n알로라제도는 정말 특별한 곳이구나!$
+EN: The ALOLA ISLES must truly be special if\nthe Guardians themselves visited!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_2 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:577 | px=105
+KO: 연구를 도와줘서 고맙다\n{PLAYER}!\p네 덕분에 알로라제도에 대해\n더 많이 알게 됐구나!\p앞으로도 섬들을 탐사하며\n숨겨진 비밀을 모두\l찾아내길 바란다!$
+EN: Thanks for your help with my research,\n{PLAYER}!\pOur understanding of the ALOLA ISLES\nhas greatly improved thanks to you!\pI hope you continue to explore the\nISLES to find all the secrets that\lthey hold!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_3 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:586 | px=89
+KO: 알로라! {PLAYER}!\p제도의 주인 포켓몬을\n모두 쓰러뜨렸다면서?\p정말 대단한 일이구나!\p이제 때가 된 것 같군...\p우리도 한번 승부해 보면\n어떻겠니?$
+EN: Alola {PLAYER}!\pSo you managed to defeat all of the\nTotem POKéMON on the ISLES, did you?\pThat's quite an accomplishment!\pIt's been long enough…\pI think it's about time we had a battle,\ndon't you?$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_4 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:595 | px=82
+KO: 좋아!\n나도 봐주지는 않겠어!$
+EN: Great!\nI won't be taking it easy on you!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_5 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:599 | px=89
+KO: 대단하구나 {PLAYER}!$
+EN: Incredible, {PLAYER}!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_6 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:602 | px=122
+KO: 오오 {PLAYER}!\n정말 강한 트레이너구나!\p이제 이 제도에 대해\n숨겨둔 비밀을 알려줘도 되겠어...\p알로라제도가 알로라지방을\n닮았다고 느낀 건\l나뿐이 아니었던 모양이야...\p수호신 카푸들도\n이 제도를 찾아오고 있단다.\p섬 위로 날아가는 모습을 보거든\n기둥으로 가보렴...\p거기서 너를 기다리고\n있을지도 모르니까!$
+EN: Wow, {PLAYER}!\nYou really are a powerful Trainer!\pYou've proven worthy of a secret\nI've been keeping about these ISLES…\pI'm not the only one who's noticed a\nstriking resemblance between the ALOLA\lISLES and the ALOLA region…\pIt seems the Tapu Guardians themselves\nhave been visiting the ISLES.\pIf you see them fly over the ISLES, head\nto the totems… They may be there \lwaiting for you!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_7 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:617 | px=94
+KO: 뭘 기다리니 {PLAYER}?\n어서 탐사를 떠나보렴!$
+EN: What are you waiting for, {PLAYER}?\nGo out there and explore!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_8 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:621 | px=86
+KO: 괜찮다 {PLAYER}!\p천천히 승부를 준비하고\n준비가 되면 다시 오렴!$
+EN: No worries, {PLAYER}!\pTake your time to prepare for the\nbattle, and come back when you're\lready!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_9 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:626 | px=135
+KO: 알로라! {PLAYER}!\p제도의 리전폼은 모두 찾았지만\n주인 포켓몬은 모두 쓰러뜨렸니?\p섬마다 있는 신비한 기둥을 찾아보렴.\n주인 포켓몬이 지키고 있을 게다.$
+EN: Alola {PLAYER}!\pSo you've found all the Alolan variants\non the ISLES, but have you defeated all\lthe Totem POKéMON yet?\pYou should look for a strange pillar on\neach isle, the Totem POKéMON will be\lguarding it!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_10 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:633 | px=84
+KO: 또 왔구나 {PLAYER}!\p알로라제도 조사는\n잘 되어가고 있니?\p어느 섬의 조사 결과를\n알려주겠니?$
+EN: Hello again, {PLAYER}!\pHow's your research on the ALOLA ISLES\ncoming along?\pWould you like to share your progress\nabout a specific isle with me?$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_11 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:640 | px=40
+KO: 멜레멜레섬$
+EN: MELEMELE ISLE$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_12 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:643 | px=32
+KO: 아칼라섬$
+EN: AKALA ISLE$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_13 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:646 | px=40
+KO: 울라울라섬$
+EN: ULA'ULA ISLE$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_14 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:649 | px=24
+KO: 포니섬$
+EN: PONI ISLE$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_15 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:652 | px=51
+KO: 아직은 아니요$
+EN: Not right now.$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_16 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:655 | px=90
+KO: 포켓몬 도감을 좀 보자{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.$
+EN: Let me take a look at your POKéDEX{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_17 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:658 | px=65
+KO: 오오 {PLAYER}!$
+EN: Wow, {PLAYER}!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_18 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:661 | px=90
+KO: 멜레멜레섬에 사는\n리전폼을 모두 찾았구나!$
+EN: You found all the Alolan variants living\non MELEMELE ISLE!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_19 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:665 | px=114
+KO: 다른 섬의 리전폼도\n모두 찾은 모양이구나!\p정말 대단해 {PLAYER}!\p스스로 자랑스러워해도 좋겠어!$
+EN: And it looks like you've found all the\nAlolan variants on the other ISLES too!\pThat's amazing, {PLAYER}!\pYou should be very proud of yourself!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_20 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:671 | px=124
+KO: 네 덕분에 알로라제도에\n알로라의 리전폼이 모두 있다는 걸\l확인했구나!\p한 가지 더 도와주면 좋겠는데...\p섬마다 있는 기둥을 지킨다는\n주인 포켓몬에 대해\l조사해 주겠니?\p다만 조심하거라!\p주인 포켓몬은 보통 포켓몬보다\n훨씬 강하다고 하니...\p네가 상대할 만한 실력자인지\n누가 지켜보고 있을지도 모르지!$
+EN: You've helped me validate that all\nof the Alolan variants are present on\lthe ALOLA ISLES!\pI'd like you to help me with one more\nthing…\pCould you help me investigate the Totem\nPOKéMON that are said to be guarding\lthe totems on each ISLE?\pBut beware! These Totem POKéMON are\nsaid to be much stronger than their\lnormal counterparts…\pYou never know who might be watching\nto see if you are a worthy opponent!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_21 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:685 | px=89
+KO: 다른 섬도 계속 탐사하고\n알아낸 것을 알려주렴!$
+EN: Keep exploring the other ISLES and\nreport your progress to me!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_22 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:689 | px=89
+KO: 멜레멜레섬의 리전폼은\n이미 모두 찾았구나!\p잘했어!\p다른 섬도 계속 탐사하고\n알아낸 것을 알려주렴!$
+EN: It seems you've already found all the\nAlolan variants on MELEMELE ISLE!\pGreat job!\pKeep exploring the other ISLES and\nreport your progress to me!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_23 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:696 | px=108
+KO: 포켓몬 도감을 좀 보자{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\p아직 멜레멜레섬의 리전폼을\n모두 찾지는 못한 모양이구나.\p멜레멜레섬에는 {COLOR RED}4{COLOR DARK_GRAY}종류의\n리전폼이 있다고 들었단다...\p{COLOR RED}꼬렛{COLOR DARK_GRAY}, {COLOR RED}레트라{COLOR DARK_GRAY}, {COLOR RED}나옹{COLOR DARK_GRAY},\n그리고 {COLOR RED}페르시온{COLOR DARK_GRAY}이란다.\p계속 찾아보고\n모두 잡으면 다시 오렴!$
+EN: Let me take a look at your POKéDEX{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\pIt seems you haven't quite found all of\nthe Alolan variants on MELEMELE ISLE\ljust yet.\pI've heard MELEMELE ISLE has {COLOR RED}4 {COLOR DARK_GRAY}Alolan\nvariants for you to find…\p{COLOR RED}RATTATA{COLOR DARK_GRAY}, {COLOR RED}RATICATE{COLOR DARK_GRAY}, {COLOR RED}MEOWTH{COLOR DARK_GRAY}, and\n{COLOR RED}PERSIAN{COLOR DARK_GRAY}.\pKeep on searching and come back when\nyou've caught them all!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_24 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:707 | px=90
+KO: 아칼라섬에 사는\n리전폼을 모두 찾았구나!$
+EN: You found all the Alolan variants living\non AKALA ISLE!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_25 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:711 | px=124
+KO: 네 덕분에 알로라제도에\n알로라의 리전폼이 모두 있다는 걸\l확인했구나!\p한 가지 더 도와주면 좋겠는데...\p섬마다 있는 기둥을 지킨다는\n주인 포켓몬에 대해\l조사해 주겠니?\p다만 조심하거라!\p주인 포켓몬은 보통 포켓몬보다\n훨씬 강하다고 하니...\p네가 상대할 만한 실력자인지\n누가 지켜보고 있을지도 모르지!$
+EN: Now that you've helped me validate that\nall of the Alolan variants are present\lon the ALOLA ISLES.\pI'd like you to help me with one more\nthing…\pCould you help me investigate the Totem\nPOKéMON that are said to be guarding\lthe totems on each isle?\pBut beware! These Totem POKéMON are\nsaid to be much stronger than their\lnormal counterparts…\pYou never know who might be watching\nto see if you are a worthy opponent!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_26 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:725 | px=89
+KO: 아칼라섬의 리전폼은\n이미 모두 찾았구나!\p잘했어!\p다른 섬도 계속 탐사하고\n알아낸 것을 알려주렴!$
+EN: It seems you've already found all the\nAlolan variants on AKALA ISLE!\pGreat job!\pKeep exploring the other ISLES and\nreport your progress to me!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_27 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:732 | px=108
+KO: 포켓몬 도감을 좀 보자{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\p아직 아칼라섬의 리전폼을\n모두 찾지는 못한 모양이구나.\p아칼라섬에는 {COLOR RED}4{COLOR DARK_GRAY}종류의\n리전폼이 있다고 들었단다...\p{COLOR RED}라이츄{COLOR DARK_GRAY}, {COLOR RED}텅구리{COLOR DARK_GRAY}, {COLOR RED}디그다{COLOR DARK_GRAY},\n그리고 {COLOR RED}닥트리오{COLOR DARK_GRAY}란다.\p계속 찾아보고\n모두 잡으면 다시 오렴!$
+EN: Let me take a look at your POKéDEX{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\pIt seems you haven't quite found all of\nthe Alolan variants on AKALA ISLE\ljust yet.\pI've heard AKALA ISLE has {COLOR RED}4 {COLOR DARK_GRAY}Alolan\nvariants for you to find…\p{COLOR RED}RAICHU{COLOR DARK_GRAY}, {COLOR RED}MAROWAK{COLOR DARK_GRAY}, {COLOR RED}DIGLETT{COLOR DARK_GRAY}, and {COLOR RED}DUGTRIO{COLOR DARK_GRAY}.\pKeep on searching and come back when\nyou've caught them all!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_28 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:743 | px=90
+KO: 울라울라섬에 사는\n리전폼을 모두 찾았구나!$
+EN: You found all the Alolan variants living\non ULA'ULA ISLE!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_29 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:747 | px=89
+KO: 울라울라섬의 리전폼은\n이미 모두 찾았구나!\p잘했어!\p다른 섬도 계속 탐사하고\n알아낸 것을 알려주렴!$
+EN: It seems you've already found all the\nAlolan variants on ULA'ULA ISLE!\pGreat job!\pKeep exploring the other ISLES and\nreport your progress to me!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_30 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:754 | px=111
+KO: 포켓몬 도감을 좀 보자{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\p아직 울라울라섬의 리전폼을\n모두 찾지는 못한 모양이구나.\p울라울라섬에는 {COLOR RED}6{COLOR DARK_GRAY}종류의\n리전폼이 있다고 들었단다...\p{COLOR RED}식스테일{COLOR DARK_GRAY}, {COLOR RED}나인테일{COLOR DARK_GRAY}, {COLOR RED}모래두지{COLOR DARK_GRAY},\n{COLOR RED}고지{COLOR DARK_GRAY}, {COLOR RED}질퍽이{COLOR DARK_GRAY}, {COLOR RED}질뻐기{COLOR DARK_GRAY}란다.\p계속 찾아보고\n모두 잡으면 다시 오렴!$
+EN: Let me take a look at your POKéDEX{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\pIt seems you haven't quite found all of\nthe Alolan variants on ULA'ULA ISLE\ljust yet.\pI've heard ULA'ULA ISLE has {COLOR RED}6 {COLOR DARK_GRAY}Alolan\nvariants for you to find…\p{COLOR RED}VULPIX{COLOR DARK_GRAY}, {COLOR RED}NINETALES{COLOR DARK_GRAY}, {COLOR RED}SANDSHREW{COLOR DARK_GRAY}, {COLOR RED}SANDSLASH{COLOR DARK_GRAY},\n{COLOR RED}GRIMER{COLOR DARK_GRAY}, and {COLOR RED}MUK{COLOR DARK_GRAY}.\pKeep on searching and come back when\nyou've caught them all!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_31 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:765 | px=90
+KO: 포니섬에 사는\n리전폼을 모두 찾았구나!$
+EN: You found all the Alolan variants living\non PONI ISLE!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_32 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:769 | px=89
+KO: 포니섬의 리전폼은\n이미 모두 찾았구나!\p잘했어!\p다른 섬도 계속 탐사하고\n알아낸 것을 알려주렴!$
+EN: It seems you've already found all the\nAlolan variants on PONI ISLE!\pGreat job!\pKeep exploring the other ISLES and\nreport your progress to me!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_33 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:776 | px=108
+KO: 포켓몬 도감을 좀 보자{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\p아직 포니섬의 리전폼을\n모두 찾지는 못한 모양이구나.\p포니섬에는 {COLOR RED}4{COLOR DARK_GRAY}종류의\n리전폼이 있다고 들었단다...\p{COLOR RED}꼬마돌{COLOR DARK_GRAY}, {COLOR RED}데구리{COLOR DARK_GRAY}, {COLOR RED}딱구리{COLOR DARK_GRAY},\n그리고 {COLOR RED}나시{COLOR DARK_GRAY}란다.\p계속 찾아보고\n모두 잡으면 다시 오렴!$
+EN: Let me take a look at your POKéDEX{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\pIt seems you haven't quite found all of\nthe Alolan variants on PONI ISLE\ljust yet.\pI've heard PONI ISLE has {COLOR RED}4 {COLOR DARK_GRAY}Alolan\nvariants for you to find…\p{COLOR RED}GEODUDE{COLOR DARK_GRAY}, {COLOR RED}GRAVELER{COLOR DARK_GRAY}, {COLOR RED}GOLEM{COLOR DARK_GRAY}, and\n{COLOR RED}EXEGGUTOR{COLOR DARK_GRAY}.\pKeep on searching and come back when\nyou've caught them all!$
+
+## Alola_Melemele_SamsonOakVilla_Dialogue_Text_34 | data/maps/Melemele_PlayerHouse_hns/scripts.inc:787 | px=109
+KO: 괜찮다 {PLAYER}!\p알로라제도에서 알아낸 것을\n이야기하고 싶으면 다시 오렴!$
+EN: No worries, {PLAYER}!\pCome back when you'd like to share your\nfindings about the ALOLA ISLES!$
+
+## MtMoon_Cave_Text_Rival_Before | data/maps/MtMoon_Cave_hns/scripts.inc:87 | px=133
+KO: …… …… ……\p오래간만이군 {PLAYER}.\p…난 너에게 지고 나서\n내 자신에게 무엇이 부족한가\l이 녀석들과 함께 계속 생각해 왔다…\p그리고 발견해 냈다. 대답을.\n{PLAYER}! 너에게 보여주겠어!$
+EN: ..................................\pIt's been a while, {PLAYER}.\p…Since I lost to you, I thought about\nwhat I was lacking with my POKéMON…\pAnd we came up with an answer.\p{PLAYER}, now we'll show you!$
+
+## MtMoon_Cave_Text_Rival_Win | data/maps/MtMoon_Cave_hns/scripts.inc:96 | px=89
+KO: …… …… ……\p이 녀석들이 지닌 힘을\n최대한 발휘할 수 있도록\l키웠다고 생각했는데…\p…아직 부족한 것인가…$
+EN: ..................................\pI thought I raised my POKéMON to be the\nbest they could be…\p…But it still wasn't enough…$
+
+## MtMoon_Cave_Text_Rival_After | data/maps/MtMoon_Cave_hns/scripts.inc:103 | px=124
+KO: …… …… ……\p…확실히 나의 패배다.\p그건 인정하겠어.\n하지만 이것으로 끝은 아니야.\p언젠가 최강의\n포켓몬 트레이너가 되어 보이겠어.\p…이 녀석들도\n내 의지에 따라와 줄 거야.\p…잘 들어 둬 {PLAYER}.\n언젠가 너를 쓰러뜨리고\l나의 강함을 가르쳐 줄 테니까.$
+EN: ..................................\p…You won, fair and square.\pI admit it. But this isn't the end.\pI'm going to be the greatest POKéMON\ntrainer ever.\pBecause these guys are behind me.\p…Listen, {PLAYER}.\pOne of these days I'm going to prove\nhow good I am by beating you.$
+
+## MtMoon_Cave_Text_Sign | data/maps/MtMoon_Cave_hns/scripts.inc:123 | px=61
+KO: 달맞이산 광장 {RIGHT_ARROW}$
+EN: MT MOON SQUARE ->$
+
+## MtMoon_Outside_Text_WhiteRockTouchIt | data/maps/MtMoon_Outside_hns/scripts.inc:102 | px=89
+KO: 특이한 하얀 바위다.\n색깔이 달을 연상시킨다.\p만져 보겠습니까?$
+EN: An unusual white rock.\nThe color reminds you of the moon.\pTouch it?$
+
+## MtMoon_Outside_Text_WhiteRockTouchDay | data/maps/MtMoon_Outside_hns/scripts.inc:107 | px=127
+KO: {PLAYER}{K_EUNNEUN}\n특이한 바위를 만졌다.\p………………\n………………\l하지만 아무 일도 일어나지 않았다.$
+EN: {PLAYER} touched the unusual rock.\n..........................\l..........................\lBut nothing happened.$
+
+## MtMoon_Outside_Text_WhiteRockTouchNight | data/maps/MtMoon_Outside_hns/scripts.inc:114 | px=81
+KO: {PLAYER}{K_EUNNEUN}\n특이한 바위를 만졌다.\p………………\n………………$
+EN: {PLAYER} touched the unusual rock.\n..........................\l..........................$
+
+## MtMoon_Outside_Text_DontLitterSign | data/maps/MtMoon_Outside_hns/scripts.inc:143 | px=86
+KO: 달맞이산 광장\n쓰레기를 버리지 마세요$
+EN: MT.MOON SQUARE\nDON'T LITTER$
+
+## MtMoon_Outside_Text_Jirachi | data/maps/MtMoon_Outside_hns/scripts.inc:147 | px=42
+KO: 지라치: 치!$
+EN: JIRACHI: Chi!$
+
+## MtMoon_Outside_Text_Clefairy | data/maps/MtMoon_Outside_hns/scripts.inc:150 | px=56
+KO: 삐삐: 삣삐-이!$
+EN: CLEFAIRY: Pi pippippi!$
+
+## MtMoon_Shop_Text_GiftShopLass | data/maps/MtMoon_Shop_hns/scripts.inc:31 | px=85
+KO: 해님이 지면\n삐삐가 놀러 온다고 해!$
+EN: When the sun goes down, CLEFAIRY\ncome out to play.$
+
+## MountMortar2_Text_PokemaniacMillerSeen | data/maps/MtMortar_1F_North_hns/scripts.inc:48 | px=121
+KO: 좋아! 이번에야말로 지지 않겠어!$
+EN: I'm not losing this time!$
+
+## MountMortar2_Text_PokemaniacMillerBeaten | data/maps/MtMortar_1F_North_hns/scripts.inc:51 | px=122
+KO: 이런 어린애한테까지 질 줄이야...$
+EN: I lost to some kid...?$
+
+## MountMortar2_Text_PokemaniacMillerAfter | data/maps/MtMortar_1F_North_hns/scripts.inc:54 | px=92
+KO: 얼마 전에 어떤 태권왕이\n시합하자고 하더군.\p말도 안 되게 강했어.\n우리를 완전히 박살 냈지.\p수련하겠다면서\n더 깊숙이 들어가던데.\p잘 지내고 있을까?$
+EN: A while back, this karate dude\nwanted to battle.\pHe was ridiculously good.\nHe just thrashed us silly.\pHe went in deeper saying it\nwas for his training.\pI wonder how he is?$
+
+## MountMortar2_Text_SupernerdMarkusSeen | data/maps/MtMortar_1F_North_hns/scripts.inc:63 | px=55
+KO: 어-이! 효문-!$
+EN: Hey! HUGH!$
+
+## MountMortar2_Text_SupernerdMarkusBeaten | data/maps/MtMortar_1F_North_hns/scripts.inc:66 | px=81
+KO: 이런!\n전혀 다른 사람이었어.$
+EN: I mistook you for someone\nelse…$
+
+## MountMortar2_Text_SupernerdMarkusAfter | data/maps/MtMortar_1F_North_hns/scripts.inc:70 | px=100
+KO: 절구산을\n조사하러 왔다가\l동료와 떨어지고 말았어...\p시드라를 다루는\n트레이너를 보지 못했니?\p그 시드라의 폭포오르기는\n멋지게 폭포를 오른다니까-$
+EN: I came to explore MT.MORTAR,\nbut I got separated from my\lpartner…\pDid you run into a trainer\nwho uses a SEADRA that knows\lWATERFALL?$
+
+## MtMortar_2F_Text_SupernerdHughSeen | data/maps/MtMortar_2F_hns/scripts.inc:39 | px=55
+KO: 어-이! 학사-!$
+EN: Yo! MARKUS!$
+
+## MtMortar_2F_Text_SupernerdHughBeaten | data/maps/MtMortar_2F_hns/scripts.inc:42 | px=65
+KO: 미안해 내 실수야.\n너를 잘못 봤어.$
+EN: Sorry, my mistake.\nI misjudged you.$
+
+## MtMortar_2F_Text_SupernerdHughAfter | data/maps/MtMortar_2F_hns/scripts.inc:46 | px=94
+KO: 절구산을 조사하러 왔다가\n동료와 떨어지고 말았어…\p야돈을 다루는\n트레이너를 보지 못했니?\p그 야돈의 괴력은\n굉장한 괴력이지-$
+EN: I'm investigating MT.MORTAR,\nbut my pal's gone AWOL.\pHave you seen a trainer who\nhas a SLOWPOKE that can use\lSTRENGTH?$
+
+## MountMortar4_Text_KiyoIntro | data/maps/MtMortar_B1F_hns/scripts.inc:53 | px=82
+KO: 안녕요!\n내가 태권도 대왕이다!\p어두운 동굴에서 혼자\n수행하는 남자다!\p어이!\n자네!\l나와 싸우자고!\l이얍-!$
+EN: Hey!\pI am the KARATE KING!\nI train alone here in the dark!\pYou! Battle with me!\nHwaaarggh!$
+
+## MountMortar4_Text_KiyoWin | data/maps/MtMortar_B1F_hns/scripts.inc:63 | px=63
+KO: 으랏차!\n타앗-! 당했다-!$
+EN: Waaaarggh!\nI'm beaten!$
+
+## MountMortar4_Text_KiyoTyrogueReward | data/maps/MtMortar_B1F_hns/scripts.inc:67 | px=110
+KO: 끄응... 원통하도다!\n아직 수행이 부족한 것인가...!\p분하지만 패배는 패배!\n깨끗이 인정하지!\p자네! 이긴 증거로\n나의 소중한\l격투포켓몬을 주지!$
+EN: I... I'm crushed...\pMy training is still not\nenough...\pBut a loss is a loss.\nI admit it.\pAs proof that you defeated me,\nI'll give you a rare fighting\lPOKéMON.$
+
+## MountMortar4_Text_KiyoGotTyrogue | data/maps/MtMortar_B1F_hns/scripts.inc:79 | px=93
+KO: 배루키는 격투타입!\p키우면 강-한 포켓몬으로\n진화하는 듯하다!\p자네도 열심히 하게!\n나도 수행을 계속할 거야!\l안녕!$
+EN: TYROGUE is a FIGHTING-type.\pIt evolves into a tougher\nPOKéMON.\pKeep up the hard work.\nI'll keep training too.\pFarewell!$
+
+## MtSilver_1F_WaterfallRoom_Text_Scientist | data/maps/MtSilver_1F_WaterfallRoom_hns/scripts.inc:37 | px=97
+KO: 여기가 아직 탐험하지 못한\n갈림길 입구예요… {PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}\p여긴 좀 춥지 않아요?\p그럼 저는 이만 가 볼게요.\p행운을 빌어요!$
+EN: This is the entrance to the\nunexplored branch... {PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}\pDoes it feel cold here to you?\pOkay I'm going to leave now.\pGood luck!$
+
+## MtSilver_Outside_Text_Sign | data/maps/MtSilver_Outside_hns/scripts.inc:15 | px=51
+KO: 여기는 은빛산$
+EN: MT. SILVER$
+
+## MtSilver_PokemonCenter_Text_Meara1 | data/maps/MtSilver_PokemonCenter_hns/scripts.inc:65 | px=122
+KO: 나는… 그게…\n회색시티 박물관의 연구원이에요!\p이 근처에서 유물이 유난히 많이\n발견되어서 조사하러 왔어요.\p혹시 산에서\n이상한 물건을 발견했나요?\p피리 같은 것 말이에요.\p찾으면 꼭 보여주세요.$
+EN: I'm a researcher from the PEWTER\nCITY museum.\pAn unusual amount of artifacts have\nbeen discovered in this area, so\lI've come here to investigate.\pHave you found anything strange\nin the mountain?$
+
+## MtSilver_PokemonCenter_Text_Meara2 | data/maps/MtSilver_PokemonCenter_hns/scripts.inc:75 | px=116
+KO: 그 피리는!\p당신은 진정한 고고학자의\n정신을 지니고 있군요!\p동굴 안쪽에 갈림길이 있는데\n그곳 포켓몬들은 너무 강해서\l저 혼자서는 탐험하기 어려워요.\p제가 안내해 드리면\n유물을 더 찾아봐 주시겠어요?$
+EN: That flute!\pYou have the spirit of a true\narchaeologist!\pThere's a branch of the cave\nwhere the POKéMON are too strong\lfor me to safely explore.\pIf I take you there, would you\nexplore it for more artifacts?$
+
+## MtSilver_PokemonCenter_Text_Prompt | data/maps/MtSilver_PokemonCenter_hns/scripts.inc:85 | px=111
+KO: 제가 안내해 드리면\n유물을 더 찾아봐 주시겠어요?$
+EN: If I take you there, would you\nexplore it for more artifacts?$
+
+## MtSilver_PokemonCenter_Text_Meara3 | data/maps/MtSilver_PokemonCenter_hns/scripts.inc:89 | px=133
+KO: 유물을 더 찾으러 갈 준비가 됐나요?$
+EN: Ready to search for more artifacts?$
+
+## NationalPark_BugContest_Text_Trash | data/maps/NationalPark_BugContest_hns/scripts.inc:160 | px=54
+KO: 아무것도 없다.$
+EN: Nothing here.$
+
+## NationlParkBugContest_Text_EnjoyTheContest | data/maps/NationalPark_BugContest_hns/scripts.inc:163 | px=101
+KO: 안내원: 대회를 즐겨주세요!$
+EN: ATTENDANT: Enjoy the Contest!$
+
+## NationalParkBugContest_Text_Attendant | data/maps/NationalPark_BugContest_hns/scripts.inc:166 | px=54
+KO: 안내원: 대회를\n끝내겠습니까?$
+EN: ATTENDANT: Would you like to end\nthe contest?$
+
+## NationalParkBugContest_Text_ContestantBelinda | data/maps/NationalPark_BugContest_hns/scripts.inc:170 | px=96
+KO: 벨린다: 우승은 바로 나야!\n방해하지 마!$
+EN: BELINDA: I'm going to win!\nDon't bother me.$
+
+## NationalParkBugContest_Text_Contestant2A | data/maps/NationalPark_BugContest_hns/scripts.inc:174 | px=89
+KO: 태민: 내 파라섹트는\n버섯포자를 써서\p나온 포켓몬을 재우거든.$
+EN: ED: My PARASECT puts POKéMON to\nsleep with SPORE.$
+
+## NationalParkBugContest_Text_ContestantShaun | data/maps/NationalPark_BugContest_hns/scripts.inc:179 | px=100
+KO: 숀: 우승하지 않아도 돼.\n희귀한 포켓몬을 찾고 있어.$
+EN: SHAUN: I'm not concerned about\nwinning.\pI'm just looking for rare POKéMON.$
+
+## NationalParkBugContest_Text_Contestant6A | data/maps/NationalPark_BugContest_hns/scripts.inc:183 | px=92
+KO: 웅일: 곤충포켓몬을\n잡을 때는 약하게 한 뒤에\p볼을 던지는 게 중요해.$
+EN: BARRY: You should weaken bug\nPOKéMON first,\pthen throw a BALL.$
+
+## NationalParkBugContest_Text_Sign_RelaxationSquare | data/maps/NationalPark_BugContest_hns/scripts.inc:206 | px=62
+KO: 모두의 휴식 광장\n자연공원$
+EN: RELAXATION SQUARE\nNATIONAL PARK$
+
+## NationalParkBugContest_Text_Sign_BattleNotice | data/maps/NationalPark_BugContest_hns/scripts.inc:210 | px=130
+KO: 전단이 붙어 있다!\p공원에서 포켓몬 승부를 하실 때는\n풀숲에서만 하시기를 부탁드립니다\l          ...관리사무소에서 알립니다$
+EN: What is this notice?\pPlease battle only in the grass.\pNATIONAL PARK WARDEN'S OFFICE$
+
+## NationalParkBugContest_Text_TrainerTips | data/maps/NationalPark_BugContest_hns/scripts.inc:216 | px=145
+KO: 벌레잡기대회가 열릴 때는\n자연공원에 나타나는 포켓몬이 달라진다$
+EN: The NATIONAL PARK has different\nPOKéMON during the BUG-CATCHING\lCONTEST.$
+
+## NationalPark_Normal_Text_Lass | data/maps/NationalPark_Normal_hns/scripts.inc:69 | px=102
+KO: 볼래 볼래!\n내 가방!\p포켓몬 도감에서 좋아하는\n포켓몬 일러스트를 인쇄해서\l가방에 붙였단다!$
+EN: Look! Check out my bag!\pI printed out my favorites from my\nPOKéDEX and stuck them on my bag.$
+
+## NationalPark_Normal_Text_Teacher1 | data/maps/NationalPark_Normal_hns/scripts.inc:80 | px=81
+KO: 자 주목-!\p...어머 이게 아니지.\n선생님 버릇이 나왔어.\p너 포켓몬 트레이너지\p열심히\n하는 것 같으니까\l이걸 줄게!$
+EN: Pay attention, please!\p…Oops, I have to quit thinking like\na teacher all the time.\pYou must be a POKéMON trainer.\pSince you're working so hard, I\nwant you to have this.$
+
+## NationalPark_Normal_Text_Teacher1_QuickClaw | data/maps/NationalPark_Normal_hns/scripts.inc:89 | px=86
+KO: 그 선제공격손톱을\n포켓몬에게 지니게 하면\l가끔 먼저 공격을\l할 수 있게 된단다!$
+EN: Let a POKéMON hold that QUICK CLAW.\pSometimes it will strike first\nduring battle.$
+
+## NationalPark_Normal_Text_Youngster1 | data/maps/NationalPark_Normal_hns/scripts.inc:95 | px=101
+KO: 포켓몬 도감에서 인쇄한\n스티커를 가지고 놀고 있어!$
+EN: I'm playing with stickers I printed\nfrom my POKéDEX.$
+
+## NationalPark_Normal_Text_Youngster2 | data/maps/NationalPark_Normal_hns/scripts.inc:99 | px=120
+KO: 내가 이기면 상대의\n포켓몬 도감 스티커를 받는 거야!$
+EN: I get the other guy's POKéDEX sticker\nif I win.$
+
+## NationalPark_Normal_Text_Teacher2 | data/maps/NationalPark_Normal_hns/scripts.inc:103 | px=124
+KO: 늘 공원을 산책하고 있어.\n풀속에는 들어가지 않지만 말이야.\p왜냐하면 포켓몬 트레이너가\n승부를 걸어오기 때문이야!\p너도 승부를 많이 했겠구나.\n포켓몬을 쉬게 해줄게.$
+EN: I take walks in the PARK, but I\nnever go into the grass.\pTrainers always want to battle…\pYou must have been in many battles.\nLet me heal your POKéMON for you.$
+
+## NationalPark_Normal_Text_Persian | data/maps/NationalPark_Normal_hns/scripts.inc:111 | px=85
+KO: 페르시온: 페 페르시온!$
+EN: PERSIAN: Fufushaa!$
+
+## NationalPark_Normal_Text_SchoolboyJack1_Seen | data/maps/NationalPark_Normal_hns/scripts.inc:185 | px=100
+KO: 포켓몬은 정말 깊이가 있어\n아직도 모르는 게 잔뜩이야.\p하지만 내 지식이\n너보다는 많다고!$
+EN: The world of POKéMON is deep.\pThere are still lots of things we\ndon't know.\pBut I know more than you do!$
+
+## NationalPark_Normal_Text_SchoolboyJack1_Beaten | data/maps/NationalPark_Normal_hns/scripts.inc:191 | px=30
+KO: 에구구?$
+EN: Wha-wha-what?$
+
+## NationalPark_Normal_Text_SchoolboyJack_After | data/maps/NationalPark_Normal_hns/scripts.inc:194 | px=105
+KO: 외울 게 정말 많아.\p예를 들면 기술머신은\n92가지라는 거랑\l다른 사람과 교환한 포켓몬은\l키우기 쉽다든지 하는 것$
+EN: There is a lot to learn.\pFor example…\pThere are 92 kinds of TMs.\pTraded POKéMON level up faster.$
+
+## NationalPark_Normal_Text_JackRegister | data/maps/NationalPark_Normal_hns/scripts.inc:201 | px=105
+KO: 외울 게 정말 많아.\p예를 들면 기술머신은\n92가지라는 거랑\l다른 사람과 교환한 포켓몬은\l키우기 쉽다든지 하는 것$
+EN: There is a lot to learn.\pFor example…\pThere are 92 kinds of TMs.\pTraded POKéMON level up faster.$
+
+## NationalPark_Normal_Text_JackRematchIntro | data/maps/NationalPark_Normal_hns/scripts.inc:208 | px=81
+KO: 지난번 승부 이후로\n많이 배웠어! 자 간다!$
+EN: I've learned a lot since we\nlast battled! Let's go!$
+
+## NationalPark_Normal_Text_JackRematchDefeat | data/maps/NationalPark_Normal_hns/scripts.inc:212 | px=30
+KO: 에구구?$
+EN: Wha-wha-what?$
+
+## NationalPark_Normal_Text_JackPostRematch | data/maps/NationalPark_Normal_hns/scripts.inc:215 | px=105
+KO: 외울 게 정말 많아.\p예를 들면 기술머신은\n92가지라는 거랑\l다른 사람과 교환한 포켓몬은\l키우기 쉽다든지 하는 것$
+EN: There is a lot to learn.\pFor example…\pThere are 92 kinds of TMs.\pTraded POKéMON level up faster.$
+
+## NationalPark_Normal_Text_PokefanFBeverly1_Seen | data/maps/NationalPark_Normal_hns/scripts.inc:222 | px=73
+KO: 내 포켓몬\n너무 귀엽지\l조금 자랑해 보겠어.$
+EN: My POKéMON are simply darling.\pLet me tell you how proud my\ndarlings make me.$
+
+## NationalPark_Normal_Text_PokefanFBeverly1_Beaten | data/maps/NationalPark_Normal_hns/scripts.inc:227 | px=125
+KO: 승부에선 이기지 못했네\n자랑하는 거라면 지지 않을 텐데...$
+EN: I can beat you in pride, but…$
+
+## NationalPark_Normal_Text_PokefanFBeverly_After | data/maps/NationalPark_Normal_hns/scripts.inc:231 | px=81
+KO: 너의 포켓몬도\n정말 귀엽다고 생각해.$
+EN: I must say, your POKéMON are quite\ncute, too.$
+
+## NationalPark_Normal_Text_PokefanmWilliam_Seen | data/maps/NationalPark_Normal_hns/scripts.inc:235 | px=114
+KO: 한결같이 포켓몬을 귀여워한다!\n미움받아도 귀여워한다!\l그것이 애호가클럽의 규칙!$
+EN: We adore our POKéMON, even if they\ndislike us.\pThat's what being a FAN is about.$
+
+## NationalPark_Normal_Text_PokefanmWilliam_Beaten | data/maps/NationalPark_Normal_hns/scripts.inc:240 | px=47
+KO: 포 포켓몬아!$
+EN: M-my POKéMON!$
+
+## NationalPark_Normal_Text_PokefanmWilliam_After | data/maps/NationalPark_Normal_hns/scripts.inc:243 | px=98
+KO: 승부에는 졌지만\n내 포켓몬이 더\l사랑스러우니까 나의 승리!$
+EN: I lost the battle, but my POKéMON win\nthe prize for being most lovely.$
+
+## NationalPark_Normal_Text_LassKrise_Seen | data/maps/NationalPark_Normal_hns/scripts.inc:248 | px=105
+KO: 뭐야?\n남의 얼굴을 빤히 쳐다보다니\p엥 승부하자는 거야!?$
+EN: Hello? Why are you staring at me?\pOh, a battle?$
+
+## NationalPark_Normal_Text_LassKrise_Beaten | data/maps/NationalPark_Normal_hns/scripts.inc:253 | px=31
+KO: ...으-음$
+EN: …Hmmm…$
+
+## NationalPark_Normal_Text_LassKrise_After | data/maps/NationalPark_Normal_hns/scripts.inc:256 | px=93
+KO: 내가 귀여워서\n그렇게 쳐다본 줄 알았지!$
+EN: I thought you were staring at me\nbecause I'm cute!$
+
+## NationalPark_Normal_Text_BeverlyRegister | data/maps/NationalPark_Normal_hns/scripts.inc:274 | px=81
+KO: 너의 포켓몬도\n정말 귀엽다고 생각해.$
+EN: I must say, your POKéMON are quite\ncute, too.$
+
+## NationalPark_Normal_Text_BeverlyHasItem | data/maps/NationalPark_Normal_hns/scripts.inc:278 | px=89
+KO: 어머 안녕!\n너에게 줄 것이 있어.\p내 마음이 담긴 선물이니\n받아주렴!$
+EN: Oh, hello! I have something\nfor you.\pPlease take it as a token of\nmy appreciation!$
+
+## NationalPark_Normal_Text_BeverlyGaveItem | data/maps/NationalPark_Normal_hns/scripts.inc:284 | px=89
+KO: 내 소중한 포켓몬과 함께\n너를 응원할게!$
+EN: My darling POKéMON and I will\nbe cheering for you!$
+
+## NationalPark_Normal_Text_BeverlyNoRoom | data/maps/NationalPark_Normal_hns/scripts.inc:288 | px=85
+KO: 음 가방이 가득하구나.\p짐을 정리하고 다시 와!$
+EN: Hmm, your BAG is full.\pCome back when you have room.$
+
+## NewBarkTown_House1_Text_NeighborsDaughter | data/maps/NewBarkTown_House1_hns/scripts.inc:20 | px=100
+KO: 피카츄는 이미 진화한\p포켓몬이다!\p...라는 것을\n최초에 발견한 건\l공박사님이야.\p나 깜짝 놀랐어!\p역시 포켓몬 진화\n연구로 유명한 박사님.\p하아... 나도 그런\n대단한 연구자가 되고 싶어.$
+EN: PIKACHU is an evolved POKéMON.\pI was amazed by PROF.ELM's\nfindings.\pHe's so famous for his research\non POKéMON evolution.\p…sigh…\pI wish I could be a researcher\nlike him…$
+
+## NewBarkTown_House1_Text_Neighbor | data/maps/NewBarkTown_House1_hns/scripts.inc:33 | px=128
+KO: 우리 딸이 말이야,\n공박사님의 조수가 되고 싶다고\l고집을 부리는 거 있지!\p정말 포켓몬을 좋아하나 봐!\p뭐, 나도 좋아하긴 하지만 말이야...$
+EN: My daughter is adamant about\nbecoming PROF.ELM's assistant.\pShe really loves POKéMON!\pBut then, so do I!$
+
+## NewBarkTown_House2_Text_ElmsWife | data/maps/NewBarkTown_House2_hns/scripts.inc:21 | px=92
+KO: 어머 {PLAYER}{K_AYA}!\p우리 남편\n뭔가 바쁜 것 같은데\l무리하고 있지 않니?\p포켓몬 연구를 하게 되면\n열중해서 밥도 안 먹거든.$
+EN: Hi, {PLAYER}! My husband's always\nso busy--I hope he's OK.\pWhen he's caught up in his\nPOKéMON research, he even\lforgets to eat.$
+
+## NewBarkTown_House2_Text_ElmsSon | data/maps/NewBarkTown_House2_hns/scripts.inc:29 | px=85
+KO: 난 어른이 되면\n아버지를 도울 거야.\p그래서 굉장한\n포켓몬 박사가 될 거야!$
+EN: When I grow up, I'm going to\nhelp my dad!\pI'm going to be a great\nPOKéMON professor!$
+
+## NewBarkTown_Lab_Text_ElmAideIsWaiting | data/maps/NewBarkTown_Lab_hns/scripts.inc:100 | px=99
+KO: 앗 {PLAYER}\n내 조수 못 만났느냐?\p너에게 알을 건네주기 위해\n도라지시티의 포켓몬센터에\l갔을 텐데...$
+EN: {PLAYER}!\pWhat are you doing here?\pMy aide is still waiting for you\nIn VIOLET CITY!$
+
+## NewBarkTown_Lab_Text_ShouldntTouch | data/maps/NewBarkTown_Lab_hns/scripts.inc:666 | px=64
+KO: ...만지지는 말자!$
+EN: Probably shouldn't touch!$
+
+## NewBarkTown_Lab_Text_ElmIntro | data/maps/NewBarkTown_Lab_hns/scripts.inc:669 | px=132
+KO: 공박사: 앗 {PLAYER}{K_AYA}\n오기를 기다리고 있었단다!\p오늘 너를 부른 것은\n부탁할 일이 있어서란다!\p지금 포켓몬에 대해\n새로운 연구를 하고 있는데,\l{PLAYER}도 도와줬으면 좋겠구나!\p사실은...\p학회에서 발표할 자료를\n작성하고 있는데,\l아직 모르는 게 있어서 말이야...\p그래서!\p내가 얼마 전에 잡은 포켓몬을\n네가 키워 줬으면 좋겠구나!$
+EN: ELM: {PLAYER}! There you are!\pI needed to ask you a favor.\pI'm conducting new POKéMON\nresearch right now. I was\lwondering if you could help\lme with it, {PLAYER}.\pYou see…\pI'm writing a paper that I\nwant to present at a conference.\pBut there are some things I\ndon't quite understand yet.\pSo!\pI'd like you to raise a\nPOKéMON that I recently caught.$
+
+## NewBarkTown_Lab_Text_ElmAccepted | data/maps/NewBarkTown_Lab_hns/scripts.inc:685 | px=93
+KO: {PLAYER}{K_AYA} 고맙다!\n정말 큰 도움이 되겠구나!$
+EN: Thanks, {PLAYER}!\nYou're a great help!$
+
+## NewBarkTown_Lab_Text_ElmRefused | data/maps/NewBarkTown_Lab_hns/scripts.inc:689 | px=69
+KO: 그런 말 하지 말고!\n부탁한다!$
+EN: But… Please, I need your\nhelp!$
+
+## NewBarkTown_Lab_Text_ElmResearchAmbitions | data/maps/NewBarkTown_Lab_hns/scripts.inc:693 | px=123
+KO: 이 연구를 발표하면\n포켓몬의 수수께끼를 푸는 데\l한 걸음 더 다가갈 게 틀림없단다!\p기대해 주렴!$
+EN: When I announce my findings,\nI'm sure we'll delve deeper\pinto the many mysteries of\nPOKéMON.\pYou can count on it!$
+
+## NewBarkTown_Lab_Text_ElmGotAnEmail | data/maps/NewBarkTown_Lab_hns/scripts.inc:699 | px=55
+KO: 아 메일이다!\p흠흠\n호- 그렇구나…$
+EN: Oh, hey! I got an e-mail!\p… … … … … … … …\nHm… Uh-huh…\pOkay…$
+
+## NewBarkTown_Lab_Text_ElmMissionFromMrPokemon | data/maps/NewBarkTown_Lab_hns/scripts.inc:704 | px=122
+KO: 공박사: 저기 내가 아는 사람 중에\n포켓몬 할아버지라고\p희귀한 것을 찾아와서\n대발견! 이라고 큰 소동을 벌이는\l할아버지가 있지.\p그런데 지금\n“이번에야말로 진짜일세!”\l라는 메일이 왔다.\p아마 또\n포켓몬알이라고 생각하지만\p나도 조수도\n지금 바쁘니까...\p아!\p그렇지!\p네가 대신 가주면\n딱 좋겠다!$
+EN: Hey, listen.\pI have an acquaintance called\nMR. POKéMON.\pHe keeps finding weird things and\nraving about his discoveries.\pAnyway, I just got an e-mail\nfrom him saying that this\ltime it's real.\pIt is intriguing, but we're\nbusy with our POKéMON research...\pWait!\nI know!\p{PLAYER}, can you go in our\nplace?$
+
+## NewBarkTown_Lab_Text_ElmChooseAPokemon | data/maps/NewBarkTown_Lab_hns/scripts.inc:722 | px=116
+KO: 네가 키워 줬으면 하는 포켓몬이\n이 몬스터볼 안에 있단다!\p그 포켓몬의 첫 번째 파트너는\n{PLAYER}{K_IGA} 되는 거란다!\p자, 골라 보렴!$
+EN: I want you to raise one of\nthe POKéMON contained in these BALLS.\pYou'll be that POKéMON's\nfirst partner, {PLAYER}!\pGo on. Pick one!$
+
+## NewBarkTown_Lab_Text_ElmWhereGoing | data/maps/NewBarkTown_Lab_hns/scripts.inc:729 | px=50
+KO: 공박사: 잠깐!\n어디 가느냐?$
+EN: ELM: Wait! Where are you\ngoing?$
+
+## NewBarkTown_Lab_Text_ChooseCyndaquil | data/maps/NewBarkTown_Lab_hns/scripts.inc:733 | px=54
+KO: 공박사: {STR_VAR_2}포켓몬\n{STR_VAR_1}{K_EU}로 하겠니?$
+EN: ELM: You'll take {STR_VAR_1},\nthe {STR_VAR_2} POKéMON?$
+
+## NewBarkTown_Lab_Text_ChooseTotodile | data/maps/NewBarkTown_Lab_hns/scripts.inc:737 | px=54
+KO: 공박사: {STR_VAR_2}포켓몬\n{STR_VAR_1}{K_EU}로 하겠니?$
+EN: ELM: Do you want {STR_VAR_1},\nthe {STR_VAR_2} POKéMON?$
+
+## NewBarkTown_Lab_Text_ChooseChikorita | data/maps/NewBarkTown_Lab_hns/scripts.inc:741 | px=54
+KO: 공박사: {STR_VAR_2}포켓몬\n{STR_VAR_1}{K_EU}로 하겠니?$
+EN: ELM: So, you like {STR_VAR_1},\nthe {STR_VAR_2} POKéMON?$
+
+## NewBarkTown_Lab_Text_DidntChooseStarter | data/maps/NewBarkTown_Lab_hns/scripts.inc:745 | px=103
+KO: 공박사: 신중하게 골라 보렴.\p소중한 파트너가 될 테니까!$
+EN: ELM: Think it over carefully.\pYour partner is important.$
+
+## NewBarkTown_Lab_Text_ChoseStarter | data/maps/NewBarkTown_Lab_hns/scripts.inc:749 | px=106
+KO: 공박사: 나도 그 포켓몬은\n좋은 포켓몬이라고 생각한다!$
+EN: ELM: I think that's a great\nPOKéMON too!$
+
+## NewBarkTown_Lab_Text_ReceivedStarter | data/maps/NewBarkTown_Lab_hns/scripts.inc:753 | px=93
+KO: {PLAYER}{K_EUNNEUN} 공박사에게\n{STR_VAR_1}{K_EULREUL} 받았다!$
+EN: {PLAYER} received {STR_VAR_1}!$
+
+## NewBarkTown_Lab_Text_Nickname | data/maps/NewBarkTown_Lab_hns/scripts.inc:757 | px=81
+KO: {STR_VAR_1}에게\n별명을 붙이겠습니까?$
+EN: Would you like to give your\n{STR_VAR_1} a nickname?$
+
+## NewBarkTown_Lab_Text_ElmDirections1 | data/maps/NewBarkTown_Lab_hns/scripts.inc:761 | px=100
+KO: 공박사: 포켓몬 할아버지는\n여러 장소에 가서\l희귀한 것을 발견해 온단다.\p무궁시티를 빠져나가서\n조금 북쪽에 살고 있지.\p혹시 모르니 내\n전화번호를 알려주지!\p무슨 일이 있으면\n연락하거라!$
+EN: MR. POKéMON lives a little bit\nbeyond CHERRYGROVE, the next\lcity over.\pIt's almost a direct route\nthere, so you can't miss it.\pBut just in case, you have my\nphone number. Call me if\lanything comes up!$
+
+## NewBarkTown_Lab_Text_ElmDirections1_Register | data/maps/NewBarkTown_Lab_hns/scripts.inc:772 | px=100
+KO: 공박사: 포켓몬 할아버지는\n여러 장소에 가서\l희귀한 것을 발견해 온단다.\p무궁시티를 빠져나가서\n조금 북쪽에 살고 있지.\p혹시 모르니 내\n전화번호를 알려주지!\p무슨 일이 있으면\n연락하거라!$
+
+## NewBarkTown_Lab_Text_RegisteredElm | data/maps/NewBarkTown_Lab_hns/scripts.inc:783 | px=93
+KO: {PLAYER}{K_EUNNEUN} 포켓기어에\n공박사를 등록했다!$
+
+## NewBarkTown_Lab_Text_ElmDirections2 | data/maps/NewBarkTown_Lab_hns/scripts.inc:792 | px=100
+KO: 포켓몬을 가지고 있으면\n야생의 포켓몬이 나와도\l싸우게 하면 되는 거다!\p포켓몬이 상처입었을 때는\n저기 있는 머신으로\l회복시키면 된다.\p그럼\n{PLAYER}{K_AYA} 잘 부탁한다!$
+EN: If a wild POKéMON appears, let\nyour POKéMON battle it!\pIf your POKéMON is hurt, you\nshould heal it with the machine\lto my right, or at the POKéCENTER.\pI'm counting on you!$
+
+## NewBarkTown_Lab_Text_ElmAfterTheft1 | data/maps/NewBarkTown_Lab_hns/scripts.inc:818 | px=100
+KO: 공박사: {PLAYER}{K_AYA}...\n큰일이 있었다.\p아, 맞아!\n포켓몬 할아버지의\l대발견이라는 게 뭐였느냐?$
+EN: ELM: {PLAYER}, this is terrible…\pOh, yes, what was MR. POKéMON's\nbig discovery?$
+
+## NewBarkTown_Lab_Text_ElmAfterTheft2 | data/maps/NewBarkTown_Lab_hns/scripts.inc:825 | px=93
+KO: {PLAYER}{K_EUNNEUN} 공박사에게\n이상한알을 전해줬다!$
+EN: {PLAYER} handed the MYSTERY EGG\nto PROF.ELM.$
+
+## NewBarkTown_Lab_Text_ElmAfterTheft3 | data/maps/NewBarkTown_Lab_hns/scripts.inc:829 | px=106
+KO: 공박사: 응? 뭐라고?\n이건 알...이지?\p확실히 이건 본 적이 없는\n종류인 것 같은데...\p이제 와서 포켓몬알을 보고\n놀라다니 포켓몬 할아버지도\l여전하구나...\p그런데... 모처럼 받은 알이고\n혹시 뭔가 비밀이\l있을지도 모른다.\p좋아!\n당분간 내가 맡아두고\l조사해 보겠다-$
+EN: ELM: This?$
+
+## NewBarkTown_Lab_Text_ElmAfterTheft4 | data/maps/NewBarkTown_Lab_hns/scripts.inc:844 | px=121
+KO: 공박사: 뭐? 오박사님께\n포켓몬 도감을 받았다고!?\p{PLAYER}{K_AYA} 정말이냐!?\n그거 대단한 일이란다!\p뭐니 뭐니 해도 오박사님은\n트레이너의 재능을 꿰뚫어보는\l힘이 있는 분이니까.\p호오 그렇구나...\n나도 {PLAYER}{K_IGA}\l보통 사람이 아니라고 생각했지만\l이건 일이 재미있게\l되었구나!\p너에게 준 포켓몬도\n완전히 친해진 듯하고...\p좋아!\p이대로 각지의 포켓몬체육관에\n도전해보는 게 어떻겠느냐?\p그리고...\n전부를 이겨나갈 수 있다면\l그 앞에 기다리고 있는 것은...\l포켓몬리그의 챔피언!\p...일 수도 있겠구나!\p챔피언을 목표로 하는 것은\n간단한 일이 아니지만\p우선 여기서 제일 가까운\n도라지시티의 체육관이라면\p너 정도의 힘이 있으면\n어떻게든 될 거다.\p...{PLAYER}{K_AYA}\n각지의 포켓몬체육관을\l하나씩 찾아 가는 것은\l긴 여행이 될 것으로 생각한다.\p출발하기 전에\n어머님께 얘기해 두어라.$
+EN: But… Is it a POKéMON EGG?\pIf it is, it is a great\ndiscovery!\pELM: What?!?\pPROF.OAK gave you a POKéDEX?\p{PLAYER}, is that true?\nTh-that's incredible!\pHe is superb at seeing the\npotential of people as trainers.\pWow, {PLAYER}. You may have what\nit takes to become the CHAMPION.\pYou seem to be getting on\ngreat with POKéMON too.\pYou should take the POKéMON\nGYM challenge.\pThe closest GYM would be the\none in VIOLET CITY.\p…{PLAYER}. The road to the\nchampionship will be a long one.\pBefore you leave, make sure\nthat you talk to your mom.$
+
+## NewBarkTown_Lab_Text_ElmStudyingEgg | data/maps/NewBarkTown_Lab_hns/scripts.inc:880 | px=92
+KO: 공박사: 열심히 하거라!\n나도 알에 대해 아는 대로\l연락하겠다!$
+EN: ELM: Don't give up!\nI'll call if I learn anything\labout that EGG!$
+
+## NewBarkTown_Lab_Text_ElmWaitingEggHatch | data/maps/NewBarkTown_Lab_hns/scripts.inc:894 | px=99
+KO: 공박사: 어이 {PLAYER}{K_AYA}\n건강해 보이는구나!\p그런데...\n알의 상태는 어떤가?\p어디에 갈 때도\n잘 데리고 다니고 있느냐?\p시간과 애정을 쏟아\n알을 대하면\l반드시 건강한 포켓몬이\l태어날 거다!$
+EN: ELM: Hey, has that EGG changed\nany?$
+
+## NewBarkTown_Lab_Text_ElmThoughtEggHatched | data/maps/NewBarkTown_Lab_hns/scripts.inc:906 | px=91
+KO: 공박사: 엥 {PLAYER}{K_AYA}\n알이 부화했는데\l포켓몬은 어디 있느냐?$
+EN: {PLAYER}? I thought the EGG\nhatched.\pWhere is the POKéMON?$
+
+## NewBarkTown_Lab_Text_ShowTogepi1 | data/maps/NewBarkTown_Lab_hns/scripts.inc:911 | px=99
+KO: 공박사: 어이 {PLAYER}{K_AYA}\n건강해 보이는구나!$
+EN: ELM: {PLAYER}, you look great!$
+
+## NewBarkTown_Lab_Text_ShowTogepi2 | data/maps/NewBarkTown_Lab_hns/scripts.inc:915 | px=56
+KO: 엥?\n그 포켓몬은...!$
+EN: What? That POKéMON!?!$
+
+## NewBarkTown_Lab_Text_ShowTogepi3 | data/maps/NewBarkTown_Lab_hns/scripts.inc:919 | px=112
+KO: 흐-음 이런 포켓몬은\n내가 아는 한 성도에서는\l발견한 적이 없다...\p과연 포켓몬 할아버지가\n전화로 말한 대로구나.\l이 정도라면 전설의 포켓...\p아 아니 아니 아무것도 아니다!\p어쨌든 앞으로도\n{PLAYER}{K_EULREUL} 중심으로\l대단한 일이 생기는 것은\l틀림없을 것 같구나!$
+EN: The EGG hatched! So, POKéMON\nare born from EGGS…\pNo, perhaps not all POKéMON\nare.\pWow, there's still a lot of\nresearch to be done.$
+
+## NewBarkTown_Lab_Text_ElmGiveEverstone1 | data/maps/NewBarkTown_Lab_hns/scripts.inc:932 | px=102
+KO: 좋-아! 이렇게\n두근두근하게 해주는 너에게\l선물을 주겠다!\l사양 말고 가지고 가거라!$
+EN: Thanks, {PLAYER}! You're helping\nunravel POKéMON mysteries for us!\pI want you to have this as a\ntoken of our appreciation.$
+
+## NewBarkTown_Lab_Text_ElmGiveEverstone2 | data/maps/NewBarkTown_Lab_hns/scripts.inc:938 | px=97
+KO: 그것은 변함없는돌!\p어떤 포켓몬은 일정 레벨에\n도달하면 진화한단다.\p하지만 변함없는돌을\n지니게 하면 진화를\l막을 수 있지.\p진화시키고 싶지 않은\n포켓몬이 있다면\l사용해 보거라!$
+EN: That's an EVERSTONE.\pSome species of POKéMON evolve\nwhen they grow to certain levels.\pA POKéMON holding the EVERSTONE\nwon't evolve.\pGive it to a POKéMON you don't\nwant to evolve.$
+
+## NewBarkTown_Lab_Text_ElmGiveMasterBall1 | data/maps/NewBarkTown_Lab_hns/scripts.inc:959 | px=98
+KO: 공박사: 여어 {PLAYER}!\p네 덕분에 내 연구도\n순조롭게 진행되고 있단다!\p감사의 표시로\n이걸 받아 주거라!$
+EN: ELM: Hi, {PLAYER}!\pThanks to you, my research is\ngoing great!\pTake this as a token of my\nappreciation.$
+
+## NewBarkTown_Lab_Text_ElmGiveMasterBall2 | data/maps/NewBarkTown_Lab_hns/scripts.inc:966 | px=91
+KO: 그것은 마스터볼!\p어떤 포켓몬이든\n반드시 잡을 수 있는\l궁극의 몬스터볼이다!\p포켓몬 연구의 성과를\n인정받은 사람에게만\l주어지는 볼이지.\p나보다 {PLAYER}{K_IGA}\n훨씬 잘 쓸 수 있을 거다!$
+EN: The MASTER BALL is the best!\pIt's the ultimate BALL! It'll\ncatch any POKéMON without fail.\pIt's given only to recognized\nPOKéMON researchers.\pI think you can make much better\nuse of it than I can, {PLAYER}!$
+
+## NewBarkTown_Lab_Text_KimonoGirls | data/maps/NewBarkTown_Lab_hns/scripts.inc:977 | px=98
+KO: 그런데...\n아름다운 전통무용수들이\l너를 찾으러 왔었단다.\p인주시티의 예술극장에서\n널 기다린다고 하더구나.\p그 알 때문에 여러 가지\n일에 휘말려서\l힘들었을 테지만...\p끝까지 해냈으면 좋겠구나!$
+EN: By the way...\nA group of beautiful KIMONO\lGIRLS were looking for you.\pThey told me they are\nwaiting for you at the\lECRUTEAK DANCE THEATER.\pI know you've gone through many\nthings since that EGG got you\linvolved in all this...\pI hope you'll carry through it.$
+
+## NewBarkTown_Lab_Text_KimonoWaiting | data/maps/NewBarkTown_Lab_hns/scripts.inc:988 | px=91
+KO: 공박사: 전통무용수들이\n인주시티의 예술극장에서\l널 기다리고 있단다!$
+EN: PROF.ELM: The KIMONO\nGIRLS are waiting for you at\lthe ECRUTEAK DANCE THEATER.$
+
+## NewBarkTown_Lab_Text_League | data/maps/NewBarkTown_Lab_hns/scripts.inc:993 | px=95
+KO: 공박사: 후후...\n수고했다!\p그 희귀한 알 때문에\n큰일을 겪게 되었구나.\p전통무용수들이\n나에 대해 뭐라고 했느냐?\p하지만 나는 그 일과\n아무 관계도 없다.\p모든 것은 네 스스로\n결정하고 해낸 일이다.\p여기까지 해낸 너라면\n포켓몬리그에도\l도전할 수 있을 거다!\p자! 석영고원으로 가거라!\p가는 길은 알고 있느냐?\n27번도로를 지나서\l26번도로로 들어가거라.\p거기서 곧장\n북쪽으로 나아가거라!$
+EN: PROF.ELM: Hahaha...\nGood job!\pThat rare EGG has brought you\na lot of trouble, huh?\pThe KIMONO GIRLS said something\nabout me?\pI have nothing to do with it.\pYou made your decision and went\nthrough with it.\pHaving done so much, you should\nbe able to face the LEAGUE now!\pYou should head for INDIGO\nPLATEAU!\pDo you know how to get there?\nFollow ROUTE 27 to ROUTE 26.\pOnce there, go straight north!$
+
+## NewBarkTown_Lab_Text_ElmGiveTicket1 | data/maps/NewBarkTown_Lab_hns/scripts.inc:1015 | px=101
+KO: 공박사: 여어 {PLAYER}!\n기다리고 있었다!\p널 부른 것은\n주고 싶은 게 있어서다!\p자! 승선티켓이다!\p이제 관동지방에서도\n포켓몬을 잡을 수 있겠구나!$
+EN: ELM: {PLAYER}! There you are!\pI called because I have\nsomething for you.\pSee? It's an S.S.TICKET.\pNow you can catch POKéMON in\nKANTO.$
+
+## NewBarkTown_Lab_Text_ElmGiveTicket2 | data/maps/NewBarkTown_Lab_hns/scripts.inc:1024 | px=90
+KO: 쾌속선은 담청시티의\n항구에서 출발한단다.\p하지만 {PLAYER}{K_EUNNEUN}\n이미 알고 있겠구나.\p포켓몬과 함께\n여러 곳을 돌아다녔으니\l말이다.\p관동에 가면\n오박사님께 안부 전해줘!$
+EN: The ship departs from OLIVINE\nCITY.\pBut you knew that already,\n{PLAYER}.\pAfter all, you've traveled all\nover with your POKéMON.\pGive my regards to PROF.OAK in\nKANTO!$
+
+## NewBarkTown_Lab_Text_AideGivePotion | data/maps/NewBarkTown_Lab_hns/scripts.inc:1039 | px=97
+KO: {PLAYER}님!\n심부름하실 때 필요할 테니\l이걸 드리지요!$
+EN: {PLAYER}, I want you to have\nthis for your errand.$
+
+## NewBarkTown_Lab_Text_AideAlwaysBusy | data/maps/NewBarkTown_Lab_hns/scripts.inc:1044 | px=94
+KO: 연구소에는 저희 셋뿐이라\n늘 바쁘답니다.$
+EN: There are only three of us, so\nwe're always busy.$
+
+## NewBarkTown_Lab_Text_AideSave | data/maps/NewBarkTown_Lab_hns/scripts.inc:1048 | px=98
+KO: 리포트를 자주 작성해\n모험을 기록해 두세요!\pSTART 버튼을 누른 다음\n리포트를 기록하면 됩니다!$
+EN: Don't forget to save your game\nregularly!\pPress the START button, then\nSAVE the game!$
+
+## NewBarkTown_Lab_Text_AideTheftTestimony | data/maps/NewBarkTown_Lab_hns/scripts.inc:1054 | px=113
+KO: 밖에서 큰 소리가 났어요...\p확인하러 나간 사이에\n누군가 포켓몬을 훔쳤어요.\p어떻게 그런 짓을 할 수 있죠!?\p...하아...\n도난당한 포켓몬은\l지금쯤 어떻게 지낼까요...\p나쁜 사람이 키우면\n포켓몬도 나빠진다던데...$
+EN: There was a loud noise\noutside…\pWhen we went to look,\nsomeone stole a POKéMON.\pIt's unbelievable that anyone\nwould do that!\p…sigh… That stolen POKéMON.\pI wonder how it's doing.\pThey say a POKéMON raised by a\nbad person turns bad itself.$
+
+## NewBarkTown_Lab_Text_AideGiveBalls | data/maps/NewBarkTown_Lab_hns/scripts.inc:1065 | px=89
+KO: {PLAYER}님!\p포켓몬 도감을 채우는 데\n이걸 사용해 주세요!$
+EN: {PLAYER}!\pUse these on your POKéDEX\nquest!$
+
+## NewBarkTown_Lab_Text_Officer1 | data/maps/NewBarkTown_Lab_hns/scripts.inc:1076 | px=100
+KO: 이 연구소에서 포켓몬이\n도난당했다고 하더군…\p방금 공박사님께\n사건 이야기를 듣고 있었지.\p범인은 새빨간 머리의\n남자아이라 하더군…\p뭐라고?\p자네는 그런 트레이너와\n싸웠다는 겐가?\p그런데 그 소년의\n이름은 알고 있나?$
+EN: I heard a POKéMON was stolen\nhere…\pI was just getting some\ninformation from PROF.ELM.\pApparently, it was a young\nmale with long, red hair…\pWhat?\pYou battled a trainer like\nthat?\pDid you happen to get his\nname?$
+
+## NewBarkTown_Lab_Text_Officer2_1 | data/maps/NewBarkTown_Lab_hns/scripts.inc:1089 | px=99
+KO: 알겠네!\n{RIVAL}{K_I}라고 하는군?$
+EN: OK! So {RIVAL} was his name?$
+
+## NewBarkTown_Lab_Text_Officer2 | data/maps/NewBarkTown_Lab_hns/scripts.inc:1093 | px=74
+KO: 협력해 줘서 고맙네!$
+EN: Thanks for helping my\ninvestigation!$
+
+## NewBarkTown_Lab_Text_OfficerNo | data/maps/NewBarkTown_Lab_hns/scripts.inc:1096 | px=62
+KO: 그 소년의 이름을\n알고 있지 않나?$
+EN: Surely you got his name?!$
+
+## NewBarkTown_Lab_Text_Elm_CallMe | data/maps/NewBarkTown_Lab_hns/scripts.inc:1100 | px=114
+KO: 공박사: 아, {PLAYER}!\p포켓몬 도감은\n어디까지 채웠느냐?\p지금은 바쁘지만\n나중에 전화해 주면\l얼마나 진행됐는지 살펴보겠다!$
+EN: Ah, {PLAYER}!\pHow's your POKéDEX coming along?\nI'm busy now, but call me sometime\land I can check your progress!$
+
+## NewBarkTown_PlayersHouse_1F_Text_MomAnythingElse | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:157 | px=68
+KO: 그 밖에 엄마가\n도와줄 일은 없니?$
+EN: Is there anything else I can\nhelp you with, sweetie?$
+
+## NewBarkTown_PlayersHouse_1F_Text_CurrentSavings | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:161 | px=97
+KO: 지금 엄마가 맡아둔 용돈은\n{STR_VAR_2}이란다.$
+EN: I'm holding {STR_VAR_2}\nfor you right now.$
+
+## NewBarkTown_PlayersHouse_1F_Text_EnableSaving | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:165 | px=100
+KO: 네가 버는 돈을\n엄마가 조금씩 저금해줄까?$
+EN: Do you want me to save some of the\nmoney you earn?$
+
+## NewBarkTown_PlayersHouse_1F_Text_SavingEnabled | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:169 | px=112
+KO: 알았어! 포켓몬 승부로 번 돈의\n25%를 엄마가 저금해줄게.$
+EN: Okay! I'll save 25% of\nthe money you earn from battles.$
+
+## NewBarkTown_PlayersHouse_1F_Text_DisableSaving | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:173 | px=84
+KO: 엄마가 용돈을\n저금하는 걸 그만둘까?$
+EN: Would you like me to stop\nsaving for you?$
+
+## NewBarkTown_PlayersHouse_1F_Text_SavingDisabled | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:177 | px=62
+KO: 알았어. 당분간은\n저금하지 않을게.$
+EN: Okay, I'll stop saving for now.$
+
+## NewBarkTown_PlayersHouse_1F_Text_Goodbye | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:181 | px=79
+KO: 조심해서 다녀오너라!$
+EN: Take care, sweetie!$
+
+## NewBarkTown_PlayersHouse_1F_Text_DepositSuccess | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:184 | px=62
+KO: 엄마: 알았어!\n소중히 맡아둘게.$
+EN: MOM: Sounds good! I'll put that in\nsavings for you.$
+
+## NewBarkTown_PlayersHouse_1F_Text_WithdrawSuccess | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:188 | px=72
+KO: 엄마: 자 여기 있어!$
+EN: MOM: Here you go!$
+
+## NewBarkTown_PlayersHouse_1F_Text_NoMoneyToDeposit | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:191 | px=73
+KO: 엄마: 어머? 지금은\n맡길 용돈이 없구나.$
+EN: MOM: You don't have any money to\ndeposit right now, sweetie.$
+
+## NewBarkTown_PlayersHouse_1F_Text_NoMoneyToWithdraw | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:195 | px=81
+KO: 엄마: 아직 엄마가\n맡아둔 용돈이 없는걸.$
+EN: MOM: I haven't saved any money\nfor you yet, honey.$
+
+## NewBarkTown_PlayersHouse_1F_Text_ElmsLookingForYou | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:304 | px=73
+KO: 어머 {PLAYER}{K_AYA}!\n이웃의 공박사님이\l너를 찾고 계셨어.\p너한테\n부탁할 것이 있대.\p맞다!\n깜빡할 뻔했구나.\p수리를 맡겼던\n포켓기어가 왔어.\p자!$
+EN: Oh, {PLAYER}…! Our neighbor,\nPROF.ELM, was looking for you.\pHe said he wanted you to do\nsomething for him.\pOh! I almost forgot! Your POKéGEAR\nis back from the repair shop.\pHere you go!$
+
+## NewBarkTown_PlayersHouse_1F_Text_ObtainedPokeGear | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:316 | px=71
+KO: {PLAYER}{K_EUNNEUN}\n포켓기어를 받았다!$
+EN: {PLAYER} obtained the POKéGEAR.$
+
+## NewBarkTown_PlayersHouse_1F_Text_ExplainPokeGear | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:320 | px=111
+KO: 엄마: 전화를 걸 상대의 이름이\n포켓기어에 등록된단다.\p걸고 싶은 사람의 이름을\n선택하면 끝!\p엄마의 번호는\n벌써 등록해 뒀어.\p정말 편리하지?$
+EN: MOM: Phone numbers are stored\nin memory.\pJust choose a name you want to call.\pGee, isn't that convenient?$
+
+## NewBarkTown_PlayersHouse_1F_Text_WearTheseRunningShoes | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:329 | px=66
+KO: 참 러닝슈즈도\n잊지 말고 신으렴!$
+EN: Oh, and don't forget your\nRUNNING SHOES!$
+
+## NewBarkTown_PlayersHouse_1F_Text_SwitchShoesWithRunningShoes | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:333 | px=90
+KO: {PLAYER}{K_EUNNEUN}\n러닝슈즈로 갈아 신었다!$
+EN: {PLAYER} switched shoes with the\nRUNNING SHOES.$
+
+## NewBarkTown_PlayersHouse_1F_Text_ExplainRunningShoes | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:337 | px=123
+KO: 엄마: {PLAYER}{K_AYA}!\p러닝슈즈를 신고 B 버튼을\n누르고 있으면 빨리 달릴 수 있어!$
+EN: MOM: {PLAYER}, press the B Button\nwhile wearing these to run fast!$
+
+## NewBarkTown_PlayersHouse_1F_Text_MomHurryUpElmIsWaiting | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:342 | px=130
+KO: 엄마: 자 공박사님이 기다리고 계셔.\n빨리 가야지!$
+EN: MOM: PROF.ELM is waiting for you.\pHurry up, baby!$
+
+## NewBarkTown_PlayersHouse_1F_Text_MomsFriend | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:346 | px=113
+KO: 안녕, {PLAYER}!\n놀러왔어!\p{PLAYER}{K_AYA}, 알고 있니?\p우리 딸이 말이야,\n공박사님의 조수가 되고 싶다고\l고집을 부리는 거 있지!\p정말 포켓몬을 좋아하나 봐!$
+EN: Hi, {PLAYER}!\pI'm visiting!\pHave you heard?\pMy daughter is adamant about\nbecoming PROF.ELM's assistant.\pShe really loves POKéMON!$
+
+## NewBarkTown_PlayersHouse_1F_Text_MomLeaving | data/maps/NewBarkTown_PlayersHouse_1F_hns/scripts.inc:355 | px=112
+KO: 엄마: 어머 귀여운 포켓몬이네!\n어디서 받았니?\p...... ...... ......\p...그래 모험을 떠나는구나.\n힘든 여행이 될 것 같네...\p...조심해서 다녀와야 한다.\p포켓몬은 소중한 친구.\n힘을 합쳐 열심히 해야 해.\p자 다녀오너라!\n엄마가 응원하고 있어!$
+EN: MOM: Wow, that's a cute POKéMON.\nWhere did you get it?\p…\pSo, you're leaving on an adventure...\nThat does sound challenging...\pJust be careful.\pPOKéMON are your friends.\nYou need to work as a team.\pNow, go on!\nI'm behind you all the way!$
+
+## NewBarkTown_PlayersHouse_2F_Text_NES | data/maps/NewBarkTown_PlayersHouse_2F_hns/scripts.inc:84 | px=153
+KO: {PLAYER}{K_EUNNEUN} 현대 컴보이로 게임을 했다.\p…좋아!\n슬슬 가야지!$
+EN: {PLAYER} played with the NES.\p…Okay!\nIt's time to go!$
+
+## NewBarkTown_Text_ElmName | data/maps/NewBarkTown_hns/scripts.inc:22 | px=24
+KO: 공박사$
+EN: PROF.ELM$
+
+## NewBarkTown_Text_LabSign | data/maps/NewBarkTown_hns/scripts.inc:227 | px=78
+KO: 공박사 포켓몬 연구소$
+EN: PROF.ELM'S LAB$
+
+## NewBarkTown_Text_Door | data/maps/NewBarkTown_hns/scripts.inc:230 | px=57
+KO: 문이 잠겨 있다.$
+EN: The door is locked.$
+
+## NewBarkTown_Text_Wooper | data/maps/NewBarkTown_hns/scripts.inc:233 | px=42
+KO: 우파: 웅팟!$
+EN: WOOPER: Woooooop.$
+
+## NewBarkTown_Text_FatManState2 | data/maps/NewBarkTown_hns/scripts.inc:236 | px=97
+KO: 네가 가지고 있는 포켓기어\n무척 멋있구나!\p혹시... 최신형?$
+EN: Wow, your POKéGEAR is impressive!\nDid your mom get it for you?$
+
+## NewBarkTown_Text_FatManState3 | data/maps/NewBarkTown_hns/scripts.inc:241 | px=70
+KO: 여! {PLAYER}\p공박사님이 새로운\n포켓몬을 발견했대.$
+EN: Yo, {PLAYER}!\pI hear PROF.ELM discovered\nsome new POKéMON.$
+
+## NewBarkTown_Text_LassState2 | data/maps/NewBarkTown_hns/scripts.inc:246 | px=102
+KO: 이런! 포켓몬도 없이\n도로에 나가다니 위험해!\p근처 마을까지는\n야생의 포켓몬이 튀어나오는\l풀숲뿐이니까!$
+EN: Wait, {PLAYER}!\pIt's dangerous to go out\nwithout a POKéMON!\pWild POKéMON jump out of the grass\non the way to the next town.$
+
+## NewBarkTown_Text_LassState3 | data/maps/NewBarkTown_hns/scripts.inc:253 | px=78
+KO: 어머! 귀여운 포켓몬!\n나도 갖고 싶어.$
+EN: Oh! Your POKéMON is adorable!\nI wish I had one!$
+
+## NewBarkTown_Text_LassState4 | data/maps/NewBarkTown_hns/scripts.inc:257 | px=78
+KO: 어머 {PLAYER}\n또 외출하니?\p외출할 때는 엄마한테\n꼭 말해야지!$
+EN: Hi, {PLAYER}! Leaving again?\pYou should tell your mom if\nyou are leaving.$
+
+## NewBarkTown_Text_LassState5 | data/maps/NewBarkTown_hns/scripts.inc:263 | px=102
+KO: 포켓기어가 있으면 언제라도\n엄마한테 건강한 목소리를\l들려줄 수 있어.$
+EN: Call your mom on your POKéGEAR\nto let her know how you're doing.$\p
+
+## NewBarkTown_Text_Silver1 | data/maps/NewBarkTown_hns/scripts.inc:268 | px=87
+KO: ...... ...... ......\p여기가 유명한\n공박사 포켓몬 연구소...$
+EN: . . .\pSo this is the famous ELM\nPOKéMON LAB…$
+
+## NewBarkTown_Text_Silver2 | data/maps/NewBarkTown_hns/scripts.inc:273 | px=108
+KO: ...뭐야\n사람을 빤히 쳐다보지 말라고.$
+EN: …What are you staring at?$
+
+## NewBarkTown_Text_Sign | data/maps/NewBarkTown_hns/scripts.inc:277 | px=97
+KO: 여기는 연두마을\n시작을 알리는 바람의 마을$
+EN: NEW BARK TOWN\pThe Town Where the Winds of\na New Beginning Blow$
+
+## NewBarkTown_Text_PlayersHouse | data/maps/NewBarkTown_hns/scripts.inc:289 | px=88
+KO: 여기는 {PLAYER}의 집$
+EN: {PLAYER}'S HOUSE$
+
+## NewBarkTown_Text_ElmsHouse | data/maps/NewBarkTown_hns/scripts.inc:292 | px=70
+KO: 여기는 공박사의 집$
+EN: PROF.ELM'S HOUSE$
+
+## NewSinjoh_HotSprings_Text_MualaniBefore | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:39 | px=138
+KO: 마을 사람이냐고요? 관광객이냐고요?\n무례한 질문이군요!\p꼭 알고 싶다면 말씀드리죠.\n저는 마을 사람이에요.\p우리 가족은 이 온천을\n가장 먼저 즐겼던\l이들 중 한 집안이에요.\p증거로 물방울플레이트도\n가지고 있다고요.$
+EN: Am I a local or a visitor?\nWhat a rude question!\pIf you must know, I'm a local.\pMy family was among the first to\nenjoy these springs.\pSee, I even have this SPLASH PLATE\nto prove it.$
+
+## NewSinjoh_HotSprings_Text_MualaniBeforeBattle | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:50 | px=126
+KO: 잠깐...\p전설의 포켓몬을 진정시키는 데\n물방울플레이트가 필요하다고요?\p전통무용수들이 당신을 인정했다면\n저도 인정하겠어요.\p하지만 이걸 얻으려면\n실력은 보여줘야 해요.$
+EN: Wait...\pYou need the SPLASH PLATE\nto tame the legendary POKéMON?\pIf the KIMONO GIRLS think you\nare worthy, then so do I.\pBut you'll still need to earn\nit.$
+
+## NewSinjoh_HotSprings_Text_MualaniDefeat | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:59 | px=89
+KO: 받을 자격이 충분하군요.$
+EN: Well earned.$
+
+## NewSinjoh_HotSprings_Text_MualaniAfter | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:62 | px=102
+KO: 그 플레이트를 떠나보내기는\n쉽지 않아요.\p하지만 상황이 바뀌면\n우리도 바뀌어야겠지요.\p플레이트는 당신 거예요.$
+EN: It is hard for me to let that\nplate go.\pBut when the situation changes,\nit is important for us to change\ltoo.\pThe plate is yours.$
+
+## NewSinjoh_HotSprings_Text_Sign1 | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:74 | px=32
+KO: 신도마을\n온천$
+EN: NEW SINJOH\nHOT SPRINGS$
+
+## NewSinjoh_HotSprings_Text_Sign2 | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:82 | px=89
+KO: 위험\n야생 포켓몬의 겨울잠 굴$
+EN: DANGER\nWILD HIBERNATION DEN$
+
+## NewSinjoh_HotSprings_Text_SkierF | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:90 | px=88
+KO: 추운 건 정말 싫어!\p난 온천 때문에 온 거야!$
+EN: I hate the cold!\pI'm just here for the hot springs!$
+
+## NewSinjoh_HotSprings_Text_SkierM | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:98 | px=105
+KO: 나는 스노보드를 타러 왔는데\n여자친구는 하루 종일\l온천에만 있고 싶어 해!$
+EN: I came here to snowboard\nbut all my girlfriend wants to do\lis sit in the springs all day!$
+
+## NewSinjoh_HotSprings_Text_OldLady | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:108 | px=111
+KO: 우리 영감은 신경 쓰지 말거라.\p걱정일랑 다 녹여버리렴.$
+EN: Ignore my husband.\pLet your worries melt away.$
+
+## NewSinjoh_HotSprings_Text_CreepyMan | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:116 | px=90
+KO: 어으으...\p등에 닿는 물이\n마법처럼 느껴지는구나.\p너도 허리가 아프다면\n나랑 같이 여기 있으렴...$
+EN: Ouughh...\pThis water feels magical on my back.\pIf you have back pain too,\nyou should stay here with me...$
+
+## NewSinjoh_HotSprings_Text_PLATutorIntro | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:243 | px=105
+KO: 이 온천에는\n고대의 힘이 흐르고 있지.\p네 포켓몬에게 잊혀진 시대의\n기술을 가르쳐 줄 수 있단다.\p관심 있니?$
+EN: The ancient power flows\nthrough these springs.\pI can teach your POKeMON moves\nfrom a forgotten age.\pInterested?$
+
+## NewSinjoh_HotSprings_Text_PLATutorChoose | data/maps/NewSinjoh_HotSprings_hns/scripts.inc:250 | px=70
+KO: 자신이 써보고 싶은\n기술은?$
+EN: Which move would you like?$
+

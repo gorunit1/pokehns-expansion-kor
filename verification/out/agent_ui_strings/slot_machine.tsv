@@ -1,0 +1,5 @@
+src/slot_machine.c	653			sText_QuitTheGame	'게임을 그만두겠습니까?'
+src/slot_machine.c	654			sText_YouveGot9999Coins	'동전이 9999개\\n담겨 있습니다.'
+src/slot_machine.c	655			sText_YouveRunOutOfCoins	'동전이 없습니다.\\n게임을 종료합니다.'
+src/slot_machine.c	656			sText_YouDontHaveThreeCoins	'동전 3개가 없습니다!'
+src/slot_machine.c	657			sText_ReelTimeHelp	'   BD 타임\\n   차분히 노리면 어느 마크든\\n   멈출 수 있는 찬스 게임!\\n   물론 뽑은 횟수만큼\\n   BD 타임을 즐길 수 있어!\\n   빅 보너스가 나오면 종료'

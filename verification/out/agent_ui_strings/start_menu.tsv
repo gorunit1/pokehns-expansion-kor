@@ -1,0 +1,3 @@
+src/start_menu.c	206	FRONTIER_STAGES_PER_CHALLENGE + 1	baseBlock	sText_MenuDebug	'DEBUG'
+src/start_menu.c	495	MENU_ACTION_RETIRE_BUG_CONTEST	curChallengeBattleNum	sText_AM	'오전'
+src/start_menu.c	496	MENU_ACTION_RETIRE_BUG_CONTEST	curChallengeBattleNum	sText_PM	'오후'

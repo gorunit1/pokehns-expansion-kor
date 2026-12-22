@@ -1,0 +1,3366 @@
+## gBerries | src/berry.c:89
+KO: 버치
+
+## gBerries | src/berry.c:95
+KO: 새빨간 열매는 아주 맵고 자극적이다.
+
+## gBerries | src/berry.c:96
+KO: 매우 귀여운 꽃이 핀다.
+
+## gBerries | src/berry.c:122
+KO: 유루
+
+## gBerries | src/berry.c:128
+KO: 겉과 속 모두 딱딱하고 떫지만
+
+## gBerries | src/berry.c:129
+KO: 충분히 다 먹을 수 있다.
+
+## gBerries | src/berry.c:155
+KO: 복슝
+
+## gBerries | src/berry.c:161
+KO: 속에 빈 공간이 있어 먹을 부분은 적지만
+
+## gBerries | src/berry.c:162
+KO: 매우 달고 맛있다.
+
+## gBerries | src/berry.c:188
+KO: 복분
+
+## gBerries | src/berry.c:194
+KO: 잎사귀가 길고 둥글게 말린 것은
+
+## gBerries | src/berry.c:195
+KO: 약간 쓴맛이 강하다.
+
+## gBerries | src/berry.c:221
+KO: 배리
+
+## gBerries | src/berry.c:227
+KO: 껍질은 딱딱하지만 속에는 즙이 많다.
+
+## gBerries | src/berry.c:228
+KO: 상큼한 신맛이 특징이다.
+
+## gBerries | src/berry.c:254
+KO: 과사
+
+## gBerries | src/berry.c:260
+KO: 버치 등보다 조금 성장이 늦다.
+
+## gBerries | src/berry.c:261
+KO: 열매가 작을수록 맛있다.
+
+## gBerries | src/berry.c:287
+KO: 오랭
+
+## gBerries | src/berry.c:293
+KO: 자연의 은혜가 하나로 모여
+
+## gBerries | src/berry.c:294
+KO: 여러 맛이 입안에 펼쳐진다.
+
+## gBerries | src/berry.c:320
+KO: 시몬
+
+## gBerries | src/berry.c:326
+KO: 태양 에너지를 흡수할수록
+
+## gBerries | src/berry.c:327
+KO: 더 선명한 색으로 성장한다.
+
+## gBerries | src/berry.c:353
+KO: 리샘
+
+## gBerries | src/berry.c:359
+KO: 포켓몬에 좋은 성분을 천천히 비축해
+
+## gBerries | src/berry.c:360
+KO: 자라기까지 시간이 걸린다.
+
+## gBerries | src/berry.c:386
+KO: 자뭉
+
+## gBerries | src/berry.c:392
+KO: 오랭열매와 같은 종류에서 갈라졌다.
+
+## gBerries | src/berry.c:393
+KO: 오랭보다 크고 둥글다.
+
+## gBerries | src/berry.c:419
+KO: 무화
+
+## gBerries | src/berry.c:425
+KO: 베어 먹은 듯한 둥근 모양이지만
+
+## gBerries | src/berry.c:426
+KO: 속에는 매운 성분이 가득하다.
+
+## gBerries | src/berry.c:452
+KO: 위키
+
+## gBerries | src/berry.c:458
+KO: 번식 범위를 넓히기 위해
+
+## gBerries | src/berry.c:459
+KO: 포켓몬이 쥐기 쉽게 울퉁불퉁하다.
+
+## gBerries | src/berry.c:485
+KO: 마고
+
+## gBerries | src/berry.c:491
+KO: 자랄수록 열매가 점점 구부러진다.
+
+## gBerries | src/berry.c:492
+KO: 많이 구부러질수록 달다.
+
+## gBerries | src/berry.c:518
+KO: 아바
+
+## gBerries | src/berry.c:524
+KO: 꽃이 작아 햇빛을 잘 흡수하지 못한다.
+
+## gBerries | src/berry.c:525
+KO: 꼭지에 가까운 쪽이 쓰다.
+
+## gBerries | src/berry.c:551
+KO: 파야
+
+## gBerries | src/berry.c:557
+KO: 매우 크고 신 나무열매다.
+
+## gBerries | src/berry.c:558
+KO: 즙 많은 과육이 신맛을 더한다.
+
+## gBerries | src/berry.c:584
+KO: 라즈
+
+## gBerries | src/berry.c:590
+KO: 주위의 빨간 낱알은 약간 맵고
+
+## gBerries | src/berry.c:591
+KO: 중앙 부분은 떫다.
+
+## gBerries | src/berry.c:617
+KO: 블리
+
+## gBerries | src/berry.c:623
+KO: 부드러운 껍질의 파란 낱알을 먹으면
+
+## gBerries | src/berry.c:624
+KO: 입속을 까맣게 물들인다.
+
+## gBerries | src/berry.c:650
+KO: 나나
+
+## gBerries | src/berry.c:656
+KO: 달고 쓴 나무열매로
+
+## gBerries | src/berry.c:657
+KO: 세상에서 7번째로 발견되었다.
+
+## gBerries | src/berry.c:683
+KO: 서배
+
+## gBerries | src/berry.c:689
+KO: 쓴맛과 신맛이 섞여 소화에 좋다.
+
+## gBerries | src/berry.c:690
+KO: 하얗고 아름다운 꽃이 핀다.
+
+## gBerries | src/berry.c:716
+KO: 파인
+
+## gBerries | src/berry.c:722
+KO: 신 껍질을 벗긴 매운 열매를
+
+## gBerries | src/berry.c:723
+KO: 갈아 으깨면 약이 된다고 한다.
+
+## gBerries | src/berry.c:749
+KO: 유석
+
+## gBerries | src/berry.c:755
+KO: 껍질을 벗기면 과육이 많이 나온다.
+
+## gBerries | src/berry.c:756
+KO: 조금 매콤달콤한 어른스러운 맛이다.
+
+## gBerries | src/berry.c:782
+KO: 시마
+
+## gBerries | src/berry.c:788
+KO: 그대로 먹거나 바싹 졸이면
+
+## gBerries | src/berry.c:789
+KO: 진액을 요리 조미료로도 쓴다.
+
+## gBerries | src/berry.c:815
+KO: 파비
+
+## gBerries | src/berry.c:821
+KO: 비가 잦고 습한 땅에서도
+
+## gBerries | src/berry.c:822
+KO: 쑥쑥 잘 자란다.
+
+## gBerries | src/berry.c:848
+KO: 로매
+
+## gBerries | src/berry.c:854
+KO: 조금 희귀하고 고급스러워
+
+## gBerries | src/berry.c:855
+KO: 선물로 받으면 좋아한다.
+
+## gBerries | src/berry.c:881
+KO: 또뽀
+
+## gBerries | src/berry.c:887
+KO: 매우 부드러워 덥석 베어 물면
+
+## gBerries | src/berry.c:888
+KO: 단맛과 신맛이 입안에 퍼진다.
+
+## gBerries | src/berry.c:914
+KO: 토망
+
+## gBerries | src/berry.c:920
+KO: 크고 매운 나무열매로
+
+## gBerries | src/berry.c:921
+KO: 추운 계절에 먹으면 몸이 따뜻해진다.
+
+## gBerries | src/berry.c:947
+KO: 수숙
+
+## gBerries | src/berry.c:953
+KO: 떫은맛이 굉장히 강해
+
+## gBerries | src/berry.c:954
+KO: 한두 개로는 참맛을 모른다.
+
+## gBerries | src/berry.c:980
+KO: 고스티
+
+## gBerries | src/berry.c:986
+KO: 황홀한 단맛 뒤에 은은한 쓴맛이 난다.
+
+## gBerries | src/berry.c:987
+KO: 포켓몬도 매우 만족하는 맛이다.
+
+## gBerries | src/berry.c:1013
+KO: 라부탐
+
+## gBerries | src/berry.c:1019
+KO: 쓰지만 껍질째로 먹으면
+
+## gBerries | src/berry.c:1020
+KO: 표면의 털이 위장 속을 깨끗이 한다.
+
+## gBerries | src/berry.c:1046
+KO: 노멜
+
+## gBerries | src/berry.c:1052
+KO: 전체적으로 꽤 시지만
+
+## gBerries | src/berry.c:1053
+KO: 뾰족한 끝에 신맛이 특히 강하다.
+
+## gBerries | src/berry.c:1079
+KO: 메호키
+
+## gBerries | src/berry.c:1085
+KO: 불꽃타입이 아닌 포켓몬도
+
+## gBerries | src/berry.c:1086
+KO: 먹으면 불꽃을 토할 정도로 맵다.
+
+## gBerries | src/berry.c:1112
+KO: 자야
+
+## gBerries | src/berry.c:1118
+KO: 먼바다에서 떠내려왔지만
+
+## gBerries | src/berry.c:1119
+KO: 지금은 성도지방에서도 재배된다.
+
+## gBerries | src/berry.c:1145
+KO: 슈박
+
+## gBerries | src/berry.c:1151
+KO: 한없이 달콤한 자연의 은혜다.
+
+## gBerries | src/berry.c:1152
+KO: 20인치를 넘는 것도 발견된다.
+
+## gBerries | src/berry.c:1178
+KO: 두리
+
+## gBerries | src/berry.c:1184
+KO: 말도 못 하게 쓴 나무열매로
+
+## gBerries | src/berry.c:1185
+KO: 한입 먹으면 딸꾹질도 멈춘다.
+
+## gBerries | src/berry.c:1211
+KO: 루베
+
+## gBerries | src/berry.c:1217
+KO: 먹음직스러운 빛깔이지만
+
+## gBerries | src/berry.c:1218
+KO: 먹어 보면 굉장히 시다.
+
+## gBerries | src/berry.c:1244
+KO: 오카
+
+## gBerries | src/berry.c:1250
+KO: 예전에는 열대 지방에서 많이 재배됐다.
+
+## gBerries | src/berry.c:1251
+KO: 작열하는 매운맛을 자랑한다.
+
+## gBerries | src/berry.c:1277
+KO: 꼬시개
+
+## gBerries | src/berry.c:1283
+KO: 열매 속에 작은 공기 방울이 많아
+
+## gBerries | src/berry.c:1284
+KO: 물에 둥둥 뜬다.
+
+## gBerries | src/berry.c:1310
+KO: 초나
+
+## gBerries | src/berry.c:1316
+KO: 땅에 떨어진 번개 에너지를 받아
+
+## gBerries | src/berry.c:1317
+KO: 크고 풍성하게 자란다.
+
+## gBerries | src/berry.c:1343
+KO: 린드
+
+## gBerries | src/berry.c:1349
+KO: 식물 특유의 풋내가 날 때도 있지만
+
+## gBerries | src/berry.c:1350
+KO: 섬유질이 많고 몸에 좋다.
+
+## gBerries | src/berry.c:1376
+KO: 플카
+
+## gBerries | src/berry.c:1382
+KO: 떫은맛과 신맛이 잘 어우러져
+
+## gBerries | src/berry.c:1383
+KO: 산뜻하며 차게 하면 더 맛있다.
+
+## gBerries | src/berry.c:1409
+KO: 로플
+
+## gBerries | src/berry.c:1415
+KO: 과육에는 열을 내는 성분이 있어
+
+## gBerries | src/berry.c:1416
+KO: 차가운 마음도 따뜻하게 한다.
+
+## gBerries | src/berry.c:1442
+KO: 으름
+
+## gBerries | src/berry.c:1448
+KO: 겉은 선명한 초록색이지만
+
+## gBerries | src/berry.c:1449
+KO: 속에는 떫고 까만 열매가 가득하다.
+
+## gBerries | src/berry.c:1475
+KO: 슈캐
+
+## gBerries | src/berry.c:1481
+KO: 단맛 가득한 과육 속에서
+
+## gBerries | src/berry.c:1482
+KO: 단단하고 향기로운 풍미가 느껴진다.
+
+## gBerries | src/berry.c:1508
+KO: 바코
+
+## gBerries | src/berry.c:1514
+KO: 멀리 있던 두 나무열매가 바람에 만나
+
+## gBerries | src/berry.c:1515
+KO: 열매를 맺어 신종이 됐다고 한다.
+
+## gBerries | src/berry.c:1541
+KO: 야파
+
+## gBerries | src/berry.c:1547
+KO: 사람이 다가가면 끝이 둥글게 부풀어
+
+## gBerries | src/berry.c:1548
+KO: 마음을 읽는다고 전해진다.
+
+## gBerries | src/berry.c:1574
+KO: 리체
+
+## gBerries | src/berry.c:1580
+KO: 끝의 실 같은 꽃잎을 바람에 흔들어
+
+## gBerries | src/berry.c:1581
+KO: 벌레포켓몬을 불러들인다.
+
+## gBerries | src/berry.c:1607
+KO: 루미
+
+## gBerries | src/berry.c:1613
+KO: 떫은맛이 강해 피클에 자주 쓰인다.
+
+## gBerries | src/berry.c:1614
+KO: 그대로 먹어도 자극적이다.
+
+## gBerries | src/berry.c:1640
+KO: 수불
+
+## gBerries | src/berry.c:1646
+KO: 옛날부터 이상한 힘이 있다고 전해져
+
+## gBerries | src/berry.c:1647
+KO: 말려서 부적으로 쓰기도 한다.
+
+## gBerries | src/berry.c:1673
+KO: 하반
+
+## gBerries | src/berry.c:1679
+KO: 많이 모아 졸이면 쓴맛이 사라져
+
+## gBerries | src/berry.c:1680
+KO: 잼 재료로도 좋다.
+
+## gBerries | src/berry.c:1706
+KO: 마코
+
+## gBerries | src/berry.c:1712
+KO: 표면의 가시로 포켓몬에 들러붙어
+
+## gBerries | src/berry.c:1713
+KO: 먼 땅까지 운반된다.
+
+## gBerries | src/berry.c:1739
+KO: 바리비
+
+## gBerries | src/berry.c:1745
+KO: 매우 단단하고 자극이 강한 맛이라
+
+## gBerries | src/berry.c:1746
+KO: 옛날에는 약 재료로 썼다.
+
+## gBerries | src/berry.c:1772
+KO: 카리
+
+## gBerries | src/berry.c:1778
+KO: 속을 파내 말린 뒤 구멍에 불면
+
+## gBerries | src/berry.c:1779
+KO: 뭐라 말할 수 없는 소리가 난다.
+
+## gBerries | src/berry.c:1805
+KO: 치리
+
+## gBerries | src/berry.c:1811
+KO: 수수께끼의 치리열매에는 바다의 힘이
+
+## gBerries | src/berry.c:1812
+KO: 깃들었다는 소문이 있다.
+
+## gBerries | src/berry.c:1838
+KO: 용아
+
+## gBerries | src/berry.c:1844
+KO: 수수께끼의 용아열매에는 육지의 힘이
+
+## gBerries | src/berry.c:1845
+KO: 깃들었다는 소문이 있다.
+
+## gBerries | src/berry.c:1871
+KO: 캄라
+
+## gBerries | src/berry.c:1877
+KO: 수수께끼의 캄라열매에는 하늘의 힘이
+
+## gBerries | src/berry.c:1878
+KO: 깃들었다는 소문이 있다.
+
+## gBerries | src/berry.c:1904
+KO: 야타비
+
+## gBerries | src/berry.c:1910
+KO: 수수께끼의 야타비열매에는 모든 생명체의 힘이
+
+## gBerries | src/berry.c:1911
+KO: 깃들었다고 전해진다.
+
+## gBerries | src/berry.c:1937
+KO: 규살
+
+## gBerries | src/berry.c:1943
+KO: 이상하고 이상한 나무열매다.
+
+## gBerries | src/berry.c:1944
+KO: 무슨 일이 생길지는 알 수 없다.
+
+## gBerries | src/berry.c:1970
+KO: 랑사
+
+## gBerries | src/berry.c:1976
+KO: 전설의 열매라고 전해진다.
+
+## gBerries | src/berry.c:1977
+KO: 가지고 있으면 매우 행복해진다고 한다.
+
+## gBerries | src/berry.c:2003
+KO: 스타
+
+## gBerries | src/berry.c:2009
+KO: 너무나도 힘이 강해서
+
+## gBerries | src/berry.c:2010
+KO: 세상 끝에 버려진 환상의 열매다.
+
+## gBerries | src/berry.c:2036
+KO: 의문
+
+## gBerries | src/berry.c:2042
+KO: 정체불명의 나무열매다.
+
+## gBerries | src/berry.c:2043
+KO: 밤하늘에 뜬 별의 힘을 지닌 듯하다.
+
+## gBerries | src/berry.c:2069
+KO: 미클
+
+## gBerries | src/berry.c:2075
+KO: 함께 먹은 것을 달게 느끼게 한다.
+
+## gBerries | src/berry.c:2076
+KO: 이 열매 자체는 매우 떫다.
+
+## gBerries | src/berry.c:2102
+KO: 애슈
+
+## gBerries | src/berry.c:2108
+KO: 표면은 단단한 껍질에 둘러싸여 있지만
+
+## gBerries | src/berry.c:2109
+KO: 속은 달고 부드러운 크림 같다.
+
+## gBerries | src/berry.c:2135
+KO: 자보
+
+## gBerries | src/berry.c:2141
+KO: 작은 낱알이 모여 있는 나무열매다.
+
+## gBerries | src/berry.c:2142
+KO: 거칠게 다루면 튀며 리드미컬한 소리가 난다.
+
+## gBerries | src/berry.c:2168
+KO: 애터
+
+## gBerries | src/berry.c:2174
+KO: 열매를 떼면 하나하나가 팽이 같은 모양이라
+
+## gBerries | src/berry.c:2175
+KO: 옛날에는 이것을 가지고 놀았다.
+
+## gBerries | src/berry.c:2201
+KO: 로셀
+
+## gBerries | src/berry.c:2207
+KO: 진한 단맛 속에서 느껴지는 약간의 쓴맛은
+
+## gBerries | src/berry.c:2208
+KO: 식재료에 포인트를 주기에 적절하다.
+
+## gBerries | src/berry.c:2234
+KO: 악키
+
+## gBerries | src/berry.c:2240
+KO: 지옥과도 같은 매운맛에 이어서
+
+## gBerries | src/berry.c:2241
+KO: 강렬한 떫은맛이 몰아친다.
+
+## gBerries | src/berry.c:2267
+KO: 타라프
+
+## gBerries | src/berry.c:2273
+KO: 겉 부분은 매우 쓰지만
+
+## gBerries | src/berry.c:2274
+KO: 속은 달아서 쥬스 같다.
+
+## gBerries | src/berry.c:2300
+KO: 의문
+
+## gBerries | src/berry.c:2306
+KO: 정체불명의 나무열매다.
+
+## gBerries | src/berry.c:2307
+KO: 밤하늘에 뜬 별의 힘을 지닌 듯하다.
+
+## sText_BerryBlenderStart | src/berry_blender.c:256
+KO: 나무열매블렌더를 작동시킵니다.\p섞을 나무열매를 선택해 주십시오.\p
+
+## sText_WasMade | src/berry_blender.c:258
+KO: 이 만들어졌다!
+
+## sText_BlenderMisterName | src/berry_blender.c:271
+KO: 할아버지
+
+## sText_BlenderLaddieName | src/berry_blender.c:272
+KO: 남자아이
+
+## sText_BlenderLassieName | src/berry_blender.c:273
+KO: 여자아이
+
+## sText_BlenderMissName | src/berry_blender.c:274
+KO: 아주머니
+
+## sText_CommunicationStandby | src/berry_blender.c:276
+KO: 통신 대기 중입니다.
+
+## sText_WouldLikeToBlendAnotherBerry | src/berry_blender.c:277
+KO: 한 번 더 나무열매를 섞으시겠습니까?
+
+## sText_RunOutOfBerriesForBlending | src/berry_blender.c:278
+KO: {FONT_SHORT}나무열매블렌더에 넣을 나무열매가\n없으므로 더 이상 할 수 없습니다.\p{FONT_NORMAL}
+
+## sText_YourPokeblockCaseIsFull | src/berry_blender.c:279
+KO: {FONT_SHORT}포켓몬스낵케이스가\n가득 찬 것 같습니다.\p{FONT_NORMAL}
+
+## sText_HasNoBerriesToPut | src/berry_blender.c:280
+KO: {FONT_SHORT}에게는 나무열매블렌더에\n넣을 나무열매가 없는 것 같습니다.{FONT_NORMAL}
+
+## sText_ApostropheSPokeblockCaseIsFull | src/berry_blender.c:281
+KO: {FONT_SHORT}의 포켓몬스낵케이스가\n가득 찬 것 같습니다.\p{FONT_NORMAL}
+
+## sText_BlendingResults | src/berry_blender.c:282
+KO: 섞은 결과
+
+## sText_SpaceBerry | src/berry_blender.c:283
+KO: 열매
+
+## sText_Time | src/berry_blender.c:284
+KO: 시간
+
+## sText_Min | src/berry_blender.c:285
+KO: 분 
+
+## sText_Sec | src/berry_blender.c:286
+KO: 초
+
+## sText_MaximumSpeed | src/berry_blender.c:287
+KO: 최고 속도
+
+## sText_Ranking | src/berry_blender.c:291
+KO: 랭킹
+
+## sText_TheLevelIs | src/berry_blender.c:292
+KO: {FONT_SHORT}레벨은 
+
+## sText_TheFeelIs | src/berry_blender.c:293
+KO: 이고 부드러움은 
+
+## sText_Dot2 | src/berry_blender.c:294
+KO: 이다.{FONT_NORMAL}
+
+## sText_SavingDontTurnOff2 | src/berry_blender.c:296
+KO: {FONT_SHORT}리포트를 작성하고 있습니다.\n전원을 끄지 않도록 해주십시오.{FONT_NORMAL}
+
+## sText_BlenderMaxSpeedRecord | src/berry_blender.c:297
+KO: 나무열매블렌더\n최고 속도 랭킹!
+
+## sText_234Players | src/berry_blender.c:298
+KO: 2명\n3명\n4명
+
+## sBerryFirmnessStrings | src/berry_tag_screen.c:148
+KO: 매우 부드럽다
+
+## sBerryFirmnessStrings | src/berry_tag_screen.c:149
+KO: 부드럽다
+
+## sBerryFirmnessStrings | src/berry_tag_screen.c:150
+KO: 딱딱하다
+
+## sBerryFirmnessStrings | src/berry_tag_screen.c:151
+KO: 매우 딱딱하다
+
+## sBerryFirmnessStrings | src/berry_tag_screen.c:152
+KO: 엄청나게 딱딱하다
+
+## sText_SizeSlash | src/berry_tag_screen.c:177
+KO: 크기 /
+
+## sText_FirmSlash | src/berry_tag_screen.c:178
+KO: 경도 /
+
+## sText_BerryTag | src/berry_tag_screen.c:182
+KO: 나무열매 태그
+
+## sText_WatmelDesc1_Metric | src/berry_tag_screen.c:184
+KO: 한없이 달콤한 자연의 은혜다.
+
+## sText_WatmelDesc2_Metric | src/berry_tag_screen.c:185
+KO: 50cm를 넘는 것도 발견된다.
+
+## gDecorations | src/data/decoration/header.h:6
+KO: 작은 책상
+
+## gDecorations | src/data/decoration/header.h:11
+KO: 1인용 사이즈의 작은 책상\n위에 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:19
+KO: 작은 책상
+
+## gDecorations | src/data/decoration/header.h:24
+KO: 1인용 사이즈의 작은 책상\n위에 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:32
+KO: 포켓몬책상
+
+## gDecorations | src/data/decoration/header.h:37
+KO: 몬스터볼 형태의 책상\n위에 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:45
+KO: 묵직한 책상
+
+## gDecorations | src/data/decoration/header.h:50
+KO: 철로 만들어진 큰 책상\n위에 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:58
+KO: 울퉁불퉁책상
+
+## gDecorations | src/data/decoration/header.h:63
+KO: 나무로 만들어진 큰 책상\n위에 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:71
+KO: 푹신푹신책상
+
+## gDecorations | src/data/decoration/header.h:76
+KO: 나뭇잎으로 만들어진\n큰 책상 위에\n물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:84
+KO: 고운 책상
+
+## gDecorations | src/data/decoration/header.h:89
+KO: 유리로 만들어진\n거대한 책상 위에\n많은 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:97
+KO: 벽돌책상
+
+## gDecorations | src/data/decoration/header.h:102
+KO: 벽돌로 만들어진\n거대한 책상 위에\n많은 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:110
+KO: 캠프책상
+
+## gDecorations | src/data/decoration/header.h:115
+KO: 통나무로 만들어진\n거대한 책상 위에\n많은 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:123
+KO: 딱딱한 책상
+
+## gDecorations | src/data/decoration/header.h:128
+KO: 돌로 만들어진\n거대한 책상 위에\n많은 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:136
+KO: 작은 의자
+
+## gDecorations | src/data/decoration/header.h:141
+KO: 혼자 앉는 작은 의자
+
+## gDecorations | src/data/decoration/header.h:149
+KO: 포켓몬의자
+
+## gDecorations | src/data/decoration/header.h:154
+KO: 몬스터볼 형태의\n작은 의자
+
+## gDecorations | src/data/decoration/header.h:162
+KO: 묵직한 의자
+
+## gDecorations | src/data/decoration/header.h:167
+KO: 철로 만들어진 작은 의자
+
+## gDecorations | src/data/decoration/header.h:175
+KO: 고운 의자
+
+## gDecorations | src/data/decoration/header.h:180
+KO: 유리로 만들어진 작은 의자
+
+## gDecorations | src/data/decoration/header.h:188
+KO: 푹신푹신의자
+
+## gDecorations | src/data/decoration/header.h:193
+KO: 나뭇잎으로 만들어진\n작은 의자
+
+## gDecorations | src/data/decoration/header.h:201
+KO: 울퉁불퉁의자
+
+## gDecorations | src/data/decoration/header.h:206
+KO: 나무로 만들어진 작은 의자
+
+## gDecorations | src/data/decoration/header.h:214
+KO: 벽돌의자
+
+## gDecorations | src/data/decoration/header.h:219
+KO: 벽돌로 만들어진 작은 의자
+
+## gDecorations | src/data/decoration/header.h:227
+KO: 캠프의자
+
+## gDecorations | src/data/decoration/header.h:232
+KO: 통나무로 만들어진\n작은 의자
+
+## gDecorations | src/data/decoration/header.h:240
+KO: 딱딱한 의자
+
+## gDecorations | src/data/decoration/header.h:245
+KO: 돌로 만들어진 작은 의자
+
+## gDecorations | src/data/decoration/header.h:253
+KO: 새빨간 화분
+
+## gDecorations | src/data/decoration/header.h:258
+KO: 새빨간 꽃이 피어 있는 화분
+
+## gDecorations | src/data/decoration/header.h:266
+KO: 남국의 화분
+
+## gDecorations | src/data/decoration/header.h:271
+KO: 남국의 식물이\n심어져 있는 화분
+
+## gDecorations | src/data/decoration/header.h:279
+KO: 귀여운 꽃
+
+## gDecorations | src/data/decoration/header.h:284
+KO: 귀여운 꽃이 피어 있는 화분
+
+## gDecorations | src/data/decoration/header.h:292
+KO: 컬러풀 화분
+
+## gDecorations | src/data/decoration/header.h:297
+KO: 여러 가지 꽃이 피어 있는\n큰 화분
+
+## gDecorations | src/data/decoration/header.h:305
+KO: 큰 화분
+
+## gDecorations | src/data/decoration/header.h:310
+KO: 우산 같은 형태를 한\n큰 화분
+
+## gDecorations | src/data/decoration/header.h:318
+KO: 훌륭한 화분
+
+## gDecorations | src/data/decoration/header.h:323
+KO: 아주 잘 손질된\n큰 화분
+
+## gDecorations | src/data/decoration/header.h:331
+KO: 빨강벽돌
+
+## gDecorations | src/data/decoration/header.h:336
+KO: 빨간색 벽돌\n위에 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:344
+KO: 노랑벽돌
+
+## gDecorations | src/data/decoration/header.h:349
+KO: 노란색 벽돌\n위에 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:357
+KO: 파랑벽돌
+
+## gDecorations | src/data/decoration/header.h:362
+KO: 파란색 벽돌\n위에 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:370
+KO: 빨강풍선
+
+## gDecorations | src/data/decoration/header.h:375
+KO: 물이 들어 있는 빨간 풍선\n밟으면 터진다.
+
+## gDecorations | src/data/decoration/header.h:383
+KO: 파랑풍선
+
+## gDecorations | src/data/decoration/header.h:388
+KO: 물이 들어 있는 파란 풍선\n밟으면 터진다.
+
+## gDecorations | src/data/decoration/header.h:396
+KO: 노랑풍선
+
+## gDecorations | src/data/decoration/header.h:401
+KO: 물이 들어 있는 노란 풍선\n밟으면 터진다.
+
+## gDecorations | src/data/decoration/header.h:409
+KO: 빨강텐트
+
+## gDecorations | src/data/decoration/header.h:414
+KO: 크고 빨간 텐트\n안에 들어갈 수 있다.
+
+## gDecorations | src/data/decoration/header.h:422
+KO: 파랑텐트
+
+## gDecorations | src/data/decoration/header.h:427
+KO: 크고 파란 텐트\n안에 들어갈 수 있다.
+
+## gDecorations | src/data/decoration/header.h:435
+KO: 단단한 판자
+
+## gDecorations | src/data/decoration/header.h:440
+KO: 구멍 위에 놓으면\n다리처럼 건널 수 있다.
+
+## gDecorations | src/data/decoration/header.h:448
+KO: 미끄럼대
+
+## gDecorations | src/data/decoration/header.h:453
+KO: 미끄럼대 위에서 미끄러지며\n내려올 수 있다.
+
+## gDecorations | src/data/decoration/header.h:461
+KO: 세로울타리
+
+## gDecorations | src/data/decoration/header.h:466
+KO: 작은 울타리\n지나갈 수 없다.
+
+## gDecorations | src/data/decoration/header.h:474
+KO: 가로울타리
+
+## gDecorations | src/data/decoration/header.h:479
+KO: 작은 울타리\n지나갈 수 없다.
+
+## gDecorations | src/data/decoration/header.h:487
+KO: 타이어
+
+## gDecorations | src/data/decoration/header.h:492
+KO: 낡고 큰 타이어\n위에 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:500
+KO: 큰 받침대
+
+## gDecorations | src/data/decoration/header.h:505
+KO: 계단 위를 걸어\n미끄럼대에 올라간다.
+
+## gDecorations | src/data/decoration/header.h:513
+KO: 진흙경단
+
+## gDecorations | src/data/decoration/header.h:518
+KO: 둥근 진흙경단\n밟으면 터진다.
+
+## gDecorations | src/data/decoration/header.h:526
+KO: 부서지는 도어
+
+## gDecorations | src/data/decoration/header.h:531
+KO: 빠져나갈 수 있는\n이상한 도어
+
+## gDecorations | src/data/decoration/header.h:539
+KO: 모래장식품
+
+## gDecorations | src/data/decoration/header.h:544
+KO: 만지면 무너지는\n모래 장식품
+
+## gDecorations | src/data/decoration/header.h:552
+KO: 은상패
+
+## gDecorations | src/data/decoration/header.h:557
+KO: 배틀타워에서\n50명 연승한 기념의 상패
+
+## gDecorations | src/data/decoration/header.h:565
+KO: 금상패
+
+## gDecorations | src/data/decoration/header.h:570
+KO: 배틀타워에서\n100명 연승한 기념의 상패
+
+## gDecorations | src/data/decoration/header.h:578
+KO: 글라스오브제
+
+## gDecorations | src/data/decoration/header.h:583
+KO: 미술관에 있는 유명한\n유리 조각의 레플리카
+
+## gDecorations | src/data/decoration/header.h:596
+KO: 진짜와 꼭 닮게 만들어진\n장난감 TV
+
+## gDecorations | src/data/decoration/header.h:604
+KO: 둥근 TV
+
+## gDecorations | src/data/decoration/header.h:609
+KO: 도토링을 모델로 하여\n만들어진 장난감 TV
+
+## gDecorations | src/data/decoration/header.h:617
+KO: 귀여운 TV
+
+## gDecorations | src/data/decoration/header.h:622
+KO: 에나비를 모델로 하여\n만들어진 장난감 TV
+
+## gDecorations | src/data/decoration/header.h:630
+KO: 반짝반짝매트
+
+## gDecorations | src/data/decoration/header.h:635
+KO: 밟으면 반짝이는\n이상한 매트
+
+## gDecorations | src/data/decoration/header.h:643
+KO: 점프매트
+
+## gDecorations | src/data/decoration/header.h:648
+KO: 밟으면 점프하는\n짓궂은 매트
+
+## gDecorations | src/data/decoration/header.h:656
+KO: 뱅그르매트
+
+## gDecorations | src/data/decoration/header.h:661
+KO: 밟으면 그 자리에서\n뱅그르 돌며 내쫓기는\n짓궂은 매트
+
+## gDecorations | src/data/decoration/header.h:669
+KO: 음표매트CL
+
+## gDecorations | src/data/decoration/header.h:674
+KO: 밟으면 도에 해당하는\n소리가 나는 매트 방향을\n바꾸면 음정이 변한다.
+
+## gDecorations | src/data/decoration/header.h:682
+KO: 음표매트D
+
+## gDecorations | src/data/decoration/header.h:687
+KO: 밟으면 레에 해당하는\n소리가 나는 매트 방향을\n바꾸면 음정이 변한다.
+
+## gDecorations | src/data/decoration/header.h:695
+KO: 음표매트E
+
+## gDecorations | src/data/decoration/header.h:700
+KO: 밟으면 미에 해당하는\n소리가 나는 매트 방향을\n바꾸면 음정이 변한다.
+
+## gDecorations | src/data/decoration/header.h:708
+KO: 음표매트F
+
+## gDecorations | src/data/decoration/header.h:713
+KO: 밟으면 파에 해당하는\n소리가 나는 매트 방향을\n바꾸면 음정이 변한다.
+
+## gDecorations | src/data/decoration/header.h:721
+KO: 음표매트G
+
+## gDecorations | src/data/decoration/header.h:726
+KO: 밟으면 솔에 해당하는\n소리가 나는 매트 방향을\n바꾸면 음정이 변한다.
+
+## gDecorations | src/data/decoration/header.h:734
+KO: 음표매트A
+
+## gDecorations | src/data/decoration/header.h:739
+KO: 밟으면 라에 해당하는\n소리가 나는 매트 방향을\n바꾸면 음정이 변한다.
+
+## gDecorations | src/data/decoration/header.h:747
+KO: 음표매트B
+
+## gDecorations | src/data/decoration/header.h:752
+KO: 밟으면 시에 해당하는\n소리가 나는 매트 방향을\n바꾸면 음정이 변한다.
+
+## gDecorations | src/data/decoration/header.h:760
+KO: 음표매트CH
+
+## gDecorations | src/data/decoration/header.h:765
+KO: 밟으면 높은 도에 해당하는\n소리가 나는 매트 방향을\n바꾸면 음정이 변한다.
+
+## gDecorations | src/data/decoration/header.h:773
+KO: 파도타기매트
+
+## gDecorations | src/data/decoration/header.h:778
+KO: 파도타기를 표현한\n둥근 매트 위에\n물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:786
+KO: 번개매트
+
+## gDecorations | src/data/decoration/header.h:791
+KO: 번개를 표현한 둥근 매트\n위에 물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:799
+KO: 불대문자매트
+
+## gDecorations | src/data/decoration/header.h:804
+KO: 불대문자를 표현한\n둥근 매트 위에\n물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:812
+KO: 눈싸라기매트
+
+## gDecorations | src/data/decoration/header.h:817
+KO: 눈싸라기를 표현한\n둥근 매트 위에\n물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:825
+KO: 헤롱헤롱매트
+
+## gDecorations | src/data/decoration/header.h:830
+KO: 헤롱헤롱을 표현한\n둥근 매트 위에\n물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:838
+KO: 땅가르기매트
+
+## gDecorations | src/data/decoration/header.h:843
+KO: 땅가르기를 표현한\n둥근 매트 위에\n물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:851
+KO: 압정뿌리기매트
+
+## gDecorations | src/data/decoration/header.h:856
+KO: 압정뿌리기를 표현한\n둥근 매트 위에\n물건을 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:864
+KO: 볼포스터
+
+## gDecorations | src/data/decoration/header.h:869
+KO: 몬스터볼이 프린트되어 있는\n작은 포스터
+
+## gDecorations | src/data/decoration/header.h:877
+KO: 초록포스터
+
+## gDecorations | src/data/decoration/header.h:882
+KO: 나무지기가 프린트되어 있는\n작은 포스터
+
+## gDecorations | src/data/decoration/header.h:890
+KO: 빨강포스터
+
+## gDecorations | src/data/decoration/header.h:895
+KO: 아차모가 프린트되어 있는\n작은 포스터
+
+## gDecorations | src/data/decoration/header.h:903
+KO: 옥색포스터
+
+## gDecorations | src/data/decoration/header.h:908
+KO: 물짱이가 프린트되어 있는\n작은 포스터
+
+## gDecorations | src/data/decoration/header.h:916
+KO: 귀여운 포스터
+
+## gDecorations | src/data/decoration/header.h:921
+KO: 루리리가 프린트되어 있는\n작은 포스터
+
+## gDecorations | src/data/decoration/header.h:929
+KO: 번쩍번쩍포스터
+
+## gDecorations | src/data/decoration/header.h:934
+KO: 피카츄와 피츄가\n프린트되어 있는 큰 포스터
+
+## gDecorations | src/data/decoration/header.h:942
+KO: 긴 포스터
+
+## gDecorations | src/data/decoration/header.h:947
+KO: 세비퍼가 프린트되어 있는\n큰 포스터
+
+## gDecorations | src/data/decoration/header.h:955
+KO: 바다포스터
+
+## gDecorations | src/data/decoration/header.h:960
+KO: 시라칸이 프린트되어 있는\n큰 포스터
+
+## gDecorations | src/data/decoration/header.h:968
+KO: 하늘포스터
+
+## gDecorations | src/data/decoration/header.h:973
+KO: 갈모매가 프린트되어 있는\n큰 포스터
+
+## gDecorations | src/data/decoration/header.h:981
+KO: 키스포스터
+
+## gDecorations | src/data/decoration/header.h:986
+KO: 뽀뽀라가 프린트되어 있는\n큰 포스터
+
+## gDecorations | src/data/decoration/header.h:994
+KO: 피츄인형
+
+## gDecorations | src/data/decoration/header.h:999
+KO: 피츄의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1007
+KO: 피카츄인형
+
+## gDecorations | src/data/decoration/header.h:1012
+KO: 피카츄의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1020
+KO: 마릴인형
+
+## gDecorations | src/data/decoration/header.h:1025
+KO: 마릴의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1033
+KO: 토게피인형
+
+## gDecorations | src/data/decoration/header.h:1038
+KO: 토게피의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1046
+KO: 브케인인형
+
+## gDecorations | src/data/decoration/header.h:1051
+KO: 브케인의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1059
+KO: 치코리타인형
+
+## gDecorations | src/data/decoration/header.h:1064
+KO: 치코리타의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1072
+KO: 리아코인형
+
+## gDecorations | src/data/decoration/header.h:1077
+KO: 리아코의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1085
+KO: 푸린인형
+
+## gDecorations | src/data/decoration/header.h:1090
+KO: 푸린의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1098
+KO: 나옹인형
+
+## gDecorations | src/data/decoration/header.h:1103
+KO: 나옹의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1111
+KO: 삐삐인형
+
+## gDecorations | src/data/decoration/header.h:1116
+KO: 삐삐의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1124
+KO: 메타몽인형
+
+## gDecorations | src/data/decoration/header.h:1129
+KO: 메타몽의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1137
+KO: 뽀뽀라인형
+
+## gDecorations | src/data/decoration/header.h:1142
+KO: 뽀뽀라의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1150
+KO: 나무지기인형
+
+## gDecorations | src/data/decoration/header.h:1155
+KO: 나무지기의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1163
+KO: 아차모인형
+
+## gDecorations | src/data/decoration/header.h:1168
+KO: 아차모의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1176
+KO: 물짱이인형
+
+## gDecorations | src/data/decoration/header.h:1181
+KO: 물짱이의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1189
+KO: 해골몽인형
+
+## gDecorations | src/data/decoration/header.h:1194
+KO: 해골몽의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1202
+KO: 마자인형
+
+## gDecorations | src/data/decoration/header.h:1207
+KO: 마자의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1215
+KO: 오뚝군인형
+
+## gDecorations | src/data/decoration/header.h:1220
+KO: 오뚝군의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1228
+KO: 켈리몬인형
+
+## gDecorations | src/data/decoration/header.h:1233
+KO: 켈리몬의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1241
+KO: 루리리인형
+
+## gDecorations | src/data/decoration/header.h:1246
+KO: 루리리의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1254
+KO: 에나비인형
+
+## gDecorations | src/data/decoration/header.h:1259
+KO: 에나비의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1267
+KO: 파비코인형
+
+## gDecorations | src/data/decoration/header.h:1272
+KO: 파비코의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1280
+KO: 꼴깍몬인형
+
+## gDecorations | src/data/decoration/header.h:1285
+KO: 꼴깍몬의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1293
+KO: 연꽃몬인형
+
+## gDecorations | src/data/decoration/header.h:1298
+KO: 연꽃몬의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1306
+KO: 도토링인형
+
+## gDecorations | src/data/decoration/header.h:1311
+KO: 도토링의 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1319
+KO: 번쩍쿠션
+
+## gDecorations | src/data/decoration/header.h:1324
+KO: 피카츄 쿠션\n매트 위에도 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1332
+KO: 둥근 쿠션
+
+## gDecorations | src/data/decoration/header.h:1337
+KO: 마릴리 쿠션\n매트 위에도 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1345
+KO: 키스쿠션
+
+## gDecorations | src/data/decoration/header.h:1350
+KO: 뽀뽀라 쿠션\n매트 위에도 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1358
+KO: 지그재그쿠션
+
+## gDecorations | src/data/decoration/header.h:1363
+KO: 지그제구리 쿠션\n매트 위에도 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1371
+KO: 빙그르쿠션
+
+## gDecorations | src/data/decoration/header.h:1376
+KO: 얼루기 쿠션\n매트 위에도 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1384
+KO: 다이아쿠션
+
+## gDecorations | src/data/decoration/header.h:1389
+KO: 깜까미 쿠션\n매트 위에도 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1397
+KO: 볼쿠션
+
+## gDecorations | src/data/decoration/header.h:1402
+KO: 몬스터볼 쿠션\n매트 위에도 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1410
+KO: 풀쿠션
+
+## gDecorations | src/data/decoration/header.h:1415
+KO: 풀마크 쿠션\n매트 위에도 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1423
+KO: 불꽃쿠션
+
+## gDecorations | src/data/decoration/header.h:1428
+KO: 불꽃마크 쿠션\n매트 위에도 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1436
+KO: 물쿠션
+
+## gDecorations | src/data/decoration/header.h:1441
+KO: 물마크 쿠션\n매트 위에도 놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1449
+KO: 잠만보인형
+
+## gDecorations | src/data/decoration/header.h:1454
+KO: 잠만보의 큰 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1462
+KO: 코뿔리인형
+
+## gDecorations | src/data/decoration/header.h:1467
+KO: 코뿌리의 큰 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1475
+KO: 라프라스인형
+
+## gDecorations | src/data/decoration/header.h:1480
+KO: 라프라스의 큰 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1488
+KO: 이상해꽃인형
+
+## gDecorations | src/data/decoration/header.h:1493
+KO: 이상해꽃의 큰 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1501
+KO: 리자몽인형
+
+## gDecorations | src/data/decoration/header.h:1506
+KO: 리자몽의 큰 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1514
+KO: 거북왕인형
+
+## gDecorations | src/data/decoration/header.h:1519
+KO: 거북왕의 큰 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1527
+KO: 고래왕자인형
+
+## gDecorations | src/data/decoration/header.h:1532
+KO: 고래왕자의 큰 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1540
+KO: 레지락인형
+
+## gDecorations | src/data/decoration/header.h:1545
+KO: 레지락의 큰 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1553
+KO: 레지아이스인형
+
+## gDecorations | src/data/decoration/header.h:1558
+KO: 레지아이스의 큰 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gDecorations | src/data/decoration/header.h:1566
+KO: 레지스틸인형
+
+## gDecorations | src/data/decoration/header.h:1571
+KO: 레지스틸의 큰 봉제인형\n매트나 책상 위에도\n놓을 수 있다.
+
+## gItemsInfo | src/data/items.h:41
+KO: 스트레인지볼
+
+## gItemsInfo | src/data/items.h:57
+KO: 몬스터볼
+
+## gItemsInfo | src/data/items.h:59
+KO: 야생 포켓몬에게 던져서\n잡기 위한 볼.\n캡슐식으로 되어 있다.
+
+## gItemsInfo | src/data/items.h:74
+KO: 슈퍼볼
+
+## gItemsInfo | src/data/items.h:76
+KO: 몬스터볼보다도 더욱\n포켓몬을 잡기 쉬워진\n약간 성능이 좋은 볼.
+
+## gItemsInfo | src/data/items.h:91
+KO: 하이퍼볼
+
+## gItemsInfo | src/data/items.h:94
+KO: 슈퍼볼보다도 더욱\n포켓몬을 잡기 쉬워진\n매우 성능이 좋은 볼.
+
+## gItemsInfo | src/data/items.h:109
+KO: 마스터볼
+
+## gItemsInfo | src/data/items.h:111
+KO: 야생 포켓몬을 반드시\n잡을 수 있는\n최고 성능의 볼.
+
+## gItemsInfo | src/data/items.h:126
+KO: 프리미어볼
+
+## gItemsInfo | src/data/items.h:128
+KO: 무언가의 기념품으로\n특별히 만들어진\n조금 희귀한 볼.
+
+## gItemsInfo | src/data/items.h:143
+KO: 힐볼
+
+## gItemsInfo | src/data/items.h:145
+KO: 잡은 포켓몬의 HP와\n상태 이상을 회복시키는\n조금 다정한 볼.
+
+## gItemsInfo | src/data/items.h:160
+KO: 네트볼
+
+## gItemsInfo | src/data/items.h:162
+KO: 물타입과 벌레타입의\n포켓몬을 잡기 쉬운\n조금 특이한 볼.
+
+## gItemsInfo | src/data/items.h:177
+KO: 네스트볼
+
+## gItemsInfo | src/data/items.h:179
+KO: 잡으려는 야생 포켓몬이\n약할수록 잡기 쉬운\n조금 특이한 볼.
+
+## gItemsInfo | src/data/items.h:194
+KO: 다이브볼
+
+## gItemsInfo | src/data/items.h:196
+KO: 물의 세계에서 사는\n포켓몬을 잡기 쉬운\n조금 특이한 볼.
+
+## gItemsInfo | src/data/items.h:217
+KO: 다크볼
+
+## gItemsInfo | src/data/items.h:219
+KO: 밤이나 동굴 등 어두운\n곳에서 포켓몬을 잡기\n쉬운 조금 특이한 볼.
+
+## gItemsInfo | src/data/items.h:234
+KO: 타이머볼
+
+## gItemsInfo | src/data/items.h:236
+KO: 턴 수가 길어지면\n길어질수록 포켓몬을 잡기\n쉬운 조금 특이한 볼.
+
+## gItemsInfo | src/data/items.h:251
+KO: 퀵볼
+
+## gItemsInfo | src/data/items.h:253
+KO: 배틀이 시작되자마자\n사용하면 잡기 쉬워지는\n조금 특이한 볼.
+
+## gItemsInfo | src/data/items.h:268
+KO: 리피트볼
+
+## gItemsInfo | src/data/items.h:270
+KO: 잡은 적이 있는\n포켓몬을 잡기 쉬운\n조금 특이한 볼.
+
+## gItemsInfo | src/data/items.h:285
+KO: 럭셔리볼
+
+## gItemsInfo | src/data/items.h:287
+KO: 잡은 야생 포켓몬이\n매우 친밀해지기 쉬운\n편안한 볼.
+
+## gItemsInfo | src/data/items.h:302
+KO: 레벨볼
+
+## gItemsInfo | src/data/items.h:305
+KO: 노말, 비행, 얼음타입이나\n레벨이 낮은 포켓몬을\n잡기 쉬운 볼.
+
+## gItemsInfo | src/data/items.h:320
+KO: 루어볼
+
+## gItemsInfo | src/data/items.h:323
+KO: 물, 드래곤타입이나 낚아\n올린 포켓몬을 잡기 쉬운 볼.
+
+## gItemsInfo | src/data/items.h:337
+KO: 문볼
+
+## gItemsInfo | src/data/items.h:340
+KO: 악, 고스트, 독타입이나\n달의돌로 진화하는\n포켓몬을 잡기 쉬운 볼.
+
+## gItemsInfo | src/data/items.h:355
+KO: 프렌드볼
+
+## gItemsInfo | src/data/items.h:358
+KO: 벌레, 풀타입 포켓몬을\n잡기 쉽고 잡은 포켓몬이\n바로 친밀해지는 볼.
+
+## gItemsInfo | src/data/items.h:373
+KO: 러브러브볼
+
+## gItemsInfo | src/data/items.h:376
+KO: 에스퍼, 페어리타입이나\n같은 종류에 성별이 다른\n포켓몬을 잡기 쉬운 볼.
+
+## gItemsInfo | src/data/items.h:391
+KO: 스피드볼
+
+## gItemsInfo | src/data/items.h:394
+KO: 스피드가 빠르거나\n불꽃, 전기, 격투타입인\n포켓몬을 잡기 쉬운 볼.
+
+## gItemsInfo | src/data/items.h:409
+KO: 헤비볼
+
+## gItemsInfo | src/data/items.h:412
+KO: 바위, 땅, 강철타입이나\n무거운 포켓몬을\n잡기 쉬운 볼.
+
+## gItemsInfo | src/data/items.h:427
+KO: 드림볼
+
+## gItemsInfo | src/data/items.h:429
+KO: 잠듦 상태의\n포켓몬을 잡기 쉬운\n조금 특이한 볼.
+
+## gItemsInfo | src/data/items.h:450
+KO: 사파리볼
+
+## gItemsInfo | src/data/items.h:452
+KO: 관동지방의 사파리존과\n신오지방의 대습초원에서\n사용되었던 특별한 볼.
+
+## gItemsInfo | src/data/items.h:467
+KO: 컴퍼티션볼
+
+## gItemsInfo | src/data/items.h:469
+KO: 성도지방의\n곤충채집 대회에서\n사용되었던 특별한 볼.
+
+## gItemsInfo | src/data/items.h:484
+KO: 파크볼
+
+## gItemsInfo | src/data/items.h:500
+KO: 울트라볼
+
+## gItemsInfo | src/data/items.h:502
+KO: 포켓몬을 잡기 어려운\n조금 특이한 볼.
+
+## gItemsInfo | src/data/items.h:516
+KO: 프레셔스볼
+
+## gItemsInfo | src/data/items.h:518
+KO: 무언가의 기념품으로\n특별히 만들어진\n상당히 진귀한 볼.
+
+## gItemsInfo | src/data/items.h:535
+KO: 상처약
+
+## gItemsInfo | src/data/items.h:538
+KO: 스프레이식의 상처약.\n포켓몬 1마리의 HP를\n20만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:555
+KO: 좋은상처약
+
+## gItemsInfo | src/data/items.h:558
+KO: 스프레이식의 상처약.\n포켓몬 1마리의 HP를\n60만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:579
+KO: 고급상처약
+
+## gItemsInfo | src/data/items.h:582
+KO: 스프레이식의 상처약.\n포켓몬 1마리의 HP를\n120만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:603
+KO: 풀회복약
+
+## gItemsInfo | src/data/items.h:606
+KO: 스프레이식의 상처약.\n포켓몬 1마리의 HP를\n모두 회복한다.
+
+## gItemsInfo | src/data/items.h:623
+KO: 회복약
+
+## gItemsInfo | src/data/items.h:626
+KO: 포켓몬 1마리의 HP와\n상태 이상을 모두\n회복한다.
+
+## gItemsInfo | src/data/items.h:643
+KO: 기력의조각
+
+## gItemsInfo | src/data/items.h:645
+KO: 기절해 버린 포켓몬\n1마리를 건강하게 하고\nHP를 절반까지 회복한다.
+
+## gItemsInfo | src/data/items.h:662
+KO: 기력의덩어리
+
+## gItemsInfo | src/data/items.h:664
+KO: 기절해 버린 포켓몬\n1마리를 건강하게 하고\nHP를 모두 회복한다.
+
+## gItemsInfo | src/data/items.h:681
+KO: 맛있는물
+
+## gItemsInfo | src/data/items.h:684
+KO: 미네랄이 가득한 물.\n포켓몬 1마리의 HP를\n30만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:705
+KO: 미네랄사이다
+
+## gItemsInfo | src/data/items.h:708
+KO: 싸하고 톡 쏘는 사이다.\n포켓몬 1마리의 HP를\n50만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:729
+KO: 후르츠밀크
+
+## gItemsInfo | src/data/items.h:732
+KO: 매우 달콤한 주스.\n포켓몬 1마리의 HP를\n70만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:753
+KO: 튼튼밀크
+
+## gItemsInfo | src/data/items.h:756
+KO: 영양 만점의 우유.\n포켓몬 1마리의 HP를\n100만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:773
+KO: 힘의가루
+
+## gItemsInfo | src/data/items.h:775
+KO: 매우 쓴 가루약.\n포켓몬 1마리의 HP를\n60만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:796
+KO: 힘의뿌리
+
+## gItemsInfo | src/data/items.h:798
+KO: 매우 쓴 뿌리.\n포켓몬 1마리의 HP를\n120만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:819
+KO: 만능가루
+
+## gItemsInfo | src/data/items.h:821
+KO: 매우 쓴 가루약.\n포켓몬 1마리의\n상태 이상을 모두 회복한다.
+
+## gItemsInfo | src/data/items.h:838
+KO: 부활초
+
+## gItemsInfo | src/data/items.h:840
+KO: 매우 쓴 약초.\n기절한 포켓몬 1마리의\nHP를 모두 회복한다.
+
+## gItemsInfo | src/data/items.h:857
+KO: 해독제
+
+## gItemsInfo | src/data/items.h:859
+KO: 스프레이식의 약.\n포켓몬 1마리의\n독 상태를 회복한다.
+
+## gItemsInfo | src/data/items.h:876
+KO: 마비치료제
+
+## gItemsInfo | src/data/items.h:878
+KO: 스프레이식의 약.\n포켓몬 1마리의\n마비 상태를 회복한다.
+
+## gItemsInfo | src/data/items.h:895
+KO: 화상치료제
+
+## gItemsInfo | src/data/items.h:903
+KO: 스프레이식의 약.\n포켓몬 1마리의\n화상 상태를 회복한다.
+
+## gItemsInfo | src/data/items.h:920
+KO: 얼음상태치료제
+
+## gItemsInfo | src/data/items.h:928
+KO: 스프레이식의 약.\n포켓몬 1마리의\n얼음 상태를 회복한다.
+
+## gItemsInfo | src/data/items.h:950
+KO: 잠깨는약
+
+## gItemsInfo | src/data/items.h:958
+KO: 스프레이식의 약.\n포켓몬 1마리의\n잠듦 상태를 회복한다.
+
+## gItemsInfo | src/data/items.h:975
+KO: 만병통치제
+
+## gItemsInfo | src/data/items.h:977
+KO: 스프레이식의 약.\n포켓몬 1마리의\n상태 이상을 모두 회복한다.
+
+## gItemsInfo | src/data/items.h:994
+KO: PP에이드
+
+## gItemsInfo | src/data/items.h:997
+KO: 포켓몬이 기억하고 있는\n기술 중 1개의 PP를\n10만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:1014
+KO: PP회복
+
+## gItemsInfo | src/data/items.h:1017
+KO: 포켓몬이 기억하고 있는\n기술 중 1개의 PP를\n모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1034
+KO: PP에이더
+
+## gItemsInfo | src/data/items.h:1037
+KO: 포켓몬이 기억하고 있는\n4개 기술의 PP를\n10씩 회복한다.
+
+## gItemsInfo | src/data/items.h:1054
+KO: PP맥스
+
+## gItemsInfo | src/data/items.h:1057
+KO: 포켓몬이 기억하고 있는\n4개 기술의 PP를\n모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1074
+KO: 나무열매쥬스
+
+## gItemsInfo | src/data/items.h:1078
+KO: 나무열매 100% 주스.\n포켓몬 1마리의 HP를\n20만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:1095
+KO: 성스러운분말
+
+## gItemsInfo | src/data/items.h:1096
+KO: 성스러운분말
+
+## gItemsInfo | src/data/items.h:1098
+KO: 기절해 버린\n포켓몬 전원의 HP를\n모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1114
+KO: 하트스위트
+
+## gItemsInfo | src/data/items.h:1117
+KO: 지나칠 정도로 달콤한\n초콜릿. 포켓몬 1마리의\nHP를 20만큼 회복한다.
+
+## gItemsInfo | src/data/items.h:1134
+KO: 다이꿀
+
+## gItemsInfo | src/data/items.h:1135
+KO: 다이꿀
+
+## gItemsInfo | src/data/items.h:1137
+KO: 다이맥스한 비퀸이 만든\n꿀. 기절한 포켓몬 1마리의\nHP를 모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1156
+KO: 회색강정
+
+## gItemsInfo | src/data/items.h:1157
+KO: 회색강정
+
+## gItemsInfo | src/data/items.h:1159
+KO: 회색시티의 명물인 강정.\n포켓몬 1마리의 상태 이상을\n모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1176
+KO: 분노의호두과자
+
+## gItemsInfo | src/data/items.h:1178
+KO: 황토마을의 명물인\n호두과자. 포켓몬 1마리의\n상태 이상을 모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1195
+KO: 용암전병
+
+## gItemsInfo | src/data/items.h:1197
+KO: 용암마을의 명물인 전병.\n포켓몬 1마리의\n상태 이상을 모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1214
+KO: 숲의양갱
+
+## gItemsInfo | src/data/items.h:1215
+KO: 숲의양갱
+
+## gItemsInfo | src/data/items.h:1217
+KO: 영원시티의 숨은 명물.\n포켓몬 1마리의\n상태 이상을 모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1234
+KO: 구름아이스
+
+## gItemsInfo | src/data/items.h:1236
+KO: 구름시티의 명물 아이스.\n포켓몬 1마리의 상태 이상을\n모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1253
+KO: 미르갈레트
+
+## gItemsInfo | src/data/items.h:1255
+KO: 미르시티에서 인기 있는\n과자. 포켓몬 1마리의 상태\n이상을 모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1272
+KO: 사라사블레
+
+## gItemsInfo | src/data/items.h:1274
+KO: 사라시티의 명물 사블레.\n포켓몬 1마리의 상태 이상을\n모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1291
+KO: 큰 말라사다
+
+## gItemsInfo | src/data/items.h:1293
+KO: 알로라의 명물인 튀긴 빵.\n포켓몬 1마리의\n상태 이상을 모두 회복한다.
+
+## gItemsInfo | src/data/items.h:1312
+KO: 맥스업
+
+## gItemsInfo | src/data/items.h:1314
+KO: 포켓몬의 영양 드링크.\n포켓몬 1마리의 HP\n기초 포인트를 올린다.
+
+## gItemsInfo | src/data/items.h:1330
+KO: 타우린
+
+## gItemsInfo | src/data/items.h:1332
+KO: 포켓몬의 영양 드링크.\n포켓몬 1마리의 공격\n기초 포인트를 올린다.
+
+## gItemsInfo | src/data/items.h:1348
+KO: 사포닌
+
+## gItemsInfo | src/data/items.h:1350
+KO: 포켓몬의 영양 드링크.\n포켓몬 1마리의 방어\n기초 포인트를 올린다.
+
+## gItemsInfo | src/data/items.h:1366
+KO: 리보플라빈
+
+## gItemsInfo | src/data/items.h:1368
+KO: 포켓몬의 영양 드링크.\n포켓몬 1마리의 특수공격\n기초 포인트를 올린다.
+
+## gItemsInfo | src/data/items.h:1384
+KO: 키토산
+
+## gItemsInfo | src/data/items.h:1386
+KO: 포켓몬의 영양 드링크.\n포켓몬 1마리의 특수방어\n기초 포인트를 올린다.
+
+## gItemsInfo | src/data/items.h:1402
+KO: 알칼로이드
+
+## gItemsInfo | src/data/items.h:1403
+KO: 알칼로이드
+
+## gItemsInfo | src/data/items.h:1405
+KO: 포켓몬의 영양 드링크.\n포켓몬 1마리의 스피드\n기초 포인트를 올린다.
+
+## gItemsInfo | src/data/items.h:1421
+KO: 포인트업
+
+## gItemsInfo | src/data/items.h:1429
+KO: 포켓몬이 기억하고 있는\n기술 중 1개의 PP 최대치를\n조금 올린다.
+
+## gItemsInfo | src/data/items.h:1445
+KO: 포인트맥스
+
+## gItemsInfo | src/data/items.h:1446
+KO: 포인트맥스
+
+## gItemsInfo | src/data/items.h:1448
+KO: 기억하고 있는 기술 중\n1개의 PP 최대치를\n최고까지 올린다.
+
+## gItemsInfo | src/data/items.h:1466
+KO: 체력깃털
+
+## gItemsInfo | src/data/items.h:1468
+KO: 포켓몬에게 사용하는 도구.\n포켓몬 1마리의 HP\n기초 포인트를 조금 올린다.
+
+## gItemsInfo | src/data/items.h:1484
+KO: 근력깃털
+
+## gItemsInfo | src/data/items.h:1486
+KO: 포켓몬에게 사용하는 도구.\n포켓몬 1마리의 공격\n기초 포인트를 조금 올린다.
+
+## gItemsInfo | src/data/items.h:1502
+KO: 저항력깃털
+
+## gItemsInfo | src/data/items.h:1504
+KO: 포켓몬에게 사용하는 도구.\n포켓몬 1마리의 방어\n기초 포인트를 조금 올린다.
+
+## gItemsInfo | src/data/items.h:1520
+KO: 지력깃털
+
+## gItemsInfo | src/data/items.h:1522
+KO: 포켓몬에게 사용하는 도구.\n포켓몬 1마리의 특수공격\n기초 포인트를 조금 올린다.
+
+## gItemsInfo | src/data/items.h:1538
+KO: 정신력깃털
+
+## gItemsInfo | src/data/items.h:1540
+KO: 포켓몬에게 사용하는 도구.\n포켓몬 1마리의 특수방어\n기초 포인트를 조금 올린다.
+
+## gItemsInfo | src/data/items.h:1556
+KO: 순발력깃털
+
+## gItemsInfo | src/data/items.h:1558
+KO: 포켓몬에게 사용하는 도구.\n포켓몬 1마리의 스피드\n기초 포인트를 조금 올린다.
+
+## gItemsInfo | src/data/items.h:1576
+KO: 특성캡슐
+
+## gItemsInfo | src/data/items.h:1585
+KO: 2종류의 특성을 가진\n포켓몬에게 쓰면 다른\n특성으로 바꿀 수 있는 캡슐.
+
+## gItemsInfo | src/data/items.h:1599
+KO: 특성패치
+
+## gItemsInfo | src/data/items.h:1600
+KO: 특성패치
+
+## gItemsInfo | src/data/items.h:1603
+KO: 일반적인 특성을 가진\n포켓몬에게 사용하면 희귀한\n특성으로 바꿀 수 있는 패치.
+
+## gItemsInfo | src/data/items.h:1619
+KO: 외로움민트
+
+## gItemsInfo | src/data/items.h:1621
+KO: 향기를 맡으면 공격이\n잘 오르고 방어는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1637
+KO: 고집민트
+
+## gItemsInfo | src/data/items.h:1639
+KO: 향기를 맡으면 공격이\n잘 오르고 특수공격은 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1655
+KO: 개구쟁이민트
+
+## gItemsInfo | src/data/items.h:1657
+KO: 향기를 맡으면 공격이\n잘 오르고 특수방어는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1673
+KO: 용감민트
+
+## gItemsInfo | src/data/items.h:1675
+KO: 향기를 맡으면 공격이\n잘 오르고 스피드는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1691
+KO: 대담민트
+
+## gItemsInfo | src/data/items.h:1693
+KO: 향기를 맡으면 방어가\n잘 오르고 공격은 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1709
+KO: 장난꾸러기민트
+
+## gItemsInfo | src/data/items.h:1711
+KO: 향기를 맡으면 방어가\n잘 오르고 특수공격은 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1727
+KO: 촐랑민트
+
+## gItemsInfo | src/data/items.h:1729
+KO: 향기를 맡으면 방어가\n잘 오르고 특수방어는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1745
+KO: 무사태평민트
+
+## gItemsInfo | src/data/items.h:1747
+KO: 향기를 맡으면 방어가\n잘 오르고 스피드는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1763
+KO: 조심민트
+
+## gItemsInfo | src/data/items.h:1765
+KO: 향기를 맡으면 특수공격이\n잘 오르고 공격은 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1781
+KO: 의젓민트
+
+## gItemsInfo | src/data/items.h:1783
+KO: 향기를 맡으면 특수공격이\n잘 오르고 방어는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1799
+KO: 덜렁민트
+
+## gItemsInfo | src/data/items.h:1801
+KO: 향기를 맡으면 특수공격이\n잘 오르고 특수방어는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1817
+KO: 냉정민트
+
+## gItemsInfo | src/data/items.h:1819
+KO: 향기를 맡으면 특수공격이\n잘 오르고 스피드는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1835
+KO: 차분민트
+
+## gItemsInfo | src/data/items.h:1837
+KO: 향기를 맡으면 특수방어가\n잘 오르고 공격은 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1853
+KO: 얌전민트
+
+## gItemsInfo | src/data/items.h:1855
+KO: 향기를 맡으면 특수방어가\n잘 오르고 방어는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1871
+KO: 신중민트
+
+## gItemsInfo | src/data/items.h:1873
+KO: 향기를 맡으면 특수방어가\n잘 오르고 특수공격은 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1889
+KO: 건방민트
+
+## gItemsInfo | src/data/items.h:1891
+KO: 향기를 맡으면 특수방어가\n잘 오르고 스피드는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1907
+KO: 겁쟁이민트
+
+## gItemsInfo | src/data/items.h:1909
+KO: 향기를 맡으면 스피드가\n잘 오르고 공격은 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1925
+KO: 성급민트
+
+## gItemsInfo | src/data/items.h:1927
+KO: 향기를 맡으면 스피드가\n잘 오르고 방어는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1943
+KO: 명랑민트
+
+## gItemsInfo | src/data/items.h:1945
+KO: 향기를 맡으면 스피드가\n잘 오르고 특수공격은 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1961
+KO: 천진난만민트
+
+## gItemsInfo | src/data/items.h:1963
+KO: 향기를 맡으면 스피드가\n잘 오르고 특수방어는 잘\n오르지 않게 되는 민트.
+
+## gItemsInfo | src/data/items.h:1979
+KO: 성실민트
+
+## gItemsInfo | src/data/items.h:1981
+KO: 향기를 맡으면 공격·방어·\n특수공격·특수방어·스피드가\n골고루 오르는 민트.
+
+## gItemsInfo | src/data/items.h:1999
+KO: 이상한사탕
+
+## gItemsInfo | src/data/items.h:2000
+KO: 이상한사탕
+
+## gItemsInfo | src/data/items.h:2002
+KO: 에너지가 가득한 사탕.\n먹이면 포켓몬 1마리의\n레벨이 1만큼 올라간다.
+
+## gItemsInfo | src/data/items.h:2018
+KO: 경험사탕XS
+
+## gItemsInfo | src/data/items.h:2019
+KO: 경험사탕XS
+
+## gItemsInfo | src/data/items.h:2022
+KO: 에너지가 가득한 사탕.\n먹이면 포켓몬 1마리의\n경험치가 아주 조금 오른다.
+
+## gItemsInfo | src/data/items.h:2038
+KO: 경험사탕S
+
+## gItemsInfo | src/data/items.h:2039
+KO: 경험사탕S
+
+## gItemsInfo | src/data/items.h:2042
+KO: 에너지가 가득한 사탕.\n먹이면 포켓몬 1마리의\n경험치가 조금 올라간다.
+
+## gItemsInfo | src/data/items.h:2058
+KO: 경험사탕M
+
+## gItemsInfo | src/data/items.h:2059
+KO: 경험사탕M
+
+## gItemsInfo | src/data/items.h:2062
+KO: 에너지가 가득한 사탕.\n먹이면 포켓몬 1마리의\n경험치가 올라간다.
+
+## gItemsInfo | src/data/items.h:2078
+KO: 경험사탕L
+
+## gItemsInfo | src/data/items.h:2079
+KO: 경험사탕L
+
+## gItemsInfo | src/data/items.h:2082
+KO: 에너지가 가득한 사탕.\n먹이면 포켓몬 1마리의\n경험치가 많이 올라간다.
+
+## gItemsInfo | src/data/items.h:2098
+KO: 경험사탕XL
+
+## gItemsInfo | src/data/items.h:2099
+KO: 경험사탕XL
+
+## gItemsInfo | src/data/items.h:2118
+KO: 다이맥스사탕
+
+## gItemsInfo | src/data/items.h:2119
+KO: 다이맥스사탕
+
+## gItemsInfo | src/data/items.h:2138
+KO: 파랑비드로
+
+## gItemsInfo | src/data/items.h:2140
+KO: 파란 유리로 만들어진 피리.\n잠듦 상태를\n회복한다.
+
+## gItemsInfo | src/data/items.h:2158
+KO: 노랑비드로
+
+## gItemsInfo | src/data/items.h:2160
+KO: 노란 유리로 만들어진 피리.\n혼란 상태를\n회복한다.
+
+## gItemsInfo | src/data/items.h:2178
+KO: 빨강비드로
+
+## gItemsInfo | src/data/items.h:2180
+KO: 빨간 유리로 만들어진 피리.\n헤롱헤롱 상태를\n회복한다.
+
+## gItemsInfo | src/data/items.h:2200
+KO: 검정비드로
+
+## gItemsInfo | src/data/items.h:2203
+KO: 유리로 만든 검은 피리.\n불면 야생 포켓몬이\n나타날 확률이 낮아진다.
+
+## gItemsInfo | src/data/items.h:2219
+KO: 하양비드로
+
+## gItemsInfo | src/data/items.h:2222
+KO: 유리로 만든 하얀 피리.\n불면 야생 포켓몬이\n나타날 확률이 높아진다.
+
+## gItemsInfo | src/data/items.h:2240
+KO: 벌레회피스프레이
+
+## gItemsInfo | src/data/items.h:2243
+KO: 사용하면 잠시 동안\n약한 야생 포켓몬이\n전혀 나오지 않게 된다.
+
+## gItemsInfo | src/data/items.h:2258
+KO: 실버스프레이
+
+## gItemsInfo | src/data/items.h:2261
+KO: 200보 걸어가는 동안\n약한 야생 포켓몬이\n전혀 나오지 않게 된다.
+
+## gItemsInfo | src/data/items.h:2276
+KO: 골드스프레이
+
+## gItemsInfo | src/data/items.h:2279
+KO: 250보 걸어가는 동안\n약한 야생 포켓몬이\n전혀 나오지 않게 된다.
+
+## gItemsInfo | src/data/items.h:2294
+KO: 벌레유인코롱
+
+## gItemsInfo | src/data/items.h:2297
+KO: 사용하면 잠시 동안\n희귀한 포켓몬이\n나오기 쉬워지는 향수.
+
+## gItemsInfo | src/data/items.h:2313
+KO: 실버코롱
+
+## gItemsInfo | src/data/items.h:2332
+KO: 골드코롱
+
+## gItemsInfo | src/data/items.h:2335
+KO: 250보 걸어가는\n동안 희귀한 포켓몬이\n나오기 쉬워지는 향수.
+
+## gItemsInfo | src/data/items.h:2351
+KO: 동굴탈출로프
+
+## gItemsInfo | src/data/items.h:2352
+KO: 길고 튼튼한 끈.\n동굴이나 던전에서\n빠져나올 수 있다.
+
+## gItemsInfo | src/data/items.h:2377
+KO: 플러스파워
+
+## gItemsInfo | src/data/items.h:2380
+KO: 배틀 중 공격을 크게\n올린다. 볼에 넣으면\n원래대로 돌아간다.
+
+## gItemsInfo | src/data/items.h:2403
+KO: 디펜드업
+
+## gItemsInfo | src/data/items.h:2406
+KO: 배틀 중 방어를 크게\n올린다. 볼에 넣으면\n원래대로 돌아간다.
+
+## gItemsInfo | src/data/items.h:2429
+KO: 스페셜업
+
+## gItemsInfo | src/data/items.h:2432
+KO: 배틀 중 특수공격을 크게\n올린다. 볼에 넣으면\n원래대로 돌아간다.
+
+## gItemsInfo | src/data/items.h:2455
+KO: 스페셜가드
+
+## gItemsInfo | src/data/items.h:2458
+KO: 배틀 중인 포켓몬의\n특수방어를 크게 올린다.\n볼에 넣으면 원래대로 된다.
+
+## gItemsInfo | src/data/items.h:2481
+KO: 스피드업
+
+## gItemsInfo | src/data/items.h:2484
+KO: 배틀 중 스피드를 크게\n올린다. 볼에 넣으면\n원래대로 돌아간다.
+
+## gItemsInfo | src/data/items.h:2507
+KO: 잘-맞히기
+
+## gItemsInfo | src/data/items.h:2508
+KO: 잘-맞히기
+
+## gItemsInfo | src/data/items.h:2511
+KO: 배틀 중 명중률을 크게\n올린다. 볼에 넣으면\n원래대로 돌아간다.
+
+## gItemsInfo | src/data/items.h:2534
+KO: 크리티컬커터
+
+## gItemsInfo | src/data/items.h:2536
+KO: 급소에 맞기 쉬워진다.\n한 번만 쓰며 볼에 넣으면\n원래대로 돌아간다.
+
+## gItemsInfo | src/data/items.h:2553
+KO: 이펙트가드
+
+## gItemsInfo | src/data/items.h:2554
+KO: 이펙트가드
+
+## gItemsInfo | src/data/items.h:2556
+KO: 배틀 중 5턴 동안\n같은 편의 능력을\n떨어뜨리지 않게 하는 도구.
+
+## gItemsInfo | src/data/items.h:2573
+KO: 삐삐인형
+
+## gItemsInfo | src/data/items.h:2581
+KO: 포켓몬의 관심을 끄는 도구.\n야생 포켓몬과의 배틀에서\n반드시 도망칠 수 있다.
+
+## gItemsInfo | src/data/items.h:2597
+KO: 에나비꼬리
+
+## gItemsInfo | src/data/items.h:2599
+KO: 포켓몬의 관심을 끄는 도구.\n야생 포켓몬과의 배틀에서\n반드시 도망칠 수 있다.
+
+## gItemsInfo | src/data/items.h:2615
+KO: 포켓풀
+
+## gItemsInfo | src/data/items.h:2617
+KO: 포켓몬의 관심을 끄는\n도구. 야생 포켓몬과의\n배틀에서 반드시 도망친다.
+
+## gItemsInfo | src/data/items.h:2633
+KO: 다이버섯
+
+## gItemsInfo | src/data/items.h:2634
+KO: 다이버섯
+
+## gItemsInfo | src/data/items.h:2654
+KO: 은색병뚜껑
+
+## gItemsInfo | src/data/items.h:2671
+KO: 금색병뚜껑
+
+## gItemsInfo | src/data/items.h:2688
+KO: 금구슬
+
+## gItemsInfo | src/data/items.h:2690
+KO: 금색으로 반짝반짝 빛나는\n순금으로 만들어진 구슬.\n상점에서 비싸게 팔린다.
+
+## gItemsInfo | src/data/items.h:2705
+KO: 큰금구슬
+
+## gItemsInfo | src/data/items.h:2713
+KO: 금색으로 반짝반짝 빛나는\n순금으로 만들어진 큰 구슬.\n상점에서 비싸게 팔린다.
+
+## gItemsInfo | src/data/items.h:2728
+KO: 작은버섯
+
+## gItemsInfo | src/data/items.h:2730
+KO: 작고 진귀한 버섯.\n일부 마니아 사이에서는\n매우 인기가 높다.
+
+## gItemsInfo | src/data/items.h:2745
+KO: 큰버섯
+
+## gItemsInfo | src/data/items.h:2747
+KO: 크고 진귀한 버섯.\n일부 마니아 사이에서는\n매우 인기가 높다.
+
+## gItemsInfo | src/data/items.h:2762
+KO: 향기버섯
+
+## gItemsInfo | src/data/items.h:2770
+KO: 주변 일대에 좋은 향기가\n퍼지는 희귀한 버섯.\n상점에서 비싸게 팔린다.
+
+## gItemsInfo | src/data/items.h:2785
+KO: 진주
+
+## gItemsInfo | src/data/items.h:2787
+KO: 예쁜 은색으로 빛나는\n자그마한 진주.\n상점에서 싸게 팔린다.
+
+## gItemsInfo | src/data/items.h:2802
+KO: 큰진주
+
+## gItemsInfo | src/data/items.h:2804
+KO: 예쁜 은색으로 빛나는\n상당히 큰 낱알의 진주.\n상점에서 비싸게 팔린다.
+
+## gItemsInfo | src/data/items.h:2819
+KO: 경단진주
+
+## gItemsInfo | src/data/items.h:2829
+KO: 예쁜 은색으로 빛나는\n매우 큰 낱알의 진주.\n상점에서 비싸게 팔린다.
+
+## gItemsInfo | src/data/items.h:2844
+KO: 별의모래
+
+## gItemsInfo | src/data/items.h:2846
+KO: 감촉이 보슬보슬한\n빨갛고 예쁜 모래.\n상점에서 싸게 팔린다.
+
+## gItemsInfo | src/data/items.h:2861
+KO: 별의조각
+
+## gItemsInfo | src/data/items.h:2863
+KO: 반짝반짝 빨갛게 빛나는\n예쁜 보석 조각.\n상점에서 비싸게 팔린다.
+
+## gItemsInfo | src/data/items.h:2878
+KO: 혜성조각
+
+## gItemsInfo | src/data/items.h:2888
+KO: 혜성이 가까워졌을 때\n지표면에 떨어진 조각.\n상점에서 비싸게 팔린다.
+
+## gItemsInfo | src/data/items.h:2903
+KO: 여울소금
+
+## gItemsInfo | src/data/items.h:2905
+KO: 여울의 동굴에서\n발견한 소금.
+
+## gItemsInfo | src/data/items.h:2919
+KO: 여울조개껍질
+
+## gItemsInfo | src/data/items.h:2921
+KO: 여울의 동굴에서\n발견한 조개껍질.
+
+## gItemsInfo | src/data/items.h:2935
+KO: 빨강조각
+
+## gItemsInfo | src/data/items.h:2937
+KO: 빨간 작은 조각.\n옛날에 만들어진 어떤\n도구의 일부인 듯하다.
+
+## gItemsInfo | src/data/items.h:2952
+KO: 파랑조각
+
+## gItemsInfo | src/data/items.h:2954
+KO: 파란 작은 조각.\n옛날에 만들어진 어떤\n도구의 일부인 듯하다.
+
+## gItemsInfo | src/data/items.h:2969
+KO: 노랑조각
+
+## gItemsInfo | src/data/items.h:2971
+KO: 노란 작은 조각.\n옛날에 만들어진 어떤\n도구의 일부인 듯하다.
+
+## gItemsInfo | src/data/items.h:2986
+KO: 초록조각
+
+## gItemsInfo | src/data/items.h:2988
+KO: 초록색 작은 조각.\n옛날에 만들어진 어떤\n도구의 일부인 듯하다.
+
+## gItemsInfo | src/data/items.h:3003
+KO: 하트비늘
+
+## gItemsInfo | src/data/items.h:3005
+KO: 예쁜 하트 모양의 무척\n진귀한 비늘. 받으면\n좋아하는 사람도 있다.
+
+## gItemsInfo | src/data/items.h:3020
+KO: 달콤한꿀
+
+## gItemsInfo | src/data/items.h:3021
+KO: 달콤한꿀
+
+## gItemsInfo | src/data/items.h:3029
+KO: 풀밭이나 동굴에서 쓰면\n달콤한 냄새에 이끌려\n야생 포켓몬이 나타난다.
+
+## gItemsInfo | src/data/items.h:3044
+KO: 귀중한뼈
+
+## gItemsInfo | src/data/items.h:3046
+KO: 포켓몬 고고학에 있어\n매우 귀중한 뼈.\n상점에서 비싸게 팔린다.
+
+## gItemsInfo | src/data/items.h:3061
+KO: 쐐기돌
+
+## gItemsInfo | src/data/items.h:3063
+KO: 돌탑을 지탱하는\n중요한 돌. 가끔 돌에서\n목소리가 들린다.
+
+## gItemsInfo | src/data/items.h:3078
+KO: 고운깃털
+
+## gItemsInfo | src/data/items.h:3080
+KO: 아름답기만 할 뿐\n아무 효과도 없는\n지극히 평범한 깃털.
+
+## gItemsInfo | src/data/items.h:3095
+KO: 고대의동화
+
+## gItemsInfo | src/data/items.h:3112
+KO: 고대의은화
+
+## gItemsInfo | src/data/items.h:3129
+KO: 고대의금화
+
+## gItemsInfo | src/data/items.h:3146
+KO: 고대의항아리
+
+## gItemsInfo | src/data/items.h:3163
+KO: 고대의팔찌
+
+## gItemsInfo | src/data/items.h:3180
+KO: 고대의석상
+
+## gItemsInfo | src/data/items.h:3197
+KO: 고대의왕관
+
+## gItemsInfo | src/data/items.h:3214
+KO: 이상한장식품
+
+## gItemsInfo | src/data/items.h:3216
+KO: 알로라지방에서 예로부터\n수호신으로 여겨지는 신비한\n포켓몬을 본떠 만든 장식품.
+
+## gItemsInfo | src/data/items.h:3233
+KO: 조개화석
+
+## gItemsInfo | src/data/items.h:3234
+KO: 오랜 옛날 바다에 살았던\n고대 포켓몬의 화석.\n조개껍질의 일부인 듯하다.
+
+## gItemsInfo | src/data/items.h:3256
+KO: 껍질화석
+
+## gItemsInfo | src/data/items.h:3257
+KO: 오랜 옛날 바다에 살았던\n고대 포켓몬의 화석.\n등껍질의 일부인 듯하다.
+
+## gItemsInfo | src/data/items.h:3279
+KO: 비밀의호박
+
+## gItemsInfo | src/data/items.h:3280
+KO: 고대 포켓몬의 유전자가\n갇혀 있는 호박. 붉은 기가\n돌면서 약간 투명하다.
+
+## gItemsInfo | src/data/items.h:3302
+KO: 뿌리화석
+
+## gItemsInfo | src/data/items.h:3303
+KO: 오랜 옛날 바다에 살았던\n고대 포켓몬의 화석.\n뿌리의 일부인 듯하다.
+
+## gItemsInfo | src/data/items.h:3325
+KO: 발톱화석
+
+## gItemsInfo | src/data/items.h:3326
+KO: 오랜 옛날 바다에 살았던\n고대 포켓몬의 화석.\n발톱의 일부인 듯하다.
+
+## gItemsInfo | src/data/items.h:3348
+KO: 방패의화석
+
+## gItemsInfo | src/data/items.h:3365
+KO: 두개의화석
+
+## gItemsInfo | src/data/items.h:3382
+KO: 덮개화석
+
+## gItemsInfo | src/data/items.h:3399
+KO: 깃털화석
+
+## gItemsInfo | src/data/items.h:3416
+KO: 턱화석
+
+## gItemsInfo | src/data/items.h:3433
+KO: 지느러미화석
+
+## gItemsInfo | src/data/items.h:3450
+KO: 화석새
+
+## gItemsInfo | src/data/items.h:3467
+KO: 화석물고기
+
+## gItemsInfo | src/data/items.h:3468
+KO: 화석물고기
+
+## gItemsInfo | src/data/items.h:3485
+KO: 화석용
+
+## gItemsInfo | src/data/items.h:3502
+KO: 화석긴목
+
+## gItemsInfo | src/data/items.h:3521
+KO: 무럭무럭비료
+
+## gItemsInfo | src/data/items.h:3522
+KO: 무럭무럭비료
+
+## gItemsInfo | src/data/items.h:3547
+KO: 축축이비료
+
+## gItemsInfo | src/data/items.h:3548
+KO: 축축이비료
+
+## gItemsInfo | src/data/items.h:3573
+KO: 오래오래비료
+
+## gItemsInfo | src/data/items.h:3574
+KO: 오래오래비료
+
+## gItemsInfo | src/data/items.h:3599
+KO: 끈적끈적비료
+
+## gItemsInfo | src/data/items.h:3600
+KO: 끈적끈적비료
+
+## gItemsInfo | src/data/items.h:3625
+KO: 주렁주렁비료
+
+## gItemsInfo | src/data/items.h:3626
+KO: 주렁주렁비료
+
+## gItemsInfo | src/data/items.h:3651
+KO: 깜놀비료
+
+## gItemsInfo | src/data/items.h:3652
+KO: 깜놀비료
+
+## gItemsInfo | src/data/items.h:3677
+KO: 부쩍부쩍비료
+
+## gItemsInfo | src/data/items.h:3678
+KO: 부쩍부쩍비료
+
+## gItemsInfo | src/data/items.h:3703
+KO: 기절초풍비료
+
+## gItemsInfo | src/data/items.h:3704
+KO: 기절초풍비료
+
+## gItemsInfo | src/data/items.h:3738
+KO: 빨간규토리
+
+## gItemsInfo | src/data/items.h:3754
+KO: 파란규토리
+
+## gItemsInfo | src/data/items.h:3770
+KO: 노랑규토리
+
+## gItemsInfo | src/data/items.h:3786
+KO: 초록규토리
+
+## gItemsInfo | src/data/items.h:3802
+KO: 담홍규토리
+
+## gItemsInfo | src/data/items.h:3818
+KO: 하얀규토리
+
+## gItemsInfo | src/data/items.h:3834
+KO: 검은규토리
+
+## gItemsInfo | src/data/items.h:3850
+KO: 소원의덩어리
+
+## gItemsInfo | src/data/items.h:3867
+KO: 가라두구가지
+
+## gItemsInfo | src/data/items.h:3884
+KO: 갑옷광석
+
+## gItemsInfo | src/data/items.h:3885
+KO: 갑옷광석
+
+## gItemsInfo | src/data/items.h:3902
+KO: 맥스광석
+
+## gItemsInfo | src/data/items.h:3903
+KO: 맥스광석
+
+## gItemsInfo | src/data/items.h:3922
+KO: 오렌지메일
+
+## gItemsInfo | src/data/items.h:3923
+KO: 오렌지메일
+
+## gItemsInfo | src/data/items.h:3940
+KO: 항구메일
+
+## gItemsInfo | src/data/items.h:3941
+KO: 항구메일
+
+## gItemsInfo | src/data/items.h:3958
+KO: 반짝메일
+
+## gItemsInfo | src/data/items.h:3959
+KO: 반짝메일
+
+## gItemsInfo | src/data/items.h:3976
+KO: 기계메일
+
+## gItemsInfo | src/data/items.h:3977
+KO: 기계메일
+
+## gItemsInfo | src/data/items.h:3994
+KO: 나무메일
+
+## gItemsInfo | src/data/items.h:3995
+KO: 나무메일
+
+## gItemsInfo | src/data/items.h:4012
+KO: 물결메일
+
+## gItemsInfo | src/data/items.h:4013
+KO: 물결메일
+
+## gItemsInfo | src/data/items.h:4030
+KO: 구슬메일
+
+## gItemsInfo | src/data/items.h:4031
+KO: 구슬메일
+
+## gItemsInfo | src/data/items.h:4048
+KO: 그림자메일
+
+## gItemsInfo | src/data/items.h:4049
+KO: 그림자메일
+
+## gItemsInfo | src/data/items.h:4066
+KO: 트로피컬메일
+
+## gItemsInfo | src/data/items.h:4067
+KO: 트로피컬메일
+
+## gItemsInfo | src/data/items.h:4084
+KO: 꿈메일
+
+## gItemsInfo | src/data/items.h:4085
+KO: 꿈메일
+
+## gItemsInfo | src/data/items.h:4102
+KO: 멋쟁이메일
+
+## gItemsInfo | src/data/items.h:4103
+KO: 멋쟁이메일
+
+## gItemsInfo | src/data/items.h:4120
+KO: 복고메일
+
+## gItemsInfo | src/data/items.h:4121
+KO: 복고메일
+
+## gItemsInfo | src/data/items.h:4123
+KO: 3마리의 포켓몬이\n프린트된 편지지.\n포켓몬에게 맡길 수 있다.
+
+## gItemsInfo | src/data/items.h:4140
+KO: 불꽃의돌
+
+## gItemsInfo | src/data/items.h:4142
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 돌.\n주황색을 띠고 있다.
+
+## gItemsInfo | src/data/items.h:4158
+KO: 물의돌
+
+## gItemsInfo | src/data/items.h:4160
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 돌.\n투명한 푸른색을 띠고 있다.
+
+## gItemsInfo | src/data/items.h:4176
+KO: 천둥의돌
+
+## gItemsInfo | src/data/items.h:4178
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 돌.\n천둥번개 무늬가 있다.
+
+## gItemsInfo | src/data/items.h:4194
+KO: 리프의돌
+
+## gItemsInfo | src/data/items.h:4196
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 돌.\n잎사귀 무늬가 있다.
+
+## gItemsInfo | src/data/items.h:4212
+KO: 얼음의돌
+
+## gItemsInfo | src/data/items.h:4214
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 돌.\n눈송이 무늬가 있다.
+
+## gItemsInfo | src/data/items.h:4230
+KO: 태양의돌
+
+## gItemsInfo | src/data/items.h:4232
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 돌.\n태양처럼 빨갛다.
+
+## gItemsInfo | src/data/items.h:4248
+KO: 달의돌
+
+## gItemsInfo | src/data/items.h:4258
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 돌.\n밤하늘처럼 까맣다.
+
+## gItemsInfo | src/data/items.h:4274
+KO: 빛의돌
+
+## gItemsInfo | src/data/items.h:4276
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 돌.\n빛처럼 눈부시다.
+
+## gItemsInfo | src/data/items.h:4292
+KO: 어둠의돌
+
+## gItemsInfo | src/data/items.h:4294
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 돌.\n칠흑처럼 어둡다.
+
+## gItemsInfo | src/data/items.h:4310
+KO: 각성의돌
+
+## gItemsInfo | src/data/items.h:4312
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 돌.\n눈동자처럼 아름답다.
+
+## gItemsInfo | src/data/items.h:4328
+KO: 달콤한사과
+
+## gItemsInfo | src/data/items.h:4330
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 사과.\n엄청나게 달다.
+
+## gItemsInfo | src/data/items.h:4346
+KO: 새콤한사과
+
+## gItemsInfo | src/data/items.h:4348
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 사과.\n엄청나게 새콤하다.
+
+## gItemsInfo | src/data/items.h:4364
+KO: 깨진포트
+
+## gItemsInfo | src/data/items.h:4366
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 포트.\n깨졌지만 차는 맛있어진다.
+
+## gItemsInfo | src/data/items.h:4382
+KO: 이빠진포트
+
+## gItemsInfo | src/data/items.h:4384
+KO: 특정 포켓몬을 진화시키는\n이상한 포트. 이가\n빠졌지만 차는 맛있어진다.
+
+## gItemsInfo | src/data/items.h:4400
+KO: 가라두구팔찌
+
+## gItemsInfo | src/data/items.h:4402
+KO: 가라르지방의 야돈이\n차면 기뻐하는 팔찌.\n가라두구가지를 엮었다.
+
+## gItemsInfo | src/data/items.h:4418
+KO: 가라두구머리장식
+
+## gItemsInfo | src/data/items.h:4420
+KO: 가라르지방의 야돈이\n쓰면 기뻐하는 머리 장식.\n가라두구가지를 엮었다.
+
+## gItemsInfo | src/data/items.h:4436
+KO: 용의비늘
+
+## gItemsInfo | src/data/items.h:4439
+KO: 단단하고 튼튼한 비늘.\n드래곤타입의 포켓몬이\n지니고 있는 경우가 있다.
+
+## gItemsInfo | src/data/items.h:4455
+KO: 업그레이드
+
+## gItemsInfo | src/data/items.h:4457
+KO: 안에 여러 가지 정보가\n가득한 투명한 기계다.\n실프주식회사 제품.
+
+## gItemsInfo | src/data/items.h:4473
+KO: 프로텍터
+
+## gItemsInfo | src/data/items.h:4475
+KO: 매우 단단하고 무거운\n프로텍터. 어떤 포켓몬이\n좋아하는 물건이다.
+
+## gItemsInfo | src/data/items.h:4491
+KO: 에레키부스터
+
+## gItemsInfo | src/data/items.h:4493
+KO: 전기 에너지가 가득한\n상자. 어떤 포켓몬이\n좋아하는 물건이다.
+
+## gItemsInfo | src/data/items.h:4509
+KO: 마그마부스터
+
+## gItemsInfo | src/data/items.h:4511
+KO: 마그마 에너지가 가득한\n상자. 어떤 포켓몬이\n좋아하는 물건이다.
+
+## gItemsInfo | src/data/items.h:4527
+KO: 괴상한패치
+
+## gItemsInfo | src/data/items.h:4529
+KO: 안에 괴상한 정보가\n가득한 투명한 기계다.\n제작자 불명.
+
+## gItemsInfo | src/data/items.h:4545
+KO: 영계의천
+
+## gItemsInfo | src/data/items.h:4547
+KO: 무섭고 강한 영력이 담겨\n있는 천. 어떤 포켓몬이\n좋아하는 물건이다.
+
+## gItemsInfo | src/data/items.h:4563
+KO: 고운비늘
+
+## gItemsInfo | src/data/items.h:4571
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 비늘.\n무지갯빛으로 빛나고 있다.
+
+## gItemsInfo | src/data/items.h:4587
+KO: 휘핑팝
+
+## gItemsInfo | src/data/items.h:4589
+KO: 풍성하게 거품을 낸\n살짝 달콤한 크림.\n어떤 포켓몬이 좋아한다.
+
+## gItemsInfo | src/data/items.h:4605
+KO: 향기주머니
+
+## gItemsInfo | src/data/items.h:4607
+KO: 어떤 포켓몬이 좋아하는\n향료가 들어 있는 주머니.\n향기가 은은하게 난다.
+
+## gItemsInfo | src/data/items.h:4623
+KO: 동글동글돌
+
+## gItemsInfo | src/data/items.h:4625
+KO: 어느 특정 포켓몬을\n진화시키는 이상한 돌.\n구슬처럼 둥글다.
+
+## gItemsInfo | src/data/items.h:4641
+KO: 딸기사탕공예
+
+## gItemsInfo | src/data/items.h:4643
+KO: 딸기 모양의 사탕공예.\n마빌크에게 지니게 하면\n빙빙 돌며 기뻐한다.
+
+## gItemsInfo | src/data/items.h:4658
+KO: 하트사탕공예
+
+## gItemsInfo | src/data/items.h:4660
+KO: 하트 모양의 사탕공예.\n마빌크에게 지니게 하면\n빙빙 돌며 기뻐한다.
+
+## gItemsInfo | src/data/items.h:4675
+KO: 베리사탕공예
+
+## gItemsInfo | src/data/items.h:4677
+KO: 베리 모양의 사탕공예.\n마빌크에게 지니게 하면\n빙빙 돌며 기뻐한다.
+
+## gItemsInfo | src/data/items.h:4692
+KO: 네잎사탕공예
+
+## gItemsInfo | src/data/items.h:4694
+KO: 네잎클로버 모양 사탕공예.\n마빌크에게 지니게 하면\n빙빙 돌며 기뻐한다.
+
+## gItemsInfo | src/data/items.h:4709
+KO: 꽃사탕공예
+
+## gItemsInfo | src/data/items.h:4711
+KO: 꽃 모양의 사탕공예.\n마빌크에게 지니게 하면\n빙빙 돌며 기뻐한다.
+
+## gItemsInfo | src/data/items.h:4726
+KO: 스타사탕공예
+
+## gItemsInfo | src/data/items.h:4728
+KO: 별 모양의 사탕공예.\n마빌크에게 지니게 하면\n빙빙 돌며 기뻐한다.
+
+## gItemsInfo | src/data/items.h:4743
+KO: 리본사탕공예
+
+## gItemsInfo | src/data/items.h:4745
+KO: 리본 모양의 사탕공예.\n마빌크에게 지니게 하면\n빙빙 돌며 기뻐한다.
+
+## gItemsInfo | src/data/items.h:4760
+KO: 변함없는돌
+
+## gItemsInfo | src/data/items.h:4763
+KO: 포켓몬에게 지니게 하면\n지닌 동안에는 진화하지\n않게 되는 이상한 돌.
+
+## gItemsInfo | src/data/items.h:4780
+KO: 다홍꿀
+
+## gItemsInfo | src/data/items.h:4783
+KO: 다홍색 꽃의 꿀. 특정\n포켓몬의 모습을 바꾼다.
+
+## gItemsInfo | src/data/items.h:4797
+KO: 진노랑꿀
+
+## gItemsInfo | src/data/items.h:4800
+KO: 진노랑색 꽃의 꿀. 특정\n포켓몬의 모습을 바꾼다.
+
+## gItemsInfo | src/data/items.h:4814
+KO: 연분홍꿀
+
+## gItemsInfo | src/data/items.h:4817
+KO: 연분홍색 꽃의 꿀. 특정\n포켓몬의 모습을 바꾼다.
+
+## gItemsInfo | src/data/items.h:4831
+KO: 보라꿀
+
+## gItemsInfo | src/data/items.h:4834
+KO: 보라색 꽃의 꿀. 특정\n포켓몬의 모습을 바꾼다.
+
+## gItemsInfo | src/data/items.h:4850
+KO: 불구슬플레이트
+
+## gItemsInfo | src/data/items.h:4854
+KO: 불꽃타입의 석판.\n지니게 하면 불꽃타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:4870
+KO: 물방울플레이트
+
+## gItemsInfo | src/data/items.h:4874
+KO: 물타입의 석판.\n지니게 하면 물타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:4890
+KO: 우레플레이트
+
+## gItemsInfo | src/data/items.h:4894
+KO: 전기타입의 석판.\n지니게 하면 전기타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:4910
+KO: 초록플레이트
+
+## gItemsInfo | src/data/items.h:4914
+KO: 풀타입의 석판.\n지니게 하면 풀타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:4930
+KO: 고드름플레이트
+
+## gItemsInfo | src/data/items.h:4934
+KO: 얼음타입의 석판.\n지니게 하면 얼음타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:4950
+KO: 주먹플레이트
+
+## gItemsInfo | src/data/items.h:4954
+KO: 격투타입의 석판.\n지니게 하면 격투타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:4970
+KO: 맹독플레이트
+
+## gItemsInfo | src/data/items.h:4974
+KO: 독타입의 석판.\n지니게 하면 독타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:4990
+KO: 대지플레이트
+
+## gItemsInfo | src/data/items.h:4994
+KO: 땅타입의 석판.\n지니게 하면 땅타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:5010
+KO: 푸른하늘플레이트
+
+## gItemsInfo | src/data/items.h:5014
+KO: 비행타입의 석판.\n지니게 하면 비행타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:5030
+KO: 이상한플레이트
+
+## gItemsInfo | src/data/items.h:5034
+KO: 에스퍼타입의 석판.\n지니게 하면 에스퍼타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:5050
+KO: 비단벌레플레이트
+
+## gItemsInfo | src/data/items.h:5054
+KO: 벌레타입의 석판.\n지니게 하면 벌레타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:5070
+KO: 암석플레이트
+
+## gItemsInfo | src/data/items.h:5074
+KO: 바위타입의 석판.\n지니게 하면 바위타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:5090
+KO: 원령플레이트
+
+## gItemsInfo | src/data/items.h:5094
+KO: 고스트타입의 석판.\n지니게 하면 고스트타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:5110
+KO: 용의플레이트
+
+## gItemsInfo | src/data/items.h:5114
+KO: 드래곤타입의 석판.\n지니게 하면 드래곤타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:5130
+KO: 공포플레이트
+
+## gItemsInfo | src/data/items.h:5134
+KO: 악타입의 석판.\n지니게 하면 악타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:5150
+KO: 강철플레이트
+
+## gItemsInfo | src/data/items.h:5154
+KO: 강철타입의 석판.\n지니게 하면 강철타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:5170
+KO: 정령플레이트
+
+## gItemsInfo | src/data/items.h:5174
+KO: 페어리타입의 석판.\n지니게 하면 페어리타입\n기술의 위력이 강해진다.
+
+## gItemsInfo | src/data/items.h:5192
+KO: 아쿠아카세트
+
+## gItemsInfo | src/data/items.h:5195
+KO: 게노세크트가 지니면\n테크노버스터가\n물타입이 되는 카세트.
+
+## gItemsInfo | src/data/items.h:5211
+KO: 번개카세트
+
+## gItemsInfo | src/data/items.h:5214
+KO: 게노세크트가 지니면\n테크노버스터가\n전기타입이 되는 카세트.
+
+## gItemsInfo | src/data/items.h:5230
+KO: 블레이즈카세트
+
+## gItemsInfo | src/data/items.h:5233
+KO: 게노세크트가 지니면\n테크노버스터가\n불꽃타입이 되는 카세트.
+
+## gItemsInfo | src/data/items.h:5249
+KO: 프리즈카세트
+
+## gItemsInfo | src/data/items.h:5252
+KO: 게노세크트가 지니면\n테크노버스터가\n얼음타입이 되는 카세트.
+
+## gItemsInfo | src/data/items.h:5270
+KO: 파이어메모리
+
+## gItemsInfo | src/data/items.h:5271
+KO: 파이어메모리
+
+## gItemsInfo | src/data/items.h:5275
+KO: 불꽃타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5291
+KO: 워터메모리
+
+## gItemsInfo | src/data/items.h:5292
+KO: 워터메모리
+
+## gItemsInfo | src/data/items.h:5296
+KO: 물타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5312
+KO: 일렉트릭메모리
+
+## gItemsInfo | src/data/items.h:5313
+KO: 일렉트릭메모리
+
+## gItemsInfo | src/data/items.h:5317
+KO: 전기타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5333
+KO: 그래스메모리
+
+## gItemsInfo | src/data/items.h:5334
+KO: 그래스메모리
+
+## gItemsInfo | src/data/items.h:5338
+KO: 풀타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5354
+KO: 아이스메모리
+
+## gItemsInfo | src/data/items.h:5355
+KO: 아이스메모리
+
+## gItemsInfo | src/data/items.h:5359
+KO: 얼음타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5375
+KO: 파이팅메모리
+
+## gItemsInfo | src/data/items.h:5376
+KO: 파이팅메모리
+
+## gItemsInfo | src/data/items.h:5380
+KO: 격투타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5396
+KO: 포이즌메모리
+
+## gItemsInfo | src/data/items.h:5397
+KO: 포이즌메모리
+
+## gItemsInfo | src/data/items.h:5401
+KO: 독타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5417
+KO: 그라운드메모리
+
+## gItemsInfo | src/data/items.h:5418
+KO: 그라운드메모리
+
+## gItemsInfo | src/data/items.h:5422
+KO: 땅타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5438
+KO: 플라잉메모리
+
+## gItemsInfo | src/data/items.h:5439
+KO: 플라잉메모리
+
+## gItemsInfo | src/data/items.h:5443
+KO: 비행타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5459
+KO: 사이킥메모리
+
+## gItemsInfo | src/data/items.h:5460
+KO: 사이킥메모리
+
+## gItemsInfo | src/data/items.h:5464
+KO: 에스퍼타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5480
+KO: 버그메모리
+
+## gItemsInfo | src/data/items.h:5481
+KO: 버그메모리
+
+## gItemsInfo | src/data/items.h:5485
+KO: 벌레타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5501
+KO: 록메모리
+
+## gItemsInfo | src/data/items.h:5502
+KO: 록메모리
+
+## gItemsInfo | src/data/items.h:5506
+KO: 바위타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5522
+KO: 고스트메모리
+
+## gItemsInfo | src/data/items.h:5523
+KO: 고스트메모리
+
+## gItemsInfo | src/data/items.h:5527
+KO: 고스트타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5543
+KO: 드래곤메모리
+
+## gItemsInfo | src/data/items.h:5544
+KO: 드래곤메모리
+
+## gItemsInfo | src/data/items.h:5548
+KO: 드래곤타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5564
+KO: 다크메모리
+
+## gItemsInfo | src/data/items.h:5565
+KO: 다크메모리
+
+## gItemsInfo | src/data/items.h:5569
+KO: 악타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5585
+KO: 스틸메모리
+
+## gItemsInfo | src/data/items.h:5586
+KO: 스틸메모리
+
+## gItemsInfo | src/data/items.h:5590
+KO: 강철타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5606
+KO: 페어리메모리
+
+## gItemsInfo | src/data/items.h:5607
+KO: 페어리메모리
+
+## gItemsInfo | src/data/items.h:5611
+KO: 페어리타입의 데이터가 들어\n있는 메모리. 특정 포켓몬이\n지니면 타입이 바뀐다.
+
+## gItemsInfo | src/data/items.h:5627
+KO: 녹슨검
+
+## gItemsInfo | src/data/items.h:5629
+KO: 옛 영웅이 재앙을 막는\n데 썼다고 하는 검.\n지금은 녹슬어 닳아 있다.
+
+## gItemsInfo | src/data/items.h:5643
+KO: 녹슨방패
+
+## gItemsInfo | src/data/items.h:5645
+KO: 옛 영웅이 재앙을 막는\n데 썼다고 하는 방패.\n지금은 녹슬어 닳아 있다.
+
+## gItemsInfo | src/data/items.h:5661
+KO: 주홍구슬
+
+## gItemsInfo | src/data/items.h:5664
+KO: 호연지방의 전설과 깊은\n연관이 있다고 전해지는\n빨갛게 빛나는 구슬.
+
+## gItemsInfo | src/data/items.h:5678
+KO: 쪽빛구슬
+
+## gItemsInfo | src/data/items.h:5681
+KO: 호연지방의 전설과 깊은\n연관이 있다고 전해지는\n파랗게 빛나는 구슬.
+
+## gItemsInfo | src/data/items.h:5697
+KO: 이상해꽃나이트
+
+## gItemsInfo | src/data/items.h:5700
+KO: 이상해꽃이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5714
+KO: 리자몽나이트X
+
+## gItemsInfo | src/data/items.h:5717
+KO: 리자몽이 지니면\n배틀 중 메가리자몽X로\n메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:5732
+KO: 리자몽나이트Y
+
+## gItemsInfo | src/data/items.h:5735
+KO: 리자몽이 지니면\n배틀 중 메가리자몽Y로\n메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:5750
+KO: 거북왕나이트
+
+## gItemsInfo | src/data/items.h:5753
+KO: 거북왕이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5767
+KO: 독침붕나이트
+
+## gItemsInfo | src/data/items.h:5770
+KO: 독침붕이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5784
+KO: 피죤투나이트
+
+## gItemsInfo | src/data/items.h:5787
+KO: 피죤투가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5801
+KO: 후디나이트
+
+## gItemsInfo | src/data/items.h:5804
+KO: 후딘이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5818
+KO: 야도란나이트
+
+## gItemsInfo | src/data/items.h:5821
+KO: 야도란이 메가진화할 수\n있게 되는 도구. 가라르의\n모습에게는 효과가 없다.
+
+## gItemsInfo | src/data/items.h:5836
+KO: 팬텀나이트
+
+## gItemsInfo | src/data/items.h:5839
+KO: 팬텀이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5853
+KO: 캥카나이트
+
+## gItemsInfo | src/data/items.h:5856
+KO: 캥카가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5870
+KO: 쁘사이저나이트
+
+## gItemsInfo | src/data/items.h:5873
+KO: 쁘사이저가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5887
+KO: 갸라도스나이트
+
+## gItemsInfo | src/data/items.h:5890
+KO: 갸라도스가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5904
+KO: 프테라나이트
+
+## gItemsInfo | src/data/items.h:5907
+KO: 프테라가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5921
+KO: 뮤츠나이트X
+
+## gItemsInfo | src/data/items.h:5924
+KO: 뮤츠가 지니면\n배틀 중 메가뮤츠X로\n메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:5939
+KO: 뮤츠나이트Y
+
+## gItemsInfo | src/data/items.h:5942
+KO: 뮤츠가 지니면\n배틀 중 메가뮤츠Y로\n메가진화할 수 있다.
+
+## gItemsInfo | src/data/items.h:5957
+KO: 전룡나이트
+
+## gItemsInfo | src/data/items.h:5960
+KO: 전룡이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5974
+KO: 강철톤나이트
+
+## gItemsInfo | src/data/items.h:5977
+KO: 강철톤이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:5991
+KO: 핫삼나이트
+
+## gItemsInfo | src/data/items.h:5994
+KO: 핫삼이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6008
+KO: 헤라크로스나이트
+
+## gItemsInfo | src/data/items.h:6011
+KO: 헤라크로스가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6025
+KO: 헬가나이트
+
+## gItemsInfo | src/data/items.h:6028
+KO: 헬가가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6042
+KO: 마기라스나이트
+
+## gItemsInfo | src/data/items.h:6045
+KO: 마기라스가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6059
+KO: 나무킹나이트
+
+## gItemsInfo | src/data/items.h:6062
+KO: 나무킹이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6076
+KO: 번치코나이트
+
+## gItemsInfo | src/data/items.h:6079
+KO: 번치코가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6093
+KO: 대짱이나이트
+
+## gItemsInfo | src/data/items.h:6096
+KO: 대짱이가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6110
+KO: 가디안나이트
+
+## gItemsInfo | src/data/items.h:6113
+KO: 가디안이 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6127
+KO: 깜까미나이트
+
+## gItemsInfo | src/data/items.h:6130
+KO: 깜까미가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6144
+KO: 입치트나이트
+
+## gItemsInfo | src/data/items.h:6147
+KO: 입치트가 메가진화할\n수 있게 되는 도구.
+
+## gItemsInfo | src/data/items.h:6161
+KO: 보스로라나이트
+

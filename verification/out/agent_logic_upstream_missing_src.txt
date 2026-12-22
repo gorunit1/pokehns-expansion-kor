@@ -1,0 +1,832 @@
+## include/config/battle.h: 4
+  @@ -343 +343 @@
+    STILL-   #define B_MOVE_DESCRIPTION_BUTTON           L_BUTTON // If set to a button other than B_LAST_USED_BALL_BUTTON, pressing this button will open the move description menu
+    MISSING+ #define B_MOVE_DESCRIPTION_BUTTON           START_BUTTON // If set to a button other than B_LAST_USED_BALL_BUTTON, pressing this button will open the move description men
+  @@ -420 +420 @@
+    STILL-   #define B_SHOW_EFFECTIVENESS        SHOW_EFFECTIVENESS_SEEN // If not SHOW_EFFECTIVENESS_NEVER, the PP string is replaced by a type effectiveness indicator based off the 
+    MISSING+ #define B_SHOW_EFFECTIVENESS        SHOW_EFFECTIVENESS_ALWAYS // If not SHOW_EFFECTIVENESS_NEVER, the PP string is replaced by a type effectiveness indicator based off th
+## include/constants/flags_hns.h: 2
+  @@ -986,2 +986,2 @@
+    STILL-   #define FLAG_EXTENDED_CONTENT_SET_101                   (HNS_EXTENDED_CONTENT_START + 101)
+    STILL-   #define FLAG_EXTENDED_CONTENT_SET_102                   (HNS_EXTENDED_CONTENT_START + 102)
+## include/constants/pokemon.h: 1
+  @@ -184 +184 @@ enum OtIdMethod
+    MISSING+ #define MAX_LEVEL_UP_MOVES       40
+## include/constants/vars_hns.h: 8
+  @@ -116,11 +118,5 @@
+    STILL-   #define VAR_UNUSED_HNS_0x40DB                           0x40DB
+    STILL-   #define VAR_UNUSED_HNS_0x40DC                           0x40DC
+    STILL-   #define VAR_UNUSED_HNS_0x40DD                           0x40DD
+    STILL-   #define VAR_UNUSED_HNS_0x40DE                           0x40DE
+    STILL-   #define VAR_UNUSED_HNS_0x40DF                           0x40DF
+    STILL-   #define VAR_UNUSED_HNS_0x40E0                           0x40E0
+    STILL-   #define VAR_UNUSED_HNS_0x40E1                           0x40E1
+    STILL-   #define VAR_UNUSED_HNS_0x40E2                           0x40E2
+## src/battle_ai_main.c: 1
+  @@ -970,2 +970,2 @@ static u32 ChooseMoveOrAction_Doubles(enum BattlerId battler)
+    MISSING+ if (battlerIndex == BATTLE_PARTNER(battler) && bestMovePointsForTarget[battlerIndex] <= AI_SCORE_DEFAULT)
+## src/battle_interface.c: 2
+  @@ -3058 +3065 @@ static const u8 sMoveInfoWindowGfx[] = INCBIN_U8("graphics/battle_interf
+    MISSING+ #elif B_MOVE_DESCRIPTION_BUTTON == L_BUTTON
+  @@ -3059,0 +3067,2 @@ static const u8 sMoveInfoWindowGfx[] = INCBIN_U8("graphics/battle_in
+    MISSING+ static const u8 sMoveInfoWindowGfx[] = INCBIN_U8("graphics/battle_interface/move_info_window_start.4bpp");
+## src/battle_main.c: 2
+  @@ -3816,0 +3835,12 @@ static void DoBattleIntro(void)
+    MISSING+ return;
+  @@ -5590 +5627,4 @@ static void HandleEndTurn_BattleWon(void)
+    MISSING+ #endif
+## src/battle_message.c: 1
+  @@ -2637 +2637,8 @@ void BufferStringBattle(enum StringID stringID, enum BattlerId battler
+    MISSING+ stringPtr = sText_LinkTrainerSentOutPkmn2;
+## src/battle_script_commands.c: 1
+  @@ -10974,0 +10978,2 @@ static u32 ComputeBallShakeOdds(u32 odds)
+    MISSING+ return 0;
+## src/battle_tower.c: 15
+  @@ -142,0 +140,3 @@ const u16 gTowerMaleTrainerGfxIds[30] =
+    MISSING+ OBJ_EVENT_GFX_BOY_2_HNS,
+    MISSING+ OBJ_EVENT_GFX_SUPER_NERD_HNS,
+    MISSING+ OBJ_EVENT_GFX_SWIMMER_M_HNS,
+  @@ -144,2 +144,2 @@ const u16 gTowerMaleTrainerGfxIds[30] =
+    MISSING+ OBJ_EVENT_GFX_ROCKER_HNS,
+    MISSING+ OBJ_EVENT_GFX_FIREBREATHER_HNS,
+  @@ -157 +157 @@ const u16 gTowerMaleTrainerGfxIds[30] =
+    MISSING+ OBJ_EVENT_GFX_SWIMMER_M_HNS,
+  @@ -159,2 +159,2 @@ const u16 gTowerMaleTrainerGfxIds[30] =
+    MISSING+ OBJ_EVENT_GFX_ROCKER_HNS,
+    MISSING+ OBJ_EVENT_GFX_LITTLE_BOY_HNS,
+  @@ -163 +163 @@ const u16 gTowerMaleTrainerGfxIds[30] =
+    MISSING+ OBJ_EVENT_GFX_WORKER_M_HNS,
+  @@ -173,2 +173,2 @@ const u16 gTowerFemaleTrainerGfxIds[20] =
+    MISSING+ OBJ_EVENT_GFX_COOLTRAINER_F_HNS,
+    MISSING+ OBJ_EVENT_GFX_CHANNELER_HNS,
+  @@ -177 +177 @@ const u16 gTowerFemaleTrainerGfxIds[20] =
+    MISSING+ OBJ_EVENT_GFX_CHANNELER_HNS,
+  @@ -184 +183,2 @@ const u16 gTowerFemaleTrainerGfxIds[20] =
+    MISSING+ OBJ_EVENT_GFX_SWIMMER_F_LAND_HNS,
+    MISSING+ OBJ_EVENT_GFX_BATTLE_GIRL_HNS,
+  @@ -186 +186 @@ const u16 gTowerFemaleTrainerGfxIds[20] =
+    MISSING+ OBJ_EVENT_GFX_SWIMMER_F_LAND_HNS,
+## src/challenge_menu.c: 5
+  @@ -214,2 +214,2 @@ static const u8 sMidGameLockPolicy[TAB_COUNT * MAX_ITEMS_PER_TAB] = {
+    STILL-   [TAB_DIFFICULTY * MAX_ITEMS_PER_TAB + ITEM_DIFFICULTY_ITEM_TRAINER]   = LOCK_ONEWAY_DOWN,
+    STILL-   [TAB_DIFFICULTY * MAX_ITEMS_PER_TAB + ITEM_DIFFICULTY_MAX_PARTY_IVS]  = LOCK_ONEWAY_DOWN,
+    MISSING+ [TAB_DIFFICULTY * MAX_ITEMS_PER_TAB + ITEM_DIFFICULTY_ITEM_TRAINER]   = LOCK_FREE,
+    MISSING+ [TAB_DIFFICULTY * MAX_ITEMS_PER_TAB + ITEM_DIFFICULTY_MAX_PARTY_IVS]  = LOCK_FREE,
+  @@ -725 +725 @@ static const u8 *const sDesc_RandomStatic[] = {
+    MISSING+ COMPOUND_STRING("Named {PKMN}, casino {PKMN}, roamers, and\nsome other special {PKMN} won't change."),
+## src/data/graphics/pokemon.h: 2
+  @@ -6421,0 +6422 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon
+    MISSING+ const u16 gShinyModernOverworldPalette_Dragonite[] = INCBIN_U16("graphics/pokemon/dragonite/overworld_shiny_modern.gbapal");
+  @@ -27543,0 +27545 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokem
+    MISSING+ const u16 gMonShinyPaletteModern_Dragonite[] = INCBIN_U16("graphics/pokemon/dragonite/shiny_modern.gbapal");
+## src/data/help_window.h: 23
+  @@ -34,2 +34 @@ const struct HelpWindow gHelpWindowInfo[] =
+    MISSING+ .desc = COMPOUND_STRING("Attempting to link incorrectly may result\n"
+  @@ -37,3 +36,5 @@ const struct HelpWindow gHelpWindowInfo[] =
+    MISSING+ "Only link with another player if:\n"
+    MISSING+ "You are both playing Heart & Soul.\n"
+    MISSING+ "You are both on the same version.\n"
+    MISSING+ "You both have the same challenge settings.\n"
+    MISSING+ "You are NOT using any randomizer settings."
+  @@ -145,0 +147,32 @@ const struct HelpWindow gHelpWindowInfo[] =
+    MISSING+ .header = COMPOUND_STRING("FEEDERS: REGULAR POKéBLOCKS"),
+    MISSING+ .desc = COMPOUND_STRING("POKéBLOCK colors attract perfect IVs:\n"
+    MISSING+ "RED: HP,ATK,SPE   BLU: HP,SPA,SPE\n"
+    MISSING+ "PNK: ATK,SPA,SPE  GRN: HP,DEF,SPD\n"
+    MISSING+ "YEL: HP,ATK,DEF   PUR: ATK,DEF,SPD\n"
+    MISSING+ "IND: HP,SPA,SPD   BRN: DEF,SPE,SPD\n"
+    MISSING+ "LBL: SPA,SPE,SPD  OLV: ATK,DEF,SPE\n"
+    MISSING+ "GRY: HP,ATK,SPA\n"
+    MISSING+ "Every POKéBLOCK attracts HIDDEN ABILITY."
+    MISSING+ .header = COMPOUND_STRING("FEEDERS: GOLD POKéBLOCKS"),
+    MISSING+ .desc = COMPOUND_STRING("GOLD POKéBLOCKS attract POKéMON with\n"
+    MISSING+ "5 perfect IVs. Flavor determines which\n"
+    MISSING+ "IV is not perfect.\n"
+    MISSING+ "SPICY: no SP.ATK    DRY:    no ATTACK\n"
+    MISSING+ "SWEET: no SP.DEF   BITTER: no SPEED\n"
+    MISSING+ "SOUR:  no HP\n"
+    MISSING+ "Every POKéBLOCK attracts HIDDEN ABILITY."
+## src/data/items.h: 1
+  @@ -9237,7 +9237,8 @@ const struct ItemInfo gItemsInfo[] =
+    STILL-   #endif
+## src/data/object_events/object_event_anims.h: 30
+  @@ -1660,43 +1659,0 @@ static const union AnimCmd *const sAnimTable_RedGreenVSSeekerBike[]
+    STILL-   [ANIM_STD_FACE_SOUTH] = sAnim_FaceSouth,
+    STILL-   [ANIM_STD_FACE_NORTH] = sAnim_FaceNorth,
+    STILL-   [ANIM_STD_FACE_WEST] = sAnim_FaceWest,
+    STILL-   [ANIM_STD_GO_SOUTH] = sAnim_GoSouth,
+    STILL-   [ANIM_STD_GO_NORTH] = sAnim_GoNorth,
+    STILL-   [ANIM_STD_GO_WEST] = sAnim_GoWest,
+    STILL-   [ANIM_STD_GO_FAST_SOUTH] = sAnim_GoFastSouth,
+    STILL-   [ANIM_STD_GO_FAST_NORTH] = sAnim_GoFastNorth,
+    STILL-   [ANIM_STD_GO_FAST_WEST] = sAnim_GoFastWest,
+    STILL-   [ANIM_STD_GO_FASTER_SOUTH] = sAnim_GoFasterSouth,
+    STILL-   [ANIM_STD_GO_FASTER_NORTH] = sAnim_GoFasterNorth,
+    STILL-   [ANIM_STD_GO_FASTER_WEST] = sAnim_GoFasterWest,
+    STILL-   [ANIM_STD_GO_FASTEST_SOUTH] = sAnim_GoFastestSouth,
+    STILL-   [ANIM_STD_GO_FASTEST_NORTH] = sAnim_GoFastestNorth,
+    STILL-   [ANIM_STD_GO_FASTEST_WEST] = sAnim_GoFastestWest,
+    STILL-   [ANIM_BUNNY_HOP_BACK_WHEEL_SOUTH] = sAnim_BunnyHopBackWheelSouth,
+    STILL-   [ANIM_BUNNY_HOP_BACK_WHEEL_NORTH] = sAnim_BunnyHopBackWheelNorth,
+    STILL-   [ANIM_BUNNY_HOP_BACK_WHEEL_WEST] = sAnim_BunnyHopBackWheelWest,
+    STILL-   [ANIM_BUNNY_HOP_FRONT_WHEEL_SOUTH] = sAnim_BunnyHopFrontWheelSouth,
+    STILL-   [ANIM_BUNNY_HOP_FRONT_WHEEL_NORTH] = sAnim_BunnyHopFrontWheelNorth,
+    STILL-   [ANIM_BUNNY_HOP_FRONT_WHEEL_WEST] = sAnim_BunnyHopFrontWheelWest,
+    STILL-   [ANIM_STANDING_WHEELIE_BACK_WHEEL_SOUTH] = sAnim_StandingWheelieBackWheelSouth,
+    STILL-   [ANIM_STANDING_WHEELIE_BACK_WHEEL_NORTH] = sAnim_StandingWheelieBackWheelNorth,
+    STILL-   [ANIM_STANDING_WHEELIE_BACK_WHEEL_WEST] = sAnim_StandingWheelieBackWheelWest,
+    STILL-   [ANIM_STANDING_WHEELIE_FRONT_WHEEL_SOUTH] = sAnim_StandingWheelieFrontWheelSouth,
+    STILL-   [ANIM_STANDING_WHEELIE_FRONT_WHEEL_NORTH] = sAnim_StandingWheelieFrontWheelNorth,
+    STILL-   [ANIM_STANDING_WHEELIE_FRONT_WHEEL_WEST] = sAnim_StandingWheelieFrontWheelWest,
+    STILL-   [ANIM_MOVING_WHEELIE_SOUTH] = sAnim_MovingWheelieSouth,
+    STILL-   [ANIM_MOVING_WHEELIE_NORTH] = sAnim_MovingWheelieNorth,
+    STILL-   [ANIM_MOVING_WHEELIE_WEST] = sAnim_MovingWheelieWest,
+## src/data/object_events/surfable/surfable_pokemon_graphics.h: 2
+  @@ -720 +720,2 @@ const u16 gSurfablePokemonShinyModernPalette_Lapras[]    = INCBIN_U16("g
+    MISSING+ const u16 gSurfablePokemonShinyModernPalette_Vaporeon[]  = INCBIN_U16("graphics/object_events/pics/pokemon/surfable/0134_vaporeon_shiny_modern.gbapal");
+    MISSING+ const u16 gSurfablePokemonShinyModernPalette_Dragonite[]  = INCBIN_U16("graphics/object_events/pics/pokemon/surfable/0149_dragonite_shiny_modern.gbapal");
+## src/data/pokemon/all_learnables.json: 141
+  @@ -621,0 +622 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -626,0 +628 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -795,0 +798 @@
+    MISSING+ "MOVE_CUT",
+  @@ -836,0 +840 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -2043,0 +2048 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -2061,0 +2067 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -2093,0 +2100 @@
+    MISSING+ "MOVE_CUT",
+  @@ -2096,0 +2104 @@
+    MISSING+ "MOVE_DIVE",
+  @@ -2135,0 +2144 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -3631,0 +3641 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -3818,0 +3829 @@
+    MISSING+ "MOVE_CUT",
+  @@ -9256,0 +9268 @@
+    MISSING+ "MOVE_CUT",
+  @@ -9299,0 +9312 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -9314,0 +9328 @@
+    MISSING+ "MOVE_WHIRLPOOL",
+  @@ -9663,0 +9678 @@
+    MISSING+ "MOVE_CUT",
+  @@ -9690,0 +9706 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -11367,0 +11384 @@
+    MISSING+ "MOVE_CUT",
+  @@ -11382,0 +11400 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -14091,0 +14110 @@
+    MISSING+ "MOVE_CUT",
+  @@ -14140,0 +14160 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -14172,0 +14193 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -15612,0 +15634 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -15619,0 +15642 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -16076,0 +16100 @@
+    MISSING+ "MOVE_CUT",
+  @@ -16091,0 +16116 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -16721,0 +16747 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -17431,0 +17458 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -17523,0 +17551 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -17538,0 +17567 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -18694,0 +18724 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -19462,0 +19493 @@
+    MISSING+ "MOVE_CUT",
+  @@ -19472,0 +19504 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -19972,0 +20005 @@
+    MISSING+ "MOVE_CUT",
+  @@ -19979,0 +20013 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -21294,0 +21329 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -21338,0 +21374 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -21354,0 +21391 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -21561,0 +21599 @@
+    MISSING+ "MOVE_CUT",
+  @@ -21593,0 +21632 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -21604,0 +21644 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -22762,0 +22803 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -23251,0 +23293 @@
+    MISSING+ "MOVE_CUT",
+  @@ -23291,0 +23334 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -23304,0 +23348 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -26542,0 +26587 @@
+    MISSING+ "MOVE_CUT",
+  @@ -26577,0 +26623 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -27655,0 +27702 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -30738,0 +30786 @@
+    MISSING+ "MOVE_CUT",
+  @@ -31349,0 +31398 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -32122,0 +32172 @@
+    MISSING+ "MOVE_FLY",
+  @@ -32851,0 +32902 @@
+    MISSING+ "MOVE_CUT",
+  @@ -32904,0 +32956 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -32918,0 +32971 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -33043,0 +33097 @@
+    MISSING+ "MOVE_CUT",
+  @@ -33299,0 +33354 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -34520,0 +34576 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -34534,0 +34591 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -35953,0 +36011 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -35968,0 +36027 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -36245,0 +36305 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -36955,0 +37016 @@
+    MISSING+ "MOVE_DIVE",
+  @@ -36961,0 +37023 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -36977,0 +37040 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -37002,0 +37066 @@
+    MISSING+ "MOVE_WHIRLPOOL",
+  @@ -38280,0 +38345 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -38287,0 +38353 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -38298,0 +38365 @@
+    MISSING+ "MOVE_WHIRLPOOL",
+  @@ -40320,0 +40388 @@
+    MISSING+ "MOVE_CUT",
+  @@ -42402,0 +42472 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -43101,0 +43172 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -43916,0 +43988 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -45288,0 +45362 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -45302,0 +45377 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -46063,0 +46139 @@
+    MISSING+ "MOVE_CUT",
+  @@ -46073,0 +46150 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -47824,0 +47902 @@
+    MISSING+ "MOVE_CUT",
+  @@ -47873,0 +47952 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -47890,0 +47970 @@
+    MISSING+ "MOVE_WHIRLPOOL",
+  @@ -50402,0 +50483 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -50438,0 +50520 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -51974,0 +52057 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -52014,0 +52098 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -54179,0 +54264,2 @@
+    MISSING+ "MOVE_CUT",
+    MISSING+ "MOVE_DIVE",
+  @@ -55661,0 +55748 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -55705,0 +55793 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -55722,0 +55811 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -56525,0 +56615 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -57558,0 +57649 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -59776,0 +59868 @@
+    MISSING+ "MOVE_CUT",
+  @@ -59940,0 +60033 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -59946,0 +60040 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -60121,0 +60216 @@
+    MISSING+ "MOVE_CUT",
+  @@ -60154,0 +60250 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -60167,0 +60264 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -60873,0 +60971 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -63974,0 +64073 @@
+    MISSING+ "MOVE_FLY",
+  @@ -66538,0 +66638 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -66591,0 +66692 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -67487,0 +67589 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -68544,0 +68647 @@
+    MISSING+ "MOVE_CUT",
+  @@ -68590,0 +68694 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -68603,0 +68708 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -69452,0 +69559 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -69469,0 +69577 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -72970,0 +73079 @@
+    MISSING+ "MOVE_DIVE",
+  @@ -73023 +73132,2 @@
+    STILL-   "MOVE_WATER_PULSE"
+    MISSING+ "MOVE_WHIRLPOOL"
+  @@ -76222,0 +76333 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -76276,0 +76388 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -76457,0 +76570 @@
+    MISSING+ "MOVE_CUT",
+  @@ -76498,0 +76612 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -76546,0 +76661 @@
+    MISSING+ "MOVE_DIVE",
+  @@ -76552,0 +76668 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -76576,0 +76693 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -76588,0 +76706 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -76600,0 +76719 @@
+    MISSING+ "MOVE_WHIRLPOOL",
+  @@ -77812,0 +77932 @@
+    MISSING+ "MOVE_CUT",
+  @@ -77854,0 +77975 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -77865,0 +77987 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -78886,0 +79009 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -79230,0 +79354 @@
+    MISSING+ "MOVE_DIVE",
+  @@ -79286 +79410,2 @@
+    STILL-   "MOVE_WATER_PULSE"
+    MISSING+ "MOVE_WHIRLPOOL"
+  @@ -81083,0 +81209 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -81115,0 +81242 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -82715,0 +82843 @@
+    MISSING+ "MOVE_FLASH",
+  @@ -83037,0 +83166,2 @@
+    MISSING+ "MOVE_CUT",
+    MISSING+ "MOVE_DIVE",
+  @@ -83097,0 +83228 @@
+    MISSING+ "MOVE_FLAMETHROWER",
+  @@ -83594,0 +83726 @@
+    MISSING+ "MOVE_CUT",
+  @@ -83651,0 +83784 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -84034,0 +84168 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -84041,0 +84176 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -84053,0 +84189 @@
+    MISSING+ "MOVE_WHIRLPOOL",
+  @@ -87196,0 +87333 @@
+    MISSING+ "MOVE_CUT",
+  @@ -87225,0 +87363 @@
+    MISSING+ "MOVE_ROCK_SMASH",
+  @@ -87868,0 +88007 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -88233,0 +88373 @@
+    MISSING+ "MOVE_CUT",
+  @@ -88286,0 +88427 @@
+    MISSING+ "MOVE_STRENGTH",
+  @@ -88882,0 +89024 @@
+    MISSING+ "MOVE_FLASH",
+## src/data/pokemon/species_info/gen_1_families.h: 1
+  @@ -21175,0 +21177 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
+    MISSING+ .shinyPaletteModern = gMonShinyPaletteModern_Dragonite,
+## src/data/text/radio_strings.h: 3
+  @@ -27 +27 @@ static const u8 sRadioStationName_HoennSound[]  = _("Hoenn Sound");
+    MISSING+ static const u8 sRadioText_Hoenn1[] = _("A POKéMON melody from a");
+  @@ -268,2 +268,2 @@ static const u8 sOPT_Report_Lapras_3[]  = _("our beloved LAPRAS!");
+    MISSING+ static const u8 sOPT_Report_Lapras_4[]  = _("Seen in UNION CAVE, but");
+    MISSING+ static const u8 sOPT_Report_Lapras_5[]  = _("nowhere else. How curious!");
+## src/data/trainers_hns.party: 205
+  @@ -21 +21 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -38 +38 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -51 +51 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -68 +68 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -81 +81 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -723 +723 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -736 +736 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -753 +753 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -774 +774 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -791 +791 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -808 +808 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -829 +829 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -850 +850 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -871 +871 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -892 +892 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -909 +909 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -1958 +1958 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -1971 +1971 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -1988 +1988 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -2001 +2001 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -2018 +2018 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -2035 +2035 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -2052 +2052 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -2069 +2069 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -2086 +2086 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -2099 +2099 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -2116 +2116 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -2137 +2137 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -2826 +2826 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+  @@ -2843 +2843 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+  @@ -2856 +2856 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+  @@ -2873 +2873 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+  @@ -2886 +2886 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+  @@ -2925 +2925 @@ Gender: Female
+    MISSING+ Music: Hg Sage
+  @@ -2955 +2955 @@ Gender: Male
+    MISSING+ Music: Hg Sage
+  @@ -4555 +4555 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+  @@ -5053 +5053 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+  @@ -5074 +5074 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -5091 +5091 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -5108 +5108 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -5705 +5705 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5718 +5718 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5735 +5735 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5748 +5748 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5761 +5761 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5778 +5778 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5791 +5791 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5808 +5808 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5821 +5821 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5846 +5846 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5863 +5863 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5880 +5880 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -5897 +5897 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -6612 +6612 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Boy 2
+  @@ -6629 +6629 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Boy 2
+  @@ -6646 +6646 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Boy 2
+  @@ -6949 +6949 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -6966 +6966 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -6983 +6983 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -7000 +7000 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -7017 +7017 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11307 +11307 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11322 +11322 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11340 +11340 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11358 +11358 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11547 +11547 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11565 +11565 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11583 +11583 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11601 +11601 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11872 +11872 @@ Gender: Female
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11895 +11895 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11918 +11918 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -11941 +11941 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -12152 +12152 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -12164 +12164 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -12180 +12180 @@ Gender: Male
+    STILL-   Music: Hg Boy 1
+    MISSING+ Music: Hg Suspicious 1
+  @@ -12196 +12196 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -12212 +12212 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -12228 +12228 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -12414 +12414 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -12435 +12435 @@ Gender: Male
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -13830 +13830 @@ Gender: Female
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -13957 +13957 @@ Gender: Female
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -14060 +14060 @@ Gender: Female
+    STILL-   Music: Hg Girl 1
+    MISSING+ Music: Hg Girl 2
+  @@ -14644,0 +14645,1360 @@ Naive Nature
+    MISSING+ Name: FALKNER
+    MISSING+ Gender: Male
+    MISSING+ Name: BUGSY
+    MISSING+ Gender: Male
+    MISSING+ Name: WHITNEY
+    MISSING+ Gender: Male
+    MISSING+ Name: MORTY
+    MISSING+ Gender: Male
+    MISSING+ Name: CHUCK
+    MISSING+ Gender: Male
+    MISSING+ Name: JASMINE
+    MISSING+ Gender: Male
+    MISSING+ Name: PRYCE
+    MISSING+ Gender: Male
+    MISSING+ Name: CLAIR
+    MISSING+ Gender: Male
+    MISSING+ Name: BROCK
+    MISSING+ Gender: Male
+    MISSING+ Name: MISTY
+    MISSING+ Gender: Male
+    MISSING+ Name: LTSURGE
+    MISSING+ Gender: Male
+    MISSING+ Name: ERIKA
+    MISSING+ Gender: Male
+    MISSING+ Name: JANINE
+    MISSING+ Gender: Male
+    MISSING+ Name: SABRINA
+    MISSING+ Gender: Male
+    MISSING+ Name: BLAINE
+    MISSING+ Gender: Male
+    MISSING+ Name: BLUE
+    MISSING+ Gender: Male
+    MISSING+ Name: WILL
+    MISSING+ Gender: Male
+    MISSING+ Name: KOGA
+    MISSING+ Gender: Male
+    MISSING+ Name: BRUNO
+    MISSING+ Gender: Male
+    MISSING+ Name: KAREN
+    MISSING+ Gender: Male
+    MISSING+ Name: LANCE
+    MISSING+ Gender: Male
+    MISSING+ Name: RED
+    MISSING+ Gender: Male
+    MISSING+ Tera Type: Grass
+    MISSING+ Tera Type: Fighting
+## src/data/types_info.h: 1
+  @@ -223 +223 @@ const struct TypeInfo gTypesInfo[NUMBER_OF_MON_TYPES] =
+    STILL-   .damageCategory = DAMAGE_CATEGORY_PHYSICAL,
+## src/daycare.c: 26
+  @@ -193 +193,4 @@ static void ClearHatchedEggMoves(void)
+    MISSING+ static void TransferEggMovesFromPool(u32 daycareIdx, u16 poolSpecies)
+  @@ -195 +198 @@ static void TransferEggMoves(void)
+    MISSING+ u32 j, k, l;
+  @@ -196,0 +200,35 @@ static void TransferEggMoves(void)
+    MISSING+ u16 moveLearnerSpecies = GetBoxMonData(&gSaveBlock1Ptr->daycare.mons[daycareIdx].mon, MON_DATA_SPECIES);
+    MISSING+ ClearHatchedEggMoves();
+    MISSING+ numEggMoves = GetEggMovesBySpecies(poolSpecies, sHatchedEggEggMoves);
+    MISSING+ for (j = 0; j < numEggMoves; j++)
+    MISSING+ for (k = 0; k < DAYCARE_MON_COUNT; k++)
+    MISSING+ u16 moveTeacherSpecies = GetBoxMonData(&gSaveBlock1Ptr->daycare.mons[k].mon, MON_DATA_SPECIES);
+    MISSING+ if (k == daycareIdx || !GetBoxMonData(&gSaveBlock1Ptr->daycare.mons[k].mon, MON_DATA_SANITY_HAS_SPECIES))
+    MISSING+ continue;
+    MISSING+ if (GET_BASE_SPECIES_ID(moveTeacherSpecies) != GET_BASE_SPECIES_ID(moveLearnerSpecies)
+    MISSING+ && (P_EGG_MOVE_TRANSFER < GEN_9 || GetBoxMonData(&gSaveBlock1Ptr->daycare.mons[daycareIdx].mon, MON_DATA_HELD_ITEM) != ITEM_MIRROR_HERB)
+    MISSING+ continue;
+    MISSING+ for (l = 0; l < MAX_MON_MOVES; l++)
+    MISSING+ if (GetBoxMonData(&gSaveBlock1Ptr->daycare.mons[k].mon, MON_DATA_MOVE1 + l) != sHatchedEggEggMoves[j])
+    MISSING+ continue;
+    MISSING+ if (GiveMoveToBoxMon(&gSaveBlock1Ptr->daycare.mons[daycareIdx].mon, sHatchedEggEggMoves[j]) == MON_HAS_MAX_MOVES)
+    MISSING+ break;
+  @@ -206,2 +245,5 @@ static void TransferEggMoves(void)
+    MISSING+ if (eggSpecies != moveLearnerSpecies)
+  @@ -213 +255 @@ static void TransferEggMoves(void)
+    MISSING+ nonBabySpecies = sIncenseBabyTable[j].currSpecies;
+  @@ -219,11 +261,4 @@ static void TransferEggMoves(void)
+    MISSING+ if (!(P_INCENSE_BREEDING < GEN_9 && nonBabySpecies != SPECIES_NONE))
+    MISSING+ TransferEggMovesFromPool(i, eggSpecies);
+  @@ -231,16 +266,4 @@ static void TransferEggMoves(void)
+    MISSING+ if (nonBabySpecies != SPECIES_NONE)
+    MISSING+ TransferEggMovesFromPool(i, nonBabySpecies);
+  @@ -1133,0 +1157,28 @@ void CreateEgg(struct Pokemon *mon, u16 species, bool8 setHotSpring
+    MISSING+ #endif
+  @@ -1142,0 +1194,3 @@ static void SetInitialEggData(struct Pokemon *mon, u16 species, stru
+    MISSING+ #endif
+## src/event_object_movement.c: 4
+  @@ -2838,0 +2841,26 @@ void GetFollowerAction(struct ScriptContext *ctx) // Essentially a 
+    MISSING+ #if IS_HNS
+    MISSING+ #endif
+  @@ -2841,0 +2870,7 @@ void GetFollowerAction(struct ScriptContext *ctx) // Essentially a b
+    MISSING+ #if IS_HNS
+    MISSING+ #endif
+## src/field_door.c: 1
+  @@ -575,0 +576 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
+    MISSING+ {METATILE_BellchimeTrail_Door_Hns,                         &gTileset_BellchimeTrail_Hns, DOOR_SOUND_NORMAL,  1, sDoorAnimTiles_DojoDoorEcruteak, sDoorAnimPalettes_Ecrutea
+## src/field_specials.c: 1
+  @@ -4546,2 +4547,3 @@ bool32 CheckPartyHasSpecies(u32 givenSpecies)
+    MISSING+ if (GetMonData(&gPlayerParty[partyIndex], MON_DATA_SPECIES_OR_EGG) == givenSpecies)
+## src/item_use.c: 1
+  @@ -1440,2 +1442,7 @@ void ItemUseInBattle_BagMenu(u8 taskId)
+    MISSING+ if (CannotUseItemsInBattle(gSpecialVar_ItemId, &gPlayerParty[partyIndex]))
+## src/nuzlocke.c: 1
+  @@ -429,11 +447,2 @@ void SetNuzlockeChecks(void)
+    MISSING+ GetMonData(&gEnemyParty[0], MON_DATA_SPECIES));
+## src/pokedex_plus_hgss.c: 2
+  @@ -6925 +6925 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, u16 species,
+    MISSING+ case REGION_ALOLA: StringAppend(gStringVar4, COMPOUND_STRING("Alola Isles")); break;
+  @@ -6927 +6927 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, u16 species,
+    MISSING+ case REGION_HISUI: StringAppend(gStringVar4, COMPOUND_STRING("Sinjoh")); break;
+## src/pokemon.c: 3
+  @@ -34,0 +35 @@
+    MISSING+ #include "ow_synchronize.h"
+  @@ -3677,0 +3679,5 @@ void CreateEnemyEventMon(void)
+    MISSING+ #endif
+  @@ -3680 +3686,6 @@ void CreateEnemyEventMon(void)
+    MISSING+ CreateEventMon(&gEnemyParty[0], species, level, personality, OTID_STRUCT_PLAYER_ID);
+## src/pokemon_storage_system.c: 2
+  @@ -1085 +1086,2 @@ static const struct StorageMessage sMessages[] =
+    MISSING+ [MSG_NUZLOCKE_FAINTED]     = {COMPOUND_STRING("fainted in Nuzlocke!"),       MSG_VAR_NONE},
+    MISSING+ [MSG_ONE_TYPE_BLOCKED]     = {COMPOUND_STRING("Wrong type!"), MSG_VAR_NONE},
+## src/region_map.c: 1
+  @@ -219 +219 @@ static const struct RegionMapLocation sRegionMapEntries_Johto[] = {
+    MISSING+ [MAPSEC_ROUTE_11]          = { 25, 7,  2, 1, COMPOUND_STRING("ROUTE 11") },
+## src/safari_zone.c: 2
+  @@ -105,0 +121,5 @@ bool8 SafariZoneTakeStep(void)
+    MISSING+ return TRUE;
+  @@ -271 +312 @@ bool8 GetInFrontFeederPokeblockAndSteps(void)
+    MISSING+ STR_CONV_MODE_LEFT_ALIGN, 5);
+## src/scrcmd.c: 1
+  @@ -4022 +4022 @@ bool8 Scrcmd_checkspecies_choose(struct ScriptContext *ctx)
+    MISSING+ gSpecialVar_Result = (GetMonData(&gPlayerParty[gSpecialVar_0x8004], MON_DATA_SPECIES_OR_EGG) == givenSpecies);
+## src/script_pokemon_util.c: 1
+  @@ -170,5 +193,6 @@ void CreateShinyScriptedMon(u16 species, u8 level, enum Item item)
+    MISSING+ species = RandomizeMon(RANDOMIZER_REASON_FIXED_ENCOUNTER, GetRandomizerOption(RANDOMIZER_OPTION_SPECIES_MODE), Random32(), species);
+## src/strings.c: 1
+  @@ -532 +532 @@ const u8 gText_Tough2[] = _("TOUGH");
+    MISSING+ const u8 gText_Items[] = _("ITEMS");
+## src/trainer_card.c: 1
+  @@ -2040,0 +2052,2 @@ static u8 VersionToCardType(enum GameVersion version)
+    MISSING+ #endif
+## src/ui_screenshots.c: 6
+  @@ -0,0 +1,411 @@
+    MISSING+ static const u32 sAlolaMapScreenshotsTiles[] = INCBIN_U32("graphics/ui_screenshots/hnsAlolaMap_tiles.8bpp.smol");
+    MISSING+ static const u32 sAlolaMapScreenshotsTilemap[] = INCBIN_U32("graphics/ui_screenshots/hnsAlolaMap_tiles.bin.smolTM");
+    MISSING+ static const u16 sAlolaMapScreenshotsPalette[] = INCBIN_U16("graphics/ui_screenshots/hnsAlolaMap_tiles.gbapal");
+    MISSING+ static const u32 sSinjohMapScreenshotsTiles[] = INCBIN_U32("graphics/ui_screenshots/hnsSinjohMap_tiles.8bpp.smol");
+    MISSING+ static const u32 sSinjohMapScreenshotsTilemap[] = INCBIN_U32("graphics/ui_screenshots/hnsSinjohMap_tiles.bin.smolTM");
+    MISSING+ static const u16 sSinjohMapScreenshotsPalette[] = INCBIN_U16("graphics/ui_screenshots/hnsSinjohMap_tiles.gbapal");
+## src/wild_encounter.c: 1
+  @@ -483,0 +590 @@ void CreateWildMon(u16 species, u8 level)
+    MISSING+ TryApplyPokeblockBonus(&gEnemyParty[0], species);
+TOTAL {'added': 3065, 'removed': 708, 'removed_present': 130, 'added_missing': 376} files 91

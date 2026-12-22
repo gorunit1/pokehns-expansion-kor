@@ -1,0 +1,20 @@
+## species names: scanned=1403 affected=0
+## move names: scanned=935 affected=0
+## ability names: scanned=320 affected=0
+## item names: scanned=902 affected=0
+## trainer class names: scanned=0 affected=0
+## trainer names (hns): scanned=651 affected=0
+## partner names: scanned=5 affected=0
+## type names: scanned=21 affected=0
+## trainer defeat texts of *_hns maps (B_TRAINER1_LOSE_TEXT path): scanned=458 affected=11
+  data/maps/Melemele_PlayerHouse_hns/scripts.inc:599 Alola_Melemele_SamsonOakVilla_Dialogue_Text_5 | 대단하구나 {PLAYER}!$ | next-bytes=['0xfd']
+  data/maps/CianwoodGym_hns/scripts.inc:141 CianwoodGym_Text_ChuckIntro2 | 으으-\n...... ...... ......\p이야아아!!$ | next-bytes=['0xad', '0xad']
+  data/text/tv.inc:2801 GabbyAndTy_Text_GabbyDefeat | GABBY: That was an intense battle!\nDid you get all that on camera?$ | next-bytes=['0xce', '0xeb', '0xd5', '0xdd', '0xd6', '0xed', '0xdb', '0xd5', '0xe8', '0xe3', '0xd7']
+  data/text/tv.inc:2710 GabbyAndTy_Text_GabbyDefeatFirstTime | GABBY: My eyes didn't lie!\nI did discover an astonishing TRAINER!$ | next-bytes=['0xc7', '0xd9', '0xd8', '0xe0', '0xd8', '0xd8', '0xd5', '0xd5', '0xce']
+  data/text/tv.inc:2830 GabbyAndTy_Text_TyDefeat | TY: Yep, I got it all.\nThat whole battle's on camera.$ | next-bytes=['0xd3', '0xc3', '0xdb', '0xdd', '0xd5', '0xeb', '0xd6', '0xe3', '0xd7']
+  data/text/tv.inc:2826 GabbyAndTy_Text_TyDefeatFirstTime | TY: Yep, we sure spotted a hot TRAINER.\nThis is a huge scoop for us!$ | next-bytes=['0xd3', '0xeb', '0xe7', '0xe7', '0xd5', '0xdc', '0xce', '0xdd', '0xd5', '0xdc', '0xe7', '0xda', '0xe9']
+  data/maps/IndigoPlateau_PokemonCenter_hns/scripts.inc:102 IndigoPlateau_Text_RivalWin | ...... ...... ......\p내 패배를 인정하지...$ | next-bytes=['0xad', '0xad']
+  data/maps/MtMoon_Cave_hns/scripts.inc:96 MtMoon_Cave_Text_Rival_Win | …… …… ……\p이 녀석들이 지닌 힘을\n최대한 발휘할 수 있도록\l키웠다고 생각했는데…\p…아직 부족한 것인가…$ | next-bytes=['0xb0', '0xb0']
+  data/maps/PewterCity_Gym_hns/scripts.inc:52 PewterCity_Gym_Text_Brock_WinLoss | 웅: ...방어를 웃도는\n강렬한 공격...\l내 예상 이상이야...!\p자 이 배지를 가져가렴!$ | next-bytes=['0xad']
+  data/maps/Route18_hns/scripts.inc:52 Route18_Text_BirdKeeperBobBeaten | ...... ......후우!$ | next-bytes=['0xad']
+  data/maps/ViridianCity_Gym_hns/scripts.inc:73 ViridianCity_Gym_Text_LeaderBlue_Win | 그린: 뭐야!\p내가 이런 녀석에게\n지다니!!\p...... ...... ......\n...쳇 할 수 없군\l자 그린배지다\l네게 주겠어!$ | next-bytes=['0xad', '0xad']

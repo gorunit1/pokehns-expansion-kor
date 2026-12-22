@@ -1,0 +1,872 @@
+cc -Wall -Wextra -Werror -std=c11 -O2 bin2c.c -o bin2c 
+cc gbafix.c -o gbafix 
+cc -Wall -Wextra -Werror -Wno-sign-compare -std=c11 -O2 -DPNG_SKIP_SETJMP_CHECK -I/usr/include/libpng16  main.c convert_png.c gfx.c jasc_pal.c lz.c rl.c util.c font.c huff.c -o gbagfx  -lpng -lz
+g++ -Wall -std=c++17 -O2 -I . jsonproc.cpp -o jsonproc 
+g++ -Wall -std=c++17 -O2 json11.cpp mapjson.cpp -o mapjson 
+g++ -std=c++11 -O2 -Wall -Wno-switch -Werror agb.cpp error.cpp main.cpp midi.cpp tables.cpp -o mid2agb 
+g++ -std=c++11 -O2 -Wall -Wno-switch -Werror asm_file.cpp c_file.cpp charmap.cpp preproc.cpp string_parser.cpp utf8.cpp io.cpp -o preproc 
+g++ -std=c++11 -O2 -Wall -Wno-switch -Werror main.cpp sym_file.cpp elf.cpp -o ramscrgen 
+cc -Wall -Wextra -Werror -std=c11 -O2 -DPNG_SKIP_SETJMP_CHECK -I/usr/include/libpng16  main.c convert_png.c util.c font.c -o rsfont  -lpng -lz
+g++ -Wall -Werror -std=c++11 -O2 scaninc.cpp c_file.cpp asm_file.cpp source_file.cpp -o scaninc 
+cc -Wall -O2 main.c -o trainerproc 
+g++ -Werror -std=c++17 -O2 -I . compresSmol.cpp compressAlgo.cpp tANS.cpp -o compresSmol 
+g++ -Werror -std=c++17 -O2  mainTiles.cpp compressSmolTiles.cpp tANS.cpp compressAlgo.cpp -o compresSmolTilemap 
+g++ -Wall -Werror -std=c++17 -O2 converter.cpp wav2agb.cpp wav_file.cpp -o wav2agb 
+cmp: .map_version: No such file or directory
+python3 tools/wild_encounters/wild_encounters_to_header.py
+python3  tools/misc/make_scr_cmd_constants.py
+tools/mapjson/mapjson groups hns data/maps/map_groups.json <MAP_JSONS> data/maps include/constants
+tools/mapjson/mapjson layouts hns data/layouts/layouts.json data/layouts include/constants
+tools/mapjson/mapjson event_constants emerald <MAP_JSONS> include/constants/map_event_ids.h
+tools/mapjson/mapjson groups hns data/maps/map_groups.json <MAP_JSONS> data/maps include/constants
+tools/jsonproc/jsonproc src/data/wild_encounters.json src/data/wild_encounters.constants.json.txt include/constants/wild_encounter.h
+tools/jsonproc/jsonproc src/data/region_map/region_map_sections.json src/data/region_map/region_map_sections.json.txt src/data/region_map/region_map_entries.h
+tools/jsonproc/jsonproc src/data/region_map/region_map_sections.json src/data/region_map/region_map_sections.constants.json.txt include/constants/region_map_sections.h
+tools/jsonproc/jsonproc src/data/heal_locations.json src/data/heal_locations.json.txt src/data/heal_locations.h
+tools/jsonproc/jsonproc src/data/heal_locations.json src/data/heal_locations.constants.json.txt include/constants/heal_locations.h
+arm-none-eabi-cpp -iquote include -Wno-trigraphs -DMODERN=1 -DTESTING=0 -DEMERALD -std=gnu17 -traditional-cpp - < src/data/trainers.party | tools/trainerproc/trainerproc -o src/data/trainers.h -i src/data/trainers.party -
+arm-none-eabi-cpp -iquote include -Wno-trigraphs -DMODERN=1 -DTESTING=0 -DEMERALD -std=gnu17 -traditional-cpp - < src/data/trainers_frlg.party | tools/trainerproc/trainerproc -o src/data/trainers_frlg.h -i src/data/trainers_frlg.party -
+arm-none-eabi-cpp -iquote include -Wno-trigraphs -DMODERN=1 -DTESTING=0 -DEMERALD -std=gnu17 -traditional-cpp - < src/data/trainers_hns.party | tools/trainerproc/trainerproc -o src/data/trainers_hns.h -i src/data/trainers_hns.party -
+arm-none-eabi-cpp -iquote include -Wno-trigraphs -DMODERN=1 -DTESTING=0 -DEMERALD -std=gnu17 -traditional-cpp - < src/data/battle_partners.party | tools/trainerproc/trainerproc -o src/data/battle_partners.h -i src/data/battle_partners.party -
+arm-none-eabi-cpp -iquote include -Wno-trigraphs -DMODERN=1 -DTESTING=0 -DEMERALD -std=gnu17 -traditional-cpp - < test/battle/trainer_control.party | tools/trainerproc/trainerproc -o test/battle/trainer_control.h -i test/battle/trainer_control.party -
+arm-none-eabi-cpp -iquote include -Wno-trigraphs -DMODERN=1 -DTESTING=0 -DEMERALD -std=gnu17 -traditional-cpp - < test/battle/partner_control.party | tools/trainerproc/trainerproc -o test/battle/partner_control.h -i test/battle/partner_control.party -
+arm-none-eabi-cpp -iquote include -Wno-trigraphs -DMODERN=1 -DTESTING=0 -DEMERALD -std=gnu17 -traditional-cpp - < src/data/debug_trainers.party | tools/trainerproc/trainerproc -o src/data/debug_trainers.h -i src/data/debug_trainers.party -
+tools/scaninc/scaninc -M build/hns-debug/data/sound_data.d -g build/assets -I include -I "" data/sound_data.s
+tools/scaninc/scaninc -M build/hns-debug/data/mystery_gift.d -g build/assets -I include -I "" data/mystery_gift.s
+tools/scaninc/scaninc -M build/hns-debug/data/mystery_event_script_cmd_table.d -g build/assets -I include -I "" data/mystery_event_script_cmd_table.s
+tools/scaninc/scaninc -M build/hns-debug/data/multiboot_pokemon_colosseum.d -g build/assets -I include -I "" data/multiboot_pokemon_colosseum.s
+tools/scaninc/scaninc -M build/hns-debug/data/multiboot_ereader.d -g build/assets -I include -I "" data/multiboot_ereader.s
+tools/scaninc/scaninc -M build/hns-debug/data/multiboot_berry_glitch_fix.d -g build/assets -I include -I "" data/multiboot_berry_glitch_fix.s
+tools/scaninc/scaninc -M build/hns-debug/data/maps.d -g build/assets -I include -I "" data/maps.s
+tools/scaninc/scaninc -M build/hns-debug/data/map_events.d -g build/assets -I include -I "" data/map_events.s
+tools/scaninc/scaninc -M build/hns-debug/data/fonts.d -g build/assets -I include -I "" data/fonts.s
+tools/scaninc/scaninc -M build/hns-debug/data/field_effect_scripts.d -g build/assets -I include -I "" data/field_effect_scripts.s
+tools/scaninc/scaninc -M build/hns-debug/data/event_scripts.d -g build/assets -I include -I "" data/event_scripts.s
+tools/scaninc/scaninc -M build/hns-debug/data/contest_ai_scripts.d -g build/assets -I include -I "" data/contest_ai_scripts.s
+tools/scaninc/scaninc -M build/hns-debug/data/battle_scripts_2.d -g build/assets -I include -I "" data/battle_scripts_2.s
+tools/scaninc/scaninc -M build/hns-debug/data/battle_scripts_1.d -g build/assets -I include -I "" data/battle_scripts_1.s
+tools/scaninc/scaninc -M build/hns-debug/data/battle_anim_scripts.d -g build/assets -I include -I "" data/battle_anim_scripts.s
+tools/scaninc/scaninc -M build/hns-debug/src/rom_header.d -g build/assets -I include -I "" src/rom_header.s
+tools/scaninc/scaninc -M build/hns-debug/src/m4a_1.d -g build/assets -I include -I "" src/m4a_1.s
+tools/scaninc/scaninc -M build/hns-debug/src/libgcnmultiboot.d -g build/assets -I include -I "" src/libgcnmultiboot.s
+tools/scaninc/scaninc -M build/hns-debug/src/decompress_asm.d -g build/assets -I include -I "" src/decompress_asm.s
+tools/scaninc/scaninc -M build/hns-debug/src/crt0.d -g build/assets -I include -I "" src/crt0.s
+tools/scaninc/scaninc -M build/hns-debug/src/data/pokemon/level_up_learnsets_gen3.d -g build/assets -I include -I tools/agbcc/include src/data/pokemon/level_up_learnsets_gen3.c
+tools/scaninc/scaninc -M build/hns-debug/src/data/pokemon/egg_moves_gen3.d -g build/assets -I include -I tools/agbcc/include src/data/pokemon/egg_moves_gen3.c
+tools/scaninc/scaninc -M build/hns-debug/src/wonder_news.d -g build/assets -I include -I tools/agbcc/include src/wonder_news.c
+tools/scaninc/scaninc -M build/hns-debug/src/wireless_communication_status_screen.d -g build/assets -I include -I tools/agbcc/include src/wireless_communication_status_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/window.d -g build/assets -I include -I tools/agbcc/include src/window.c
+tools/scaninc/scaninc -M build/hns-debug/src/wild_encounter_ow.d -g build/assets -I include -I tools/agbcc/include src/wild_encounter_ow.c
+tools/scaninc/scaninc -M build/hns-debug/src/wild_encounter.d -g build/assets -I include -I tools/agbcc/include src/wild_encounter.c
+tools/scaninc/scaninc -M build/hns-debug/src/wallclock.d -g build/assets -I include -I tools/agbcc/include src/wallclock.c
+tools/scaninc/scaninc -M build/hns-debug/src/walda_phrase.d -g build/assets -I include -I tools/agbcc/include src/walda_phrase.c
+tools/scaninc/scaninc -M build/hns-debug/src/vs_seeker.d -g build/assets -I include -I tools/agbcc/include src/vs_seeker.c
+tools/scaninc/scaninc -M build/hns-debug/src/voltorb_flip.d -g build/assets -I include -I tools/agbcc/include src/voltorb_flip.c
+tools/scaninc/scaninc -M build/hns-debug/src/util.d -g build/assets -I include -I tools/agbcc/include src/util.c
+tools/scaninc/scaninc -M build/hns-debug/src/use_pokeblock.d -g build/assets -I include -I tools/agbcc/include src/use_pokeblock.c
+tools/scaninc/scaninc -M build/hns-debug/src/union_room_player_avatar.d -g build/assets -I include -I tools/agbcc/include src/union_room_player_avatar.c
+tools/scaninc/scaninc -M build/hns-debug/src/union_room_chat.d -g build/assets -I include -I tools/agbcc/include src/union_room_chat.c
+tools/scaninc/scaninc -M build/hns-debug/src/union_room_battle.d -g build/assets -I include -I tools/agbcc/include src/union_room_battle.c
+tools/scaninc/scaninc -M build/hns-debug/src/union_room.d -g build/assets -I include -I tools/agbcc/include src/union_room.c
+tools/scaninc/scaninc -M build/hns-debug/src/ui_screenshots.d -g build/assets -I include -I tools/agbcc/include src/ui_screenshots.c
+tools/scaninc/scaninc -M build/hns-debug/src/type_icons.d -g build/assets -I include -I tools/agbcc/include src/type_icons.c
+tools/scaninc/scaninc -M build/hns-debug/src/tv.d -g build/assets -I include -I tools/agbcc/include src/tv.c
+tools/scaninc/scaninc -M build/hns-debug/src/trig.d -g build/assets -I include -I tools/agbcc/include src/trig.c
+tools/scaninc/scaninc -M build/hns-debug/src/trainer_util.d -g build/assets -I include -I tools/agbcc/include src/trainer_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/trainer_tower_sets.d -g build/assets -I include -I tools/agbcc/include src/trainer_tower_sets.c
+tools/scaninc/scaninc -M build/hns-debug/src/trainer_tower.d -g build/assets -I include -I tools/agbcc/include src/trainer_tower.c
+tools/scaninc/scaninc -M build/hns-debug/src/trainer_slide.d -g build/assets -I include -I tools/agbcc/include src/trainer_slide.c
+tools/scaninc/scaninc -M build/hns-debug/src/trainer_see.d -g build/assets -I include -I tools/agbcc/include src/trainer_see.c
+tools/scaninc/scaninc -M build/hns-debug/src/trainer_pools.d -g build/assets -I include -I tools/agbcc/include src/trainer_pools.c
+tools/scaninc/scaninc -M build/hns-debug/src/trainer_pokemon_sprites.d -g build/assets -I include -I tools/agbcc/include src/trainer_pokemon_sprites.c
+tools/scaninc/scaninc -M build/hns-debug/src/trainer_hill.d -g build/assets -I include -I tools/agbcc/include src/trainer_hill.c
+tools/scaninc/scaninc -M build/hns-debug/src/trainer_fan_club.d -g build/assets -I include -I tools/agbcc/include src/trainer_fan_club.c
+tools/scaninc/scaninc -M build/hns-debug/src/trainer_card.d -g build/assets -I include -I tools/agbcc/include src/trainer_card.c
+tools/scaninc/scaninc -M build/hns-debug/src/trainer.d -g build/assets -I include -I tools/agbcc/include src/trainer.c
+tools/scaninc/scaninc -M build/hns-debug/src/trader.d -g build/assets -I include -I tools/agbcc/include src/trader.c
+tools/scaninc/scaninc -M build/hns-debug/src/trade.d -g build/assets -I include -I tools/agbcc/include src/trade.c
+tools/scaninc/scaninc -M build/hns-debug/src/title_screen_frlg.d -g build/assets -I include -I tools/agbcc/include src/title_screen_frlg.c
+tools/scaninc/scaninc -M build/hns-debug/src/title_screen.d -g build/assets -I include -I tools/agbcc/include src/title_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/time_events.d -g build/assets -I include -I tools/agbcc/include src/time_events.c
+tools/scaninc/scaninc -M build/hns-debug/src/tilesets.d -g build/assets -I include -I tools/agbcc/include src/tilesets.c
+tools/scaninc/scaninc -M build/hns-debug/src/tileset_anims.d -g build/assets -I include -I tools/agbcc/include src/tileset_anims.c
+tools/scaninc/scaninc -M build/hns-debug/src/text_window.d -g build/assets -I include -I tools/agbcc/include src/text_window.c
+tools/scaninc/scaninc -M build/hns-debug/src/text_input_strings.d -g build/assets -I include -I tools/agbcc/include src/text_input_strings.c
+tools/scaninc/scaninc -M build/hns-debug/src/text.d -g build/assets -I include -I tools/agbcc/include src/text.c
+tools/scaninc/scaninc -M build/hns-debug/src/test_runner_stub.d -g build/assets -I include -I tools/agbcc/include src/test_runner_stub.c
+tools/scaninc/scaninc -M build/hns-debug/src/task.d -g build/assets -I include -I tools/agbcc/include src/task.c
+tools/scaninc/scaninc -M build/hns-debug/src/surfable.d -g build/assets -I include -I tools/agbcc/include src/surfable.c
+tools/scaninc/scaninc -M build/hns-debug/src/strings.d -g build/assets -I include -I tools/agbcc/include src/strings.c
+tools/scaninc/scaninc -M build/hns-debug/src/string_util.d -g build/assets -I include -I tools/agbcc/include src/string_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/starter_choose.d -g build/assets -I include -I tools/agbcc/include src/starter_choose.c
+tools/scaninc/scaninc -M build/hns-debug/src/start_menu.d -g build/assets -I include -I tools/agbcc/include src/start_menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/ss_anne.d -g build/assets -I include -I tools/agbcc/include src/ss_anne.c
+tools/scaninc/scaninc -M build/hns-debug/src/sprite.d -g build/assets -I include -I tools/agbcc/include src/sprite.c
+tools/scaninc/scaninc -M build/hns-debug/src/sprays.d -g build/assets -I include -I tools/agbcc/include src/sprays.c
+tools/scaninc/scaninc -M build/hns-debug/src/sound.d -g build/assets -I include -I tools/agbcc/include src/sound.c
+tools/scaninc/scaninc -M build/hns-debug/src/slot_machine.d -g build/assets -I include -I tools/agbcc/include src/slot_machine.c
+tools/scaninc/scaninc -M build/hns-debug/src/sliding_puzzle.d -g build/assets -I include -I tools/agbcc/include src/sliding_puzzle.c
+tools/scaninc/scaninc -M build/hns-debug/src/siirtc.d -g build/assets -I include -I tools/agbcc/include src/siirtc.c
+tools/scaninc/scaninc -M build/hns-debug/src/shop_criteria.d -g build/assets -I include -I tools/agbcc/include src/shop_criteria.c
+tools/scaninc/scaninc -M build/hns-debug/src/shop.d -g build/assets -I include -I tools/agbcc/include src/shop.c
+tools/scaninc/scaninc -M build/hns-debug/src/secret_base.d -g build/assets -I include -I tools/agbcc/include src/secret_base.c
+tools/scaninc/scaninc -M build/hns-debug/src/seagallop.d -g build/assets -I include -I tools/agbcc/include src/seagallop.c
+tools/scaninc/scaninc -M build/hns-debug/src/script_pokemon_util.d -g build/assets -I include -I tools/agbcc/include src/script_pokemon_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/script_movement.d -g build/assets -I include -I tools/agbcc/include src/script_movement.c
+tools/scaninc/scaninc -M build/hns-debug/src/script_menu.d -g build/assets -I include -I tools/agbcc/include src/script_menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/script.d -g build/assets -I include -I tools/agbcc/include src/script.c
+tools/scaninc/scaninc -M build/hns-debug/src/scrcmd.d -g build/assets -I include -I tools/agbcc/include src/scrcmd.c
+tools/scaninc/scaninc -M build/hns-debug/src/scanline_effect.d -g build/assets -I include -I tools/agbcc/include src/scanline_effect.c
+tools/scaninc/scaninc -M build/hns-debug/src/save_location.d -g build/assets -I include -I tools/agbcc/include src/save_location.c
+tools/scaninc/scaninc -M build/hns-debug/src/save_failed_screen.d -g build/assets -I include -I tools/agbcc/include src/save_failed_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/save.d -g build/assets -I include -I tools/agbcc/include src/save.c
+tools/scaninc/scaninc -M build/hns-debug/src/safari_zone.d -g build/assets -I include -I tools/agbcc/include src/safari_zone.c
+tools/scaninc/scaninc -M build/hns-debug/src/rtc.d -g build/assets -I include -I tools/agbcc/include src/rtc.c
+tools/scaninc/scaninc -M build/hns-debug/src/roulette.d -g build/assets -I include -I tools/agbcc/include src/roulette.c
+tools/scaninc/scaninc -M build/hns-debug/src/rotating_tile_puzzle.d -g build/assets -I include -I tools/agbcc/include src/rotating_tile_puzzle.c
+tools/scaninc/scaninc -M build/hns-debug/src/rotating_gate.d -g build/assets -I include -I tools/agbcc/include src/rotating_gate.c
+tools/scaninc/scaninc -M build/hns-debug/src/rom_header_rhh.d -g build/assets -I include -I tools/agbcc/include src/rom_header_rhh.c
+tools/scaninc/scaninc -M build/hns-debug/src/rom_header_gf.d -g build/assets -I include -I tools/agbcc/include src/rom_header_gf.c
+tools/scaninc/scaninc -M build/hns-debug/src/roamer.d -g build/assets -I include -I tools/agbcc/include src/roamer.c
+tools/scaninc/scaninc -M build/hns-debug/src/reshow_battle_screen.d -g build/assets -I include -I tools/agbcc/include src/reshow_battle_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/reset_rtc_screen.d -g build/assets -I include -I tools/agbcc/include src/reset_rtc_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/reload_save.d -g build/assets -I include -I tools/agbcc/include src/reload_save.c
+tools/scaninc/scaninc -M build/hns-debug/src/regions.d -g build/assets -I include -I tools/agbcc/include src/regions.c
+tools/scaninc/scaninc -M build/hns-debug/src/region_map.d -g build/assets -I include -I tools/agbcc/include src/region_map.c
+tools/scaninc/scaninc -M build/hns-debug/src/recorded_battle.d -g build/assets -I include -I tools/agbcc/include src/recorded_battle.c
+tools/scaninc/scaninc -M build/hns-debug/src/record_mixing.d -g build/assets -I include -I tools/agbcc/include src/record_mixing.c
+tools/scaninc/scaninc -M build/hns-debug/src/rayquaza_scene.d -g build/assets -I include -I tools/agbcc/include src/rayquaza_scene.c
+tools/scaninc/scaninc -M build/hns-debug/src/randomizer.d -g build/assets -I include -I tools/agbcc/include src/randomizer.c
+tools/scaninc/scaninc -M build/hns-debug/src/random_mon_generation.d -g build/assets -I include -I tools/agbcc/include src/random_mon_generation.c
+tools/scaninc/scaninc -M build/hns-debug/src/random.d -g build/assets -I include -I tools/agbcc/include src/random.c
+tools/scaninc/scaninc -M build/hns-debug/src/quickstart.d -g build/assets -I include -I tools/agbcc/include src/quickstart.c
+tools/scaninc/scaninc -M build/hns-debug/src/post_battle_event_funcs.d -g build/assets -I include -I tools/agbcc/include src/post_battle_event_funcs.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokerus.d -g build/assets -I include -I tools/agbcc/include src/pokerus.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_ribbons_summary.d -g build/assets -I include -I tools/agbcc/include src/pokenav_ribbons_summary.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_ribbons_list.d -g build/assets -I include -I tools/agbcc/include src/pokenav_ribbons_list.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_region_map.d -g build/assets -I include -I tools/agbcc/include src/pokenav_region_map.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_radio.d -g build/assets -I include -I tools/agbcc/include src/pokenav_radio.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_menu_handler_gfx.d -g build/assets -I include -I tools/agbcc/include src/pokenav_menu_handler_gfx.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_menu_handler.d -g build/assets -I include -I tools/agbcc/include src/pokenav_menu_handler.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_match_call_list.d -g build/assets -I include -I tools/agbcc/include src/pokenav_match_call_list.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_match_call_gfx.d -g build/assets -I include -I tools/agbcc/include src/pokenav_match_call_gfx.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_match_call_data.d -g build/assets -I include -I tools/agbcc/include src/pokenav_match_call_data.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_main_menu.d -g build/assets -I include -I tools/agbcc/include src/pokenav_main_menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_list.d -g build/assets -I include -I tools/agbcc/include src/pokenav_list.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_conditions_search_results.d -g build/assets -I include -I tools/agbcc/include src/pokenav_conditions_search_results.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_conditions_gfx.d -g build/assets -I include -I tools/agbcc/include src/pokenav_conditions_gfx.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav_conditions.d -g build/assets -I include -I tools/agbcc/include src/pokenav_conditions.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokenav.d -g build/assets -I include -I tools/agbcc/include src/pokenav.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokemon_summary_screen.d -g build/assets -I include -I tools/agbcc/include src/pokemon_summary_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokemon_storage_system.d -g build/assets -I include -I tools/agbcc/include src/pokemon_storage_system.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokemon_sprite_visualizer.d -g build/assets -I include -I tools/agbcc/include src/pokemon_sprite_visualizer.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokemon_spots.d -g build/assets -I include -I tools/agbcc/include src/pokemon_spots.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokemon_size_record.d -g build/assets -I include -I tools/agbcc/include src/pokemon_size_record.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokemon_jump.d -g build/assets -I include -I tools/agbcc/include src/pokemon_jump.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokemon_icon.d -g build/assets -I include -I tools/agbcc/include src/pokemon_icon.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokemon_animation.d -g build/assets -I include -I tools/agbcc/include src/pokemon_animation.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokemon.d -g build/assets -I include -I tools/agbcc/include src/pokemon.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokedex_plus_hgss.d -g build/assets -I include -I tools/agbcc/include src/pokedex_plus_hgss.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokedex_cry_screen.d -g build/assets -I include -I tools/agbcc/include src/pokedex_cry_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokedex_area_screen.d -g build/assets -I include -I tools/agbcc/include src/pokedex_area_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokedex_area_region_map.d -g build/assets -I include -I tools/agbcc/include src/pokedex_area_region_map.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokedex.d -g build/assets -I include -I tools/agbcc/include src/pokedex.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokeblock_feed.d -g build/assets -I include -I tools/agbcc/include src/pokeblock_feed.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokeblock.d -g build/assets -I include -I tools/agbcc/include src/pokeblock.c
+tools/scaninc/scaninc -M build/hns-debug/src/pokeball.d -g build/assets -I include -I tools/agbcc/include src/pokeball.c
+tools/scaninc/scaninc -M build/hns-debug/src/player_pc.d -g build/assets -I include -I tools/agbcc/include src/player_pc.c
+tools/scaninc/scaninc -M build/hns-debug/src/play_time.d -g build/assets -I include -I tools/agbcc/include src/play_time.c
+tools/scaninc/scaninc -M build/hns-debug/src/party_menu.d -g build/assets -I include -I tools/agbcc/include src/party_menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/palette_util.d -g build/assets -I include -I tools/agbcc/include src/palette_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/palette.d -g build/assets -I include -I tools/agbcc/include src/palette.c
+tools/scaninc/scaninc -M build/hns-debug/src/ow_abilities.d -g build/assets -I include -I tools/agbcc/include src/ow_abilities.c
+tools/scaninc/scaninc -M build/hns-debug/src/overworld.d -g build/assets -I include -I tools/agbcc/include src/overworld.c
+tools/scaninc/scaninc -M build/hns-debug/src/oras_dowse.d -g build/assets -I include -I tools/agbcc/include src/oras_dowse.c
+tools/scaninc/scaninc -M build/hns-debug/src/option_menu.d -g build/assets -I include -I tools/agbcc/include src/option_menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/oak_speech_hns.d -g build/assets -I include -I tools/agbcc/include src/oak_speech_hns.c
+tools/scaninc/scaninc -M build/hns-debug/src/oak_speech.d -g build/assets -I include -I tools/agbcc/include src/oak_speech.c
+tools/scaninc/scaninc -M build/hns-debug/src/nuzlocke.d -g build/assets -I include -I tools/agbcc/include src/nuzlocke.c
+tools/scaninc/scaninc -M build/hns-debug/src/new_game.d -g build/assets -I include -I tools/agbcc/include src/new_game.c
+tools/scaninc/scaninc -M build/hns-debug/src/naming_screen.d -g build/assets -I include -I tools/agbcc/include src/naming_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/mystery_gift_view.d -g build/assets -I include -I tools/agbcc/include src/mystery_gift_view.c
+tools/scaninc/scaninc -M build/hns-debug/src/mystery_gift_server.d -g build/assets -I include -I tools/agbcc/include src/mystery_gift_server.c
+tools/scaninc/scaninc -M build/hns-debug/src/mystery_gift_scripts.d -g build/assets -I include -I tools/agbcc/include src/mystery_gift_scripts.c
+tools/scaninc/scaninc -M build/hns-debug/src/mystery_gift_menu.d -g build/assets -I include -I tools/agbcc/include src/mystery_gift_menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/mystery_gift_link.d -g build/assets -I include -I tools/agbcc/include src/mystery_gift_link.c
+tools/scaninc/scaninc -M build/hns-debug/src/mystery_gift_client.d -g build/assets -I include -I tools/agbcc/include src/mystery_gift_client.c
+tools/scaninc/scaninc -M build/hns-debug/src/mystery_gift.d -g build/assets -I include -I tools/agbcc/include src/mystery_gift.c
+tools/scaninc/scaninc -M build/hns-debug/src/mystery_event_script.d -g build/assets -I include -I tools/agbcc/include src/mystery_event_script.c
+tools/scaninc/scaninc -M build/hns-debug/src/mystery_event_msg.d -g build/assets -I include -I tools/agbcc/include src/mystery_event_msg.c
+tools/scaninc/scaninc -M build/hns-debug/src/mystery_event_menu.d -g build/assets -I include -I tools/agbcc/include src/mystery_event_menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/multiboot.d -g build/assets -I include -I tools/agbcc/include src/multiboot.c
+tools/scaninc/scaninc -M build/hns-debug/src/move_relearner.d -g build/assets -I include -I tools/agbcc/include src/move_relearner.c
+tools/scaninc/scaninc -M build/hns-debug/src/move.d -g build/assets -I include -I tools/agbcc/include src/move.c
+tools/scaninc/scaninc -M build/hns-debug/src/money.d -g build/assets -I include -I tools/agbcc/include src/money.c
+tools/scaninc/scaninc -M build/hns-debug/src/mon_markings.d -g build/assets -I include -I tools/agbcc/include src/mon_markings.c
+tools/scaninc/scaninc -M build/hns-debug/src/mom_savings.d -g build/assets -I include -I tools/agbcc/include src/mom_savings.c
+tools/scaninc/scaninc -M build/hns-debug/src/mirage_tower.d -g build/assets -I include -I tools/agbcc/include src/mirage_tower.c
+tools/scaninc/scaninc -M build/hns-debug/src/minigame_countdown.d -g build/assets -I include -I tools/agbcc/include src/minigame_countdown.c
+tools/scaninc/scaninc -M build/hns-debug/src/mini_printf.d -g build/assets -I include -I tools/agbcc/include src/mini_printf.c
+tools/scaninc/scaninc -M build/hns-debug/src/metatile_behavior.d -g build/assets -I include -I tools/agbcc/include src/metatile_behavior.c
+tools/scaninc/scaninc -M build/hns-debug/src/menu_specialized.d -g build/assets -I include -I tools/agbcc/include src/menu_specialized.c
+tools/scaninc/scaninc -M build/hns-debug/src/menu_helpers.d -g build/assets -I include -I tools/agbcc/include src/menu_helpers.c
+tools/scaninc/scaninc -M build/hns-debug/src/menu.d -g build/assets -I include -I tools/agbcc/include src/menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/mauville_old_man.d -g build/assets -I include -I tools/agbcc/include src/mauville_old_man.c
+tools/scaninc/scaninc -M build/hns-debug/src/math_util.d -g build/assets -I include -I tools/agbcc/include src/math_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/match_call.d -g build/assets -I include -I tools/agbcc/include src/match_call.c
+tools/scaninc/scaninc -M build/hns-debug/src/mass_outbreak.d -g build/assets -I include -I tools/agbcc/include src/mass_outbreak.c
+tools/scaninc/scaninc -M build/hns-debug/src/map_preview_screen.d -g build/assets -I include -I tools/agbcc/include src/map_preview_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/map_name_popup.d -g build/assets -I include -I tools/agbcc/include src/map_name_popup.c
+tools/scaninc/scaninc -M build/hns-debug/src/malloc.d -g build/assets -I include -I tools/agbcc/include src/malloc.c
+tools/scaninc/scaninc -M build/hns-debug/src/main_menu.d -g build/assets -I include -I tools/agbcc/include src/main_menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/main.d -g build/assets -I include -I tools/agbcc/include src/main.c
+tools/scaninc/scaninc -M build/hns-debug/src/mail_data.d -g build/assets -I include -I tools/agbcc/include src/mail_data.c
+tools/scaninc/scaninc -M build/hns-debug/src/mail.d -g build/assets -I include -I tools/agbcc/include src/mail.c
+tools/scaninc/scaninc -M build/hns-debug/src/m4a_tables.d -g build/assets -I include -I tools/agbcc/include src/m4a_tables.c
+tools/scaninc/scaninc -M build/hns-debug/src/m4a.d -g build/assets -I include -I tools/agbcc/include src/m4a.c
+tools/scaninc/scaninc -M build/hns-debug/src/lottery_corner.d -g build/assets -I include -I tools/agbcc/include src/lottery_corner.c
+tools/scaninc/scaninc -M build/hns-debug/src/load_save.d -g build/assets -I include -I tools/agbcc/include src/load_save.c
+tools/scaninc/scaninc -M build/hns-debug/src/list_menu.d -g build/assets -I include -I tools/agbcc/include src/list_menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/link_rfu_3.d -g build/assets -I include -I tools/agbcc/include src/link_rfu_3.c
+tools/scaninc/scaninc -M build/hns-debug/src/link_rfu_2.d -g build/assets -I include -I tools/agbcc/include src/link_rfu_2.c
+tools/scaninc/scaninc -M build/hns-debug/src/link.d -g build/assets -I include -I tools/agbcc/include src/link.c
+tools/scaninc/scaninc -M build/hns-debug/src/line_break.d -g build/assets -I include -I tools/agbcc/include src/line_break.c
+tools/scaninc/scaninc -M build/hns-debug/src/lilycove_lady.d -g build/assets -I include -I tools/agbcc/include src/lilycove_lady.c
+tools/scaninc/scaninc -M build/hns-debug/src/librfu_stwi.d -g build/assets -I include -I tools/agbcc/include src/librfu_stwi.c
+tools/scaninc/scaninc -M build/hns-debug/src/librfu_sio32id.d -g build/assets -I include -I tools/agbcc/include src/librfu_sio32id.c
+tools/scaninc/scaninc -M build/hns-debug/src/librfu_rfu.d -g build/assets -I include -I tools/agbcc/include src/librfu_rfu.c
+tools/scaninc/scaninc -M build/hns-debug/src/librfu_intr.d -g build/assets -I include -I tools/agbcc/include src/librfu_intr.c
+tools/scaninc/scaninc -M build/hns-debug/src/libisagbprn.d -g build/assets -I include -I tools/agbcc/include src/libisagbprn.c
+tools/scaninc/scaninc -M build/hns-debug/src/landmark.d -g build/assets -I include -I tools/agbcc/include src/landmark.c
+tools/scaninc/scaninc -M build/hns-debug/src/korean_table.d -g build/assets -I include -I tools/agbcc/include src/korean_table.c
+tools/scaninc/scaninc -M build/hns-debug/src/korean.d -g build/assets -I include -I tools/agbcc/include src/korean.c
+tools/scaninc/scaninc -M build/hns-debug/src/item_use.d -g build/assets -I include -I tools/agbcc/include src/item_use.c
+tools/scaninc/scaninc -M build/hns-debug/src/item_menu_icons.d -g build/assets -I include -I tools/agbcc/include src/item_menu_icons.c
+tools/scaninc/scaninc -M build/hns-debug/src/item_menu.d -g build/assets -I include -I tools/agbcc/include src/item_menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/item_icon.d -g build/assets -I include -I tools/agbcc/include src/item_icon.c
+tools/scaninc/scaninc -M build/hns-debug/src/item_ball.d -g build/assets -I include -I tools/agbcc/include src/item_ball.c
+tools/scaninc/scaninc -M build/hns-debug/src/item.d -g build/assets -I include -I tools/agbcc/include src/item.c
+tools/scaninc/scaninc -M build/hns-debug/src/io_reg.d -g build/assets -I include -I tools/agbcc/include src/io_reg.c
+tools/scaninc/scaninc -M build/hns-debug/src/intro_hns.d -g build/assets -I include -I tools/agbcc/include src/intro_hns.c
+tools/scaninc/scaninc -M build/hns-debug/src/intro_frlg.d -g build/assets -I include -I tools/agbcc/include src/intro_frlg.c
+tools/scaninc/scaninc -M build/hns-debug/src/intro_credits_graphics.d -g build/assets -I include -I tools/agbcc/include src/intro_credits_graphics.c
+tools/scaninc/scaninc -M build/hns-debug/src/intro.d -g build/assets -I include -I tools/agbcc/include src/intro.c
+tools/scaninc/scaninc -M build/hns-debug/src/international_string_util.d -g build/assets -I include -I tools/agbcc/include src/international_string_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/image_processing_effects.d -g build/assets -I include -I tools/agbcc/include src/image_processing_effects.c
+tools/scaninc/scaninc -M build/hns-debug/src/hof_pc.d -g build/assets -I include -I tools/agbcc/include src/hof_pc.c
+tools/scaninc/scaninc -M build/hns-debug/src/help_window.d -g build/assets -I include -I tools/agbcc/include src/help_window.c
+tools/scaninc/scaninc -M build/hns-debug/src/heal_location.d -g build/assets -I include -I tools/agbcc/include src/heal_location.c
+tools/scaninc/scaninc -M build/hns-debug/src/hall_of_fame_frlg.d -g build/assets -I include -I tools/agbcc/include src/hall_of_fame_frlg.c
+tools/scaninc/scaninc -M build/hns-debug/src/hall_of_fame.d -g build/assets -I include -I tools/agbcc/include src/hall_of_fame.c
+tools/scaninc/scaninc -M build/hns-debug/src/gym_leader_rematch.d -g build/assets -I include -I tools/agbcc/include src/gym_leader_rematch.c
+tools/scaninc/scaninc -M build/hns-debug/src/graphics.d -g build/assets -I include -I tools/agbcc/include src/graphics.c
+tools/scaninc/scaninc -M build/hns-debug/src/gpu_regs.d -g build/assets -I include -I tools/agbcc/include src/gpu_regs.c
+tools/scaninc/scaninc -M build/hns-debug/src/give_gift_ribbon_to_party.d -g build/assets -I include -I tools/agbcc/include src/give_gift_ribbon_to_party.c
+tools/scaninc/scaninc -M build/hns-debug/src/gbs.d -g build/assets -I include -I tools/agbcc/include src/gbs.c
+tools/scaninc/scaninc -M build/hns-debug/src/frontier_util.d -g build/assets -I include -I tools/agbcc/include src/frontier_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/frontier_pass.d -g build/assets -I include -I tools/agbcc/include src/frontier_pass.c
+tools/scaninc/scaninc -M build/hns-debug/src/fonts.d -g build/assets -I include -I tools/agbcc/include src/fonts.c
+tools/scaninc/scaninc -M build/hns-debug/src/follower_npc.d -g build/assets -I include -I tools/agbcc/include src/follower_npc.c
+tools/scaninc/scaninc -M build/hns-debug/src/follower_helper.d -g build/assets -I include -I tools/agbcc/include src/follower_helper.c
+tools/scaninc/scaninc -M build/hns-debug/src/fldeff_teleport.d -g build/assets -I include -I tools/agbcc/include src/fldeff_teleport.c
+tools/scaninc/scaninc -M build/hns-debug/src/fldeff_sweetscent.d -g build/assets -I include -I tools/agbcc/include src/fldeff_sweetscent.c
+tools/scaninc/scaninc -M build/hns-debug/src/fldeff_strength.d -g build/assets -I include -I tools/agbcc/include src/fldeff_strength.c
+tools/scaninc/scaninc -M build/hns-debug/src/fldeff_softboiled.d -g build/assets -I include -I tools/agbcc/include src/fldeff_softboiled.c
+tools/scaninc/scaninc -M build/hns-debug/src/fldeff_rocksmash.d -g build/assets -I include -I tools/agbcc/include src/fldeff_rocksmash.c
+tools/scaninc/scaninc -M build/hns-debug/src/fldeff_misc.d -g build/assets -I include -I tools/agbcc/include src/fldeff_misc.c
+tools/scaninc/scaninc -M build/hns-debug/src/fldeff_flash.d -g build/assets -I include -I tools/agbcc/include src/fldeff_flash.c
+tools/scaninc/scaninc -M build/hns-debug/src/fldeff_escalator.d -g build/assets -I include -I tools/agbcc/include src/fldeff_escalator.c
+tools/scaninc/scaninc -M build/hns-debug/src/fldeff_dig.d -g build/assets -I include -I tools/agbcc/include src/fldeff_dig.c
+tools/scaninc/scaninc -M build/hns-debug/src/fldeff_defog.d -g build/assets -I include -I tools/agbcc/include src/fldeff_defog.c
+tools/scaninc/scaninc -M build/hns-debug/src/fldeff_cut.d -g build/assets -I include -I tools/agbcc/include src/fldeff_cut.c
+tools/scaninc/scaninc -M build/hns-debug/src/fishing.d -g build/assets -I include -I tools/agbcc/include src/fishing.c
+tools/scaninc/scaninc -M build/hns-debug/src/fieldmap.d -g build/assets -I include -I tools/agbcc/include src/fieldmap.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_weather_effect.d -g build/assets -I include -I tools/agbcc/include src/field_weather_effect.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_weather.d -g build/assets -I include -I tools/agbcc/include src/field_weather.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_tasks.d -g build/assets -I include -I tools/agbcc/include src/field_tasks.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_specials.d -g build/assets -I include -I tools/agbcc/include src/field_specials.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_special_scene.d -g build/assets -I include -I tools/agbcc/include src/field_special_scene.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_screen_effect.d -g build/assets -I include -I tools/agbcc/include src/field_screen_effect.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_region_map.d -g build/assets -I include -I tools/agbcc/include src/field_region_map.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_poison.d -g build/assets -I include -I tools/agbcc/include src/field_poison.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_player_avatar.d -g build/assets -I include -I tools/agbcc/include src/field_player_avatar.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_name_box.d -g build/assets -I include -I tools/agbcc/include src/field_name_box.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_move.d -g build/assets -I include -I tools/agbcc/include src/field_move.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_message_box.d -g build/assets -I include -I tools/agbcc/include src/field_message_box.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_effect_helpers.d -g build/assets -I include -I tools/agbcc/include src/field_effect_helpers.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_effect.d -g build/assets -I include -I tools/agbcc/include src/field_effect.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_door.d -g build/assets -I include -I tools/agbcc/include src/field_door.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_control_avatar.d -g build/assets -I include -I tools/agbcc/include src/field_control_avatar.c
+tools/scaninc/scaninc -M build/hns-debug/src/field_camera.d -g build/assets -I include -I tools/agbcc/include src/field_camera.c
+tools/scaninc/scaninc -M build/hns-debug/src/faraway_island.d -g build/assets -I include -I tools/agbcc/include src/faraway_island.c
+tools/scaninc/scaninc -M build/hns-debug/src/fame_checker.d -g build/assets -I include -I tools/agbcc/include src/fame_checker.c
+tools/scaninc/scaninc -M build/hns-debug/src/fake_rtc.d -g build/assets -I include -I tools/agbcc/include src/fake_rtc.c
+tools/scaninc/scaninc -M build/hns-debug/src/expansion_intro.d -g build/assets -I include -I tools/agbcc/include src/expansion_intro.c
+tools/scaninc/scaninc -M build/hns-debug/src/evolution_scene.d -g build/assets -I include -I tools/agbcc/include src/evolution_scene.c
+tools/scaninc/scaninc -M build/hns-debug/src/evolution_graphics.d -g build/assets -I include -I tools/agbcc/include src/evolution_graphics.c
+tools/scaninc/scaninc -M build/hns-debug/src/event_object_movement.d -g build/assets -I include -I tools/agbcc/include src/event_object_movement.c
+tools/scaninc/scaninc -M build/hns-debug/src/event_object_lock.d -g build/assets -I include -I tools/agbcc/include src/event_object_lock.c
+tools/scaninc/scaninc -M build/hns-debug/src/event_data.d -g build/assets -I include -I tools/agbcc/include src/event_data.c
+tools/scaninc/scaninc -M build/hns-debug/src/ereader_screen.d -g build/assets -I include -I tools/agbcc/include src/ereader_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/ereader_helpers.d -g build/assets -I include -I tools/agbcc/include src/ereader_helpers.c
+tools/scaninc/scaninc -M build/hns-debug/src/egg_hatch.d -g build/assets -I include -I tools/agbcc/include src/egg_hatch.c
+tools/scaninc/scaninc -M build/hns-debug/src/easy_chat.d -g build/assets -I include -I tools/agbcc/include src/easy_chat.c
+tools/scaninc/scaninc -M build/hns-debug/src/dynamic_placeholder_text_util.d -g build/assets -I include -I tools/agbcc/include src/dynamic_placeholder_text_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/dodrio_berry_picking.d -g build/assets -I include -I tools/agbcc/include src/dodrio_berry_picking.c
+tools/scaninc/scaninc -M build/hns-debug/src/dma3_manager.d -g build/assets -I include -I tools/agbcc/include src/dma3_manager.c
+tools/scaninc/scaninc -M build/hns-debug/src/diploma.d -g build/assets -I include -I tools/agbcc/include src/diploma.c
+tools/scaninc/scaninc -M build/hns-debug/src/digit_obj_util.d -g build/assets -I include -I tools/agbcc/include src/digit_obj_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/difficulty.d -g build/assets -I include -I tools/agbcc/include src/difficulty.c
+tools/scaninc/scaninc -M build/hns-debug/src/dexnav.d -g build/assets -I include -I tools/agbcc/include src/dexnav.c
+tools/scaninc/scaninc -M build/hns-debug/src/dewford_trend.d -g build/assets -I include -I tools/agbcc/include src/dewford_trend.c
+tools/scaninc/scaninc -M build/hns-debug/src/decoration_inventory.d -g build/assets -I include -I tools/agbcc/include src/decoration_inventory.c
+tools/scaninc/scaninc -M build/hns-debug/src/decoration.d -g build/assets -I include -I tools/agbcc/include src/decoration.c
+tools/scaninc/scaninc -M build/hns-debug/src/decompress_error_handler.d -g build/assets -I include -I tools/agbcc/include src/decompress_error_handler.c
+tools/scaninc/scaninc -M build/hns-debug/src/decompress.d -g build/assets -I include -I tools/agbcc/include src/decompress.c
+tools/scaninc/scaninc -M build/hns-debug/src/debug.d -g build/assets -I include -I tools/agbcc/include src/debug.c
+tools/scaninc/scaninc -M build/hns-debug/src/daycare.d -g build/assets -I include -I tools/agbcc/include src/daycare.c
+tools/scaninc/scaninc -M build/hns-debug/src/datetime.d -g build/assets -I include -I tools/agbcc/include src/datetime.c
+tools/scaninc/scaninc -M build/hns-debug/src/data.d -g build/assets -I include -I tools/agbcc/include src/data.c
+tools/scaninc/scaninc -M build/hns-debug/src/credits_hns.d -g build/assets -I include -I tools/agbcc/include src/credits_hns.c
+tools/scaninc/scaninc -M build/hns-debug/src/credits_frlg.d -g build/assets -I include -I tools/agbcc/include src/credits_frlg.c
+tools/scaninc/scaninc -M build/hns-debug/src/credits.d -g build/assets -I include -I tools/agbcc/include src/credits.c
+tools/scaninc/scaninc -M build/hns-debug/src/coord_event_weather.d -g build/assets -I include -I tools/agbcc/include src/coord_event_weather.c
+tools/scaninc/scaninc -M build/hns-debug/src/contest_util.d -g build/assets -I include -I tools/agbcc/include src/contest_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/contest_painting.d -g build/assets -I include -I tools/agbcc/include src/contest_painting.c
+tools/scaninc/scaninc -M build/hns-debug/src/contest_link_util.d -g build/assets -I include -I tools/agbcc/include src/contest_link_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/contest_link.d -g build/assets -I include -I tools/agbcc/include src/contest_link.c
+tools/scaninc/scaninc -M build/hns-debug/src/contest_effect.d -g build/assets -I include -I tools/agbcc/include src/contest_effect.c
+tools/scaninc/scaninc -M build/hns-debug/src/contest_ai.d -g build/assets -I include -I tools/agbcc/include src/contest_ai.c
+tools/scaninc/scaninc -M build/hns-debug/src/contest.d -g build/assets -I include -I tools/agbcc/include src/contest.c
+tools/scaninc/scaninc -M build/hns-debug/src/config_changes.d -g build/assets -I include -I tools/agbcc/include src/config_changes.c
+tools/scaninc/scaninc -M build/hns-debug/src/confetti_util.d -g build/assets -I include -I tools/agbcc/include src/confetti_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/comfy_anim.d -g build/assets -I include -I tools/agbcc/include src/comfy_anim.c
+tools/scaninc/scaninc -M build/hns-debug/src/coins.d -g build/assets -I include -I tools/agbcc/include src/coins.c
+tools/scaninc/scaninc -M build/hns-debug/src/clock.d -g build/assets -I include -I tools/agbcc/include src/clock.c
+tools/scaninc/scaninc -M build/hns-debug/src/clear_save_data_screen.d -g build/assets -I include -I tools/agbcc/include src/clear_save_data_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/chooseboxmon.d -g build/assets -I include -I tools/agbcc/include src/chooseboxmon.c
+tools/scaninc/scaninc -M build/hns-debug/src/challenge_menu.d -g build/assets -I include -I tools/agbcc/include src/challenge_menu.c
+tools/scaninc/scaninc -M build/hns-debug/src/caps.d -g build/assets -I include -I tools/agbcc/include src/caps.c
+tools/scaninc/scaninc -M build/hns-debug/src/cable_club.d -g build/assets -I include -I tools/agbcc/include src/cable_club.c
+tools/scaninc/scaninc -M build/hns-debug/src/cable_car.d -g build/assets -I include -I tools/agbcc/include src/cable_car.c
+tools/scaninc/scaninc -M build/hns-debug/src/bug_contest.d -g build/assets -I include -I tools/agbcc/include src/bug_contest.c
+tools/scaninc/scaninc -M build/hns-debug/src/braille_puzzles.d -g build/assets -I include -I tools/agbcc/include src/braille_puzzles.c
+tools/scaninc/scaninc -M build/hns-debug/src/braille.d -g build/assets -I include -I tools/agbcc/include src/braille.c
+tools/scaninc/scaninc -M build/hns-debug/src/blit.d -g build/assets -I include -I tools/agbcc/include src/blit.c
+tools/scaninc/scaninc -M build/hns-debug/src/birch_pc.d -g build/assets -I include -I tools/agbcc/include src/birch_pc.c
+tools/scaninc/scaninc -M build/hns-debug/src/bike.d -g build/assets -I include -I tools/agbcc/include src/bike.c
+tools/scaninc/scaninc -M build/hns-debug/src/bg.d -g build/assets -I include -I tools/agbcc/include src/bg.c
+tools/scaninc/scaninc -M build/hns-debug/src/berry_tag_screen.d -g build/assets -I include -I tools/agbcc/include src/berry_tag_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/berry_powder.d -g build/assets -I include -I tools/agbcc/include src/berry_powder.c
+tools/scaninc/scaninc -M build/hns-debug/src/berry_fix_program.d -g build/assets -I include -I tools/agbcc/include src/berry_fix_program.c
+tools/scaninc/scaninc -M build/hns-debug/src/berry_fix_graphics.d -g build/assets -I include -I tools/agbcc/include src/berry_fix_graphics.c
+tools/scaninc/scaninc -M build/hns-debug/src/berry_crush.d -g build/assets -I include -I tools/agbcc/include src/berry_crush.c
+tools/scaninc/scaninc -M build/hns-debug/src/berry_blender.d -g build/assets -I include -I tools/agbcc/include src/berry_blender.c
+tools/scaninc/scaninc -M build/hns-debug/src/berry.d -g build/assets -I include -I tools/agbcc/include src/berry.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_z_move.d -g build/assets -I include -I tools/agbcc/include src/battle_z_move.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_util2.d -g build/assets -I include -I tools/agbcc/include src/battle_util2.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_util.d -g build/assets -I include -I tools/agbcc/include src/battle_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_tv.d -g build/assets -I include -I tools/agbcc/include src/battle_tv.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_transition_frontier.d -g build/assets -I include -I tools/agbcc/include src/battle_transition_frontier.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_transition.d -g build/assets -I include -I tools/agbcc/include src/battle_transition.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_tower.d -g build/assets -I include -I tools/agbcc/include src/battle_tower.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_terastal.d -g build/assets -I include -I tools/agbcc/include src/battle_terastal.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_tent.d -g build/assets -I include -I tools/agbcc/include src/battle_tent.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_switch_in.d -g build/assets -I include -I tools/agbcc/include src/battle_switch_in.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_stat_change.d -g build/assets -I include -I tools/agbcc/include src/battle_stat_change.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_special.d -g build/assets -I include -I tools/agbcc/include src/battle_special.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_setup.d -g build/assets -I include -I tools/agbcc/include src/battle_setup.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_set_effect.d -g build/assets -I include -I tools/agbcc/include src/battle_set_effect.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_script_commands.d -g build/assets -I include -I tools/agbcc/include src/battle_script_commands.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_records.d -g build/assets -I include -I tools/agbcc/include src/battle_records.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_pyramid_bag.d -g build/assets -I include -I tools/agbcc/include src/battle_pyramid_bag.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_pyramid.d -g build/assets -I include -I tools/agbcc/include src/battle_pyramid.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_pike.d -g build/assets -I include -I tools/agbcc/include src/battle_pike.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_partner.d -g build/assets -I include -I tools/agbcc/include src/battle_partner.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_palace.d -g build/assets -I include -I tools/agbcc/include src/battle_palace.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_move_resolution.d -g build/assets -I include -I tools/agbcc/include src/battle_move_resolution.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_message.d -g build/assets -I include -I tools/agbcc/include src/battle_message.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_main.d -g build/assets -I include -I tools/agbcc/include src/battle_main.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_intro.d -g build/assets -I include -I tools/agbcc/include src/battle_intro.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_interface.d -g build/assets -I include -I tools/agbcc/include src/battle_interface.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_hold_effects.d -g build/assets -I include -I tools/agbcc/include src/battle_hold_effects.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_gimmick.d -g build/assets -I include -I tools/agbcc/include src/battle_gimmick.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_gfx_sfx_util.d -g build/assets -I include -I tools/agbcc/include src/battle_gfx_sfx_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_frontier.d -g build/assets -I include -I tools/agbcc/include src/battle_frontier.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_factory_screen.d -g build/assets -I include -I tools/agbcc/include src/battle_factory_screen.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_factory.d -g build/assets -I include -I tools/agbcc/include src/battle_factory.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_end_turn.d -g build/assets -I include -I tools/agbcc/include src/battle_end_turn.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_dynamax.d -g build/assets -I include -I tools/agbcc/include src/battle_dynamax.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_dome.d -g build/assets -I include -I tools/agbcc/include src/battle_dome.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_debug.d -g build/assets -I include -I tools/agbcc/include src/battle_debug.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controllers.d -g build/assets -I include -I tools/agbcc/include src/battle_controllers.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controller_wally.d -g build/assets -I include -I tools/agbcc/include src/battle_controller_wally.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controller_safari.d -g build/assets -I include -I tools/agbcc/include src/battle_controller_safari.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controller_recorded_player.d -g build/assets -I include -I tools/agbcc/include src/battle_controller_recorded_player.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controller_recorded_partner.d -g build/assets -I include -I tools/agbcc/include src/battle_controller_recorded_partner.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controller_recorded_opponent.d -g build/assets -I include -I tools/agbcc/include src/battle_controller_recorded_opponent.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controller_player_partner.d -g build/assets -I include -I tools/agbcc/include src/battle_controller_player_partner.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controller_player.d -g build/assets -I include -I tools/agbcc/include src/battle_controller_player.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controller_opponent.d -g build/assets -I include -I tools/agbcc/include src/battle_controller_opponent.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controller_oak_old_man.d -g build/assets -I include -I tools/agbcc/include src/battle_controller_oak_old_man.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controller_link_partner.d -g build/assets -I include -I tools/agbcc/include src/battle_controller_link_partner.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_controller_link_opponent.d -g build/assets -I include -I tools/agbcc/include src/battle_controller_link_opponent.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_bg.d -g build/assets -I include -I tools/agbcc/include src/battle_bg.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_arena.d -g build/assets -I include -I tools/agbcc/include src/battle_arena.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_water.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_water.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_utility_funcs.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_utility_funcs.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_throw.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_throw.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_status_effects.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_status_effects.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_sound_tasks.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_sound_tasks.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_smokescreen.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_smokescreen.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_rock.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_rock.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_psychic.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_psychic.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_poison.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_poison.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_normal.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_normal.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_new.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_new.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_mons.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_mons.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_mon_movement.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_mon_movement.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_ice.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_ice.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_ground.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_ground.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_ghost.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_ghost.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_flying.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_flying.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_fire.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_fire.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_fight.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_fight.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_electric.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_electric.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_effects_3.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_effects_3.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_effects_2.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_effects_2.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_effects_1.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_effects_1.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_dragon.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_dragon.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_dark.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_dark.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim_bug.d -g build/assets -I include -I tools/agbcc/include src/battle_anim_bug.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_anim.d -g build/assets -I include -I tools/agbcc/include src/battle_anim.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_ai_util.d -g build/assets -I include -I tools/agbcc/include src/battle_ai_util.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_ai_switch.d -g build/assets -I include -I tools/agbcc/include src/battle_ai_switch.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_ai_record.d -g build/assets -I include -I tools/agbcc/include src/battle_ai_record.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_ai_main.d -g build/assets -I include -I tools/agbcc/include src/battle_ai_main.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_ai_items.d -g build/assets -I include -I tools/agbcc/include src/battle_ai_items.c
+tools/scaninc/scaninc -M build/hns-debug/src/battle_ai_field_statuses.d -g build/assets -I include -I tools/agbcc/include src/battle_ai_field_statuses.c
+tools/scaninc/scaninc -M build/hns-debug/src/bard_music.d -g build/assets -I include -I tools/agbcc/include src/bard_music.c
+tools/scaninc/scaninc -M build/hns-debug/src/assertf.d -g build/assets -I include -I tools/agbcc/include src/assertf.c
+tools/scaninc/scaninc -M build/hns-debug/src/apricorn_tree.d -g build/assets -I include -I tools/agbcc/include src/apricorn_tree.c
+tools/scaninc/scaninc -M build/hns-debug/src/apprentice.d -g build/assets -I include -I tools/agbcc/include src/apprentice.c
+tools/scaninc/scaninc -M build/hns-debug/src/agb_flash_mx.d -g build/assets -I include -I tools/agbcc/include src/agb_flash_mx.c
+tools/scaninc/scaninc -M build/hns-debug/src/agb_flash_le.d -g build/assets -I include -I tools/agbcc/include src/agb_flash_le.c
+tools/scaninc/scaninc -M build/hns-debug/src/agb_flash_1m.d -g build/assets -I include -I tools/agbcc/include src/agb_flash_1m.c
+tools/scaninc/scaninc -M build/hns-debug/src/agb_flash.d -g build/assets -I include -I tools/agbcc/include src/agb_flash.c
+tools/scaninc/scaninc -M build/hns-debug/src/AgbRfu_LinkManager.d -g build/assets -I include -I tools/agbcc/include src/AgbRfu_LinkManager.c
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_IntrWait=1 -o IntrWait.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_RegisterRamReset=1 -o RegisterRamReset.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_Sqrt=1 -o Sqrt.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_MusicPlayerOpen=1 -o MusicPlayerOpen.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoundBiasReset=1 -o SoundBiasReset.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoundDriverVSyncOn=1 -o SoundDriverVSyncOn.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_Mod=1 -o Mod.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_VBlankIntrWait=1 -o VBlankIntrWait.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_MusicPlayerStart=1 -o MusicPlayerStart.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoundDriverVSyncOff=1 -o SoundDriverVSyncOff.o libagbsyscall.s
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/AgbRfu_LinkManager.o src/AgbRfu_LinkManager.c
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_HuffUnComp=1 -o HuffUnComp.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoftResetExram=1 -o SoftResetExram.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_MusicPlayerFadeOut=1 -o MusicPlayerFadeOut.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_LZ77UnCompWram=1 -o LZ77UnCompWram.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoundDriverMain=1 -o SoundDriverMain.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoundBiasChange=1 -o SoundBiasChange.o libagbsyscall.s
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/agb_flash.o src/agb_flash.c
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_LZ77UnCompVram=1 -o LZ77UnCompVram.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_ArcTan2=1 -o ArcTan2.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_MusicPlayerStop=1 -o MusicPlayerStop.o libagbsyscall.s
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/agb_flash_1m.o src/agb_flash_1m.c
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_DivArm=1 -o DivArm.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_ModArm=1 -o ModArm.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoundDriverVSync=1 -o SoundDriverVSync.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoundDriverInit=1 -o SoundDriverInit.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_BgAffineSet=1 -o BgAffineSet.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_Diff8bitUnFilterWram=1 -o Diff8bitUnFilterWram.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_MultiBoot=1 -o MultiBoot.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_MidiKey2Freq=1 -o MidiKey2Freq.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_Div=1 -o Div.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_Diff8bitUnFilterVram=1 -o Diff8bitUnFilterVram.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_ArcTan=1 -o ArcTan.o libagbsyscall.s
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/agb_flash_le.o src/agb_flash_le.c
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_ObjAffineSet=1 -o ObjAffineSet.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoftResetRom=1 -o SoftResetRom.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoundDriverMode=1 -o SoundDriverMode.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_RLUnCompWram=1 -o RLUnCompWram.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_BitUnPack=1 -o BitUnPack.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoundChannelClear=1 -o SoundChannelClear.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_CpuFastSet=1 -o CpuFastSet.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_CpuSet=1 -o CpuSet.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_Diff16bitUnFilter=1 -o Diff16bitUnFilter.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoundBiasSet=1 -o SoundBiasSet.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_MusicPlayerContinue=1 -o MusicPlayerContinue.o libagbsyscall.s
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/agb_flash_mx.o src/agb_flash_mx.c
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_SoftReset=1 -o SoftReset.o libagbsyscall.s
+arm-none-eabi-as -mcpu=arm7tdmi --defsym L_RLUnCompVram=1 -o RLUnCompVram.o libagbsyscall.s
+arm-none-eabi-ar rc libagbsyscall.a IntrWait.o RegisterRamReset.o Sqrt.o MusicPlayerOpen.o SoundBiasReset.o SoundDriverVSyncOn.o Mod.o VBlankIntrWait.o MusicPlayerStart.o SoundDriverVSyncOff.o HuffUnComp.o SoftResetExram.o MusicPlayerFadeOut.o LZ77UnCompWram.o SoundDriverMain.o SoundBiasChange.o LZ77UnCompVram.o ArcTan2.o MusicPlayerStop.o DivArm.o ModArm.o SoundDriverVSync.o SoundDriverInit.o BgAffineSet.o Diff8bitUnFilterWram.o MultiBoot.o MidiKey2Freq.o Div.o Diff8bitUnFilterVram.o ArcTan.o ObjAffineSet.o SoftResetRom.o SoundDriverMode.o RLUnCompWram.o BitUnPack.o SoundChannelClear.o CpuFastSet.o CpuSet.o Diff16bitUnFilter.o SoundBiasSet.o MusicPlayerContinue.o SoftReset.o RLUnCompVram.o
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/apprentice.o src/apprentice.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/apricorn_tree.o src/apricorn_tree.c
+tools/gbagfx/gbagfx graphics/crash_screen/assertf.pal build/assets/graphics/crash_screen/assertf.pal.gbapal 
+tools/gbagfx/gbagfx graphics/crash_screen/fatalf.pal build/assets/graphics/crash_screen/fatalf.pal.gbapal 
+tools/gbagfx/gbagfx graphics/crash_screen/font.png build/assets/graphics/crash_screen/font.png.1bpp 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/bard_music.o src/bard_music.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_ai_field_statuses.o src/battle_ai_field_statuses.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_ai_items.o src/battle_ai_items.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_ai_main.o src/battle_ai_main.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_ai_record.o src/battle_ai_record.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_ai_switch.o src/battle_ai_switch.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_ai_util.o src/battle_ai_util.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim.o src/battle_anim.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_bug.o src/battle_anim_bug.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_dark.o src/battle_anim_dark.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_dragon.o src/battle_anim_dragon.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_effects_1.o src/battle_anim_effects_1.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_effects_2.o src/battle_anim_effects_2.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_effects_3.o src/battle_anim_effects_3.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_electric.o src/battle_anim_electric.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_fight.o src/battle_anim_fight.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_fire.o src/battle_anim_fire.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_flying.o src/battle_anim_flying.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_ghost.o src/battle_anim_ghost.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_ground.o src/battle_anim_ground.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_ice.o src/battle_anim_ice.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_mon_movement.o src/battle_anim_mon_movement.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_mons.o src/battle_anim_mons.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_new.o src/battle_anim_new.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_normal.o src/battle_anim_normal.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_poison.o src/battle_anim_poison.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_psychic.o src/battle_anim_psychic.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_rock.o src/battle_anim_rock.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_smokescreen.o src/battle_anim_smokescreen.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_sound_tasks.o src/battle_anim_sound_tasks.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_status_effects.o src/battle_anim_status_effects.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_throw.o src/battle_anim_throw.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_utility_funcs.o src/battle_anim_utility_funcs.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_anim_water.o src/battle_anim_water.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_arena.o src/battle_arena.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_bg.o src/battle_bg.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controller_link_opponent.o src/battle_controller_link_opponent.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controller_link_partner.o src/battle_controller_link_partner.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controller_oak_old_man.o src/battle_controller_oak_old_man.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controller_opponent.o src/battle_controller_opponent.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controller_player.o src/battle_controller_player.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controller_player_partner.o src/battle_controller_player_partner.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controller_recorded_opponent.o src/battle_controller_recorded_opponent.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controller_recorded_partner.o src/battle_controller_recorded_partner.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controller_recorded_player.o src/battle_controller_recorded_player.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controller_safari.o src/battle_controller_safari.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controller_wally.o src/battle_controller_wally.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_controllers.o src/battle_controllers.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_debug.o src/battle_debug.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_dome.o src/battle_dome.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_dynamax.o src/battle_dynamax.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_end_turn.o src/battle_end_turn.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_factory.o src/battle_factory.c
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/action_box_left.png build/assets/graphics/battle_frontier/factory_screen/action_box_left.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/action_box_right.png build/assets/graphics/battle_frontier/factory_screen/action_box_right.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/action_highlight_left.png build/assets/graphics/battle_frontier/factory_screen/action_highlight_left.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/action_highlight_middle.png build/assets/graphics/battle_frontier/factory_screen/action_highlight_middle.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/action_highlight_right.png build/assets/graphics/battle_frontier/factory_screen/action_highlight_right.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/arrow.png build/assets/graphics/battle_frontier/factory_screen/arrow.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/interface.pal build/assets/graphics/battle_frontier/factory_screen/interface.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/menu_highlight_left.png build/assets/graphics/battle_frontier/factory_screen/menu_highlight_left.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/menu_highlight_right.png build/assets/graphics/battle_frontier/factory_screen/menu_highlight_right.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/mon_pic_bg.png build/assets/graphics/battle_frontier/factory_screen/mon_pic_bg.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/mon_pic_bg.png build/assets/graphics/battle_frontier/factory_screen/mon_pic_bg.png.gbapal 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/mon_pic_bg_anim.png build/assets/graphics/battle_frontier/factory_screen/mon_pic_bg_anim.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/pokeball.png build/assets/graphics/battle_frontier/factory_screen/pokeball.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/pokeball_gray.pal build/assets/graphics/battle_frontier/factory_screen/pokeball_gray.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/pokeball_selected.pal build/assets/graphics/battle_frontier/factory_screen/pokeball_selected.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_frontier/factory_screen/text.pal build/assets/graphics/battle_frontier/factory_screen/text.pal.gbapal 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_frontier.o src/battle_frontier.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_gfx_sfx_util.o src/battle_gfx_sfx_util.c
+tools/gbagfx/gbagfx graphics/battle_interface/alpha_indicator.png build/assets/graphics/battle_interface/alpha_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/bug_indicator.png build/assets/graphics/battle_interface/bug_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/burst_trigger.png build/assets/graphics/battle_interface/burst_trigger.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/burst_trigger.png build/assets/graphics/battle_interface/burst_trigger.png.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/dark_indicator.png build/assets/graphics/battle_interface/dark_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/dragon_indicator.png build/assets/graphics/battle_interface/dragon_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/dynamax_indicator.png build/assets/graphics/battle_interface/dynamax_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/dynamax_trigger.png build/assets/graphics/battle_interface/dynamax_trigger.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/dynamax_trigger.png build/assets/graphics/battle_interface/dynamax_trigger.png.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/electric_indicator.png build/assets/graphics/battle_interface/electric_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/fairy_indicator.png build/assets/graphics/battle_interface/fairy_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/fighting_indicator.png build/assets/graphics/battle_interface/fighting_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/fire_indicator.png build/assets/graphics/battle_interface/fire_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/flying_indicator.png build/assets/graphics/battle_interface/flying_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/gen4/mega_trigger.pal build/assets/graphics/battle_interface/gen4/mega_trigger.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/gen4/mega_trigger.png build/assets/graphics/battle_interface/gen4/mega_trigger.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/ghost_indicator.png build/assets/graphics/battle_interface/ghost_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/grass_indicator.png build/assets/graphics/battle_interface/grass_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/ground_indicator.png build/assets/graphics/battle_interface/ground_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/ice_indicator.png build/assets/graphics/battle_interface/ice_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/mega_indicator.png build/assets/graphics/battle_interface/mega_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/mega_indicator.png build/assets/graphics/battle_interface/mega_indicator.png.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/mega_trigger.png build/assets/graphics/battle_interface/mega_trigger.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/mega_trigger.png build/assets/graphics/battle_interface/mega_trigger.png.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/misc_indicator.pal build/assets/graphics/battle_interface/misc_indicator.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/normal_indicator.png build/assets/graphics/battle_interface/normal_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/omega_indicator.png build/assets/graphics/battle_interface/omega_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/poison_indicator.png build/assets/graphics/battle_interface/poison_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/psychic_indicator.png build/assets/graphics/battle_interface/psychic_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/rock_indicator.png build/assets/graphics/battle_interface/rock_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/steel_indicator.png build/assets/graphics/battle_interface/steel_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/stellar_indicator.png build/assets/graphics/battle_interface/stellar_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/tera_indicator.pal build/assets/graphics/battle_interface/tera_indicator.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/tera_trigger.png build/assets/graphics/battle_interface/tera_trigger.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/tera_trigger.png build/assets/graphics/battle_interface/tera_trigger.png.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/water_indicator.png build/assets/graphics/battle_interface/water_indicator.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/z_move_trigger.png build/assets/graphics/battle_interface/z_move_trigger.png.4bpp 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_hold_effects.o src/battle_hold_effects.c
+tools/gbagfx/gbagfx graphics/battle_interface/z_move_trigger.png build/assets/graphics/battle_interface/z_move_trigger.png.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/ability_pop_up.pal build/assets/graphics/battle_interface/ability_pop_up.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/ability_pop_up.png build/assets/graphics/battle_interface/ability_pop_up.png_mwidth_8__mheight_4.4bpp -mwidth 8 -mheight 4
+tools/gbagfx/gbagfx graphics/battle_interface/gen4/ability_pop_up.pal build/assets/graphics/battle_interface/gen4/ability_pop_up.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/gen4/last_used_ball_r_cycle.png build/assets/graphics/battle_interface/gen4/last_used_ball_r_cycle.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/gen4/move_info_window_l.png build/assets/graphics/battle_interface/gen4/move_info_window_l.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/gen4/move_info_window_r.png build/assets/graphics/battle_interface/gen4/move_info_window_r.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/hns/ability_pop_up.pal build/assets/graphics/battle_interface/hns/ability_pop_up.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/hns/last_used_ball_r_cycle.png build/assets/graphics/battle_interface/hns/last_used_ball_r_cycle.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/last_used_ball_l.png build/assets/graphics/battle_interface/last_used_ball_l.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/last_used_ball_l_cycle.png build/assets/graphics/battle_interface/last_used_ball_l_cycle.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/last_used_ball_r.png build/assets/graphics/battle_interface/last_used_ball_r.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/last_used_ball_r_cycle.png build/assets/graphics/battle_interface/last_used_ball_r_cycle.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/move_info_window_l.png build/assets/graphics/battle_interface/move_info_window_l.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/move_info_window_r.png build/assets/graphics/battle_interface/move_info_window_r.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/move_info_window_start.png build/assets/graphics/battle_interface/move_info_window_start.png.4bpp 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_intro.o src/battle_intro.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_main.o src/battle_main.c
+src/battle_gfx_sfx_util.c:67:37: warning: 'GetSinglesPlayerHealthboxFrontier' defined but not used [-Wunused-function]
+   67 | static struct CompressedSpriteSheet GetSinglesPlayerHealthboxFrontier(void)
+      |                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_message.o src/battle_message.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_move_resolution.o src/battle_move_resolution.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_palace.o src/battle_palace.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_partner.o src/battle_partner.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_pike.o src/battle_pike.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_pyramid.o src/battle_pyramid.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_pyramid_bag.o src/battle_pyramid_bag.c
+tools/gbagfx/gbagfx graphics/trainer_hill/records_window.png build/assets/graphics/trainer_hill/records_window.png.4bpp 
+tools/gbagfx/gbagfx graphics/trainer_hill/records_window.png build/assets/graphics/trainer_hill/records_window.png.gbapal 
+tools/gbagfx/gbagfx graphics/battle_interface/level_up_banner.png build/assets/graphics/battle_interface/level_up_banner.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_interface/level_up_banner.png build/assets/graphics/battle_interface/level_up_banner.png.gbapal 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_set_effect.o src/battle_set_effect.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_setup.o src/battle_setup.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_special.o src/battle_special.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_stat_change.o src/battle_stat_change.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_switch_in.o src/battle_switch_in.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_tent.o src/battle_tent.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_terastal.o src/battle_terastal.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_tower.o src/battle_tower.c
+tools/gbagfx/gbagfx graphics/battle_transitions/big_pokeball.png build/assets/graphics/battle_transitions/big_pokeball.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_transitions/blue_bg.pal build/assets/graphics/battle_transitions/blue_bg.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/brendan_bg.pal build/assets/graphics/battle_transitions/brendan_bg.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/dark_red_bg.pal build/assets/graphics/battle_transitions/dark_red_bg.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/elite_four_bg.png build/assets/graphics/battle_transitions/elite_four_bg.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_transitions/evil_team.pal build/assets/graphics/battle_transitions/evil_team.pal.gbapal 
+tools/compresSmol/compresSmolTilemap graphics/battle_transitions/frontier_logo.bin build/assets/graphics/battle_transitions/frontier_logo.bin.smolTM 
+tools/gbagfx/gbagfx graphics/battle_transitions/frontier_logo.png build/assets/graphics/battle_transitions/frontier_logo.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_transitions/frontier_squares_blanktiles.png graphics/battle_transitions/frontier_squares_blanktiles.4bpp
+tools/gbagfx/gbagfx graphics/battle_transitions/frontier_logo.png build/assets/graphics/battle_transitions/frontier_logo.png.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/frontier_squares_1.png graphics/battle_transitions/frontier_squares_1.4bpp
+tools/gbagfx/gbagfx graphics/battle_transitions/frontier_squares_2.png graphics/battle_transitions/frontier_squares_2.4bpp
+tools/gbagfx/gbagfx graphics/battle_transitions/frontier_squares_3.png graphics/battle_transitions/frontier_squares_3.4bpp
+tools/gbagfx/gbagfx graphics/battle_transitions/frontier_squares_4.png graphics/battle_transitions/frontier_squares_4.4bpp
+tools/gbagfx/gbagfx graphics/battle_transitions/frontier_squares_blanktiles.png build/assets/graphics/battle_transitions/frontier_squares_blanktiles.png.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/green_bg.pal build/assets/graphics/battle_transitions/green_bg.pal.gbapal 
+tools/compresSmol/compresSmolTilemap graphics/battle_transitions/groudon.bin build/assets/graphics/battle_transitions/groudon.bin.smolTM 
+tools/gbagfx/gbagfx graphics/battle_transitions/groudon.png build/assets/graphics/battle_transitions/groudon.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_transitions/groudon_pt1.pal build/assets/graphics/battle_transitions/groudon_pt1.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/groudon_pt2.pal build/assets/graphics/battle_transitions/groudon_pt2.pal.gbapal 
+tools/compresSmol/compresSmolTilemap graphics/battle_transitions/kyogre.bin build/assets/graphics/battle_transitions/kyogre.bin.smolTM 
+tools/gbagfx/gbagfx graphics/battle_transitions/kyogre.png build/assets/graphics/battle_transitions/kyogre.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_transitions/kyogre_pt1.pal build/assets/graphics/battle_transitions/kyogre_pt1.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/kyogre_pt2.pal build/assets/graphics/battle_transitions/kyogre_pt2.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/light_blue_bg.pal build/assets/graphics/battle_transitions/light_blue_bg.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/may_bg.pal build/assets/graphics/battle_transitions/may_bg.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/orange_bg.pal build/assets/graphics/battle_transitions/orange_bg.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/pink_bg.pal build/assets/graphics/battle_transitions/pink_bg.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/pokeball.png build/assets/graphics/battle_transitions/pokeball.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_transitions/pokeball_trail.png build/assets/graphics/battle_transitions/pokeball_trail.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_transitions/purple_bg.pal build/assets/graphics/battle_transitions/purple_bg.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/rayquaza.pal build/assets/graphics/battle_transitions/rayquaza.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/rayquaza.png build/assets/graphics/battle_transitions/rayquaza.png_num_tiles_938__Wnum_tiles.4bpp -num_tiles 938 -Wnum_tiles
+tools/gbagfx/gbagfx graphics/battle_transitions/regice.pal build/assets/graphics/battle_transitions/regice.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/regirock.pal build/assets/graphics/battle_transitions/regirock.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/regis.png build/assets/graphics/battle_transitions/regis.png_num_tiles_53__Wnum_tiles.4bpp -num_tiles 53 -Wnum_tiles
+tools/gbagfx/gbagfx graphics/battle_transitions/registeel.pal build/assets/graphics/battle_transitions/registeel.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/shrinking_box.png build/assets/graphics/battle_transitions/shrinking_box.png.4bpp 
+tools/compresSmol/compresSmolTilemap graphics/battle_transitions/team_aqua.bin build/assets/graphics/battle_transitions/team_aqua.bin.smolTM 
+tools/gbagfx/gbagfx graphics/battle_transitions/team_aqua.png build/assets/graphics/battle_transitions/team_aqua.png.4bpp 
+tools/compresSmol/compresSmolTilemap graphics/battle_transitions/team_magma.bin build/assets/graphics/battle_transitions/team_magma.bin.smolTM 
+tools/gbagfx/gbagfx graphics/battle_transitions/team_magma.png build/assets/graphics/battle_transitions/team_magma.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_transitions/unused.pal build/assets/graphics/battle_transitions/unused.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/unused_brendan.png build/assets/graphics/battle_transitions/unused_brendan.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_transitions/unused_lass.png build/assets/graphics/battle_transitions/unused_lass.png.4bpp 
+tools/gbagfx/gbagfx graphics/battle_transitions/unused_trainer.pal build/assets/graphics/battle_transitions/unused_trainer.pal.gbapal 
+tools/gbagfx/gbagfx graphics/battle_transitions/yellow_bg.pal build/assets/graphics/battle_transitions/yellow_bg.pal.gbapal 
+tools/gbagfx/gbagfx graphics/field_effects/palettes/pokeball.pal build/assets/graphics/field_effects/palettes/pokeball.pal.gbapal 
+tools/compresSmol/compresSmolTilemap graphics/battle_transitions/frontier_logo_center.bin build/assets/graphics/battle_transitions/frontier_logo_center.bin.smolTM 
+tools/gbagfx/gbagfx graphics/battle_transitions/frontier_logo_center.png build/assets/graphics/battle_transitions/frontier_logo_center.png_num_tiles_43__Wnum_tiles.4bpp -num_tiles 43 -Wnum_tiles
+tools/gbagfx/gbagfx graphics/battle_transitions/frontier_logo_circles.png build/assets/graphics/battle_transitions/frontier_logo_circles.png.4bpp 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_tv.o src/battle_tv.c
+tools/gbagfx/gbagfx graphics/battle_transitions/frontier_logo_circles.png build/assets/graphics/battle_transitions/frontier_logo_circles.png.gbapal 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_util.o src/battle_util.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_util2.o src/battle_util2.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/battle_z_move.o src/battle_z_move.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/berry.o src/berry.c
+tools/gbagfx/gbagfx graphics/berry_blender/center.png build/assets/graphics/berry_blender/center.png.gbapal 
+tools/gbagfx/gbagfx graphics/berry_blender/outer.png build/assets/graphics/berry_blender/outer.png.gbapal 
+tools/gbagfx/gbagfx graphics/berry_blender/unused.pal build/assets/graphics/berry_blender/unused.pal.gbapal 
+tools/gbagfx/gbagfx graphics/berry_crush/crusher_base.png build/assets/graphics/berry_crush/crusher_base.png.4bpp 
+tools/gbagfx/gbagfx graphics/berry_crush/crusher_base.png build/assets/graphics/berry_crush/crusher_base.png.gbapal 
+tools/gbagfx/gbagfx graphics/berry_crush/effects.pal build/assets/graphics/berry_crush/effects.pal.gbapal 
+tools/gbagfx/gbagfx graphics/berry_crush/impact.png build/assets/graphics/berry_crush/impact.png.4bpp 
+tools/gbagfx/gbagfx graphics/berry_crush/sparkle.png build/assets/graphics/berry_crush/sparkle.png.4bpp 
+tools/gbagfx/gbagfx graphics/berry_crush/timer_digits.png build/assets/graphics/berry_crush/timer_digits.png.4bpp 
+tools/gbagfx/gbagfx graphics/berry_crush/timer_digits.png build/assets/graphics/berry_crush/timer_digits.png.gbapal 
+tools/compresSmol/compresSmolTilemap graphics/berry_crush/bg.bin graphics/berry_crush/bg.bin.smolTM
+tools/compresSmol/compresSmolTilemap graphics/berry_crush/container_cap.bin graphics/berry_crush/container_cap.bin.smolTM
+tools/compresSmol/compresSmolTilemap graphics/berry_crush/crusher_top.bin graphics/berry_crush/crusher_top.bin.smolTM
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/berry_fix_graphics.o src/berry_fix_graphics.c
+src/berry.c:3180:13: warning: 'TryForPests' defined but not used [-Wunused-function]
+ 3180 | static void TryForPests(struct BerryTree *tree)
+      |             ^~~~~~~~~~~
+src/berry.c:3170:13: warning: 'TryForWeeds' defined but not used [-Wunused-function]
+ 3170 | static void TryForWeeds(struct BerryTree *tree)
+      |             ^~~~~~~~~~~
+src/berry.c:3126:13: warning: 'SetTreeMutations' defined but not used [-Wunused-function]
+ 3126 | static void SetTreeMutations(u8 id, u8 berry)
+      |             ^~~~~~~~~~~~~~~~
+src/berry.c:2790:11: warning: 'GetDrainRateByBerryType' defined but not used [-Wunused-function]
+ 2790 | static u8 GetDrainRateByBerryType(u8 berry)
+      |           ^~~~~~~~~~~~~~~~~~~~~~~
+src/berry.c:2763:12: warning: 'GetBerryTreeAge' defined but not used [-Wunused-function]
+ 2763 | static u32 GetBerryTreeAge(u8 id, u8 stage)
+      |            ^~~~~~~~~~~~~~~
+src/berry.c:2509:12: warning: 'GetMulchAffectedGrowthRate' defined but not used [-Wunused-function]
+ 2509 | static u16 GetMulchAffectedGrowthRate(u16 berryDuration, u8 mulch, u8 stage)
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+tools/gbagfx/gbagfx graphics/berry_fix/text.pal build/assets/graphics/berry_fix/text.pal.gbapal 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/berry_powder.o src/berry_powder.c
+tools/gbagfx/gbagfx graphics/bag/berry_tag_screen.pal build/assets/graphics/bag/berry_tag_screen.pal.gbapal 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/bg.o src/bg.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/bike.o src/bike.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/birch_pc.o src/birch_pc.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/blit.o src/blit.c
+tools/gbagfx/gbagfx graphics/fonts/braille.png build/assets/graphics/fonts/braille.png.fwjpnfont 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/braille_puzzles.o src/braille_puzzles.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/bug_contest.o src/bug_contest.c
+tools/compresSmol/compresSmolTilemap graphics/cable_car/bg_mountains.bin graphics/cable_car/bg_mountains.bin.smolTM
+tools/compresSmol/compresSmolTilemap graphics/cable_car/ground.bin graphics/cable_car/ground.bin.smolTM
+tools/compresSmol/compresSmolTilemap graphics/cable_car/pylon_pole.bin graphics/cable_car/pylon_pole.bin.smolTM
+tools/compresSmol/compresSmolTilemap graphics/cable_car/trees.bin graphics/cable_car/trees.bin.smolTM
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/cable_club.o src/cable_club.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/caps.o src/caps.c
+tools/gbagfx/gbagfx graphics/interface/option_menu_text_custom.pal build/assets/graphics/interface/option_menu_text_custom.pal.gbapal 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/chooseboxmon.o src/chooseboxmon.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/clear_save_data_screen.o src/clear_save_data_screen.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/clock.o src/clock.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/coins.o src/coins.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/comfy_anim.o src/comfy_anim.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/confetti_util.o src/confetti_util.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/config_changes.o src/config_changes.c
+tools/gbagfx/gbagfx graphics/contest/text.pal build/assets/graphics/contest/text.pal.gbapal 
+tools/gbagfx/gbagfx graphics/picture_frame/beauty.png build/assets/graphics/picture_frame/beauty.png.4bpp 
+tools/compresSmol/compresSmolTilemap graphics/picture_frame/beauty_map.bin build/assets/graphics/picture_frame/beauty_map.bin.smolTM 
+tools/gbagfx/gbagfx graphics/picture_frame/cool.png build/assets/graphics/picture_frame/cool.png.4bpp 
+tools/compresSmol/compresSmolTilemap graphics/picture_frame/cool_map.bin build/assets/graphics/picture_frame/cool_map.bin.smolTM 
+tools/gbagfx/gbagfx graphics/picture_frame/cute.png build/assets/graphics/picture_frame/cute.png.4bpp 
+tools/gbagfx/gbagfx graphics/picture_frame/smart.png build/assets/graphics/picture_frame/smart.png.4bpp 
+tools/compresSmol/compresSmolTilemap graphics/picture_frame/cute_map.bin build/assets/graphics/picture_frame/cute_map.bin.smolTM 
+tools/compresSmol/compresSmolTilemap graphics/picture_frame/smart_map.bin build/assets/graphics/picture_frame/smart_map.bin.smolTM 
+tools/gbagfx/gbagfx graphics/picture_frame/tough.png build/assets/graphics/picture_frame/tough.png.4bpp 
+tools/compresSmol/compresSmolTilemap graphics/picture_frame/tough_map.bin build/assets/graphics/picture_frame/tough_map.bin.smolTM 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/contest_ai.o src/contest_ai.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/contest_effect.o src/contest_effect.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/contest_link.o src/contest_link.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/contest_link_util.o src/contest_link_util.c
+tools/gbagfx/gbagfx graphics/picture_frame/bg.pal build/assets/graphics/picture_frame/bg.pal.gbapal 
+tools/gbagfx/gbagfx graphics/picture_frame/lobby.png build/assets/graphics/picture_frame/lobby.png_num_tiles_86__Wnum_tiles.4bpp -num_tiles 86 -Wnum_tiles
+tools/compresSmol/compresSmolTilemap graphics/picture_frame/lobby_map.bin build/assets/graphics/picture_frame/lobby_map.bin.smolTM 
+tools/gbagfx/gbagfx graphics/contest/results_screen/text_window.pal build/assets/graphics/contest/results_screen/text_window.pal.gbapal 
+tools/gbagfx/gbagfx graphics/contest/results_screen/text_window.png build/assets/graphics/contest/results_screen/text_window.png.4bpp 
+tools/gbagfx/gbagfx graphics/interface/blank.pal build/assets/graphics/interface/blank.pal.gbapal 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/coord_event_weather.o src/coord_event_weather.c
+tools/gbagfx/gbagfx graphics/credits/credits.pal build/assets/graphics/credits/credits.pal.gbapal 
+tools/gbagfx/gbagfx graphics/credits/the_end_copyright.png build/assets/graphics/credits/the_end_copyright.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/blastoise_1.png build/assets/graphics/credits_frlg/blastoise_1.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/blastoise_2.png build/assets/graphics/credits_frlg/blastoise_2.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/charizard_1.png build/assets/graphics/credits_frlg/charizard_1.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/charizard_2.png build/assets/graphics/credits_frlg/charizard_2.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/copyright.png build/assets/graphics/credits_frlg/copyright.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/copyright.png build/assets/graphics/credits_frlg/copyright.png.gbapal 
+tools/gbagfx/gbagfx graphics/credits_frlg/ground_city.png build/assets/graphics/credits_frlg/ground_city.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/ground_city.png build/assets/graphics/credits_frlg/ground_city.png.gbapal 
+tools/gbagfx/gbagfx graphics/credits_frlg/ground_dirt.png build/assets/graphics/credits_frlg/ground_dirt.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/ground_dirt.png build/assets/graphics/credits_frlg/ground_dirt.png.gbapal 
+tools/gbagfx/gbagfx graphics/credits_frlg/ground_grass.png build/assets/graphics/credits_frlg/ground_grass.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/ground_grass.png build/assets/graphics/credits_frlg/ground_grass.png.gbapal 
+tools/gbagfx/gbagfx graphics/credits_frlg/pikachu_1.png build/assets/graphics/credits_frlg/pikachu_1.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/pikachu_2.png build/assets/graphics/credits_frlg/pikachu_2.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/player_female.png build/assets/graphics/credits_frlg/player_female.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/player_female.png build/assets/graphics/credits_frlg/player_female.png.gbapal 
+tools/gbagfx/gbagfx graphics/credits_frlg/player_male.png build/assets/graphics/credits_frlg/player_male.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/player_male.png build/assets/graphics/credits_frlg/player_male.png.gbapal 
+tools/compresSmol/compresSmolTilemap graphics/credits_frlg/pokeball.bin build/assets/graphics/credits_frlg/pokeball.bin.smolTM 
+tools/gbagfx/gbagfx graphics/credits_frlg/pokeball.png build/assets/graphics/credits_frlg/pokeball.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/pokeball_blastoise.pal build/assets/graphics/credits_frlg/pokeball_blastoise.pal.gbapal 
+tools/gbagfx/gbagfx graphics/credits_frlg/pokeball_charizard.pal build/assets/graphics/credits_frlg/pokeball_charizard.pal.gbapal 
+tools/gbagfx/gbagfx graphics/credits_frlg/pokeball_pikachu.pal build/assets/graphics/credits_frlg/pokeball_pikachu.pal.gbapal 
+tools/gbagfx/gbagfx graphics/credits_frlg/pokeball_venusaur.pal build/assets/graphics/credits_frlg/pokeball_venusaur.pal.gbapal 
+tools/gbagfx/gbagfx graphics/credits_frlg/rival.png build/assets/graphics/credits_frlg/rival.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/rival.png build/assets/graphics/credits_frlg/rival.png.gbapal 
+tools/gbagfx/gbagfx graphics/credits_frlg/the_end.png build/assets/graphics/credits_frlg/the_end.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/the_end.png build/assets/graphics/credits_frlg/the_end.png.gbapal 
+tools/gbagfx/gbagfx graphics/credits_frlg/venusaur_1.png build/assets/graphics/credits_frlg/venusaur_1.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/venusaur_2.png build/assets/graphics/credits_frlg/venusaur_2.png.4bpp 
+tools/gbagfx/gbagfx graphics/credits_frlg/venusaur_unused.png build/assets/graphics/credits_frlg/venusaur_unused.png.4bpp 
+tools/compresSmol/compresSmolTilemap graphics/credits_frlg/white_circle.bin build/assets/graphics/credits_frlg/white_circle.bin.smolTM 
+tools/gbagfx/gbagfx graphics/credits_frlg/white_circle.pal build/assets/graphics/credits_frlg/white_circle.pal.gbapal 
+tools/compresSmol/compresSmolTilemap graphics/credits_frlg/copyright.bin graphics/credits_frlg/copyright.bin.smolTM
+tools/gbagfx/gbagfx graphics/credits_frlg/white_circle.png build/assets/graphics/credits_frlg/white_circle.png.8bpp 
+tools/compresSmol/compresSmolTilemap graphics/credits_frlg/the_end.bin graphics/credits_frlg/the_end.bin.smolTM
+tools/compresSmol/compresSmol -w build/assets/graphics/credits/the_end_copyright.png.4bpp build/assets/graphics/credits/the_end_copyright.png.4bpp.smol
+tools/gbagfx/gbagfx graphics/link/minigame_digits.png build/assets/graphics/link/minigame_digits.png.4bpp 
+tools/gbagfx/gbagfx graphics/link/minigame_digits.png build/assets/graphics/link/minigame_digits.png.gbapal 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/datetime.o src/datetime.c
+tools/gbagfx/gbagfx graphics/link/minigame_digits2.png build/assets/graphics/link/minigame_digits2.png.4bpp 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/daycare.o src/daycare.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/debug.o src/debug.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/decompress.o src/decompress.c
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/decompress_error_handler.o src/decompress_error_handler.c
+tools/gbagfx/gbagfx graphics/decorations/brendan.pal build/assets/graphics/decorations/brendan.pal.gbapal 
+tools/gbagfx/gbagfx graphics/decorations/decoration_menu.pal build/assets/graphics/decorations/decoration_menu.pal.gbapal 
+tools/gbagfx/gbagfx graphics/decorations/gold.pal build/assets/graphics/decorations/gold.pal.gbapal 
+tools/gbagfx/gbagfx graphics/decorations/kris.pal build/assets/graphics/decorations/kris.pal.gbapal 
+tools/gbagfx/gbagfx graphics/decorations/may.pal build/assets/graphics/decorations/may.pal.gbapal 
+tools/gbagfx/gbagfx graphics/decorations/put_away_cursor.png build/assets/graphics/decorations/put_away_cursor.png.4bpp 
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/decoration_inventory.o src/decoration_inventory.c
+src/daycare.c: In function 'InheritIVs':
+src/daycare.c:671:14: error: 'slot' may be used uninitialized [-Werror=maybe-uninitialized]
+  671 |         iv = GetBoxMonData(&daycare->mons[slot].mon, MON_DATA_HP_IV + powerStat);
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/daycare.c:635:16: note: 'slot' was declared here
+  635 |     u32 i, iv, slot;
+      |                ^~~~
+src/daycare.c:671:14: error: 'powerStat' may be used uninitialized [-Werror=maybe-uninitialized]
+  671 |         iv = GetBoxMonData(&daycare->mons[slot].mon, MON_DATA_HP_IV + powerStat);
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/daycare.c:636:15: note: 'powerStat' was declared here
+  636 |     enum Stat powerStat;
+      |               ^~~~~~~~~
+/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/hns-debug/src/dewford_trend.o src/dewford_trend.c
+cc1: all warnings being treated as errors
+make: *** [Makefile:503: build/hns-debug/src/daycare.o] Error 1
+make: *** Deleting file 'build/hns-debug/src/daycare.o'
+make: *** Waiting for unfinished jobs....
+
+real	1m1.042s
+user	1m46.678s
+sys	0m9.000s
+exit=2
